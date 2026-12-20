@@ -1,0 +1,448 @@
+{
+  "search_metadata": {
+    "id": "698cd37150d43ece3f35817f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/L0fJoNmJ0t4vryzB3n_qNg/698cd37150d43ece3f35817f.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/L0fJoNmJ0t4vryzB3n_qNg/698cd37150d43ece3f35817f.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:29 UTC",
+    "processed_at": "2026-02-11 19:07:29 UTC",
+    "google_url": "https://www.google.com/search?q=support+page+of+Spotify&oq=support+page+of+Spotify&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/L0fJoNmJ0t4vryzB3n_qNg/698cd37150d43ece3f35817f.html",
+    "total_time_taken": 2.02
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "support page of Spotify",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "support page of Spotify",
+    "total_results": 219000000,
+    "time_taken_displayed": 0.29,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I know if an email from Spotify is real?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "To know if a Spotify email is real, check the sender's address (must end in @spotify.com) and hover over links to ensure they go to spotify.com or accounts.spotify.com, as scammers often use fake domains, poor grammar, or create urgency about payment issues to trick you into clicking malicious links to steal info, so it's best to log in directly at spotify.com if unsure.",
+          "snippet_links": [
+            {
+              "text": "spotify.com",
+              "link": "https://open.spotify.com/"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Indicators of a Real Spotify Email"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Sender Address:",
+              "snippet": "Look for no-reply@spotify.com, accounts@spotify.com, or similar, always ending in @spotify.com.",
+              "reference_indexes": [
+                2,
+                3,
+                5
+              ]
+            },
+            {
+              "title": "Links:",
+              "snippet": "Hover over links (don't click) to see the URL; it should lead to spotify.com or accounts.spotify.com.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            },
+            {
+              "title": "Grammar & Tone:",
+              "snippet": "Real emails are professional; be wary of bad grammar or a strong sense of urgency/panic to act \"immediately\".",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Red Flags of a Scam Email"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Suspicious Sender:",
+              "snippet": "spotify@update.net, noreply@spotifysupport.com, or random Gmail/Yahoo addresses.",
+              "reference_indexes": [
+                2,
+                3,
+                6
+              ]
+            },
+            {
+              "title": "Urgent Threats:",
+              "snippet": "Claims your account is suspended, payment failed, or you'll lose access unless you click a link now.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Generic Greetings:",
+              "snippet": "\"Dear Customer\" instead of your name (though this isn't always present in scams).",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "What to Do if You're Unsure"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Don't Click Links: Never click links or download attachments in suspicious emails.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "snippet": "Go Directly to Spotify: Open your browser, type spotify.com, log in, and check your account or notifications there.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "snippet": "Check Your Account: If there's a real payment issue, it will appear in your account when you log in directly.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Is this Spotify email legit?",
+          "link": "https://support.spotify.com/us/article/spotify-email-legit/#:~:text=For%20security%2C%20you%20can't,If%20you%20already%20did:",
+          "snippet": "For security, you can't turn these emails off. If you see any activity you don't recognize, go to account takeover help. Have a su...",
+          "source": "Spotify",
+          "index": 0
+        },
+        {
+          "title": "Is this Spotify Email Legit? : r/Scams - Reddit",
+          "link": "https://www.reddit.com/r/Scams/comments/19c47uf/is_this_spotify_email_legit/#:~:text=Email%20header%20will%20tell%20you,%E2%80%A2%202y%20ago",
+          "snippet": "Jan 21, 2024 — Email header will tell you if it really came from Spotify but even if it did don't click the big green button. Type sp...",
+          "source": "RReddit · r/Scams",
+          "index": 1
+        },
+        {
+          "title": "Is This Spotify Email A Scam? How To Spot The Fakes",
+          "link": "https://www.forbes.com/sites/barrycollins/2025/07/08/is-this-spotify-email-a-scam-how-to-spot-the-fakes/",
+          "snippet": "Jul 8, 2025",
+          "source": "Forbes",
+          "index": 2
+        },
+        {
+          "title": "Spotify Scams: How to Spot Them and Avoid Getting Played - Bitdefender",
+          "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/spotify-scams#:~:text=Check%20the%20sender's%20email%20address,The%20App%20Store%20(iOS)",
+          "snippet": "Jun 26, 2025 — Check the sender's email address. Legit Spotify messages come from addresses ending in @spotify.com. If you see someth...",
+          "source": "Bitdefender",
+          "index": 3
+        },
+        {
+          "title": "Beware! Here's how to identify scam emails posing as Spotify",
+          "link": "https://wjla.com/news/local/phishing-scam-pretend-spotify-premium-warning-online-scams-email-payment-subscription-suspended-update-your-account-identify-signs",
+          "snippet": "Jun 11, 2024",
+          "source": "WJLA",
+          "index": 4
+        },
+        {
+          "title": "Spotify Phishing Scams Are on the Rise: Here's How You Spot One",
+          "link": "https://www.makeuseof.com/how-spot-spotify-phishing-scams/#:~:text=Sender%20Address:%20Official%20Spotify%20emails,email%2C%20you%20can%20disregard%20it.",
+          "snippet": "Aug 27, 2024 — Sender Address: Official Spotify emails come from an account marked \"no-reply@spotify.com\". For example, if you receiv...",
+          "source": "MakeUseOf",
+          "index": 5
+        },
+        {
+          "title": "Spotify Email Scams & Fraudulent Parking Schemes | Weekly News",
+          "link": "https://bolster.ai/blog/weekly-news-spotify-and-parking-scams#:~:text=Spotify%20listeners%20should%20be%20on,falling%20victim%20to%20financial%20fraud.",
+          "snippet": "Sep 12, 2024 — Spotify listeners should be on the lookout for a new phishing scam impersonating the popular audio streaming service.",
+          "source": "Bolster AI",
+          "index": 6
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGtub3cgaWYgYW4gZW1haWwgZnJvbSBTcG90aWZ5IGlzIHJlYWw/IiwibGsiOiJHaXhvYjNjZ2RHOGdhMjV2ZHlCcFppQmhiaUJsYldGcGJDQm1jbTl0SUhOd2IzUnBabmtnYVhNZ2NtVmhiQSIsImJzIjoiYzRXUHNRckNRQXlHY1JKdWNwU2lFbFJRUVJTNk9oVFV3UzR1THE1SG0yTHdlcEc3VS1sVC1LTGlNM2lGVmxBb0xpSEQ5MzlfSXFSWTd2Z09LVU1NWi0wM3lrQnF3RnlTZ3N4d0RvY0xPOG9LSUFzR3BZckNSVEFfZWRCeFE4Qi1COFJSVExlTTlpTTZ5UnVDSWotU3EzV2Nvd0dMNWtZSlJ0MUhPNXdGazdURTdWOWM3TVZvNDdzTHZvS1Q2bHllWkQzQUdvRjEzUmQxWDZ0d0hBeVRCcEowWFNYV29sXzY0dXFiLXVDVURDWk9lZE56RUE2Q1htbWlpckVfVEtmMUJnIiwiaWQiOiJmY19jOU9NYWRTRUNvU25xdHNQOE16TThBRV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGtub3cgaWYgYW4gZW1haWwgZnJvbSBTcG90aWZ5IGlzIHJlYWw%2FIiwibGsiOiJHaXhvYjNjZ2RHOGdhMjV2ZHlCcFppQmhiaUJsYldGcGJDQm1jbTl0SUhOd2IzUnBabmtnYVhNZ2NtVmhiQSIsImJzIjoiYzRXUHNRckNRQXlHY1JKdWNwU2lFbFJRUVJTNk9oVFV3UzR1THE1SG0yTHdlcEc3VS1sVC1LTGlNM2lGVmxBb0xpSEQ5MzlfSXFSWTd2Z09LVU1NWi0wM3lrQnF3RnlTZ3N4d0RvY0xPOG9LSUFzR3BZckNSVEFfZWRCeFE4Qi1COFJSVExlTTlpTTZ5UnVDSWotU3EzV2Nvd0dMNWtZSlJ0MUhPNXdGazdURTdWOWM3TVZvNDdzTHZvS1Q2bHllWkQzQUdvRjEzUmQxWDZ0d0hBeVRCcEowWFNYV29sXzY0dXFiLXVDVURDWk9lZE56RUE2Q1htbWlpckVfVEtmMUJnIiwiaWQiOiJmY19jOU9NYWRTRUNvU25xdHNQOE16TThBRV8yIn0%3D"
+    },
+    {
+      "question": "Does Spotify have live customer service?",
+      "type": "featured_snippet",
+      "snippet": "Note: We currently don't offer support by phone.",
+      "title": "Contact us - Spotify Support",
+      "link": "https://support.spotify.com/us/article/contact-us/#:~:text=Note%3A%20We%20currently%20don't%20offer%20support%20by%20phone.",
+      "displayed_link": "https://support.spotify.com › article › contact-us",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkRvZXMgU3BvdGlmeSBoYXZlIGxpdmUgY3VzdG9tZXIgc2VydmljZT8iLCJsayI6IkdpZGtiMlZ6SUhOd2IzUnBabmtnYUdGMlpTQnNhWFpsSUdOMWMzUnZiV1Z5SUhObGNuWnBZMlUiLCJicyI6ImM0V1BzUXJDUUF5R2NSSnVjcFNpRWxSUVFSUzZPaFRVd1M0dUxxNUhtMkx3ZXBHN1UtbFQtS0xpTTNpRlZsQW9MaUhEOTM5X0lxUlk3dmdPS1VNTVotMDN5a0Jxd0Z5U2dzeHdEb2NMTzhvS0lBc0dwWXJDUlRBX2VkQnhROEItQjhSUlRMZU05aU02eVJ1Q0lqLVNxM1djb3dHTDVrWUpSdDFITzV3Rms3VEU3VjljN01WbzQ3c0x2b0tUNmx5ZVpEM0FHb0YxM1JkMVg2dHdIQXlUQnBKMFhTWFdvbF82NHVxYi11Q1VEQ1pPZWROekVBNkNYbW1paXJFX1RLZjFCZyIsImlkIjoiZmNfYzlPTWFkU0VDb1NucXRzUDhNek04QUVfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkRvZXMgU3BvdGlmeSBoYXZlIGxpdmUgY3VzdG9tZXIgc2VydmljZT8iLCJsayI6IkdpZGtiMlZ6SUhOd2IzUnBabmtnYUdGMlpTQnNhWFpsSUdOMWMzUnZiV1Z5SUhObGNuWnBZMlUiLCJicyI6ImM0V1BzUXJDUUF5R2NSSnVjcFNpRWxSUVFSUzZPaFRVd1M0dUxxNUhtMkx3ZXBHN1UtbFQtS0xpTTNpRlZsQW9MaUhEOTM5X0lxUlk3dmdPS1VNTVotMDN5a0Jxd0Z5U2dzeHdEb2NMTzhvS0lBc0dwWXJDUlRBX2VkQnhROEItQjhSUlRMZU05aU02eVJ1Q0lqLVNxM1djb3dHTDVrWUpSdDFITzV3Rms3VEU3VjljN01WbzQ3c0x2b0tUNmx5ZVpEM0FHb0YxM1JkMVg2dHdIQXlUQnBKMFhTWFdvbF82NHVxYi11Q1VEQ1pPZWROekVBNkNYbW1paXJFX1RLZjFCZyIsImlkIjoiZmNfYzlPTWFkU0VDb1NucXRzUDhNek04QUVfMiJ9"
+    },
+    {
+      "question": "Can you talk to someone on Spotify?",
+      "type": "featured_snippet",
+      "snippet": "Messaging someone on Spotify is easy. You can either share Spotify content or start a new chat.",
+      "title": "Spotify Messages",
+      "link": "https://support.spotify.com/us/article/messages/#:~:text=Messaging%20someone%20on%20Spotify%20is,or%20start%20a%20new%20chat.",
+      "displayed_link": "https://support.spotify.com › article › messages",
+      "source_logo": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/ncE84HM6FgNBeYFb7ilR0oqHr2sSXmBjXquAaNkOxWA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkNhbiB5b3UgdGFsayB0byBzb21lb25lIG9uIFNwb3RpZnk/IiwibGsiOiJHaUpqWVc0Z2VXOTFJSFJoYkdzZ2RHOGdjMjl0Wlc5dVpTQnBiaUJ6Y0c5MGFXWjUiLCJicyI6ImM0V1BzUXJDUUF5R2NSSnVjcFNpRWxSUVFSUzZPaFRVd1M0dUxxNUhtMkx3ZXBHN1UtbFQtS0xpTTNpRlZsQW9MaUhEOTM5X0lxUlk3dmdPS1VNTVotMDN5a0Jxd0Z5U2dzeHdEb2NMTzhvS0lBc0dwWXJDUlRBX2VkQnhROEItQjhSUlRMZU05aU02eVJ1Q0lqLVNxM1djb3dHTDVrWUpSdDFITzV3Rms3VEU3VjljN01WbzQ3c0x2b0tUNmx5ZVpEM0FHb0YxM1JkMVg2dHdIQXlUQnBKMFhTWFdvbF82NHVxYi11Q1VEQ1pPZWROekVBNkNYbW1paXJFX1RLZjFCZyIsImlkIjoiZmNfYzlPTWFkU0VDb1NucXRzUDhNek04QUVfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkNhbiB5b3UgdGFsayB0byBzb21lb25lIG9uIFNwb3RpZnk%2FIiwibGsiOiJHaUpqWVc0Z2VXOTFJSFJoYkdzZ2RHOGdjMjl0Wlc5dVpTQnBiaUJ6Y0c5MGFXWjUiLCJicyI6ImM0V1BzUXJDUUF5R2NSSnVjcFNpRWxSUVFSUzZPaFRVd1M0dUxxNUhtMkx3ZXBHN1UtbFQtS0xpTTNpRlZsQW9MaUhEOTM5X0lxUlk3dmdPS1VNTVotMDN5a0Jxd0Z5U2dzeHdEb2NMTzhvS0lBc0dwWXJDUlRBX2VkQnhROEItQjhSUlRMZU05aU02eVJ1Q0lqLVNxM1djb3dHTDVrWUpSdDFITzV3Rms3VEU3VjljN01WbzQ3c0x2b0tUNmx5ZVpEM0FHb0YxM1JkMVg2dHdIQXlUQnBKMFhTWFdvbF82NHVxYi11Q1VEQ1pPZWROekVBNkNYbW1paXJFX1RLZjFCZyIsImlkIjoiZmNfYzlPTWFkU0VDb1NucXRzUDhNek04QUVfMiJ9"
+    },
+    {
+      "question": "Can I email Spotify directly?",
+      "type": "featured_snippet",
+      "snippet": "Spotify Premium - Spotify (USA) You can email us at support@spotify.com for further help.",
+      "title": "SpotifyCares (@SpotifyCares) / Posts / X - Twitter",
+      "link": "https://x.com/SpotifyCares#:~:text=Spotify%20Premium%20%2D%20Spotify%20(USA)&text=You%20can%20email%20us%20at,spotify.com%20for%20further%20help.",
+      "displayed_link": "https://x.com › Explore",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkNhbiBJIGVtYWlsIFNwb3RpZnkgZGlyZWN0bHk/IiwibGsiOiJHaHhqWVc0Z2FTQmxiV0ZwYkNCemNHOTBhV1o1SUdScGNtVmpkR3g1IiwiYnMiOiJjNFdQc1FyQ1FBeUdjUkp1Y3BTaUVsUlFRUlM2T2hUVXdTNHVMcTVIbTJMd2VwRzdVLWxULUtMaU0zaUZWbEFvTGlIRDkzOV9JcVJZN3ZnT0tVTU1aLTAzeWtCcXdGeVNnc3h3RG9jTE84b0tJQXNHcFlyQ1JUQV9lZEJ4UThCLUI4UlJUTGVNOWlNNnlSdUNJai1TcTNXY293R0w1a1lKUnQxSE81d0ZrN1RFN1Y5YzdNVm80N3NMdm9LVDZseWVaRDNBR29GMTNSZDFYNnR3SEF5VEJwSjBYU1hXb2xfNjR1cWItdUNVRENaT2VkTnpFQTZDWG1taWlyRV9US2YxQmciLCJpZCI6ImZjX2M5T01hZFNFQ29TbnF0c1A4TXpNOEFFXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09GSnhaVzlhWkhCSlV6TTNRVW81VlZOaVNXcGZNekZHWjFCTGVuUXlRemh1UlU1NVQxQlZjWFUyY1ZCVFdEVnJaMUV6T1dScldtVkhlbTVFU0U5RWVXNU5TbUZPVG5SVlJFZFVWbUpDWlRabFNtSndhWFkzV1ZObVFSSVhZemxQVFdGa1UwVkRiMU51Y1hSelVEaE5lazA0UVVVYUlrRktTMHhHYlV4RFpFcGhXV05aTlhsamJtNUxibTltV0RkNGVWTlVNRTU0TVVFIiwiZmN2IjoiMyIsImVpIjoiYzlPTWFkU0VDb1NucXRzUDhNek04QUUiLCJxYyI6IkNoZHpkWEJ3YjNKMElIQmhaMlVnYjJZZ2MzQnZkR2xtZVJBQWZWNm5VRDgiLCJxdWVzdGlvbiI6IkNhbiBJIGVtYWlsIFNwb3RpZnkgZGlyZWN0bHk%2FIiwibGsiOiJHaHhqWVc0Z2FTQmxiV0ZwYkNCemNHOTBhV1o1SUdScGNtVmpkR3g1IiwiYnMiOiJjNFdQc1FyQ1FBeUdjUkp1Y3BTaUVsUlFRUlM2T2hUVXdTNHVMcTVIbTJMd2VwRzdVLWxULUtMaU0zaUZWbEFvTGlIRDkzOV9JcVJZN3ZnT0tVTU1aLTAzeWtCcXdGeVNnc3h3RG9jTE84b0tJQXNHcFlyQ1JUQV9lZEJ4UThCLUI4UlJUTGVNOWlNNnlSdUNJai1TcTNXY293R0w1a1lKUnQxSE81d0ZrN1RFN1Y5YzdNVm80N3NMdm9LVDZseWVaRDNBR29GMTNSZDFYNnR3SEF5VEJwSjBYU1hXb2xfNjR1cWItdUNVRENaT2VkTnpFQTZDWG1taWlyRV9US2YxQmciLCJpZCI6ImZjX2M5T01hZFNFQ29TbnF0c1A4TXpNOEFFXzIifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "6alS8XicxZTdcqpIEMev90GWmxwFlCSYKmprwFGJQUWMXzcUAg4KCHHwIN6dd9l9qX2aHRAVjGYrVVu1bTnAdM-_5-M3_etPb7Vx__7tLyeKQvxC03EcV1EQIM-umoFPGzjZmPQy8PDWdP5Ifgp1ysQCQ9krwWz0FcPSoBRom48ID3jloPAAUtkQQV8Y2F4Txf0a0zpNGvf3epN8VHHV3lRlxhi9uTtjDflqjWEb1T5t-CQA_OcGyV-WSdOSgFR2ieSvZu0dU2E2RJSLndJJ9WRtkiBL0j1KdW8pSSRTOs5FIB7oNfGgnlzoOlYrpBLTMPjqpB8yUOXr2JuzPyq2bjtv5oSnBXF5x-dE5ylBJX8NUv0mD8670T9qH7M2EcAyBPl-kbaDFLPZh0MV3DERArENbK2zl-6FZNaatEZjxBBJ2kKEGYZebMmDpVemY2YvW5yiJI0aTNDRQmblcQdF95h3zPBg_WSNa-YUjhJEmwsS5wWGZVu6ozM_MmhNfKYWF6n1-Uo7nCXceBdX36oie0Y2O_zylpKVXMP2ld07p0zklWz0Wb0Tp214ieCAuCrwCfP9voHsyZ_bEVlQPI0i1NkordTdvKYmz6GCGWjn70rpdCWQ6xOQyc9VAcxveLuwSCXdPSSRyFaaCgGlpHCyTAnJKok9zSp7eTy60VGUXLQeB_ZpzyvRTe98M1toNsFAAmX425dFY7JA-Yjst-39X_wQnBi9Qq6EKt7VG6I2sUO_Mlvr2NkEFSnum029DXI0A3_xjYpq_h_wFuqtJH2GV_0KXhVKX9Xb_Ggu9XaYfXdBwZmbmsN7qbfxyZXP5gKvdoZXu1lvS_CK4At4xXvwok_wwjK88n14oXKGlyRfl-ptdgnSKRXg_Xa9nX6j3mYM28dHufju1uhuEYYHaLXQZqw97xy-4T_N7SU_x3MjYfgbRXjpRy-G5f3QV9aLWHuNEov6EPAuDINt9BAayH4Ilg9aGESrZUL53jYQGINz_Nnj2172Odeug2g_XszHg4E7sHedptyc9sauCJL-4zSYT3uuPG4Ybjs02OnQ6zfWDUXZVN61eGl4ofM8MFVuMOOd1SCZTFlnPz5M2kNt6LYqK3Fj73u-6gfhCNo9_VllupNK_HEYcZMJ8iae60UrEXd9RY2zeWGBjQxxpgKFDRDlGxa2BZbyt6ZANpxDoKeCCQImABQ2Dd3GP4XHxZO1NEx22TDrtUfLpHwUJaHAsRTebAX2H3Pgw9o",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=6alS8XicxZTdcqpIEMev90GWmxwFlCSYKmprwFGJQUWMXzcUAg4KCHHwIN6dd9l9qX2aHRAVjGYrVVu1bTnAdM-_5-M3_etPb7Vx__7tLyeKQvxC03EcV1EQIM-umoFPGzjZmPQy8PDWdP5Ifgp1ysQCQ9krwWz0FcPSoBRom48ID3jloPAAUtkQQV8Y2F4Txf0a0zpNGvf3epN8VHHV3lRlxhi9uTtjDflqjWEb1T5t-CQA_OcGyV-WSdOSgFR2ieSvZu0dU2E2RJSLndJJ9WRtkiBL0j1KdW8pSSRTOs5FIB7oNfGgnlzoOlYrpBLTMPjqpB8yUOXr2JuzPyq2bjtv5oSnBXF5x-dE5ylBJX8NUv0mD8670T9qH7M2EcAyBPl-kbaDFLPZh0MV3DERArENbK2zl-6FZNaatEZjxBBJ2kKEGYZebMmDpVemY2YvW5yiJI0aTNDRQmblcQdF95h3zPBg_WSNa-YUjhJEmwsS5wWGZVu6ozM_MmhNfKYWF6n1-Uo7nCXceBdX36oie0Y2O_zylpKVXMP2ld07p0zklWz0Wb0Tp214ieCAuCrwCfP9voHsyZ_bEVlQPI0i1NkordTdvKYmz6GCGWjn70rpdCWQ6xOQyc9VAcxveLuwSCXdPSSRyFaaCgGlpHCyTAnJKok9zSp7eTy60VGUXLQeB_ZpzyvRTe98M1toNsFAAmX425dFY7JA-Yjst-39X_wQnBi9Qq6EKt7VG6I2sUO_Mlvr2NkEFSnum029DXI0A3_xjYpq_h_wFuqtJH2GV_0KXhVKX9Xb_Ggu9XaYfXdBwZmbmsN7qbfxyZXP5gKvdoZXu1lvS_CK4At4xXvwok_wwjK88n14oXKGlyRfl-ptdgnSKRXg_Xa9nX6j3mYM28dHufju1uhuEYYHaLXQZqw97xy-4T_N7SU_x3MjYfgbRXjpRy-G5f3QV9aLWHuNEov6EPAuDINt9BAayH4Ilg9aGESrZUL53jYQGINz_Nnj2172Odeug2g_XszHg4E7sHedptyc9sauCJL-4zSYT3uuPG4Ybjs02OnQ6zfWDUXZVN61eGl4ofM8MFVuMOOd1SCZTFlnPz5M2kNt6LYqK3Fj73u-6gfhCNo9_VllupNK_HEYcZMJ8iae60UrEXd9RY2zeWGBjQxxpgKFDRDlGxa2BZbyt6ZANpxDoKeCCQImABQ2Dd3GP4XHxZO1NEx22TDrtUfLpHwUJaHAsRTebAX2H3Pgw9o"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Support - Spotify",
+      "link": "https://support.spotify.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.spotify.com/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECA4QAQ",
+      "displayed_link": "https://support.spotify.com",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatBqtML80QlGIzD_p1JYSmLg.png",
+      "snippet": "Spotify Support · Payments & billing · Manage your account · Premium plans · In-app features · Devices & troubleshooting · Safety & privacy ...",
+      "snippet_highlighted_words": [
+        "Spotify Support"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 2,
+      "title": "Contact us",
+      "link": "https://support.spotify.com/us/article/contact-us/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.spotify.com/us/article/contact-us/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECAwQAQ",
+      "displayed_link": "https://support.spotify.com › article › contact-us",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatCNkwaJxkgsRNCAZVQPhCBM.png",
+      "snippet": "We currently don't offer support by phone. Send us a message. Message us and one of our customer service experts will help you out.",
+      "snippet_highlighted_words": [
+        "currently don't offer support by phone"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 3,
+      "title": "How can we help you?",
+      "link": "https://support.spotify.com/us/creators/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.spotify.com/us/creators/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECA8QAQ",
+      "displayed_link": "https://support.spotify.com › creators",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatB1OCypMnoZpBmk-mu7zcM4.png",
+      "snippet": "Here to help! Find out how to set up and use Spotify. Learn about features, troubleshoot issues, and get answers to questions. Everything you need to stay ...",
+      "snippet_highlighted_words": [
+        "Here to help"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 4,
+      "title": "About Us",
+      "link": "https://www.spotify.com/us/about-us/contact/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.spotify.com/us/about-us/contact/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECA0QAQ",
+      "displayed_link": "https://www.spotify.com › about-us › contact",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatDBHFe9Eepk3OlT6lAqqUwU.png",
+      "snippet": "Customer Service and Support · Help site. Check out our help site for answers to your questions and to learn how to get the most out of Spotify and your music.",
+      "snippet_highlighted_words": [
+        "Customer Service and Support"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 5,
+      "title": "Spotify Connect",
+      "link": "https://support.spotify.com/us/article/spotify-connect/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.spotify.com/us/article/spotify-connect/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECBAQAQ",
+      "displayed_link": "https://support.spotify.com › article › spotify-connect",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatKQQcxW1Q64GjOo753zvdo0.png",
+      "snippet": "Spotify Support Site. Explore Premium. Install App · Sign up · Log in · Home · In-app features. Spotify Connect.",
+      "snippet_highlighted_words": [
+        "Spotify Support Site"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 6,
+      "title": "Spotify web player help",
+      "link": "https://support.spotify.com/us/article/web-player-help/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.spotify.com/us/article/web-player-help/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECDUQAQ",
+      "displayed_link": "https://support.spotify.com › article › web-player-help",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatHHaJUj3iCOAiIkU2Upat20.png",
+      "snippet": "Spotify Support Site. Explore Premium. Install App · Sign up · Log in · Home · In-app features. Spotify web player help.",
+      "snippet_highlighted_words": [
+        "Spotify Support Site"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 7,
+      "title": "Ongoing issues",
+      "link": "https://support.spotify.com/us/article/ongoing-issues/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.spotify.com/us/article/ongoing-issues/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECDYQAQ",
+      "displayed_link": "https://support.spotify.com › article › ongoing-issues",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatOUpPVEC7c2Z7141TRyYA48.png",
+      "snippet": "The Ongoing Issues board at our Community houses all reports of specific app issues. We use it to inform our developers and get things fixed as soon as ...",
+      "snippet_highlighted_words": [
+        "all reports of specific app issues"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 8,
+      "title": "SpotifyCares (@SpotifyCares) / Posts / X",
+      "link": "https://x.com/SpotifyCares",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/SpotifyCares&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECDAQAQ",
+      "displayed_link": "347.8K+ followers",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatO3kPpxeDrxS9LgbHznNfYE.png",
+      "snippet": "Official @Spotify support. DMs currently not monitored. For any help with your account or the app, reach out to our team at bit.ly/3Ccr2jT.",
+      "snippet_highlighted_words": [
+        "Official @Spotify support"
+      ],
+      "source": "X · SpotifyCares"
+    },
+    {
+      "position": 9,
+      "title": "Can't log in to Spotify",
+      "link": "https://support.spotify.com/us/article/cannot-remember-login/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.spotify.com/us/article/cannot-remember-login/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECDQQAQ",
+      "displayed_link": "https://support.spotify.com › cannot-remember-login",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatGcvUsIJf00NGQDvLeuPhxM.png",
+      "snippet": "Can't log in to Spotify. Forgot your password? If you don't remember your password, use password reset. Forgot your email or username?",
+      "snippet_highlighted_words": [
+        "Forgot your password"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 10,
+      "title": "SpotifyCares",
+      "link": "https://www.facebook.com/SpotifyCares/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.facebook.com/SpotifyCares/&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4QFnoECDEQAQ",
+      "displayed_link": "277K+ followers",
+      "favicon": "https://serpapi.com/searches/698cd37150d43ece3f35817f/images/23-d5C_4j3iGFyX1BeSatNlSdWNoxhpIlZx9zs-ec-Y.png",
+      "snippet": "SpotifyCares. 276421 likes · 77 talking about this. Official Spotify support on Facebook. Send us a private message, and we'll be happy to help!",
+      "snippet_highlighted_words": [
+        "Official Spotify support on Facebook"
+      ],
+      "source": "Facebook · SpotifyCares"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Support page of spotify phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+of+spotify+phone+number&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+of+spotify+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Spotify customer service phone number 24 7",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Spotify+customer+service+phone+number+24+7&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Spotify+customer+service+phone+number+24+7"
+    },
+    {
+      "block_position": 1,
+      "query": "Support page of spotify app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+of+spotify+app&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+of+spotify+app"
+    },
+    {
+      "block_position": 1,
+      "query": "Spotify customer service chat",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Spotify+customer+service+chat&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Spotify+customer+service+chat"
+    },
+    {
+      "block_position": 1,
+      "query": "Support page of spotify account",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+of+spotify+account&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+of+spotify+account"
+    },
+    {
+      "block_position": 1,
+      "query": "How to contact Spotify customer service",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+to+contact+Spotify+customer+service&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+to+contact+Spotify+customer+service"
+    },
+    {
+      "block_position": 1,
+      "query": "Spotify customer service phone number live person",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Spotify+customer+service+phone+number+live+person&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Spotify+customer+service+phone+number+live+person"
+    },
+    {
+      "block_position": 1,
+      "query": "Spotify Customer service refund",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Spotify+Customer+service+refund&sa=X&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Spotify+Customer+service+refund"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=10&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8NMDegQIIRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=10&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAE",
+      "3": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=20&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAG",
+      "4": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=30&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAI",
+      "5": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=40&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAK",
+      "6": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=50&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAM",
+      "7": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=60&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAO",
+      "8": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=70&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAQ",
+      "9": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=80&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAS",
+      "10": "https://www.google.com/search?q=support+page+of+Spotify&sca_esv=5b6dfac1f9c325dc&ei=c9OMadSECoSnqtsP8MzM8AE&start=90&sa=N&sstk=Af77f_eKWxnomnJj738IjyipJwdfoOjNBZOkZaL8EGHot4c-DPxjZBJGPXRiiSTvIOf5EvC1OkGV2rUp4L2rtVtPLy3D6j34mvg6-Q&ved=2ahUKEwiUiuCrkdKSAxWEk2oFHXAmEx4Q8tMDegQIIRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+of+Spotify&start=90"
+    }
+  }
+}

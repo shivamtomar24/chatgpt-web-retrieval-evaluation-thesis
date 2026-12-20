@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+.env
+.DS_Store
+__MACOSX/
+._*
+*.log
+.ipynb_checkpoints/
+**/html_fetches/
+**/html/
+EOF

@@ -1,0 +1,1420 @@
+{
+  "search_metadata": {
+    "id": "698cd49e95e0b3f29984215c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/UHyszKTPTW4bdWqJXNan6Q/698cd49e95e0b3f29984215c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/UHyszKTPTW4bdWqJXNan6Q/698cd49e95e0b3f29984215c.json_with_pixel_position",
+    "created_at": "2026-02-11 19:12:30 UTC",
+    "processed_at": "2026-02-11 19:12:30 UTC",
+    "google_url": "https://www.google.com/search?q=How+does+Google+ranking+work%3F&oq=How+does+Google+ranking+work%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/UHyszKTPTW4bdWqJXNan6Q/698cd49e95e0b3f29984215c.html",
+    "total_time_taken": 10.33
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "How does Google ranking work?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "How does Google ranking work?",
+    "total_results": 2900000000,
+    "time_taken_displayed": 0.48,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "SEO That Gets Results - We Ranked Them All",
+      "link": "https://www.forbes.com/advisor/l/best-seo-services/",
+      "displayed_link": "https://www.forbes.com",
+      "thumbnail": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/QqmfWV8LfxPVtxS0tmg3KQ.jpeg",
+      "tracking_link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAEQFBoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYASADEgK0w_D_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_0W2FRWhmPyPbiKfnaWujakZ5sq1g&q=&nis=4&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Qh78CegQIDRAB&adurl=https://www.forbes.com/advisor/l/best-seo-services/%3Fcheck%3Db%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3D21710532854%26accountid%3D7309325893%26utm_content%3D165569824777%26utm_term%3Dkwd-2362846816027%26network%3Dg%26device%3Dc%26placement%3D%26location_physical%3D9030421%26device_model%3D%26creative%3D770113220872%26gad_source%3D1%26gad_campaignid%3D21710532854%26gbraid%3D0AAAAA-MxM5Bj8fmFzvODnb7Eyw7QMXhJs%26gclid%3DEAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYASADEgK0w_D_BwE",
+      "description": "Forbes™ Can Help You Improve Your Website Ranking. Save Time And Money.",
+      "source": "Forbes™",
+      "sitelinks": [
+        {
+          "title": "Boost Website Ranking",
+          "link": "https://www.forbes.com/advisor/l/best-seo-services/"
+        },
+        {
+          "title": "Best SEO Services of 2025",
+          "link": "https://www.forbes.com/advisor/l/best-seo-services/"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "top",
+      "title": "Rank on Page 1 Within 45 Days",
+      "link": "https://www.getphound.com/rank-guarantee",
+      "displayed_link": "https://www.getphound.com › free › consultation",
+      "thumbnail": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/gVt-78CrsUnCgKkKyZeA6w.jpeg",
+      "tracking_link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAEQChoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYAiADEgLzA_D_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_21E4LCnwSNo_Zc2AEKoMAioXzc-Q&q=&nis=4&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Qh78CegQIDxAB&adurl=https://getphound.com/rank-guarantee%3Futm_source%3Dgoogle_ads%26utm_medium%3Dcpc%26utm_medium%3Dcpc%26gad_source%3D1%26gad_campaignid%3D14730002351%26gbraid%3D0AAAAADuuC8b0Vs0C1MizLfNtxVUMXBtQR%26gclid%3DEAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYAiADEgLzA_D_BwE",
+      "description": "Guaranteed or It's Free — No Contracts. Fully U.S. Based. Small Business Friendly Pricing. Call Now for a Free Consultation. Rank for 100+ Keywords. Only Pay if...",
+      "source": "GETPHOUND, L.L.C.",
+      "sitelinks": [
+        {
+          "title": "100+ Keywords in 45 Days",
+          "link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAEQDhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYAiAEEgL16fD_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_1pDiHG-fUa9c-TOYKaJMmJtOu4QQ&adurl=https://getphound.com/rank-guarantee%3Futm_source%3Dgoogle_ads%26utm_medium%3Dcpc%26utm_medium%3Dcpc%26gad_source%3D1%26gad_campaignid%3D14730002351%26gbraid%3D0AAAAADuuC8b0Vs0C1MizLfNtxVUMXBtQR%26gclid%3DEAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYAiAEEgL16fD_BwE&q="
+        },
+        {
+          "title": "Google Ads",
+          "link": "https://getphound.com/google-ads?utm_source=google_ads&utm_medium=cpc"
+        },
+        {
+          "title": "Top Results-Based SEO Service",
+          "link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAEQERoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYAiAFEgLQqPD_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_195qf2NUubbgwBlZtK3RhSYrXnDw&adurl=https://getphound.com/rank-guarantee%3Futm_source%3Dgoogle_ads%26utm_medium%3Dcpc%26utm_medium%3Dcpc%26gad_source%3D1%26gad_campaignid%3D14730002351%26gbraid%3D0AAAAADuuC8b0Vs0C1MizLfNtxVUMXBtQR%26gclid%3DEAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYAiAFEgLQqPD_BwE&q="
+        },
+        {
+          "title": "RankGuarantee™",
+          "link": "https://getphound.com/rank-guarantee?utm_source=google_ads&utm_medium=cpc"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "block_position": "top",
+      "title": "What Is Google Listing - Update Your Business Info",
+      "link": "https://business.yelp.com/campaign/add/",
+      "displayed_link": "https://business.yelp.com › business › listing",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAEQAhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYAyAAEgJuePD_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_0O0IGe343h4kPL6rmAbouHBSkhRg&q&nis=4&adurl",
+      "description": "Your customers are already on Yelp. Connect with them now by claiming your free page.",
+      "source": "Yelp",
+      "sitelinks": [
+        {
+          "title": "Why You Should Claim",
+          "link": "https://business.yelp.com/?utm_source=google_sitelink&utm_medium=search&utm_content=%7B_content%7D&utm_term=%7Bkeyword%7D"
+        },
+        {
+          "title": "Success Stories",
+          "link": "https://business.yelp.com/resources/case-studies/?utm_source=google_sitelink&utm_medium=search&utm_content=%7B_content%7D&utm_term=%7Bkeyword%7D"
+        },
+        {
+          "title": "Small Business Guide",
+          "link": "https://business.yelp.com/business-guide/?utm_source=google_sitelink&utm_medium=search&utm_content=%7B_content%7D&utm_term=%7Bkeyword%7D"
+        },
+        {
+          "title": "Upgrade Your Listing",
+          "link": "https://business.yelp.com/products/business-page/upgrades/"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "block_position": "top",
+      "title": "AI Search Engine Optimization",
+      "link": "https://www.evertune.ai/",
+      "displayed_link": "https://www.evertune.ai",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAEQABoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYBCAAEgJ4GvD_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_2LHE9EER4cod2Jh-2bV-CWR8wVXA&q&nis=4&adurl",
+      "description": "Evertune — Find out where your brand ranks in AI search. Actionable data to gain a competitive edge.",
+      "source": "Evertune",
+      "sitelinks": [
+        {
+          "title": "Geo SEO Guide",
+          "link": "https://www.evertune.ai/resources/a-beginners-guide-to-geo"
+        },
+        {
+          "title": "Pricing",
+          "link": "https://www.evertune.ai/pricing"
+        },
+        {
+          "title": "AI Website Optimization",
+          "link": "https://www.evertune.ai/products/ai-website-optimization"
+        },
+        {
+          "title": "Get Started",
+          "link": "https://www.evertune.ai/get-started"
+        },
+        {
+          "title": "Track AI Search Performance",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAEQEBoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAAYBCAFEgJcN_D_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_13J7zsQCZ_y-P_XNv7Wq8xJHO-zA&adurl=&q="
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "block_position": "bottom",
+      "title": "We Ranked Them All | Best Sites for SEO in 2026",
+      "link": "https://www.forbes.com/advisor/l/best-seo-services/",
+      "displayed_link": "https://www.forbes.com",
+      "thumbnail": "https://tpc.googlesyndication.com/simgad/1623520684295580100?sqp=-oaymwEKCFwQXCABUAFYAQ&rs=AOga4qkOmD38IbEKcB0SDuDxHQApGJWTMA",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAIQBhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAMYASADEgLCBPD_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_0DQ34Hk6KEINuj7pBgfGhNup4hKg&q=&nis=4&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Qh78CegUIhQEQAQ&adurl=",
+      "description": "Trusted And Professional SEO Services. Elevate Your Online Presence Today.",
+      "source": "Forbes™",
+      "sitelinks": [
+        {
+          "title": "Boost Website Ranking",
+          "link": "https://www.forbes.com/advisor/l/best-seo-services/"
+        },
+        {
+          "title": "Best SEO Services of 2025",
+          "link": "https://www.forbes.com/advisor/l/best-seo-services/"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "block_position": "bottom",
+      "title": "What Is Google Listing",
+      "link": "https://business.yelp.com/campaign/add/",
+      "displayed_link": "https://business.yelp.com › business › listing",
+      "thumbnail": "https://tpc.googlesyndication.com/simgad/6717797798156495611?sqp=-oaymwEKCFwQXCABUAFYAQ&rs=AOga4qmjwln6i9xh955U5t4ZRxJNDaGwUg",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiB3Ma-ktKSAxWRKtQBHf4TFt8YACICCAIQCRoCb2E&co=1&ase=2&gclid=EAIaIQobChMIgdzGvpLSkgMVkSrUAR3-ExbfEAMYAiAFEgJPq_D_BwE&cid=CAASuwHkaJYHWmOfnbPAbpjWCMyS6uOpmLptTYLCi6BZ-wis6C0agyJJjOjxKx6vPBPlTi6-THuLEhFU9ZQyrpLZxtCerT8l3UxOkAlzI51dMedC2puyawJ5VId3sRwh1LqaQ_hZksdkao6sVDUDsJiDmelaqe3_CNgrWuI7qNOKAEI04aWQhDHersrrq_kKC3xvPceW9jDcDp_w9QInolPhM0Ah4IT--eexgBFW6pO7m2aa-1eZv5724Z3DYsJm&cce=2&category=acrcp_v1_32&sig=AOD64_0klCuN6NLU6wPDOanuHEtkQWLsxQ&q=&nis=4&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Qh78CegUIhAEQAQ&adurl=",
+      "description": "Show in the Local Directory — Your customers are already on Yelp. Connect with them now by claiming your free page. Confirm...",
+      "source": "Yelp",
+      "sitelinks": [
+        {
+          "title": "Why You Should Claim",
+          "link": "https://business.yelp.com/?utm_source=google_sitelink&utm_medium=search&utm_content=%7B_content%7D&utm_term=%7Bkeyword%7D"
+        },
+        {
+          "title": "Success Stories",
+          "link": "https://business.yelp.com/resources/case-studies/?utm_source=google_sitelink&utm_medium=search&utm_content=%7B_content%7D&utm_term=%7Bkeyword%7D"
+        },
+        {
+          "title": "Small Business Guide",
+          "link": "https://business.yelp.com/business-guide/?utm_source=google_sitelink&utm_medium=search&utm_content=%7B_content%7D&utm_term=%7Bkeyword%7D"
+        },
+        {
+          "title": "Upgrade Your Listing",
+          "link": "https://business.yelp.com/products/business-page/upgrades/"
+        }
+      ]
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "7 Most Powerful Google Ranking Factors for SEO",
+      "link": "https://www.youtube.com/watch?v=Z6cPUYm9hPc&vl=en",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVJDBQU88Xcx2UYxegSeI3jzQRBCfmGP9fzHrzT7zh_KkjsXLES8vKZA&s",
+      "channel": "Nathan Gotch",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Search process, ranking algorithms, and more: how Google ...",
+      "link": "https://www.youtube.com/watch?v=_CYm28GLcj8",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5hk8ZGLAlAeQF8vPbTrsmyjLnRoHUyBfd_sQVaxyXmWAkvzdUiw1KA&s",
+      "channel": "DataImpulse",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "8 Google Ranking Factors That Matter the Most",
+      "link": "https://www.youtube.com/watch?v=mgvZLlASL2I",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXDX3_ayR_NPTfmpJDSXOTZTkZB63SYMOP5cme973rRL_X-9bgwKxmcg&s",
+      "channel": "Rank Math SEO",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Can you tell if someone has googled you?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "No, you cannot directly see who is Googling you, as search engines don't provide that specific data, but you can use tools like Google Alerts or the new Results about you tool to get notifications when your name or personal information appears in new search results, helping you monitor your online presence. You might also notice traffic spikes if you have a website, or see unfamiliar IP addresses in your site analytics, hinting at interest.",
+          "snippet_links": [
+            {
+              "text": "Google Alerts",
+              "link": "https://www.google.com/alerts"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "No, you cannot directly see who is Googling you"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How to monitor your online presence"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Google Alerts:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+Alerts&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUInQEQAQ",
+              "snippet": "Set up alerts for your name, phone number, or address to receive emails when new web pages containing that info appear in search results.",
+              "reference_indexes": [
+                3,
+                8
+              ]
+            },
+            {
+              "title": "Results about you (part of Google Account):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Results+about+you&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUIyAEQAQ",
+              "snippet": "Activate this tool to get alerts when your personal information (like name, address, phone) shows up in search results, giving you a chance to remove it.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Google Search Console:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+Search+Console&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUI_gEQAQ",
+              "snippet": "If you have a website, this tool shows you the search terms (keywords) people use to find your site, offering clues about who's searching.",
+              "reference_indexes": [
+                5,
+                9
+              ]
+            },
+            {
+              "title": "Website Analytics (e.g., Google Analytics):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Website+Analytics+(e.g.,+Google+Analytics)&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUIggIQAQ",
+              "snippet": "Unusual traffic spikes or specific search queries might indicate someone is looking for you, especially on niche sites.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "What you can't do"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "No direct notifications:",
+              "snippet": "Google doesn't tell you which specific person searched for you, Quora notes.",
+              "snippet_links": [
+                {
+                  "text": "Quora",
+                  "link": "https://www.quora.com/Can-someone-tell-if-youve-Googled-them-Is-it-possible-for-them-to-see-this-and-know-that-you-have-searched-their-name-through-search-history-or-something-like-that"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "title": "Avoid scams:",
+              "snippet": "Be wary of apps or services claiming to show you who searched for you, as these are often fake or misleading.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How to manage your privacy"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Mark social media private:",
+              "snippet": "Adjust settings on platforms like Facebook and Instagram to limit who can see your profile.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Review connected devices:",
+              "snippet": "Check your Google account for unfamiliar devices or locations you're signed into and sign them out.",
+              "reference_indexes": [
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "How can I get notified when someone searches me or my personal information on Google or any other site?",
+          "link": "https://www.reddit.com/r/privacy/comments/jfqcct/how_can_i_get_notified_when_someone_searches_me/",
+          "snippet": "Oct 22, 2020",
+          "source": "RReddit · r/privacy",
+          "index": 0
+        },
+        {
+          "title": "Can someone tell if you've Googled them? Is it possible for them to see this and know that you have searched their name through search history or something like that?",
+          "link": "https://www.quora.com/Can-someone-tell-if-youve-Googled-them-Is-it-possible-for-them-to-see-this-and-know-that-you-have-searched-their-name-through-search-history-or-something-like-that",
+          "snippet": "Nov 13, 2023",
+          "source": "Quora",
+          "index": 1
+        },
+        {
+          "title": "How can you find out who's searching for you and your personal ...",
+          "link": "https://support.google.com/websearch/thread/338118971/how-can-you-find-out-who-s-searching-for-you-and-your-personal-information-such-as-address-phone?hl=en#:~:text=your%20personal%20information.-,Such%20as%20address%2C%20phone,Ok%20thank%20you.",
+          "snippet": "Apr 13, 2025 — Such as address, phone. Someone has searched my info several times and Google always informs me. How can I find out wh...",
+          "source": "Google Help",
+          "index": 2
+        },
+        {
+          "title": "7 Easy Ways to Find Out Who's Searching for You Online",
+          "link": "https://www.makeuseof.com/tag/x-easy-ways-find-looking-online/#:~:text=There%20is%20no%20way%20to,Click%20Get%20Started%20to%20proceed.",
+          "snippet": "Jun 5, 2023 — There is no way to know if you've been Googled, and you can't know how many times your name has appeared in search resu...",
+          "source": "MakeUseOf",
+          "index": 3
+        },
+        {
+          "title": "Google users will get alerts when they appear in search result - USA Today",
+          "link": "https://www.usatoday.com/story/tech/2023/08/04/google-users-alerts-search-result/70530494007/#:~:text=It%20will%20alert%20you.,to%20remove%20personal%20information%20immediately.",
+          "snippet": "Aug 4, 2023 — It will alert you. The company is rolling out a new dashboard to alerts users when their personal information appears o...",
+          "source": "USA Today",
+          "index": 4
+        },
+        {
+          "title": "How Can You Find Out Who Is Googling You? - MakeUseOf",
+          "link": "https://www.makeuseof.com/tag/find-googling/#:~:text=Can%20You%20Tell%20if%20Someone,re%20asking%20you%20to%20pay.&text=There%20are%20a%20couple%20of,may%20also%20provide%20some%20insight.",
+          "snippet": "Sep 23, 2021 — Can You Tell if Someone Googles You? The unfortunate truth is that there is no feature on Google that notifies you whe...",
+          "source": "MakeUseOf",
+          "index": 5
+        },
+        {
+          "title": "Is Someone Spying on Your Google Account?",
+          "link": "https://www.youtube.com/shorts/hfQvaNDntoc",
+          "snippet": "Apr 19, 2023 — do you want to see if someone's been using your Google account without your permission just go to this. website. then ...",
+          "source": "YouTube · Matty McTech",
+          "index": 6
+        },
+        {
+          "title": "7 Signs Someone Is Spying on your Phone & How to STOP IT",
+          "link": "https://www.youtube.com/watch?t=63&v=VyGLga2Ll48",
+          "snippet": "May 25, 2025 — yourself from it in general this is a useful function that lets you share your location in real time for example if yo...",
+          "source": "YouTube · Useful Things",
+          "index": 7
+        },
+        {
+          "title": "How many times has my name been Googled? [2026] - Incogni Blog",
+          "link": "https://blog.incogni.com/how-many-times-has-my-name-been-googled/#:~:text=No%2C%20you%20can't%20tell,%2C%20indirectly%2C%20your%20online%20reputation.",
+          "snippet": "No, you can't tell if your name has been Googled, at least not accurately or in real time. You can, though, use Google Alerts, Goo...",
+          "source": "Incogni Blog",
+          "index": 8
+        },
+        {
+          "title": "Is it possible to track who has searched for you using Google's ' ...",
+          "link": "https://www.quora.com/Is-it-possible-to-track-who-has-searched-for-you-using-Googles-searches-related-option",
+          "snippet": "Apr 16, 2024 — * You can't BUT, but you can see if your site appears for a search term by using in Google Search Console so…. * Prov...",
+          "source": "Quora",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJDYW4geW91IHRlbGwgaWYgc29tZW9uZSBoYXMgZ29vZ2xlZCB5b3U/IiwibGsiOiJHaWRqWVc0Z2VXOTFJSFJsYkd3Z2FXWWdjMjl0Wlc5dVpTQm9ZWE1nWjI5dloyeGxaQ0I1YjNVIiwiYnMiOiJjNDJQTzJzQ1FSUkdTVHRWS3BXdHZtYnhnUThZMlFTckxTU29WUW9SYllmZE93OWM1OExNU1BEUGg3Z3FKRVVLcXd2M25POC14RTRNbHNyandtY2thaG80amNnbllrLXdLc0l3bTRicWxwZHltUFdyNTF3eEY5MU54SHNCMWJacmJEOC1FU3NPVk1wZTFuRl9VU1MtSTBGQzd1MEZpN2RwVWVSZ2pZcDlJcDlnS0VWNFJncEthMWRCQno1aGRWdFh5bGsyZVRKeFAxQWN4R2pOWDZqNTlzblZiR3Q0ekVOUV91aThnWFhHVWloNzMyUFp6M0o3RFNULWxjMV84dXZMRHciLCJpZCI6ImZjX3B0U01hWi15SzYyeXF0c1BycXo0NkFrXzMifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJDYW4geW91IHRlbGwgaWYgc29tZW9uZSBoYXMgZ29vZ2xlZCB5b3U%2FIiwibGsiOiJHaWRqWVc0Z2VXOTFJSFJsYkd3Z2FXWWdjMjl0Wlc5dVpTQm9ZWE1nWjI5dloyeGxaQ0I1YjNVIiwiYnMiOiJjNDJQTzJzQ1FSUkdTVHRWS3BXdHZtYnhnUThZMlFTckxTU29WUW9SYllmZE93OWM1OExNU1BEUGg3Z3FKRVVLcXd2M25POC14RTRNbHNyandtY2thaG80amNnbllrLXdLc0l3bTRicWxwZHltUFdyNTF3eEY5MU54SHNCMWJacmJEOC1FU3NPVk1wZTFuRl9VU1MtSTBGQzd1MEZpN2RwVWVSZ2pZcDlJcDlnS0VWNFJncEthMWRCQno1aGRWdFh5bGsyZVRKeFAxQWN4R2pOWDZqNTlzblZiR3Q0ekVOUV91aThnWFhHVWloNzMyUFp6M0o3RFNULWxjMV84dXZMRHciLCJpZCI6ImZjX3B0U01hWi15SzYyeXF0c1BycXo0NkFrXzMifQ%3D%3D"
+    },
+    {
+      "question": "Is 75 a good SEO score?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, 75 is a generally good SEO score, indicating solid optimization with room for improvement, often falling into the \"Good\" or \"Fair\" range (70-90), meaning you've met many best practices but should focus on medium-priority issues to reach excellent scores (80+), according to Helium SEO, Crazy Egg, and Bright SEO Tools.",
+          "snippet_links": [
+            {
+              "text": "Crazy Egg",
+              "link": "https://www.crazyegg.com/blog/score-website-seo/"
+            },
+            {
+              "text": "Bright SEO Tools",
+              "link": "https://brightseotools.com/website-seo-score-checker"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, 75 is a generally good SEO score"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "What a Score of 75 Means:",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Good Foundation:",
+              "snippet": "Your site is well-optimized in key areas like load speed, mobile-friendliness, and content."
+            },
+            {
+              "title": "Areas to Improve:",
+              "snippet": "It suggests you have some medium-priority issues or gaps in technical SEO, on-page elements, or user experience that prevent a perfect score."
+            },
+            {
+              "title": "Actionable Insights:",
+              "snippet": "This score is great because it points to specific, fixable problems rather than critical flaws (0-50)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "How to Interpret Different Ranges:",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Excellent (90-100): Fully optimized, minimal issues."
+            },
+            {
+              "snippet": "Good (71-90): Well-optimized, minor issues."
+            },
+            {
+              "snippet": "Average/Fair (51-70): Moderate optimization, significant room for improvement."
+            },
+            {
+              "snippet": "Poor (0-50): Major issues needing immediate attention."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Next Steps for a 75 Score: Focus on addressing the specific recommendations from your SEO tool to move into the 80+ range, which involves tackling things like internal linking, structured data, or advanced content optimization.",
+          "reference_indexes": [
+            0,
+            3
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Free SEO Checker & Analyzer – Instantly Check Your Websi...",
+          "link": "https://brightseotools.com/website-seo-score-checker#:~:text=90%2D100%20(Excellent):,issues%20are%20hampering%20your%20rankings.",
+          "snippet": "90-100 (Excellent): Your site demonstrates exceptional optimization with minimal technical debt. Maintain this level through regul...",
+          "source": "Bright SEO Tools",
+          "index": 0
+        },
+        {
+          "title": "What is a SEO score and why does it matter? - Helium SEO",
+          "link": "https://helium-seo.com/blog/what-is-a-seo-score/#:~:text=SEO%20Score%20Ranges,site%20needs%20significant%20optimization%20work.",
+          "snippet": "Sep 9, 2024 — SEO Score Ranges Different tools may use varying ranges, but generally, SEO scores can be divided as follows: Excellent...",
+          "source": "Helium SEO",
+          "index": 1
+        },
+        {
+          "title": "What Is SEO Score and 10 Factors That Affect It - DashClicks",
+          "link": "https://www.dashclicks.com/blog/seo-score#:~:text=What%20Is%20a%20Good%20SEO,essential%20for%20long%2Dterm%20success.",
+          "snippet": "Jun 9, 2025 — What Is a Good SEO Score? A \"good\" SEO score typically falls between 80 and 100. This range indicates that your website...",
+          "source": "DashClicks",
+          "index": 2
+        },
+        {
+          "title": "7 Best SEO Score Checkers to Skyrocket Your Content Rankings",
+          "link": "https://aioseo.com/best-seo-score-checkers/#:~:text=The%20SEO%20Audit%20Checklist%20is,user%20experience%20on%20mobile%20devices.",
+          "snippet": "Jul 3, 2025 — The SEO Audit Checklist is a comprehensive site-wide SEO checker that helps you identify critical issues and opportunit...",
+          "source": "AIOSEO",
+          "index": 3
+        },
+        {
+          "title": "What is Score Website SEO All About? The Complete Guide",
+          "link": "https://www.crazyegg.com/blog/score-website-seo/#:~:text=A%20good%20SEO%20scoring%20range,within%20the%2070s%20is%20passable.",
+          "snippet": "Jan 6, 2026 — A good SEO scoring range falls between 80 and 100. This indicates that your site meets the highest quality standards fo...",
+          "source": "Crazy Egg",
+          "index": 4
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJJcyA3NSBhIGdvb2QgU0VPIHNjb3JlPyIsImxrIjoiR2hacGN5QTNOU0JoSUdkdmIyUWdjMlZ2SUhOamIzSmwiLCJicyI6ImM0MlBPMnNDUVJSR1NUdFZLcFd0dm1ieGdROFkyUVNyTFNTb1ZRb1JiWWZkT3c5YzU4TE1TUERQaDdncUpFVUtxd3Yzbk84LXhFNE1sc3Jqd21ja2FobzRqY2duWWstd0tzSXdtNGJxbHBkeW1QV3I1MXd4RjkxTnhIc0IxYlpyYkQ4LUVTc09WTXBlMW5GX1VTUy1JMEZDN3UwRmk3ZHBVZVJnallwOUlwOWdLRVY0UmdwS2ExZEJCejVoZFZ0WHlsazJlVEp4UDFBY3hHak5YNmo1OXNuVmJHdDR6RU5RX3VpOGdYWEdVaWg3MzJQWnozSjdEU1QtbGMxXzh1dkxEdyIsImlkIjoiZmNfcHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWtfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJJcyA3NSBhIGdvb2QgU0VPIHNjb3JlPyIsImxrIjoiR2hacGN5QTNOU0JoSUdkdmIyUWdjMlZ2SUhOamIzSmwiLCJicyI6ImM0MlBPMnNDUVJSR1NUdFZLcFd0dm1ieGdROFkyUVNyTFNTb1ZRb1JiWWZkT3c5YzU4TE1TUERQaDdncUpFVUtxd3Yzbk84LXhFNE1sc3Jqd21ja2FobzRqY2duWWstd0tzSXdtNGJxbHBkeW1QV3I1MXd4RjkxTnhIc0IxYlpyYkQ4LUVTc09WTXBlMW5GX1VTUy1JMEZDN3UwRmk3ZHBVZVJnallwOUlwOWdLRVY0UmdwS2ExZEJCejVoZFZ0WHlsazJlVEp4UDFBY3hHak5YNmo1OXNuVmJHdDR6RU5RX3VpOGdYWEdVaWg3MzJQWnozSjdEU1QtbGMxXzh1dkxEdyIsImlkIjoiZmNfcHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWtfMyJ9"
+    },
+    {
+      "question": "Why 96.55% of content gets no traffic from Google?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "That statistic, popularized by Ahrefs research, highlights that a vast majority of web pages (around 96.55%) receive virtually no organic traffic from Google, primarily due to a lack of keyword research, failing to match search intent, low content quality (thin content, AI spam), and insufficient authority (backlinks/EEAT), meaning most content isn't seen because it doesn't solve user problems or meet Google's ranking factors.",
+          "snippet_links": [
+            {
+              "text": "Ahrefs research",
+              "link": "https://ahrefs.com/blog/search-traffic-study/"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "primarily due to a lack of keyword research, failing to match search intent, low content quality (thin content, AI spam), and insufficient authority (backlinks/EEAT)"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Why Most Content Gets Zero Traffic"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "No Keyword Demand: Creators write what they want, not what users search for, so Google has nothing to rank.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Search Intent Mismatch: Content doesn't directly answer the user's specific question or need.",
+              "snippet_links": [
+                {
+                  "text": "Search Intent",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Search+Intent&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUIgAIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Low Quality & Thin Content: Pages lack depth, originality, or E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness).",
+              "snippet_links": [
+                {
+                  "text": "Low Quality",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Low+Quality&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUIjwIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Lack of Authority: Insufficient backlinks or internal links signal low trust to Google.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "snippet": "Technical SEO Issues: Problems with indexing, crawling, or poorly optimized titles/metas.",
+              "snippet_links": [
+                {
+                  "text": "Technical SEO",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Technical+SEO&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUIogIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How to Escape the 96.55%"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Target the Right Keywords: Find topics people are actively searching for (keyword research).",
+              "snippet_links": [
+                {
+                  "text": "keyword research",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=keyword+research&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QxccNegUIhAIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Match Search Intent: Ensure your page provides exactly what the user expects when they search.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Build Authority: Earn backlinks and demonstrate real-world experience.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "snippet": "Create High-Quality Content: Offer unique value, depth, and clarity.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Optimize On-Page Elements: Use proper structure, titles, and meta descriptions for clicks.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This statistic emphasizes that publishing isn't enough; strategic SEO is crucial for visibility.",
+          "reference_indexes": [
+            1,
+            3
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsC46Hykb2fzvqrOwy3IUD9j25FeL1696rgq9PI9I_nVR-kY8DpzFynFGTig&s",
+      "references": [
+        {
+          "title": "Discover How 96.55% of Content Fails to Attract Google Traffic - Ahrefs",
+          "link": "https://ahrefs.com/blog/search-traffic-study/#:~:text=How%20many%20web%20pages%20get,discrepancies%20with%20the%20studied%20data:",
+          "snippet": "Dec 1, 2023 — How many web pages get organic search traffic? 96.55% of all pages in our index get zero traffic from Google, and 1.94%",
+          "source": "Ahrefs",
+          "index": 0
+        },
+        {
+          "title": "Why 96.55% of Content Gets No Traffic from Google - A hard truth ...",
+          "link": "https://www.instagram.com/p/DT2OpzGk7ub/#:~:text=Why%2096.55%25%20of%20Content%20Gets,signals%20to%20rank%20any%20page.",
+          "snippet": "Jan 23, 2026 — Why 96.55% of Content Gets No Traffic from Google A hard truth most creators and brands don't want to hear: publishing...",
+          "source": "Instagram · satanuramsinha756",
+          "index": 1
+        },
+        {
+          "title": "Why 96.55% of pages get ZERO traffic from Google - LinkedIn",
+          "link": "https://www.linkedin.com/posts/pratikdholakiya_96-out-of-100-pages-get-zero-traffic-from-activity-7198241193053302784-g8Ja#:~:text=Or%20simply%20target%20uncompetitive%20keywords,get%200%20traffic%20from%20Google?&text=Creating%20backlinks%20are%20good%2C%20but,the%20one%20that%20resonates%2C%20matters!",
+          "snippet": "May 20, 2024 — Or simply target uncompetitive keywords (no need for backlinks.) —-- Reason #3: Doesn't match search intent If people ...",
+          "source": "LinkedIn",
+          "index": 2
+        },
+        {
+          "title": "Why Only 3% Blog Post Gets Traffic ? | by Partho Protim - Medium",
+          "link": "https://medium.com/@parthoprotim/why-only-3-blog-post-gets-traffic-2d8a69d85139#:~:text=The%20Harsh%20Numbers,then%20a%20bigger%20challenge%20appeared.",
+          "snippet": "Sep 11, 2025 — The Harsh Numbers. I discovered something shocking. 96.55% of content across the internet gets no traffic from Google ...",
+          "source": "PMedium · Partho Protim",
+          "index": 3
+        },
+        {
+          "title": "SEO Mistakes: Why 91% of Content Gets No Organic Traffic",
+          "link": "https://www.youtube.com/watch?v=oRGUdHlOqI0",
+          "snippet": "Jan 16, 2019 — here at HFS we studied nearly a billion pages of content. and found that 91% of these pages. get no organic traffic fr...",
+          "source": "YouTube · Ahrefs",
+          "index": 4
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJXaHkgOTYuNTUlIG9mIGNvbnRlbnQgZ2V0cyBubyB0cmFmZmljIGZyb20gR29vZ2xlPyIsImxrIjoiR2kwNU5pNDFOU1VnYjJZZ1kyOXVkR1Z1ZENCblpYUnpJRzV2SUhSeVlXWm1hV01nWm5KdmJTQm5iMjluYkdVIiwiYnMiOiJjNDJQTzJzQ1FSUkdTVHRWS3BXdHZtYnhnUThZMlFTckxTU29WUW9SYllmZE93OWM1OExNU1BEUGg3Z3FKRVVLcXd2M25POC14RTRNbHNyandtY2thaG80amNnbllrLXdLc0l3bTRicWxwZHltUFdyNTF3eEY5MU54SHNCMWJacmJEOC1FU3NPVk1wZTFuRl9VU1MtSTBGQzd1MEZpN2RwVWVSZ2pZcDlJcDlnS0VWNFJncEthMWRCQno1aGRWdFh5bGsyZVRKeFAxQWN4R2pOWDZqNTlzblZiR3Q0ekVOUV91aThnWFhHVWloNzMyUFp6M0o3RFNULWxjMV84dXZMRHciLCJpZCI6ImZjX3B0U01hWi15SzYyeXF0c1BycXo0NkFrXzMifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJXaHkgOTYuNTUlIG9mIGNvbnRlbnQgZ2V0cyBubyB0cmFmZmljIGZyb20gR29vZ2xlPyIsImxrIjoiR2kwNU5pNDFOU1VnYjJZZ1kyOXVkR1Z1ZENCblpYUnpJRzV2SUhSeVlXWm1hV01nWm5KdmJTQm5iMjluYkdVIiwiYnMiOiJjNDJQTzJzQ1FSUkdTVHRWS3BXdHZtYnhnUThZMlFTckxTU29WUW9SYllmZE93OWM1OExNU1BEUGg3Z3FKRVVLcXd2M25POC14RTRNbHNyandtY2thaG80amNnbllrLXdLc0l3bTRicWxwZHltUFdyNTF3eEY5MU54SHNCMWJacmJEOC1FU3NPVk1wZTFuRl9VU1MtSTBGQzd1MEZpN2RwVWVSZ2pZcDlJcDlnS0VWNFJncEthMWRCQno1aGRWdFh5bGsyZVRKeFAxQWN4R2pOWDZqNTlzblZiR3Q0ekVOUV91aThnWFhHVWloNzMyUFp6M0o3RFNULWxjMV84dXZMRHciLCJpZCI6ImZjX3B0U01hWi15SzYyeXF0c1BycXo0NkFrXzMifQ%3D%3D"
+    },
+    {
+      "question": "How do you get your Google ranking higher?",
+      "type": "featured_snippet",
+      "title": "10 SEO Strategies to Rank on Google's First Page",
+      "date": "Feb 13, 2025",
+      "link": "https://studiohawk.com.au/blog/rank-high-on-google",
+      "list": [
+        "Target Long-Tail Keywords. ... ",
+        "Write Content That Stands Out. ... ",
+        "Optimise for More Than Just Text. ... ",
+        "Win SERP Features. ... ",
+        "Improve UX to Reduce Bounce Rates. ... ",
+        "Analyse & Outperform Competitors. ... ",
+        "Speed Matters—Fix Slow Load Times. ... ",
+        "Build High-Quality Backlinks."
+      ],
+      "displayed_link": "https://studiohawk.com.au › blog › rank-high-on-google",
+      "source_logo": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/MQlpremLUcnn3xbtdDpL972QWfw3fH78bL71qoGY4b0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJIb3cgZG8geW91IGdldCB5b3VyIEdvb2dsZSByYW5raW5nIGhpZ2hlcj8iLCJsayI6IkdpVm9iM2NnZEc4Z1oyVjBJSGx2ZFhJZ1oyOXZaMnhsSUhKaGJtdHBibWNnYUdsbmFHVnkiLCJicyI6ImM0MlBPMnNDUVJSR1NUdFZLcFd0dm1ieGdROFkyUVNyTFNTb1ZRb1JiWWZkT3c5YzU4TE1TUERQaDdncUpFVUtxd3Yzbk84LXhFNE1sc3Jqd21ja2FobzRqY2duWWstd0tzSXdtNGJxbHBkeW1QV3I1MXd4RjkxTnhIc0IxYlpyYkQ4LUVTc09WTXBlMW5GX1VTUy1JMEZDN3UwRmk3ZHBVZVJnallwOUlwOWdLRVY0UmdwS2ExZEJCejVoZFZ0WHlsazJlVEp4UDFBY3hHak5YNmo1OXNuVmJHdDR6RU5RX3VpOGdYWEdVaWg3MzJQWnozSjdEU1QtbGMxXzh1dkxEdyIsImlkIjoiZmNfcHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWtfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlteFRSRkpRUTNSR1owcG1Xa05STFhwTFdFOWtOMnBUUzBFMldFbHpiakZ3WjIxTFgwNUNSV1E1TWxOb1lVOHRjMEpQUzFZNFFsazRWR3h6U0MxUFNITjZOMFJ4V25GQ2RXeE5hSHB3TkVGWk5qUnpiV0ZJWDJOYVp4SVhjSFJUVFdGYUxYbExOako1Y1hSelVISnhlalEyUVdzYUlrRktTMHhHYlVrNVJFVTNWSEl6Y0RKcU9IVkljM016VW05T1VVTTJhbkJZTUVFIiwiZmN2IjoiMyIsImVpIjoicHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWsiLCJxYyI6IkNoeG9iM2NnWkc5bGN5Qm5iMjluYkdVZ2NtRnVhMmx1WnlCM2IzSnJFQUI5OEo0b1B3IiwicXVlc3Rpb24iOiJIb3cgZG8geW91IGdldCB5b3VyIEdvb2dsZSByYW5raW5nIGhpZ2hlcj8iLCJsayI6IkdpVm9iM2NnZEc4Z1oyVjBJSGx2ZFhJZ1oyOXZaMnhsSUhKaGJtdHBibWNnYUdsbmFHVnkiLCJicyI6ImM0MlBPMnNDUVJSR1NUdFZLcFd0dm1ieGdROFkyUVNyTFNTb1ZRb1JiWWZkT3c5YzU4TE1TUERQaDdncUpFVUtxd3Yzbk84LXhFNE1sc3Jqd21ja2FobzRqY2duWWstd0tzSXdtNGJxbHBkeW1QV3I1MXd4RjkxTnhIc0IxYlpyYkQ4LUVTc09WTXBlMW5GX1VTUy1JMEZDN3UwRmk3ZHBVZVJnallwOUlwOWdLRVY0UmdwS2ExZEJCejVoZFZ0WHlsazJlVEp4UDFBY3hHak5YNmo1OXNuVmJHdDR6RU5RX3VpOGdYWEdVaWg3MzJQWnozSjdEU1QtbGMxXzh1dkxEdyIsImlkIjoiZmNfcHRTTWFaLXlLNjJ5cXRzUHJxejQ2QWtfMyJ9"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Google ranking works by using complex, AI-driven algorithms to scan billions of web pages in its index, selecting and ranking the most relevant, high-quality, and trustworthy results for a query in milliseconds. Key factors include search intent, content quality (E-E-A-T), site speed, mobile-friendliness, and backlinks.",
+        "reference_indexes": [
+          4,
+          10,
+          9,
+          0,
+          3
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Core Components of Google Ranking"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Crawling and Indexing: Google uses automated \"bots\" to discover and scan web pages, adding them to a massive database."
+          },
+          {
+            "snippet": "Query Analysis and Interpretation: Google parses queries to understand intent, language, location, and context (e.g., \"local\" searches)."
+          },
+          {
+            "snippet": "Ranking Algorithms: Algorithms (like BERT and RankBrain) evaluate over 200+ factors to rank content."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Top Ranking Factors"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Relevance: Content must match the user’s search intent, using relevant keywords, headings, and topics."
+          },
+          {
+            "snippet": "Quality Content (E-E-A-T): Content is ranked based on Expertise, Experience, Authoritativeness, and Trustworthiness. Original, in-depth content is favored."
+          },
+          {
+            "snippet": "Backlinks and Authority: Links from reputable, high-quality websites act as \"votes\" of credibility, increasing the authority of a page."
+          },
+          {
+            "snippet": "User Experience (UX): Sites that are fast, secure (HTTPS), and mobile-friendly rank better."
+          },
+          {
+            "snippet": "User Behavior Signals: Metrics like high dwell time and low bounce rates signal to Google that the content is useful."
+          }
+        ],
+        "reference_indexes": [
+          0,
+          4,
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Personalization and ContextResults are not uniform; they are customized based on the user's past search history, location, and device type.",
+        "reference_indexes": [
+          1,
+          6
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "How Does Google Rank Search Results? Key Factors Explained",
+        "link": "https://clutch.co/resources/how-google-determines-your-ranking-on-search-results-pages#:~:text=Google%20crawls%20webpages%20to%20determine%20the%20site's,result%20in%20higher%20rankings%2C%20traffic%2C%20and%20conversions.",
+        "snippet": "Google crawls webpages to determine the site's content, structure, and link profile, from there it'll determine the relevance that...",
+        "source": "Clutch.co",
+        "index": 0
+      },
+      {
+        "title": "How Does Google Determine Ranking Results - Google Search",
+        "link": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results",
+        "snippet": "Search aims to connect human curiosity to knowledge as accurately as possible. To do this, we use information such as your locatio...",
+        "source": "Google",
+        "index": 1
+      },
+      {
+        "title": "How Does Google Rank Websites? | Ranking Factors & Tips",
+        "link": "https://morningscore.io/how-does-google-rank-websites/",
+        "snippet": "To rank websites, Google uses web crawlers that scan and index pages. Every page gets rated according to Google's opinion of its a...",
+        "source": "Morningscore",
+        "index": 2
+      },
+      {
+        "title": "Google ranking systems: what they are, how they work and strategies",
+        "link": "https://www.seozoom.com/google-ranking-systems/",
+        "snippet": "How Google's ranking systems work. Google's ranking systems work as an automated engine that analyzes billions of pieces of conten...",
+        "source": "www.seozoom.com",
+        "index": 3
+      },
+      {
+        "title": "How Does Google Rank Search Results - Let's Reach Success",
+        "link": "https://letsreachsuccess.com/how-does-google-rank-search-results/",
+        "snippet": "How Does Google Rank Search Results: Factors to Consider * Google values expertise and accuracy. Long-form content (typically 1000...",
+        "source": "Let's Reach Success",
+        "index": 4
+      },
+      {
+        "title": "How Does Google Rank Websites? - SEO Expert UK",
+        "link": "https://www.seoexpert.co.uk/how-does-google-rank-websites/",
+        "snippet": "Google uses a complex algorithm to rank websites and pages. The algorithm takes into account over 200 factors, including: * Keywor...",
+        "source": "SEO Expert UK",
+        "index": 5
+      },
+      {
+        "title": "In-Depth Guide to How Google Search Works",
+        "link": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+        "snippet": "When a user enters a query, our machines search the index for matching pages and return the results we believe are the highest qua...",
+        "source": "Google for Developers",
+        "index": 6
+      },
+      {
+        "title": "Understanding How Google Ranks Search Results",
+        "link": "https://victorious.com/blog/how-does-google-rank-websites/#:~:text=Instead%2C%20Google%20uses%20algorithms%20%E2%80%94%20complex%20mathematical,gradually%20discover%20all%20pages%20on%20your%20site.",
+        "snippet": "Instead, Google uses algorithms — complex mathematical rule sets — to filter and rank web pages based on relevance and content qua...",
+        "source": "Victorious SEO",
+        "index": 7
+      },
+      {
+        "title": "How Google Ranking Works (And What You Can Do to Improve Yours)",
+        "link": "https://www.bcsengineering.com/how-google-ranking-works-and-what-you-can-do-to-improve-yours/",
+        "snippet": "Google ranking refers to where your web page appears on Google's search engine results page (SERP) when someone types in a keyword...",
+        "source": "BCS Engineering",
+        "index": 8
+      },
+      {
+        "title": "How Google Ranks Search Results (and How to Get ... - Hoist",
+        "link": "https://hoist.digital/content/blog/get-a-grip-on-google-ranking",
+        "snippet": "1. How does Google rank websites? Google's ranking system evaluates hundreds of factors to decide which pages deserve a top spot. ...",
+        "source": "hoist.digital",
+        "index": 9
+      },
+      {
+        "title": "Google Ranking Factors for 2026 (The 10 Most Important)",
+        "link": "https://www.monsterinsights.com/google-ranking-factors/",
+        "snippet": "What is a Google ranking factor? A Google ranking factor is a criterion used by Google's algorithm to determine the relevance, qua...",
+        "source": "MonsterInsights",
+        "index": 10
+      },
+      {
+        "title": "8 Google Ranking Factors That Matter the Most",
+        "link": "https://www.youtube.com/watch?v=mgvZLlASL2I#:~:text=Google%20uses%20the%20EAT%20framework%20(Expertise%2C%20Authoritativeness%2C,by%20including%20professional%20certificates%20is%20also%20beneficial.",
+        "snippet": "Google uses the EAT framework (Expertise, Authoritativeness, and Trustworthiness) to determine content quality. Demonstrating firs...",
+        "source": "YouTube",
+        "index": 11
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "How Does Google Determine Ranking Results",
+      "link": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECCQQAQ",
+      "displayed_link": "https://www.google.com › search › how-search-works",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU49N-BSqohLWr1TnCZO2pB8.png",
+      "snippet": "Discover how key factors such as meaning, relevance, and quality are used to generate how websites are ranking on Google.",
+      "snippet_highlighted_words": [
+        "key factors such as meaning, relevance, and quality are used"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover how key factors such as meaning, relevance, and quality are used to generate how websites are ranking on Google.",
+          "source_info_link": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU3r5TwG4Q0_V3rfGbpkFt5QvJc9JaTUysZaq-xWu2BIy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.google.com%2Fintl%2Fen_us%2Fsearch%2Fhowsearchworks%2Fhow-search-works%2Franking-results",
+      "source": "Google"
+    },
+    {
+      "position": 2,
+      "title": "A Guide to Google Search Ranking Systems",
+      "link": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developers.google.com/search/docs/appearance/ranking-systems-guide&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECCcQAQ",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCUxV_hDnCZJO7gjJVrUgElq0.png",
+      "snippet": "Google uses automated ranking systems that look at many factors and signals about hundreds of billions of web pages and other content in our Search index.",
+      "snippet_highlighted_words": [
+        "Google uses automated ranking systems"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Google uses automated ranking systems that look at many factors and signals about hundreds of billions of web pages and other content in our Search index.",
+          "source_info_link": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU0dOC0f5U9RplPlnqTX4NckxSswRk7NBOTmCRLvQZFxy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developers.google.com/search/docs/appearance/ranking-systems-guide&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Fappearance%2Franking-systems-guide",
+      "source": "Google for Developers"
+    },
+    {
+      "position": 3,
+      "title": "Understanding How Google Ranks Search Results",
+      "link": "https://victorious.com/blog/how-does-google-rank-websites/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://victorious.com/blog/how-does-google-rank-websites/&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECCgQAQ",
+      "displayed_link": "https://victorious.com › how-does-google-rank-websites",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCUxlejhLLSMiyrSxaf0QpDxU.png",
+      "date": "Aug 19, 2025",
+      "snippet": "When ranking pages, Google considers both the quality and number of backlinks to your site. However, backlink quality carries the most weight, ...",
+      "snippet_highlighted_words": [
+        "Google considers both the quality and number of backlinks to your site"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How Does the Google Search...",
+            "link": "https://victorious.com/blog/how-does-google-rank-websites/#elementor-toc__heading-anchor-0"
+          },
+          {
+            "title": "How Does Google Rank...",
+            "link": "https://victorious.com/blog/how-does-google-rank-websites/#elementor-toc__heading-anchor-2"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "When ranking pages, Google considers both the quality and number of backlinks to your site. However, backlink quality carries the most weight, ...",
+          "source_info_link": "https://victorious.com/blog/how-does-google-rank-websites/",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCUy1v8RNKnz3q5PpLW7SL_y0BtfqPFmBndrWYu9McMKBH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://victorious.com/blog/how-does-google-rank-websites/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvictorious.com%2Fblog%2Fhow-does-google-rank-websites%2F",
+      "source": "Victorious SEO"
+    },
+    {
+      "position": 4,
+      "title": "PageRank",
+      "link": "https://en.wikipedia.org/wiki/PageRank",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/PageRank&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECCMQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › PageRank",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU7R7mQbX19I4R5J2jRQMckQ.png",
+      "snippet": "PageRank works by counting the number and quality of links to a page to determine a rough estimate of how important the website is. The underlying assumption is ...",
+      "snippet_highlighted_words": [
+        "PageRank works by counting the number and quality of links to a page"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PageRank works by counting the number and quality of links to a page to determine a rough estimate of how important the website is. The underlying assumption is ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/PageRank",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU3OhxinoeWMXg6kT9K-sxEFom9B0FahRH9HeJlR9HI2o.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/PageRank&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPageRank",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 5,
+      "title": "How Does Google Rank Websites? | Ranking Factors & Tips",
+      "link": "https://morningscore.io/how-does-google-rank-websites/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://morningscore.io/how-does-google-rank-websites/&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECD8QAQ",
+      "displayed_link": "https://morningscore.io › how-does-google-rank-websites",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU4IUdSn7Av0oB2qyV5QNkoU.png",
+      "date": "Jan 8, 2025",
+      "snippet": "To rank websites, Google uses web crawlers that scan and index pages. Every page gets rated according to Google's opinion of its authority ...",
+      "snippet_highlighted_words": [
+        "Google uses web crawlers that scan and index pages"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How Does Google Rank...",
+            "link": "https://morningscore.io/how-does-google-rank-websites/#lwptoc1"
+          },
+          {
+            "title": "How Does Google Decide To...",
+            "link": "https://morningscore.io/how-does-google-rank-websites/#lwptoc6"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "To rank websites, Google uses web crawlers that scan and index pages. Every page gets rated according to Google's opinion of its authority ...",
+          "source_info_link": "https://morningscore.io/how-does-google-rank-websites/",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU6ZkXErnD9bkxiDDqMCr5I3h7QpfoIciuE-Y3aBGgIZk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://morningscore.io/how-does-google-rank-websites/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmorningscore.io%2Fhow-does-google-rank-websites%2F",
+      "source": "Morningscore"
+    },
+    {
+      "position": 6,
+      "title": "How the Google Search Algorithm Works: A Zero-Fluff Guide",
+      "link": "https://www.semrush.com/blog/google-search-algorithm/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.semrush.com/blog/google-search-algorithm/&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECDYQAQ",
+      "displayed_link": "https://www.semrush.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU5dXRibtDnwryd_b95luvY0.png",
+      "date": "Dec 5, 2024",
+      "snippet": "Ranking: When someone does a search, Google looks at its index and decides which pages to show—and in what order. The algorithm comes into play ...",
+      "snippet_highlighted_words": [
+        "Google looks at its index and decides which pages to show"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Ranking: When someone does a search, Google looks at its index and decides which pages to show—and in what order. The algorithm comes into play ...",
+          "source_info_link": "https://www.semrush.com/blog/google-search-algorithm/",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCUyaconJMO6HlrdXHZOlVSpMKnba4M817w3iG1LgwzTUx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.semrush.com/blog/google-search-algorithm/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.semrush.com%2Fblog%2Fgoogle-search-algorithm%2F",
+      "source": "Semrush"
+    },
+    {
+      "position": 7,
+      "title": "Google Ranking Factors for 2026 (The 10 Most Important)",
+      "link": "https://www.monsterinsights.com/google-ranking-factors/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.monsterinsights.com/google-ranking-factors/&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECDkQAQ",
+      "displayed_link": "https://www.monsterinsights.com › Marketing",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCUx5Pv7jmUrWKM8ffBgEQDvc.png",
+      "date": "Jan 15, 2026",
+      "snippet": "There are over 200 Google ranking factors. Ranking factors are used by Google to judge how well your website content matches a particular online search.",
+      "snippet_highlighted_words": [
+        "used by Google to judge how well your website content matches a particular online search"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "High-quality Content",
+            "link": "https://www.monsterinsights.com/google-ranking-factors/#hq-content"
+          },
+          {
+            "title": "Backlinks",
+            "link": "https://www.monsterinsights.com/google-ranking-factors/#backlinks"
+          },
+          {
+            "title": "Domain Authority",
+            "link": "https://www.monsterinsights.com/google-ranking-factors/#domain"
+          },
+          {
+            "title": "Keyword Optimization",
+            "link": "https://www.monsterinsights.com/google-ranking-factors/#keywords"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "There are over 200 Google ranking factors. Ranking factors are used by Google to judge how well your website content matches a particular online search.",
+          "source_info_link": "https://www.monsterinsights.com/google-ranking-factors/",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCU1jPHAc1DeFpNtwf4FoStJrBYgyH0SaCr5berNqPK6jJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.monsterinsights.com/google-ranking-factors/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.monsterinsights.com%2Fgoogle-ranking-factors%2F",
+      "source": "MonsterInsights"
+    },
+    {
+      "position": 8,
+      "title": "What is the exact algorithm Google uses to rank search ...",
+      "link": "https://www.quora.com/What-is-the-exact-algorithm-Google-uses-to-rank-search-results",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.quora.com/What-is-the-exact-algorithm-Google-uses-to-rank-search-results&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0QFnoECDoQAQ",
+      "displayed_link": "1 answer · 1 year ago",
+      "favicon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCUx2N8kWMBiids1oAp71B_tY.png",
+      "snippet": "Google ranks search results by applying a ranking formula to a set of web pages matching keywords in the requesting query.",
+      "snippet_highlighted_words": [
+        "Google ranks search results"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Google ranks search results by applying a ranking formula to a set of web pages matching keywords in the requesting query.",
+          "source_info_link": "https://www.quora.com/What-is-the-exact-algorithm-Google-uses-to-rank-search-results",
+          "icon": "https://serpapi.com/searches/698cd49e95e0b3f29984215c/images/ETqIkMaaAWGhMN4zK5CCUxjoxKfgnDNkLBM_ZWP1STSqHnMlCWlLwYXemKHD-hJ2.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.quora.com/What-is-the-exact-algorithm-Google-uses-to-rank-search-results&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.quora.com%2FWhat-is-the-exact-algorithm-Google-uses-to-rank-search-results",
+      "source": "Quora"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Learn From Top Rated Freelancer",
+      "author_description": "SEO expert",
+      "source": "YouTube",
+      "duration": "0:48",
+      "extensions": [
+        "1.1K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/0z8Gk3eoLUQ/hqdefault.jpg"
+      ],
+      "title": "How Google Decides What To Rank",
+      "link": "https://www.youtube.com/shorts/0z8Gk3eoLUQ",
+      "date": "1 week ago"
+    },
+    {
+      "author": "jasonhennessey",
+      "author_description": "Internationally-recognized SEO expert",
+      "source": "Instagram",
+      "duration": "0:57",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZor4iXY8ATUAls7A4J2gyDCxykGGm6O1Dd-ynuUk3cwfaL2vHOdzZRHT-RQU&usqp=CAI&s=10"
+      ],
+      "title": "Most people get this wrong about Google rankings 👀 If you ask 10 SEOs, you get 10 answers. But the order usually stays the same. At the base is technical SEO ⚙️ Page speed, broken links, Core Web Vitals. It matters, but it is the foundation, not the main driver. Next comes content 📝 What you publish, how useful it is, and how it connects across the web. That is where PageRank comes in, the system named after Larry Page that shaped how Google works. Miss this order and you waste time fixing the wrong things. Follow for more practical SEO breakdowns 🔔 #seo #googlerankings #digitalmarketing #contentmarketing #marketingtips #fyp #viral\"",
+      "link": "https://www.instagram.com/reel/DUlYwSmjaPM/",
+      "date": "1 day ago"
+    },
+    {
+      "author": "Semrush",
+      "source": "Facebook",
+      "extensions": [
+        "90+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQES7dnFhULr7jwDlSgc7UQoh8RyulkCY9xLP_Cgznri0pIlFuwuAJWgKppVg&usqp=CAI&s"
+      ],
+      "title": "The Google Search algorithm determines which webpages show in the results that appear after a user runs a search – and in what order. We created a zero-fluff guide: https://social.semrush.com/3NCrcGG.",
+      "link": "https://www.facebook.com/Semrush/posts/the-google-search-algorithm-determines-which-webpages-show-in-the-results-that-a/1308942074608380/",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "Content-Whale",
+      "author_description": "Indian content writing company",
+      "source": "LinkedIn",
+      "extensions": [
+        "2 reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpFg_EJj-qXK3cKoXdaCOxph7MLW9FBD552r0pTLnN7VIOUHnWvDds9Z7yKA&usqp=CAI&s"
+      ],
+      "title": "Most local businesses think the Google 3 Pack is about \"optimizing their Google Business Profile.\" 🔍 That's not how it works. . . The Algorithm Has 3 Pillars: → Proximity (19% of ranking signals) → Reviews (16% of ranking signals) → Relevance (category + se",
+      "link": "https://www.linkedin.com/posts/content-whale_explore-contentwriting-seo-activity-7424073303054553088-PW2a",
+      "date": "1 week ago"
+    },
+    {
+      "author": "The School of Digital Marketing",
+      "author_description": "Software company in Sharjah, United Arab Emirates",
+      "source": "YouTube",
+      "duration": "8:38",
+      "extensions": [
+        "120+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/mx5uDRjSV3o/hqdefault.jpg"
+      ],
+      "title": "How to Rank #1 on Google: Best SEO Factors You Must Optimize",
+      "link": "https://www.youtube.com/watch?v=mx5uDRjSV3o",
+      "date": "2 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQB-yrqZm9Qcj8sJfGfkahdi6B0DHeOGXqFlA"
+    },
+    {
+      "author": "r/explainlikeimfive",
+      "source": "Reddit",
+      "extensions": [
+        "50+ comments "
+      ],
+      "title": "ELI5: How do Google and other search engines provide me with results so quickly?",
+      "snippet": "Popular comment · Basically, the search engine stores an inverted index - much like the one at the end of a book. It can quickly find all the pages that contain all the words in your query. It builds this index in advance, so it seems mighty quick at query time, but tons of work has been done beforehand.",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/1plb35a/eli5_how_do_google_and_other_search_engines/",
+      "date": "Dec 13, 2025"
+    },
+    {
+      "author": "Laurence",
+      "source": "Medium",
+      "extensions": [
+        "70+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfjrwoskhENx4769jJ0HEAM6F9osqtyIMjt2Rgill5p8de4yMaQFkz6KHUXA&usqp=CAI&s"
+      ],
+      "title": "Here’s What Is Ranking on My Website",
+      "link": "https://medium.com/write-a-catalyst/heres-what-is-ranking-on-my-website-254d42a9f355",
+      "date": "Nov 26, 2025"
+    },
+    {
+      "author": "Kasra Dash",
+      "author_description": "SEO strategist",
+      "source": "YouTube",
+      "duration": "17:01",
+      "extensions": [
+        "840+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/LxYyTGvucAM/hqdefault.jpg"
+      ],
+      "title": "How I Write Content That Ranks in Google",
+      "link": "https://www.youtube.com/watch?v=LxYyTGvucAM",
+      "date": "3 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQPBFIbR4Ezi46viMXs0IuMBLfihYvUveZXuQ"
+    },
+    {
+      "author": "Olaf Kopp",
+      "author_description": "Online marketing expert",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNvsUmygd1Y_17C_jizj_TtwI4xmk6Lr71vmEn5hpIu77oj06r6PfcN2mcdw&usqp=CAI&s"
+      ],
+      "title": "✌️🔥How Google Search Works: Retrieval and Ranking Explained👇 According to official Vertex & Cloud documentation Google's approach to serving search results is a two-phase process: first, retrieving a broad set of potentially relevant documents, and then",
+      "link": "https://www.linkedin.com/posts/olafkopp_how-google-search-works-retrieval-and-activity-7398975032988758016-LFRh",
+      "date": "Nov 24, 2025"
+    },
+    {
+      "author": "WordsAtScale",
+      "author_description": "AI copywriting consultant",
+      "source": "YouTube",
+      "duration": "9:29",
+      "extensions": [
+        "1.1K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/6cv6D3Lcou4/hqdefault.jpg"
+      ],
+      "title": "STOP! How To Rank Fast On Google in 14 Hours [Live Test]",
+      "link": "https://www.youtube.com/watch?v=6cv6D3Lcou4",
+      "date": "4 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRTZSe2LBxUr_vwxrQiPgvEOmfJMiVNu9scEQ"
+    },
+    {
+      "author": "GinAngieLa.com",
+      "source": "Medium",
+      "extensions": [
+        "120+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0xcenv50qonEjQS6ey-iNXgVqSAXSjZ9Rm-XPrJvxXPHEOKxMKgOxrHDGNQ&usqp=CAI&s"
+      ],
+      "title": "How I Ranked On Google’s First Page In 24 Hours: My Secret Strategy | by GinAngieLa.com | Write A Catalyst",
+      "link": "https://medium.com/write-a-catalyst/how-i-ranked-on-googles-first-page-in-24-hours-my-secret-strategy-690389e46315",
+      "date": "Nov 23, 2025"
+    },
+    {
+      "author": "Mayur Jain",
+      "author_description": "Assistant professor at IIT Indore",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLR1CCDSDGlwBYo_W2SyMeXoY03PeDM9AYwubk1tMIyidwt6L_u3GCTMIxXQ&usqp=CAI&s"
+      ],
+      "title": "A Guide to Google’s PageRank Algorithm | by Mayur Jain | MLWorks | Feb, 2026",
+      "link": "https://medium.com/mlworks/a-guide-to-googles-pagerank-algorithm-9ec0c5f927fa",
+      "date": "1 week ago"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Free Google ranking checker",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Free+Google+ranking+checker&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Free+Google+ranking+checker"
+    },
+    {
+      "block_position": 1,
+      "query": "Search ranking algorithm",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Search+ranking+algorithm&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Search+ranking+algorithm"
+    },
+    {
+      "block_position": 1,
+      "query": "Google algorithm list",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+algorithm+list&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+algorithm+list"
+    },
+    {
+      "block_position": 1,
+      "query": "Google ranking SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+ranking+SEO&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+ranking+SEO"
+    },
+    {
+      "block_position": 1,
+      "query": "Does Google still use PageRank",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Does+Google+still+use+PageRank&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Does+Google+still+use+PageRank"
+    },
+    {
+      "block_position": 1,
+      "query": "How does Google's algorithm work",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+Google%27s+algorithm+work&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google%27s+algorithm+work"
+    },
+    {
+      "block_position": 1,
+      "query": "Google 200 ranking factors",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+200+ranking+factors&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+200+ranking+factors"
+    },
+    {
+      "block_position": 1,
+      "query": "Google search algorithm name",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+search+algorithm+name&sa=X&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+search+algorithm+name"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=10&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8NMDegQIMBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=10&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAE",
+      "3": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=20&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAG",
+      "4": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=30&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAI",
+      "5": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=40&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAK",
+      "6": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=50&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAM",
+      "7": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=60&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAO",
+      "8": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=70&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAQ",
+      "9": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=80&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAS",
+      "10": "https://www.google.com/search?q=How+does+Google+ranking+work?&sca_esv=5b6dfac1f9c325dc&ei=ptSMaZ-yK62yqtsPrqz46Ak&start=90&sa=N&sstk=Af77f_d1QxfFiiytG62aLA5jQ0_W-ilcUi1ln-N_wNRNZDaaXZ2_9bD3d8P1TMVuSbEmBk_qx65Rt7WfKZrLqEYcDfhOyb85uzoXCg&ved=2ahUKEwifnbO-ktKSAxUtmWoFHS4WHp0Q8tMDegQIMBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+ranking+work%3F&start=90"
+    }
+  }
+}

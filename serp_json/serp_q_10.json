@@ -1,0 +1,232 @@
+{
+  "search_metadata": {
+    "id": "698cd328e6590e88ce7bead6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/FkeBP7sJIu7CqZD-IFL54g/698cd328e6590e88ce7bead6.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/FkeBP7sJIu7CqZD-IFL54g/698cd328e6590e88ce7bead6.json_with_pixel_position",
+    "created_at": "2026-02-11 19:06:16 UTC",
+    "processed_at": "2026-02-11 19:06:16 UTC",
+    "google_url": "https://www.google.com/search?q=press+page+of+Bayer&oq=press+page+of+Bayer&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/FkeBP7sJIu7CqZD-IFL54g/698cd328e6590e88ce7bead6.html",
+    "total_time_taken": 1.6
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "press page of Bayer",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "press page of Bayer",
+    "total_results": 19600000,
+    "time_taken_displayed": 1.05,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Newsroom Bayer",
+      "link": "https://www.bayer.com/media/en-us/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bayer.com/media/en-us/&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQFnoECB8QAQ",
+      "displayed_link": "https://www.bayer.com › media › en-us",
+      "favicon": "https://serpapi.com/searches/698cd328e6590e88ce7bead6/images/YMlRx0Qle0sPDF0EO8P1No-DJLM0qXOrOgh5kqyyfvE.png",
+      "snippet": "To access these pages, please confirm that you are a medical journalist and that you would like to accredit to the Bayer press portal. I hereby confirm that ...",
+      "snippet_highlighted_words": [
+        "pages",
+        "Bayer press"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Bayer posts positive second ...",
+            "link": "https://www.bayer.com/media/en-us/bayer-posts-positive-second-quarter--and-progress-on-strategic-priorities/",
+            "snippet": "To access these pages, please confirm that you are a medical ..."
+          },
+          {
+            "title": "Bayer meets adjusted ...",
+            "link": "https://www.bayer.com/media/en-us/bayer-meets-adjusted-guidance-and-takes-decisive-action-to-tackle-challenges/",
+            "snippet": "To access these pages, please confirm that you are a medical ..."
+          },
+          {
+            "title": "Media Press News",
+            "link": "https://www.vegetables.bayer.com/us/en-us/resources/media-press-news.html",
+            "snippet": "Discover the latest news and media coverage featuring ..."
+          },
+          {
+            "title": "Bayer’s asundexian ...",
+            "link": "https://www.bayer.com/media/en-us/bayers-asundexian-demonstrated-a-substantial-26-percent-reduction-in-stroke-after-a-non-cardioembolic-ischemic-stroke-or-high-risk-transient-ischemic-attack-with-no-increase-in-isth-major-bleeding-versus-placebo/",
+            "snippet": "Share this page ... To access these pages, please confirm that you ..."
+          },
+          {
+            "title": "Bayer Accelerates Pharma ...",
+            "link": "https://www.bayer.com/media/en-us/bayer-accelerates-pharma-growth-on-high-value-portfolio/",
+            "snippet": "To access these pages, please confirm that you are a medical ..."
+          }
+        ]
+      },
+      "source": "Bayer"
+    },
+    {
+      "position": 2,
+      "title": "US News & Stories",
+      "link": "https://www.bayer.com/en/us/newsroom",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bayer.com/en/us/newsroom&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQFnoECBYQAQ",
+      "displayed_link": "https://www.bayer.com › ... › United States of America",
+      "favicon": "https://serpapi.com/searches/698cd328e6590e88ce7bead6/images/YMlRx0Qle0sPDF0EO8P1NpZYFjcAW5U2GcXe-7nMW4s.png",
+      "snippet": "Bayer in the U.S. · Corporate Governance · Political Disclosures by State · Consumer Product Safety · Locations · Biotech@Berkeley · BioPartnering Solutions ...",
+      "snippet_highlighted_words": [
+        "Bayer in the U.S"
+      ],
+      "source": "Bayer"
+    },
+    {
+      "position": 3,
+      "title": "Press Release",
+      "link": "https://www.bayer.com/en/us/press-releases-0",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bayer.com/en/us/press-releases-0&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQFnoECBoQAQ",
+      "displayed_link": "https://www.bayer.com › press-releases-0",
+      "favicon": "https://serpapi.com/searches/698cd328e6590e88ce7bead6/images/YMlRx0Qle0sPDF0EO8P1Nr_Ld8C4SrDMc0Fdx4uKd1k.png",
+      "date": "Mar 16, 2023",
+      "snippet": "Bayer is accelerating ag innovation with the advancement of key innovation projects that showcase the latest in crop protection, seeds & traits and digital ...",
+      "snippet_highlighted_words": [
+        "Bayer is accelerating ag innovation"
+      ],
+      "source": "Bayer"
+    },
+    {
+      "position": 4,
+      "title": "News & Press - Bayer Crop Science",
+      "link": "https://www.cropscience.bayer.us/news-press",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cropscience.bayer.us/news-press&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQFnoECBcQAQ",
+      "displayed_link": "https://www.cropscience.bayer.us › news-press",
+      "favicon": "https://serpapi.com/searches/698cd328e6590e88ce7bead6/images/YMlRx0Qle0sPDF0EO8P1NgZTXW3W8vUFxQR7saQYe74.png",
+      "snippet": "Search News & Press ; Solid Crop Management Practices and Proven Varieties Help Growers Win in the 2024 National Wheat Yield Contest. February 24, 2025 ; Bayer ...",
+      "snippet_highlighted_words": [
+        "Search News & Press"
+      ],
+      "source": "Bayer"
+    },
+    {
+      "position": 5,
+      "title": "Health for all, Hunger for none | Bayer United States",
+      "link": "https://www.bayer.com/en/us/bayer-united-states-of-america",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bayer.com/en/us/bayer-united-states-of-america&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQFnoECDQQAQ",
+      "displayed_link": "https://www.bayer.com › bayer-united-states-of-america",
+      "favicon": "https://serpapi.com/searches/698cd328e6590e88ce7bead6/images/YMlRx0Qle0sPDF0EO8P1NkoQqgVajRLwLvt1pqbY9No.png",
+      "snippet": "At Bayer, our commitment is to better the lives of all Americans – we're finding groundbreaking solutions that help put food on our tables and offer ...",
+      "snippet_highlighted_words": [
+        "Bayer"
+      ],
+      "source": "Bayer"
+    },
+    {
+      "position": 6,
+      "title": "Bayer AG",
+      "link": "https://x.com/Bayer",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/Bayer&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQFnoECDYQAQ",
+      "displayed_link": "172.4K+ followers",
+      "favicon": "https://serpapi.com/searches/698cd328e6590e88ce7bead6/images/YMlRx0Qle0sPDF0EO8P1NmtuTP3KNTlRnsB5hVSpi_k.png",
+      "snippet": "Following its performance in the first nine months of the year, @Bayer remains well on track and confirmed its 2025 Group outlook. Here's our news release: ...",
+      "snippet_highlighted_words": [
+        "Bayer",
+        "news release"
+      ],
+      "source": "X · Bayer"
+    },
+    {
+      "position": 7,
+      "title": "Bayer AG (BAYN.MU) latest press releases and corporate ...",
+      "link": "https://sg.finance.yahoo.com/quote/BAYN.MU/press-releases/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sg.finance.yahoo.com/quote/BAYN.MU/press-releases/&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQFnoECDIQAQ",
+      "displayed_link": "https://sg.finance.yahoo.com › quote › press-releases",
+      "favicon": "https://serpapi.com/searches/698cd328e6590e88ce7bead6/images/YMlRx0Qle0sPDF0EO8P1Nmiyari2pWeQSa14TdeU09I.png",
+      "snippet": "Get the latest Bayer AG (BAYN.MU) stock news and headlines to help you in your trading and investment decisions.",
+      "snippet_highlighted_words": [
+        "Get the latest Bayer AG (BAYN.MU) stock news and headlines"
+      ],
+      "source": "Yahoo Finance Singapore"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Press page of bayer phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Press+page+of+bayer+phone+number&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Press+page+of+bayer+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Press page of bayer stock",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Press+page+of+bayer+stock&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Press+page+of+bayer+stock"
+    },
+    {
+      "block_position": 1,
+      "query": "Press page of bayer 2022",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Press+page+of+bayer+2022&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Press+page+of+bayer+2022"
+    },
+    {
+      "block_position": 1,
+      "query": "Bayer press release today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bayer+press+release+today&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bayer+press+release+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Bayer news layoffs",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bayer+news+layoffs&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bayer+news+layoffs"
+    },
+    {
+      "block_position": 1,
+      "query": "Bayer news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bayer+news+today&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bayer+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Bayer news Reuters",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bayer+news+Reuters&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bayer+news+Reuters"
+    },
+    {
+      "block_position": 1,
+      "query": "Bayer news glyphosate",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bayer+news+glyphosate&sa=X&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bayer+news+glyphosate"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=10&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=10&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=20&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=30&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=40&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=50&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=60&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=70&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=80&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=press+page+of+Bayer&sca_esv=5b6dfac1f9c325dc&ei=KNOMaeezJdv3kPIPhojksAQ&start=90&sa=N&sstk=Af77f_dW3FW5KxG9uAvHJrRztwWJ-UJ888j6s9feIoeZTZFrTYrbwoT_KhLrGVUXasQjyuinVhhr9IQNCmda9tZD-mdBL0OK-5N0sA&ved=2ahUKEwjn55mIkdKSAxXbO0QIHQYEGUYQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=press+page+of+Bayer&start=90"
+    }
+  }
+}

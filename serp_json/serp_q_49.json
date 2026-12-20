@@ -1,0 +1,577 @@
+{
+  "search_metadata": {
+    "id": "698cd42a6feec46b5dd4a212",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/F41CyJp9R5zlgiUbQJIQ6w/698cd42a6feec46b5dd4a212.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/F41CyJp9R5zlgiUbQJIQ6w/698cd42a6feec46b5dd4a212.json_with_pixel_position",
+    "created_at": "2026-02-11 19:10:34 UTC",
+    "processed_at": "2026-02-11 19:10:34 UTC",
+    "google_url": "https://www.google.com/search?q=Download+Spotify+app&oq=Download+Spotify+app&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/F41CyJp9R5zlgiUbQJIQ6w/698cd42a6feec46b5dd4a212.html",
+    "total_time_taken": 1.7
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Download Spotify app",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Download Spotify app",
+    "total_results": 625000000,
+    "time_taken_displayed": 0.31,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I download the Spotify app?",
+      "type": "featured_snippet",
+      "snippet": "Tap the Spotify app when it appears in the search. Results. Now tap get to download the app for. Free.",
+      "title": "How to Download & Install Spotify App - YouTube",
+      "link": "https://www.youtube.com/watch?v=_6h7oc-jYj4",
+      "displayed_link": "https://www.youtube.com · Tech Life Unity",
+      "source_logo": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/hfUBcwcTRnxmTcwKeGlV4gvcMvPOyTXV08ZlQPyIpDE.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGRvd25sb2FkIHRoZSBTcG90aWZ5IGFwcD8iLCJsayI6IkdoMW9iM2NnWkc4Z2FTQmtiM2R1Ykc5aFpDQnpjRzkwYVdaNUlHRndjQSIsImJzIjoiYy1QeTRGTHl5QzlYU01sWDhBUVM1WGs1LVlrcENpVVpxUXJCQmZrbG1XbVZDb2tGQmZZU0J6U001S1ZrTXlBS014RUtpeEdLdUd5NHBNSXpNcE16a0hVcVpCWXJwQldscHRwTHZMTXdrcGFTTEFjcktNWlV3T1hPcGVpY21JZnNDSmd4LVhrS3VaVUt2b25KOWtaS1VnckpRRVZZSEFCUmxKdVl6T1hNSmU5WnJKQlpBalpXb1NRZncwQjdJd1VwdVV6c1NxREdDVEFDQUEiLCJpZCI6ImZjX0s5U01hWjI0T01DcHB0UVByOXpVa0FvXzQifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGRvd25sb2FkIHRoZSBTcG90aWZ5IGFwcD8iLCJsayI6IkdoMW9iM2NnWkc4Z2FTQmtiM2R1Ykc5aFpDQnpjRzkwYVdaNUlHRndjQSIsImJzIjoiYy1QeTRGTHl5QzlYU01sWDhBUVM1WGs1LVlrcENpVVpxUXJCQmZrbG1XbVZDb2tGQmZZU0J6U001S1ZrTXlBS014RUtpeEdLdUd5NHBNSXpNcE16a0hVcVpCWXJwQldscHRwTHZMTXdrcGFTTEFjcktNWlV3T1hPcGVpY21JZnNDSmd4LVhrS3VaVUt2b25KOWtaS1VnckpRRVZZSEFCUmxKdVl6T1hNSmU5WnJKQlpBalpXb1NRZncwQjdJd1VwdVV6c1NxREdDVEFDQUEiLCJpZCI6ImZjX0s5U01hWjI0T01DcHB0UVByOXpVa0FvXzQifQ%3D%3D"
+    },
+    {
+      "question": "Which Spotify app is free?",
+      "type": "featured_snippet",
+      "snippet": "With the Spotify music and podcast app, you can play millions of songs, albums and original podcasts for free. We have even added audiobooks, so you can enjoy thousands of stories wherever you are!",
+      "title": "Spotify: Music and Podcasts – Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details/Spotify_Music_and_Podcasts?id=com.spotify.music&hl=en_IN#:~:text=With%20the%20Spotify%20music%20and,of%20stories%20wherever%20you%20are!",
+      "displayed_link": "https://play.google.com › store › apps › details › Spotify...",
+      "source_logo": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/hfUBcwcTRnxmTcwKeGlV4hr8w97u8hPll99Tp7CCEiw.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IldoaWNoIFNwb3RpZnkgYXBwIGlzIGZyZWU/IiwibGsiOiJHaGwzYUdsamFDQnpjRzkwYVdaNUlHRndjQ0JwY3lCbWNtVmwiLCJicyI6ImMtUHk0Rkx5eUM5WFNNbFg4QVFTNVhrNS1Za3BDaVVacVFyQkJma2xtV21WQ29rRkJmWVNCelNNNUtWa015QUtNeEVLaXhHS3VHeTRwTUl6TXBNemtIVXFaQllycEJXbHB0cEx2TE13a3BhU0xBY3JLTVpVd09YT3BlaWNtSWZzQ0pneC1Ya0t1WlVLdm9uSjlrWktVZ3JKUUVWWUhBQlJsSnVZek9YTUplOVpySkJaQWpaV29TUWZ3MEI3SXdVcHVVenNTcURHQ1RBQ0FBIiwiaWQiOiJmY19LOVNNYVoyNE9NQ3BwdFFQcjl6VWtBb180In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IldoaWNoIFNwb3RpZnkgYXBwIGlzIGZyZWU%2FIiwibGsiOiJHaGwzYUdsamFDQnpjRzkwYVdaNUlHRndjQ0JwY3lCbWNtVmwiLCJicyI6ImMtUHk0Rkx5eUM5WFNNbFg4QVFTNVhrNS1Za3BDaVVacVFyQkJma2xtV21WQ29rRkJmWVNCelNNNUtWa015QUtNeEVLaXhHS3VHeTRwTUl6TXBNemtIVXFaQllycEJXbHB0cEx2TE13a3BhU0xBY3JLTVpVd09YT3BlaWNtSWZzQ0pneC1Ya0t1WlVLdm9uSjlrWktVZ3JKUUVWWUhBQlJsSnVZek9YTUplOVpySkJaQWpaV29TUWZ3MEI3SXdVcHVVenNTcURHQ1RBQ0FBIiwiaWQiOiJmY19LOVNNYVoyNE9NQ3BwdFFQcjl6VWtBb180In0%3D"
+    },
+    {
+      "question": "Can I download Spotify on my Mac?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, you can download Spotify on a Mac directly from the official Spotify website. You visit their site in a browser (like Safari or Chrome), click the \"Download for Mac\" button, open the downloaded .dmg file, and drag the Spotify icon to your Applications folder to install it.",
+          "snippet_links": [
+            {
+              "text": "official Spotify website",
+              "link": "https://www.spotify.com/us/download/mac/"
+            }
+          ],
+          "snippet_inline_code": [
+            ".dmg"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Step-by-step instructions:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Go to the website: Open a web browser (Safari, Chrome, etc.) and go to spotify.com/download.",
+              "snippet_links": [
+                {
+                  "text": "spotify.com/download",
+                  "link": "https://www.spotify.com/us/download/android/"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "snippet": "Download the app: Click the \"Download for Mac\" button. The website detects you're on a Mac and provides the correct file.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Install: Open the downloaded .dmg file from your Downloads folder.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Drag to Applications: Drag the Spotify app icon into your Applications folder when prompted.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Launch: Open Spotify from your Applications folder or Launchpad, then log in to your account.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Mac download - Spotify",
+          "link": "https://www.spotify.com/us/download/mac/#:~:text=Mac%20download%20%2D%20Spotify,About",
+          "snippet": "Mac download - Spotify. Premium plans. Support. Download. Download SpotifyPlay millions of songs and podcasts on your device. Down...",
+          "source": "Spotify",
+          "index": 0
+        },
+        {
+          "title": "How To Download Spotify On Mac - Full Guide",
+          "link": "https://www.youtube.com/watch?v=q6k8StrXZYU",
+          "snippet": "Jan 2, 2024 — we'll guide you through how to download Spotify on your Mac. if you find this guide useful then please consider subscri...",
+          "source": "YouTube · GuideRealm",
+          "index": 1
+        },
+        {
+          "title": "How to Download Spotify on Mac？ : r/Music - Reddit",
+          "link": "https://www.reddit.com/r/Music/comments/1nys3ki/how_to_download_spotify_on_mac/",
+          "snippet": "Oct 5, 2025 — 2. How to install Spotify on Mac (official way) * Go to spotify.com/download. * Click Download for Mac. * Open the . d...",
+          "source": "Reddit",
+          "index": 2
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IkNhbiBJIGRvd25sb2FkIFNwb3RpZnkgb24gbXkgTWFjPyIsImxrIjoiR2lCallXNGdhU0JrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJRzl1SUcxNUlHMWhZdyIsImJzIjoiYy1QeTRGTHl5QzlYU01sWDhBUVM1WGs1LVlrcENpVVpxUXJCQmZrbG1XbVZDb2tGQmZZU0J6U001S1ZrTXlBS014RUtpeEdLdUd5NHBNSXpNcE16a0hVcVpCWXJwQldscHRwTHZMTXdrcGFTTEFjcktNWlV3T1hPcGVpY21JZnNDSmd4LVhrS3VaVUt2b25KOWtaS1VnckpRRVZZSEFCUmxKdVl6T1hNSmU5WnJKQlpBalpXb1NRZncwQjdJd1VwdVV6c1NxREdDVEFDQUEiLCJpZCI6ImZjX0s5U01hWjI0T01DcHB0UVByOXpVa0FvXzQifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IkNhbiBJIGRvd25sb2FkIFNwb3RpZnkgb24gbXkgTWFjPyIsImxrIjoiR2lCallXNGdhU0JrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJRzl1SUcxNUlHMWhZdyIsImJzIjoiYy1QeTRGTHl5QzlYU01sWDhBUVM1WGs1LVlrcENpVVpxUXJCQmZrbG1XbVZDb2tGQmZZU0J6U001S1ZrTXlBS014RUtpeEdLdUd5NHBNSXpNcE16a0hVcVpCWXJwQldscHRwTHZMTXdrcGFTTEFjcktNWlV3T1hPcGVpY21JZnNDSmd4LVhrS3VaVUt2b25KOWtaS1VnckpRRVZZSEFCUmxKdVl6T1hNSmU5WnJKQlpBalpXb1NRZncwQjdJd1VwdVV6c1NxREdDVEFDQUEiLCJpZCI6ImZjX0s5U01hWjI0T01DcHB0UVByOXpVa0FvXzQifQ%3D%3D"
+    },
+    {
+      "question": "Is it free to download Spotify?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the Spotify app is completely free to download on mobile, desktop, and other devices, offering access to music and podcasts with ads and some limitations on mobile (like shuffle-only play for some content). You can start listening immediately without a credit card, but a paid Premium subscription removes ads, allows offline downloads, and gives full on-demand control over music, notes Spotify Community.",
+          "snippet_highlighted_words": [
+            "Yes, the Spotify app is completely free to download on mobile, desktop, and other devices"
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Spotify Free features (with limitations)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Ad-supported: You'll hear ads between songs.",
+              "reference_indexes": [
+                6,
+                8
+              ]
+            },
+            {
+              "snippet": "Mobile restrictions: On phones, you often have to shuffle playlists and can't download music for offline listening (only podcasts).",
+              "reference_indexes": [
+                3,
+                6
+              ]
+            },
+            {
+              "snippet": "Limited skips: You're limited in how many songs you can skip per hour.",
+              "reference_indexes": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Spotify Premium features (paid subscription)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Ad-free: No interruptions during listening."
+            },
+            {
+              "snippet": "Offline listening: Download albums, playlists, and podcasts to listen without internet."
+            },
+            {
+              "snippet": "On-demand: Play any song, anytime, in any order."
+            },
+            {
+              "snippet": "Higher quality: Superior audio quality.",
+              "reference_indexes": [
+                1,
+                3,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Mac download - Spotify",
+          "link": "https://www.spotify.com/us/download/mac/#:~:text=Listen%20on%20mobile%20and%20tablet,One%20account%2C%20listen%20everywhere",
+          "snippet": "Listen on mobile and tablet, too. Using Spotify on your phone or tablet is free, easy, and fun. One account, listen everywhere.",
+          "source": "Spotify",
+          "index": 0
+        },
+        {
+          "title": "How to Download Songs from Spotify [Easy Method]",
+          "link": "https://www.youtube.com/watch?t=35&v=K9r7ObNBRjA",
+          "snippet": "Aug 13, 2024 — account so that is a paid subscription a monthly subscription. and then once you pay for Spotify Premium you're not go...",
+          "source": "YouTube · Iron Point Tech",
+          "index": 1
+        },
+        {
+          "title": "Play free on mobile - Spotify",
+          "link": "https://www.spotify.com/us/free/#:~:text=It's%20free.,No%20credit%20card%20required.",
+          "snippet": "It's free. No credit card required.",
+          "source": "Spotify",
+          "index": 2
+        },
+        {
+          "title": "Listen offline - Spotify Support",
+          "link": "https://support.spotify.com/us/article/listen-offline/#:~:text=Take%20your%20music%20and%20podcasts,play%20data%20to%20compensate%20artists.",
+          "snippet": "Take your music and podcasts anywhere your internet can't go. On Premium, you can download albums, playlists, and podcasts. On the...",
+          "source": "Spotify",
+          "index": 3
+        },
+        {
+          "title": "Windows download - Spotify",
+          "link": "https://www.spotify.com/us/download/windows/#:~:text=Listen%20on%20mobile%20and%20tablet,free%2C%20easy%2C%20and%20fun.",
+          "snippet": "Listen on mobile and tablet, too Using Spotify on your phone or tablet is free, easy, and fun.",
+          "source": "Spotify",
+          "index": 4
+        },
+        {
+          "title": "Mobile Web Player - Spotify",
+          "link": "https://open.spotify.com/download#:~:text=Get%20the%20Spotify%20app,way%20to%20stream%20and%20enjoy.",
+          "snippet": "Get the Spotify app. It's not only free, but includes the full suite of Spotify features. Just one more way to stream and enjoy.",
+          "source": "Spotify",
+          "index": 5
+        },
+        {
+          "title": "Spotify for Android - Download the APK from Uptodown",
+          "link": "https://spotify.en.uptodown.com/android#:~:text=Enjoy%20Spotify%20for%20free,to%20enjoy%20your%20music%20offline.",
+          "snippet": "Enjoy Spotify for free. One of the most interesting aspects of Spotify is the possibility of accessing the platform without paying...",
+          "source": "Uptodown",
+          "index": 6
+        },
+        {
+          "title": "What is the difference between free Spotify and Premium?",
+          "link": "https://community.spotify.com/t5/Social-Random/What-is-the-difference-between-free-Spotify-and-Premium/td-p/5478479#:~:text=Spotify%20is%20a%20streaming%20service,regardless%20of%20their%20subscription%20status.&text=The%20primary%20differences%20between%20free,streaming%20music%20to%20various%20devices.",
+          "snippet": "Dec 24, 2022 — Spotify is a streaming service and not a music store, downloading means making the selected content available for offl...",
+          "source": "The Spotify Community",
+          "index": 7
+        },
+        {
+          "title": "Is Spotify free to use?",
+          "link": "https://community.spotify.com/t5/Content-Questions/Is-Spotify-free-to-use/td-p/5515567#:~:text=However%2C%20it's%20important%20to%20mention,to%20music%20in%20high%20quality.&text=just%20a%20little%20recap%20of,on%20the%20spotify%20web%20player.&text=?%20and%20community%20account%20here.,love%20you%20all!!&text=Note:%20I'm%20not%20a%20Spotify%20employee.",
+          "snippet": "Mar 5, 2023 — However, it's important to mention that Spotify's free version comes with some limitations. During music playback, you ...",
+          "source": "The Spotify Community",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IklzIGl0IGZyZWUgdG8gZG93bmxvYWQgU3BvdGlmeT8iLCJsayI6IkdoNXBjeUJwZENCbWNtVmxJSFJ2SUdSdmQyNXNiMkZrSUhOd2IzUnBabmsiLCJicyI6ImMtUHk0Rkx5eUM5WFNNbFg4QVFTNVhrNS1Za3BDaVVacVFyQkJma2xtV21WQ29rRkJmWVNCelNNNUtWa015QUtNeEVLaXhHS3VHeTRwTUl6TXBNemtIVXFaQllycEJXbHB0cEx2TE13a3BhU0xBY3JLTVpVd09YT3BlaWNtSWZzQ0pneC1Ya0t1WlVLdm9uSjlrWktVZ3JKUUVWWUhBQlJsSnVZek9YTUplOVpySkJaQWpaV29TUWZ3MEI3SXdVcHVVenNTcURHQ1RBQ0FBIiwiaWQiOiJmY19LOVNNYVoyNE9NQ3BwdFFQcjl6VWtBb180In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFcmNDQ3ZjQlFVMXVNeTE1VWtKeGVIZHFWMFU0ZEhGTmJXTnNSemxYWkVwRGNIUnNlVVo1ZW1KcFkxUjZOWGhJT1dGSU9XOTBabk5XWjJkRWVYWjFiMlZ2ZERabGIxTkxaamRoZDE5NVpraGlhVGR6V2tSSmQyaGpSRFo1VDJ4UVEwWnlSR1JmU0ZVMU1uVXllVFZHUWxCa1RYcHZWR2N4UlRGR09ETTFlUzA1Y1haUVdqZE1TR0l6VW1zNVgzWkNaR0Y0WjNCbk0yOW9TRlI2YTFveFYyeGlNQzE1VjJKNFQwTlhhRUZHVFhZNFIwaDNha05GTkMwd1MwOVBWR1ZPVEhZMlNscHRWbXN4VlhkeFZVSjFkRnBzZEhWdVoyazRjRzlLWkhBd05FSjNZVFkxYkU5eFQyMWlMVXRDUlUxbVJFNXdSSHB2UjJkRGRrVXlZeElYU3psVFRXRmFNalJQVFVOd2NIUlJVSEk1ZWxWclFXOGFJa0ZLUzB4R2JVdEljVU5PTVdvNFJXWTRPRGR1Vms5MmJHUjNTSEZ3VTBwcE1YYyIsImZjdiI6IjMiLCJlaSI6Iks5U01hWjI0T01DcHB0UVByOXpVa0FvIiwicWMiOiJDaFJrYjNkdWJHOWhaQ0J6Y0c5MGFXWjVJR0Z3Y0JBQWZRQjZWRDgiLCJxdWVzdGlvbiI6IklzIGl0IGZyZWUgdG8gZG93bmxvYWQgU3BvdGlmeT8iLCJsayI6IkdoNXBjeUJwZENCbWNtVmxJSFJ2SUdSdmQyNXNiMkZrSUhOd2IzUnBabmsiLCJicyI6ImMtUHk0Rkx5eUM5WFNNbFg4QVFTNVhrNS1Za3BDaVVacVFyQkJma2xtV21WQ29rRkJmWVNCelNNNUtWa015QUtNeEVLaXhHS3VHeTRwTUl6TXBNemtIVXFaQllycEJXbHB0cEx2TE13a3BhU0xBY3JLTVpVd09YT3BlaWNtSWZzQ0pneC1Ya0t1WlVLdm9uSjlrWktVZ3JKUUVWWUhBQlJsSnVZek9YTUplOVpySkJaQWpaV29TUWZ3MEI3SXdVcHVVenNTcURHQ1RBQ0FBIiwiaWQiOiJmY19LOVNNYVoyNE9NQ3BwdFFQcjl6VWtBb180In0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Spotify: Music and Podcasts - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dcom.spotify.music%26hl%3Den_US&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECCEQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=com...",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nhjc9_imK2KgoovN02242hE.png",
+      "snippet": "Play millions of songs, albums and original podcasts for free. We have even added audiobooks, so you can enjoy thousands of stories wherever you are!",
+      "snippet_highlighted_words": [
+        "Play millions of songs, albums and original podcasts for free"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.3,
+            "reviews": 35047820
+          },
+          "extensions": [
+            "4.3(35,047,820)",
+            "Free",
+            "Android",
+            "Entertainment"
+          ]
+        }
+      },
+      "source": "Google Play"
+    },
+    {
+      "position": 2,
+      "title": "Download",
+      "link": "https://www.spotify.com/us/download/android/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.spotify.com/us/download/android/&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECBYQAQ",
+      "displayed_link": "https://www.spotify.com › download › android",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nratkGZj0w_qgNZgQHRlh6s.png",
+      "snippet": "Download SpotifyPlay millions of songs and podcasts on your device. Download. One account, listen everywhere. Mobile; Computer; Tablet; Car · PlayStation ...",
+      "snippet_highlighted_words": [
+        "Download Spotify"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 3,
+      "title": "Spotify: Music and Podcasts - App Store - Apple",
+      "link": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECBsQAQ",
+      "displayed_link": "https://apps.apple.com › app › spotify-music-and-podca...",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nmZ4WjHTQ0DT_FIwxKYkexA.png",
+      "snippet": "With the Spotify app, you can explore an extensive library of music and podcasts for free. Curate the best playlists and stream millions of free songs, albums, ...",
+      "snippet_highlighted_words": [
+        "explore an extensive library of music and podcasts for free"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.8,
+            "reviews": 38735094
+          },
+          "extensions": [
+            "4.8(38,735,094)",
+            "Free",
+            "iOS",
+            "Entertainment"
+          ]
+        }
+      },
+      "source": "Apple"
+    },
+    {
+      "position": 4,
+      "title": "Mac download",
+      "link": "https://www.spotify.com/de-en/download/mac/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.spotify.com/de-en/download/mac/&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECBgQAQ",
+      "displayed_link": "https://www.spotify.com › de-en › download › mac",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nmxxm7mJRMl2yUNiKzez09E.png",
+      "snippet": "Download. Listen on mobile and tablet, too. Using Spotify on your phone or tablet is free, easy, and fun. Download on the App Store · Get it on Google Play ...",
+      "snippet_highlighted_words": [
+        "Download"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 5,
+      "title": "Spotify – Mobile Web Player",
+      "link": "https://open.spotify.com/download",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://open.spotify.com/download&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECBcQAQ",
+      "displayed_link": "https://open.spotify.com › download",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nj3iA2j7qdaPOauni5Tge6k.png",
+      "snippet": "Get the Spotify app. It's not only free, but includes the full suite of Spotify features. Just one more way to stream and enjoy. Get the app.",
+      "snippet_highlighted_words": [
+        "Get the Spotify app"
+      ],
+      "source": "Spotify"
+    },
+    {
+      "position": 6,
+      "title": "Spotify - Download",
+      "link": "https://spotify.en.softonic.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://spotify.en.softonic.com/&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECDAQAQ",
+      "displayed_link": "https://spotify.en.softonic.com › ... › Multimedia › Audio",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6njDKoBrtiGkMdyFFlfWH66w.jpeg",
+      "snippet": "Spotify, free and safe download. Spotify latest version: Elevate your music-listening experience with Spotify. Explore the world of music on Spotify f.",
+      "snippet_highlighted_words": [
+        "Spotify"
+      ],
+      "source": "Softonic"
+    },
+    {
+      "position": 7,
+      "title": "Spotify for Android - Download the APK from Uptodown",
+      "link": "https://spotify.en.uptodown.com/android",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://spotify.en.uptodown.com/android&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECC0QAQ",
+      "displayed_link": "https://spotify.en.uptodown.com › Multimedia › Audio",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nsMwfUxDfYYwlfCPVCCA_Zc.png",
+      "snippet": "Download the APK of Spotify for Android for free. Take your music anywhere. Spotify is a music streaming service that allows you to play your favorite...",
+      "snippet_highlighted_words": [
+        "Download the APK of Spotify for Android for free"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.3,
+            "reviews": 1641
+          },
+          "extensions": [
+            "4.3(1,641)",
+            "Free",
+            "Android",
+            "Multimedia"
+          ]
+        }
+      },
+      "source": "Uptodown"
+    },
+    {
+      "position": 8,
+      "title": "Spotify - Music and Podcasts - Free download and install ...",
+      "link": "https://apps.microsoft.com/detail/9ncbcszsjrsb?hl=en-US&gl=US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.microsoft.com/detail/9ncbcszsjrsb%3Fhl%3Den-US%26gl%3DUS&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECD4QAQ",
+      "displayed_link": "https://apps.microsoft.com › detail",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nr0f5LPRUNvWvsZzdU3aUNU.png",
+      "date": "Jan 29, 2026",
+      "snippet": "Play your favorite songs, podcasts and albums on Windows with Spotify. Stream the tracks you love instantly, browse the charts or fire up curated playlists.",
+      "snippet_highlighted_words": [
+        "Spotify"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.5,
+            "reviews": 34138
+          },
+          "extensions": [
+            "4.5(34,138)",
+            "Free",
+            "Windows",
+            "Entertainment"
+          ]
+        }
+      },
+      "source": "Microsoft Store"
+    },
+    {
+      "position": 9,
+      "title": "Spotify: Music & Podcasts - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.spotify.tv.android&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dcom.spotify.tv.android%26hl%3Den_US&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQFnoECCwQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=com...",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6nrW37vCRYjGHuz_2DV-GpCk.png",
+      "snippet": "Turn on the TV, turn up the moment and listen to music and podcasts for free. Spotify on Android TV unlocks your living room. Whether you're hosting friends ...",
+      "snippet_highlighted_words": [
+        "Spotify on Android TV"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 3.9,
+            "reviews": 34558
+          },
+          "extensions": [
+            "3.9(34,558)",
+            "Free",
+            "Android",
+            "Entertainment"
+          ]
+        }
+      },
+      "source": "Google Play"
+    },
+    {
+      "position": 10,
+      "title": "How to Download and Install Spotify App on Android Phone ...",
+      "link": "https://www.youtube.com/watch?v=iku2ozpv8cY",
+      "displayed_link": "910+ views · 6 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Nh0Pk49j5mQXXuwXw0qLfH7YG8cvBlz1hYrzwSp1Clkb8kJZUcxfaA&s",
+      "favicon": "https://serpapi.com/searches/698cd42a6feec46b5dd4a212/images/knPEUC6vuJEGkfo4M4t6njycWnLpl8Dpy0yU9IVIX4M.png",
+      "snippet": "How to Download and Install Spotify App on Android Phone [Guide] This guide explains how to download and install the Spotify app on your ...",
+      "duration": "1:12",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTjVKJoJkPHycUg-E8LpIIN2G9xzB0ZQC9n-g",
+      "source": "YouTube · MDTechVideos"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Download Spotify app for PC",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+Spotify+app+for+PC&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAgpEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app+for+PC"
+    },
+    {
+      "block_position": 1,
+      "query": "Download Spotify app Mac",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+Spotify+app+Mac&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app+Mac"
+    },
+    {
+      "block_position": 1,
+      "query": "Download Spotify app for Android",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+Spotify+app+for+Android&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app+for+Android"
+    },
+    {
+      "block_position": 1,
+      "query": "Install Spotify app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Install+Spotify+app&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Install+Spotify+app"
+    },
+    {
+      "block_position": 1,
+      "query": "Spotify app store",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Spotify+app+store&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Spotify+app+store"
+    },
+    {
+      "block_position": 1,
+      "query": "Download Spotify app store",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+Spotify+app+store&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app+store"
+    },
+    {
+      "block_position": 1,
+      "query": "Free download Spotify",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Free+download+Spotify&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Free+download+Spotify"
+    },
+    {
+      "block_position": 1,
+      "query": "Download Spotify Apple",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+Spotify+Apple&sa=X&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+Apple"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=10&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=10&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=20&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=30&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=40&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=50&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=60&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=70&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=80&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=Download+Spotify+app&sca_esv=5b6dfac1f9c325dc&ei=K9SMaZ24OMCpptQPr9zUkAo&start=90&sa=N&sstk=Af77f_fRqojqwYNYzSfpz6nsw86a6kLAta_Bbuv3RmBRIIU6p1MnZkbafDYObQ_JZRQHVH4BuInEd9PpWT6vuWKRl200QNV1y-I74g&ved=2ahUKEwjd-eyDktKSAxXAlIkEHS8uFaIQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Spotify+app&start=90"
+    }
+  }
+}

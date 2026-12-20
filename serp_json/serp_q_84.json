@@ -1,0 +1,1097 @@
+{
+  "search_metadata": {
+    "id": "698cd50e73d17566c838780e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/hezLxLf9bWZ87dyx_ewfxA/698cd50e73d17566c838780e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/hezLxLf9bWZ87dyx_ewfxA/698cd50e73d17566c838780e.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:22 UTC",
+    "processed_at": "2026-02-11 19:14:22 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+cybersecurity+news&oq=Latest+cybersecurity+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/hezLxLf9bWZ87dyx_ewfxA/698cd50e73d17566c838780e.html",
+    "total_time_taken": 14.98
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest cybersecurity news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest cybersecurity news",
+    "total_results": 137000000,
+    "time_taken_displayed": 0.31,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "Cybersecurity News & Updates",
+      "link": "https://www.staysafeonline.org/",
+      "displayed_link": "https://www.staysafeonline.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiPm_X2ktKSAxUQEHsHHX8rDdgYACICCAEQABoCdG0&co=1&ase=2&gclid=EAIaIQobChMIj5v19pLSkgMVEBB7Bx1_Kw3YEAAYASAAEgJo6fD_BwE&cid=CAASuwHkaD7JsvhFtJuwImXVYWu_EASHEr6Yqtr9xWdQNvCoMIOxoAvIvrgflixpePmzefnnDczAdug5XSsgvWwIk_WRtT_mBzAzY50OEK1DDmHoN2ynYpatbFjbgusgxuwulFLt2oCXnQkoEcMqywOb695Yy8YkWtgCd8SPd14gy5L7wWRlB5C66ZgeqGQ41r-KKKcc7W9buudCQSKBJjKQrH7TG9cFrIyIfd14KH1fE1-aS7ld0SaWjnfTE_Ig&cce=2&category=acrcp_v1_32&sig=AOD64_1YjNAry_nLXODsq4y2YSGo1B0_Yw&q&nis=4&adurl=https://staysafeonline.org/?utm_term%3Dcyber%2520security%26utm_campaign%3DWebsite%2Btraffic-Search-1%26utm_source%3Dadwords%26utm_medium%3Dppc%26hsa_acc%3D5881979535%26hsa_cam%3D14404905320%26hsa_grp%3D132048016768%26hsa_ad%3D541380995908%26hsa_src%3Dg%26hsa_tgt%3Dkwd-14868266%26hsa_kw%3Dcyber%2520security%26hsa_mt%3Db%26hsa_net%3Dadwords%26hsa_ver%3D3%26gad_source%3D1%26gad_campaignid%3D14404905320%26gbraid%3D0AAAAABObQjGJI9S4cbdc5hZbIVjhaf6uI%26gclid%3DEAIaIQobChMIj5v19pLSkgMVEBB7Bx1_Kw3YEAAYASAAEgJo6fD_BwE",
+      "description": "Convene: Florida 2026 — Cybersecurity threats are rampant. Stop cybercrime with these free resources. Free tip sheets, videos, infographics, and more to help you stay safe online. Stay safe online. Manage your data.",
+      "source": "staysafeonline.org",
+      "sitelinks": [
+        {
+          "title": "Cybersecurity Threats",
+          "link": "https://staysafeonline.org/",
+          "snippets": [
+            "Free tip sheets, videos, infographics, and more to help you stay safe online."
+          ]
+        },
+        {
+          "title": "Latest Resources",
+          "link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiPm_X2ktKSAxUQEHsHHX8rDdgYACICCAEQBRoCdG0&co=1&ase=2&gclid=EAIaIQobChMIj5v19pLSkgMVEBB7Bx1_Kw3YEAAYASAFEgKAT_D_BwE&cid=CAASuwHkaD7JsvhFtJuwImXVYWu_EASHEr6Yqtr9xWdQNvCoMIOxoAvIvrgflixpePmzefnnDczAdug5XSsgvWwIk_WRtT_mBzAzY50OEK1DDmHoN2ynYpatbFjbgusgxuwulFLt2oCXnQkoEcMqywOb695Yy8YkWtgCd8SPd14gy5L7wWRlB5C66ZgeqGQ41r-KKKcc7W9buudCQSKBJjKQrH7TG9cFrIyIfd14KH1fE1-aS7ld0SaWjnfTE_Ig&cce=2&category=acrcp_v1_32&sig=AOD64_0O8K6iEA7ixWkM2p0Y0w5YG-du1Q&adurl=https://staysafeonline.org/%3Futm_term%3Dcyber%2520security%26utm_campaign%3DWebsite%2Btraffic-Search-1%26utm_source%3Dadwords%26utm_medium%3Dppc%26hsa_acc%3D5881979535%26hsa_cam%3D14404905320%26hsa_grp%3D132048016768%26hsa_ad%3D541380995908%26hsa_src%3Dg%26hsa_tgt%3Dkwd-14868266%26hsa_kw%3Dcyber%2520security%26hsa_mt%3Db%26hsa_net%3Dadwords%26hsa_ver%3D3%26gad_source%3D1%26gad_campaignid%3D14404905320%26gbraid%3D0AAAAABObQjGJI9S4cbdc5hZbIVjhaf6uI%26gclid%3DEAIaIQobChMIj5v19pLSkgMVEBB7Bx1_Kw3YEAAYASAFEgKAT_D_BwE&q=",
+          "snippets": [
+            "Manage your privacy in an always-on world. Protect yourself from cyber attacks."
+          ]
+        },
+        {
+          "title": "Your Guide to Online Safety",
+          "link": "https://staysafeonline.org/resources/cybersecurity-for-business/",
+          "snippets": [
+            "Small business cybersecurity."
+          ]
+        },
+        {
+          "title": "Data Privacy Week Videos",
+          "link": "https://staysafeonline.org/programs/data-privacy-week/",
+          "snippets": [
+            "Data Privacy Week empowers individuals and businesses to respect privacy & safeguard data."
+          ]
+        },
+        {
+          "title": "What Is Data Privacy?",
+          "link": "https://staysafeonline.org/online-safety-privacy-basics/what-is-data-privacy/",
+          "snippets": [
+            "Data Privacy vs Cybersecurity? Why Is Data Privacy Important?"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "bottom",
+      "title": "Cybersecurity News & Updates",
+      "link": "https://www.staysafeonline.org/",
+      "displayed_link": "https://www.staysafeonline.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiPm_X2ktKSAxUQEHsHHX8rDdgYACICCAIQABoCdG0&co=1&ase=2&gclid=EAIaIQobChMIj5v19pLSkgMVEBB7Bx1_Kw3YEAMYASAAEgIs3_D_BwE&cid=CAASuwHkaD7JsvhFtJuwImXVYWu_EASHEr6Yqtr9xWdQNvCoMIOxoAvIvrgflixpePmzefnnDczAdug5XSsgvWwIk_WRtT_mBzAzY50OEK1DDmHoN2ynYpatbFjbgusgxuwulFLt2oCXnQkoEcMqywOb695Yy8YkWtgCd8SPd14gy5L7wWRlB5C66ZgeqGQ41r-KKKcc7W9buudCQSKBJjKQrH7TG9cFrIyIfd14KH1fE1-aS7ld0SaWjnfTE_Ig&cce=2&category=acrcp_v1_32&sig=AOD64_3PJ1aFnfYAj9bnwJGCpUhxm6Elbw&q&nis=4&adurl",
+      "description": "Latest Resources — Cybersecurity threats are rampant. Stop cybercrime with these free resources. Free tip sheets, videos, infographics, and more to...",
+      "source": "staysafeonline.org",
+      "sitelinks": [
+        {
+          "title": "Cybersecurity Threats",
+          "link": "https://staysafeonline.org/"
+        },
+        {
+          "title": "Browse our library",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiPm_X2ktKSAxUQEHsHHX8rDdgYACICCAIQBBoCdG0&co=1&ase=2&gclid=EAIaIQobChMIj5v19pLSkgMVEBB7Bx1_Kw3YEAMYASAEEgJ1KvD_BwE&cid=CAASuwHkaD7JsvhFtJuwImXVYWu_EASHEr6Yqtr9xWdQNvCoMIOxoAvIvrgflixpePmzefnnDczAdug5XSsgvWwIk_WRtT_mBzAzY50OEK1DDmHoN2ynYpatbFjbgusgxuwulFLt2oCXnQkoEcMqywOb695Yy8YkWtgCd8SPd14gy5L7wWRlB5C66ZgeqGQ41r-KKKcc7W9buudCQSKBJjKQrH7TG9cFrIyIfd14KH1fE1-aS7ld0SaWjnfTE_Ig&cce=2&category=acrcp_v1_32&sig=AOD64_19C8XgXTVPBoQbjoi001CodnIajA&adurl=&q="
+        },
+        {
+          "title": "Reporting Cybercrime",
+          "link": "https://staysafeonline.org/stay-safe-online/identity-theft-fraud-cybercrime/reporting-cybercrime/"
+        },
+        {
+          "title": "Your Guide to Online Safety",
+          "link": "https://staysafeonline.org/resources/cybersecurity-for-business/"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the latest in cybersecurity?",
+      "type": "featured_snippet",
+      "snippet": "Major vulnerabilities found in Google Looker, putting self-hosted deployments at risk. Two critical vulnerabilities, collectively known as \"LookOut,\" have been identified in Google Looker, a business intelligence platform used by over 60,000 organizations globally.",
+      "title": "Cyber Security News Today | Cyware - Cyware",
+      "link": "https://social.cyware.com/cyber-security-news-articles#:~:text=Major%20vulnerabilities%20found%20in%20Google,by%20over%2060%2C000%20organizations%20globally.",
+      "displayed_link": "https://social.cyware.com › cyber-security-news-articles",
+      "source_logo": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/BUH7PHrjhUYXoNmr-ZEu46-nI7i6mC080UkctvqCIR4.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxhdGVzdCBpbiBjeWJlcnNlY3VyaXR5PyIsImxrIjoiR2g5M2FHRjBJR2x6SUd4aGRHVnpkQ0JwYmlCamVXSmxjbk5sWTNWeWFYUjUiLCJicyI6ImMzM1F2d3JDUUF3R2NGeHZjcFJiakZBdF9vUGpYcUNET0JSY1JNVk5TTV9RSHEwVmVqbWtMLTB6MkdwUkZ4MER2eTk4aWRpSTRKZ2hnM1hBR1VHQlRLNlpTakIxUXBVajR5dkxkVFM0cl9WSURtOGRfY0hFU1N4WFdFSU1GOHdKQXEzVVFpa0ZDRFZoOWVid1hxdVhjbTZhZ1AwRV9ubHhGTFA0VmZSUVdxWXo3TGh0QXI0OE53dzdqc3hvOGtoUFpkaWQ1Vl9hZmV0dks3Wmk4bnlEUWU4YTJHWXlueEtreFRYQkF1STlYRDFqU3BFTzVmajJSMXJ1WkxfM0FBIiwiaWQiOiJmY19IZFdNYWVfLUJiX2gycm9QZ2FpSzhRSV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxhdGVzdCBpbiBjeWJlcnNlY3VyaXR5PyIsImxrIjoiR2g5M2FHRjBJR2x6SUd4aGRHVnpkQ0JwYmlCamVXSmxjbk5sWTNWeWFYUjUiLCJicyI6ImMzM1F2d3JDUUF3R2NGeHZjcFJiakZBdF9vUGpYcUNET0JSY1JNVk5TTV9RSHEwVmVqbWtMLTB6MkdwUkZ4MER2eTk4aWRpSTRKZ2hnM1hBR1VHQlRLNlpTakIxUXBVajR5dkxkVFM0cl9WSURtOGRfY0hFU1N4WFdFSU1GOHdKQXEzVVFpa0ZDRFZoOWVid1hxdVhjbTZhZ1AwRV9ubHhGTFA0VmZSUVdxWXo3TGh0QXI0OE53dzdqc3hvOGtoUFpkaWQ1Vl9hZmV0dks3Wmk4bnlEUWU4YTJHWXlueEtreFRYQkF1STlYRDFqU3BFTzVmajJSMXJ1WkxfM0FBIiwiaWQiOiJmY19IZFdNYWVfLUJiX2gycm9QZ2FpSzhRSV8yIn0%3D"
+    },
+    {
+      "question": "Can I make $200,000 a year in cyber security?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, earning $200,000 a year in cybersecurity is absolutely achievable, especially in senior, specialized, or leadership roles like CISO, Security Architect, or highly skilled Sales Engineers, though it requires advanced skills, experience, and often high-demand areas like cloud or application security, with top earners in executive or niche research roles exceeding this significantly. Entry-level positions start much lower, but with strategic career growth, certifications (like CISSP), and hands-on expertise, that salary level becomes realistic.",
+          "snippet_links": [
+            {
+              "text": "Sales Engineers",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Sales+Engineers&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegQIbRAC"
+            },
+            {
+              "text": "CISSP",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=CISSP&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUIpwEQAQ"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, earning $200,000 a year in cybersecurity is absolutely achievable"
+          ],
+          "reference_indexes": [
+            1,
+            3,
+            6,
+            7,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Roles that can reach $200k+"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Chief Information Security Officer (CISO): Often the highest-paid, leading security strategy for an organization.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "snippet": "Security Architect/Cloud Security Architect: Designing complex security systems, especially in cloud environments.",
+              "snippet_links": [
+                {
+                  "text": "Security Architect",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Security+Architect&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUIiQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "snippet": "Lead Software Security Engineer/AppSec Engineer: For top coders with leadership skills, securing applications.",
+              "snippet_links": [
+                {
+                  "text": "Lead Software Security Engineer",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Lead+Software+Security+Engineer&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUInAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "snippet": "Cybersecurity Sales Engineer: High earning potential by combining technical knowledge with sales skills.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Penetration Testers/Vulnerability Researchers (Senior/Lead): Highly specialized and in-demand.",
+              "snippet_links": [
+                {
+                  "text": "Penetration Testers",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Penetration+Testers&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUIvQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                7
+              ]
+            },
+            {
+              "snippet": "Information Security Director/Manager (Senior Level): Managing large security teams and programs.",
+              "snippet_links": [
+                {
+                  "text": "Information Security Director",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Information+Security+Director&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUI1wEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How to get there"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Build Skills:",
+              "snippet": "Focus on hands-on labs, certifications (Security+, CISSP, etc.), and project experience.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Specialize:",
+              "snippet": "Focus on high-demand areas like cloud security, application security, or threat intelligence.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Gain Experience:",
+              "snippet": "Move from analyst roles to engineering, architecture, or leadership positions.",
+              "reference_indexes": [
+                3,
+                7
+              ]
+            },
+            {
+              "title": "Develop Soft Skills:",
+              "snippet": "Communication, leadership, and sales acumen can significantly boost earning potential.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "While median salaries for general analysts are lower, the high demand and critical nature of cybersecurity mean significant compensation is attainable for those who invest in advanced skills and career progression.",
+          "reference_indexes": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Those of you who make 200k+, what do you do and how did you get there?",
+          "link": "https://www.reddit.com/r/AskNetsec/comments/eyzsyw/those_of_you_who_make_200k_what_do_you_do_and_how/#:~:text=It's%20way%20harder%20to%20be,you're%20in%20vulnerability%20research.",
+          "snippet": "Feb 5, 2020 — It's way harder to be a vulnerability researcher making 200k/year than it is to be a security consultant or just a soft...",
+          "source": "RReddit · r/AskNetsec",
+          "index": 0
+        },
+        {
+          "title": "Top 5 Cybersecurity Jobs That Will Pay $200,000 to $500,000 In 2020",
+          "link": "https://cybersecurityventures.com/top-5-cybersecurity-jobs-that-will-pay-200000-to-500000-in-2019/#:~:text=A%20headhunter%20(name%20withheld)%20placing,is%20in%202019%20and%20beyond.",
+          "snippet": "Dec 21, 2025 — A headhunter (name withheld) placing people in these positions informs the larger F500 are open to compensating in the...",
+          "source": "Cybercrime Magazine",
+          "index": 1
+        },
+        {
+          "title": "Top 5 Best-Paying Cyber Security Jobs - PhishProtection.com",
+          "link": "https://www.phishprotection.com/resources/cyber-security-salary-jobs-2020#:~:text=Organizations%20around%20the%20world%20are,$220%2C000%20per%20year%20doing%20so.",
+          "snippet": "Organizations around the world are set to spend $1 trillion on cyber security products and solutions by 2021. Sales can offer a ma...",
+          "source": "PhishProtection.com",
+          "index": 2
+        },
+        {
+          "title": "$200K/Year working in cybersecurity? #shorts - YouTube",
+          "link": "https://www.youtube.com/shorts/qow-nxjXySk",
+          "snippet": "1 day ago — i'm in cyber security. and how much money do you make per year in cyber. security about $200,000 a year yep that is real ...",
+          "source": "YouTube · NGT Academy",
+          "index": 3
+        },
+        {
+          "title": "Can You Make 200k in Cybersecurity? - Telechoice Consulting",
+          "link": "https://telechoiceinc.com/can-you-make-200k-in-cybersecurity/",
+          "snippet": "Jul 29, 2024",
+          "source": "Telechoice Consulting",
+          "index": 4
+        },
+        {
+          "title": "200K Cyber Security Jobs (NOW HIRING) - ZipRecruiter",
+          "link": "https://www.ziprecruiter.com/Jobs/200K-Cyber-Security#:~:text=Cybersecurity%20Director&text=Base%20Salary%20Range:%20$200k%20%2D,across%20a%20very%20complex%20...",
+          "snippet": "Cybersecurity Director Base Salary Range: $200k - $250k We are seeking a Director of Cybersecurity with deep knowledge and experti...",
+          "source": "ZipRecruiter",
+          "index": 5
+        },
+        {
+          "title": "Top 10 Highest-Paid Cybersecurity Jobs (2025 Salaries Included)",
+          "link": "https://destcert.com/resources/highest-paid-cybersecurity-jobs/#:~:text=Based%20on%20our%20analysis%2C%20the,making%20up%20to%20$276%2C993%20annually.",
+          "snippet": "Dec 1, 2025 — Based on our analysis, the highest-paying role in cybersecurity is typically the Chief Information Security Officer (CI...",
+          "source": "Destination Certification",
+          "index": 6
+        },
+        {
+          "title": "Cybersecurity Salary 2026: Roles, Pay & Certifications | EC-Council",
+          "link": "https://www.eccouncil.org/cybersecurity-salary/#:~:text=Top%2010%20In%2DDemand%20Cybersecurity,Officer%20(DPO):%20$115%2C000%20%E2%80%93%20$160%2C000",
+          "snippet": "Top 10 In-Demand Cybersecurity Job Roles and their Average Cybersecurity Salary in the U.S. Cybersecurity Analyst: $75,000 – $105,",
+          "source": "EC-Council",
+          "index": 7
+        },
+        {
+          "title": "Cybersecurity Careers: 12 High-Paying Cybersecurity Jobs",
+          "link": "https://graduate.northeastern.edu/knowledge-hub/top-paying-cybersecurity-careers/#:~:text=According%20to%20the%20U.S.%20Bureau%20of%20Labor,common%20cybersecurity%20career%2C%20is%20just%20over%20$103%2C000.",
+          "snippet": "According to the U.S. Bureau of Labor Statistics (BLS), the median pay for an information security analyst, a common cybersecurity...",
+          "source": "Northeastern University Graduate Programs",
+          "index": 8
+        },
+        {
+          "title": "Hiring in Cyber: How You Can Launch Your Cybersecurity Career",
+          "link": "https://www.staysafeonline.org/articles/hiring-in-cyber-how-you-can-launch-cybersecurity-career#:~:text=Job%20growth%20is%20expected%20to,per%20year%2C%20especially%20for%20executives.",
+          "snippet": "2 days ago — Job growth is expected to remain strong, making cybersecurity a stable and rewarding career choice. Entry-level salaries...",
+          "source": "National Cybersecurity Alliance",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IkNhbiBJIG1ha2UgJDIwMCwwMDAgYSB5ZWFyIGluIGN5YmVyIHNlY3VyaXR5PyIsImxrIjoiYzVQU1RrN01VOGhVeUUzTVRsVlFNVElBQVlWRWhjclV4Q0tGekR5RjVNcWsxQ0tGNHRUazBxTE1ra29BIiwiYnMiOiJjMzNRdndyQ1FBd0djRnh2Y3BSYmpGQXRfb1BqWHFDRE9CUmNSTVZOU01fUUhxMFZlam1rTC0wejJHcFJGeDBEdnk5OGlkaUk0SmdoZzNYQUdVR0JUSzZaU2pCMVFwVWo0eXZMZFRTNHJfVklEbThkX2NIRVNTeFhXRUlNRjh3SkFxM1VRaWtGQ0RWaDllYndYcXVYY202YWdQMEVfbmx4RkxQNFZmUlFXcVl6N0xodEFyNDhOd3c3anN4bzhraFBaZGlkNVZfYWZldHZLN1ppOG55RFFlOGEyR1l5bnhLa3hUWEJBdUk5WEQxalNwRU81ZmoyUjFydVpMXzNBQSIsImlkIjoiZmNfSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUlfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IkNhbiBJIG1ha2UgJDIwMCwwMDAgYSB5ZWFyIGluIGN5YmVyIHNlY3VyaXR5PyIsImxrIjoiYzVQU1RrN01VOGhVeUUzTVRsVlFNVElBQVlWRWhjclV4Q0tGekR5RjVNcWsxQ0tGNHRUazBxTE1ra29BIiwiYnMiOiJjMzNRdndyQ1FBd0djRnh2Y3BSYmpGQXRfb1BqWHFDRE9CUmNSTVZOU01fUUhxMFZlam1rTC0wejJHcFJGeDBEdnk5OGlkaUk0SmdoZzNYQUdVR0JUSzZaU2pCMVFwVWo0eXZMZFRTNHJfVklEbThkX2NIRVNTeFhXRUlNRjh3SkFxM1VRaWtGQ0RWaDllYndYcXVYY202YWdQMEVfbmx4RkxQNFZmUlFXcVl6N0xodEFyNDhOd3c3anN4bzhraFBaZGlkNVZfYWZldHZLN1ppOG55RFFlOGEyR1l5bnhLa3hUWEJBdUk5WEQxalNwRU81ZmoyUjFydVpMXzNBQSIsImlkIjoiZmNfSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUlfMiJ9"
+    },
+    {
+      "question": "Is the United States under a cyber attack?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the U.S. is continuously under a high volume of cyberattacks from various state-sponsored and criminal groups, targeting critical infrastructure, government systems, and private companies for espionage, data theft, and disruption, with recent activity involving nation-state threats from China and Iran, and ongoing ransomware campaigns. Key areas of concern include securing telecommunications, financial sectors, and defense-related networks, as adversaries seek persistent access for intelligence and potential future disruption.",
+          "snippet_highlighted_words": [
+            "Yes, the U.S. is continuously under a high volume of cyberattacks from various state-sponsored and criminal groups"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Threats & Actors"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "China:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=China&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUIlAEQAQ",
+              "snippet": "Actively targeting critical infrastructure and defense networks for espionage and intelligence gathering, seeking to operate within U.S. systems.",
+              "reference_indexes": [
+                3,
+                9
+              ]
+            },
+            {
+              "title": "Iran:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Iran&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUIsgEQAQ",
+              "snippet": "Conducting high-volume ransomware attacks against U.S. organizations, including critical infrastructure.",
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "title": "Russia:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Russia&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUIyAEQAQ",
+              "snippet": "Involved in hybrid warfare, including disinformation and cyberattacks, with a history of major breaches like SolarWinds.",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "title": "Ransomware Groups:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Ransomware+Groups&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegUI5QEQAQ",
+              "snippet": "Groups using tactics like Phobos, Rhysida, and Black Basta continue to attack various sectors, including critical infrastructure.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Recent Incidents & Activities"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Telecoms:",
+              "snippet": "Chinese hackers have compromised major U.S. telecom providers to steal data and intercept communications.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Government Systems:",
+              "snippet": "U.S. federal agencies and allies have faced intrusions affecting file transfer applications, with recent warnings about advanced malware from China.",
+              "reference_indexes": [
+                5,
+                6,
+                8
+              ]
+            },
+            {
+              "title": "Supply Chain:",
+              "snippet": "Nation-state actors are suspected of targeting U.S. technology supply chains, such as through vulnerabilities in F5 devices, to gain persistent access.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Ongoing Concerns"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Critical Infrastructure: A major focus for adversaries aiming to hold essential services at risk.",
+              "reference_indexes": [
+                0,
+                9,
+                10
+              ]
+            },
+            {
+              "snippet": "Espionage: Persistent collection of intelligence and data from government and private sector networks.",
+              "reference_indexes": [
+                5,
+                9
+              ]
+            },
+            {
+              "snippet": "Financial Sector: AI-driven attacks, including sophisticated phishing and ransomware, are increasing.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In essence, the U.S. is in a constant state of cyber conflict, facing persistent threats that necessitate continuous defense and vigilance across all sectors.",
+          "reference_indexes": [
+            9,
+            10
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Official Alerts & Statements - CISA",
+          "link": "https://www.cisa.gov/stopransomware/official-alerts-statements-cisa",
+          "source": "CISA (.gov)",
+          "index": 0
+        },
+        {
+          "title": "Top 7 Cyber Attacks in the United States - SentinelOne",
+          "link": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/cyber-attacks-in-the-united-states/",
+          "snippet": "Oct 13, 2025 — List Cyber Attacks in the United States 2024 * Telecommunications Breaches: Hackers from China hacked into several US...",
+          "source": "SentinelOne",
+          "index": 1
+        },
+        {
+          "title": "How many cyberattacks occur in the US? - USAFacts",
+          "link": "https://usafacts.org/articles/how-many-cyber-attacks-occur-in-the-us/#:~:text=What%20cyberattacks%20are%20most%20common,losses%20in%202024:%20$6.6%20billion.",
+          "snippet": "Oct 21, 2025 — What cyberattacks are most common? In 2024, the three most common cyberattacks reported were phishing, extortion, and ...",
+          "source": "USAFacts",
+          "index": 2
+        },
+        {
+          "title": "“China Attacked US with Hackers. We Need to Hit Back Hard ...",
+          "link": "https://homeland.house.gov/2024/12/16/china-attacked-us-with-hackers-we-need-to-hit-back-hard-chairmen-green-moolenaar-pen-new-counter-ccp-op-ed/#:~:text=According%20to%20reports%2C%20the%20People's,data%20of%20millions%20of%20Americans.",
+          "snippet": "Dec 16, 2024 — According to reports, the People's Republic of China (PRC) state-sponsored cyber actors compromised more than a dozen ...",
+          "source": "House Committee on Homeland Security (.gov)",
+          "index": 3
+        },
+        {
+          "title": "Iran-based Cyber Actors Enabling Ransomware Attacks on U.S. ...",
+          "link": "https://www.aha.org/advisory/2024-08-29-iran-based-cyber-actors-enabling-ransomware-attacks-us-organizations#:~:text=The%20Iranian%20group%2C%20which%20is,as%20recently%20as%20August%202024.",
+          "snippet": "Aug 29, 2024 — The Iranian group, which is associated with the Government of Iran, has conducted a high volume of cyberattack attempt...",
+          "source": "American Hospital Association",
+          "index": 4
+        },
+        {
+          "title": "Federal agencies warned of \"imminent risk\" after possible data ...",
+          "link": "https://www.youtube.com/watch?t=1&v=vgqgdLeGOMY",
+          "snippet": "Oct 16, 2025 — the US Cyber Security and Infrastructure Security Agency is warning all federal agencies to respond to an imminent ris...",
+          "source": "YouTube · CBS News",
+          "index": 5
+        },
+        {
+          "title": "Cyberattack impacts U.S. federal government, NATO allies. Here's what we know about the breach so far. - CBS News",
+          "link": "https://www.cbsnews.com/news/us-cyberattack-impacts-government-agencies-nato-allies-breach/#:~:text=According%20to%20CBS%20News%2C%20a%20global%20cyberattack,experienced%20intrusions%20affecting%20their%20file%20transfer%20applications.",
+          "snippet": "Jun 16, 2023 — According to CBS News, a global cyberattack is affecting U.S. federal agencies and allies, including NATO member count...",
+          "source": "CBS News",
+          "index": 6
+        },
+        {
+          "title": "U.S. Seeks To Bolster Cybersecurity Amid Chinese And Russian ...",
+          "link": "https://www.forbes.com/sites/marktemnycky/2026/02/09/us-seeks-to-bolster-cybersecurity-amid-chinese-and-russian-pressure/#:~:text=A%20notable%20case%20occurred%20in,later%20dubbed%20the%20SolarWinds%20cyberattack).",
+          "snippet": "2 days ago — A notable case occurred in December 2020, when Russian hackers infiltrated over 1,000 U.S. federal agencies and private ...",
+          "source": "Forbes",
+          "index": 7
+        },
+        {
+          "title": "U.S. and Canada Alert Critical Networks Over Major Cyber Threat ...",
+          "link": "https://www.youtube.com/watch?v=sVjO6w_6POc",
+          "snippet": "Dec 5, 2025 — now the United States and Canada have issued a joint cyber security alert warning that Chinese linked hackers are using...",
+          "source": "YouTube · WION",
+          "index": 8
+        },
+        {
+          "title": "The Cyber Threat: Impacting Our Economy, Military, and Critical ...",
+          "link": "https://www.youtube.com/watch?t=302&v=p7ySCeu0aWs",
+          "snippet": "Jan 29, 2026 — the threat landscape for you with the idea of um I have the easy job of kind of sort of characterizing the threat. and...",
+          "source": "YouTube · Air & Space Forces Association",
+          "index": 9
+        },
+        {
+          "title": "Hackers Targeted Multiple Sectors Across the US Network | WION NEWS",
+          "link": "https://www.youtube.com/watch?v=n_zCGTiEN6U#:~:text=The%20United%20States%20is%20facing%20a%20surge,concerns%20over%20cybersecurity%20preparedness%20and%20digital%20resilience.",
+          "snippet": "Jan 29, 2026 — The United States is facing a surge in cyberattacks as hackers target multiple sectors across the national network. Au...",
+          "source": "YouTube · WION",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IklzIHRoZSBVbml0ZWQgU3RhdGVzIHVuZGVyIGEgY3liZXIgYXR0YWNrPyIsImxrIjoiYzVOU3p5eFdLTWxJVlNqTnl5eEpUVkVvTGtrc1NTMEc4bEpTaXhTU0s1T0FaR0pKU1dKeU5nQSIsImJzIjoiYzMzUXZ3ckNRQXdHY0Z4dmNwUmJqRkF0X29QalhxQ0RPQlJjUk1WTlNNX1FIcTBWZWpta0wtMHoyR3BSRngwRHZ5OThpZGlJNEpnaGczWEFHVUdCVEs2WlNqQjFRcFVqNHl2TGRUUzRyX1ZJRG04ZF9jSEVTU3hYV0VJTUY4d0pBcTNVUWlrRkNEVmg5ZWJ3WHF1WGNtNmFnUDBFX25seEZMUDRWZlJRV3FZejdMaHRBcjQ4Tnd3N2pzeG84a2hQWmRpZDVWX2FmZXR2SzdaaThueURRZThhMkdZeW54S2t4VFhCQXVJOVhEMWpTcEVPNWZqMlIxcnVaTF8zQUEiLCJpZCI6ImZjX0hkV01hZV8tQmJfaDJyb1BnYWlLOFFJXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IklzIHRoZSBVbml0ZWQgU3RhdGVzIHVuZGVyIGEgY3liZXIgYXR0YWNrPyIsImxrIjoiYzVOU3p5eFdLTWxJVlNqTnl5eEpUVkVvTGtrc1NTMEc4bEpTaXhTU0s1T0FaR0pKU1dKeU5nQSIsImJzIjoiYzMzUXZ3ckNRQXdHY0Z4dmNwUmJqRkF0X29QalhxQ0RPQlJjUk1WTlNNX1FIcTBWZWpta0wtMHoyR3BSRngwRHZ5OThpZGlJNEpnaGczWEFHVUdCVEs2WlNqQjFRcFVqNHl2TGRUUzRyX1ZJRG04ZF9jSEVTU3hYV0VJTUY4d0pBcTNVUWlrRkNEVmg5ZWJ3WHF1WGNtNmFnUDBFX25seEZMUDRWZlJRV3FZejdMaHRBcjQ4Tnd3N2pzeG84a2hQWmRpZDVWX2FmZXR2SzdaaThueURRZThhMkdZeW54S2t4VFhCQXVJOVhEMWpTcEVPNWZqMlIxcnVaTF8zQUEiLCJpZCI6ImZjX0hkV01hZV8tQmJfaDJyb1BnYWlLOFFJXzIifQ%3D%3D"
+    },
+    {
+      "question": "What caused the huge global IT outage?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The huge global IT outage in July 2024 was caused by a faulty software update from cybersecurity firm CrowdStrike, which triggered widespread crashes on millions of computers running Microsoft Windows, affecting major sectors like airlines, healthcare, and finance. The update to CrowdStrike's Falcon security software introduced a bug that caused systems to fail and display the infamous blue screen of death (BSOD), disrupting critical services globally.",
+          "snippet_links": [
+            {
+              "text": "Microsoft",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegQIaxAC"
+            },
+            {
+              "text": "Falcon",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Falcon&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QxccNegQIdRAB"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "a faulty software update from cybersecurity firm CrowdStrike"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Details:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "The Trigger: A buggy update to CrowdStrike's endpoint security software.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "snippet": "The Affected: Millions of Windows PCs, from large corporations to small businesses.",
+              "reference_indexes": [
+                0,
+                7
+              ]
+            },
+            {
+              "snippet": "The Impact: Grounded flights, banking issues, hospital system disruptions, and other major economic impacts.",
+              "reference_indexes": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "snippet": "Not a Cyberattack: CrowdStrike confirmed it was a software error, not a malicious cyberattack, though the effects mimicked one.",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "snippet": "The Fix: The issue was resolved as CrowdStrike deployed fixes and systems were rebooted, but it highlighted significant vulnerabilities in global tech infrastructure.",
+              "reference_indexes": [
+                1,
+                3,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeM9tb0EQqlYhbkuYzyFuRBE34tCf9Ks-RJgUzwgHzr66Qy7_kcoIhAG2&s",
+      "references": [
+        {
+          "title": "2024 CrowdStrike-related IT outages - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages#:~:text=On%2019%20July%202024%2C%20the,and%20%22historic%20in%20scale%22.",
+          "snippet": "On 19 July 2024, the American cybersecurity company CrowdStrike distributed a faulty update to its Falcon Sensor security software...",
+          "source": "Wikipedia",
+          "index": 0
+        },
+        {
+          "title": "What we know about the massive tech outage causing worldwide ...",
+          "link": "https://www.pbs.org/newshour/world/what-we-know-about-the-massive-tech-outage-causing-worldwide-disruptions#:~:text=What%20we%20know%20about%20the%20massive%20tech%20outage%20causing%20worldwide%20disruptions,-World%20Updated%20on&text=NEW%20YORK%20(AP)%20%E2%80%94%20Much,and%20media%20outlets%20off%20air.&text=At%20the%20heart%20of%20the,what%20you%20need%20to%20know.",
+          "snippet": "Jul 19, 2024 — What we know about the massive tech outage causing worldwide disruptions. ... NEW YORK (AP) — Much of the world faced ...",
+          "source": "PBS",
+          "index": 1
+        },
+        {
+          "title": "CrowdStrike outage explained: What caused it and what's next",
+          "link": "https://www.techtarget.com/whatis/feature/Explaining-the-largest-IT-outage-in-history-and-whats-next#:~:text=Published:%2029%20Oct%202024,screen%20of%20death%20(BSOD).",
+          "snippet": "Oct 29, 2024 — Published: 29 Oct 2024. What might be considered the largest IT outage in history was triggered by a botched software ...",
+          "source": "TechTarget",
+          "index": 2
+        },
+        {
+          "title": "Global IT outage: The cyber resilience alarm heard around the world",
+          "link": "https://www.weforum.org/stories/2024/07/global-outage-it-cyber-resilience-alarm-world/#:~:text=What%20caused%20the%20outage,are%20back%20online%20and%20operational.",
+          "snippet": "Jul 24, 2024 — What caused the outage. The disruption was caused by a flawed update to a cloud-based security software of CrowdStrike...",
+          "source": "The World Economic Forum",
+          "index": 3
+        },
+        {
+          "title": "'World’s Biggest IT Outage' Caused by a Cybersecurity Software Update",
+          "link": "https://www.oxfordcorp.com/insights/industry-commentary/worlds-biggest-it-outage-caused-by-a-cybersecurity-software-update/",
+          "snippet": "Jul 23, 2024",
+          "source": "Oxford Global Resources",
+          "index": 4
+        },
+        {
+          "title": "What Caused the Crowdstrike Outage: A Detailed Breakdown - Messageware",
+          "link": "https://www.messageware.com/what-caused-the-crowdstrike-outage-a-detailed-breakdown/",
+          "snippet": "Apr 22, 2025",
+          "source": "Messageware",
+          "index": 5
+        },
+        {
+          "title": "Lessons from the Global IT Outage of July 19, 2024",
+          "link": "https://www.cyberdefensemagazine.com/lessons-from-the-global-it-outage-of-july-19-2024/#:~:text=The%20outage%20was%20triggered%20by,those%20standards%20are%20consistently%20enforced.",
+          "snippet": "Dec 3, 2024 — The outage was triggered by a software update, highlighting the importance of rigorous testing and validation processes...",
+          "source": "Cyber Defense Magazine",
+          "index": 6
+        },
+        {
+          "title": "CrowdStrike, Microsoft Outage: Is Tech Too Vulnerable?",
+          "link": "https://www.georgetown.edu/news/ask-a-professor-crowdstrike-outage/",
+          "snippet": "Jul 25, 2024 — Is Global Tech Infrastructure Too Vulnerable? Professor Responds to CrowdStrike, Microsoft Outage * Last week, travel...",
+          "source": "Georgetown University",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IldoYXQgY2F1c2VkIHRoZSBodWdlIGdsb2JhbCBJVCBvdXRhZ2U/IiwibGsiOiJHaVYzYUdGMElHTmhkWE5sWkNCMGFHVWdhSFZuWlNCbmJHOWlZV3dnYVhRZ2IzVjBZV2RsIiwiYnMiOiJjMzNRdndyQ1FBd0djRnh2Y3BSYmpGQXRfb1BqWHFDRE9CUmNSTVZOU01fUUhxMFZlam1rTC0wejJHcFJGeDBEdnk5OGlkaUk0SmdoZzNYQUdVR0JUSzZaU2pCMVFwVWo0eXZMZFRTNHJfVklEbThkX2NIRVNTeFhXRUlNRjh3SkFxM1VRaWtGQ0RWaDllYndYcXVYY202YWdQMEVfbmx4RkxQNFZmUlFXcVl6N0xodEFyNDhOd3c3anN4bzhraFBaZGlkNVZfYWZldHZLN1ppOG55RFFlOGEyR1l5bnhLa3hUWEJBdUk5WEQxalNwRU81ZmoyUjFydVpMXzNBQSIsImlkIjoiZmNfSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUlfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNFWm9SRTE1YUU1VFJ6QnVWakZ6WkdvNVdGOTBaemR5UkVwMVEzWjNWVzVKWkZkNU9EVXlhR0Z4VmxWa1RETm9aM2RwY2psMFpsUlZObWg0YzI5eGEyTkZRWE5YYUdWUWEzTXlTVWd6Y0hKcFNuaG9lVnBDWTJKcVFSSVhTR1JYVFdGbFh5MUNZbDlvTW5KdlVHZGhhVXM0VVVrYUlrRktTMHhHYlV0emRqSXhaVjlpUldocGEzaFRXakZvWkZOc1dsRlNRMUV6VVhjIiwiZmN2IjoiMyIsImVpIjoiSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUkiLCJxYyI6IkNobHNZWFJsYzNRZ1kzbGlaWEp6WldOMWNtbDBlU0J1WlhkekVBQjlMNVlqUHciLCJxdWVzdGlvbiI6IldoYXQgY2F1c2VkIHRoZSBodWdlIGdsb2JhbCBJVCBvdXRhZ2U%2FIiwibGsiOiJHaVYzYUdGMElHTmhkWE5sWkNCMGFHVWdhSFZuWlNCbmJHOWlZV3dnYVhRZ2IzVjBZV2RsIiwiYnMiOiJjMzNRdndyQ1FBd0djRnh2Y3BSYmpGQXRfb1BqWHFDRE9CUmNSTVZOU01fUUhxMFZlam1rTC0wejJHcFJGeDBEdnk5OGlkaUk0SmdoZzNYQUdVR0JUSzZaU2pCMVFwVWo0eXZMZFRTNHJfVklEbThkX2NIRVNTeFhXRUlNRjh3SkFxM1VRaWtGQ0RWaDllYndYcXVYY202YWdQMEVfbmx4RkxQNFZmUlFXcVl6N0xodEFyNDhOd3c3anN4bzhraFBaZGlkNVZfYWZldHZLN1ppOG55RFFlOGEyR1l5bnhLa3hUWEJBdUk5WEQxalNwRU81ZmoyUjFydVpMXzNBQSIsImlkIjoiZmNfSGRXTWFlXy1CYl9oMnJvUGdhaUs4UUlfMiJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "1FOvkHicxZTbjqJKFIav94OMNzMKeIp2QnYKRMRztafWG8LJAkFQCkX6bh5k7uap9tPsAlHB1t7pZJK9jAXUWvWvOny1fv52LNf-569fZhDs8AtFhWFYQp6HHKOkeVtKwZGrUWvPwb5m_h0d2UpBwyxdMCy2oy8GiiEXOVU2y743RorVa0CpkAxhZVXBxoYonjaYkinS2N8qLfJRwiXDLUm0Mu3bB2UjNEplmmmWRpSyJQHgj5tA_pJEmjYP-LyLI3-YtE8MCskQTsp28hfVi4kkQZKkd5bqPVLiSaZ4nI1AOJbL3Du8uNB97CSTiovDhK4Zf0gASvexD2d_Vmw_dj7MKVwWVE07Pia6xQ7SFy_WbzXAdTdGZ-1z1hYCtiSAdL9I20EDrTUSXiF4YpwAOBEYk86JfxaSWHvRns4RTSQpHRFmaEr1yYOhLM3Ukhcfxyjx0ybtCXg2Vz3ojsbGzIVBVDOXh6mNZb2uQEpTSZzjKbqhy6ZM_0ig1fCVWpyldtsoirtlVJ0fwlK_xDFXZJPDz28pWck9bJ_Zs3NKRLpko6_qnTBud7eIKuCsDJ9Cut8PkL34UzsjC7KnkYU6GTXJdbfuqUlzQLAEYvo-yJ0uD1J9AjL52RAI6Q0XM4scxLuHeBLZjlMhMMgpXCxRQhIksZdZJS-1sxudRclFG1bBKe7pEl0-SR0vNJmgx4M8_OJt0ZgsUDoj-2Wb_YdfABdG75DLoiruVWsxR_25Ue1Cv9Eeuv1l-d0BTH8KUzS9rfqFiqr9H_Bm6i3Pf4QXfgYvFPjP6m16NLd6-5p890DGmRpM4b3V2_DiSmdzg3dyhXfysN7m4OXAJ_Byz-BFH-AV8vBKz-EVBld4SfJNrt4mlyCeUgbeL9fbty_U24Rh4_zIF9_DBj0twu23Y2hpdnEU1Y4O7zMLvCkOi4bfPLrgYxFeb4MXRXd-yJb-wpW7QaQX9mxfCQwcfNci1fDJRTj4VhB9d40QF7aO77G0Ut8sd-B9vzgNVyEyzHXjNKXxJFwX7aiyWTLzBVPX53RvLEJl05ryoxm9tIr11uvwjes4I_g-Nlya37UNpsyPlmNadVbiyux44crU-NMSbWeBGzr0yjCb7nG_qw9q6-Gb2I2mlZFSZxxnN3N9Ydqt92bRMPS1ZFaYFfeL3qQr2qs5Xdj6GssDqWqDIQQiAhoABawpsoGPbE2t62tFY9ZNrVKu6WQ4CqIdW2UK2PVZ5l-Z4MHN",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=1FOvkHicxZTbjqJKFIav94OMNzMKeIp2QnYKRMRztafWG8LJAkFQCkX6bh5k7uap9tPsAlHB1t7pZJK9jAXUWvWvOny1fv52LNf-569fZhDs8AtFhWFYQp6HHKOkeVtKwZGrUWvPwb5m_h0d2UpBwyxdMCy2oy8GiiEXOVU2y743RorVa0CpkAxhZVXBxoYonjaYkinS2N8qLfJRwiXDLUm0Mu3bB2UjNEplmmmWRpSyJQHgj5tA_pJEmjYP-LyLI3-YtE8MCskQTsp28hfVi4kkQZKkd5bqPVLiSaZ4nI1AOJbL3Du8uNB97CSTiovDhK4Zf0gASvexD2d_Vmw_dj7MKVwWVE07Pia6xQ7SFy_WbzXAdTdGZ-1z1hYCtiSAdL9I20EDrTUSXiF4YpwAOBEYk86JfxaSWHvRns4RTSQpHRFmaEr1yYOhLM3Ukhcfxyjx0ybtCXg2Vz3ojsbGzIVBVDOXh6mNZb2uQEpTSZzjKbqhy6ZM_0ig1fCVWpyldtsoirtlVJ0fwlK_xDFXZJPDz28pWck9bJ_Zs3NKRLpko6_qnTBud7eIKuCsDJ9Cut8PkL34UzsjC7KnkYU6GTXJdbfuqUlzQLAEYvo-yJ0uD1J9AjL52RAI6Q0XM4scxLuHeBLZjlMhMMgpXCxRQhIksZdZJS-1sxudRclFG1bBKe7pEl0-SR0vNJmgx4M8_OJt0ZgsUDoj-2Wb_YdfABdG75DLoiruVWsxR_25Ue1Cv9Eeuv1l-d0BTH8KUzS9rfqFiqr9H_Bm6i3Pf4QXfgYvFPjP6m16NLd6-5p890DGmRpM4b3V2_DiSmdzg3dyhXfysN7m4OXAJ_Byz-BFH-AV8vBKz-EVBld4SfJNrt4mlyCeUgbeL9fbty_U24Rh4_zIF9_DBj0twu23Y2hpdnEU1Y4O7zMLvCkOi4bfPLrgYxFeb4MXRXd-yJb-wpW7QaQX9mxfCQwcfNci1fDJRTj4VhB9d40QF7aO77G0Ut8sd-B9vzgNVyEyzHXjNKXxJFwX7aiyWTLzBVPX53RvLEJl05ryoxm9tIr11uvwjes4I_g-Nlya37UNpsyPlmNadVbiyux44crU-NMSbWeBGzr0yjCb7nG_qw9q6-Gb2I2mlZFSZxxnN3N9Ydqt92bRMPS1ZFaYFfeL3qQr2qs5Xdj6GssDqWqDIQQiAhoABawpsoGPbE2t62tFY9ZNrVKu6WQ4CqIdW2UK2PVZ5l-Z4MHN"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
+      "link": "https://thehackernews.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://thehackernews.com/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECBsQAQ",
+      "displayed_link": "https://thehackernews.com",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIxSiRHGOFQ7VhM04sZqlC3c.jpeg",
+      "snippet": "The Hacker News is the top cybersecurity news platform, delivering real-time updates, threat intelligence, data breach reports, expert analysis, ...",
+      "snippet_highlighted_words": [
+        "The Hacker News"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Cyber Attacks",
+            "link": "https://thehackernews.com/search/label/Cyber%20Attack"
+          },
+          {
+            "title": "Vulnerabilities",
+            "link": "https://thehackernews.com/search/label/Vulnerability"
+          },
+          {
+            "title": "Data Breaches",
+            "link": "https://thehackernews.com/search/label/data%20breach"
+          },
+          {
+            "title": "Webinars",
+            "link": "https://thehackernews.com/p/upcoming-hacker-news-webinars.html"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The Hacker News is the top cybersecurity news platform, delivering real-time updates, threat intelligence, data breach reports, expert analysis, ...",
+          "source_info_link": "https://thehackernews.com/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIyD97y3vaU4KRWJjgAu5LGw__ZWadyKyaGcP6xWefbek.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://thehackernews.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fthehackernews.com%2F",
+      "source": "The Hacker News"
+    },
+    {
+      "position": 2,
+      "title": "SecurityWeek: Cybersecurity News, Insights and Analysis",
+      "link": "https://www.securityweek.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.securityweek.com/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECB8QAQ",
+      "displayed_link": "https://www.securityweek.com",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI7QdgVzoqNje00NSrTE0Eto.png",
+      "snippet": "SecurityWeek provides cybersecurity news and information to global enterprises, with expert insights & analysis for IT security professionals.",
+      "snippet_highlighted_words": [
+        "SecurityWeek provides cybersecurity news"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SecurityWeek provides cybersecurity news and information to global enterprises, with expert insights & analysis for IT security professionals.",
+          "source_info_link": "https://www.securityweek.com/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI9tWENx3KjIVQGdRd6cNlwGksSlH9sRB2zvgtiy2ww_q.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.securityweek.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.securityweek.com%2F",
+      "source": "SecurityWeek"
+    },
+    {
+      "position": 3,
+      "title": "Cybersecurity | Latest Cyber Security News",
+      "link": "https://www.reuters.com/technology/cybersecurity/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reuters.com/technology/cybersecurity/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECBgQAQ",
+      "displayed_link": "https://www.reuters.com › technology › cybersecurity",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIy33rAfuCHbGOKCeGbPFGUQ.png",
+      "snippet": "Find latest cybersecurity news from every corner of the globe at Reuters.com, your online source for breaking international news coverage.",
+      "snippet_highlighted_words": [
+        "Reuters.com"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find latest cybersecurity news from every corner of the globe at Reuters.com, your online source for breaking international news coverage.",
+          "source_info_link": "https://www.reuters.com/technology/cybersecurity/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI-2gOEi0gHJxc6gb3FxjLi1HzuUPmuQUhHvDr5aEn3Sn.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reuters.com/technology/cybersecurity/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reuters.com%2Ftechnology%2Fcybersecurity%2F",
+      "source": "Reuters"
+    },
+    {
+      "position": 4,
+      "title": "CyberScoop | Breaking Cybersecurity News, Public Sector ...",
+      "link": "https://cyberscoop.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cyberscoop.com/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECBkQAQ",
+      "displayed_link": "https://cyberscoop.com",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI__cKpJ_WlNfamDH2qJYZ2E.png",
+      "snippet": "CyberScoop delivers up-to-the-minute breaking cybersecurity news and is the leading public sector media company reaching top leaders.",
+      "snippet_highlighted_words": [
+        "CyberScoop delivers up-to-the-minute breaking cybersecurity news"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "CyberScoop delivers up-to-the-minute breaking cybersecurity news and is the leading public sector media company reaching top leaders.",
+          "source_info_link": "https://cyberscoop.com/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIwR-Ayx4CBPn87lGD49G0dpeXQglwovsXm2Tem6RxS4j.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cyberscoop.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcyberscoop.com%2F",
+      "source": "CyberScoop"
+    },
+    {
+      "position": 5,
+      "title": "Cybersecurity Dive: Cybersecurity News and Analysis",
+      "link": "https://www.cybersecuritydive.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cybersecuritydive.com/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECCwQAQ",
+      "displayed_link": "https://www.cybersecuritydive.com",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIwI0C-6B0Fm-t3UETYIcarM.png",
+      "snippet": "Cybersecurity Dive provides in-depth journalism and insight into the most impactful news and trends shaping cybersecurity.",
+      "snippet_highlighted_words": [
+        "Cybersecurity Dive"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Cybersecurity Dive provides in-depth journalism and insight into the most impactful news and trends shaping cybersecurity.",
+          "source_info_link": "https://www.cybersecuritydive.com/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI6kdWPOLgfb9Xy2-lVrjbnM620J8FUZisDv5ZSdaALih.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cybersecuritydive.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cybersecuritydive.com%2F",
+      "source": "Cybersecurity Dive"
+    },
+    {
+      "position": 6,
+      "title": "Dark Reading | Security | Protect The Business",
+      "link": "https://www.darkreading.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.darkreading.com/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECC0QAQ",
+      "displayed_link": "https://www.darkreading.com",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI4PPS2c-eNufIURbmwkyzM8.png",
+      "snippet": "Keep up with the latest cybersecurity threats, newly discovered vulnerabilities, data breach information, and emerging trends. Delivered daily or weekly right ...",
+      "snippet_highlighted_words": [
+        "latest cybersecurity"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Cyberattacks & Data Breaches",
+            "link": "https://www.darkreading.com/cyberattacks-data-breaches"
+          },
+          {
+            "title": "Cybersecurity Careers",
+            "link": "https://www.darkreading.com/cybersecurity-operations/cybersecurity-careers"
+          },
+          {
+            "title": "Cybersecurity Analytics",
+            "link": "https://www.darkreading.com/cybersecurity-analytics"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Keep up with the latest cybersecurity threats, newly discovered vulnerabilities, data breach information, and emerging trends. Delivered daily or weekly right ...",
+          "source_info_link": "https://www.darkreading.com/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIyukNMkX40X6Mhfh8CiIW1z2horfFgz9-8GgoZlQN7ww.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.darkreading.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.darkreading.com%2F",
+      "source": "Dark Reading | Security"
+    },
+    {
+      "position": 7,
+      "title": "Cyber Press : Latest Cyber Security News & Analysis",
+      "link": "https://cyberpress.org/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cyberpress.org/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECCgQAQ",
+      "displayed_link": "https://cyberpress.org",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIwY7Ju009XXFeWQebLE85rs.png",
+      "snippet": "Cyber Press · Microsoft Releases Extended Security Updates for Windows 10 Users · Critical UUID Flaw in Fiber v2 on Go 1.24+ Enables Session Hijacking and CSRF ...",
+      "snippet_highlighted_words": [
+        "Microsoft Releases Extended Security Updates for Windows 10 Users"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Cyber Press · Microsoft Releases Extended Security Updates for Windows 10 Users · Critical UUID Flaw in Fiber v2 on Go 1.24+ Enables Session Hijacking and CSRF ...",
+          "source_info_link": "https://cyberpress.org/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI9bxnFwbPxuPsMMzHJWdhFSrDP-8vlPLJqrl79sVEJos.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cyberpress.org/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcyberpress.org%2F",
+      "source": "Cyber Press"
+    },
+    {
+      "position": 8,
+      "title": "Cyber Threats and Response",
+      "link": "https://www.cisa.gov/topics/cyber-threats-and-response",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cisa.gov/topics/cyber-threats-and-response&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECCkQAQ",
+      "displayed_link": "https://www.cisa.gov › topics › cyber-threats-and-respo...",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIxy3pCtXPYlEneXD04SozwQ.png",
+      "snippet": "CISA tracks and shares information about the latest cybersecurity threats to protect our nation against serious, ever-evolving cyber dangers. Cyber Threats and ...",
+      "snippet_highlighted_words": [
+        "CISA tracks and shares information about the latest cybersecurity threats"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "CISA tracks and shares information about the latest cybersecurity threats to protect our nation against serious, ever-evolving cyber dangers. Cyber Threats and ...",
+          "source_info_link": "https://www.cisa.gov/topics/cyber-threats-and-response",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIwLiqYACGeAaafpVbbJW159bgaJfpUKxg19zFvCzCc3U.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cisa.gov/topics/cyber-threats-and-response&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cisa.gov%2Ftopics%2Fcyber-threats-and-response",
+      "source": "CISA (.gov)"
+    },
+    {
+      "position": 9,
+      "title": "Cybercrime Magazine - Page One For The Cybersecurity ...",
+      "link": "https://cybersecurityventures.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cybersecurityventures.com/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECC4QAQ",
+      "displayed_link": "https://cybersecurityventures.com",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIzZJBVejhDavnH7tEoHrHgk.png",
+      "snippet": "SCAM: Apple Pay Phishing Scheme Steals User Info · NEWS: Cyberattack Strikes Uffizi Museum In Italy · BIZ: Lema AI Raises $24M In Series A Funding Round · HACK: ...",
+      "snippet_highlighted_words": [
+        "SCAM: Apple Pay Phishing Scheme Steals User Info"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SCAM: Apple Pay Phishing Scheme Steals User Info · NEWS: Cyberattack Strikes Uffizi Museum In Italy · BIZ: Lema AI Raises $24M In Series A Funding Round · HACK: ...",
+          "source_info_link": "https://cybersecurityventures.com/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI0Hm2ycF2ZIja87Gkp2iwgGWr2jlX1odmm13h_ZeYjHE.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cybersecurityventures.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcybersecurityventures.com%2F",
+      "source": "Cybercrime Magazine"
+    },
+    {
+      "position": 10,
+      "title": "r/cybersecurity",
+      "link": "https://www.reddit.com/r/cybersecurity/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/cybersecurity/&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4QFnoECCoQAQ",
+      "displayed_link": "1.4M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oI4D8V2iUyPmSgC5rwK_FwWM.png",
+      "snippet": "r/cybersecurity: This subreddit is for discussing cybersecurity topics, research, and emergent threats/findings.",
+      "snippet_highlighted_words": [
+        "cybersecurity topics, research, and emergent threats/findings"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "r/cybersecurity: This subreddit is for discussing cybersecurity topics, research, and emergent threats/findings.",
+          "source_info_link": "https://www.reddit.com/r/cybersecurity/",
+          "icon": "https://serpapi.com/searches/698cd50e73d17566c838780e/images/aM34lte3pf_d1H81PZ-oIy6_mWnWGqBIiX24lG_NtPOxCt4331_XyIKVMtMc3i_a.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/cybersecurity/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fcybersecurity%2F",
+      "source": "Reddit · r/cybersecurity"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest cybersecurity news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+cybersecurity+news+today&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "National cyber security news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=National+cyber+security+news&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=National+cyber+security+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Cyber attack news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cyber+attack+news+today&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Cyber+attack+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Cybersecurity news this week",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cybersecurity+news+this+week&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Cybersecurity+news+this+week"
+    },
+    {
+      "block_position": 1,
+      "query": "Cyber attack news today live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cyber+attack+news+today+live&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Cyber+attack+news+today+live"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent cybersecurity incidents",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+cybersecurity+incidents&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+cybersecurity+incidents"
+    },
+    {
+      "block_position": 1,
+      "query": "Best cybersecurity news sites",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Best+cybersecurity+news+sites&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Best+cybersecurity+news+sites"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest cyber news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+cyber+news&sa=X&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cyber+news"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=10&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8NMDegQICxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=10&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAE",
+      "3": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=20&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAG",
+      "4": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=30&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAI",
+      "5": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=40&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAK",
+      "6": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=50&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAM",
+      "7": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=60&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAO",
+      "8": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=70&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAQ",
+      "9": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=80&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAS",
+      "10": "https://www.google.com/search?q=Latest+cybersecurity+news&sca_esv=5b6dfac1f9c325dc&ei=HdWMae_-Bb_h2roPgaiK8QI&start=90&sa=N&sstk=Af77f_ezy_qc--7Tkw_mJEWo67YFHszxu-X_D83Gc1PepiyXNwIUAJzbXujbsbKWWdOGpRAW4awQ1KR-2sPkBOFgyqaAV-WhX-hYrg&ved=2ahUKEwivge32ktKSAxW_sFYBHQGUIi4Q8tMDegQICxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+cybersecurity+news&start=90"
+    }
+  }
+}

@@ -1,0 +1,910 @@
+{
+  "search_metadata": {
+    "id": "698cd36b5c4bf4e54fb13e6a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/vL12kUCvup7GHwy1RWp7Wg/698cd36b5c4bf4e54fb13e6a.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/vL12kUCvup7GHwy1RWp7Wg/698cd36b5c4bf4e54fb13e6a.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:23 UTC",
+    "processed_at": "2026-02-11 19:07:23 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Audi&oq=official+website+of+Audi&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/vL12kUCvup7GHwy1RWp7Wg/698cd36b5c4bf4e54fb13e6a.html",
+    "total_time_taken": 1.06
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Audi",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Audi",
+    "total_results": 49300000,
+    "time_taken_displayed": 0.3,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is the official Audi website?",
+      "type": "featured_snippet",
+      "snippet": "Audi.com – the international Audi website.",
+      "title": "Audi.com – the international Audi website",
+      "link": "https://www.audi.com/#:~:text=Audi.com%20%E2%80%93%20the%20international%20Audi%20website",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBvZmZpY2lhbCBBdWRpIHdlYnNpdGU/IiwibGsiOiJHaUYzYUdGMElHbHpJSFJvWlNCdlptWnBZMmxoYkNCaGRXUnBJSGRsWW5OcGRHVSIsImJzIjoiYzIyUE1RdkNNQkJHY2Mza2FLUGlWVmVuVEM0U2RCQUVuVE5mbTlRRWFsT1NTUEFYLUxjMXJSU2hydmNlai1fSWhheUZ4Z0RHUTlBS2JGV1owbUFOaDRjMEVGWGhUVkI4OWpxekRjM2pQeEZfUkhJaXVkQ20xRkNpUzJhaFFsQnVDOGVyQU91NktHYzVYY1d4Qk1VOUppZjF5SjRzaEg0Q090VVA4VmdyRDlMWnRqWE5qYk1sbmNjdnh6RW5PNUoxVDBuN3VmYUJnSTJFeWpyTzVqU0xBOFFCLWtTbmt6YyIsImlkIjoiZmNfYk5PTWFZUy1DT0tldzhjUGdKVDA2UTBfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBvZmZpY2lhbCBBdWRpIHdlYnNpdGU%2FIiwibGsiOiJHaUYzYUdGMElHbHpJSFJvWlNCdlptWnBZMmxoYkNCaGRXUnBJSGRsWW5OcGRHVSIsImJzIjoiYzIyUE1RdkNNQkJHY2Mza2FLUGlWVmVuVEM0U2RCQUVuVE5mbTlRRWFsT1NTUEFYLUxjMXJSU2hydmNlai1fSWhheUZ4Z0RHUTlBS2JGV1owbUFOaDRjMEVGWGhUVkI4OWpxekRjM2pQeEZfUkhJaXVkQ20xRkNpUzJhaFFsQnVDOGVyQU91NktHYzVYY1d4Qk1VOUppZjF5SjRzaEg0Q090VVA4VmdyRDlMWnRqWE5qYk1sbmNjdnh6RW5PNUoxVDBuN3VmYUJnSTJFeWpyTzVqU0xBOFFCLWtTbmt6YyIsImlkIjoiZmNfYk5PTWFZUy1DT0tldzhjUGdKVDA2UTBfMSJ9"
+    },
+    {
+      "question": "Which car is better, BMW or Audi?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Neither Audi nor BMW is definitively \"better\"; the choice depends on priorities, with BMW often favored for sporty, driver-focused performance and Audi for sophisticated interiors, comfort, and standard all-wheel-drive (Quattro), though reliability can vary significantly by model and BMW generally leads in dependability studies. Audi excels in interior design, technology integration, and stable handling (great for bad weather), while BMW shines in raw power, precise steering, and a more engaging, RWD-biased driving feel, making it ideal for enthusiasts.",
+          "snippet_links": [
+            {
+              "text": "Quattro",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Quattro&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QxccNegQIbxAB"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Neither Audi nor BMW is definitively \"better\""
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a comprehensive comparison of the driving experience and reliability of both Audi and BMW:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=l7RCaer0QW0&t=588",
+            "thumbnail": "https://i.ytimg.com/vi/l7RCaer0QW0/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lJfBPEmyyEnw1e_PIUyJxr481mOg",
+            "source": "ExoticCar PlayPlace",
+            "date": "Nov 30, 2022"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Choose Audi if you prioritize:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Comfort & Refinement: Smoother, quieter rides and sophisticated cabin ambiance.",
+              "reference_indexes": [
+                5,
+                6
+              ]
+            },
+            {
+              "snippet": "All-Weather Traction: Quattro AWD is often standard and excellent in snow/rain.",
+              "reference_indexes": [
+                5,
+                6
+              ]
+            },
+            {
+              "snippet": "Interior Quality: Upscale materials and user-friendly tech, with strong resale value.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            },
+            {
+              "snippet": "Balanced Driving: A blend of comfort, stability, and power.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Choose BMW if you prioritize:",
+          "reference_indexes": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Performance Driving: Sporty handling, precise steering, and powerful engines."
+            },
+            {
+              "snippet": "Engaging Experience: Rear-wheel-drive dynamics for a more connected feel."
+            },
+            {
+              "snippet": "Brand Prestige: Strong association with driving dynamics and performance."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains why BMW is often considered a top choice for performance enthusiasts:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=C6282vQgOPc&t=538",
+            "thumbnail": "https://i.ytimg.com/vi/C6282vQgOPc/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nQc5dIX_B1jdS-2USqIJ_sYGna7w",
+            "source": "ExoticCar PlayPlace",
+            "date": "Apr 29, 2023"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Differences:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Handling: BMW is generally sportier; Audi offers more stability.",
+              "reference_indexes": [
+                0,
+                6
+              ]
+            },
+            {
+              "snippet": "Technology: Both are advanced, but Audi often standardizes more features like AWD.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "snippet": "Reliability: BMW often scores higher in studies, but specific models vary; Audi has strong points but can face transmission/engine issues.",
+              "reference_indexes": [
+                4,
+                7,
+                8
+              ]
+            },
+            {
+              "snippet": "Value: Audi often leads in luxury brand resale value.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses the reliability factors and potential issues to consider with both brands:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=vtEsXMbz8jc&t=552",
+            "thumbnail": "https://i.ytimg.com/vi/vtEsXMbz8jc/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3koowZu6g1G_EdmHrGnpYfdLIFfXw",
+            "source": "Car Comfy",
+            "date": "Oct 3, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "The Bottom Line: Test drive models from both brands to see which driving style and interior feel best suits you, as the \"better\" car is subjective and depends on your personal needs and driving preferences.",
+          "reference_indexes": [
+            2,
+            6
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "BMW vs Audi",
+          "link": "https://www.reddit.com/r/BMW/comments/yhrkrr/bmw_vs_audi/",
+          "snippet": "Oct 30, 2022",
+          "source": "RReddit · r/BMW",
+          "index": 0
+        },
+        {
+          "title": "Audi Vs. BMW: Choose Your Winner in the Brand Battle | Indy Auto Man",
+          "link": "https://www.indyautoman.com/blog/audi-vs-bmw",
+          "snippet": "Each manufacturer is good at certain points, ahead of the competitor in some bells and whistles, and inferior in others. * If you...",
+          "source": "Indy Auto Man",
+          "index": 1
+        },
+        {
+          "title": "BMW vs Audi - Who Makes The Best Luxury Car?",
+          "link": "https://www.youtube.com/watch?t=612&v=l7RCaer0QW0",
+          "snippet": "Nov 30, 2022 — but those are rare anomalies you generally don't find too many cars with that level of pep. and generally if you're lo...",
+          "source": "YouTube · ExoticCar PlayPlace",
+          "index": 2
+        },
+        {
+          "title": "BMW vs. Audi - Cars US News",
+          "link": "https://cars.usnews.com/cars-trucks/advice/bmw-vs-audi#:~:text=Winner:%20Audi,takes%20some%20time%20to%20master.",
+          "snippet": "Oct 20, 2023 — Winner: Audi. The Audi A4 dominates the compact segment with fantastic handling and performance, an upscale interior a...",
+          "source": "U.S. News & World Report",
+          "index": 3
+        },
+        {
+          "title": "BMW vs. Audi | Compare Luxury Models at BMW of Tenafly",
+          "link": "https://www.bmwoftenafly.com/bmw-model-comparisons/bmw-vs-audi/#:~:text=BMW%20has%20been%20known%20for,others%20were%20scored%20below%20average.",
+          "snippet": "BMW has been known for its reliability over Audi for years. In fact, recently, every BMW has received an above average predicted r...",
+          "source": "BMW of Tenafly",
+          "index": 4
+        },
+        {
+          "title": "Luxury Car Comparison: Audi VS BMW Which is Better? - Audi Freehold",
+          "link": "https://www.audifreehold.com/en/inventory/new/audi-vs-bmw/#:~:text=Crash%20Test%20Ratings:%20Both%20brands,Fuel%20Efficiency",
+          "snippet": "Crash Test Ratings: Both brands score highly in safety, but Audi's commitment to standardizing advanced safety tech gives it an ed...",
+          "source": "Audi Freehold",
+          "index": 5
+        },
+        {
+          "title": "BMW vs Audi- Which One Should You Choose? - NewCarsOnline",
+          "link": "https://www.newcarsonline.co.uk/blog/a-comprehensive-comparison-bmw-vs-audi-which-one-should-you-choose/#:~:text=When%20it%20comes%20to%20performance,may%20be%20the%20better%20choice.",
+          "snippet": "Apr 26, 2023 — When it comes to performance, BMW is known for its sporty handling and precise steering, while Audi is known for its s...",
+          "source": "NewCarsOnline",
+          "index": 6
+        },
+        {
+          "title": "BMW vs. Audi: A Deep Dive into Reliability",
+          "link": "https://www.rallyebmw.com/bmw-vs-audi-deep-dive-reliability/#:~:text=J.D.%20Power:%20Recent%20dependability%20studies,trailed%20within%20the%20luxury%20segment.",
+          "snippet": "Aug 31, 2025 — J.D. Power: Recent dependability studies frequently show BMW ranking higher among luxury brands, with fewer problems p...",
+          "source": "Rallye BMW",
+          "index": 7
+        },
+        {
+          "title": "BMW vs Audi Reliability. Who wins?",
+          "link": "https://www.youtube.com/watch?t=416&v=vtEsXMbz8jc",
+          "snippet": "Oct 3, 2025 — this gives BMW a slim statistical edge but that advantage quickly evaporates if you are unlucky enough to buy an N63 po...",
+          "source": "YouTube · Car Comfy",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaGljaCBjYXIgaXMgYmV0dGVyLCBCTVcgb3IgQXVkaT8iLCJsayI6IkdoOTNhR2xqYUNCallYSWdhWE1nWW1WMGRHVnlJR0p0ZHlCdmNpQmhkV1JwIiwiYnMiOiJjMjJQTVF2Q01CQkdjYzNrYUtQaVZWZW5UQzRTZEJBRW5UTmZtOVFFYWxPU1NQQVgtTGMxclJTaHJ2Y2VqLV9JaGF5RnhnREdROUFLYkZXWjBtQU5oNGMwRUZYaFRWQjg5anF6RGMzalB4Rl9SSElpdWRDbTFGQ2lTMmFoUWxCdUM4ZXJBT3U2S0djNVhjV3hCTVU5SmlmMXlKNHNoSDRDT3RVUDhWZ3JEOUxadGpYTmpiTWxuY2N2eHpFbk81SjFUMG43dWZhQmdJMkV5anJPNWpTTEE4UUIta1Nua3pjIiwiaWQiOiJmY19iTk9NYVlTLUNPS2V3OGNQZ0pUMDZRMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaGljaCBjYXIgaXMgYmV0dGVyLCBCTVcgb3IgQXVkaT8iLCJsayI6IkdoOTNhR2xqYUNCallYSWdhWE1nWW1WMGRHVnlJR0p0ZHlCdmNpQmhkV1JwIiwiYnMiOiJjMjJQTVF2Q01CQkdjYzNrYUtQaVZWZW5UQzRTZEJBRW5UTmZtOVFFYWxPU1NQQVgtTGMxclJTaHJ2Y2VqLV9JaGF5RnhnREdROUFLYkZXWjBtQU5oNGMwRUZYaFRWQjg5anF6RGMzalB4Rl9SSElpdWRDbTFGQ2lTMmFoUWxCdUM4ZXJBT3U2S0djNVhjV3hCTVU5SmlmMXlKNHNoSDRDT3RVUDhWZ3JEOUxadGpYTmpiTWxuY2N2eHpFbk81SjFUMG43dWZhQmdJMkV5anJPNWpTTEE4UUIta1Nua3pjIiwiaWQiOiJmY19iTk9NYVlTLUNPS2V3OGNQZ0pUMDZRMF8xIn0%3D"
+    },
+    {
+      "question": "Why are Audi sales dropping?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Audi sales have declined due to intense competition, particularly from Chinese EV brands, U.S. tariffs impacting import costs, internal restructuring challenges, and some customer dissatisfaction with overly digital interiors and a perceived dated lineup, though the company expects new models to help in 2026. Key factors include market pressures in China and North America, increased prices from tariffs, and a lagging response to the EV market, affecting major models like the Q5.",
+          "snippet_highlighted_words": [
+            "intense competition, particularly from Chinese EV brands, U.S. tariffs impacting import costs, internal restructuring challenges, and some customer dissatisfaction with overly digital interiors and a perceived dated lineup"
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            4,
+            6,
+            9,
+            10
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Market & Competition"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "China:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=China&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QxccNegUI1QEQAQ",
+              "snippet": "Struggling against local brands offering advanced EVs with better tech, range, and charging, leading to significant sales drops.",
+              "reference_indexes": [
+                4,
+                10
+              ]
+            },
+            {
+              "title": "USA:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=USA&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QxccNegUI9AEQAQ",
+              "snippet": "Vulnerable to U.S. tariffs due to lack of local production, increasing costs for imported models like the Q5, and strong competition from BMW and Mercedes.",
+              "reference_indexes": [
+                2,
+                3,
+                4,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Product & Technology"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "EV Lag:",
+              "snippet": "Audi has faced challenges establishing a strong presence in the competitive electric vehicle market.",
+              "reference_indexes": [
+                4,
+                10
+              ]
+            },
+            {
+              "title": "Interior Design:",
+              "snippet": "Some customers find the overreliance on screens and touch controls in modern interiors frustrating, preferring physical buttons.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            },
+            {
+              "title": "Dated Lineup:",
+              "snippet": "Certain models, like the Q5, were seen as aging, though new refreshes are planned.",
+              "reference_indexes": [
+                0,
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Financial & Strategy"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Tariffs & Costs: U.S. tariffs significantly increased costs, forcing Audi to absorb them initially, hurting profits.",
+              "reference_indexes": [
+                2,
+                4,
+                8
+              ]
+            },
+            {
+              "snippet": "Restructuring: Ongoing internal restructuring adds to financial pressures.",
+              "reference_indexes": [
+                0,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Outlook"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Audi anticipates an upward trend in 2026, driven by new and refreshed models, improved EV offerings, and a return to more traditional interior designs with physical buttons.",
+              "reference_indexes": [
+                0,
+                4,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Audi lowers revenue projections, citing tariffs and ongoing sales declines",
+          "link": "https://news.dealershipguy.com/p/audi-lowers-revenue-projections-citing-tariffs-and-ongoing-sales-declines-2025-07-29",
+          "snippet": "Jul 29, 2025",
+          "source": "Car Dealership Guy News",
+          "index": 0
+        },
+        {
+          "title": "27%, Q8 -24%, and Audi's best-seller, the Q5, dropped 23%. Ouch. How about the rest of the lineup? The recently redesigned Q3 was up 45% and the A5, A6, and Q4 all saw modest gains, but not enough to counter the sales slide elsewhere. So folks, what's happening? Has Audi lost the plot? If so, what do they need in the lineup to turn the tide?",
+          "link": "https://www.facebook.com/theautobuyersguide/posts/audi-seems-to-have-a-sales-problem-in-2024-their-sales-dropped-14-vs-2023-down-b/1168925174601706/",
+          "snippet": "Jan 13, 2025",
+          "source": "Facebook · Auto Buyers Guide",
+          "index": 1
+        },
+        {
+          "title": "Audi misses sales target despite strong end to the year - Reuters",
+          "link": "https://www.reuters.com/business/audis-deliveries-decline-2025-2026-01-14/#:~:text=VW's%20premium%20brand%20registers%202.9,lowered%20to%2015%25%20in%20August.",
+          "snippet": "Jan 14, 2026 — VW's premium brand registers 2.9% annual sales decline. Audi hit hard by US tariffs and Chinese competition. Points to...",
+          "source": "Reuters",
+          "index": 2
+        },
+        {
+          "title": "Audi resists U.S. price hikes as 19% sales drop adds to tariff woe",
+          "link": "https://www.detroitnews.com/story/business/autos/2025/07/03/audi-resists-u-s-price-hikes-as-19-sales-drop-adds-to-tariff-woe/84458678007/#:~:text=Volkswagen%20AG's%20Audi%20won't,and%20sophisticated%20in%2Dcar%20technology.",
+          "snippet": "Jul 3, 2025 — Volkswagen AG's Audi won't increase prices in the US in July after its sales there nosedived in the second quarter. The...",
+          "source": "The Detroit News",
+          "index": 3
+        },
+        {
+          "title": "Audi profits plummet in 2025 as Sales in China and the USA Fall Fast",
+          "link": "https://www.youtube.com/watch?t=63&v=3uDfA3Y-JIc",
+          "snippet": "Jul 30, 2025 — below audi well the news it's not good profits plummeted by 38%. in the first. half of the year Audi are blaming high ...",
+          "source": "YouTube · The Electric Viking",
+          "index": 4
+        },
+        {
+          "title": "Audi USA sales for 2025 - Guess how bad - Reddit",
+          "link": "https://www.reddit.com/r/Audi/comments/1q5zm3s/audi_usa_sales_for_2025_guess_how_bad/",
+          "snippet": "Jan 7, 2026 — * winkman. • 1mo ago. Right because their driving dynamics are still on point, which is their main selling point. As o...",
+          "source": "Reddit",
+          "index": 5
+        },
+        {
+          "title": "Audi Sales Fall in 2025 As BMW and Mercedes Win Again",
+          "link": "https://www.autoblog.com/news/audi-sales-fall-in-2025-as-bmw-and-mercedes-win-again#:~:text=Audi%20says%20that%20its%20newest,losing%20to%20BMW%20and%20Mercedes.",
+          "snippet": "Jan 15, 2026 — Audi says that its newest vehicles should help improve the outlook this year, with March Schubert, Member of the Board...",
+          "source": "Autoblog",
+          "index": 6
+        },
+        {
+          "title": "BMW Vs. Audi Sales In 2025 So Far - Autoblog",
+          "link": "https://www.autoblog.com/news/bmw-vs-audi-sales-in-2025#:~:text=Core%20BMW%20Models%20Easily%20Outselling%20Audi%20Equivalents&text=BMW's%20best%2Dselling%20model%20in,and%202%20Series%20Gran%20Coupe).",
+          "snippet": "Jul 3, 2025 — Core BMW Models Easily Outselling Audi Equivalents ... BMW's best-selling model in 2025 so far is the X5, with 33,588 u...",
+          "source": "Autoblog",
+          "index": 7
+        },
+        {
+          "title": "From Bad to Worse: Audi Suffers 14.4% Drop After Last Year's 75 ...",
+          "link": "https://www.youtube.com/watch?t=84&v=RVlB7NKdkp0",
+          "snippet": "May 9, 2025 — are going to put them into the red. and I think that's already happened let's be honest let's be realistic audi hasn't ...",
+          "source": "YouTube · The Electric Viking",
+          "index": 8
+        },
+        {
+          "title": "Audi Car Deliveries Fall as Demand Hit by Geopolitical and Economic ...",
+          "link": "https://www.wsj.com/business/autos/audi-car-deliveries-fall-as-demand-hit-by-geopolitical-and-economic-challenges-5dd36ca9#:~:text=Quick%20Summary,German%20markets%20showed%20mixed%20results.",
+          "snippet": "Jan 14, 2026 — Quick Summary. Audi's full-year car deliveries dropped 2.9% in 2025, totaling 1.62 million vehicles, due to competitio...",
+          "source": "The Wall Street Journal",
+          "index": 9
+        },
+        {
+          "title": "THE AUDI COLLAPSE: Why Massive Dealerships are Suddenly Closing ...",
+          "link": "https://www.youtube.com/watch?t=323&v=-E9wCgZaSv0",
+          "snippet": "Jan 30, 2026 — 19,000 the new version. that is the equivalent of a 50% discount 50% where's the prestige in the brand. the brand Myst...",
+          "source": "YouTube · The Electric Viking",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaHkgYXJlIEF1ZGkgc2FsZXMgZHJvcHBpbmc/IiwibGsiOiJHaHQzYUhrZ1lYSmxJR0YxWkdrZ2MyRnNaWE1nWkhKdmNIQnBibWMiLCJicyI6ImMyMlBNUXZDTUJCR2NjM2thS1BpVlZlblRDNFNkQkFFblROZm05UUVhbE9TU1BBWC1MYzFyUlNocnZjZWotX0loYXlGeGdER1E5QUtiRldaMG1BTmg0YzBFRlhoVFZCODlqcXpEYzNqUHhGX1JISWl1ZENtMUZDaVMyYWhRbEJ1QzhlckFPdTZLR2M1WGNXeEJNVTlKaWYxeUo0c2hINENPdFVQOFZnckQ5TFp0alhOamJNbG5jY3Z4ekVuTzVKMVQwbjd1ZmFCZ0kyRXlqck81alNMQThRQi1rU25remMiLCJpZCI6ImZjX2JOT01hWVMtQ09LZXc4Y1BnSlQwNlEwXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaHkgYXJlIEF1ZGkgc2FsZXMgZHJvcHBpbmc%2FIiwibGsiOiJHaHQzYUhrZ1lYSmxJR0YxWkdrZ2MyRnNaWE1nWkhKdmNIQnBibWMiLCJicyI6ImMyMlBNUXZDTUJCR2NjM2thS1BpVlZlblRDNFNkQkFFblROZm05UUVhbE9TU1BBWC1MYzFyUlNocnZjZWotX0loYXlGeGdER1E5QUtiRldaMG1BTmg0YzBFRlhoVFZCODlqcXpEYzNqUHhGX1JISWl1ZENtMUZDaVMyYWhRbEJ1QzhlckFPdTZLR2M1WGNXeEJNVTlKaWYxeUo0c2hINENPdFVQOFZnckQ5TFp0alhOamJNbG5jY3Z4ekVuTzVKMVQwbjd1ZmFCZ0kyRXlqck81alNMQThRQi1rU25remMiLCJpZCI6ImZjX2JOT01hWVMtQ09LZXc4Y1BnSlQwNlEwXzEifQ%3D%3D"
+    },
+    {
+      "question": "What does Audi stand for?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "\"Audi\" means \"listen!\" in Latin, derived from the German surname of founder August Horch, as horch means \"listen\" in German, and he needed a new name for his car company after leaving his first one. The brand name embodies this concept, and the famous four rings symbolize the 1932 merger of four German automakers (Horch, Audi, DKW, and Wanderer) to form Auto Union, the precursor to modern Audi.",
+          "snippet_highlighted_words": [
+            "\"listen!\"",
+            "in Latin"
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Origin of the Name:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "August Horch:",
+              "snippet": "The founder of the original Horch company, his surname means \"listen\" or \"hark\" in German.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Legal Restriction:",
+              "snippet": "After leaving his first company, Horch couldn't use his own name for his new venture.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            },
+            {
+              "title": "Latin Translation:",
+              "snippet": "A business partner's son suggested translating \"Horch\" into Latin, resulting in \"Audi\" (imperative of audire, \"to hear\").",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Official Registration:",
+              "snippet": "The name Audi Automobilwerke GmbH was registered in Zwickau, Germany, in 1910.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "The Four Rings:",
+          "reference_indexes": [
+            0,
+            3
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "The iconic four rings represent the four companies that united to form Auto Union: Horch, Audi, DKW, and Wanderer."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In essence, the name Audi is a clever linguistic play on its founder's name, meaning \"listen,\" symbolizing innovation and a call to attention in the automotive world.",
+          "reference_indexes": [
+            1,
+            5
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Audi - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Audi#:~:text=The%20company%20name%20is%20based,h.c.",
+          "snippet": "The company name is based on the Latin translation of the surname of the founder, August Horch. Horch, meaning 'listen' in German,",
+          "source": "Wikipedia",
+          "index": 0
+        },
+        {
+          "title": "History of the Four Rings | Audi MediaCenter",
+          "link": "https://www.audi-mediacenter.com/en/press-releases/history-of-the-four-rings-4093#:~:text=After%20parting%20company%20from%20Horch,followed%20suit%20in%20subsequent%20years.",
+          "snippet": "After parting company from Horch Motorwagenwerke AG, August Horch established a new company in 1909, again with the declared aim o...",
+          "source": "Audi MediaCenter",
+          "index": 1
+        },
+        {
+          "title": "The history of AUDI AG",
+          "link": "https://www.audi.com/en/company/profile/audi-tradition/company-history/#:~:text=In%201902%2C%20Horch%20relocated%20his,name%20while%20doing%20his%20homework.",
+          "snippet": "In 1902, Horch relocated his company to Reichenbach in Saxony. And in 1904, he registered it as a joint-stock company and moved to...",
+          "source": "Audi.com",
+          "index": 2
+        },
+        {
+          "title": "What’s the Meaning Behind the Audi Logo? - Audi Silver Spring",
+          "link": "https://news.audisilverspring.com/article/whats-the-meaning-behind-audi-s-four-rings#:~:text=The%20Auto%20Union&text=The%20first%20ring%20was%20for,changed%20over%20to%20building%20cars.",
+          "snippet": "The Auto Union ... The first ring was for the original company in the union, a German auto manufacturer called Horch that was foun...",
+          "source": "Audi Silver Spring",
+          "index": 3
+        },
+        {
+          "title": "What Does Audi Mean? | History of Audi - The Rusnak Auto Group",
+          "link": "https://www.rusnakcars.com/manufacturer-information/what-does-audi-mean/#:~:text=It's%20said%20that%20his%20son,hark%E2%80%9D%20or%20%E2%80%9Chear.%E2%80%9D",
+          "snippet": "It's said that his son, who studied Latin, was the one who came up with the name “Audi.” Meaning “to listen,” Audi was of a simila...",
+          "source": "The Rusnak Auto Group",
+          "index": 4
+        },
+        {
+          "title": "Audi Baby Name Meaning, Origin, Popularity Insights - Momcozy",
+          "link": "https://momcozy.com/blogs/baby-names/audi#:~:text=similar%20to%20Audi-,1.,company%20expanded%20beyond%20German%20borders.",
+          "snippet": "1. Audi name meaning and origin. The name Audi originates from the Latin translation of the surname of its founder, August Horch.",
+          "source": "Momcozy",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaGF0IGRvZXMgQXVkaSBzdGFuZCBmb3I/IiwibGsiOiJHaGwzYUdGMElHUnZaWE1nWVhWa2FTQnpkR0Z1WkhNZ1ptOXkiLCJicyI6ImMyMlBNUXZDTUJCR2NjM2thS1BpVlZlblRDNFNkQkFFblROZm05UUVhbE9TU1BBWC1MYzFyUlNocnZjZWotX0loYXlGeGdER1E5QUtiRldaMG1BTmg0YzBFRlhoVFZCODlqcXpEYzNqUHhGX1JISWl1ZENtMUZDaVMyYWhRbEJ1QzhlckFPdTZLR2M1WGNXeEJNVTlKaWYxeUo0c2hINENPdFVQOFZnckQ5TFp0alhOamJNbG5jY3Z4ekVuTzVKMVQwbjd1ZmFCZ0kyRXlqck81alNMQThRQi1rU25remMiLCJpZCI6ImZjX2JOT01hWVMtQ09LZXc4Y1BnSlQwNlEwXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk16UkZOa0ZWZFcxeFVtNVJSMkp4TW5aQk9VaGFMVzQzUzJKeU5VeENUbVJtWkdSamVVdFNVVzQzVlRGQ1NHcFBSVkZLTmxSek1HdGFlVmRHVjI0NFZ6UnlhMVZhV0RVNVVHZHRNbnBtVW1ObmJuSTVZVmQ0YWs5V1VSSVhZazVQVFdGWlV5MURUMHRsZHpoalVHZEtWREEyVVRBYUlrRktTMHhHYlVwU1JWWnFjRFoyZUhweE5EVk9XbGxSYTNOSGIzQmpSRWQ1TkZFIiwiZmN2IjoiMyIsImVpIjoiYk5PTWFZUy1DT0tldzhjUGdKVDA2UTAiLCJxYyI6IkNoaHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0YxWkdrUUFIM0tqMmdfIiwicXVlc3Rpb24iOiJXaGF0IGRvZXMgQXVkaSBzdGFuZCBmb3I%2FIiwibGsiOiJHaGwzYUdGMElHUnZaWE1nWVhWa2FTQnpkR0Z1WkhNZ1ptOXkiLCJicyI6ImMyMlBNUXZDTUJCR2NjM2thS1BpVlZlblRDNFNkQkFFblROZm05UUVhbE9TU1BBWC1MYzFyUlNocnZjZWotX0loYXlGeGdER1E5QUtiRldaMG1BTmg0YzBFRlhoVFZCODlqcXpEYzNqUHhGX1JISWl1ZENtMUZDaVMyYWhRbEJ1QzhlckFPdTZLR2M1WGNXeEJNVTlKaWYxeUo0c2hINENPdFVQOFZnckQ5TFp0alhOamJNbG5jY3Z4ekVuTzVKMVQwbjd1ZmFCZ0kyRXlqck81alNMQThRQi1rU25remMiLCJpZCI6ImZjX2JOT01hWVMtQ09LZXc4Y1BnSlQwNlEwXzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Audi | Luxury sedans, SUVs, convertibles, electric vehicles ...",
+      "link": "https://www.audiusa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.audiusa.com/&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QFnoECB8QAQ",
+      "displayed_link": "https://www.audiusa.com",
+      "favicon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz0u5H4zwVPz__79nUqdm4mU.png",
+      "snippet": "Explore the full lineup of Audi Sport, SUVs, sedans, e-tron models & more. Build your own, search inventory and explore current special offers.",
+      "snippet_highlighted_words": [
+        "Audi"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Models",
+            "link": "https://www.audiusa.com/en/models/",
+            "snippet": "Explore the current Audi model lineup - Sedans, SUVs ..."
+          },
+          {
+            "title": "SUV models",
+            "link": "https://www.audiusa.com/en/models/suv-models/",
+            "snippet": "Explore Audi's full line of luxury SUV models and specs ..."
+          },
+          {
+            "title": "Contact us",
+            "link": "https://www.audiusa.com/en/support/contact-us/",
+            "snippet": "Find contact information for Audi Customer Support, Financial ..."
+          },
+          {
+            "title": "About myAudi",
+            "link": "https://www.audiusa.com/en/about-myaudi/",
+            "snippet": "Whether you're awaiting your new Audi, enjoying your current ride ..."
+          },
+          {
+            "title": "National Audi Offers",
+            "link": "https://www.audiusa.com/en/offers/",
+            "snippet": "National Audi Offers. Enter your ZIP code to browse available ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explore the full lineup of Audi Sport, SUVs, sedans, e-tron models & more. Build your own, search inventory and explore current special offers.",
+          "source_info_link": "https://www.audiusa.com/",
+          "icon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9ozz1D2zWmjTUm0RhyhqXTmMj4G4qjdKl3z-3DVh2FLqev.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.audiusa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.audiusa.com%2F",
+      "source": "Audi"
+    },
+    {
+      "position": 2,
+      "title": "Audi.com – the international Audi website",
+      "link": "https://www.audi.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.audi.com/&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QFnoECBYQAQ",
+      "displayed_link": "https://www.audi.com",
+      "favicon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9ozyQaP03pA3LJQritRQVKDAk.png",
+      "snippet": "Sporty, luxurious, or compact – at Audi you will find the right vehicle for every requirement. Discover and configure our series models now.",
+      "snippet_highlighted_words": [
+        "at Audi you will find the right vehicle for every requirement"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sporty, luxurious, or compact – at Audi you will find the right vehicle for every requirement. Discover and configure our series models now.",
+          "source_info_link": "https://www.audi.com/",
+          "icon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz_nJoUc_PaocWJJv9OprcL0PzFz7_lBsCU9DMkc0najK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.audi.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.audi.com%2F",
+      "source": "Audi.com"
+    },
+    {
+      "position": 3,
+      "title": "Audi models",
+      "link": "https://www.audi-mediacenter.com/en/models-4",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.audi-mediacenter.com/en/models-4&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QFnoECBwQAQ",
+      "displayed_link": "https://www.audi-mediacenter.com › models-4",
+      "favicon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9ozwoPeFlMdbo5bPx77eJLJlE.png",
+      "snippet": "Find all MediaInfos, pictures, videos and other media content on all currently available Audi models for media and private use.",
+      "snippet_highlighted_words": [
+        "currently available Audi models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find all MediaInfos, pictures, videos and other media content on all currently available Audi models for media and private use.",
+          "source_info_link": "https://www.audi-mediacenter.com/en/models-4",
+          "icon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz2C6xe336NAYwPh94mN_8tHbbO3AV36YT_J_sfrUOmqp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.audi-mediacenter.com/en/models-4&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.audi-mediacenter.com%2Fen%2Fmodels-4",
+      "source": "Audi MediaCenter"
+    },
+    {
+      "position": 4,
+      "title": "Audi collection",
+      "link": "https://www.audicollectionusa.com/audi-retail",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.audicollectionusa.com/audi-retail&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QFnoECBkQAQ",
+      "displayed_link": "https://www.audicollectionusa.com › audi-retail",
+      "favicon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9ozxne4yP1fXxrl2CfEqoymzs.png",
+      "snippet": "Style inspired by performance. Gear that carries the S line spirit means crafted design, confident character, and performance that's unmistakably Audi.",
+      "snippet_highlighted_words": [
+        "Audi"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Style inspired by performance. Gear that carries the S line spirit means crafted design, confident character, and performance that's unmistakably Audi.",
+          "source_info_link": "https://www.audicollectionusa.com/audi-retail",
+          "icon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz5pTT5PL2Veab6ammE_DC59NzvXO31Nt0mtk6xc8lSqx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.audicollectionusa.com/audi-retail&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.audicollectionusa.com%2Faudi-retail",
+      "source": "audicollectionusa.com"
+    },
+    {
+      "position": 5,
+      "title": "Audi Owner's Manual",
+      "link": "https://ownersmanual.audi.com/home/en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ownersmanual.audi.com/home/en_US&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QFnoECEYQAQ",
+      "displayed_link": "https://ownersmanual.audi.com › home › en_US",
+      "favicon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz9pV_kOQkQenj5_-6TKDn4A.png",
+      "snippet": "Discover the digital Owner's Manual for your Audi at ownersmanual.audi.com. Quickly and easily find all information you need to make the most of your Audi.",
+      "snippet_highlighted_words": [
+        "ownersmanual.audi.com"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the digital Owner's Manual for your Audi at ownersmanual.audi.com. Quickly and easily find all information you need to make the most of your Audi.",
+          "source_info_link": "https://ownersmanual.audi.com/home/en_US",
+          "icon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz23p2yhH4VXIgJU5xTTvQ7_QsZixzeOvKYKYiNWsCOwE.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ownersmanual.audi.com/home/en_US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fownersmanual.audi.com%2Fhome%2Fen_US",
+      "source": "Audi Owner's Manual"
+    },
+    {
+      "position": 6,
+      "title": "Audi connect: Login",
+      "link": "https://myaudiconnect.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://myaudiconnect.com/&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QFnoECEQQAQ",
+      "displayed_link": "https://myaudiconnect.com",
+      "favicon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz53wmNYhxbSVLgYcn4V0lpY.png",
+      "snippet": "Audi connect with Google Earth satellite imagery is your guide to places of interest, travel information, weather reports, fuel prices and more.",
+      "snippet_highlighted_words": [
+        "Audi connect"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Audi connect with Google Earth satellite imagery is your guide to places of interest, travel information, weather reports, fuel prices and more.",
+          "source_info_link": "https://myaudiconnect.com/",
+          "icon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz5_vsovFANSwAXuVcIS3drcOCTk2NF56NRUfcRhgRXxe.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://myaudiconnect.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmyaudiconnect.com%2F",
+      "source": "Login - Audi connect"
+    },
+    {
+      "position": 7,
+      "title": "Life. Style. Audi collection.",
+      "link": "https://audi-collection.com/en/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://audi-collection.com/en/&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0QFnoECEEQAQ",
+      "displayed_link": "https://audi-collection.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz73IKxS63uN_7n523OfjCoY.png",
+      "snippet": "Discover the variety of the Audi collection with high-quality and special items for every occasion. Immerse yourself in the four worlds of the Audi…",
+      "snippet_highlighted_words": [
+        "Audi collection"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the variety of the Audi collection with high-quality and special items for every occasion. Immerse yourself in the four worlds of the Audi…",
+          "source_info_link": "https://audi-collection.com/en/",
+          "icon": "https://serpapi.com/searches/698cd36b5c4bf4e54fb13e6a/images/0fBvlVbTAqTn7jUNeC9oz--omEQsgGfoX4Sc9khL5JObLO8ydQHUbm3TIE6xrov8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://audi-collection.com/en/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Faudi-collection.com%2Fen%2F",
+      "source": "Audi collection Shop"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Audi models list with pictures",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+models+list+with+pictures&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+models+list+with+pictures"
+    },
+    {
+      "block_position": 1,
+      "query": "Audi Europe",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+Europe&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+Europe"
+    },
+    {
+      "block_position": 1,
+      "query": "Audi International",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+International&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+International"
+    },
+    {
+      "block_position": 1,
+      "query": "Audi brand",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+brand&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+brand"
+    },
+    {
+      "block_position": 1,
+      "query": "Audi us",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+us&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+us"
+    },
+    {
+      "block_position": 1,
+      "query": "Audi configurator usa",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+configurator+usa&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+configurator+usa"
+    },
+    {
+      "block_position": 1,
+      "query": "Audi models list and prices",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+models+list+and+prices&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+models+list+and+prices"
+    },
+    {
+      "block_position": 1,
+      "query": "Audi company full name",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Audi+company+full+name&sa=X&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Audi+company+full+name"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=10&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8NMDegQIDRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=10&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAE",
+      "3": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=20&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAG",
+      "4": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=30&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAI",
+      "5": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=40&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAK",
+      "6": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=50&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAM",
+      "7": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=60&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAO",
+      "8": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=70&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAQ",
+      "9": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=80&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAS",
+      "10": "https://www.google.com/search?q=official+website+of+Audi&sca_esv=5b6dfac1f9c325dc&ei=bNOMaYS-COKew8cPgJT06Q0&start=90&sa=N&sstk=Af77f_e73tcpm_t_kjntXrqN6Ab3ErI0WANIVtwIhbnRt_NmpdYQ3FhkAfkyrJGdbXPGDYWhoBPxXzhtEghRIMyLkBDyvcblb9NVWg&ved=2ahUKEwiEpLOokdKSAxViz_ACHQAKPd0Q8tMDegQIDRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Audi&start=90"
+    }
+  }
+}

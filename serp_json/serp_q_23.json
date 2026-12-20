@@ -1,0 +1,377 @@
+{
+  "search_metadata": {
+    "id": "698cd3759f070018aa93819b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/fL1kKD0IXHtIVXnqfDN-qg/698cd3759f070018aa93819b.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/fL1kKD0IXHtIVXnqfDN-qg/698cd3759f070018aa93819b.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:33 UTC",
+    "processed_at": "2026-02-11 19:07:33 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Netflix&oq=official+website+of+Netflix&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/fL1kKD0IXHtIVXnqfDN-qg/698cd3759f070018aa93819b.html",
+    "total_time_taken": 3.02
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Netflix",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Netflix",
+    "total_results": 994000000,
+    "time_taken_displayed": 0.39,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is the official website for Netflix?",
+      "type": "featured_snippet",
+      "snippet": "Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.",
+      "title": "Netflix - Watch TV Shows Online, Watch Movies Online",
+      "link": "https://www.netflix.com/#:~:text=Sign%20in%20with%20your%20Netflix,media%20players%20and%20game%20consoles.",
+      "source_logo": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/UUUr4Xk_P4DgRI33zjR9NznTYxMZOrTV4n7cHKXTRSY.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBmb3IgTmV0ZmxpeD8iLCJsayI6IkdpaDNhR0YwSUdseklIUm9aU0J2Wm1acFkybGhiQ0IzWldKemFYUmxJR1p2Y2lCdVpYUm1iR2w0IiwiYnMiOiJjNFhQelFxQ1FCREFjYm91QkIzTjAwQWZmaHg5QWE5NWthQkQ0RzFiUnh5d1hYREg3RUY2amg2Z3Awc3lKUV9WZGZqTjduOUVKb0pqS1JuSUFwY0lwaWhJa2F5Z3haTWxSaWhNRFNseVVkRTFkbTVwRkxwLS04X3Izb3RNaER2VFFtNGdBV1UwUzhYRFc2QWF5LWFNTlZpc0w2UXdkaDd6S0hDOXNsdGdNM0w5aFl1RDhKSlhRbzBndTZtbTd1T2NyREtONWtsMTVMdGItazJINEwxWWo4RlNLYlQ5a1VQei04Yll1Uy1qamJzcWUwcWZWRV9wWXZZRSIsImlkIjoiZmNfZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBmb3IgTmV0ZmxpeD8iLCJsayI6IkdpaDNhR0YwSUdseklIUm9aU0J2Wm1acFkybGhiQ0IzWldKemFYUmxJR1p2Y2lCdVpYUm1iR2w0IiwiYnMiOiJjNFhQelFxQ1FCREFjYm91QkIzTjAwQWZmaHg5QWE5NWthQkQ0RzFiUnh5d1hYREg3RUY2amg2Z3Awc3lKUV9WZGZqTjduOUVKb0pqS1JuSUFwY0lwaWhJa2F5Z3haTWxSaWhNRFNseVVkRTFkbTVwRkxwLS04X3Izb3RNaER2VFFtNGdBV1UwUzhYRFc2QWF5LWFNTlZpc0w2UXdkaDd6S0hDOXNsdGdNM0w5aFl1RDhKSlhRbzBndTZtbTd1T2NyREtONWtsMTVMdGItazJINEwxWWo4RlNLYlQ5a1VQei04Yll1Uy1qamJzcWUwcWZWRV9wWXZZRSIsImlkIjoiZmNfZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXNfMSJ9"
+    },
+    {
+      "question": "How do I contact Netflix customer service?",
+      "type": "featured_snippet",
+      "title": "If you're a Netflix member, sign in to the Netflix app and follow these steps:",
+      "link": "https://help.netflix.com/en/node/33335",
+      "list": [
+        "In the lower right, tap My Netflix .",
+        "In the upper right, tap the Menu .",
+        "Tap Help .",
+        "Tap the Call or Chat button."
+      ],
+      "displayed_link": "https://help.netflix.com › node",
+      "source_logo": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/UUUr4Xk_P4DgRI33zjR9Nx4LwIwAlSZdMmoH374H-50.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY29udGFjdCBOZXRmbGl4IGN1c3RvbWVyIHNlcnZpY2U/IiwibGsiOiJHaWRvYjNjZ2RHOGdZMjl1ZEdGamRDQnVaWFJtYkdsNElHTjFjM1J2YldWeUlITmxjblpwWTJVIiwiYnMiOiJjNFhQelFxQ1FCREFjYm91QkIzTjAwQWZmaHg5QWE5NWthQkQ0RzFiUnh5d1hYREg3RUY2amg2Z3Awc3lKUV9WZGZqTjduOUVKb0pqS1JuSUFwY0lwaWhJa2F5Z3haTWxSaWhNRFNseVVkRTFkbTVwRkxwLS04X3Izb3RNaER2VFFtNGdBV1UwUzhYRFc2QWF5LWFNTlZpc0w2UXdkaDd6S0hDOXNsdGdNM0w5aFl1RDhKSlhRbzBndTZtbTd1T2NyREtONWtsMTVMdGItazJINEwxWWo4RlNLYlQ5a1VQei04Yll1Uy1qamJzcWUwcWZWRV9wWXZZRSIsImlkIjoiZmNfZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY29udGFjdCBOZXRmbGl4IGN1c3RvbWVyIHNlcnZpY2U%2FIiwibGsiOiJHaWRvYjNjZ2RHOGdZMjl1ZEdGamRDQnVaWFJtYkdsNElHTjFjM1J2YldWeUlITmxjblpwWTJVIiwiYnMiOiJjNFhQelFxQ1FCREFjYm91QkIzTjAwQWZmaHg5QWE5NWthQkQ0RzFiUnh5d1hYREg3RUY2amg2Z3Awc3lKUV9WZGZqTjduOUVKb0pqS1JuSUFwY0lwaWhJa2F5Z3haTWxSaWhNRFNseVVkRTFkbTVwRkxwLS04X3Izb3RNaER2VFFtNGdBV1UwUzhYRFc2QWF5LWFNTlZpc0w2UXdkaDd6S0hDOXNsdGdNM0w5aFl1RDhKSlhRbzBndTZtbTd1T2NyREtONWtsMTVMdGItazJINEwxWWo4RlNLYlQ5a1VQei04Yll1Uy1qamJzcWUwcWZWRV9wWXZZRSIsImlkIjoiZmNfZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXNfMSJ9"
+    },
+    {
+      "question": "Is there a senior discount for Netflix?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "No, Netflix does not offer a specific senior discount or special pricing for older adults; however, seniors can choose from different subscription tiers, including a lower-cost \"Standard with ads\" plan, or look for bundled deals, such as those offered by mobile carriers like T-Mobile, as reported on T-Mobile.",
+          "snippet_links": [
+            {
+              "text": "Netflix",
+              "link": "https://www.netflix.com/ads-plan"
+            },
+            {
+              "text": "T-Mobile",
+              "link": "https://www.t-mobile.com/tv-streaming/netflix-on-us"
+            }
+          ],
+          "reference_indexes": [
+            2,
+            3
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "What Netflix Offers Instead:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Plan Variety:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Plan+Variety&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQxccNegQIXBAB",
+              "snippet": "You can select a plan that fits your budget, with the lowest tier being the ad-supported plan at $7.99/month in the US.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            },
+            {
+              "title": "No Senior-Specific Discount:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=No+Senior-Specific+Discount&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQxccNegQIdxAD",
+              "snippet": "Unlike some other streaming services, Netflix doesn't have a unique discount just for seniors.",
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Ways Seniors Can Save on Netflix:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Check Mobile Plans:",
+              "snippet": "See if your phone plan (like certain T-Mobile Magenta or Go5G plans) includes Netflix at no extra cost.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "Look for Bundles:",
+              "snippet": "Keep an eye out for third-party promotions that might bundle Netflix with other services.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "title": "Choose the Right Plan:",
+              "snippet": "Opt for the cheaper \"Standard with ads\" or a plan with fewer features if you don't need all the premium options.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Plans and Pricing | Netflix Help Center",
+          "link": "https://help.netflix.com/en/node/24926",
+          "snippet": "Pricing (US Dollar) * Standard with ads: $7.99 / month. * Standard: $17.99 / month. Add 1 extra member for $6.99 / month with ads...",
+          "source": "Netflix Help Center",
+          "index": 0
+        },
+        {
+          "title": "Senior Discounts on Netflix: Eligibility & Contact Info - JustAnswer",
+          "link": "https://www.justanswer.com/software/rrqxx-senior-order-netflix-just-recently.html#:~:text=Netflix%20does%20not%20currently%20offer,to%20avoid%20scams%20and%20misinformation.",
+          "snippet": "Apr 15, 2025 — Netflix does not currently offer a specific senior pricing plan. To check for any available discounts, visit the offic...",
+          "source": "JustAnswer",
+          "index": 1
+        },
+        {
+          "title": "Netflix on Us: We Offer this Streaming Deal with Your Plan | T-Mobile",
+          "link": "https://www.t-mobile.com/tv-streaming/netflix-on-us#:~:text=Got%20questions%20about%20Netflix?,Netflix%20in%20the%20Services%20section.",
+          "snippet": "Got questions about Netflix? What is Netflix ON US? Netflix Standard with ads (valued up to $7.99/mo) is included at no additional...",
+          "source": "T-Mobile",
+          "index": 2
+        },
+        {
+          "title": "Is there a senior discount on Netflix?((Yes~ /Here’s/~How /~Two))",
+          "link": "https://support.google.com/analytics/thread/362638074/is-there-a-senior-discount-on-netflix-yes-here%E2%80%99s-how-two?hl=en#:~:text=06:24%20AM-,Is%20there%20a%20senior%20discount%20on%20Netflix?((Yes~%20/Here's,deals%20from%20time%20to%20time.",
+          "snippet": "Aug 3, 2025 — Is there a senior discount on Netflix?((Yes~ /Here's/~How /~Two)) No, Netflix does not offer a specific senior discount...",
+          "source": "Google Help",
+          "index": 3
+        },
+        {
+          "title": "Netflix Subscription Options for Seniors: Pricing & Plans FAQ",
+          "link": "https://www.justanswer.com/software/touce-netflix-subscription-options-seniors.html#:~:text=Hello%20and%20welcome!,and%20filling%20up%20the%20form.&text=Software%20technician:%20NewExpertFP512-,I'm%20sorry%20to%20deliver%20the%20bad%20news%20to%20you,and%20filling%20up%20the%20form.&text=If%20you%20have%20any%20questions,wonderful%20day%20and%20stay%20safe!&text=Senior%20discount%20or%20are%20there,I'm%2067%20and%20retired.",
+          "snippet": "Hello and welcome! I'm Francisco, a Tech Specialist for JustAnswer, an independent professional services platform that connects us...",
+          "source": "JustAnswer",
+          "index": 4
+        },
+        {
+          "title": "Netflix with Ads, Starting at $7.99",
+          "link": "https://www.netflix.com/ads-plan",
+          "snippet": "Join Standard with ads, our lowest-priced plan * Monthly price. $7.99. * Ads. Short and seamless. * Resolution. 1080p (Full HD) *",
+          "source": "Netflix",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBzZW5pb3IgZGlzY291bnQgZm9yIE5ldGZsaXg/IiwibGsiOiJHaVpwY3lCMGFHVnlaU0JoSUhObGJtbHZjaUJrYVhOamIzVnVkQ0JtYjNJZ2JtVjBabXhwZUEiLCJicyI6ImM0WFB6UXFDUUJEQWNib3VCQjNOMDBBZmZoeDlBYTk1a2FCRDRHMWJSeHl3WFhESDdFRjZqaDZncDBzeUpRX1ZkZmpON245RUpvSmpLUm5JQXBjSXBpaElrYXlneFpNbFJpaE1EU2x5VWRFMWRtNXBGTHAtLThfcjNvdE1oRHZUUW00Z0FXVTBTOFhEVzZBYXktYU1OVmlzTDZRd2RoN3pLSEM5c2x0Z00zTDloWXVEOEpKWFFvMGd1Nm1tN3VPY3JES041a2wxNUx0Yi1rMkg0TDFZajhGU0tiVDlrVVB6LThiWXVTLWpqYnNxZTBxZlZFX3BZdllFIiwiaWQiOiJmY19kdE9NYWVHb09iNno1T1VQNzl5RDJBc18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBzZW5pb3IgZGlzY291bnQgZm9yIE5ldGZsaXg%2FIiwibGsiOiJHaVpwY3lCMGFHVnlaU0JoSUhObGJtbHZjaUJrYVhOamIzVnVkQ0JtYjNJZ2JtVjBabXhwZUEiLCJicyI6ImM0WFB6UXFDUUJEQWNib3VCQjNOMDBBZmZoeDlBYTk1a2FCRDRHMWJSeHl3WFhESDdFRjZqaDZncDBzeUpRX1ZkZmpON245RUpvSmpLUm5JQXBjSXBpaElrYXlneFpNbFJpaE1EU2x5VWRFMWRtNXBGTHAtLThfcjNvdE1oRHZUUW00Z0FXVTBTOFhEVzZBYXktYU1OVmlzTDZRd2RoN3pLSEM5c2x0Z00zTDloWXVEOEpKWFFvMGd1Nm1tN3VPY3JES041a2wxNUx0Yi1rMkg0TDFZajhGU0tiVDlrVVB6LThiWXVTLWpqYnNxZTBxZlZFX3BZdllFIiwiaWQiOiJmY19kdE9NYWVHb09iNno1T1VQNzl5RDJBc18xIn0%3D"
+    },
+    {
+      "question": "How do I access the Netflix website?",
+      "type": "featured_snippet",
+      "snippet": "On a web browser, go to netflix.com/login or open Netflix on a Windows computer or tablet. Enter your email address or phone number and click Continue.",
+      "title": "How to sign in to Netflix - Netflix Help Center",
+      "link": "https://help.netflix.com/en/node/311830241325668#:~:text=to%20sign%20in-,On%20a%20web%20browser%2C%20go%20to%20netflix.com%2Flogin,phone%20number%20and%20click%20Continue.",
+      "displayed_link": "https://help.netflix.com › node",
+      "source_logo": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/UUUr4Xk_P4DgRI33zjR9N3YPPiiJk0CTxHFrpoqglmo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgYWNjZXNzIHRoZSBOZXRmbGl4IHdlYnNpdGU/IiwibGsiOiJHaU5vYjNjZ1pHOGdhU0JoWTJObGMzTWdkR2hsSUc1bGRHWnNhWGdnZDJWaWMybDBaUSIsImJzIjoiYzRYUHpRcUNRQkRBY2JvdUJCM04wMEFmZmh4OUFhOTVrYUJENEcxYlJ4eXdYWERIN0VGNmpoNmdwMHN5SlFfVmRmak43bjlFSm9KaktSbklBcGNJcGloSWtheWd4Wk1sUmloTURTbHlVZEUxZG01cEZMcC0tOF9yM290TWhEdlRRbTRnQVdVMFM4WERXNkFheS1hTU5WaXNMNlF3ZGg3ektIQzlzbHRnTTNMOWhZdUQ4SkpYUW8wZ3U2bW03dU9jckRLTjVrbDE1THRiLWsySDRMMVlqOEZTS2JUOWtVUHotOGJZdVMtampic3FlMHFmVkVfcFl2WUUiLCJpZCI6ImZjX2R0T01hZUdvT2I2ejVPVVA3OXlEMkFzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5XVlFWbnBZV0U5aWREVnFWWGhRUWxkclVsVkxXV3hFWkhJNE9FdEhWekJsZW1Sc1dVRnVOVGsyY0dobFVqQm5ibWR5YkRaR2NXcGxObkZrTkc5eFp6SlVlVVJLYVhKWVpYWm5YM2MwVkU5dFlVdDBiazB6UjNOSmR4SVhaSFJQVFdGbFIyOVBZalo2TlU5VlVEYzVlVVF5UVhNYUlrRktTMHhHYlVseUxUUldWazVXYjBKTVJGb3lOblJDYlZaUFJWcGlaMDVDYUdjIiwiZmN2IjoiMyIsImVpIjoiZHRPTWFlR29PYjZ6NU9VUDc5eUQyQXMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JRzVsZEdac2FYZ1FBSDBhcjBzXyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgYWNjZXNzIHRoZSBOZXRmbGl4IHdlYnNpdGU%2FIiwibGsiOiJHaU5vYjNjZ1pHOGdhU0JoWTJObGMzTWdkR2hsSUc1bGRHWnNhWGdnZDJWaWMybDBaUSIsImJzIjoiYzRYUHpRcUNRQkRBY2JvdUJCM04wMEFmZmh4OUFhOTVrYUJENEcxYlJ4eXdYWERIN0VGNmpoNmdwMHN5SlFfVmRmak43bjlFSm9KaktSbklBcGNJcGloSWtheWd4Wk1sUmloTURTbHlVZEUxZG01cEZMcC0tOF9yM290TWhEdlRRbTRnQVdVMFM4WERXNkFheS1hTU5WaXNMNlF3ZGg3ektIQzlzbHRnTTNMOWhZdUQ4SkpYUW8wZ3U2bW03dU9jckRLTjVrbDE1THRiLWsySDRMMVlqOEZTS2JUOWtVUHotOGJZdVMtampic3FlMHFmVkVfcFl2WUUiLCJpZCI6ImZjX2R0T01hZUdvT2I2ejVPVVA3OXlEMkFzXzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Netflix - Watch TV Shows Online, Watch Movies Online",
+      "link": "https://www.netflix.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.netflix.com/&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQFnoECA4QAQ",
+      "displayed_link": "https://www.netflix.com",
+      "favicon": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/ftV5eGzfJCuwkxnPJ0dTfvzb8nFniWpYd2cegutU0nM.png",
+      "snippet": "Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected ...",
+      "snippet_highlighted_words": [
+        "Netflix"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Account",
+            "link": "https://www.netflix.com/account"
+          },
+          {
+            "title": "Canada",
+            "link": "https://www.netflix.com/ca/",
+            "snippet": "Watch Netflix movies & TV shows online or stream right to your ..."
+          },
+          {
+            "title": "Movies",
+            "link": "https://www.netflix.com/browse/genre/34399",
+            "snippet": "Movies · Your Next Watch · Critically Acclaimed Movies ..."
+          },
+          {
+            "title": "Account page",
+            "link": "https://www.netflix.com/youraccount"
+          },
+          {
+            "title": "Join Netflix",
+            "link": "https://help.netflix.com/signup",
+            "snippet": "Watch Netflix movies & TV shows online or stream right to your ..."
+          }
+        ]
+      },
+      "source": "Netflix"
+    },
+    {
+      "position": 2,
+      "title": "Netflix Shop: The Official Netflix Merch Shop",
+      "link": "https://www.netflix.shop/?srsltid=AfmBOoq9cVZu9_tSJ4Y9kpaWiC5VcGbHYL2R0ibVYweulCMvNwrInQpH",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.netflix.shop/%3Fsrsltid%3DAfmBOoq9cVZu9_tSJ4Y9kpaWiC5VcGbHYL2R0ibVYweulCMvNwrInQpH&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQFnoECCEQAQ",
+      "displayed_link": "https://www.netflix.shop",
+      "favicon": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/ftV5eGzfJCuwkxnPJ0dTfh0bxioeiM0yY_V8-5c-jE0.png",
+      "snippet": "At the official Netflix Shop, you can find products that can be just as powerful a medium for great storytelling. Browse the Netflix Shop merch today.",
+      "snippet_highlighted_words": [
+        "Browse the Netflix Shop merch"
+      ],
+      "source": "Netflix Shop"
+    },
+    {
+      "position": 3,
+      "title": "Netflix - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dcom.netflix.mediaclient%26hl%3Den_US&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQFnoECEMQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=com...",
+      "favicon": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/ftV5eGzfJCuwkxnPJ0dTfgoYihwkwy0Zgg-qxegiP1g.png",
+      "snippet": "We've got award-winning series, movies, documentaries, and stand-up specials. And with the mobile app, you get Netflix while you travel, commute, or just take ...",
+      "snippet_highlighted_words": [
+        "Netflix"
+      ],
+      "source": "Google Play"
+    },
+    {
+      "position": 4,
+      "title": "Netflix - Overview - Profile",
+      "link": "https://ir.netflix.net/ir-overview/profile/default.aspx",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ir.netflix.net/ir-overview/profile/default.aspx&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQFnoECEIQAQ",
+      "displayed_link": "https://ir.netflix.net › ir-overview › profile",
+      "snippet": "Netflix is one of the world's leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and ...",
+      "snippet_highlighted_words": [
+        "Netflix"
+      ],
+      "source": "Netflix - Overview"
+    },
+    {
+      "position": 5,
+      "title": "What's on Netflix - Netflix News, New Releases, and What to ...",
+      "link": "https://www.whats-on-netflix.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.whats-on-netflix.com/&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQFnoECEUQAQ",
+      "displayed_link": "https://www.whats-on-netflix.com",
+      "favicon": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/ftV5eGzfJCuwkxnPJ0dTfv44AsH0syVK4KUVkLJ7U0A.png",
+      "snippet": "The independent Netflix news site covering everything what's new, what's coming next, what's leaving, Netflix's top 10s and all the breaking news.",
+      "snippet_highlighted_words": [
+        "The independent Netflix news site"
+      ],
+      "source": "What's on Netflix"
+    },
+    {
+      "position": 6,
+      "title": "Netflix",
+      "link": "https://en.wikipedia.org/wiki/Netflix",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Netflix&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQFnoECEEQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Netflix",
+      "favicon": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/ftV5eGzfJCuwkxnPJ0dTfvr38J4LE3pGn1-X7CTwdaE.png",
+      "snippet": "Netflix is an American subscription video on-demand over-the-top streaming service. The service primarily distributes original and acquired films and ...",
+      "snippet_highlighted_words": [
+        "Netflix"
+      ],
+      "source": "Wikipedia"
+    },
+    {
+      "position": 7,
+      "title": "Netflix US (@netflix) • Instagram photos and videos",
+      "link": "https://www.instagram.com/netflix/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/netflix/&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQFnoECEcQAQ",
+      "displayed_link": "40.6M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd3759f070018aa93819b/images/ftV5eGzfJCuwkxnPJ0dTfpFqpnWk9uIgqX3sUuKJwhE.png",
+      "snippet": "41M followers · 1.4K+ following · 12929 posts · @netflix: ““i am the tea that you are having.””",
+      "snippet_highlighted_words": [
+        "netflix"
+      ],
+      "source": "Instagram · netflix"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official website of netflix movies",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+netflix+movies&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+netflix+movies"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of netflix account",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+netflix+account&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+netflix+account"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of netflix subscription",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+netflix+subscription&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+netflix+subscription"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of netflix login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+netflix+login&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+netflix+login"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of netflix free",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+netflix+free&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+netflix+free"
+    },
+    {
+      "block_position": 1,
+      "query": "Netflix com sign in",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Netflix+com+sign+in&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Netflix+com+sign+in"
+    },
+    {
+      "block_position": 1,
+      "query": "Netflix account login and password",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Netflix+account+login+and+password&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Netflix+account+login+and+password"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of netflix app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+netflix+app&sa=X&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+netflix+app"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Netflix&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=dtOMaeGoOb6z5OUP79yD2As&start=10&sa=N&sstk=Af77f_dcmbq98ZuP4uT-GWd_SCjR7CYia0mf8AP299ckPWAo61YaH1VnjBTEzpqXus6-xdHRVCNayHx7GiOMorAtgZCRPXQToUsSuQ&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ8NMDegQIMxAG",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Netflix&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=dtOMaeGoOb6z5OUP79yD2As&start=10&sa=N&sstk=Af77f_dcmbq98ZuP4uT-GWd_SCjR7CYia0mf8AP299ckPWAo61YaH1VnjBTEzpqXus6-xdHRVCNayHx7GiOMorAtgZCRPXQToUsSuQ&ved=2ahUKEwjhu8atkdKSAxW-GbkGHW_uALsQ8tMDegQIMxAE"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Netflix&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Netflix&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Netflix&start=10"
+    }
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "search_metadata": {
+    "id": "698d9c85bca7e5be22907cb3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/VixHVhHCBQjaZCtYzXQvYw/698d9c85bca7e5be22907cb3.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/VixHVhHCBQjaZCtYzXQvYw/698d9c85bca7e5be22907cb3.json_with_pixel_position",
+    "created_at": "2026-02-12 09:25:25 UTC",
+    "processed_at": "2026-02-12 09:25:25 UTC",
+    "google_url": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025%3F&oq=What+are+the+latest+news+about+Tesla+in+2025%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/VixHVhHCBQjaZCtYzXQvYw/698d9c85bca7e5be22907cb3.html",
+    "total_time_taken": 7.7
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What are the latest news about Tesla in 2025?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What are the latest news about Tesla in 2025?",
+    "total_results": 266000000,
+    "time_taken_displayed": 0.49,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "The Fully Dry 4680 Is Now in Production! // Tesla Q4 2025 ...",
+      "link": "https://www.youtube.com/watch?v=lPNjkxB1xDs",
+      "thumbnail": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/OYFMJP4-Hr-4QUcN3EMI9vL7im-ahw4jReTmepZ1gTI.jpeg",
+      "channel": "The Limiting Factor",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "BYD's $60B Wipeout - But Tesla Defies the Trend in China - A ...",
+      "link": "https://www.youtube.com/watch?v=KmBS4G_j8ao",
+      "thumbnail": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/OpsFmKQ60QSIA46o7VDM8-j9CmhVqVRgZreu9CO3Ab4.jpeg",
+      "channel": "BestInTESLA",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Tesla Just Revealed What It's Becoming",
+      "link": "https://www.youtube.com/watch?v=ietBoZ0lZxw",
+      "thumbnail": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/jDkJeR3unj8ntuqbtl20Su3f-Igx2YddrTYtg0jtDlk.jpeg",
+      "channel": "Brighter with Herbert",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the prediction for Tesla in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Tesla's 2025 predictions involved mixed signals, with slowing EV sales and increased competition contrasting with optimism around its AI, robotics (Optimus), and upcoming Robotaxi, which analysts hoped would drive stock growth despite revenue challenges and dropping brand value linked partly to Elon Musk's political involvement. Bullish forecasts pushed price targets higher, while others noted fundamental pressures, but the year ended with a significant drop in deliveries, though Q4 revenue showed resilience.",
+          "reference_indexes": [
+            1,
+            6,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Themes & Predictions for 2025:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "EV Market & Sales:",
+              "snippet": "Facing increased competition and tax credit expirations, Tesla's EV sales declined in 2025, with lower deliveries and softer average prices, marking a shift in the EV landscape.",
+              "reference_indexes": [
+                1,
+                6,
+                10
+              ]
+            },
+            {
+              "title": "AI & Robotics:",
+              "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=AI+%26+Robotics&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQxccNegUIqQEQAQ",
+              "snippet": "Significant investor focus shifted to Tesla's advancements in AI and robotics (Optimus), with the Robotaxi launch seen as a potential game-changer, although its actual impact on 2025 performance was debated.",
+              "reference_indexes": [
+                0,
+                1,
+                6
+              ]
+            },
+            {
+              "title": "Brand Value:",
+              "snippet": "A significant drop in brand value (down 36% in 2025) was attributed to Musk's political activities and a lack of new models, impacting overall strength.",
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "title": "Stock Performance:",
+              "list": [
+                {
+                  "snippet": "Bullish Views: Predicted significant upside driven by AI and Robotaxi success, with some analysts setting targets above $350-$400.",
+                  "reference_indexes": [
+                    2,
+                    5
+                  ]
+                },
+                {
+                  "snippet": "Bearish/Cautious Views: Warned of slowing demand and macroeconomic pressures, with some analysts maintaining \"Hold\" ratings.",
+                  "reference_indexes": [
+                    3,
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "snippet": "Actuals: While 2025 saw revenue drops, Q4 showed better-than-expected automotive revenue, defying some negative predictions, but the stock faced volatility.",
+                  "reference_indexes": [
+                    9,
+                    11
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                2,
+                5,
+                3,
+                7,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Takeaways:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Tesla's 2025 was defined by its transition from just an auto company to an AI and energy firm, with its stock performance increasingly tied to non-automotive ventures.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "snippet": "Slowing EV growth and intense competition presented headwinds, but the promise of new technologies provided potential catalysts.",
+              "reference_indexes": [
+                1,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXBCBfxrsUwfeZcJBjeHEG-6nH_weYTJT3MXLcXK9djq3kj4pSi5Kzxa7u&s",
+      "references": [
+        {
+          "title": "TSLA Stock Price Prediction: Where Tesla Could Be by 2025, 2026, ...",
+          "link": "https://finance.yahoo.com/news/tsla-stock-price-prediction-where-130456912.html#:~:text=Stock%20Price%20Prediction%20for%202025&text=Projections%20for%202025%20reflect%20a,on%20its%20reception%20and%20rollout.",
+          "snippet": "Dec 19, 2025 — Stock Price Prediction for 2025 ... Projections for 2025 reflect a wide dispersion of outcomes, highlighting uncertain...",
+          "source": "Yahoo Finance",
+          "index": 0
+        },
+        {
+          "title": "Wall Street Price Prediction: Tesla's Share Price Forecast for 2026",
+          "link": "https://finance.yahoo.com/news/wall-street-price-prediction-tesla-150303844.html#:~:text=Overall%2C%20Tesla's%20stock%20performance%20in,potential%20downside%20from%20today's%20price.",
+          "snippet": "Jan 27, 2026 — Overall, Tesla's stock performance in 2025 is expected to be shaped by production output, market trends and advancemen...",
+          "source": "Yahoo Finance",
+          "index": 1
+        },
+        {
+          "title": "Tesla Stock Price Prediction For 2025",
+          "link": "https://www.youtube.com/watch?v=P6YM3Koo_Ws",
+          "snippet": "Feb 5, 2025 — we're good all right we're good friends all right guys welcome everybody to our weekly. live show here we've got uh our...",
+          "source": "YouTube · Brighter with Herbert",
+          "index": 2
+        },
+        {
+          "title": "Tesla (TSLA) Stock Forecast: Analyst Ratings, Predictions & Price Target ...",
+          "link": "https://public.com/stocks/tsla/forecast-price-target#:~:text=Tesla%20(TSLA)%20has%20been%20analyzed,12%25%20predict%20a%20Strong%20Sell.",
+          "snippet": "Tesla (TSLA) has been analyzed by 26 analysts, with a consensus rating of Hold. 23% of analysts recommend a Strong Buy, 23% recomm...",
+          "source": "Public Investing",
+          "index": 3
+        },
+        {
+          "title": "2025 Q4 Quarterly Update Deck - Tesla",
+          "link": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+          "snippet": "Jan 28, 2026 — $3.8B GAAP net income in 2025; $0.8B in Q4 $5.9B non-GAAP net income1 in 2025; $1.8B in Q4 2025 marked a critical year...",
+          "source": "Tesla",
+          "index": 4
+        },
+        {
+          "title": "Tesla Stock Price Forecast and Market Outlook 2025 - Evest",
+          "link": "https://www.evest.com/en/trading-blog/tesla-stock-price-forecast#:~:text=Bullish%20forecasts%20suggest%20the%20Tesla,pressures%20could%20limit%20upside%20potential.",
+          "snippet": "Dec 1, 2025 — Bullish forecasts suggest the Tesla stock price target could exceed $350–$400 by 2025, driven by innovation in self-dri...",
+          "source": "Evest",
+          "index": 5
+        },
+        {
+          "title": "This Is Tesla's Price Prediction Heading Into 2026 - 24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2025/12/31/this-is-teslas-price-prediction-heading-into-2026/#:~:text=Tesla's%20Wild%20Ride%20in%202025,are%20about%20the%20EV%20business.",
+          "snippet": "Dec 31, 2025 — Tesla's Wild Ride in 2025 Tesla entered 2025 facing challenges, including softer EV demand, competition, and the prosp...",
+          "source": "24/7 Wall St.",
+          "index": 6
+        },
+        {
+          "title": "Tesla (NASDAQ: TSLA) Stock Price Prediction and Forecast 2026- ...",
+          "link": "https://247wallst.com/forecasts/2026/01/29/tesla-tsla-price-prediction-and-forecast/#:~:text=Tesla%20Stock%20Forecast%20Through%202030&text=Wall%20Street's%20consensus%2012%2Dmonth,rather%20than%20traditional%20auto%20sales.",
+          "snippet": "Jan 29, 2026 — Tesla Stock Forecast Through 2030 ... Wall Street's consensus 12-month price target for Tesla has risen to $411.63 per...",
+          "source": "24/7 Wall St.",
+          "index": 7
+        },
+        {
+          "title": "Tesla brand value tanked with Musk's political moves, research shows",
+          "link": "https://www.cnbc.com/2026/01/27/tesla-brand-value-2025-musk-politics.html#:~:text=Tesla%20lost%20$15%20billion%20in%20brand%20value,weighed%20on%20the%20company's%20overall%20brand%20strength.",
+          "snippet": "Jan 27, 2026 — Tesla lost $15 billion in brand value in 2025 as Musk stepped deeper into politics, research shows * The value of Tes...",
+          "source": "CNBC",
+          "index": 8
+        },
+        {
+          "title": "Where Will Tesla Stock Be in 1 Year?​ | The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/01/15/where-will-tesla-stock-be-in-1-year/#:~:text=By%20the%20time%20Elon%20Musk's,for%20Tesla%20and%20its%20investors.",
+          "snippet": "Jan 15, 2026 — By the time Elon Musk's company announces its fourth-quarter results in two weeks, 2025 will be the first year of decl...",
+          "source": "The Motley Fool",
+          "index": 9
+        },
+        {
+          "title": "Tesla sales fall again in 2025 while prices continue to soften - USA Today",
+          "link": "https://www.usatoday.com/story/cars/shopping/evs/2026/01/16/tesla-new-car-average-price-2025/88159197007/#:~:text=Tesla%20new%E2%80%91car%20prices%20drop,$53%2C000%20on%20average%20in%20December&text=The%20average%20price%20for%20a,1%2C789%2C226%20cars%20sold%20in%202024.",
+          "snippet": "Jan 16, 2026 — Tesla new‑car prices drop as buyers pay $53,000 on average in December. The average price for a new Tesla in December ...",
+          "source": "USA Today",
+          "index": 10
+        },
+        {
+          "title": "I Predicted Tesla Would Be Unprofitable. I Was Dead Wrong ...",
+          "link": "https://www.nasdaq.com/articles/i-predicted-tesla-would-be-unprofitable-i-was-dead-wrong-heres-how-elon-musk-surprised-me#:~:text=Based%20on%20these%20numbers%2C%20I,mere%203%25%20from%20Q4%202024.",
+          "snippet": "22 hours ago — Based on these numbers, I predicted Tesla would see a comparatively modest 50% year-over-year (YOY) drop in sales to $",
+          "source": "Nasdaq",
+          "index": 11
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBwcmVkaWN0aW9uIGZvciBUZXNsYSBpbiAyMDI1PyIsImxrIjoiR2hWMFpYTnNZU0J3Y21Wa2FXTjBhVzl1SURJd01qVSIsImJzIjoiYzNXUHNRckNNQlJGY1pOTUxxSjA4YmxaSndrNHV6alVYU2k0U0d4ajg2QW1JWGxTX0E5X3hELTBzVVdMdE90OWgzUHZZM3NXcDBvUW9BZFNFcXlUT1dhRVJzUFZPRGhLWHdwQURYekR0enMtaTZiMFNUcFl1TENVeFFjUFNDQ2dNQ1lIektVQU1uQzVQLXJvejdLT1ZqZ01VeGRtQ1lQRVZHRmRJN0hTMWJ0dXFJdXZiXzRjODJXMFVBMUdBeGc3dFk5V1dKYWdoTFZTaDlKVzZ6Q1RfcWQ4bmNQS3FvZW5IbjR5ZWdNIiwiaWQiOiJmY19qSnlOYWEzNkdOYU9tOWNQNmFQVnlRWV8zIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBwcmVkaWN0aW9uIGZvciBUZXNsYSBpbiAyMDI1PyIsImxrIjoiR2hWMFpYTnNZU0J3Y21Wa2FXTjBhVzl1SURJd01qVSIsImJzIjoiYzNXUHNRckNNQlJGY1pOTUxxSjA4YmxaSndrNHV6alVYU2k0U0d4ajg2QW1JWGxTX0E5X3hELTBzVVdMdE90OWgzUHZZM3NXcDBvUW9BZFNFcXlUT1dhRVJzUFZPRGhLWHdwQURYekR0enMtaTZiMFNUcFl1TENVeFFjUFNDQ2dNQ1lIektVQU1uQzVQLXJvejdLT1ZqZ01VeGRtQ1lQRVZHRmRJN0hTMWJ0dXFJdXZiXzRjODJXMFVBMUdBeGc3dFk5V1dKYWdoTFZTaDlKVzZ6Q1RfcWQ4bmNQS3FvZW5IbjR5ZWdNIiwiaWQiOiJmY19qSnlOYWEzNkdOYU9tOWNQNmFQVnlRWV8zIn0%3D"
+    },
+    {
+      "question": "Is it a good idea to buy a Tesla in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Whether a Tesla is \"worth it\" in 2025 depends on individual priorities, balancing strong points like superior tech, the Supercharger network, and potential cost savings against concerns like rising competition, dropping resale values, increasing insurance costs, and FSD uncertainty, with newer models offering better features (Hardware 4, comfort) but older ones providing good value if bought at a significant discount. It's worth it for tech enthusiasts and those valuing convenience, but less so if maximum value and resale are top concerns.",
+          "snippet_highlighted_words": [
+            "It's worth it for tech enthusiasts and those valuing convenience, but less so if maximum value and resale are top concerns"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Reasons Teslas are worth it (Pros)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Technology & Performance:",
+              "snippet": "Industry-leading software, hardware (Hardware 4 in 2025 models), fast acceleration, and a comprehensive tech suite (infotainment, navigation).",
+              "reference_indexes": [
+                1,
+                3,
+                7
+              ]
+            },
+            {
+              "title": "Supercharger Network:",
+              "snippet": "The best and most reliable public charging network is a significant advantage.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Cost Savings (Potential):",
+              "snippet": "Fuel, maintenance, and depreciation can lead to net savings over 7 years compared to gas cars, plus potential tax credits.",
+              "reference_indexes": [
+                5,
+                6
+              ]
+            },
+            {
+              "title": "Newer Models:",
+              "snippet": "2025+ models offer better suspension, sound insulation, ventilated seats, and upgraded hardware for future FSD.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Reasons Teslas might not be worth it (Cons)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Competition: Other EVs offer strong alternatives, and Tesla is losing its top sales spot.",
+              "reference_indexes": [
+                3,
+                8
+              ]
+            },
+            {
+              "snippet": "Resale Value: Dropping resale values and a softening used market are concerns.",
+              "snippet_links": [
+                {
+                  "text": "Resale Value",
+                  "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Resale+Value&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQxccNegUIlQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "snippet": "Insurance Costs: Insurance rates for Teslas have reportedly become very high.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "snippet": "Full Self-Driving (FSD): FSD's future, hardware requirements (HW4), and software reliability remain a point of uncertainty.",
+              "snippet_links": [
+                {
+                  "text": "Full Self-Driving (FSD)",
+                  "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Full+Self-Driving+(FSD)&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQxccNegUI0QEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Build Quality/Comfort: Older models lack modern comfort features (ventilated seats, better noise isolation).",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "The Verdict for 2025 Buyers"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "For New Buyers:",
+              "snippet": "A new Model 3 or Y can offer strong value due to tax credits and long-term savings, but weigh it against rising insurance and competition.",
+              "reference_indexes": [
+                0,
+                5,
+                6
+              ]
+            },
+            {
+              "title": "For Used Buyers:",
+              "snippet": "Older models (Hardware 3) are great for budget-conscious buyers prioritizing performance and the Supercharger network, but avoid them if cutting-edge FSD is a must-have.",
+              "reference_indexes": [
+                1,
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Consider:",
+              "snippet": "If high performance, cutting-edge tech, and a massive charging network are paramount, a Tesla is likely worth it. If maximizing resale value and minimizing insurance costs are key, other EVs might be better.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Tesla's Glow is Fading? Would You Still Buy One in 2025? - Reddit",
+          "link": "https://www.reddit.com/r/carbuying/comments/1jgetad/teslas_glow_is_fading_would_you_still_buy_one_in/#:~:text=%5Bdeleted%5D,%E2%80%A2%201y%20ago",
+          "snippet": "Mar 21, 2025 — [deleted] Tesla's Glow is Fading? Would You Still Buy One in 2025? With all the recent buzz—recalls, price cuts, FSD u...",
+          "source": "RReddit · r/carbuying",
+          "index": 0
+        },
+        {
+          "title": "Is it worth buying an older Tesla in 2025? (Don't Make This Mistake!)",
+          "link": "https://www.youtube.com/watch?t=36&v=dvyEM0OmfS4",
+          "snippet": "Apr 22, 2025 — as someone who's been a Tesla owner for over 5 years now and quickly here before we dive in all I ask if you enjoy thi...",
+          "source": "YouTube · Griffin's Garage",
+          "index": 1
+        },
+        {
+          "title": "Should You Buy a Used Tesla in 2025? - YouTube",
+          "link": "https://www.youtube.com/watch?v=hYIsrWXGW_U",
+          "snippet": "Dec 1, 2025 — likely. option what that exactly looks like who knows that's just my hunch. but yeah that is the situation with hardwar...",
+          "source": "YouTube · Matt Gonzalez",
+          "index": 2
+        },
+        {
+          "title": "Is buying a Tesla in 2025 a bad idea??",
+          "link": "https://www.youtube.com/watch?t=137&v=kPBE4kblqCU",
+          "snippet": "Mar 27, 2025 — but with or without the tax credit which could be going away you never really know teslas have still never been more a...",
+          "source": "YouTube · Metz Tech",
+          "index": 3
+        },
+        {
+          "title": "2020 Tesla model 3 worth buying in 2025? - Reddit",
+          "link": "https://www.reddit.com/r/WhatCarShouldIBuyGULF/comments/1p4gfih/2020_tesla_model_3_worth_buying_in_2025/#:~:text=Even%20if%20the%20car%20is,less%20than%20the%20current%20Gen.",
+          "snippet": "Nov 23, 2025 — Even if the car is in good condition, buying the older Gen will have its issues like poor suspension, road and wind no...",
+          "source": "Reddit",
+          "index": 4
+        },
+        {
+          "title": "How Much is a Tesla? 2025 Costs and Comparisons - SolarReviews",
+          "link": "https://www.solarreviews.com/blog/how-much-do-teslas-electric-vehicles-cost#:~:text=The%20cost%20of%20a%20Tesla,down%20these%202025%20Tesla%20costs:",
+          "snippet": "The cost of a Tesla electric vehicle will range from $32,490 to $125,490 in 2025, depending on the model and package you choose. T...",
+          "source": "SolarReviews",
+          "index": 5
+        },
+        {
+          "title": "Do Teslas Really Save You Money? The 2025 Reality Check - NeoCharge",
+          "link": "https://getneocharge.com/a/blog/do-teslas-really-save-you-money-the-2025-reality-check#:~:text=The%202025%20Verdict:%20Comprehensive%20Cost%20Analysis%20*,price%2C%20tax%20credits%2C%20fuel%2C%20insurance%2C%20maintenance%2C%20depreciation.",
+          "snippet": "Jul 13, 2025 — The 2025 Verdict: Comprehensive Cost Analysis * Tesla Model 3 Long Range: Net savings of $8,200 over 7 years. * Tesla...",
+          "source": "NeoCharge",
+          "index": 6
+        },
+        {
+          "title": "The 5-Year-Old Tesla Worth Buying In 2025 - Top Speed",
+          "link": "https://www.topspeed.com/five-year-old-tesla-worth-buying/#:~:text=The%20cabin%20also%20features%20a,chargers%20beneath%20the%20infotainment%20screen.",
+          "snippet": "Apr 21, 2025 — The cabin also features a 15.4-inch touchscreen system that manages all the car's primary functions. It's packed with ...",
+          "source": "Top Speed",
+          "index": 7
+        },
+        {
+          "title": "Tesla loses title as world's biggest electric vehicle maker after sales ...",
+          "link": "https://www.pbs.org/newshour/economy/tesla-loses-title-as-worlds-biggest-electric-vehicle-maker-after-sales-fall-for-second-year-in-a-row#:~:text=NEW%20YORK%20(AP)%20%E2%80%94%20Tesla,9%25%20from%20a%20year%20earlier.",
+          "snippet": "Jan 2, 2026 — NEW YORK (AP) — Tesla lost its crown as the world's bestselling electric vehicle maker on Friday as a customer revolt o...",
+          "source": "PBS",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJJcyBpdCBhIGdvb2QgaWRlYSB0byBidXkgYSBUZXNsYSBpbiAyMDI1PyIsImxrIjoiR2locGN5QnBkQ0JoSUdkdmIyUWdhV1JsWVNCMGJ5QmlkWGtnWVNCMFpYTnNZU0JwYmlBeU1ESTEiLCJicyI6ImMzV1BzUXJDTUJSRmNaTk1McUowOGJsWkp3azR1empVWFNpNFNHeGo4NkFtSVhsU19BOV94RC0wc1VXTHRPdDloM1B2WTNzV3Awb1FvQWRTRXF5VE9XYUVSc1BWT0RoS1h3cEFEWHpEdHpzLWk2YjBTVHBZdUxDVXhRY1BTQ0NnTUNZSHpLVUFNbkM1UC1yb3o3S09WamdNVXhkbUNZUEVWR0ZkSTdIUzFidHVxSXV2Yl80YzgyVzBVQTFHQXhnN3RZOVdXSmFnaExWU2g5Slc2ekNUX3FkOG5jUEtxb2VuSG40eWVnTSIsImlkIjoiZmNfakp5TmFhMzZHTmFPbTljUDZhUFZ5UVlfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJJcyBpdCBhIGdvb2QgaWRlYSB0byBidXkgYSBUZXNsYSBpbiAyMDI1PyIsImxrIjoiR2locGN5QnBkQ0JoSUdkdmIyUWdhV1JsWVNCMGJ5QmlkWGtnWVNCMFpYTnNZU0JwYmlBeU1ESTEiLCJicyI6ImMzV1BzUXJDTUJSRmNaTk1McUowOGJsWkp3azR1empVWFNpNFNHeGo4NkFtSVhsU19BOV94RC0wc1VXTHRPdDloM1B2WTNzV3Awb1FvQWRTRXF5VE9XYUVSc1BWT0RoS1h3cEFEWHpEdHpzLWk2YjBTVHBZdUxDVXhRY1BTQ0NnTUNZSHpLVUFNbkM1UC1yb3o3S09WamdNVXhkbUNZUEVWR0ZkSTdIUzFidHVxSXV2Yl80YzgyVzBVQTFHQXhnN3RZOVdXSmFnaExWU2g5Slc2ekNUX3FkOG5jUEtxb2VuSG40eWVnTSIsImlkIjoiZmNfakp5TmFhMzZHTmFPbTljUDZhUFZ5UVlfMyJ9"
+    },
+    {
+      "question": "How is Tesla performing in 2025?",
+      "type": "featured_snippet",
+      "snippet": "$3.8B GAAP net income in 2025; $0.8B in Q4 $5.9B non-GAAP net income1 in 2025; $1.8B in Q4 2025 marked a critical year for Tesla as we further expanded our mission and continued our transition from a hardware-centric business to a physical AI company.",
+      "title": "2025 Q4 Quarterly Update Deck - Tesla",
+      "date": "Jan 28, 2026",
+      "link": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+      "displayed_link": "https://assets-ir.tesla.com › tesla-contents › TSLA-...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJIb3cgaXMgVGVzbGEgcGVyZm9ybWluZyBpbiAyMDI1PyIsImxrIjoiR2g5b2IzY2dhWE1nZEdWemJHRWdjR1Z5Wm05eWJXbHVaeUJwYmlBeU1ESTEiLCJicyI6ImMzV1BzUXJDTUJSRmNaTk1McUowOGJsWkp3azR1empVWFNpNFNHeGo4NkFtSVhsU19BOV94RC0wc1VXTHRPdDloM1B2WTNzV3Awb1FvQWRTRXF5VE9XYUVSc1BWT0RoS1h3cEFEWHpEdHpzLWk2YjBTVHBZdUxDVXhRY1BTQ0NnTUNZSHpLVUFNbkM1UC1yb3o3S09WamdNVXhkbUNZUEVWR0ZkSTdIUzFidHVxSXV2Yl80YzgyVzBVQTFHQXhnN3RZOVdXSmFnaExWU2g5Slc2ekNUX3FkOG5jUEtxb2VuSG40eWVnTSIsImlkIjoiZmNfakp5TmFhMzZHTmFPbTljUDZhUFZ5UVlfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJIb3cgaXMgVGVzbGEgcGVyZm9ybWluZyBpbiAyMDI1PyIsImxrIjoiR2g5b2IzY2dhWE1nZEdWemJHRWdjR1Z5Wm05eWJXbHVaeUJwYmlBeU1ESTEiLCJicyI6ImMzV1BzUXJDTUJSRmNaTk1McUowOGJsWkp3azR1empVWFNpNFNHeGo4NkFtSVhsU19BOV94RC0wc1VXTHRPdDloM1B2WTNzV3Awb1FvQWRTRXF5VE9XYUVSc1BWT0RoS1h3cEFEWHpEdHpzLWk2YjBTVHBZdUxDVXhRY1BTQ0NnTUNZSHpLVUFNbkM1UC1yb3o3S09WamdNVXhkbUNZUEVWR0ZkSTdIUzFidHVxSXV2Yl80YzgyVzBVQTFHQXhnN3RZOVdXSmFnaExWU2g5Slc2ekNUX3FkOG5jUEtxb2VuSG40eWVnTSIsImlkIjoiZmNfakp5TmFhMzZHTmFPbTljUDZhUFZ5UVlfMyJ9"
+    },
+    {
+      "question": "What will happen to Tesla prices in 2025?",
+      "type": "featured_snippet",
+      "title": "Tesla new‑car prices drop as buyers pay $53,000 on average in December",
+      "date": "Jan 16, 2026",
+      "link": "https://www.usatoday.com/story/cars/shopping/evs/2026/01/16/tesla-new-car-average-price-2025/88159197007/",
+      "list": [
+        "The average price for a new Tesla in December 2025 was $53,680, a decrease from the previous year.",
+        "Tesla's total car sales in 2025 were 1,636,129, which was down from the 1,789,226 cars sold in 2024."
+      ],
+      "displayed_link": "https://www.usatoday.com › shopping › evs › 2026/01/16",
+      "source_logo": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/PgnLa_pKd-rE0onBQNR-t2UmfsgV_Dg8YVbZgdrPRJk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJXaGF0IHdpbGwgaGFwcGVuIHRvIFRlc2xhIHByaWNlcyBpbiAyMDI1PyIsImxrIjoiR2loM2FHRjBJSGRwYkd3Z2FHRndjR1Z1SUhSdklIUmxjMnhoSUhCeWFXTmxjeUJwYmlBeU1ESTEiLCJicyI6ImMzV1BzUXJDTUJSRmNaTk1McUowOGJsWkp3azR1empVWFNpNFNHeGo4NkFtSVhsU19BOV94RC0wc1VXTHRPdDloM1B2WTNzV3Awb1FvQWRTRXF5VE9XYUVSc1BWT0RoS1h3cEFEWHpEdHpzLWk2YjBTVHBZdUxDVXhRY1BTQ0NnTUNZSHpLVUFNbkM1UC1yb3o3S09WamdNVXhkbUNZUEVWR0ZkSTdIUzFidHVxSXV2Yl80YzgyVzBVQTFHQXhnN3RZOVdXSmFnaExWU2g5Slc2ekNUX3FkOG5jUEtxb2VuSG40eWVnTSIsImlkIjoiZmNfakp5TmFhMzZHTmFPbTljUDZhUFZ5UVlfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVlsaHNUWE5ZTVZKTE0wUjRXV1pIVDJKQlRXMXVOazVIV210R2NVZHVUREJyZWxwWWRHcFpZMDlFVW1WR1lsZFhUMXA1VkVSM2MyeHNNbk00Y2s1TmFFbEhhRnBoWkZWQ0xVNXFVMkZZWlU5aWR6QlJOV3RFTnkxWFFSSVhha3A1VG1GaE16WkhUbUZQYlRsalVEWmhVRlo1VVZrYUlrRktTMHhHYlV4cWFFWk9WRVJJUTFKVWVFazNVVGMwUm1oS2FYcDJiRUZzWm1jIiwiZmN2IjoiMyIsImVpIjoiakp5TmFhMzZHTmFPbTljUDZhUFZ5UVkiLCJxYyI6IkNpeDNhR0YwSUdGeVpTQjBhR1VnYkdGMFpYTjBJRzVsZDNNZ1lXSnZkWFFnZEdWemJHRWdhVzRnTWpBeU5SQUFmWmg5R1Q4IiwicXVlc3Rpb24iOiJXaGF0IHdpbGwgaGFwcGVuIHRvIFRlc2xhIHByaWNlcyBpbiAyMDI1PyIsImxrIjoiR2loM2FHRjBJSGRwYkd3Z2FHRndjR1Z1SUhSdklIUmxjMnhoSUhCeWFXTmxjeUJwYmlBeU1ESTEiLCJicyI6ImMzV1BzUXJDTUJSRmNaTk1McUowOGJsWkp3azR1empVWFNpNFNHeGo4NkFtSVhsU19BOV94RC0wc1VXTHRPdDloM1B2WTNzV3Awb1FvQWRTRXF5VE9XYUVSc1BWT0RoS1h3cEFEWHpEdHpzLWk2YjBTVHBZdUxDVXhRY1BTQ0NnTUNZSHpLVUFNbkM1UC1yb3o3S09WamdNVXhkbUNZUEVWR0ZkSTdIUzFidHVxSXV2Yl80YzgyVzBVQTFHQXhnN3RZOVdXSmFnaExWU2g5Slc2ekNUX3FkOG5jUEtxb2VuSG40eWVnTSIsImlkIjoiZmNfakp5TmFhMzZHTmFPbTljUDZhUFZ5UVlfMyJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "ZCMv8XicxZRbcrJIFMefZyHDi5-CglFTRX3VIFE0GNpLMuaFai62yM3QRIJvs5fZx-xjVjMNosFoMpOqqZpTJTTdp8-l--f_9z98N_T--uXPdZJsyS3LpmnawFGEfadhRQGLSBZa7CrySWytf2JffCXM2hedkMl2Is9YROQYxxU3o2yCEH8zmKCHoGfpN0h_zOCSKbaLhomIs6HR3zaENVj68H7l-_SjQRpO2Ni6iH9KzbsepzRaXLPXeGBRQB3Af24q_UFIH2Ml_4SVJZn-cPH8xLAK8k1ydVMxU0Q9mnaICqEiS_n34lokhWaiNhrRsW4k_RYuV6QLX69aYponm-c1KhBgeOF8pfoy4vjq4vWc6rGh9NAeuEz07rssBxAMABgK4HQaWh5YKrP2gbSE-cIhoAIegNodWqqLLyIeW1GBrAHB07OvCxiTcRBLEQ3J2pgyw7FmTF9N1rXWVjGISY6SPO9x0fA5Vn97cEZ8_Wbf0Z-Ar00MLMw33uIOspZJ_fwI2Y5trA3uRwGtRU7Ukiq1XTjGaCAIQr3buG9IzROyRffS2ZnSTsq-_5V9dk9FkJkE3y9Mz09Pmp08-inoKxU-1fK8ryB7XC_tgCyo3kYV6mKXdzY9_FhemQNTarRyrOLqOSigjK_QVmRJxUCVD9u0SpMqmNLTU6jn-JDKulZ5EUkCEJcnrR4xzgon6TAF6R_tPpXcfE4GU_rKU-cpp0XFinIOv_be9JI2OD0g-22L_mFdBUdGPyBXRXXAu9YjqhtmT9gFnK9m_QXfJ8tAqhugRDMKzG8oqvV_wFvR2xze6Qd48VfwYlX5Sm9PMnPUW7eit-f3hkt4T3rLf9Tbd3i9CrzX9PYM3hn4At582zV4pUt41XN44efw5npbwjsA0rnejo56W4H323q7-4beFgw7h9e5-L5u8KcirDj6KA6hPRYcgfPm0ejRILjj76dmO70U4VWQ3CLb_2G49q3UGiWZzbyIT2uU1FDs1JK1U_NR4pCkFjopqSEzek1qc4f4qOaGtRbXav9kAj-ORA61F0Df1qVBMN5qdWA8Z9t7edbs6rMl2cStxUvQ5DnZa-8CPl3AtveoPQMrnK4G9nQxEqJQng2HxnD5lrVX-qQfzwQv0BZ61967HWwnIZwuw_1wWl-ErZvt2-D1DmwF_BK8ZcuO1h9H0URzWo5i1ZuOBvVtZ5Xioi4ijshsrzmJ2yFLJogtkV6ggMEEgiec48MQCxkO2YkmMts26jWtjsU3eyuTCXCSbUWhyZAwFpt_A139yjA",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ZCMv8XicxZRbcrJIFMefZyHDi5-CglFTRX3VIFE0GNpLMuaFai62yM3QRIJvs5fZx-xjVjMNosFoMpOqqZpTJTTdp8-l--f_9z98N_T--uXPdZJsyS3LpmnawFGEfadhRQGLSBZa7CrySWytf2JffCXM2hedkMl2Is9YROQYxxU3o2yCEH8zmKCHoGfpN0h_zOCSKbaLhomIs6HR3zaENVj68H7l-_SjQRpO2Ni6iH9KzbsepzRaXLPXeGBRQB3Af24q_UFIH2Ml_4SVJZn-cPH8xLAK8k1ydVMxU0Q9mnaICqEiS_n34lokhWaiNhrRsW4k_RYuV6QLX69aYponm-c1KhBgeOF8pfoy4vjq4vWc6rGh9NAeuEz07rssBxAMABgK4HQaWh5YKrP2gbSE-cIhoAIegNodWqqLLyIeW1GBrAHB07OvCxiTcRBLEQ3J2pgyw7FmTF9N1rXWVjGISY6SPO9x0fA5Vn97cEZ8_Wbf0Z-Ar00MLMw33uIOspZJ_fwI2Y5trA3uRwGtRU7Ukiq1XTjGaCAIQr3buG9IzROyRffS2ZnSTsq-_5V9dk9FkJkE3y9Mz09Pmp08-inoKxU-1fK8ryB7XC_tgCyo3kYV6mKXdzY9_FhemQNTarRyrOLqOSigjK_QVmRJxUCVD9u0SpMqmNLTU6jn-JDKulZ5EUkCEJcnrR4xzgon6TAF6R_tPpXcfE4GU_rKU-cpp0XFinIOv_be9JI2OD0g-22L_mFdBUdGPyBXRXXAu9YjqhtmT9gFnK9m_QXfJ8tAqhugRDMKzG8oqvV_wFvR2xze6Qd48VfwYlX5Sm9PMnPUW7eit-f3hkt4T3rLf9Tbd3i9CrzX9PYM3hn4At582zV4pUt41XN44efw5npbwjsA0rnejo56W4H323q7-4beFgw7h9e5-L5u8KcirDj6KA6hPRYcgfPm0ejRILjj76dmO70U4VWQ3CLb_2G49q3UGiWZzbyIT2uU1FDs1JK1U_NR4pCkFjopqSEzek1qc4f4qOaGtRbXav9kAj-ORA61F0Df1qVBMN5qdWA8Z9t7edbs6rMl2cStxUvQ5DnZa-8CPl3AtveoPQMrnK4G9nQxEqJQng2HxnD5lrVX-qQfzwQv0BZ61967HWwnIZwuw_1wWl-ErZvt2-D1DmwF_BK8ZcuO1h9H0URzWo5i1ZuOBvVtZ5Xioi4ijshsrzmJ2yFLJogtkV6ggMEEgiec48MQCxkO2YkmMts26jWtjsU3eyuTCXCSbUWhyZAwFpt_A139yjA"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Tesla Fourth Quarter 2025 Production, Deliveries & ...",
+      "link": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECCEQAQ",
+      "displayed_link": "https://ir.tesla.com › press-release › tesla-fourth-quarter-2...",
+      "favicon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CtieWz5FlLpFKppCiBxMTEk.png",
+      "date": "Jan 2, 2026",
+      "snippet": "Tesla will post its financial results for the fourth quarter of 2025 after market close on Wednesday, January 28, 2026. At that time, Tesla ...",
+      "snippet_highlighted_words": [
+        "Tesla will post its financial results for the fourth quarter of 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla will post its financial results for the fourth quarter of 2025 after market close on Wednesday, January 28, 2026. At that time, Tesla ...",
+          "source_info_link": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+          "icon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CqMHyBzSgEtB3gBlgtUuo5NXUmF12svUHLKmoe0-pClP.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fir.tesla.com%2Fpress-release%2Ftesla-fourth-quarter-2025-production-deliveries-deployments",
+      "source": "Tesla Investor Relations"
+    },
+    {
+      "position": 2,
+      "title": "Tesla Is Utterly Cooked - Will Lockett - Medium",
+      "link": "https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECCMQAQ",
+      "displayed_link": "2.5K+ likes · 3 days ago",
+      "favicon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CvBx0Mvi4tHkQTmFRV2WfAc.png",
+      "snippet": "Last Wednesday, Tesla held its earnings call for Q4 2025 and full-year 2025, and the results were horrific! Their profit fell 46% compared to ...",
+      "snippet_highlighted_words": [
+        "Tesla held its earnings call for Q4 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Last Wednesday, Tesla held its earnings call for Q4 2025 and full-year 2025, and the results were horrific! Their profit fell 46% compared to ...",
+          "source_info_link": "https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf",
+          "icon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CmtL2-BAsaMy2FjQVeL1EdVq4LdHar-EcVoF2yaF_suv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwlockett.medium.com%2Ftesla-is-utterly-cooked-d1f1fe777bdf",
+      "source": "Medium · Will Lockett"
+    },
+    {
+      "position": 3,
+      "title": "2025 Q4 Quarterly Update Deck",
+      "link": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECEoQAQ",
+      "displayed_link": "https://assets-ir.tesla.com › tesla-contents › TSLA-...",
+      "date": "Jan 28, 2026",
+      "snippet": "$3.8B GAAP net income in 2025; $0.8B in Q4 $5.9B non-GAAP net income1 in 2025; $1.8B in Q4 2025 marked a critical year for Tesla as we further ...",
+      "snippet_highlighted_words": [
+        "3.8B GAAP net income in 2025"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "pages": 35
+          },
+          "extensions": [
+            "35 pages"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "$3.8B GAAP net income in 2025; $0.8B in Q4 $5.9B non-GAAP net income1 in 2025; $1.8B in Q4 2025 marked a critical year for Tesla as we further ...",
+          "source_info_link": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fassets-ir.tesla.com%2Ftesla-contents%2FIR%2FTSLA-Q4-2025-Update.pdf",
+      "source": "Tesla"
+    },
+    {
+      "position": 4,
+      "title": "Tesla scraps Model S and Model X to build robots",
+      "link": "https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECEMQAQ",
+      "displayed_link": "https://www.cnn.com › business › tesla-q4-2025-earnings",
+      "favicon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1Cu4EW2GBocdHJwfAQMZ5Gs0.png",
+      "date": "Jan 28, 2026",
+      "snippet": "Tesla said Wednesday that its adjusted income fell 16% during the last three months of 2025. Its net income tumbled further, plunging 61% in ...",
+      "snippet_highlighted_words": [
+        "Tesla",
+        "last",
+        "2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla said Wednesday that its adjusted income fell 16% during the last three months of 2025. Its net income tumbled further, plunging 61% in ...",
+          "source_info_link": "https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings",
+          "icon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CkIkmVykuzdyMAjOckl_uVp4Xn4jbaoVQLULmAlDY5Gp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnn.com%2F2026%2F01%2F28%2Fbusiness%2Ftesla-q4-2025-earnings",
+      "source": "CNN"
+    },
+    {
+      "position": 5,
+      "title": "Elon Musk has a 'European plan' to deal with Tesla's rising ...",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-a-european-plan-to-deal-with-teslas-rising-china-problem-across-the-globe/articleshow/128207344.cms",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-a-european-plan-to-deal-with-teslas-rising-china-problem-across-the-globe/articleshow/128207344.cms&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECB4QAQ",
+      "displayed_link": "https://timesofindia.indiatimes.com › ... › Tech News",
+      "favicon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CmHDx8EVIDACRBRWlCZ4deE.png",
+      "date": "21 hours ago",
+      "snippet": "Tesla sales in China also faced pressure in late 2025 and early 2026. In November 2025, the company's retail sales reportedly fell 7.37% year-on ...",
+      "snippet_highlighted_words": [
+        "Tesla",
+        "2025",
+        "2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla sales in China also faced pressure in late 2025 and early 2026. In November 2025, the company's retail sales reportedly fell 7.37% year-on ...",
+          "source_info_link": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-a-european-plan-to-deal-with-teslas-rising-china-problem-across-the-globe/articleshow/128207344.cms",
+          "icon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CkWPLIrA8FYPS3tWXeraXDjyIS5jhS412LXnr86pAsld.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-a-european-plan-to-deal-with-teslas-rising-china-problem-across-the-globe/articleshow/128207344.cms&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftimesofindia.indiatimes.com%2Ftechnology%2Ftech-news%2Felon-musk-has-a-european-plan-to-deal-with-teslas-rising-china-problem-across-the-globe%2Farticleshow%2F128207344.cms",
+      "source": "Times of India"
+    },
+    {
+      "position": 6,
+      "title": "Is Tesla moving away from cars, ceding mass-market EVs ...",
+      "link": "https://gulfnews.com/business/energy/is-tesla-moving-away-from-cars-ceding-mass-market-evs-to-competitors-1.500439010",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://gulfnews.com/business/energy/is-tesla-moving-away-from-cars-ceding-mass-market-evs-to-competitors-1.500439010&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECB8QAQ",
+      "displayed_link": "https://gulfnews.com › Business › Energy",
+      "favicon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CjcEr1tGK0pZcKoblDOrKFU.png",
+      "date": "1 day ago",
+      "snippet": "The clearest signal came in late 2025 and early 2026: Tesla's aggressive push into massive domestic solar manufacturing, framed by Elon Musk as ...",
+      "snippet_highlighted_words": [
+        "Tesla's aggressive push into massive domestic solar manufacturing"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The clearest signal came in late 2025 and early 2026: Tesla's aggressive push into massive domestic solar manufacturing, framed by Elon Musk as ...",
+          "source_info_link": "https://gulfnews.com/business/energy/is-tesla-moving-away-from-cars-ceding-mass-market-evs-to-competitors-1.500439010",
+          "icon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1Coq7C1OUUp8TQQl28QbbbXJkxS0zSgIP_6oXxZfuQjMH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://gulfnews.com/business/energy/is-tesla-moving-away-from-cars-ceding-mass-market-evs-to-competitors-1.500439010&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgulfnews.com%2Fbusiness%2Fenergy%2Fis-tesla-moving-away-from-cars-ceding-mass-market-evs-to-competitors-1.500439010",
+      "source": "Gulf News"
+    },
+    {
+      "position": 7,
+      "title": "Tesla News, Latest Software Updates, Tesla Rumors and Tips",
+      "link": "https://www.notateslaapp.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.notateslaapp.com/&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECCUQAQ",
+      "displayed_link": "https://www.notateslaapp.com",
+      "favicon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CmXtYXP9ezfpN9oRgnUJPy0.png",
+      "date": "1 day ago",
+      "snippet": "Tesla continues to simplify vehicle manufacturing. In a new patent application published on December 4, 2025, titled “Pr… More News ». Tesla ...",
+      "snippet_highlighted_words": [
+        "Tesla continues to simplify vehicle manufacturing"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "News",
+            "link": "https://www.notateslaapp.com/software-updates/upcoming-features"
+          },
+          {
+            "title": "Software",
+            "link": "https://www.notateslaapp.com/software-updates/"
+          },
+          {
+            "title": "Guides",
+            "link": "https://www.notateslaapp.com/tesla-reference/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Tesla continues to simplify vehicle manufacturing. In a new patent application published on December 4, 2025, titled “Pr… More News ». Tesla ...",
+          "source_info_link": "https://www.notateslaapp.com/",
+          "icon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1Ck_k5hkgxHk4nxqyl-hc3dt5b97hIdpW4wGQtqvC4B8O.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.notateslaapp.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.notateslaapp.com%2F",
+      "source": "Not a Tesla App"
+    },
+    {
+      "position": 8,
+      "title": "Tesla 2025 Financial Results Energy Storage Emerges as ...",
+      "link": "https://www.energytrend.com/news/20260209-50928.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.energytrend.com/news/20260209-50928.html&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQFnoECCAQAQ",
+      "displayed_link": "https://www.energytrend.com › news",
+      "favicon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1Cp0c1rhSaeZAWQYFYdYBOG4.png",
+      "date": "3 days ago",
+      "snippet": "In 2025, the business posted revenue of $12.77 billion, representing a 27% year-over-year increase; its Q4 revenue hit $3.84 billion, up 25% ...",
+      "snippet_highlighted_words": [
+        "2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In 2025, the business posted revenue of $12.77 billion, representing a 27% year-over-year increase; its Q4 revenue hit $3.84 billion, up 25% ...",
+          "source_info_link": "https://www.energytrend.com/news/20260209-50928.html",
+          "icon": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/H7vKUqCHhCyv8AEVyVr1CozQ4wgNhLOmDRbmtZY88hxEykxQwpOr6mP3cuKmgEZ-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.energytrend.com/news/20260209-50928.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.energytrend.com%2Fnews%2F20260209-50928.html",
+      "source": "Energytrend"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "The Limiting Factor",
+      "author_description": "Battery technology commentator",
+      "source": "YouTube",
+      "duration": "14:57",
+      "extensions": [
+        "18.7K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/lPNjkxB1xDs/hqdefault.jpg"
+      ],
+      "title": "The Fully Dry 4680 Is Now in Production! // Tesla Q4 2025 Earnings",
+      "link": "https://www.youtube.com/watch?v=lPNjkxB1xDs",
+      "date": "17 hours ago"
+    },
+    {
+      "author": "Matthias Schmidt",
+      "author_description": "Automotive analyst",
+      "source": "LinkedIn",
+      "title": "Tesla had a devastating 2025 across Western Europe, with volumes falling amid hyper-competitive conditions from incumbents and new market entrants, as Chinese OEMs appeared to benefit significantly. As Tesla's peers recovered in 2025 after a slow 2024,",
+      "link": "https://www.linkedin.com/posts/matthias-schmidt-03445775_tesla-had-a-devastating-2025-across-western-activity-7427040989271379969-eM3d",
+      "date": "1 day ago"
+    },
+    {
+      "author": "unboxfactory",
+      "author_description": "Engineering marvels & tech",
+      "source": "Facebook",
+      "extensions": [
+        "80+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShHYwZz2SIszcdvnOvEHgpxX5n84LkOXWI2_DiRfN0LBgGTIRVCeF2iAycrg&usqp=CAI&s"
+      ],
+      "title": "Tesla reported that its 2025 profits fell by approximately 46%, reflecting intensifying competition, price cuts, and rising operational costs across the global EV market. Tesla reduced vehicle prices multiple times to defend market share, particularly against Chine",
+      "link": "https://www.facebook.com/unboxfactory/posts/tesla-reported-that-its-2025-profits-fell-by-approximately-46-reflecting-intensi/948137457537305/",
+      "date": "1 day ago"
+    },
+    {
+      "author": "Will Lockett",
+      "author_description": "Climate & political journalist",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7M5bw6A-cajFvNLiXY8dsSI9_uJ-lB-3odgLKWNYIWoZywXmxHqVXMUvmrA&usqp=CAI&s"
+      ],
+      "title": "Tesla Is Utterly Cooked",
+      "link": "https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf",
+      "date": "3 days ago"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Despite anti-Musk protests, Tesla remains best-selling car model in CA by a wide margin for 2025",
+      "link": "https://www.kron4.com/news/california/despite-anti-musk-protests-tesla-remains-best-selling-car-in-ca-by-a-wide-margin-for-2025/",
+      "source": "KRON4",
+      "source_logo": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/9Og7I72CJVDaD4WJW8eXMv-Bc994q2FrsOh-fltdBb8.png",
+      "date": "9 hours ago"
+    },
+    {
+      "title": "Tesla car prices dropped in January 2026. Here's how much buyers paid.",
+      "link": "https://www.usatoday.com/story/cars/research/2026/02/11/january-tesla-sales-2026/88621948007/",
+      "source": "USA Today",
+      "source_logo": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/1OkD0P45a6m8nhf8UiR0jcP-AUuCJE7_UMhXIDR7iMM.png",
+      "date": "15 hours ago"
+    },
+    {
+      "title": "Elon Musk has a 'European plan' to deal with Tesla's rising 'China problem' across the globe",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-a-european-plan-to-deal-with-teslas-rising-china-problem-across-the-globe/articleshow/128207344.cms",
+      "source": "Times of India",
+      "source_logo": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/QUvuiiUvzqO7WtkIoCKCkkYqeMvWcAXq8y55ZVljnUI.png",
+      "date": "21 hours ago"
+    },
+    {
+      "title": "Is Tesla moving away from cars, ceding mass-market EVs to competitors?",
+      "link": "https://gulfnews.com/business/energy/is-tesla-moving-away-from-cars-ceding-mass-market-evs-to-competitors-1.500439010",
+      "source": "Gulf News",
+      "source_logo": "https://serpapi.com/searches/698d9c85bca7e5be22907cb3/images/ejjiqnuGYGPqC0DZDADjrGmMA_UCgZiWKZWaddl4lbI.png",
+      "date": "1 day ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=What+are+the+latest+news+about+Tesla+in+2025%3F&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQt8YBKAJ6BAgYEAU",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&tbm=nws",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What are the latest news about tesla in 2025 price",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=What+are+the+latest+news+about+tesla+in+2025+price&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+tesla+in+2025+price"
+    },
+    {
+      "block_position": 1,
+      "query": "What are the latest news about tesla in 2025 cnn",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=What+are+the+latest+news+about+tesla+in+2025+cnn&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAhcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+tesla+in+2025+cnn"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla deliveries Q1 2025",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Tesla+deliveries+Q1+2025&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAhbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Tesla+deliveries+Q1+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Q4 earnings 2025 date",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Tesla+Q4+earnings+2025+date&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Tesla+Q4+earnings+2025+date"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla deliveries q1 2026",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Tesla+deliveries+q1+2026&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAhWEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Tesla+deliveries+q1+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla U.S. sales 2025",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Tesla+U.S.+sales+2025&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Tesla+U.S.+sales+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla sales 2025 vs 2024",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Tesla+sales+2025+vs+2024&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Tesla+sales+2025+vs+2024"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla sales 2026",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&gl=us&hl=en&q=Tesla+sales+2026&sa=X&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Tesla+sales+2026"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=10&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=10&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=20&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=30&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=40&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=50&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=60&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=70&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=80&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&sca_esv=bab5da91c7c319fb&gl=us&hl=en&ei=jJyNaa36GNaOm9cP6aPVyQY&start=90&sa=N&sstk=Af77f_d9ghk7g_CcVTDw_Mdk4NRWw-VMchqsJhIupbqXuMnuTl2-YPQJtn34nQW-glz1YauuxL93GeAF7BnTR_CrTfLhO_yBeBMk3Q&ved=2ahUKEwit8PWP0dOSAxVWx-YEHelRNWkQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=90"
+    }
+  }
+}

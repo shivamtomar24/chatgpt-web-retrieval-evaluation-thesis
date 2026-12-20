@@ -1,0 +1,252 @@
+{
+  "search_metadata": {
+    "id": "698d089f10b5cf96a6abab14",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ARPjBmWlLgk3WX6Ghmxe6w/698d089f10b5cf96a6abab14.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ARPjBmWlLgk3WX6Ghmxe6w/698d089f10b5cf96a6abab14.json_with_pixel_position",
+    "created_at": "2026-02-11 22:54:23 UTC",
+    "processed_at": "2026-02-11 22:54:23 UTC",
+    "google_url": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas%3F&oq=Where+can+I+find+the+official+website+of+Adidas%3F&num=5&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/ARPjBmWlLgk3WX6Ghmxe6w/698d089f10b5cf96a6abab14.html",
+    "total_time_taken": 1.1
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Where can I find the official website of Adidas?",
+    "google_domain": "google.com",
+    "num": "5",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Where can I find the official website of Adidas?",
+    "total_results": 54200000,
+    "time_taken_displayed": 0.43,
+    "organic_results_state": "Results for exact spelling",
+    "results_for": "Silver City, NM 88061"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Sneakers and Activewear | adidas US",
+      "link": "https://www.adidas.com/us",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQFnoECCQQAQ",
+      "displayed_link": "https://www.adidas.com › ...",
+      "favicon": "https://serpapi.com/searches/698d089f10b5cf96a6abab14/images/AH0qP29LliQbqXLY_ng3bPnDTo8SHJd80iIQONv0KZ4.png",
+      "snippet": "Explore adidas sneakers for sports and daily wear. From versatile activewear to sporting goods and accessories for all ages and all levels.",
+      "snippet_highlighted_words": [
+        "adidas"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Men's Sneakers and Activewear",
+            "link": "https://www.adidas.com/us/men",
+            "snippet": "Kickstart your fitness routine with the latest men's sneakers and ..."
+          },
+          {
+            "title": "Login",
+            "link": "https://www.adidas.com/us/account-login",
+            "snippet": "Your Bag is Empty. MEN; WOMEN; KIDS; SPORTS; New ..."
+          },
+          {
+            "title": "Women's Sneakers and ...",
+            "link": "https://www.adidas.com/us/women",
+            "snippet": "Inspire your next workout with the latest in women's sneakers and ..."
+          },
+          {
+            "title": "Originals",
+            "link": "https://www.adidas.com/us/originals",
+            "snippet": "Browse adidas Originals clothing, sneakers and gear at adidas ..."
+          },
+          {
+            "title": "Shoes",
+            "link": "https://www.adidas.com/us/shoes",
+            "snippet": "Shop adidas shoes for training, sport, and casual lifestyle at the ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explore adidas sneakers for sports and daily wear. From versatile activewear to sporting goods and accessories for all ages and all levels.",
+          "source_info_link": "https://www.adidas.com/us",
+          "icon": "https://serpapi.com/searches/698d089f10b5cf96a6abab14/images/AH0qP29LliQbqXLY_ng3bFGz1TA4rCUR25aH7RzUTcCPTQirmu1TafTVOHld52Xe.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus",
+      "source": "Adidas"
+    },
+    {
+      "position": 2,
+      "title": "adidas Group: Home",
+      "link": "https://www.adidas-group.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas-group.com/&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQFnoECCEQAQ",
+      "displayed_link": "https://www.adidas-group.com",
+      "favicon": "https://serpapi.com/searches/698d089f10b5cf96a6abab14/images/AH0qP29LliQbqXLY_ng3bODDPB8uAriTZ_C1xJ4wy5o.png",
+      "snippet": "At adidas, we see how everything is connected: healthy soil nurtures biodiversity, clean water supports thriving communities, and responsible chemical use ...",
+      "snippet_highlighted_words": [
+        "adidas"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At adidas, we see how everything is connected: healthy soil nurtures biodiversity, clean water supports thriving communities, and responsible chemical use ...",
+          "source_info_link": "https://www.adidas-group.com/",
+          "icon": "https://serpapi.com/searches/698d089f10b5cf96a6abab14/images/AH0qP29LliQbqXLY_ng3bJoRGVhESnahEbKCE82Ja7fhluaIUQBA4DukSAY5EmA_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas-group.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas-group.com%2F",
+      "source": "adidas Group"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Where can i find the official website of adidas shoes",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Where+can+i+find+the+official+website+of+adidas+shoes&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+i+find+the+official+website+of+adidas+shoes"
+    },
+    {
+      "block_position": 1,
+      "query": "Women where can i find the official website of adidas",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Women+where+can+i+find+the+official+website+of+adidas&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Women+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "block_position": 1,
+      "query": "Where can i find the official website of adidas jordan",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Where+can+i+find+the+official+website+of+adidas+jordan&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+i+find+the+official+website+of+adidas+jordan"
+    },
+    {
+      "block_position": 1,
+      "query": "Men where can i find the official website of adidas",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Men+where+can+i+find+the+official+website+of+adidas&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Men+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas europe website",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Adidas+europe+website&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgeEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Adidas+europe+website"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas Shoes Gazelle",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Adidas+Shoes+Gazelle&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgWEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Adidas+Shoes+Gazelle"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas it",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Adidas+it&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Adidas+it"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas Store locations",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Adidas+Store+locations&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ1QJ6BAgUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Adidas+Store+locations"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Nearby",
+      "link": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?+nearby&shoprs=CAEYAyovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyDAgDEgZOZWFyYnkYAljmpyBgAQ&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAB6BAgQEAM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F+nearby"
+    },
+    {
+      "query": "Jersey",
+      "link": "https://www.google.com/search?q=jersey+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCggSEgZKZXJzZXlgAQ&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAF6BAgQEAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=jersey+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyBwgSEgNVc2FgAQ&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAJ6BAgQEAU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=usa+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCggSEgZPbmxpbmVgAQ&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAN6BAgQEAY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=online+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Store",
+      "link": "https://www.google.com/search?q=store+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCQgSEgVTdG9yZWAB&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAR6BAgQEAc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=store+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Free",
+      "link": "https://www.google.com/search?q=free+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCAgSEgRGcmVlYAE&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAV6BAgQEAg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=free+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Original",
+      "link": "https://www.google.com/search?q=original+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyDAgSEghPcmlnaW5hbGAB&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAZ6BAgQEAk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=original+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCQgSEgVQcmljZWAB&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAd6BAgQEAo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=price+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Clothes",
+      "link": "https://www.google.com/search?q=clothes+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCwgSEgdDbG90aGVzYAE&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAh6BAgQEAs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=clothes+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Buy",
+      "link": "https://www.google.com/search?q=buy+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyBwgSEgNCdXlgAQ&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAl6BAgQEAw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=buy+where+can+i+find+the+official+website+of+adidas"
+    },
+    {
+      "query": "Clothing",
+      "link": "https://www.google.com/search?q=clothing+where+can+i+find+the+official+website+of+adidas&shoprs=CAEYEiovd2hlcmUgY2FuIGkgZmluZCB0aGUgb2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyDAgSEghDbG90aGluZ2AB&sa=X&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQip4GKAp6BAgQEA0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=clothing+where+can+i+find+the+official+website+of+adidas"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=5&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8NMDegQICxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=5&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAE",
+      "3": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=10&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAG",
+      "4": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=15&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAI",
+      "5": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=20&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAK",
+      "6": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=25&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAM",
+      "7": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=30&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAO",
+      "8": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=35&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAQ",
+      "9": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=40&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAS",
+      "10": "https://www.google.com/search?q=Where+can+I+find+the+official+website+of+Adidas?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=nwiNaZb1MeyyqtsP7sbUuAk&start=45&sa=N&sstk=Af77f_ci6pHHyQmCQPIYJfDL63V-2uO00fWGmFMaLsHGZbYAPf2OxIlML1I4l69DHm0_hl2s4ZcamVLYT9jHF1tT48VszG1horU5sg&ved=2ahUKEwjWwOKGxNKSAxVsmWoFHW4jFZcQ8tMDegQICxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=5",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=5",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=5",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=10",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=15",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=20",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=25",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=30",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=35",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=40",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+find+the+official+website+of+Adidas%3F&start=45"
+    }
+  }
+}

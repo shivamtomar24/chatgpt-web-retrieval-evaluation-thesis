@@ -1,0 +1,957 @@
+{
+  "search_metadata": {
+    "id": "698cd3b1868180b4b93db4a9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JKKbDxhNB9Szv7t3qv2Ypg/698cd3b1868180b4b93db4a9.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/JKKbDxhNB9Szv7t3qv2Ypg/698cd3b1868180b4b93db4a9.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:33 UTC",
+    "processed_at": "2026-02-11 19:08:33 UTC",
+    "google_url": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&oq=Official+page+for+MacBook+Pro&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/JKKbDxhNB9Szv7t3qv2Ypg/698cd3b1868180b4b93db4a9.html",
+    "total_time_taken": 2.12
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official page for MacBook Pro",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official page for MacBook Pro",
+    "total_results": 1150000000,
+    "time_taken_displayed": 0.4,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Does the MacBook Pro have a Pages app?",
+      "type": "featured_snippet",
+      "snippet": "Create beautiful documents with Pages on iPhone, iPad and Mac. Start with an Apple-designed template for a report, resume, poster, or digital book. Easily add images, movies, audio, tables, charts, and shapes.",
+      "title": "Pages: Create Documents - App Store - Apple",
+      "link": "https://apps.apple.com/us/app/pages-create-documents/id361309726#:~:text=Create%20beautiful%20documents%20with%20Pages,tables%2C%20charts%2C%20and%20shapes.",
+      "displayed_link": "https://apps.apple.com › app › pages-create-documents",
+      "source_logo": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/UDuOoUSLrd9EZgTEpTpGRJBRuDhTjR98BMogNrMPUxQ.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiRG9lcyB0aGUgTWFjQm9vayBQcm8gaGF2ZSBhIFBhZ2VzIGFwcD8iLCJsayI6IkdoOWtiMlZ6SUcxaFkySnZiMnNnY0hKdklHaGhkbVVnY0dGblpYTWdZWEJ3IiwiYnMiOiJjNFdPc1U3RE1CaUV4ZXFKZ2FIS3duV2h0TFJMQ25QVWlLVkRVYmVLZ2NGSl9qWVdNYjlsTzBSNVhSNkJKOENoQkRLZ2RyN3Y3ajd4Skc0ZW1SeDhTZGpJUEdWLXhkWXlTdmxPa05qS1F3aWxNY25vWXhHUG8tdWlnN1hNc3c0MFBXaDZUTHlJLWE2VUhwbmx4cEdGSzdtdUNxeFJPd0tfUWJmRG0yVDBlUlhQb3R2bW40cjZyZnk5aVdjeDYtWW5SLUdNbklkWG11QVpXZDBHNGVGNGZCZE5tNVAwY0ZxTC03V0RDaDdrZmRENGdRcGxLZmRWaTcxbGpaVXhWWkN5U0x1eHRHNlQtQ0ZhcXJNOTJmZS1KVUotZWZFRiIsImlkIjoiZmNfc3RPTWFZYkNFOXE3bXRrUDc3R2hnQXNfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiRG9lcyB0aGUgTWFjQm9vayBQcm8gaGF2ZSBhIFBhZ2VzIGFwcD8iLCJsayI6IkdoOWtiMlZ6SUcxaFkySnZiMnNnY0hKdklHaGhkbVVnY0dGblpYTWdZWEJ3IiwiYnMiOiJjNFdPc1U3RE1CaUV4ZXFKZ2FIS3duV2h0TFJMQ25QVWlLVkRVYmVLZ2NGSl9qWVdNYjlsTzBSNVhSNkJKOENoQkRLZ2RyN3Y3ajd4Skc0ZW1SeDhTZGpJUEdWLXhkWXlTdmxPa05qS1F3aWxNY25vWXhHUG8tdWlnN1hNc3c0MFBXaDZUTHlJLWE2VUhwbmx4cEdGSzdtdUNxeFJPd0tfUWJmRG0yVDBlUlhQb3R2bW40cjZyZnk5aVdjeDYtWW5SLUdNbklkWG11QVpXZDBHNGVGNGZCZE5tNVAwY0ZxTC03V0RDaDdrZmRENGdRcGxLZmRWaTcxbGpaVXhWWkN5U0x1eHRHNlQtQ0ZhcXJNOTJmZS1KVUotZWZFRiIsImlkIjoiZmNfc3RPTWFZYkNFOXE3bXRrUDc3R2hnQXNfMyJ9"
+    },
+    {
+      "question": "What browser should I use on my MacBook Pro?",
+      "type": "featured_snippet",
+      "snippet": "Safari is the best browser on apple silicon devices - hands down.",
+      "title": "Best Mac Browser? : r/mac",
+      "date": "Aug 8, 2024",
+      "link": "https://www.reddit.com/r/mac/comments/1en83gf/best_mac_browser/",
+      "displayed_link": "https://www.reddit.com › mac › comments › best_mac_b...",
+      "source_logo": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/UDuOoUSLrd9EZgTEpTpGRLldKav-zLzLt7m1VBgbYI4.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiV2hhdCBicm93c2VyIHNob3VsZCBJIHVzZSBvbiBteSBNYWNCb29rIFBybz8iLCJsayI6IkdpaDNhR0YwSUdKeWIzZHpaWElnYzJodmRXeGtJR2tnZFhObElHOXVJRzFoWTJKdmIyc2djSEp2IiwiYnMiOiJjNFdPc1U3RE1CaUV4ZXFKZ2FIS3duV2h0TFJMQ25QVWlLVkRVYmVLZ2NGSl9qWVdNYjlsTzBSNVhSNkJKOENoQkRLZ2RyN3Y3ajd4Skc0ZW1SeDhTZGpJUEdWLXhkWXlTdmxPa05qS1F3aWxNY25vWXhHUG8tdWlnN1hNc3c0MFBXaDZUTHlJLWE2VUhwbmx4cEdGSzdtdUNxeFJPd0tfUWJmRG0yVDBlUlhQb3R2bW40cjZyZnk5aVdjeDYtWW5SLUdNbklkWG11QVpXZDBHNGVGNGZCZE5tNVAwY0ZxTC03V0RDaDdrZmRENGdRcGxLZmRWaTcxbGpaVXhWWkN5U0x1eHRHNlQtQ0ZhcXJNOTJmZS1KVUotZWZFRiIsImlkIjoiZmNfc3RPTWFZYkNFOXE3bXRrUDc3R2hnQXNfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiV2hhdCBicm93c2VyIHNob3VsZCBJIHVzZSBvbiBteSBNYWNCb29rIFBybz8iLCJsayI6IkdpaDNhR0YwSUdKeWIzZHpaWElnYzJodmRXeGtJR2tnZFhObElHOXVJRzFoWTJKdmIyc2djSEp2IiwiYnMiOiJjNFdPc1U3RE1CaUV4ZXFKZ2FIS3duV2h0TFJMQ25QVWlLVkRVYmVLZ2NGSl9qWVdNYjlsTzBSNVhSNkJKOENoQkRLZ2RyN3Y3ajd4Skc0ZW1SeDhTZGpJUEdWLXhkWXlTdmxPa05qS1F3aWxNY25vWXhHUG8tdWlnN1hNc3c0MFBXaDZUTHlJLWE2VUhwbmx4cEdGSzdtdUNxeFJPd0tfUWJmRG0yVDBlUlhQb3R2bW40cjZyZnk5aVdjeDYtWW5SLUdNbklkWG11QVpXZDBHNGVGNGZCZE5tNVAwY0ZxTC03V0RDaDdrZmRENGdRcGxLZmRWaTcxbGpaVXhWWkN5U0x1eHRHNlQtQ0ZhcXJNOTJmZS1KVUotZWZFRiIsImlkIjoiZmNfc3RPTWFZYkNFOXE3bXRrUDc3R2hnQXNfMyJ9"
+    },
+    {
+      "question": "What's the best time to buy a MacBook Pro?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The best times to buy a MacBook Pro are during major sales events like Black Friday/Cyber Monday, Amazon Prime Day, and post-Christmas sales (late Dec/Jan) for discounts at retailers, or right after a new chip release (e.g., M5 Pro/Max) when older M4 Pro/Max models get significant price cuts at resellers. For education, the Back-to-School season offers free accessories, while the Apple Refurbished Store provides consistent savings with a warranty.",
+          "snippet_links": [
+            {
+              "text": "Black Friday/Cyber Monday",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Black+Friday/Cyber+Monday&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegQIdRAB"
+            },
+            {
+              "text": "Amazon Prime Day",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon+Prime+Day&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegQIdRAC"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Sales Periods"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Black Friday/Cyber Monday (November): Often the best time for deep discounts on base models, sometimes with extra bundles.",
+              "reference_indexes": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "snippet": "Amazon Prime Day (July/October): Major sales event with significant MacBook deals.",
+              "snippet_links": [
+                {
+                  "text": "Amazon Prime Day",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon+Prime+Day&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUI0wEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                6,
+                8
+              ]
+            },
+            {
+              "snippet": "Post-Christmas/New Year (Late Dec/Jan): Retailers clear inventory, offering good deals on the previous generation.",
+              "reference_indexes": [
+                6,
+                7
+              ]
+            },
+            {
+              "snippet": "Holiday Weekends (Memorial Day, Labor Day, President's Day): Expect modest but consistent discounts.",
+              "snippet_links": [
+                {
+                  "text": "President's Day",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=President%27s+Day&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUI9wEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Timing by Model/Chip Generation"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Wait for New Release:",
+              "snippet": "When Apple announces new chips (e.g., M5 Pro/Max), the older models (M4 Pro/Max) see big price drops at resellers.",
+              "reference_indexes": [
+                7,
+                9
+              ]
+            },
+            {
+              "title": "Buy Immediately After Release:",
+              "snippet": "If you want the latest chip but not at full price, wait a few weeks or months after a new model launches for discounts on the prior generation.",
+              "reference_indexes": [
+                2,
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Other Ways to Save"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Apple Refurbished Store: Offers like-new Macs with the same warranty, often saving 10-15%.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            },
+            {
+              "snippet": "Apple Education: Students, parents, and educators get special pricing and often free accessories (like AirPods) during Back-to-School.",
+              "snippet_links": [
+                {
+                  "text": "Apple Education",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+Education&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUIkgEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Pro Tip"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Avoid Buying Directly from Apple (for sales): Apple rarely discounts its main store but offers student deals and gift cards during Black Friday; resellers (Amazon, Best Buy) have better cash discounts.",
+              "reference_indexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTZA6VCWPIFNZkA5ivBu7GEIU7kCUb7EJa8PbafAimjGnfoll4ldpElEyxig&s",
+      "references": [
+        {
+          "title": "7 Mac Buying Mistakes To AVOID in 2026!",
+          "link": "https://www.youtube.com/watch?t=543&v=WlS-7uIaAU4",
+          "snippet": "Sep 30, 2025 — and even those are really rare. so if you are experiencing slow issues with your current Mac uh just try that and you ...",
+          "source": "YouTube · Created Tech",
+          "index": 0
+        },
+        {
+          "title": "When to buy a MacBook: What you need to know | Mashable",
+          "link": "https://mashable.com/article/when-to-buy-a-macbook",
+          "snippet": "Apple computers go on sale multiple times a year. Some of the best times to buy a Mac include: * **Black Friday and Prime Day** Th...",
+          "source": "Mashable",
+          "index": 1
+        },
+        {
+          "title": "When is the best time to buy a new MacBook? : r/mac - Reddit",
+          "link": "https://www.reddit.com/r/mac/comments/1gnqcmm/when_is_the_best_time_to_buy_a_new_macbook/#:~:text=I%20usually%20buy%20just%20after,the%20older%20with%20big%20discounts.",
+          "snippet": "Nov 10, 2024 — I usually buy just after the release. If I have money, I get the new one. If I don't, I get the older with big discoun...",
+          "source": "Reddit",
+          "index": 2
+        },
+        {
+          "title": "Best times to find a good deal : r/macbook - Reddit",
+          "link": "https://www.reddit.com/r/macbook/comments/1puyhfd/best_times_to_find_a_good_deal/#:~:text=You%20maybe%20have%20a%20week,will%20alway%20have%20better%20deals.",
+          "snippet": "Dec 24, 2025 — You maybe have a week. Black Friday to New Years is usually the best time in regard to retailers in regard to the base...",
+          "source": "RReddit · r/macbook",
+          "index": 3
+        },
+        {
+          "title": "When is the best time of year to buy a MacBook - Reddit",
+          "link": "https://www.reddit.com/r/macbook/comments/j1z0dx/when_is_the_best_time_of_year_to_buy_a_macbook/#:~:text=Black%20Friday/Cyber%20Monday%20sales,a%20little%20more%20then%2C%20too.",
+          "snippet": "Sep 29, 2020 — Black Friday/Cyber Monday sales are usually pretty good in terms of discount and some retailers will bundle something ...",
+          "source": "Reddit",
+          "index": 4
+        },
+        {
+          "title": "When is the best time to buy a MacBook? - Facebook",
+          "link": "https://www.facebook.com/groups/7255891764494844/posts/9737708652979797/#:~:text=Call%20Apple%20directly%2C%20they%20offer,Buy%20on%20Apple%20site.",
+          "snippet": "May 19, 2025 — Call Apple directly, they offer educational discounts for students. 9mo. 1. Anonymous participant 509. There are sales...",
+          "source": "Facebook · Parents of Class of 2025-Parenting Beyond The Nest",
+          "index": 5
+        },
+        {
+          "title": "When's the best time to buy a MacBook? - Creative Bloq",
+          "link": "https://www.creativebloq.com/tech/laptops/whens-the-best-time-to-buy-a-macbook#:~:text=Key%20sales%20periods,-(Image%20credit:%20Future&text=Generally%2C%20the%20best%20time%20to,go%20within%20a%20few%20hours.",
+          "snippet": "Oct 24, 2024 — Key sales periods. ... Generally, the best time to buy a MacBook is around the major annual sale event. That means Ama...",
+          "source": "Creative Bloq",
+          "index": 6
+        },
+        {
+          "title": "When is the best time to buy a new MacBook? - Asurion",
+          "link": "https://www.asurion.com/connect/tech-tips/when-is-the-best-time-to-buy-a-new-macbook/#:~:text=Still%20wondering%2C%20%E2%80%9Cshould%20I%20buy,through%20its%20limited%20manufacturer's%20warranty.",
+          "snippet": "Still wondering, “should I buy a MacBook now?” You may want to wait for holiday sales. There are great deals before, during, and a...",
+          "source": "Asurion",
+          "index": 7
+        },
+        {
+          "title": "What is the perfect MacBook purchase timing for better deals?",
+          "link": "https://discussions.apple.com/thread/255903918#:~:text=Hello%2C%20justise48!&text=The%20best%20deals%20on%20Apple,on%20Apple%20devices%20very%20often.",
+          "snippet": "Dec 27, 2024 — Hello, justise48! The best deals on Apple devices are probably Amazon Prime Day and Black Friday. Both happened more r...",
+          "source": "Apple Discussions",
+          "index": 8
+        },
+        {
+          "title": "Best MacBook Pro deals right now: Save on M5, M4 Pro & M4 Max ...",
+          "link": "https://www.macworld.com/article/672811/best-macbook-pro-deals.html#:~:text=For%20the%20more%20powerful%20M4,t%20happen%20for%20a%20while.",
+          "snippet": "6 days ago — For the more powerful M4 Pro and M4 Max models, the decision is more nuanced. These laptops are over a year old, and App...",
+          "source": "Macworld",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiV2hhdCdzIHRoZSBiZXN0IHRpbWUgdG8gYnV5IGEgTWFjQm9vayBQcm8/IiwibGsiOiJHaWwzYUdGMEozTWdkR2hsSUdKbGMzUWdkR2x0WlNCMGJ5QmlkWGtnWVNCdFlXTmliMjlySUhCeWJ3IiwiYnMiOiJjNFdPc1U3RE1CaUV4ZXFKZ2FIS3duV2h0TFJMQ25QVWlLVkRVYmVLZ2NGSl9qWVdNYjlsTzBSNVhSNkJKOENoQkRLZ2RyN3Y3ajd4Skc0ZW1SeDhTZGpJUEdWLXhkWXlTdmxPa05qS1F3aWxNY25vWXhHUG8tdWlnN1hNc3c0MFBXaDZUTHlJLWE2VUhwbmx4cEdGSzdtdUNxeFJPd0tfUWJmRG0yVDBlUlhQb3R2bW40cjZyZnk5aVdjeDYtWW5SLUdNbklkWG11QVpXZDBHNGVGNGZCZE5tNVAwY0ZxTC03V0RDaDdrZmRENGdRcGxLZmRWaTcxbGpaVXhWWkN5U0x1eHRHNlQtQ0ZhcXJNOTJmZS1KVUotZWZFRiIsImlkIjoiZmNfc3RPTWFZYkNFOXE3bXRrUDc3R2hnQXNfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiV2hhdCdzIHRoZSBiZXN0IHRpbWUgdG8gYnV5IGEgTWFjQm9vayBQcm8%2FIiwibGsiOiJHaWwzYUdGMEozTWdkR2hsSUdKbGMzUWdkR2x0WlNCMGJ5QmlkWGtnWVNCdFlXTmliMjlySUhCeWJ3IiwiYnMiOiJjNFdPc1U3RE1CaUV4ZXFKZ2FIS3duV2h0TFJMQ25QVWlLVkRVYmVLZ2NGSl9qWVdNYjlsTzBSNVhSNkJKOENoQkRLZ2RyN3Y3ajd4Skc0ZW1SeDhTZGpJUEdWLXhkWXlTdmxPa05qS1F3aWxNY25vWXhHUG8tdWlnN1hNc3c0MFBXaDZUTHlJLWE2VUhwbmx4cEdGSzdtdUNxeFJPd0tfUWJmRG0yVDBlUlhQb3R2bW40cjZyZnk5aVdjeDYtWW5SLUdNbklkWG11QVpXZDBHNGVGNGZCZE5tNVAwY0ZxTC03V0RDaDdrZmRENGdRcGxLZmRWaTcxbGpaVXhWWkN5U0x1eHRHNlQtQ0ZhcXJNOTJmZS1KVUotZWZFRiIsImlkIjoiZmNfc3RPTWFZYkNFOXE3bXRrUDc3R2hnQXNfMyJ9"
+    },
+    {
+      "question": "Is it better to buy directly from Apple or Best Buy?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The best choice between Best Buy and an Apple Store depends on your priorities: Apple Store offers a premium, specialized experience, custom builds, and direct support but often higher prices and stricter returns; Best Buy provides competitive deals, frequent sales, better return policies (especially for Totaltech members), and in-store service (Geek Squad) but usually sells unlocked iPhones that lock to a carrier upon activation. For discounts and price matching, Best Buy often wins, while Apple excels for unique configurations or the \"Apple experience\".",
+          "snippet_highlighted_words": [
+            "Apple Store offers a premium, specialized experience, custom builds, and direct support but often higher prices and stricter returns;",
+            "Best Buy provides competitive deals, frequent sales, better return policies (especially for Totaltech members), and in-store service (Geek Squad) but usually sells unlocked iPhones that lock to a carrier upon activation"
+          ],
+          "reference_indexes": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Buy from Apple Store"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Pros:",
+              "list": [
+                {
+                  "snippet": "Customization: Only place for highly custom-configured Macs.",
+                  "snippet_links": [
+                    {
+                      "text": "Customization",
+                      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customization&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegQIbBAB"
+                    }
+                  ],
+                  "reference_indexes": [
+                    3
+                  ]
+                },
+                {
+                  "snippet": "Support: Direct access to Apple's expert support and repairs.",
+                  "snippet_links": [
+                    {
+                      "text": "Support",
+                      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUIkwEQAQ"
+                    }
+                  ],
+                  "reference_indexes": [
+                    0
+                  ]
+                },
+                {
+                  "snippet": "Unlocked iPhones: Devices are truly unlocked from the start, no carrier lock-in.",
+                  "snippet_links": [
+                    {
+                      "text": "Unlocked iPhones",
+                      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Unlocked+iPhones&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUIswEQAQ"
+                    }
+                  ],
+                  "reference_indexes": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "snippet": "Trade-ins: Often better trade-in values for Apple devices.",
+                  "snippet_links": [
+                    {
+                      "text": "Trade-ins",
+                      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Trade-ins&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUI4gEQAQ"
+                    }
+                  ],
+                  "reference_indexes": [
+                    4
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                3,
+                0,
+                7,
+                8,
+                4
+              ]
+            },
+            {
+              "title": "Cons:",
+              "list": [
+                {
+                  "snippet": "Price: Generally higher upfront cost, rarely discounts.",
+                  "reference_indexes": [
+                    3
+                  ]
+                },
+                {
+                  "snippet": "Returns: Stricter return policy (typically 30 days, unopened).",
+                  "reference_indexes": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                3,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Buy from Best Buy"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Pros:",
+              "list": [
+                {
+                  "snippet": "Deals: Frequent sales, 5% back (Totaltech), price matching, and 0% financing.",
+                  "reference_indexes": [
+                    3
+                  ]
+                },
+                {
+                  "snippet": "Returns: Generous return window, especially for Totaltech members (60 days).",
+                  "reference_indexes": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "snippet": "Service: Geek Squad is an Apple Authorized Service Provider for repairs.",
+                  "reference_indexes": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "snippet": "Open Box: Great deals on open-box items.",
+                  "reference_indexes": [
+                    3
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                3,
+                2,
+                5,
+                6
+              ]
+            },
+            {
+              "title": "Cons:",
+              "list": [
+                {
+                  "snippet": "Carrier Locked: iPhones sold often lock to the first carrier activated.",
+                  "reference_indexes": [
+                    7
+                  ]
+                },
+                {
+                  "snippet": "Support: Support is through Geek Squad, not direct Apple Geniuses (though Apple-trained).",
+                  "reference_indexes": [
+                    5
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                7,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who should buy where?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Buy from Apple if:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+from+Apple+if&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUIoQEQAw",
+              "snippet": "You want a custom Mac, need the best trade-in value, or prefer a truly unlocked iPhone and the premium experience.",
+              "reference_indexes": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "title": "Buy from Best Buy if:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+from+Best+Buy+if&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQxccNegUI2gEQAw",
+              "snippet": "You're looking for the best price, want to bundle purchases, need easy returns, or want in-store repair options.",
+              "reference_indexes": [
+                3,
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcvSxGWb94lccxfeOAtLr6bBHDPSmm6Z5stY6EchnpKtEL21cabhzWHQU6&s",
+      "references": [
+        {
+          "title": "why buy a macbook at an apple store vs best buy",
+          "link": "https://discussions.apple.com/thread/3529169#:~:text=You%20may%20get%20a%20better,Is%20this%20a%20coincidence?",
+          "snippet": "Nov 27, 2011 — You may get a better deal $$ from Best buy, up to about $50 in the form of a Best Buy Gift Card. My first Apple was bo...",
+          "source": "Apple Discussions",
+          "index": 0
+        },
+        {
+          "title": "Apple Store vs. Best Buy : r/mac - Reddit",
+          "link": "https://www.reddit.com/r/mac/comments/1mzyidn/apple_store_vs_best_buy/#:~:text=This%20is%20opposed%20to%20what's,getting%20the%20standard%20production%20QC.&text=All%20This.&text=Visiting%20an%20Apple%20Retail%20store,return%20&%20refund%20%E2%80%93%20no%20questions.&text=Amazon%20is%2015%20days%20return,ANY%20large%20purchases%2C%20especially%20electronics.&text=It%20was%20configured%20and%20shipped,after%20I%20placed%20my%20order.",
+          "snippet": "Aug 26, 2025 — This is opposed to what's coming off the line getting the standard production QC. ... All This. ... Visiting an Apple ...",
+          "source": "Reddit",
+          "index": 1
+        },
+        {
+          "title": "Should I buy Apple products from Best Buy or Apple? : r/apple - Reddit",
+          "link": "https://www.reddit.com/r/apple/comments/1fe767p/should_i_buy_apple_products_from_best_buy_or_apple/#:~:text=Apple%20will%20accept%20an%20open,feels%20like%20a%20new%20product.",
+          "snippet": "Sep 11, 2024 — Apple will accept an open product for return within their window, Best Buy will not. I always shop the Apple Store, bu...",
+          "source": "Reddit",
+          "index": 2
+        },
+        {
+          "title": "Buy at Best Buy vs Apple? : r/macbook - Reddit",
+          "link": "https://www.reddit.com/r/macbook/comments/1po95fj/buy_at_best_buy_vs_apple/#:~:text=Best%20Buy!,15%20day%20price%20match%20window.&text=Technically%20like%20a%20month%20until%20Jan%2015th%20for%20holiday%20purchases.&text=That's%20a%20good%20point%20too,Thanks!&text=if%20your'e%20a%20total,items%20fall%20in%20price%20accordingly.&text=I%20signed%20up%20for%20total,a%2013%20inch%20MacBook%20Pro.&text=It%20also%20includes%20AppleCare%20as%20well%20too.&text=I%20bought%20my%20last%20two,t%20buy%20any%20custom%20configurations.&text=The%20only%20reason%20to%20buy,give%20you%20some%20Gift%20Card.",
+          "snippet": "Dec 16, 2025 — Best Buy! You have a 15 day price match window. ... Technically like a month until Jan 15th for holiday purchases. ...",
+          "source": "Reddit",
+          "index": 3
+        },
+        {
+          "title": "Discrepancy between Best Buy and Apple Store trade-in values",
+          "link": "https://www.reddit.com/r/macbookair/comments/1h0mt90/discrepancy_between_best_buy_and_apple_store/#:~:text=I%20was%20interested%20in%20upgrading,Thanks.",
+          "snippet": "Nov 26, 2024 — I was interested in upgrading to a M3 from my M1. When I check the trade-in value for my 2020 M1 256 / 8 Space Gray, i...",
+          "source": "Reddit",
+          "index": 4
+        },
+        {
+          "title": "Apple - Best Buy",
+          "link": "https://www.bestbuy.com/site/brands/apple/pcmcat128500050005.c?id=pcmcat128500050005#:~:text=We're%20an%20Apple%20Authorized,prices%20and%20same%2Dday%20services.",
+          "snippet": "We're an Apple Authorized Service Provider. Our Geek Squad® Agents are Apple-trained, so you can trust us with all your Apple devi...",
+          "source": "Best Buy",
+          "index": 5
+        },
+        {
+          "title": "Apple iPhone Repairs - Best Buy",
+          "link": "https://www.bestbuy.com/site/apple-service-repair/iphone-service-repair/pcmcat748302046186.c?id=pcmcat748302046186#:~:text=From%20broken%20iPhone%20screen%20repairs,repair%20is%20backed%20by%20Apple.",
+          "snippet": "From broken iPhone screen repairs or software issues to iPhone water damage, Best Buy provides an easy and convenient location to ...",
+          "source": "Best Buy",
+          "index": 6
+        },
+        {
+          "title": "Is it better to buy an iPhone from Apple or best Buy? - Quora",
+          "link": "https://www.quora.com/Is-it-better-to-buy-an-iPhone-from-Apple-or-best-Buy#:~:text=iPhone%20purchased%20from%20Best%20Buy,or%20waiting%20and%20requi...",
+          "snippet": "Dec 10, 2020 — iPhone purchased from Best Buy (and Walmart, Target, and most other third party retailers) are what are called SIM out...",
+          "source": "Quora",
+          "index": 7
+        },
+        {
+          "title": "Buying iPhone Through Apple Vs Buying iPhone Through Cell Carrier ...",
+          "link": "https://www.youtube.com/watch?v=Y2NTNzl3jgA",
+          "snippet": "Sep 21, 2025 — so you might be trying to figure out what the differences. are between buying your iPhone. from your cell phone carrie...",
+          "source": "YouTube · Simple Alpaca",
+          "index": 8
+        },
+        {
+          "title": "Is it cheaper to buy a Mac from best Buy or Apple? - Quora",
+          "link": "https://www.quora.com/Is-it-cheaper-to-buy-a-Mac-from-best-Buy-or-Apple#:~:text=So%20buy%20from%20who%20makes%20sense%20to%20you%20and%20your%20circumstances.&text=I%20can't%20think%20of,no%20matter%20where%20you%20shop.&text=I%20don't%20know%20the,you%20are%20buying%20it%20from.",
+          "snippet": "Apr 28, 2020 — So buy from who makes sense to you and your circumstances. ... I can't think of one outside of a few customizing optio...",
+          "source": "Quora",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiSXMgaXQgYmV0dGVyIHRvIGJ1eSBkaXJlY3RseSBmcm9tIEFwcGxlIG9yIEJlc3QgQnV5PyIsImxrIjoiYzVNeXppeFd5Q3hSU0VvdEtVa3RVaWpKVjBncXJWUkl5U3hLVFM3SnFWUklLOHJQVlVnc0tNaEpWY2d2QWlvcUxnSEpBd0EiLCJicyI6ImM0V09zVTdETUJpRXhlcUpnYUhLd25XaHRMUkxDblBVaUtWRFViZUtnY0ZKX2pZV01iOWxPMFI1WFI2Qko4Q2hCREtnZHI3djdqN3hKRzRlbVJ4OFNkaklQR1YteGRZeVN2bE9rTmpLUXdpbE1jbm9ZeEdQby11aWc3WE1zdzQwUFdoNlRMeUktYTZVSHBubHhwR0ZLN211Q3F4Uk93S19RYmZEbTJUMGVSWFBvdHZtbjRyNnJmeTlpV2N4Ni1ZblItR01uSWRYbXVBWldkMEc0ZUY0ZkJkTm01UDBjRnFMLTdXRENoN2tmZEQ0Z1FwbEtmZFZpNzFsalpVeFZaQ3lTTHV4dEc2VC1DRmFxck05MmZlLUpVSi1lZkVGIiwiaWQiOiJmY19zdE9NYVliQ0U5cTdtdGtQNzdHaGdBc18zIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2JreFRVWGg0VGxKMVgxUXpTVU5EUlhOdlJWVkVjVEZpY2pWMUxXeFdXRWh2YzJKMmMwdFJjVFZRZWxCMWJtMW5WR3B0UTJWT01taHdaV0poTTFaSkxXSndUMDVhUnpoVFdHMHhSMnBMZDIxWWMwRXlWVTEzZHpCbFFSSVhjM1JQVFdGWllrTkZPWEUzYlhSclVEYzNSMmhuUVhNYUlrRktTMHhHYlVwb1NUSm1YeTFyYlRSMk1rWlFOMDV6TUdkYVRqTjJieTFSYm1jIiwiZmN2IjoiMyIsImVpIjoic3RPTWFZYkNFOXE3bXRrUDc3R2hnQXMiLCJxYyI6IkNoMXZabVpwWTJsaGJDQndZV2RsSUdadmNpQnRZV05pYjI5cklIQnlieEFBZlhEd1ZqOCIsInF1ZXN0aW9uIjoiSXMgaXQgYmV0dGVyIHRvIGJ1eSBkaXJlY3RseSBmcm9tIEFwcGxlIG9yIEJlc3QgQnV5PyIsImxrIjoiYzVNeXppeFd5Q3hSU0VvdEtVa3RVaWpKVjBncXJWUkl5U3hLVFM3SnFWUklLOHJQVlVnc0tNaEpWY2d2QWlvcUxnSEpBd0EiLCJicyI6ImM0V09zVTdETUJpRXhlcUpnYUhLd25XaHRMUkxDblBVaUtWRFViZUtnY0ZKX2pZV01iOWxPMFI1WFI2Qko4Q2hCREtnZHI3djdqN3hKRzRlbVJ4OFNkaklQR1YteGRZeVN2bE9rTmpLUXdpbE1jbm9ZeEdQby11aWc3WE1zdzQwUFdoNlRMeUktYTZVSHBubHhwR0ZLN211Q3F4Uk93S19RYmZEbTJUMGVSWFBvdHZtbjRyNnJmeTlpV2N4Ni1ZblItR01uSWRYbXVBWldkMEc0ZUY0ZkJkTm01UDBjRnFMLTdXRENoN2tmZEQ0Z1FwbEtmZFZpNzFsalpVeFZaQ3lTTHV4dEc2VC1DRmFxck05MmZlLUpVSi1lZkVGIiwiaWQiOiJmY19zdE9NYVliQ0U5cTdtdGtQNzdHaGdBc18zIn0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "MacBook Pro",
+      "link": "https://www.apple.com/macbook-pro/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/macbook-pro/&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECBsQAQ",
+      "displayed_link": "https://www.apple.com › macbook-pro",
+      "thumbnail": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYItXAt5nlJusg0WENWnesD6s.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYIl26Lae9bBk8YR8HWROHwjc.png",
+      "snippet": "MacBook Pro laptop with M5, M4 Pro, and M4 Max chips. Built for AI and Apple Intelligence. Up to 24 hours of battery life. Liquid Retina XDR display.",
+      "snippet_highlighted_words": [
+        "MacBook Pro laptop with M5, M4 Pro, and M4 Max chips"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "Free delivery",
+            "Free 14-day returns"
+          ]
+        }
+      },
+      "source": "Apple"
+    },
+    {
+      "position": 2,
+      "title": "Mac - Apple - The most powerful laptops and desktops",
+      "link": "https://www.apple.com/mac/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/mac/&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECBMQAQ",
+      "displayed_link": "https://www.apple.com › mac",
+      "thumbnail": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYIoO5vaLLTeRtGnt4Ed14Dpk.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYInd9UpOlyEdq44fp2Zcz1oY.png",
+      "snippet": "The most powerful Mac laptops and desktops ever. Supercharged by Apple silicon. MacBook Air, MacBook Pro, iMac, Mac mini, Mac Studio, and Mac Pro.",
+      "snippet_highlighted_words": [
+        "MacBook Pro"
+      ],
+      "source": "Apple"
+    },
+    {
+      "position": 3,
+      "title": "Apple - iPhone, iPad, Watch, Mac, TV",
+      "link": "https://www.apple.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECBIQAQ",
+      "displayed_link": "https://www.apple.com",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYInbK1LMxyBKwsWf-vtHUaLQ.png",
+      "snippet": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, ...",
+      "snippet_highlighted_words": [
+        "Apple"
+      ],
+      "source": "Apple"
+    },
+    {
+      "position": 4,
+      "title": "MacBook Pro and MacBook Air - Official Apple Support",
+      "link": "https://support.apple.com/mac/laptops",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.apple.com/mac/laptops&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECBQQAQ",
+      "displayed_link": "https://support.apple.com › Mac",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYIqrSPjegyWJQ9X2wxp3RCZI.png",
+      "snippet": "MacBook Air and MacBook Pro support. Learn how to set up and use your MacBook Laptop. Find support topics, resources, and contact options for MacBook Pro ...",
+      "snippet_highlighted_words": [
+        "MacBook Air and MacBook Pro support"
+      ],
+      "source": "Apple Support"
+    },
+    {
+      "position": 5,
+      "title": "Apple Events - iPhone 17, AirPods Pro 3, Apple Watch",
+      "link": "https://www.apple.com/apple-events/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/apple-events/&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECBgQAQ",
+      "displayed_link": "https://www.apple.com › apple-events",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYInNB-Q-P77nVDLS_zy4RWVk.png",
+      "snippet": "Breakthrough battery life. Our best display ever with Ceramic Shield 2 on the front, the powerful A19 Pro chip, all 48MP rear cameras, and the new Center Stage ...",
+      "snippet_highlighted_words": [
+        "Breakthrough battery life"
+      ],
+      "source": "Apple"
+    },
+    {
+      "position": 6,
+      "title": "MacBook Pro - Tech Specs",
+      "link": "https://www.apple.com/macbook-pro/specs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/macbook-pro/specs/&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECBEQAQ",
+      "displayed_link": "https://www.apple.com › Mac › MacBook Pro",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYIhHPFO5iYtVn12aEKx9YSLc.png",
+      "snippet": "See all the technical specifications for the 14- and 16-inch MacBook Pro with the M5, M4 Pro, and M4 Max chips.",
+      "snippet_highlighted_words": [
+        "14- and 16-inch MacBook Pro"
+      ],
+      "source": "Apple"
+    },
+    {
+      "position": 7,
+      "title": "MacBook Pro",
+      "link": "https://en.wikipedia.org/wiki/MacBook_Pro",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/MacBook_Pro&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECBAQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › MacBook_Pro",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYIqR3rgomvnrRUINTNqKlCu8.png",
+      "snippet": "The MacBook Pro is a line of Mac laptop computers developed and manufactured by Apple. Introduced in 2006, it is the high-end sibling of the MacBook family.",
+      "snippet_highlighted_words": [
+        "MacBook Pro"
+      ],
+      "source": "Wikipedia"
+    },
+    {
+      "position": 8,
+      "title": "Cyber Sale: Shop 40% Off Sitewide | MAC Cosmetics",
+      "link": "https://www.maccosmetics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.maccosmetics.com/&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECDMQAQ",
+      "displayed_link": "https://www.maccosmetics.com",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYIqfLkdPVoS2Hw2RDPO4cOng.png",
+      "snippet": "Shop our iconic best-sellers, trending launches and exclusive collections. Limited-time beauty deals await—don't miss out.",
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "4.4 store rating (16K)",
+            "Free delivery over $45",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "MAC Cosmetics"
+    },
+    {
+      "position": 9,
+      "title": "MacBook Pro Announcement - October 30",
+      "link": "https://www.youtube.com/watch?v=G0cmfY7qdmY",
+      "displayed_link": "24.4M+ views · 1 year ago",
+      "thumbnail": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYItMGxqEK5DrzgfeBh7vXIlg.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYIjsYan80Xxd9rzB5vpGV_qo.png",
+      "snippet": "Watch the special Apple announcement to learn about the new MacBook Pro, now more powerful than ever with Apple Intelligence.",
+      "duration": "16:53",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTXRrVieRpJfz7m81hWFKA9r_udZDSsu9hd4A",
+      "source": "YouTube · Apple"
+    },
+    {
+      "position": 10,
+      "title": "Gurman: Apple has largely written off the Mac Pro. ...",
+      "link": "https://www.reddit.com/r/mac/comments/1oymfcw/gurman_apple_has_largely_written_off_the_mac_pro/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/mac/comments/1oymfcw/gurman_apple_has_largely_written_off_the_mac_pro/&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQFnoECDoQAQ",
+      "displayed_link": "160+ comments · 2 months ago",
+      "favicon": "https://serpapi.com/searches/698cd3b1868180b4b93db4a9/images/ftP3wgd1DG1oQwO6fLVYImIkIdyvVoiq5_i2e1yjwWE.png",
+      "snippet": "Gurman: Apple has largely written off the Mac Pro. The sentiment internally is that the Mac Studio now represents both the present and future of ...",
+      "snippet_highlighted_words": [
+        "Apple has largely written off the Mac Pro"
+      ],
+      "source": "Reddit · r/mac"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Apple MacBook Pro 14-in M3 CPU",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR31Hexsao6SNoYwx0VakzbanmJGP1EYMBj6QzZfDlxv8aIS9dyTgSL&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+MacBook+Pro+14-in+M3+CPU&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKwwTE6vrKoo_8XIsIGFYRGrnGNBQU6qgm9islN-frZCQFG-gqGJbmaegq-xgnNA6C02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQboTc4rzFYpTE4uSMxTS8otWcDACAKYhOtNwAAAA&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQs9oBKAB6BAg1EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+MacBook+Pro+14-in+M3+CPU&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKwwTE6vrKoo_8XIsIGFYRGrnGNBQU6qgm9islN-frZCQFG-gqGJbmaegq-xgnNA6C02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQboTc4rzFYpTE4uSMxTS8otWcDACAKYhOtNwAAAA"
+        },
+        {
+          "name": "APPLE - CTO MacBook Air Z1DB 15.3inch M4 10C CPU/10C GPU/16C N.E. 16GB 2TB SSD 70W USB-C FCP LP DNK Silver",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2QbjEWzMSfO6OAAME1BsajxMLzBllCdw5SJmL&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+MacBook+Air+15-inch+Laptop+M3+Chip&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCw3LDPNtqjI-8XIsIGFYRGrhmNBQU6qgm9islN-fraCY2aRgqGpbmZecoaCT2JBSX6Bgq-xgnNGZsEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS80HmJOYU5ysUpyYWAfWn5Ret4GAEAEc-LFV6AAAA&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQs9oBKAB6BAg1EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+MacBook+Air+15-inch+Laptop+M3+Chip&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCw3LDPNtqjI-8XIsIGFYRGrhmNBQU6qgm9islN-fraCY2aRgqGpbmZecoaCT2JBSX6Bgq-xgnNGZsEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS80HmJOYU5ysUpyYWAfWn5Ret4GAEAEc-LFV6AAAA"
+        },
+        {
+          "name": "2020 Apple MacBook Air 13.3in 8GB + 256GB Apple M1-chip engelsk tastatur grå",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVWyTuYO-T6ZlutY74ONAc-OxL0CPj2TEnbKTP&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=macbook+air+m1+2020&stick=H4sIAAAAAAAAAAFlAJr_CDEiDS9nLzExbXc4ajcxbTT6AQCwBACiBRNtYWNib29rIGFpciBtMSAyMDIw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFPItMGZQAAAA&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQs9oBKAB6BAg1EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=macbook+air+m1+2020&stick=H4sIAAAAAAAAAAFlAJr_CDEiDS9nLzExbXc4ajcxbTT6AQCwBACiBRNtYWNib29rIGFpciBtMSAyMDIw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFPItMGZQAAAA"
+        },
+        {
+          "name": "Apple MacBook Air M2 Chip",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaQhmSYPhJKhjpfRgAoFq3WXMoCePKK3NlgiiQ&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+MacBook+Air+M2+Chip&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxLMjG1zDCv-MXIsIGFYRGrpGNBQU6qgm9islN-fraCY2aRgq-RgnNGZsEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS80EaE3OK8xWKUxOLkjMU0vKLVnAwAgDu1xVgawAAAA&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQs9oBKAB6BAg1EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+MacBook+Air+M2+Chip&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxLMjG1zDCv-MXIsIGFYRGrpGNBQU6qgm9islN-fraCY2aRgq-RgnNGZsEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS80EaE3OK8xWKUxOLkjMU0vKLVnAwAgDu1xVgawAAAA"
+        },
+        {
+          "name": "MacBook Air",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnzL3COLi1EgsBwBwMdydfLG57Qw3inDQM3cfmB-rGo4IBLNpUPc8F&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MacBook+Air&stick=H4sIAAAAAAAAAAFdAKL_CDEiDS9nLzExd2JwZDV5am76AQCwBACiBQtNYWNCb29rIEFpctoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgB0NIJa10AAAA&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQs9oBKAB6BAg1EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=MacBook+Air&stick=H4sIAAAAAAAAAAFdAKL_CDEiDS9nLzExd2JwZDV5am76AQCwBACiBQtNYWNCb29rIEFpctoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgB0NIJa10AAAA"
+        },
+        {
+          "name": "(交渉中です) M2 MacBook Air メモリ8GB SSD256GB 画面はキズなしですが、その下にヒビあり。",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlGKAHeKIAF1odmwueU_x_pB2lPh_ddeSmjPpK&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+MacBook+Air+M2&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMwxN0spNi-2-MXIsIGFYRGriGNBQU6qgm9islN-fraCY2aRgq_RLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvNBehJzivMVilMTi5IzFNLyi1ZwMAIA-C_nkGYAAAA&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQs9oBKAB6BAg1ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+MacBook+Air+M2&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMwxN0spNi-2-MXIsIGFYRGriGNBQU6qgm9islN-fraCY2aRgq_RLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvNBehJzivMVilMTi5IzFNLyi1ZwMAIA-C_nkGYAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Official page for macbook pro 2022",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+page+for+macbook+pro+2022&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+macbook+pro+2022"
+    },
+    {
+      "block_position": 1,
+      "query": "Official page for macbook pro 2021",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+page+for+macbook+pro+2021&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+macbook+pro+2021"
+    },
+    {
+      "block_position": 1,
+      "query": "Best buy MacBook",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Best+buy+MacBook&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Best+buy+MacBook"
+    },
+    {
+      "block_position": 1,
+      "query": "MacBook Pro with Touch Bar",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MacBook+Pro+with+Touch+Bar&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=MacBook+Pro+with+Touch+Bar"
+    },
+    {
+      "block_position": 1,
+      "query": "Newest MacBook Pro",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Newest+MacBook+Pro&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Newest+MacBook+Pro"
+    },
+    {
+      "block_position": 1,
+      "query": "MacBook with Touch Bar",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MacBook+with+Touch+Bar&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=MacBook+with+Touch+Bar"
+    },
+    {
+      "block_position": 1,
+      "query": "MacBook Pro models by year",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MacBook+Pro+models+by+year&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=MacBook+Pro+models+by+year"
+    },
+    {
+      "block_position": 1,
+      "query": "Newest MacBook Air",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Newest+MacBook+Air&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Newest+MacBook+Air"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "13 – 14 inches",
+      "link": "https://www.google.com/search?q=13+inches+to+14+inches+official+page+for+macbook+pro&shoprs=CAESGioYCMakPhISCQAAAGCPgkBAEQAAACCux0FAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMlQIARIQMTMg4oCTIDE0IGluY2hlcyIaKhgIxqQ-EhIJAAAAYI-CQEARAAAAIK7HQUAqGAoWMTMgaW5jaGVzIHRvIDE0IGluY2hlczoICMakPhAAMAZYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAB6BAgIEAM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=13+inches+to+14+inches+official+page+for+macbook+pro"
+    },
+    {
+      "query": "14 – 16 inches",
+      "link": "https://www.google.com/search?q=14+inches+to+16+inches+official+page+for+macbook+pro&shoprs=CAESGioYCMakPhISCQAAACCux0FAEQAAAIDrUURAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMlQIARIQMTQg4oCTIDE2IGluY2hlcyIaKhgIxqQ-EhIJAAAAIK7HQUARAAAAgOtRREAqGAoWMTQgaW5jaGVzIHRvIDE2IGluY2hlczoICMakPhAAMAZYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAF6BAgIEAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=14+inches+to+16+inches+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Over 16 inches",
+      "link": "https://www.google.com/search?q=over+16+inches+official+page+for+macbook+pro&shoprs=CAESESoPCMakPhIJCQAAAIDrUURAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMi8IARIOT3ZlciAxNiBpbmNoZXMiESoPCMakPhIJCQAAAIDrUURAOggIxqQ-EAAwBliLqiBgAQ&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAJ6BAgIEAU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+16+inches+official+page+for+macbook+pro"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Official+page+for+MacBook+Pro+sale&shoprs=CAESBEoCGAEYBiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yEwgGEgdPbiBzYWxlGAIiBEoCGAFYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAN6BAgIEAY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro+sale"
+    },
+    {
+      "query": "16 GB RAM",
+      "link": "https://www.google.com/search?q=16+gb+ram+official+page+for+macbook+pro&shoprs=CAESGioYCLCmPhISCQAAAAAAADBAEQAAAAAAADBAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMjcIARIJMTYgR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAAwQBEAAAAAAAAwQCoCGAE6CAiwpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAR6BAgIEAc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=16+gb+ram+official+page+for+macbook+pro"
+    },
+    {
+      "query": "8 GB RAM",
+      "link": "https://www.google.com/search?q=8+gb+ram+official+page+for+macbook+pro&shoprs=CAESGioYCLCmPhISCQAAAAAAACBAEQAAAAAAACBAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMjYIARIIOCBHQiBSQU0iGioYCLCmPhISCQAAAAAAACBAEQAAAAAAACBAKgIYAToICLCmPhAAMAZYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAV6BAgIEAg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=8+gb+ram+official+page+for+macbook+pro"
+    },
+    {
+      "query": "24 GB RAM",
+      "link": "https://www.google.com/search?q=24+gb+ram+official+page+for+macbook+pro&shoprs=CAESGioYCLCmPhISCQAAAAAAADhAEQAAAAAAADhAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMjcIARIJMjQgR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAA4QBEAAAAAAAA4QCoCGAE6CAiwpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAZ6BAgIEAk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=24+gb+ram+official+page+for+macbook+pro"
+    },
+    {
+      "query": "48 GB RAM",
+      "link": "https://www.google.com/search?q=48+gb+ram+official+page+for+macbook+pro&shoprs=CAESGioYCLCmPhISCQAAAAAAAEhAEQAAAAAAAEhAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMjcIARIJNDggR0IgUkFNIhoqGAiwpj4SEgkAAAAAAABIQBEAAAAAAABIQCoCGAE6CAiwpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAd6BAgIEAo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=48+gb+ram+official+page+for+macbook+pro"
+    },
+    {
+      "query": "36 GB RAM",
+      "link": "https://www.google.com/search?q=36+gb+ram+official+page+for+macbook+pro&shoprs=CAESGioYCLCmPhISCQAAAAAAAEJAEQAAAAAAAEJAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMjcIARIJMzYgR0IgUkFNIhoqGAiwpj4SEgkAAAAAAABCQBEAAAAAAABCQCoCGAE6CAiwpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAh6BAgIEAs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=36+gb+ram+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+official+page+for+macbook+pro&shoprs=CAEYEiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yCQgSEgVQcmljZWAB&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAl6BAgIEAw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=price+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Reviews",
+      "link": "https://www.google.com/search?q=reviews+official+page+for+macbook+pro&shoprs=CAEYEiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yCwgSEgdSZXZpZXdzYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAp6BAgIEA0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=reviews+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Laptops",
+      "link": "https://www.google.com/search?q=laptops+official+page+for+macbook+pro&shoprs=CAEYCSodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yCwgJEgdMYXB0b3BzYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAt6BAgIEA4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=laptops+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Get it by Fri",
+      "link": "https://www.google.com/search?q=official+page+for+macbook+pro&shoprs=CAESDZoBCgoIEAI4AUAFSAEYFCodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yJggUEg1HZXQgaXQgYnkgRnJpIg2aAQoKCBACOAFABUgBKgQQARgBYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKAx6BAgIEA8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+page+for+macbook+pro"
+    },
+    {
+      "query": "Under $1,000",
+      "link": "https://www.google.com/search?q=Official+page+for+MacBook+Pro+under+$1,000&shoprs=CAESDRILEQAAAABlzc1BGAEYBSodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yJQgFEgxVbmRlciAkMSwwMDAYAiINEgsRAAAAAGXNzUEYASoCGAFYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKA16BAgIEBA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro+under+%241%2C000"
+    },
+    {
+      "query": "Free",
+      "link": "https://www.google.com/search?q=free+official+page+for+macbook+pro&shoprs=CAEYEiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yCAgSEgRGcmVlYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKA56BAgIEBE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=free+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Solid State Drive",
+      "link": "https://www.google.com/search?q=solid+state+drive+official+page+for+macbook+pro&shoprs=CAEYASodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yIQgBEhFTb2xpZCBTdGF0ZSBEcml2ZToKCJHTOhCT0zowAliLqiBgAQ&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKA96BAgIEBI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=solid+state+drive+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Buy",
+      "link": "https://www.google.com/search?q=buy+official+page+for+macbook+pro&shoprs=CAEYEiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yBwgSEgNCdXlgAQ&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBB6BAgIEBM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+official+page+for+macbook+pro"
+    },
+    {
+      "query": "New",
+      "link": "https://www.google.com/search?q=new+Official+page+for+MacBook+Pro&shoprs=CAEYCiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yBwgKEgNOZXdYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBF6BAgIEBQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+Official+page+for+MacBook+Pro"
+    },
+    {
+      "query": "Used",
+      "link": "https://www.google.com/search?q=used+Official+page+for+MacBook+Pro&shoprs=CAEYCiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yCAgKEgRVc2VkWIuqIGAB&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBJ6BAgIEBU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=used+Official+page+for+MacBook+Pro"
+    },
+    {
+      "query": "Intel GPU",
+      "link": "https://www.google.com/search?q=intel+gpu+official+page+for+macbook+pro&shoprs=CAEYASodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yGQgBEglJbnRlbCBHUFU6CgiS3ywQ-d8sMABYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBN6BAgIEBY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=intel+gpu+official+page+for+macbook+pro"
+    },
+    {
+      "query": "3.2 – 3.8 GHz CPU",
+      "link": "https://www.google.com/search?q=3.2+ghz+cpu+to+3.8+ghz+cpu+official+page+for+macbook+pro&shoprs=CAESGioYCLGmPhISCQAAAKCZmQlAEQAAAGBmZg5AGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMl0IARITMy4yIOKAkyAzLjggR0h6IENQVSIaKhgIsaY-EhIJAAAAoJmZCUARAAAAYGZmDkAqHgoaMy4yIEdIeiBDUFUgdG8gMy44IEdIeiBDUFUYAToICLGmPhAAMAZYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBR6BAgIEBc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=3.2+ghz+cpu+to+3.8+ghz+cpu+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Intel CPU",
+      "link": "https://www.google.com/search?q=intel+cpu+official+page+for+macbook+pro&shoprs=CAEYASodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yGQgBEglJbnRlbCBDUFU6Cgj9-yoQ_vsqMABYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBV6BAgIEBg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=intel+cpu+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Silver",
+      "link": "https://www.google.com/search?q=silver+official+page+for+macbook+pro&shoprs=CAEYASodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yFggBEgZTaWx2ZXI6CgiX32gQmt9oMABYi6ogYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBZ6BAgIEBk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=silver+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Over 4.4 GHz CPU",
+      "link": "https://www.google.com/search?q=over+4.4+ghz+cpu+official+page+for+macbook+pro&shoprs=CAESESoPCLGmPhIJCQAAAKCZmRFAGAEqHW9mZmljaWFsIHBhZ2UgZm9yIG1hY2Jvb2sgcHJvMjUIARIQT3ZlciA0LjQgR0h6IENQVSIRKg8IsaY-EgkJAAAAoJmZEUAqAhgBOggIsaY-EAAwBliLqiBgAQ&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBd6BAgIEBo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+4.4+ghz+cpu+official+page+for+macbook+pro"
+    },
+    {
+      "query": "Size",
+      "link": "https://www.google.com/search?q=size+official+page+for+macbook+pro&shoprs=CAEYEiodb2ZmaWNpYWwgcGFnZSBmb3IgbWFjYm9vayBwcm8yCAgSEgRTaXplYAE&sa=X&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQip4GKBh6BAgIEBs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=size+official+page+for+macbook+pro"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=10&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8NMDegQIBhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=10&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAE",
+      "3": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=20&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAG",
+      "4": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=30&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAI",
+      "5": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=40&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAK",
+      "6": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=50&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAM",
+      "7": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=60&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAO",
+      "8": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=70&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAQ",
+      "9": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=80&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAS",
+      "10": "https://www.google.com/search?q=Official+page+for+MacBook+Pro&sca_esv=5b6dfac1f9c325dc&ei=stOMaYbCE9q7mtkP77GhgAs&start=90&sa=N&sstk=Af77f_fygYUcyQmxm67YdAk527rViWQ4FHOWFQ3veJvvEnFtdKuMpndpI2CBu_2YsxSvziga6yXpcaAE_bK_rnwxF5AeRAQ3bt3SVg&ved=2ahUKEwiG4-7JkdKSAxXanSYFHe9YCLAQ8tMDegQIBhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+MacBook+Pro&start=90"
+    }
+  }
+}

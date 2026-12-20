@@ -1,0 +1,681 @@
+{
+  "search_metadata": {
+    "id": "698cd54a5abea586d7c96a84",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Fx7Bxd4saAR6Hfe6ToOAeg/698cd54a5abea586d7c96a84.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Fx7Bxd4saAR6Hfe6ToOAeg/698cd54a5abea586d7c96a84.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:22 UTC",
+    "processed_at": "2026-02-11 19:15:22 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+fintech+news&oq=Latest+fintech+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Fx7Bxd4saAR6Hfe6ToOAeg/698cd54a5abea586d7c96a84.html",
+    "total_time_taken": 5.95
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest fintech news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest fintech news",
+    "total_results": 85200000,
+    "time_taken_displayed": 0.47,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "bottom",
+      "title": "Fintech Finance & News | Funding the Future - Accion",
+      "link": "https://www.accion.org/news/fintech-finance-news-funding-the-future/",
+      "displayed_link": "https://www.accion.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjT7IuPk9KSAxWJuCkDHewdHe4YACICCAIQABoCdGI&co=1&ase=2&gclid=EAIaIQobChMI0-yLj5PSkgMVibgpAx3sHR3uEAMYASAAEgJ_rvD_BwE&cid=CAASuwHkaF9EpVVO-f0UeQHqwGt0D3jtmIncHfrdquPcoDX2yvtAByOP3TIVgOE8NXL6277uJzpizqWuvs2zfvAh7iKufM-R8sJ72YIYmsyKu8qlxIh0WARPvzx6udJw0VmLXnlcVIQiN4KbXE-0IV0liT1htfNOEwv6h-cpqkWdiYfjZrlvZAD6t_qrd0FCH8NwJLRjkIhO4sXC5cxzxu62VK5Vq7hdGjF6DyAALdiwSbNfwQkgQPLfrzMZkMRb&cce=2&category=acrcp_v1_32&sig=AOD64_1pWJ5DLQ2PlzG6xb_AJyAtGoRs7w&q&nis=4&adurl",
+      "description": "Accion is committed to creating a financially inclusive world, with a pioneering legacy. Find out how through our latest tools and insights. Power Of Digital Tech. Advise, Invest, Influence. Venture Lab. Services: Impact Investing, Business Advisory...",
+      "source": "accion.org",
+      "sitelinks": [
+        {
+          "title": "Inclusive Fintech",
+          "link": "https://www.accion.org/insights/topic/inclusive-fintech/"
+        },
+        {
+          "title": "Tools & Insights",
+          "link": "https://www.accion.org/tools-insights"
+        },
+        {
+          "title": "Money Saving Tips",
+          "link": "https://www.accion.org/global-challenges#feeding-families"
+        },
+        {
+          "title": "Small Business Resources",
+          "link": "https://www.accion.org/bridging-the-digital-divide-to-help-latin-america-entrepreneurs"
+        },
+        {
+          "title": "About Accion",
+          "link": "https://www.accion.org/about-accion/"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the latest trend in fintech?",
+      "type": "featured_snippet",
+      "snippet": "The future of fintech is focused on innovation, inclusion, and sustainability. AI and blockchain will lead the number of technological advancements. Embedded finance and digital payments will make services more accessible.",
+      "title": "The Future of Fintech in India: Trends and Insights for 2025 - HyperVerge",
+      "link": "https://hyperverge.co/blog/fintech-trends/#:~:text=The%20future%20of%20fintech%20is,will%20make%20services%20more%20accessible.",
+      "displayed_link": "https://hyperverge.co › blog › fintech-trends",
+      "source_logo": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/3Rmo4uswzGNYob0COn9bp6UJnargRclf-IK16T2rusw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF0ZXN0IHRyZW5kIGluIGZpbnRlY2g/IiwibGsiOiJHaU4zYUdGMElHbHpJSFJvWlNCc1lYUmxjM1FnZEhKbGJtUWdhVzRnWm1sdWRHVmphQSIsImJzIjoiYy1NSzRGSUp6MGdzVWNnc1ZpakpTRlhJU1N4SkxTNVJLQ2xLelV0UnlNeFRTTXZNSzBsTnpyQ1htQjlzcENxbFhFNVlLVmNRbHlySVJIV0lxcnpVaWhLRnBNeDBJQ2N6THgzRnlNdmhSbXBTS3VWRXFPVks0TkpCZG1WYVlqSFk3dlNpX0hLUVNxZ3loZVQ4M0lMRXZFcDdpZnNGUnJwUzJ1WEVhLUhxWnVSeUFsdVJXSlFLMWdCMFJ6cElRM0pHWWs1T2FoNlFEVFFqR2FRVmJCeFVlMlplU21seFNWR2xRa2wtU2lMUTRrMnNSazVTRHNnV2syT09BQ01BIiwiaWQiOiJmY19UOVdNYVlMUUpfZlcxZThQeGZqeldBXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF0ZXN0IHRyZW5kIGluIGZpbnRlY2g%2FIiwibGsiOiJHaU4zYUdGMElHbHpJSFJvWlNCc1lYUmxjM1FnZEhKbGJtUWdhVzRnWm1sdWRHVmphQSIsImJzIjoiYy1NSzRGSUp6MGdzVWNnc1ZpakpTRlhJU1N4SkxTNVJLQ2xLelV0UnlNeFRTTXZNSzBsTnpyQ1htQjlzcENxbFhFNVlLVmNRbHlySVJIV0lxcnpVaWhLRnBNeDBJQ2N6THgzRnlNdmhSbXBTS3VWRXFPVks0TkpCZG1WYVlqSFk3dlNpX0hLUVNxZ3loZVQ4M0lMRXZFcDdpZnNGUnJwUzJ1WEVhLUhxWnVSeUFsdVJXSlFLMWdCMFJ6cElRM0pHWWs1T2FoNlFEVFFqR2FRVmJCeFVlMlplU21seFNWR2xRa2wtU2lMUTRrMnNSazVTRHNnV2syT09BQ01BIiwiaWQiOiJmY19UOVdNYVlMUUpfZlcxZThQeGZqeldBXzIifQ%3D%3D"
+    },
+    {
+      "question": "What's the next big thing in fintech?",
+      "type": "featured_snippet",
+      "snippet": "By 2026, banks and fintechs are moving to systems that settle transactions instantly instead of waiting in batches. The global market for real-time payments (RTP) infrastructure is booming, driven by demand for 24/7 settlement, cross-border transfers, and liquidity on demand.",
+      "title": "Whats Next in Finance: Top 6 Fintech Trends for 2026 - Trinetix",
+      "date": "Dec 8, 2025",
+      "link": "https://www.trinetix.com/insights/fintech-trends#:~:text=By%202026%2C%20banks%20and%20fintechs,transfers%2C%20and%20liquidity%20on%20demand.",
+      "displayed_link": "https://www.trinetix.com › insights › fintech-trends",
+      "source_logo": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/3Rmo4uswzGNYob0COn9bp7BAYenC7VkSU9brUFd9giI.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCdzIHRoZSBuZXh0IGJpZyB0aGluZyBpbiBmaW50ZWNoPyIsImxrIjoiR2lSM2FHRjBKM01nZEdobElHNWxlSFFnWW1sbklIUm9hVzVuSUdsdUlHWnBiblJsWTJnIiwiYnMiOiJjLU1LNEZJSnowZ3NVY2dzVmlqSlNGWElTU3hKTFM1UktDbEt6VXRSeU14VFNNdk1LMGxOenJDWG1COXNwQ3FsWEU1WUtWY1FseXJJUkhXSXFyelVpaEtGcE14MElDY3pMeDNGeU12aFJtcFNLdVZFcU9WSzROSkJkbVZhWWpIWTd2U2lfSEtRU3FneWhlVDgzSUxFdkVwN2lmc0ZScnBTMnVYRWEtSHFadVJ5QWx1UldKUUsxZ0IwUnpwSVEzSkdZazVPYWg2UURUUWpHYVFWYkJ4VWUyWmVTbWx4U1ZHbFFrbC1TaUxRNGsyc1JrNVNEc2dXazJPT0FDTUEiLCJpZCI6ImZjX1Q5V01hWUxRSl9mVzFlOFB4Zmp6V0FfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCdzIHRoZSBuZXh0IGJpZyB0aGluZyBpbiBmaW50ZWNoPyIsImxrIjoiR2lSM2FHRjBKM01nZEdobElHNWxlSFFnWW1sbklIUm9hVzVuSUdsdUlHWnBiblJsWTJnIiwiYnMiOiJjLU1LNEZJSnowZ3NVY2dzVmlqSlNGWElTU3hKTFM1UktDbEt6VXRSeU14VFNNdk1LMGxOenJDWG1COXNwQ3FsWEU1WUtWY1FseXJJUkhXSXFyelVpaEtGcE14MElDY3pMeDNGeU12aFJtcFNLdVZFcU9WSzROSkJkbVZhWWpIWTd2U2lfSEtRU3FneWhlVDgzSUxFdkVwN2lmc0ZScnBTMnVYRWEtSHFadVJ5QWx1UldKUUsxZ0IwUnpwSVEzSkdZazVPYWg2UURUUWpHYVFWYkJ4VWUyWmVTbWx4U1ZHbFFrbC1TaUxRNGsyc1JrNVNEc2dXazJPT0FDTUEiLCJpZCI6ImZjX1Q5V01hWUxRSl9mVzFlOFB4Zmp6V0FfMiJ9"
+    },
+    {
+      "question": "What is the fastest growing fintech company?",
+      "type": "featured_snippet",
+      "title": "Top 10 Fintech Startups in the USA of 2025",
+      "link": "https://fintechnews.am/fintech-usa/53104/top-10-fintech-startups-in-the-usa-for-2025/",
+      "list": [
+        "Stripe. Stripe dashboard, Source: Stripe. ... ",
+        "Chime. Chime mockup, Source: Chime. ... ",
+        "Plaid. Plaid mockup, Source: Plaid. ... ",
+        "Fireblocks. Fireblocks platform, Source: Fireblocks. ... ",
+        "Ramp. Ramp products and platforms, Source: Ramp. ... ",
+        "Bilt Rewards. Bilt Rewards mockup, Source: Bilt Rewards. ... ",
+        "Navan. ... ",
+        "Trumid."
+      ],
+      "displayed_link": "https://fintechnews.am › fintech-usa › top-10-fintech-star...",
+      "source_logo": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/3Rmo4uswzGNYob0COn9bp9fsScLwB5d5LBZpmIMe53U.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZmFzdGVzdCBncm93aW5nIGZpbnRlY2ggY29tcGFueT8iLCJsayI6IkdpdDNhR0YwSUdseklIUm9aU0JtWVhOMFpYTjBJR2R5YjNkcGJtY2dabWx1ZEdWamFDQmpiMjF3WVc1NSIsImJzIjoiYy1NSzRGSUp6MGdzVWNnc1ZpakpTRlhJU1N4SkxTNVJLQ2xLelV0UnlNeFRTTXZNSzBsTnpyQ1htQjlzcENxbFhFNVlLVmNRbHlySVJIV0lxcnpVaWhLRnBNeDBJQ2N6THgzRnlNdmhSbXBTS3VWRXFPVks0TkpCZG1WYVlqSFk3dlNpX0hLUVNxZ3loZVQ4M0lMRXZFcDdpZnNGUnJwUzJ1WEVhLUhxWnVSeUFsdVJXSlFLMWdCMFJ6cElRM0pHWWs1T2FoNlFEVFFqR2FRVmJCeFVlMlplU21seFNWR2xRa2wtU2lMUTRrMnNSazVTRHNnV2syT09BQ01BIiwiaWQiOiJmY19UOVdNYVlMUUpfZlcxZThQeGZqeldBXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZmFzdGVzdCBncm93aW5nIGZpbnRlY2ggY29tcGFueT8iLCJsayI6IkdpdDNhR0YwSUdseklIUm9aU0JtWVhOMFpYTjBJR2R5YjNkcGJtY2dabWx1ZEdWamFDQmpiMjF3WVc1NSIsImJzIjoiYy1NSzRGSUp6MGdzVWNnc1ZpakpTRlhJU1N4SkxTNVJLQ2xLelV0UnlNeFRTTXZNSzBsTnpyQ1htQjlzcENxbFhFNVlLVmNRbHlySVJIV0lxcnpVaWhLRnBNeDBJQ2N6THgzRnlNdmhSbXBTS3VWRXFPVks0TkpCZG1WYVlqSFk3dlNpX0hLUVNxZ3loZVQ4M0lMRXZFcDdpZnNGUnJwUzJ1WEVhLUhxWnVSeUFsdVJXSlFLMWdCMFJ6cElRM0pHWWs1T2FoNlFEVFFqR2FRVmJCeFVlMlplU21seFNWR2xRa2wtU2lMUTRrMnNSazVTRHNnV2syT09BQ01BIiwiaWQiOiJmY19UOVdNYVlMUUpfZlcxZThQeGZqeldBXzIifQ%3D%3D"
+    },
+    {
+      "question": "What are the biggest challenges facing the fintech industry today?",
+      "type": "featured_snippet",
+      "snippet": "The fintech industry faces challenges that go beyond individual products, namely privacy and data security, stricter regulations, growing cybersecurity risks, and intense competition. As for the latter, fintech companies also compete with banks while trying to move faster than traditional systems allow.",
+      "title": "10 Main Fintech Challenges for 2026 (And How to Solve Them) | Uptech",
+      "date": "Jan 16, 2026",
+      "link": "https://www.uptech.team/blog/fintech-challenges#:~:text=The%20fintech%20industry%20faces%20challenges,faster%20than%20traditional%20systems%20allow.",
+      "displayed_link": "https://www.uptech.team › blog › fintech-challenges",
+      "source_logo": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/3Rmo4uswzGNYob0COn9bpxBH_eRi_Glxy-daS2_8xKw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGJpZ2dlc3QgY2hhbGxlbmdlcyBmYWNpbmcgdGhlIGZpbnRlY2ggaW5kdXN0cnkgdG9kYXk/IiwibGsiOiJjeDNKUVFxQU1Bd0V3SDk0MnFmNGxkaW1TYUJFTUN2UzN5dmVCbWJiSHhjaUNuVEZFV1phUkhPWlVfTXpoclJJLTNkRVVwc2pzdF9GYTRGbmxfVUMiLCJicyI6ImMtTUs0RklKejBnc1VjZ3NWaWpKU0ZYSVNTeEpMUzVSS0NsS3pVdFJ5TXhUU012TUswbE56ckNYbUI5c3BDcWxYRTVZS1ZjUWx5cklSSFdJcXJ6VWloS0ZwTXgwSUNjekx4M0Z5TXZoUm1wU0t1VkVxT1ZLNE5KQmRtVmFZakhZN3ZTaV9IS1FTcWd5aGVUODNJTEV2RXA3aWZzRlJycFMydVhFYS1IcVp1UnlBbHVSV0pRSzFnQjBSenBJUTNKR1lrNU9haDZRRFRRakdhUVZiQnhVZTJaZVNtbHhTVkdsUWtsLVNpTFE0azJzUms1U0RzZ1drMk9PQUNNQSIsImlkIjoiZmNfVDlXTWFZTFFKX2ZXMWU4UHhmanpXQV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFXTlNSbmxyY0MxME4xSTJkMUJaVm5WMVMwTmpTazEwUjNKT1Zra3djalYwUm04M2EwSklZbVZWU1VwT1NGUjJSbGRNWW5KQk5WUk9kRmhZVm1JelJtNXVRM1o2TmpkdkxUaDZPR3AyZG5kQldVRlVRbVJzVkc1VGR4SVdWRGxYVFdGWlRGRktYMlpYTVdVNFVIaG1hbnBYUVJvaVFVcExURVp0VERObFIxZFNOazlKZVZKb1MzSlhNVjl2WkhoVVZIWnBVM1Z0VVEiLCJmY3YiOiIzIiwiZWkiOiJUOVdNYVlMUUpfZlcxZThQeGZqeldBIiwicWMiOiJDaE5zWVhSbGMzUWdabWx1ZEdWamFDQnVaWGR6RUFCOVlMQXFQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGJpZ2dlc3QgY2hhbGxlbmdlcyBmYWNpbmcgdGhlIGZpbnRlY2ggaW5kdXN0cnkgdG9kYXk%2FIiwibGsiOiJjeDNKUVFxQU1Bd0V3SDk0MnFmNGxkaW1TYUJFTUN2UzN5dmVCbWJiSHhjaUNuVEZFV1phUkhPWlVfTXpoclJJLTNkRVVwc2pzdF9GYTRGbmxfVUMiLCJicyI6ImMtTUs0RklKejBnc1VjZ3NWaWpKU0ZYSVNTeEpMUzVSS0NsS3pVdFJ5TXhUU012TUswbE56ckNYbUI5c3BDcWxYRTVZS1ZjUWx5cklSSFdJcXJ6VWloS0ZwTXgwSUNjekx4M0Z5TXZoUm1wU0t1VkVxT1ZLNE5KQmRtVmFZakhZN3ZTaV9IS1FTcWd5aGVUODNJTEV2RXA3aWZzRlJycFMydVhFYS1IcVp1UnlBbHVSV0pRSzFnQjBSenBJUTNKR1lrNU9haDZRRFRRakdhUVZiQnhVZTJaZVNtbHhTVkdsUWtsLVNpTFE0azJzUms1U0RzZ1drMk9PQUNNQSIsImlkIjoiZmNfVDlXTWFZTFFKX2ZXMWU4UHhmanpXQV8yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Recent fintech highlights in early 2026 feature aggressive global expansion by Revolut into Mexico and Peru, major funding rounds for infrastructure providers like Alpaca ($150M) and Rain ($250M), and Brazil’s PicPay reaching a $2.5B valuation in a US IPO. Key trends include fintechs pursuing banking licenses, and increased AI adoption.",
+        "reference_indexes": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Fintech News (Feb 2026):"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Revolut's Expansion: The Fintech Times reports Revolut launched operations in Mexico and is seeking a license in Peru.",
+            "snippet_links": [
+              {
+                "text": "The Fintech Times",
+                "link": "https://thefintechtimes.com/"
+              }
+            ]
+          },
+          {
+            "snippet": "Major Funding: Fintech News America reported Alpaca (brokerage) raised $150M, while Rain (stablecoin) raised $250M, according to Fintech News America.",
+            "snippet_links": [
+              {
+                "text": "Fintech News America",
+                "link": "https://fintechnews.am/news/"
+              }
+            ]
+          },
+          {
+            "snippet": "IPO & Valuations: Brazilian firm PicPay reached a $2.5B valuation via a US IPO. PYMNTS.com also reports ZeroHash is targeting a $1.5B valuation.",
+            "snippet_links": [
+              {
+                "text": "PYMNTS.com",
+                "link": "https://www.pymnts.com/topic/fintech/"
+              }
+            ]
+          },
+          {
+            "snippet": "Partnerships & M&A: Conduit and Onafriq partnered for African stablecoin payments, says Yahoo Finance. MrBeast’s company acquired Gen Z-focused app Step.",
+            "snippet_links": [
+              {
+                "text": "Yahoo Finance",
+                "link": "https://finance.yahoo.com/news/conduit-onafriq-partner-enable-stablecoin-061532070.html"
+              }
+            ]
+          },
+          {
+            "snippet": "Banking Licenses: Financial IT notes companies like PayPal, Wise, and Crypto.com are aggressively seeking banking licenses to offer loans and interest-bearing accounts.",
+            "snippet_links": [
+              {
+                "text": "Financial IT",
+                "link": "https://financialit.net/blog/fintechlicensing-bankingservices/licenses-banking-services-have-become-latest-fintech-trend"
+              }
+            ]
+          },
+          {
+            "snippet": "Corporate Moves: CNBC reports a major leadership shuffle at PayPal with a 20% share plunge following a new CEO announcement.",
+            "snippet_links": [
+              {
+                "text": "CNBC",
+                "link": "https://www.cnbc.com/fintech/"
+              }
+            ]
+          }
+        ],
+        "reference_indexes": [
+          0,
+          3,
+          1,
+          5,
+          4,
+          7,
+          6
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Regional Highlights:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Latin America: Continued high activity with Revolut and Inter (Brazil) expanding, notes PYMNTS.com."
+          },
+          {
+            "snippet": "Africa: Yahoo Finance highlights the Conduit-Onafriq partnership enhancing cross-border payments."
+          },
+          {
+            "snippet": "Canada: Float Financial raised $73M for working capital tools."
+          }
+        ],
+        "reference_indexes": [
+          0,
+          4,
+          2
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "Fintech - PYMNTS.com",
+        "link": "https://www.pymnts.com/topic/fintech/",
+        "snippet": "* IPO. Brazil's PicPay Reaches $2.5 Billion Valuation in US IPO. * Digital Banking. Revolut Launches Mexico Bank and Debuts Subscr...",
+        "source": "PYMNTS.com",
+        "index": 0
+      },
+      {
+        "title": "Licenses for Banking Services Have Become the Latest Fintech Trend. Here’s What That Means for the Financial Ecosystem",
+        "link": "https://financialit.net/blog/fintechlicensing-bankingservices/licenses-banking-services-have-become-latest-fintech-trend",
+        "snippet": "Dozens of fintech companies are seeking increased banking capabilities like providing interest-bearing accounts for customer depos...",
+        "source": "Financial IT",
+        "index": 1
+      },
+      {
+        "title": "FinTech Archives | PYMNTS.com",
+        "link": "https://www.pymnts.com/tag/fintech/",
+        "snippet": "Here's some recent news about fintech: * **Walmart's OnePay** This FinTech app allows customers to file their taxes. * **PicPay** ...",
+        "source": "PYMNTS.com",
+        "index": 2
+      },
+      {
+        "title": "Fintech News America",
+        "link": "https://fintechnews.am/news/#:~:text=Here's%20some%20major%20fintech%20news%20from%20the,million%20in%20a%20Series%20C%20funding%20round.",
+        "snippet": "Here's some major fintech news from the US: * **Revolut plans to enter Peru** Revolut has applied for a full banking license and a...",
+        "source": "Fintech News America",
+        "index": 3
+      },
+      {
+        "title": "Conduit, Onafriq partner to enable stablecoin settlement across Africa",
+        "link": "https://finance.yahoo.com/news/conduit-onafriq-partner-enable-stablecoin-061532070.html#:~:text=Cross%2Dborder%20payments%20platform%20Conduit%20has%20partnered%20with,stablecoin%20network%20with%20Onafriq's%20cross%2Dborder%20payment%20rails.",
+        "snippet": "Cross-border payments platform Conduit has partnered with Onafriq to provide stablecoin-powered infrastructure for global payments...",
+        "source": "Yahoo Finance",
+        "index": 4
+      },
+      {
+        "title": "The Fintech Times: Fintech News & Reviews Daily",
+        "link": "https://thefintechtimes.com/#:~:text=Recent%20Articles.%20Revolut%20Secures%20First%20Banking%20License,Operations%20Launch%20in%20Mexico%20February%209%2C%202026.",
+        "snippet": "Recent Articles. Revolut Secures First Banking License Outside Europe as Full Operations Launch in Mexico February 9, 2026.",
+        "source": "The Fintech Times",
+        "index": 5
+      },
+      {
+        "title": "FinTech - CNBC",
+        "link": "https://www.cnbc.com/fintech/",
+        "snippet": "CNBC Disruptor 50. FinTech. watch now. VIDEO04:54. Inside India. Inside MobiKwik's earnings: CEO confident profitability is now su...",
+        "source": "CNBC",
+        "index": 6
+      },
+      {
+        "title": "Fintech | American Banker",
+        "link": "https://www.americanbanker.com/fintech#:~:text=Beast%20Industries%2C%20owned%20by%20the%20YouTube%20star,deposit%20tech%20an%20upgrade%20through%20fintech%20partnerships.",
+        "snippet": "Beast Industries, owned by the YouTube star known as MrBeast, has acquired the Gen Z-oriented financial wellness app Step. Kohler ...",
+        "source": "American Banker",
+        "index": 7
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "FinTech Global - Latest FinTech News, Insights & Analysis",
+      "link": "https://fintech.global/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://fintech.global/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECBwQAQ",
+      "displayed_link": "https://fintech.global",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb4NqDhVp08IO3_XQ5ATfVV8.png",
+      "snippet": "InsurTech firm ManageMy has secured $45m in new funding as it accelerates international expansion and · InsurTech firm ManageMy secures $45m to drive global ...",
+      "snippet_highlighted_words": [
+        "InsurTech firm ManageMy has secured $45m in new funding"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "News",
+            "link": "https://fintech.global/category/fintech-news/"
+          },
+          {
+            "title": "FinTech Rankings",
+            "link": "https://fintech.global/about/#fintech-rankings"
+          },
+          {
+            "title": "Sector Updates",
+            "link": "https://fintech.global/category/sector-updates/"
+          },
+          {
+            "title": "Industry Research",
+            "link": "https://fintech.global/category/industry-research/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "InsurTech firm ManageMy has secured $45m in new funding as it accelerates international expansion and · InsurTech firm ManageMy secures $45m to drive global ...",
+          "source_info_link": "https://fintech.global/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb1DPy67ZV_E2hYvN8bB8MTOSzsX-FOk6rfb9dxQTdmLo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://fintech.global/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffintech.global%2F",
+      "source": "FinTech Global"
+    },
+    {
+      "position": 2,
+      "title": "FinTech",
+      "link": "https://www.cnbc.com/fintech/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/fintech/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECBoQAQ",
+      "displayed_link": "https://www.cnbc.com › fintech",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvbwxkjMkedhcg1WZ7bl9GJfM.jpeg",
+      "snippet": "Tech · PayPal shares plunge nearly 20% on CEO exit, disappointing 2026 profit forecast. Tue, Feb 3rd 2026 ; Squawk Box · SoFi CEO Anthony Noto on Q4 results: All ...",
+      "snippet_highlighted_words": [
+        "PayPal shares plunge nearly 20% on CEO exit"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tech · PayPal shares plunge nearly 20% on CEO exit, disappointing 2026 profit forecast. Tue, Feb 3rd 2026 ; Squawk Box · SoFi CEO Anthony Noto on Q4 results: All ...",
+          "source_info_link": "https://www.cnbc.com/fintech/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb_bMBlIVQlXYiiXv-PwBsaLluQccFVlXeuQ3VH_a5aQd.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/fintech/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2Ffintech%2F",
+      "source": "CNBC"
+    },
+    {
+      "position": 3,
+      "title": "FinTech Futures | Global fintech news & analysis",
+      "link": "https://www.fintechfutures.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.fintechfutures.com/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECBgQAQ",
+      "displayed_link": "https://www.fintechfutures.com",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb54LTeLV0pNqdR2cQi3WGBA.png",
+      "snippet": "Latest News · ICYMI fintech funding round-up: EnFi, Incard, Bits, Sidekick, and more · Anchorage Digital lands $100m Tether investment at $4.2bn valuation.",
+      "snippet_highlighted_words": [
+        "fintech funding round-up: EnFi, Incard, Bits, Sidekick, and more"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Latest News · ICYMI fintech funding round-up: EnFi, Incard, Bits, Sidekick, and more · Anchorage Digital lands $100m Tether investment at $4.2bn valuation.",
+          "source_info_link": "https://www.fintechfutures.com/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb9LASUzGw7JQMhF5jLl1JXzbF124Fd_skxlNHfaBypya.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.fintechfutures.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.fintechfutures.com%2F",
+      "source": "FinTech Futures"
+    },
+    {
+      "position": 4,
+      "title": "The Fintech Times: Fintech News & Reviews Daily",
+      "link": "https://thefintechtimes.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://thefintechtimes.com/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECBkQAQ",
+      "displayed_link": "https://thefintechtimes.com",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb36sS3NDeuSYW3E0vt4Bu9E.png",
+      "snippet": "The Fintech Times ; Strategic Acquisitions Drive Maturity in US Fintech Sector · Amrit Kang February 2, 2026 ; Fintech Urgently Needs More Male Allies: 15 Leaders ...",
+      "snippet_highlighted_words": [
+        "Strategic Acquisitions Drive Maturity in US Fintech Sector"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Fintech Times ; Strategic Acquisitions Drive Maturity in US Fintech Sector · Amrit Kang February 2, 2026 ; Fintech Urgently Needs More Male Allies: 15 Leaders ...",
+          "source_info_link": "https://thefintechtimes.com/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb9-dS8-HHP9scG6xnxVBP_R7E7gLzO2MxoArOmVydBO_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://thefintechtimes.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fthefintechtimes.com%2F",
+      "source": "The Fintech Times"
+    },
+    {
+      "position": 5,
+      "title": "FinTech Magazine: Home of FinTech & Banking News",
+      "link": "https://fintechmagazine.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://fintechmagazine.com/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECEQQAQ",
+      "displayed_link": "https://fintechmagazine.com",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvby-M97BhEqc1H3v8Pd16v68.png",
+      "snippet": "The No.1 Magazine, Website, Newsletter & Webinar service covering FinTech, Banking, Financial Services (Finserv), Digital Payments, Technology & Crypto.",
+      "snippet_highlighted_words": [
+        "FinTech, Banking, Financial Services (Finserv), Digital Payments, Technology & Crypto"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The No.1 Magazine, Website, Newsletter & Webinar service covering FinTech, Banking, Financial Services (Finserv), Digital Payments, Technology & Crypto\n.",
+          "source_info_link": "https://fintechmagazine.com/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvbycOYuvsBXGlKPiNOv2beFin7YBPXIraBv7otlpwOHGO.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://fintechmagazine.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffintechmagazine.com%2F",
+      "source": "FinTech Magazine"
+    },
+    {
+      "position": 6,
+      "title": "FinTech Weekly - News & Articles on fintech, finance ...",
+      "link": "https://www.fintechweekly.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.fintechweekly.com/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECEIQAQ",
+      "displayed_link": "https://www.fintechweekly.com",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb3GcofIE5mISIcAbjMKEmaM.jpeg",
+      "snippet": "FinTech Weekly is a curated news platform and newsletter covering financial technology, digital banking, blockchain, cryptocurrency, and AI in finance. Read by ...",
+      "snippet_highlighted_words": [
+        "FinTech Weekly"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "FinTech Weekly is a curated news platform and newsletter covering financial technology, digital banking, blockchain, cryptocurrency, and AI in finance. Read by ...",
+          "source_info_link": "https://www.fintechweekly.com/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb4b5S_EeIvNbj8IjCgGZhPW_wBO0ALZzSpCQkPlvsbZg.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.fintechweekly.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.fintechweekly.com%2F",
+      "source": "FinTech Weekly"
+    },
+    {
+      "position": 7,
+      "title": "Latest Fintech News Covering Finance, Payments, Events ...",
+      "link": "https://ffnews.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ffnews.com/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECEEQAQ",
+      "displayed_link": "https://ffnews.com",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb4I2Mpt_nAqXBVmcmWL6CHs.png",
+      "snippet": "Amazon Launches 'Pay by Bank': A Secure, Card-Free Payment Solution ... Interactive Brokers launches Coinbase nano Bitcoin and Ether futures, with CEO Milan Galik ...",
+      "snippet_highlighted_words": [
+        "Amazon Launches 'Pay by Bank': A Secure, Card-Free Payment Solution"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Amazon Launches 'Pay by Bank': A Secure, Card-Free Payment Solution ... Interactive Brokers launches Coinbase nano Bitcoin and Ether futures, with CEO Milan Galik ...",
+          "source_info_link": "https://ffnews.com/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb8JidkIaL7iHONBDQl_J8uupp1eU9preDfrP_XnJSWjA.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ffnews.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fffnews.com%2F",
+      "source": "FF News | Fintech Finance"
+    },
+    {
+      "position": 8,
+      "title": "Fintech News: Latest Updates in Blockchain and AI - FINTECH ...",
+      "link": "https://fintech.tv/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://fintech.tv/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECEYQAQ",
+      "displayed_link": "https://fintech.tv",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb-jyVbxeyG2LVe-r7x3G2S8.png",
+      "snippet": "Stay informed with Fintech News offering insights on blockchain, digital assets, and AI. Get the latest updates now! - FINTECH.TV.",
+      "snippet_highlighted_words": [
+        "Fintech News"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "About",
+            "link": "https://fintech.tv/about-us/"
+          },
+          {
+            "title": "Shows",
+            "link": "https://fintech.tv/category/market-movers-the-opening-bell/"
+          },
+          {
+            "title": "Special Series",
+            "link": "https://fintech.tv/category/latino-wall-street/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Stay informed with Fintech News offering insights on blockchain, digital assets, and AI. Get the latest updates now! - FINTECH.TV.",
+          "source_info_link": "https://fintech.tv/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb5zrV0EqRRKMaOKUSiGfb96wBIszznpT5iytsDiaULNf.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://fintech.tv/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffintech.tv%2F",
+      "source": "fintech.tv"
+    },
+    {
+      "position": 9,
+      "title": "Finextra Research: Home",
+      "link": "https://www.finextra.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.finextra.com/&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECEMQAQ",
+      "displayed_link": "https://www.finextra.com",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb480Zzhr4EYVjYJKHSfzEH8.png",
+      "snippet": "More news · FCA sues crypto exchange HTX over illegal promotions · Betterment data breach exposes 1.4 million accounts · Amazon rolls out Pay by Bank in the UK.",
+      "snippet_highlighted_words": [
+        "FCA sues crypto exchange HTX over illegal promotions"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "More news · FCA sues crypto exchange HTX over illegal promotions · Betterment data breach exposes 1.4 million accounts · Amazon rolls out Pay by Bank in the UK.",
+          "source_info_link": "https://www.finextra.com/",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb3UHpue83bZa00yWOM9J7xwi8UCaCFDA6PptcVf6Wx8W.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.finextra.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.finextra.com%2F",
+      "source": "Finextra Research"
+    },
+    {
+      "position": 10,
+      "title": "Fintech",
+      "link": "https://www.ft.com/fintech",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ft.com/fintech&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQFnoECEcQAQ",
+      "displayed_link": "https://www.ft.com › fintech",
+      "favicon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb8t9X9VIWfxs9O5HiHgW2Ws.png",
+      "date": "Jan 28, 2026",
+      "snippet": "Brazil's Nubank has claimed a $90bn valuation serving Latin America. Now it has the US in its sights. Save.",
+      "about_this_result": {
+        "source": {
+          "description": "Brazil's Nubank has claimed a $90bn valuation serving Latin America. Now it has the US in its sights. Save.",
+          "source_info_link": "https://www.ft.com/fintech",
+          "icon": "https://serpapi.com/searches/698cd54a5abea586d7c96a84/images/NNdwLyeCJq0eYhfJvMXvb2RNz3GCgzhqRXUqeBvqVuc_vnHUW2A7jQMHA-1zxig-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ft.com/fintech&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ft.com%2Ffintech",
+      "source": "Financial Times"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Fintech news this week",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fintech+news+this+week&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Fintech+news+this+week"
+    },
+    {
+      "block_position": 1,
+      "query": "Global fintech news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Global+fintech+news&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Global+fintech+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Fintech news Europe",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fintech+news+Europe&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Fintech+news+Europe"
+    },
+    {
+      "block_position": 1,
+      "query": "Best fintech news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Best+fintech+news&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Best+fintech+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Fintech News Network",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fintech+News+Network&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Fintech+News+Network"
+    },
+    {
+      "block_position": 1,
+      "query": "Fintech news Africa",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fintech+news+Africa&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Fintech+news+Africa"
+    },
+    {
+      "block_position": 1,
+      "query": "Fintech News Asia",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fintech+News+Asia&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Fintech+News+Asia"
+    },
+    {
+      "block_position": 1,
+      "query": "Global fintech companies",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Global+fintech+companies&sa=X&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Global+fintech+companies"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=10&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=10&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=20&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=30&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=40&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=50&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=60&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=70&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=80&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Latest+fintech+news&sca_esv=5b6dfac1f9c325dc&ei=T9WMaYLQJ_fW1e8PxfjzWA&start=90&sa=N&sstk=Af77f_e6ZR8qctzDixE3xpP8XKtvPqd9o61cUdylqT9yiJl0enkm1ot0Rm5Q6ZqgiuV0JDp2woKkprs81RrUniylAnbH3pArfQLP1g&ved=2ahUKEwjCs_qOk9KSAxV3a_UHHUX8HAsQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+fintech+news&start=90"
+    }
+  }
+}

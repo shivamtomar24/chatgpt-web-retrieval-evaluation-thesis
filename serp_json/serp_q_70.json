@@ -1,0 +1,471 @@
+{
+  "search_metadata": {
+    "id": "698cd4c6703f170723485260",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/BXAFkWPMQRiifsoInpIhUQ/698cd4c6703f170723485260.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/BXAFkWPMQRiifsoInpIhUQ/698cd4c6703f170723485260.json_with_pixel_position",
+    "created_at": "2026-02-11 19:13:10 UTC",
+    "processed_at": "2026-02-11 19:13:10 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+content+optimization%3F&oq=What+is+content+optimization%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/BXAFkWPMQRiifsoInpIhUQ/698cd4c6703f170723485260.html",
+    "total_time_taken": 3.17
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is content optimization?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is content optimization?",
+    "total_results": 303000000,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Content Optimization Masterclass: Introduction",
+      "link": "https://www.youtube.com/watch?v=h-nBsdWeFJs",
+      "thumbnail": "https://serpapi.com/searches/698cd4c6703f170723485260/images/Z7G_P7poAbuT3bbDNmZDcqpRzCofq4khLfcuX8zO0Lg.jpeg",
+      "channel": "Surfer Academy",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Content Optimization: When, What, Why, and How",
+      "link": "https://www.youtube.com/watch?v=V_csyxXH9xo",
+      "thumbnail": "https://serpapi.com/searches/698cd4c6703f170723485260/images/HBmXpa0ZU76MKBr6NH8bQFCQLI1AVIEY40vXxnBlmLE.jpeg",
+      "channel": "MarketMuse",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "How to Optimize Content for SEO in 2025",
+      "link": "https://www.youtube.com/watch?v=LJopNdP9e2k",
+      "thumbnail": "https://serpapi.com/searches/698cd4c6703f170723485260/images/PKmKiKl6tFcG3b7Lf5MNLno677a10qNolHOHdIZItBQ.jpeg",
+      "channel": "Semrush",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What do you mean by content optimization?",
+      "type": "featured_snippet",
+      "snippet": "Content optimization is the process of making sure content is written in a way that it can reach the largest possible target audience. The process of optimizing content should include making sure associated keywords are present, adding meta and title tags, and relevant links.",
+      "title": "What is Content Optimization? | Campaign Monitor",
+      "link": "https://www.campaignmonitor.com/resources/glossary/content-optimization/#:~:text=Content%20optimization%20is%20the%20process,title%20tags%2C%20and%20relevant%20links.",
+      "displayed_link": "https://www.campaignmonitor.com › ... › Glossary",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJXaGF0IGRvIHlvdSBtZWFuIGJ5IGNvbnRlbnQgb3B0aW1pemF0aW9uPyIsImxrIjoiR2loM2FHRjBJR1J2SUhsdmRTQnRaV0Z1SUdKNUlHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXUiLCJicyI6ImMtT0s0dElNejBnc1VVakpWNmpNTDFYSVRVM01VMGlxVkVqT3p5dEp6U3RSeUM4b3ljek5yRW9zeWN6UHM1ZTRKbUtrSmFWUlRxUjZMaTh1UllfOGNwaFNxRlFxaUZNRTAyQXYwV3RvcENTbGtFRkFIVmNDbHczWW5abkZDaVVacVFvcG1XbHBxVVdwZWNtcENrbXBKZVdwcVhsWW5hQ1FtSmVpRU96cWJ5X3hRTWhJVmtvYXE1cXlZb1hpMUh5dUFDNFZzQTBaaVFVRnFYbkZDcGxwcU00QmVoUW9ZeV94SnRKSVZVcTVuTEJTQVVZQSIsImlkIjoiZmNfeWRTTWFmMjlIYWltcXRzUDc0T3dnQWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJXaGF0IGRvIHlvdSBtZWFuIGJ5IGNvbnRlbnQgb3B0aW1pemF0aW9uPyIsImxrIjoiR2loM2FHRjBJR1J2SUhsdmRTQnRaV0Z1SUdKNUlHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXUiLCJicyI6ImMtT0s0dElNejBnc1VVakpWNmpNTDFYSVRVM01VMGlxVkVqT3p5dEp6U3RSeUM4b3ljek5yRW9zeWN6UHM1ZTRKbUtrSmFWUlRxUjZMaTh1UllfOGNwaFNxRlFxaUZNRTAyQXYwV3RvcENTbGtFRkFIVmNDbHczWW5abkZDaVVacVFvcG1XbHBxVVdwZWNtcENrbXBKZVdwcVhsWW5hQ1FtSmVpRU96cWJ5X3hRTWhJVmtvYXE1cXlZb1hpMUh5dUFDNFZzQTBaaVFVRnFYbkZDcGxwcU00QmVoUW9ZeV94SnRKSVZVcTVuTEJTQVVZQSIsImlkIjoiZmNfeWRTTWFmMjlIYWltcXRzUDc0T3dnQWNfMSJ9"
+    },
+    {
+      "question": "How do you optimize your content?",
+      "type": "featured_snippet",
+      "snippet": "Keep new content coming: Another tip for optimizing your content is to post new content regularly. Search engines love fresh, original, and updated content, and your readers will too. Use headings: Optimized content is divided into logical and progressive sections, so the text is readable and digestible.",
+      "title": "9 Content Optimization Tips to Increase Online Visibility - Outbrain",
+      "link": "https://www.outbrain.com/blog/content-optimization-tips/#:~:text=Keep%20new%20content%20coming%3A%20Another,text%20is%20readable%20and%20digestible.",
+      "displayed_link": "https://www.outbrain.com › blog › content-optimization-...",
+      "source_logo": "https://serpapi.com/searches/698cd4c6703f170723485260/images/qhJ24DkMM6t426gLJrF2L_TH7-fXIXHW9eBxTBusRhY.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJIb3cgZG8geW91IG9wdGltaXplIHlvdXIgY29udGVudD8iLCJsayI6ImM1TlN5TWd2VjBqSlY2ak1MMVhJTHlqSnpNMnNTZ1Z4aWhTUzhfTktVdk5LQUEiLCJicyI6ImMtT0s0dElNejBnc1VVakpWNmpNTDFYSVRVM01VMGlxVkVqT3p5dEp6U3RSeUM4b3ljek5yRW9zeWN6UHM1ZTRKbUtrSmFWUlRxUjZMaTh1UllfOGNwaFNxRlFxaUZNRTAyQXYwV3RvcENTbGtFRkFIVmNDbHczWW5abkZDaVVacVFvcG1XbHBxVVdwZWNtcENrbXBKZVdwcVhsWW5hQ1FtSmVpRU96cWJ5X3hRTWhJVmtvYXE1cXlZb1hpMUh5dUFDNFZzQTBaaVFVRnFYbkZDcGxwcU00QmVoUW9ZeV94SnRKSVZVcTVuTEJTQVVZQSIsImlkIjoiZmNfeWRTTWFmMjlIYWltcXRzUDc0T3dnQWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJIb3cgZG8geW91IG9wdGltaXplIHlvdXIgY29udGVudD8iLCJsayI6ImM1TlN5TWd2VjBqSlY2ak1MMVhJTHlqSnpNMnNTZ1Z4aWhTUzhfTktVdk5LQUEiLCJicyI6ImMtT0s0dElNejBnc1VVakpWNmpNTDFYSVRVM01VMGlxVkVqT3p5dEp6U3RSeUM4b3ljek5yRW9zeWN6UHM1ZTRKbUtrSmFWUlRxUjZMaTh1UllfOGNwaFNxRlFxaUZNRTAyQXYwV3RvcENTbGtFRkFIVmNDbHczWW5abkZDaVVacVFvcG1XbHBxVVdwZWNtcENrbXBKZVdwcVhsWW5hQ1FtSmVpRU96cWJ5X3hRTWhJVmtvYXE1cXlZb1hpMUh5dUFDNFZzQTBaaVFVRnFYbkZDcGxwcU00QmVoUW9ZeV94SnRKSVZVcTVuTEJTQVVZQSIsImlkIjoiZmNfeWRTTWFmMjlIYWltcXRzUDc0T3dnQWNfMSJ9"
+    },
+    {
+      "question": "What is the difference between content optimization and SEO?",
+      "type": "featured_snippet",
+      "snippet": "SEO is all about keywords that assist in ranking your website naturally. Content optimization uses those keywords in a sentence to help get your website ranked and recognized. However, before I delve into the gears and cogs about the two, let's talk about our best friend, Google.",
+      "title": "Know the Difference Between Content Optimization And SEO",
+      "date": "Jun 7, 2018",
+      "link": "https://www.enablerspace.com/seo/content-optimization-versus-seo/#:~:text=SEO%20is%20all%20about%20keywords,about%20our%20best%20friend%2C%20Google.",
+      "displayed_link": "https://www.enablerspace.com › seo › content-optimizati...",
+      "source_logo": "https://serpapi.com/searches/698cd4c6703f170723485260/images/qhJ24DkMM6t426gLJrF2L8CHIzzBvgkZ6fCKpydb9wY.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gY29udGVudCBvcHRpbWl6YXRpb24gYW5kIFNFTz8iLCJsayI6IkdodGpiMjUwWlc1MElHOXdkR2x0YVhwaGRHbHZiaUIyY3lCelpXOCIsImJzIjoiYy1PSzR0SU16MGdzVVVqSlY2ak1MMVhJVFUzTVUwaXFWRWpPenl0SnpTdFJ5QzhveWN6TnJFb3N5Y3pQczVlNEptS2tKYVZSVHFSNkxpOHVSWV84Y3BoU3FGUXFpRk1FMDJBdjBXdG9wQ1Nsa0VGQUhWY0NsdzNZblpuRkNpVVpxUW9wbVdscHFVV3BlY21wQ2ttcEplV3BxWGxZbmFDUW1KZWlFT3pxYnlfeFFNaElWa29hcTVxeVlvWGkxSHl1QUM0VnNBMFppUVVGcVhuRkNwbHBxTTRCZWhRb1l5X3hKdEpJVlVxNW5MQlNBVVlBIiwiaWQiOiJmY195ZFNNYWYyOUhhaW1xdHNQNzRPd2dBY18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gY29udGVudCBvcHRpbWl6YXRpb24gYW5kIFNFTz8iLCJsayI6IkdodGpiMjUwWlc1MElHOXdkR2x0YVhwaGRHbHZiaUIyY3lCelpXOCIsImJzIjoiYy1PSzR0SU16MGdzVVVqSlY2ak1MMVhJVFUzTVUwaXFWRWpPenl0SnpTdFJ5QzhveWN6TnJFb3N5Y3pQczVlNEptS2tKYVZSVHFSNkxpOHVSWV84Y3BoU3FGUXFpRk1FMDJBdjBXdG9wQ1Nsa0VGQUhWY0NsdzNZblpuRkNpVVpxUW9wbVdscHFVV3BlY21wQ2ttcEplV3BxWGxZbmFDUW1KZWlFT3pxYnlfeFFNaElWa29hcTVxeVlvWGkxSHl1QUM0VnNBMFppUVVGcVhuRkNwbHBxTTRCZWhRb1l5X3hKdEpJVlVxNW5MQlNBVVlBIiwiaWQiOiJmY195ZFNNYWYyOUhhaW1xdHNQNzRPd2dBY18xIn0%3D"
+    },
+    {
+      "question": "What happens if you optimize an app?",
+      "type": "featured_snippet",
+      "snippet": "By optimizing an app, you can enhance its speed, stability, security, and usability, which can lead to higher engagement, retention, and revenue. App optimization requires a deep understanding of the app's target audience, goals, and metrics.",
+      "title": "What Does Optimize App Mean? Definition & Explanation - fermàt",
+      "link": "https://www.fermatcommerce.com/post/what-does-optimize-app-mean#:~:text=By%20optimizing%20an%20app%2C%20you,audience%2C%20goals%2C%20and%20metrics.",
+      "displayed_link": "https://www.fermatcommerce.com › post › what-does-op...",
+      "source_logo": "https://serpapi.com/searches/698cd4c6703f170723485260/images/qhJ24DkMM6t426gLJrF2L2fGOs66Fuwe1rUS5uxXyiI.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJXaGF0IGhhcHBlbnMgaWYgeW91IG9wdGltaXplIGFuIGFwcD8iLCJsayI6IkdpTjNhR0YwSUdoaGNIQmxibk1nYVdZZ2VXOTFJRzl3ZEdsdGFYcGxJR0Z1SUdGd2NBIiwiYnMiOiJjLU9LNHRJTXowZ3NVVWpKVjZqTUwxWElUVTNNVTBpcVZFak96eXRKelN0UnlDOG95Y3pOckVvc3ljelBzNWU0Sm1La0phVlJUcVI2TGk4dVJZXzhjcGhTcUZRcWlGTUUwMkF2MFd0b3BDU2xrRUZBSFZjQ2x3M1luWm5GQ2lVWnFRb3BtV2xwcVVXcGVjbXBDa21wSmVXcHFYbFluYUNRbUplaUVPenFieV94UU1oSVZrb2FxNXF5WW9YaTFIeXVBQzRWc0EwWmlRVUZxWG5GQ3BscHFNNEJlaFFvWXlfeEp0SklWVXE1bkxCU0FVWUEiLCJpZCI6ImZjX3lkU01hZjI5SGFpbXF0c1A3NE93Z0FjXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVUaEVUV05CYmtKNUxYUlJjMVZNYWs1eE5WUXlVRU5DYW1oNmFrNVBka1I2VGxKVlFXVnhRazluZVdOTk0wdE1WM1pWZVZsTFJEYzFkVnA0WkROdlFUWkJXVTF6YWs4M2RXOU9Wa0pCY0d0TGJVOTNVbGxVVWxsdlFSSVhlV1JUVFdGbU1qbElZV2x0Y1hSelVEYzBUM2RuUVdNYUlrRktTMHhHYlV4TmRHUnZXRjgyZFZFd1RrUnJOR3BKWVVsc1kzb3pkbkExY0djIiwiZmN2IjoiMyIsImVpIjoieWRTTWFmMjlIYWltcXRzUDc0T3dnQWMiLCJxYyI6IkNoeDNhR0YwSUdseklHTnZiblJsYm5RZ2IzQjBhVzFwZW1GMGFXOXVFQUI5V3lNcVB3IiwicXVlc3Rpb24iOiJXaGF0IGhhcHBlbnMgaWYgeW91IG9wdGltaXplIGFuIGFwcD8iLCJsayI6IkdpTjNhR0YwSUdoaGNIQmxibk1nYVdZZ2VXOTFJRzl3ZEdsdGFYcGxJR0Z1SUdGd2NBIiwiYnMiOiJjLU9LNHRJTXowZ3NVVWpKVjZqTUwxWElUVTNNVTBpcVZFak96eXRKelN0UnlDOG95Y3pOckVvc3ljelBzNWU0Sm1La0phVlJUcVI2TGk4dVJZXzhjcGhTcUZRcWlGTUUwMkF2MFd0b3BDU2xrRUZBSFZjQ2x3M1luWm5GQ2lVWnFRb3BtV2xwcVVXcGVjbXBDa21wSmVXcHFYbFluYUNRbUplaUVPenFieV94UU1oSVZrb2FxNXF5WW9YaTFIeXVBQzRWc0EwWmlRVUZxWG5GQ3BscHFNNEJlaFFvWXlfeEp0SklWVXE1bkxCU0FVWUEiLCJpZCI6ImZjX3lkU01hZjI5SGFpbXF0c1A3NE93Z0FjXzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Content Optimization: What It Is and Why It Is Important?",
+      "link": "https://www.coursera.org/articles/content-optimization",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.coursera.org/articles/content-optimization&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECBcQAQ",
+      "displayed_link": "https://www.coursera.org › ... › Business › Marketing",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBAnfXm6cSljYL75-QuqYFA0.png",
+      "date": "May 20, 2025",
+      "snippet": "Content optimization is a process within content marketing where you update, revise, and improve your content to help it perform better in search engine ...",
+      "snippet_highlighted_words": [
+        "a process within content marketing"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Content optimization is a process within content marketing where you update, revise, and improve your content to help it perform better in search engine ...",
+          "source_info_link": "https://www.coursera.org/articles/content-optimization",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBGJ0Oe1uEf6etOm3WgZdMipP_5DCWvGpV2qRhPj-7PYr.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.coursera.org/articles/content-optimization&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.coursera.org%2Farticles%2Fcontent-optimization",
+      "source": "Coursera"
+    },
+    {
+      "position": 2,
+      "title": "What is Content Optimization?",
+      "link": "https://www.campaignmonitor.com/resources/glossary/content-optimization/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.campaignmonitor.com/resources/glossary/content-optimization/&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECBgQAQ",
+      "displayed_link": "https://www.campaignmonitor.com › ... › Glossary",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBC4OywpA9pZY0ZiOMNpqVuI.png",
+      "snippet": "Content optimization is the process of making sure content is written in a way that it can reach the largest possible target audience.",
+      "snippet_highlighted_words": [
+        "Content optimization"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Content optimization is the process of making sure content is written in a way that it can reach the largest possible target audience.",
+          "source_info_link": "https://www.campaignmonitor.com/resources/glossary/content-optimization/",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBBRnLkJPhYb7iMMZjIJtNJQch7ijTIPo1UTBplNQcS6x.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.campaignmonitor.com/resources/glossary/content-optimization/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.campaignmonitor.com%2Fresources%2Fglossary%2Fcontent-optimization%2F",
+      "source": "Campaign Monitor"
+    },
+    {
+      "position": 3,
+      "title": "Content Optimization: 15 Tactics to Boost SEO & AI Visibility",
+      "link": "https://www.semrush.com/blog/content-optimization/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.semrush.com/blog/content-optimization/&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECCwQAQ",
+      "displayed_link": "https://www.semrush.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBLZvhuntefthvrb8Ql0N_Yk.png",
+      "date": "Nov 5, 2025",
+      "snippet": "Content optimization means improving your pages for both search engines and AI tools so they reach more people and convert better.",
+      "snippet_highlighted_words": [
+        "improving your pages for both search engines and AI tools"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Content optimization means improving your pages for both search engines and AI tools so they reach more people and convert better.",
+          "source_info_link": "https://www.semrush.com/blog/content-optimization/",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBO78zQOhkm7nsD9XA8PNKq2626sTjqgjG7UgW_iA5JIg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.semrush.com/blog/content-optimization/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.semrush.com%2Fblog%2Fcontent-optimization%2F",
+      "source": "Semrush"
+    },
+    {
+      "position": 4,
+      "title": "Content Optimization to Boost Your SEO Performance",
+      "link": "https://www.conductor.com/academy/content-optimization/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.conductor.com/academy/content-optimization/&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECDIQAQ",
+      "displayed_link": "https://www.conductor.com › Academy",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBBEJQ9c9BJY3rS0Fdx3yGb4.png",
+      "date": "Jan 15, 2025",
+      "snippet": "In this article, I'll show you the two-step process for optimizing your content and getting better returns.",
+      "snippet_highlighted_words": [
+        "two-step process for optimizing your content"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In this article, I'll show you the two-step process for optimizing your content and getting better returns.",
+          "source_info_link": "https://www.conductor.com/academy/content-optimization/",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBNEnl8DKnpwL_R48LwpGDioXlFp9M_bRgW7oeIlg6MeX.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.conductor.com/academy/content-optimization/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.conductor.com%2Facademy%2Fcontent-optimization%2F",
+      "source": "conductor.com"
+    },
+    {
+      "position": 5,
+      "title": "SEO Content Optimization Best Practices Overview",
+      "link": "https://www.siteimprove.com/blog/seo-content-optimization-best-practices/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siteimprove.com/blog/seo-content-optimization-best-practices/&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECC0QAQ",
+      "displayed_link": "https://www.siteimprove.com › blog › seo-content-opti...",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBC_p5S3Cz2p9z0rkYKb3Too.png",
+      "date": "Sep 9, 2025",
+      "snippet": "Discover proven SEO content optimization techniques that balance search algorithms with user experience. Learn keyword strategy, technical ...",
+      "snippet_highlighted_words": [
+        "SEO content optimization techniques"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover proven SEO content optimization techniques that balance search algorithms with user experience. Learn keyword strategy, technical ...",
+          "source_info_link": "https://www.siteimprove.com/blog/seo-content-optimization-best-practices/",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBPcJXGCZ_HHjShFvVwk9PGNP2efo1OSd-RIxUw2D5ZPZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siteimprove.com/blog/seo-content-optimization-best-practices/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siteimprove.com%2Fblog%2Fseo-content-optimization-best-practices%2F",
+      "source": "Siteimprove"
+    },
+    {
+      "position": 6,
+      "title": "What Is Content Optimization? How To Optimize Content",
+      "link": "https://www.shopify.com/blog/what-is-content-optimization",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.shopify.com/blog/what-is-content-optimization&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECC8QAQ",
+      "displayed_link": "https://www.shopify.com › blog › what-is-content-opti...",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBMFDGRvP4YFXIV_KjYDquZc.png",
+      "date": "Dec 6, 2024",
+      "snippet": "Content optimization is improving your content so it can better achieve its goals, whether that means topping search engine results pages (SERPs) or converting ...",
+      "snippet_highlighted_words": [
+        "improving your content so it can better achieve its goals"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Content optimization is improving your content so it can better achieve its goals, whether that means topping search engine results pages (SERPs) or converting ...",
+          "source_info_link": "https://www.shopify.com/blog/what-is-content-optimization",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBG6bMN-wgiNz8YGrLSoLsQ7KaTNnN1M46A6ldDxKvH8n.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.shopify.com/blog/what-is-content-optimization&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.shopify.com%2Fblog%2Fwhat-is-content-optimization",
+      "source": "Shopify"
+    },
+    {
+      "position": 7,
+      "title": "What is Content Optimization? | a definition",
+      "link": "https://www.wix.com/encyclopedia/definition/content-optimization",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.wix.com/encyclopedia/definition/content-optimization&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECC4QAQ",
+      "displayed_link": "https://www.wix.com › encyclopedia › content-optimiz...",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBDyLLsiUGJTH6kfNGJr3h68.png",
+      "snippet": "Content optimization involves improving the quality and relevance of online content to achieve better visibility and higher rankings on search engine result ...",
+      "snippet_highlighted_words": [
+        "improving the quality and relevance of online content"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Content optimization involves improving the quality and relevance of online content to achieve better visibility and higher rankings on search engine result ...",
+          "source_info_link": "https://www.wix.com/encyclopedia/definition/content-optimization",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBFBNohTtJe5mRa7pyPqJmOO0t96WWGAt4m_43GUJqdYQ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.wix.com/encyclopedia/definition/content-optimization&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.wix.com%2Fencyclopedia%2Fdefinition%2Fcontent-optimization",
+      "source": "Wix.com"
+    },
+    {
+      "position": 8,
+      "title": "Content Optimization: A Step-by-Step Guide",
+      "link": "https://neilpatel.com/blog/how-to-optimize-content/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://neilpatel.com/blog/how-to-optimize-content/&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECD0QAQ",
+      "displayed_link": "https://neilpatel.com › blog › how-to-optimize-content",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBGhwbix_oD7MNgSm8dsxzNg.png",
+      "snippet": "Content optimization is the practice of updating and improving your content so it has the best possible chance of achieving its goals.",
+      "snippet_highlighted_words": [
+        "updating and improving your content"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Key Takeaways",
+            "link": "https://neilpatel.com/blog/how-to-optimize-content/#key-takeaways"
+          },
+          {
+            "title": "What Is Content Optimization?",
+            "link": "https://neilpatel.com/blog/how-to-optimize-content/#what-is-content-optimization"
+          },
+          {
+            "title": "What Are Common Content...",
+            "link": "https://neilpatel.com/blog/how-to-optimize-content/#what-are-common-content-optimization-mistakes-to-avoid"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Content optimization is the practice of updating and improving your content so it has the best possible chance of achieving its goals.",
+          "source_info_link": "https://neilpatel.com/blog/how-to-optimize-content/",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBCEBwg53aAByBhRE9ryYhV1_u853NtZEAfMuIyPvUuRO.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://neilpatel.com/blog/how-to-optimize-content/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fneilpatel.com%2Fblog%2Fhow-to-optimize-content%2F",
+      "source": "Neil Patel"
+    },
+    {
+      "position": 9,
+      "title": "Content Optimization Framework for Improving SEO",
+      "link": "https://www.seoclarity.net/blog/content-optimization-framework",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.seoclarity.net/blog/content-optimization-framework&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQFnoECEoQAQ",
+      "displayed_link": "https://www.seoclarity.net › blog › content-optimization...",
+      "favicon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBC6ZqHAx0_WUWiOcxUAld2c.png",
+      "date": "Jun 23, 2025",
+      "snippet": "What is Content Optimization? Content optimization is the process of enhancing old (or new) content to improve its visibility on search engines.",
+      "snippet_highlighted_words": [
+        "Content optimization"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What Your Team Needs To...",
+            "link": "https://www.seoclarity.net/blog/content-optimization-framework#:~:text=What%20Your%20Team%20Needs%20to%20Optimize%20Content,-There%20is%20a%20point%20in"
+          },
+          {
+            "title": "#2. Grow",
+            "link": "https://www.seoclarity.net/blog/content-optimization-framework#:~:text=%232.%20Grow"
+          },
+          {
+            "title": "#3. Decay",
+            "link": "https://www.seoclarity.net/blog/content-optimization-framework#:~:text=%233.%20Decay"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "What is Content Optimization? Content optimization is the process of enhancing old (or new) content to improve its visibility on search engines.",
+          "source_info_link": "https://www.seoclarity.net/blog/content-optimization-framework",
+          "icon": "https://serpapi.com/searches/698cd4c6703f170723485260/images/VUxngiFtD2RiSN1X3fpGBF1QL-kvAUYQ6bBIsBJEDs14NsykEddhdqYwlXLxUzz2.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.seoclarity.net/blog/content-optimization-framework&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.seoclarity.net%2Fblog%2Fcontent-optimization-framework",
+      "source": "seoClarity"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What is content optimization in marketing",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+content+optimization+in+marketing&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization+in+marketing"
+    },
+    {
+      "block_position": 1,
+      "query": "What is content optimization in SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+content+optimization+in+SEO&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization+in+SEO"
+    },
+    {
+      "block_position": 1,
+      "query": "What is content optimization example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+content+optimization+example&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization+example"
+    },
+    {
+      "block_position": 1,
+      "query": "Content optimization tool",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Content+optimization+tool&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Content+optimization+tool"
+    },
+    {
+      "block_position": 1,
+      "query": "Content optimization strategy",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Content+optimization+strategy&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Content+optimization+strategy"
+    },
+    {
+      "block_position": 1,
+      "query": "Content optimization checker",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Content+optimization+checker&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Content+optimization+checker"
+    },
+    {
+      "block_position": 1,
+      "query": "What is content SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+content+SEO&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+SEO"
+    },
+    {
+      "block_position": 1,
+      "query": "What is content quality",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+content+quality&sa=X&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+quality"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=10&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8NMDegQIQxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=10&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAE",
+      "3": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=20&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAG",
+      "4": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=30&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAI",
+      "5": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=40&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAK",
+      "6": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=50&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAM",
+      "7": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=60&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAO",
+      "8": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=70&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAQ",
+      "9": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=80&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAS",
+      "10": "https://www.google.com/search?q=What+is+content+optimization?&sca_esv=5b6dfac1f9c325dc&ei=ydSMaf29HaimqtsP74OwgAc&start=90&sa=N&sstk=Af77f_cKHnuXHmBbCP2WQ_sD66hVZnSS_npGN46IzZssN-zBHRoYcYf8dzCPCcRMA_ekAvAKcDwBkOXcAo8PKg18g83b8ufGv_tomw&ved=2ahUKEwi9xv3OktKSAxUok2oFHe8BDHAQ8tMDegQIQxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+content+optimization%3F&start=90"
+    }
+  }
+}

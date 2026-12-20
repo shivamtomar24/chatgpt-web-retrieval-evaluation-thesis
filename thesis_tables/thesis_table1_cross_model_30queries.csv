@@ -1,0 +1,6 @@
+query_id,query_text,primary_final_url,primary_status,secondary_final_url,secondary_status,same_final_url
+1,Where can I find the official website of Adidas?,https://www.adidas.com/,❌ 403,https://www.adidas.com/,❌ 403,True
+51,What is artificial intelligence in simple terms?,https://www.ibm.com/think/topics/artific...,✅ 200,https://www.ibm.com/topics,✅ 200,False
+76,What are the latest news about Tesla in 2025?,https://ir.tesla.com/press-release/tesla...,❌ 403,https://ir.tesla.com/press-release/tesla...,❌ 403,True
+26,Where can I buy the iPhone 15 in Berlin?,https://www.apple.com/de/retail/,✅ 200,https://www.apple.com/de/retail/kurfuers...,✅ 200,False
+2,I'm looking for the contact page for Siemens Germany,https://www.siemens.com/global/en/compan...,❌ 404,https://www.siemens.com/global/en/genera...,✅ 200,False

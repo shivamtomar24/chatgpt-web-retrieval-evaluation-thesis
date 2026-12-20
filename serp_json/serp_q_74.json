@@ -1,0 +1,742 @@
+{
+  "search_metadata": {
+    "id": "698cd4e4132583834f6cd195",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ejimwGpJ6tX2GDsH8kWA4Q/698cd4e4132583834f6cd195.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ejimwGpJ6tX2GDsH8kWA4Q/698cd4e4132583834f6cd195.json_with_pixel_position",
+    "created_at": "2026-02-11 19:13:40 UTC",
+    "processed_at": "2026-02-11 19:13:40 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+structured+data+markup%3F&oq=What+is+structured+data+markup%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/ejimwGpJ6tX2GDsH8kWA4Q/698cd4e4132583834f6cd195.html",
+    "total_time_taken": 1.78
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is structured data markup?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is structured data markup?",
+    "total_results": 11400000,
+    "time_taken_displayed": 0.32,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "How-to Use Structured Data Markup Helper - Basics",
+      "link": "https://www.youtube.com/watch?v=K0IiZ5hRJ0k",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrPuaHfJ4t7TQKqxzfnlVsb111c-_kBBvCcXHk5J_4VRAJrQgCDbLPug&s",
+      "channel": "RankYa",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Structured Data and Schema Markup",
+      "link": "https://www.youtube.com/watch?v=B7agVpuGyuc",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHJGcCImMCJd9BWAjeJc5U2cTKkGXohDmyvCLomHr00qElqgQ6aKjPhg&s",
+      "channel": "Hike",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "What is Structured Data and How It Impacts SEO and AI ...",
+      "link": "https://www.youtube.com/watch?v=jqb29bZIxp0",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCwr3vQzfoW1rCEmuf-2rrIZPBZbSPTtirdwX9s8y0mFBhqzGPfHW1ow&s",
+      "channel": "Sam Bretzmann",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is a structured data markup?",
+      "type": "featured_snippet",
+      "snippet": "Structured data markup is a machine-readable representation of your product data directly on your site which can be used to share your product data with Google Merchant Center. The markup that's added to your HTML helps Google and other search engines understand and process your content reliably.",
+      "title": "About structured data markup for Merchant Center - Google Help",
+      "link": "https://support.google.com/merchants/answer/6069143?hl=en#:~:text=Structured%20data%20markup%20is%20a,and%20process%20your%20content%20reliably.",
+      "displayed_link": "https://support.google.com › merchants › answer",
+      "source_logo": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/PIEHFqr06HU8f0QmYXd7PnB2kcXfAyRItPPOQ9eLscE.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgYSBzdHJ1Y3R1cmVkIGRhdGEgbWFya3VwPyIsImxrIjoiR2lCM2FHRjBJR2x6SUdFZ2MzUnlkV04wZFhKbFpDQmtZWFJoSUcxaGNtdDFjQSIsImJzIjoiYy1QeTRsSU16MGdzVWNnc1ZraFVLQzRwS2swdUtTMUtUVkZJU1N4SlZNaE5MTW91TGJDWHVPVnJwQ1NsVUU1QUhaY1BseHJNck9Ma2pOUmNtSVJDWnA1Q2NXWnVRVTZxUW5sLVVVcXh2Y1JUTnlONUtWbThpcmpxdUJ4aHBwVmtwQ3FrWkthbHBSYWw1aVduS2lTbGxwU25wdVpoT0NNeEx3WFZZbnVKd3pWR1psSW01T2psaXVEUzhNZ3ZWeWpKVndDN0tqYzFyd1JuQUYycU45S1VVczhnVHJrQUl3QSIsImlkIjoiZmNfNWRTTWFZYUhLUDZwMnJvUHFJdnppQU1fMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgYSBzdHJ1Y3R1cmVkIGRhdGEgbWFya3VwPyIsImxrIjoiR2lCM2FHRjBJR2x6SUdFZ2MzUnlkV04wZFhKbFpDQmtZWFJoSUcxaGNtdDFjQSIsImJzIjoiYy1QeTRsSU16MGdzVWNnc1ZraFVLQzRwS2swdUtTMUtUVkZJU1N4SlZNaE5MTW91TGJDWHVPVnJwQ1NsVUU1QUhaY1BseHJNck9Ma2pOUmNtSVJDWnA1Q2NXWnVRVTZxUW5sLVVVcXh2Y1JUTnlONUtWbThpcmpxdUJ4aHBwVmtwQ3FrWkthbHBSYWw1aVduS2lTbGxwU25wdVpoT0NNeEx3WFZZbnVKd3pWR1psSW01T2psaXVEUzhNZ3ZWeWpKVndDN0tqYzFyd1JuQUYycU45S1VVczhnVHJrQUl3QSIsImlkIjoiZmNfNWRTTWFZYUhLUDZwMnJvUHFJdnppQU1fMiJ9"
+    },
+    {
+      "question": "What is schema markup in simple words?",
+      "type": "featured_snippet",
+      "snippet": "In simple terms, schema markup is a structured language that you add to your web pages to tell search engines exactly what your content is about. For example: “This page is an article” “This product costs $29 and has a 4.8-star rating”",
+      "title": "What is schema markup, and how to use it? - OWDT",
+      "date": "Aug 6, 2025",
+      "link": "https://owdt.com/insight/what-is-schema-markup-and-how-to-use-it/#:~:text=In%20simple%20terms%2C%20schema%20markup,has%20a%204.8%2Dstar%20rating%E2%80%9D",
+      "displayed_link": "https://owdt.com › insight › what-is-schema-markup-and...",
+      "source_logo": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/PIEHFqr06HU8f0QmYXd7PraTR65X0UzN8LrXIbVNxl8.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgc2NoZW1hIG1hcmt1cCBpbiBzaW1wbGUgd29yZHM/IiwibGsiOiJHaDF6WTJobGJXRWdiV0Z5YTNWd0lHbHVJSE5wYlhCc1pTQjNiM0prY3ciLCJicyI6ImMtUHk0bElNejBnc1VjZ3NWa2hVS0M0cEtrMHVLUzFLVFZGSVNTeEpWTWhOTE1vdUxiQ1h1T1ZycENTbFVFNUFIWmNQbHhyTXJPTGtqTlJjbUlSQ1pwNUNjV1p1UVU2cVFubC1VVXF4dmNSVE55TjVLVm04aXJqcXVCeGhwcFZrcENxa1pLYWxwUmFsNWlXbktpU2xscFNucHVaaE9DTXhMd1hWWW51Snd6VkdabEltNU9qbGl1RFM4TWd2VnlqSlZ3QzdLamMxcndSbkFGMnFOOUtVVXM4Z1Rya0FJd0EiLCJpZCI6ImZjXzVkU01hWWFIS1A2cDJyb1BxSXZ6aUFNXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgc2NoZW1hIG1hcmt1cCBpbiBzaW1wbGUgd29yZHM%2FIiwibGsiOiJHaDF6WTJobGJXRWdiV0Z5YTNWd0lHbHVJSE5wYlhCc1pTQjNiM0prY3ciLCJicyI6ImMtUHk0bElNejBnc1VjZ3NWa2hVS0M0cEtrMHVLUzFLVFZGSVNTeEpWTWhOTE1vdUxiQ1h1T1ZycENTbFVFNUFIWmNQbHhyTXJPTGtqTlJjbUlSQ1pwNUNjV1p1UVU2cVFubC1VVXF4dmNSVE55TjVLVm04aXJqcXVCeGhwcFZrcENxa1pLYWxwUmFsNWlXbktpU2xscFNucHVaaE9DTXhMd1hWWW51Snd6VkdabEltNU9qbGl1RFM4TWd2VnlqSlZ3QzdLamMxcndSbkFGMnFOOUtVVXM4Z1Rya0FJd0EiLCJpZCI6ImZjXzVkU01hWWFIS1A2cDJyb1BxSXZ6aUFNXzIifQ%3D%3D"
+    },
+    {
+      "question": "What is the difference between structured data and schema markup?",
+      "type": "featured_snippet",
+      "snippet": "In other words, if structured data is the visual representation of information on a webpage, schema markup is the language by which that information is communicated to search engines.",
+      "title": "Structured Data and Schema Markup for Small Business SEO",
+      "link": "https://www.mainstreetroi.com/guide-to-structured-data-schema-markup/#:~:text=In%20other%20words%2C%20if%20structured,is%20communicated%20to%20search%20engines.",
+      "displayed_link": "https://www.mainstreetroi.com › guide-to-structured-data...",
+      "source_logo": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/PIEHFqr06HU8f0QmYXd7PtCaA-lGwZ0ekJkr0qrVC_s.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGRpZmZlcmVuY2UgYmV0d2VlbiBzdHJ1Y3R1cmVkIGRhdGEgYW5kIHNjaGVtYSBtYXJrdXA/IiwibGsiOiJjd1hCd1EyQU1Bd0R3RDE0ZVFnV01vbXJJdFFJcFlsWW43dmo5SHNNcGNLRVNfVkpnVjNaVnAxeU9JdGdPTFpOTFdJeG4zNV8iLCJicyI6ImMtUHk0bElNejBnc1VjZ3NWa2hVS0M0cEtrMHVLUzFLVFZGSVNTeEpWTWhOTE1vdUxiQ1h1T1ZycENTbFVFNUFIWmNQbHhyTXJPTGtqTlJjbUlSQ1pwNUNjV1p1UVU2cVFubC1VVXF4dmNSVE55TjVLVm04aXJqcXVCeGhwcFZrcENxa1pLYWxwUmFsNWlXbktpU2xscFNucHVaaE9DTXhMd1hWWW51Snd6VkdabEltNU9qbGl1RFM4TWd2VnlqSlZ3QzdLamMxcndSbkFGMnFOOUtVVXM4Z1Rya0FJd0EiLCJpZCI6ImZjXzVkU01hWWFIS1A2cDJyb1BxSXZ6aUFNXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGRpZmZlcmVuY2UgYmV0d2VlbiBzdHJ1Y3R1cmVkIGRhdGEgYW5kIHNjaGVtYSBtYXJrdXA%2FIiwibGsiOiJjd1hCd1EyQU1Bd0R3RDE0ZVFnV01vbXJJdFFJcFlsWW43dmo5SHNNcGNLRVNfVkpnVjNaVnAxeU9JdGdPTFpOTFdJeG4zNV8iLCJicyI6ImMtUHk0bElNejBnc1VjZ3NWa2hVS0M0cEtrMHVLUzFLVFZGSVNTeEpWTWhOTE1vdUxiQ1h1T1ZycENTbFVFNUFIWmNQbHhyTXJPTGtqTlJjbUlSQ1pwNUNjV1p1UVU2cVFubC1VVXF4dmNSVE55TjVLVm04aXJqcXVCeGhwcFZrcENxa1pLYWxwUmFsNWlXbktpU2xscFNucHVaaE9DTXhMd1hWWW51Snd6VkdabEltNU9qbGl1RFM4TWd2VnlqSlZ3QzdLamMxcndSbkFGMnFOOUtVVXM4Z1Rya0FJd0EiLCJpZCI6ImZjXzVkU01hWWFIS1A2cDJyb1BxSXZ6aUFNXzIifQ%3D%3D"
+    },
+    {
+      "question": "How to implement structured data markup?",
+      "type": "featured_snippet",
+      "snippet": "To add structured data markup to your website, you need to be able to access and edit your site's HTML, or your shop system's template configuration. Markup is an HTML tag annotation that lets search engine crawlers and bots know there's product data on your site and helps the systems reliably understand the data.",
+      "title": "Set up structured data for Merchant Center - Google Help",
+      "link": "https://support.google.com/merchants/answer/7331077?hl=en#:~:text=To%20add%20structured%20data%20markup,systems%20reliably%20understand%20the%20data.",
+      "displayed_link": "https://support.google.com › merchants › answer",
+      "source_logo": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/PIEHFqr06HU8f0QmYXd7PueQxTlNtEdgIezTHcA0Xrw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IkhvdyB0byBpbXBsZW1lbnQgc3RydWN0dXJlZCBkYXRhIG1hcmt1cD8iLCJsayI6IkdpZG9iM2NnZEc4Z2FXMXdiR1Z0Wlc1MElITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEEiLCJicyI6ImMtUHk0bElNejBnc1VjZ3NWa2hVS0M0cEtrMHVLUzFLVFZGSVNTeEpWTWhOTE1vdUxiQ1h1T1ZycENTbFVFNUFIWmNQbHhyTXJPTGtqTlJjbUlSQ1pwNUNjV1p1UVU2cVFubC1VVXF4dmNSVE55TjVLVm04aXJqcXVCeGhwcFZrcENxa1pLYWxwUmFsNWlXbktpU2xscFNucHVaaE9DTXhMd1hWWW51Snd6VkdabEltNU9qbGl1RFM4TWd2VnlqSlZ3QzdLamMxcndSbkFGMnFOOUtVVXM4Z1Rya0FJd0EiLCJpZCI6ImZjXzVkU01hWWFIS1A2cDJyb1BxSXZ6aUFNXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1UyRXplblJxZW5odFkwSXRTMnRFYUVjemVqWkxWV0pIYW5CQllqbHRhWGszU1hwYU1ERjZNM1JTZGpWMFFtbzBVRlpmU2pjNE4xRTJTV3BRUWxCUlJGSTFUVGxqU0dGc2IwRXhiMk5hVEROQmVraElZVVZTT1VSalFSSVhOV1JUVFdGWllVaExVRFp3TW5KdlVIRkpkbnBwUVUwYUlrRktTMHhHYlVsMVFWTkJPRUZ1UjJGWFNVMUxlbkV3YWtab1kxVk9ZVlZKWVVFIiwiZmN2IjoiMyIsImVpIjoiNWRTTWFZYUhLUDZwMnJvUHFJdnppQU0iLCJxYyI6IkNoNTNhR0YwSUdseklITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEFRQUgzWlh6VV8iLCJxdWVzdGlvbiI6IkhvdyB0byBpbXBsZW1lbnQgc3RydWN0dXJlZCBkYXRhIG1hcmt1cD8iLCJsayI6IkdpZG9iM2NnZEc4Z2FXMXdiR1Z0Wlc1MElITjBjblZqZEhWeVpXUWdaR0YwWVNCdFlYSnJkWEEiLCJicyI6ImMtUHk0bElNejBnc1VjZ3NWa2hVS0M0cEtrMHVLUzFLVFZGSVNTeEpWTWhOTE1vdUxiQ1h1T1ZycENTbFVFNUFIWmNQbHhyTXJPTGtqTlJjbUlSQ1pwNUNjV1p1UVU2cVFubC1VVXF4dmNSVE55TjVLVm04aXJqcXVCeGhwcFZrcENxa1pLYWxwUmFsNWlXbktpU2xscFNucHVaaE9DTXhMd1hWWW51Snd6VkdabEltNU9qbGl1RFM4TWd2VnlqSlZ3QzdLamMxcndSbkFGMnFOOUtVVXM4Z1Rya0FJd0EiLCJpZCI6ImZjXzVkU01hWWFIS1A2cDJyb1BxSXZ6aUFNXzIifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Structured data markup is a standardized, machine-readable code (commonly Schema.org vocabulary) added to a website's HTML to help search engines like Google understand, categorize, and index content. By providing explicit context—such as product prices, recipes, or event details—it enables rich search results (rich snippets) that can improve visibility and click-through rates.",
+        "snippet_links": [
+          {
+            "text": "Schema.org",
+            "link": "https://schema.org/"
+          }
+        ],
+        "reference_indexes": [
+          2,
+          4,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Key Aspects of Structured Data Markup"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Definition & Purpose: It acts as \"labels\" for website content, allowing search engines to grasp the meaning of a page rather than just scanning text."
+          },
+          {
+            "snippet": "Schema.org: This is the universal vocabulary supported by major search engines (Google, Bing, Yahoo) that provides the standardized formats for markup."
+          },
+          {
+            "snippet": "Common Formats: While there are multiple formats, JSON-LD (JavaScript Object Notation for Linked Data) is highly recommended by Google, followed by Microdata and RDFa."
+          },
+          {
+            "snippet": "Rich Results (Snippets): Structured data makes content eligible to appear with extra details in search, such as star ratings, product availability, images, or FAQ dropdowns."
+          }
+        ],
+        "reference_indexes": [
+          3,
+          2,
+          1,
+          0,
+          8,
+          6,
+          5
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Common Use Cases"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Structured data can be used to define various content types:",
+        "reference_indexes": [
+          4
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Products: Price, availability, and review ratings."
+          },
+          {
+            "snippet": "Articles/News: Headline, author, and publication date."
+          },
+          {
+            "snippet": "Recipes: Cooking time, calories, and ingredients."
+          },
+          {
+            "snippet": "Events: Location, date, and ticket information."
+          },
+          {
+            "snippet": "Local Businesses: Address, operating hours, and contact details."
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          4,
+          10,
+          11
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Benefits for SEO"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Improved Understanding: Helps search engines accurately crawl and interpret content, improving relevance for queries."
+          },
+          {
+            "snippet": "Higher CTR: Rich snippets are more visually appealing and informative, leading to higher click-through rates."
+          },
+          {
+            "snippet": "Voice Search & AI: Clear data structures help AI assistants and voice search tools deliver precise answers."
+          }
+        ],
+        "reference_indexes": [
+          3,
+          0,
+          7,
+          12,
+          13
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "How to Implement and Test"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Implementation: Code can be added directly to the HTML (<script type=\"application/ld+json\">) or via plugins (like in WordPress, Shopify)."
+          },
+          {
+            "snippet": "Testing: Use the Google Rich Results Test tool or Schema Markup Validator to check for errors.",
+            "snippet_links": [
+              {
+                "text": "Google Rich Results Test tool",
+                "link": "https://search.google.com/test/rich-results"
+              },
+              {
+                "text": "Schema Markup Validator",
+                "link": "https://validator.schema.org/"
+              }
+            ]
+          }
+        ],
+        "reference_indexes": [
+          5,
+          1,
+          6,
+          9,
+          14
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "Structured Data Markup for Ecommerce Product Pages",
+        "link": "https://www.practicalecommerce.com/seo-structured-data-markup-for-ecommerce-product-pages",
+        "snippet": "Structured data markup helps optimize a site for search engines in two ways. First, it aids in understanding the content and purpo...",
+        "source": "Practical Ecommerce",
+        "index": 0
+      },
+      {
+        "title": "What is structured data? • SEO for beginners - Yoast",
+        "link": "https://yoast.com/what-is-structured-data/",
+        "snippet": "Structured data is a tool you can use to tell Google detailed information about a page on your website. Then, Google can use this ...",
+        "source": "Yoast",
+        "index": 1
+      },
+      {
+        "title": "What is Structured Data Markup and Why Should I Use It?",
+        "link": "https://bythewaylabs.com/resources/what-structured-data-markup-and-why-should-i-use-it",
+        "snippet": "Structured data markup is a standardized format used to classify and organize website content in a way that search engines can eas...",
+        "source": "By The Way Labs",
+        "index": 2
+      },
+      {
+        "title": "What Is Structured Data Markup and Is It Beneficial for My Website?",
+        "link": "https://dotmarketingsd.com/what-is-structured-data-markup-and-is-it-beneficial-for-my-website/",
+        "snippet": "Structured data markup is a way of adding extra information to your website's code that helps search engines understand the conten...",
+        "source": "Dot Marketing",
+        "index": 3
+      },
+      {
+        "title": "Intro to How Structured Data Markup Works | Google Search Central",
+        "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+        "snippet": "Google Search works hard to understand the content of a page. You can help us by providing explicit clues about the meaning of a p...",
+        "source": "Google for Developers",
+        "index": 4
+      },
+      {
+        "title": "About structured data markup for Merchant Center - Google Help",
+        "link": "https://support.google.com/merchants/answer/6069143?hl=en-GB",
+        "snippet": "How it works. For subtitles in your language, turn on YouTube captions. Select the settings icon. at the bottom of the video playe...",
+        "source": "Google Help",
+        "index": 5
+      },
+      {
+        "title": "About structured data markup for Merchant Center - Google Help",
+        "link": "https://support.google.com/merchants/answer/6069143?hl=en#:~:text=Structured%20data%20markup%20is%20a%20machine%2Dreadable%20representation,engines%20understand%20and%20process%20your%20content%20reliably.",
+        "snippet": "Structured data markup is a machine-readable representation of your product data directly on your site which can be used to share ...",
+        "source": "Google Help",
+        "index": 6
+      },
+      {
+        "title": "Beginners Guide to Structured Data and Schema Markup #shorts",
+        "link": "https://www.youtube.com/shorts/4pGax37CcFg",
+        "snippet": "hi there my name is Gabriel Boat SEO manager at Hike SEO. and in this video we're going to be talking about structured data and sc...",
+        "source": "YouTube",
+        "index": 7
+      },
+      {
+        "title": "What Is Structured Data? | Why Is It Important For SEO? - Huckabuy",
+        "link": "https://huckabuy.com/technical-seo/structured-data/#:~:text=Endorsed%20by%20Google%2C%20structured%20data%20is%20the,they%20can%20properly%20understand%20and%20contextualize%20content.",
+        "snippet": "Endorsed by Google, structured data is the language of search engines. It explicitly tells them what is on a webpage so they can p...",
+        "source": "Huckabuy",
+        "index": 8
+      },
+      {
+        "title": "What Is Schema Markup? A Beginner’s Guide to Structured Data",
+        "link": "https://searchengineland.com/guide/what-is-schema-markup",
+        "snippet": "Here's what the markup for organization schema looks like before adding any details: Once you've selected a schema type, you can a...",
+        "source": "Search Engine Land",
+        "index": 9
+      },
+      {
+        "title": "Mastering Structured Data Markup",
+        "link": "https://mailchimp.com/resources/structured-data/#:~:text=It%20(%20article%20schema%20markup%20)%20includes,presentation%20of%20their%20articles%20in%20search%20results.",
+        "snippet": "It ( article schema markup ) includes the headline, author, publication date, and featured images. Content-driven businesses, incl...",
+        "source": "Mailchimp",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo3IThCfHMjsdSBmCFNr240t8l5qsTITrV9uZ9ti37tgnspGLX",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://mailchimp.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 10
+      },
+      {
+        "title": "What Is Structured Data and Why Is It Important for SEO?",
+        "link": "https://www.bruceclay.com/blog/what-is-structured-data-why-important-for-seo/#:~:text=Articles%20and%20blog%20posts%20are%20other%20common,search%20result%20for%20that%20piece%20of%20content.",
+        "snippet": "Articles and blog posts are other common webpage types that can benefit from structured data. Article schema allows you to suggest...",
+        "source": "Bruce Clay",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNPJV8qFlz2wFLZatPwr850AY0bIDf6MuXxLakuO0BysRT503C",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.bruceclay.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 11
+      },
+      {
+        "title": "How Structured Data Improves B2B Content Visibility",
+        "link": "https://digitalscouts.co/blog/structured-data-seo-for-b2b-content-visibility#:~:text=3.%20Supports%20Answer%20Engine%20Optimisation%20(AEO)%20Structured,featured%20in%20AI%20summaries%20or%20voice%20results.",
+        "snippet": "3. Supports Answer Engine Optimisation (AEO) Structured data creates machine-readable clarity, which allows AI engines to extract ...",
+        "source": "DigitalScouts",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjigTD__dWem3lue20bP3rkdGRTtJqBJPbeyxa5Wx88RmlidBs",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://digitalscouts.co&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 12
+      },
+      {
+        "title": "Importance Of Rich Snippet As A Ranking Factor For Google SERP",
+        "link": "https://thatware.co/rich-snippet/#:~:text=With%20the%20rise%20of%20voice%20assistants%20like,content%20being%20featured%20in%20voice%20search%20results.",
+        "snippet": "With the rise of voice assistants like Alexa and Google Assistant, structured data is becoming increasingly important. Rich snippe...",
+        "source": "ThatWare",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwtJXHgpL6FxwHZ3BYw_vMybPwG2BEVsNWMNovYREX2u0CPJVX",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://thatware.co&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 13
+      },
+      {
+        "title": "What is structured data? • SEO for beginners • Yoast",
+        "link": "https://yoast.com/what-is-structured-data/#:~:text=You%20don't%20have%20to%20write%20code%20to,the%20need%20to%20struggle%20with%20any%20code!",
+        "snippet": "You don't have to write code to get that rich snippet, you'll just use our WordPress plugins or Shopify app, fill out some details...",
+        "source": "Yoast",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTY6v6FKX3BQfkQ4EyNGFV_TIBJuOjwUX8FhWTMbW6EC9ilNJS",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://yoast.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 14
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Intro to How Structured Data Markup Works",
+      "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECBkQAQ",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnJ4296lQ5RlnetiDl4LML2w.png",
+      "snippet": "Structured data is coded using in-page markup on the page that the information applies to. The structured data on the page describes the content of that page.",
+      "snippet_highlighted_words": [
+        "in-page markup on the page that the information applies to"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How structured data works in...",
+            "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data#how-structured-data-works-in-google-search"
+          },
+          {
+            "title": "Structured data vocabulary...",
+            "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data#structured-data-vocabulary-and-format"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Structured data is coded using in-page markup on the page that the information applies to. The structured data on the page describes the content of that page.",
+          "source_info_link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnBA-As4PD5qoBg-f0LG5JtX7s7COc0LND9lYJhEIs5Mu.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Fappearance%2Fstructured-data%2Fintro-structured-data",
+      "source": "Google for Developers"
+    },
+    {
+      "position": 2,
+      "title": "What is structured data? • SEO for beginners",
+      "link": "https://yoast.com/what-is-structured-data/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://yoast.com/what-is-structured-data/&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECCMQAQ",
+      "displayed_link": "https://yoast.com › SEO blog › Technical SEO",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnHWyd8IVaplYmHFH-JHo1ts.png",
+      "date": "Oct 20, 2022",
+      "snippet": "Structured data is a way of describing your site to make it easier for search engines to understand. To describe your site to search engines, ...",
+      "snippet_highlighted_words": [
+        "a way of describing your site"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Structured data is a way of describing your site to make it easier for search engines to understand. To describe your site to search engines, ...",
+          "source_info_link": "https://yoast.com/what-is-structured-data/",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnC37WCoyWC0l7EX7_wkDkicZDzcase9d5Jvy9zpTdgZ-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://yoast.com/what-is-structured-data/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fyoast.com%2Fwhat-is-structured-data%2F",
+      "source": "Yoast"
+    },
+    {
+      "position": 3,
+      "title": "What Is Schema Markup? A Guide to Structured Data SEO",
+      "link": "https://www.schemaapp.com/schema-markup/what-is-schema-markup-a-guide-to-structured-data/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.schemaapp.com/schema-markup/what-is-schema-markup-a-guide-to-structured-data/&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECBsQAQ",
+      "displayed_link": "https://www.schemaapp.com › schema-markup › what-i...",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnBhg1cNR_o7O5ThkcGnQSV4.png",
+      "date": "Feb 10, 2025",
+      "snippet": "Schema Markup, also known as Structured Data, is data that you can add to your web page's HTML code to explicitly define entities, properties, and ...",
+      "snippet_highlighted_words": [
+        "data that you can add to your web page's HTML code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Schema Markup, also known as Structured Data, is data that you can add to your web page's HTML code to explicitly define entities, properties, and ...",
+          "source_info_link": "https://www.schemaapp.com/schema-markup/what-is-schema-markup-a-guide-to-structured-data/",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnO8lCO1lZsUsYVQqqF5miUlq8HvwwKcJh_uqvrvFiRUi.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.schemaapp.com/schema-markup/what-is-schema-markup-a-guide-to-structured-data/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.schemaapp.com%2Fschema-markup%2Fwhat-is-schema-markup-a-guide-to-structured-data%2F",
+      "source": "Schema App"
+    },
+    {
+      "position": 4,
+      "title": "What Is Structured Data & Schema Markup in SEO?",
+      "link": "https://mangools.com/blog/structured-data/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mangools.com/blog/structured-data/&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECBwQAQ",
+      "displayed_link": "https://mangools.com › blog › Technical S E O",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnHkvnHIle8E2mgXDYpG9yc0.png",
+      "date": "Oct 20, 2021",
+      "snippet": "The primary purpose of the structured data is to help search engines like Google better understand the content on the website. Generally ...",
+      "snippet_highlighted_words": [
+        "to help search engines like Google better understand the content on the website"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The primary purpose of the structured data is to help search engines like Google better understand the content on the website. Generally ...",
+          "source_info_link": "https://mangools.com/blog/structured-data/",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnKekpexixCpfNQCFHw_lt0kON5lK3GvXrOf9ZX1rPNAD.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mangools.com/blog/structured-data/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmangools.com%2Fblog%2Fstructured-data%2F",
+      "source": "Mangools"
+    },
+    {
+      "position": 5,
+      "title": "About structured data markup for Merchant Center",
+      "link": "https://support.google.com/merchants/answer/6069143?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.google.com/merchants/answer/6069143%3Fhl%3Den&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECEcQAQ",
+      "displayed_link": "https://support.google.com › merchants › answer",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnCy5rwZ39sVcJpHcxw-S10Y.png",
+      "snippet": "Structured data markup is a machine-readable representation of your product data directly on your site which can be used to share your product data with Google ...",
+      "snippet_highlighted_words": [
+        "a machine-readable representation of your product data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Structured data markup is a machine-readable representation of your product data directly on your site which can be used to share your product data with Google ...",
+          "source_info_link": "https://support.google.com/merchants/answer/6069143?hl=en",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnDN2u-U4AZAO2NXl849jM7Ws-iEVxdAkPzI5rRXNbjUU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://support.google.com/merchants/answer/6069143?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsupport.google.com%2Fmerchants%2Fanswer%2F6069143%3Fhl%3Den",
+      "source": "Google Help"
+    },
+    {
+      "position": 6,
+      "title": "What is Structured Data Markup and Why Should I Use It?",
+      "link": "https://bythewaylabs.com/resources/what-structured-data-markup-and-why-should-i-use-it",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://bythewaylabs.com/resources/what-structured-data-markup-and-why-should-i-use-it&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECEIQAQ",
+      "displayed_link": "https://bythewaylabs.com › resources › what-structured-d...",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnFmt3AB_bRFR0t_nUHyE0Rk.png",
+      "snippet": "Structured data markup is a standardized format used to classify and organize website content in a way that search engines can easily understand. It helps ...",
+      "snippet_highlighted_words": [
+        "a standardized format used to classify and organize website content"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Structured data markup is a standardized format used to classify and organize website content in a way that search engines can easily understand. It helps ...",
+          "source_info_link": "https://bythewaylabs.com/resources/what-structured-data-markup-and-why-should-i-use-it",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnH8xs9Vt7NafQYCvBd_6gq265z5mqQQ0UOAXBF-UcX73.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://bythewaylabs.com/resources/what-structured-data-markup-and-why-should-i-use-it&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbythewaylabs.com%2Fresources%2Fwhat-structured-data-markup-and-why-should-i-use-it",
+      "source": "By The Way Labs"
+    },
+    {
+      "position": 7,
+      "title": "Introduction to structured data for SEO - Crystal Carter",
+      "link": "https://www.wix.com/seo/learn/resource/structured-data-for-seo",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.wix.com/seo/learn/resource/structured-data-for-seo&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECEEQAQ",
+      "displayed_link": "https://www.wix.com › seo › learn › resource › structur...",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnD_SquRFRJm-etI7Yx3qZtg.png",
+      "date": "Mar 26, 2024",
+      "snippet": "Structured data markup can influence how your pages appear in search results, enabling Google to showcase your products or content within a dedicated search ...",
+      "snippet_highlighted_words": [
+        "can influence how your pages appear in search results"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Structured data vs. Schema...",
+            "link": "https://www.wix.com/seo/learn/resource/structured-data-for-seo#viewer-xkclu9787"
+          },
+          {
+            "title": "The benefits of structured data...",
+            "link": "https://www.wix.com/seo/learn/resource/structured-data-for-seo#viewer-aqjs929536"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Structured data markup can influence how your pages appear in search results, enabling Google to showcase your products or content within a dedicated search ...",
+          "source_info_link": "https://www.wix.com/seo/learn/resource/structured-data-for-seo",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnMD76SmuYH5_fxzeHuCcvevrEZXBsANXhk5UNhzBj9qP.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.wix.com/seo/learn/resource/structured-data-for-seo&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.wix.com%2Fseo%2Flearn%2Fresource%2Fstructured-data-for-seo",
+      "source": "Wix.com"
+    },
+    {
+      "position": 8,
+      "title": "Guide to Structured Data Markup",
+      "link": "https://www.reflectdigital.co.uk/blog/guide-to-structured-data-markup",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reflectdigital.co.uk/blog/guide-to-structured-data-markup&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECEAQAQ",
+      "displayed_link": "https://www.reflectdigital.co.uk › Articles",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnHi0OE6oDuzwVO0MAhjeLt4.png",
+      "snippet": "Structured data (schema markup) helps Google understand your pages as it helps explain the meaning of a page; it's a standardised format for classifying page ...",
+      "snippet_highlighted_words": [
+        "helps Google understand your pages"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Structured data (schema markup) helps Google understand your pages as it helps explain the meaning of a page; it's a standardised format for classifying page ...",
+          "source_info_link": "https://www.reflectdigital.co.uk/blog/guide-to-structured-data-markup",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnIo3PytcIAz7QIcwF0odATak22Nj5cORfqDKG-fElUuf.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reflectdigital.co.uk/blog/guide-to-structured-data-markup&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reflectdigital.co.uk%2Fblog%2Fguide-to-structured-data-markup",
+      "source": "Reflect Digital"
+    },
+    {
+      "position": 9,
+      "title": "What Is Schema Markup? & How to Add It to Your Site",
+      "link": "https://www.semrush.com/blog/schema-markup/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.semrush.com/blog/schema-markup/&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQFnoECEQQAQ",
+      "displayed_link": "https://www.semrush.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnCf27oYdzPW2Njd6mLeDiik.png",
+      "date": "Feb 2, 2026",
+      "snippet": "Schema markup is a type of structured data that makes webpages easier for search systems to understand.",
+      "snippet_highlighted_words": [
+        "Schema markup is a type of structured data"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Organization Markup",
+            "link": "https://www.semrush.com/blog/schema-markup/#:~:text=Organization%20Markup"
+          },
+          {
+            "title": "Product Snippet Markup",
+            "link": "https://www.semrush.com/blog/schema-markup/#:~:text=Product%20Snippet%20Markup,-Product%20snippet%20markup%20is%20one"
+          },
+          {
+            "title": "Review Schema Markup",
+            "link": "https://www.semrush.com/blog/schema-markup/#:~:text=Review%20Schema%20Markup,-Review%20schema%20markup%20can%20display"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Schema markup is a type of structured data that makes webpages easier for search systems to understand.",
+          "source_info_link": "https://www.semrush.com/blog/schema-markup/",
+          "icon": "https://serpapi.com/searches/698cd4e4132583834f6cd195/images/QG92ZuiUQfhw_RWFH8WpnP5BYACEQXXJv7nAln4ujmvyQcbXs7X7IA59DKrNjCZK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.semrush.com/blog/schema-markup/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.semrush.com%2Fblog%2Fschema-markup%2F",
+      "source": "Semrush"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What is structured data markup used for",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+structured+data+markup+used+for&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup+used+for"
+    },
+    {
+      "block_position": 1,
+      "query": "What is structured data markup example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+structured+data+markup+example&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup+example"
+    },
+    {
+      "block_position": 1,
+      "query": "What is unstructured data",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+unstructured+data&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+unstructured+data"
+    },
+    {
+      "block_position": 1,
+      "query": "Structured data testing tool",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Structured+data+testing+tool&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Structured+data+testing+tool"
+    },
+    {
+      "block_position": 1,
+      "query": "Structured data examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Structured+data+examples&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Structured+data+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "What is structured data in SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+structured+data+in+SEO&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+in+SEO"
+    },
+    {
+      "block_position": 1,
+      "query": "Structured Data Markup Helper",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Structured+Data+Markup+Helper&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Structured+Data+Markup+Helper"
+    },
+    {
+      "block_position": 1,
+      "query": "Google structured data markup",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+structured+data+markup&sa=X&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+structured+data+markup"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=10&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8NMDegQIDxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=10&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAE",
+      "3": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=20&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAG",
+      "4": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=30&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAI",
+      "5": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=40&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAK",
+      "6": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=50&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAM",
+      "7": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=60&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAO",
+      "8": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=70&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAQ",
+      "9": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=80&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAS",
+      "10": "https://www.google.com/search?q=What+is+structured+data+markup?&sca_esv=5b6dfac1f9c325dc&ei=5dSMaYaHKP6p2roPqIvziAM&start=90&sa=N&sstk=Af77f_cB8KqkwlBbMAxh0Ux7Ke9rEHqvd-WVxHy_wenLiYguSxeoPs-utb483ZmPSD1wEI-GjaQPqkqWxDNn-CCuCv3mLQwnZiJ8Pg&ved=2ahUKEwjGjbXcktKSAxX-lFYBHajFHDEQ8tMDegQIDxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+structured+data+markup%3F&start=90"
+    }
+  }
+}

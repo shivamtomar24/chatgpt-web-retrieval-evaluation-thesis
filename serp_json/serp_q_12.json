@@ -1,0 +1,697 @@
+{
+  "search_metadata": {
+    "id": "698cd3350d0b299e27fed482",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6nEiqWeTvnmV9eD0VfcQ-A/698cd3350d0b299e27fed482.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/6nEiqWeTvnmV9eD0VfcQ-A/698cd3350d0b299e27fed482.json_with_pixel_position",
+    "created_at": "2026-02-11 19:06:29 UTC",
+    "processed_at": "2026-02-11 19:06:29 UTC",
+    "google_url": "https://www.google.com/search?q=contact+page+for+Porsche&oq=contact+page+for+Porsche&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/6nEiqWeTvnmV9eD0VfcQ-A/698cd3350d0b299e27fed482.html",
+    "total_time_taken": 6.71
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "contact page for Porsche",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "contact page for Porsche",
+    "total_results": 87200000,
+    "time_taken_displayed": 0.58,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "Porsche USA - Official Site",
+      "link": "https://www.porsche.com/usa/models/",
+      "displayed_link": "https://www.porsche.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVwK2RkdKSAxWadH8AHQSQFsoYACICCAEQABoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMI1cCtkZHSkgMVmnR_AB0EkBbKEAAYASAAEgLtZvD_BwE&cid=CAASuwHkaH3d4KiJ0TaD1MkFxQkBi8MSRUb8zDOr8pj-l4n_EyMHGdJIJ0HQ3xdYyHVfhM4zgUX1kJ3PPTjy7A-gVCqxQMApHoROW7JgyfNXIGrlhR9lbexMov0Z5eJvGvIVnmh8xAlPH3U8zlHWT_ur5EwK-MIvyNQE-nUsjSbDAxE5JrsRy89bAm5FR9DMuGLL22etpJxzL4BCXHesl2I5DAKQKnMm94lxBdiNa2JpTDzrb2_MjLAMoRxR2ZnL&cce=2&category=acrcp_v1_71&sig=AOD64_0peIFUL6GfTTY6x_S4kvVL5ucViw&q&nis=4&adurl",
+      "description": "You’ve Dreamed About It. Now Drive It. Find A Porsche Center Near You. Discover Our Current Lineup Of Sports Car-Inspired Vehicles. Contact A Porsche Center. Various Models Available. Exceptional Performance. Current Offers.",
+      "source": "Porsche",
+      "sitelinks": [
+        {
+          "title": "Contact Us",
+          "link": "https://forms.porsche.com/en-us/contactus/",
+          "snippets": [
+            "Contact A Porsche Center Today."
+          ]
+        },
+        {
+          "title": "Find A Porsche Center",
+          "link": "https://www.porsche.com/us/en-US/dealersearch/",
+          "snippets": [
+            "Find A Porsche Center Near You. Get Started Today."
+          ]
+        },
+        {
+          "title": "Iconic Design DNA",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVwK2RkdKSAxWadH8AHQSQFsoYACICCAEQBRoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMI1cCtkZHSkgMVmnR_AB0EkBbKEAAYASAFEgI1MPD_BwE&cid=CAASuwHkaH3d4KiJ0TaD1MkFxQkBi8MSRUb8zDOr8pj-l4n_EyMHGdJIJ0HQ3xdYyHVfhM4zgUX1kJ3PPTjy7A-gVCqxQMApHoROW7JgyfNXIGrlhR9lbexMov0Z5eJvGvIVnmh8xAlPH3U8zlHWT_ur5EwK-MIvyNQE-nUsjSbDAxE5JrsRy89bAm5FR9DMuGLL22etpJxzL4BCXHesl2I5DAKQKnMm94lxBdiNa2JpTDzrb2_MjLAMoRxR2ZnL&cce=2&category=acrcp_v1_71&sig=AOD64_3cXZM_H3A0lNSYZHcwO8tocu0BWw&adurl=&q=",
+          "snippets": [
+            "The Porsche You’ve Always Wanted. Built Exactly The Way You Want It. Build Yours."
+          ]
+        },
+        {
+          "title": "Build Your 911",
+          "link": "https://configurator.porsche.com/en-US/model-start/911",
+          "snippets": [
+            "Build Your Dream Porsche 911 Today."
+          ]
+        },
+        {
+          "title": "Shop Certified Pre-Owned",
+          "link": "https://finder.porsche.com/us/en-US/search?condition=porsche_approved",
+          "snippets": [
+            "Find Certified Pre-Owned Models Near You."
+          ]
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "bottom",
+      "title": "We Will Buy Your Porsche",
+      "link": "https://ilussohypercars.com/sell/Porsche/",
+      "displayed_link": "https://www.ilussohypercars.com › sell-your › porsche",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVwK2RkdKSAxWadH8AHQSQFsoYACICCAIQARoCb2E&co=1&ase=2&gclid=EAIaIQobChMI1cCtkZHSkgMVmnR_AB0EkBbKEAMYASAAEgLg5PD_BwE&cid=CAASuwHkaH3d4KiJ0TaD1MkFxQkBi8MSRUb8zDOr8pj-l4n_EyMHGdJIJ0HQ3xdYyHVfhM4zgUX1kJ3PPTjy7A-gVCqxQMApHoROW7JgyfNXIGrlhR9lbexMov0Z5eJvGvIVnmh8xAlPH3U8zlHWT_ur5EwK-MIvyNQE-nUsjSbDAxE5JrsRy89bAm5FR9DMuGLL22etpJxzL4BCXHesl2I5DAKQKnMm94lxBdiNa2JpTDzrb2_MjLAMoRxR2ZnL&cce=2&category=acrcp_v1_32&sig=AOD64_2E52kU3nRdQU_-blJWAzwvGySFag&q&nis=4&adurl",
+      "description": "We Pay The Highest Cash Price — We Will Buy Your Porsche! We specializes in buying exotic cars. Contact us today. Sell Your Exotic Car Fast for Top Dollar. Quick & Easy. Get an Instant Cash Offer Now. We do all Paperwork.",
+      "source": "ilussohypercars.com"
+    },
+    {
+      "position": 3,
+      "block_position": "bottom",
+      "title": "Porsche models",
+      "link": "https://www.millermotorcars.com/",
+      "displayed_link": "https://www.millermotorcars.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVwK2RkdKSAxWadH8AHQSQFsoYACICCAIQABoCb2E&co=1&ase=2&gclid=EAIaIQobChMI1cCtkZHSkgMVmnR_AB0EkBbKEAMYAiAAEgJO3vD_BwE&cid=CAASuwHkaH3d4KiJ0TaD1MkFxQkBi8MSRUb8zDOr8pj-l4n_EyMHGdJIJ0HQ3xdYyHVfhM4zgUX1kJ3PPTjy7A-gVCqxQMApHoROW7JgyfNXIGrlhR9lbexMov0Z5eJvGvIVnmh8xAlPH3U8zlHWT_ur5EwK-MIvyNQE-nUsjSbDAxE5JrsRy89bAm5FR9DMuGLL22etpJxzL4BCXHesl2I5DAKQKnMm94lxBdiNa2JpTDzrb2_MjLAMoRxR2ZnL&cce=2&category=acrcp_v1_32&sig=AOD64_3dnBmiJTKit9qRJ0fZcqJsPQpeaQ&q&nis=4&adurl",
+      "description": "Experience Porsche Precision — Top of The Line Pre-Owned Porsche 911 Targa 4S For Sale. Price Starts At $248,900. Available For Immediate Delivery & We Provide Nationwide Shipping. Guaranteed Satisfaction. Excellent Service.",
+      "source": "Miller Motorcars",
+      "sitelinks": [
+        {
+          "title": "About Us",
+          "link": "https://www.millermotorcars.com/about-us"
+        },
+        {
+          "title": "Meet Our Team",
+          "link": "https://www.millermotorcars.com/staff"
+        },
+        {
+          "title": "Finance Center",
+          "link": "https://www.millermotorcars.com/financing.htm"
+        },
+        {
+          "title": "Service & Maintenance",
+          "link": "https://www.millermotorcars.com/service"
+        },
+        {
+          "title": "Pagani",
+          "link": "https://www.millermotorcars.com/showroom/pagani"
+        },
+        {
+          "title": "Quick Quote",
+          "link": "https://www.millermotorcars.com/quick-quote"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How do I contact Porsche USA?",
+      "type": "featured_snippet",
+      "snippet": "If you experience any difficulty in accessing any part of this website, please feel free to contact us at 1-800-PORSCHE or accessibility@porsche.us.",
+      "title": "Contact & Information - Porsche Newsroom USA",
+      "link": "https://newsroom.porsche.com/en_US/contact-and-information.html#:~:text=If%20you%20experience%20any%20difficulty,or%20accessibility%40porsche.us.",
+      "displayed_link": "https://newsroom.porsche.com › en_US › contact-and-i...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb250YWN0IFBvcnNjaGUgVVNBPyIsImxrIjoiR2h4b2IzY2daRzhnYVNCamIyNTBZV04wSUhCdmNuTmphR1VnZFhOaCIsImJzIjoiYzQyUHY0ckNRQkRHT2N1dExFTTRaUkJCOEFRMUx4QzAwazRRc1ZBNHhuVnhGemFac0xNeGhROWdxWTlzeEJodDVLNmE0dnZOOTBkTVJXdEdCZXdKNWlBcDlTZzlMTWl4MUFwV3kwa2NYSDZqZHZpdEg0eXBtYXhpY2theEVUOXJiYVFHaVE0TWw4ZGF0UWRmeWhtUmd3VFRIajlkNDJnUTlvdV84U3BBYk1YNHJXQ1NXVFFwNEk3eVYwLVpzNmRFT1dEbGprYXFPTGcyb203WXlUN290WThYV296bWZJOTJDaENrUldZbzV4bEt3V0xCdWZHQWg1TGtPaTBPenFkb0hBN05QOS1xRXMydkd3IiwiaWQiOiJmY19POU9NYWMzeUlQNm5xdHNQdXQyTTZBOF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb250YWN0IFBvcnNjaGUgVVNBPyIsImxrIjoiR2h4b2IzY2daRzhnYVNCamIyNTBZV04wSUhCdmNuTmphR1VnZFhOaCIsImJzIjoiYzQyUHY0ckNRQkRHT2N1dExFTTRaUkJCOEFRMUx4QzAwazRRc1ZBNHhuVnhGemFac0xNeGhROWdxWTlzeEJodDVLNmE0dnZOOTBkTVJXdEdCZXdKNWlBcDlTZzlMTWl4MUFwV3kwa2NYSDZqZHZpdEg0eXBtYXhpY2theEVUOXJiYVFHaVE0TWw4ZGF0UWRmeWhtUmd3VFRIajlkNDJnUTlvdV84U3BBYk1YNHJXQ1NXVFFwNEk3eVYwLVpzNmRFT1dEbGprYXFPTGcyb203WXlUN290WThYV296bWZJOTJDaENrUldZbzV4bEt3V0xCdWZHQWg1TGtPaTBPenFkb0hBN05QOS1xRXMydkd3IiwiaWQiOiJmY19POU9NYWMzeUlQNm5xdHNQdXQyTTZBOF8xIn0%3D"
+    },
+    {
+      "question": "Which car is called the poor man's Porsche?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "\"Poor man's Porsche\" is a nickname for more affordable cars that offer a similar sporty feel, handling, or style to an actual Porsche, with classic examples including the Chevrolet Corvair and VW Karmann Ghia, while modern contenders often cited are the Mazda Miata, Toyota MR2, Subaru BRZ/WRX, Porsche Boxster/Cayman (as a cheaper entry to the brand), and even some BMW Z4/Toyota Supra models. The term highlights attainable performance and design, often featuring rear or mid-engine layouts, lightweight builds, and engaging driving dynamics, though newer Porsches like the Boxster also earned the label when first introduced.",
+          "snippet_links": [
+            {
+              "text": "Chevrolet Corvair",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Chevrolet+Corvair&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAC"
+            },
+            {
+              "text": "VW Karmann Ghia",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=VW+Karmann+Ghia&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAD"
+            },
+            {
+              "text": "Mazda Miata",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Mazda+Miata&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAE"
+            },
+            {
+              "text": "Toyota MR2",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Toyota+MR2&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAF"
+            },
+            {
+              "text": "Subaru BRZ/WRX",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Subaru+BRZ/WRX&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAG"
+            },
+            {
+              "text": "Porsche Boxster/Cayman",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+Boxster/Cayman&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAH"
+            },
+            {
+              "text": "BMW Z4",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+Z4&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAI"
+            },
+            {
+              "text": "Toyota Supra",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Toyota+Supra&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIdRAJ"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "a nickname for more affordable cars that offer a similar sporty feel, handling, or style to an actual Porsche"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses if a Porsche Boxster is really a \"poor man's Porsche\":",
+          "video": {
+            "link": "https://www.instagram.com/reel/DRHUcASCJiR/?hl=en",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTubyHludp0jkoXHvFEyZtTnrUP7j1c0WFWMd8qYPgOUckTDA&s",
+            "source": "Ledor Metolli",
+            "date": "Nov 16, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Classic Examples"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Chevrolet Corvair:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Chevrolet+Corvair&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUIlwEQAw",
+              "snippet": "Known for its unique rear-engine, air-cooled design, resembling early Porsches but at a lower cost.",
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Volkswagen Karmann Ghia:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Volkswagen+Karmann+Ghia&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUIpAEQAw",
+              "snippet": "Shared design elements with the Porsche 356 and offered similar sporty looks with a Beetle-derived engine.",
+              "reference_indexes": [
+                0,
+                8
+              ]
+            },
+            {
+              "title": "Porsche 914 & 944:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+914+%26+944&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUIrAEQAw",
+              "snippet": "Early entry-level Porsches that offered core Porsche driving feel at a lower price point than the 911, with the 944 being praised for its balanced handling.",
+              "reference_indexes": [
+                0,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Modern & Contemporary Examples"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Mazda MX-5 Miata / Fiat 124 Spider: Lightweight, nimble, two-seat roadsters providing pure driving fun.",
+              "snippet_links": [
+                {
+                  "text": "Mazda MX-5 Miata",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Mazda+MX-5+Miata&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUIhwEQAQ"
+                },
+                {
+                  "text": "Fiat 124 Spider",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fiat+124+Spider&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUIhwEQAg"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "snippet": "Toyota MR2 (especially the mid-engine models): Praised for handling and exotic mid-engine layout at a low cost.",
+              "snippet_links": [
+                {
+                  "text": "Toyota MR2",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Toyota+MR2&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUImAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "Subaru BRZ / Toyota GR86 / Scion FR-S: Lightweight, rear-wheel-drive coupes known for agility.",
+              "snippet_links": [
+                {
+                  "text": "Scion FR-S",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Scion+FR-S&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUImQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Toyota GR Supra / BMW Z4: The Supra, sharing its platform with the Z4, offers powerful inline-six engines and great handling, similar to high-end sports cars.",
+              "snippet_links": [
+                {
+                  "text": "Toyota GR Supra",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Toyota+GR+Supra&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUIogEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video shows what it's like to own a modern, high-performance alternative often called a \"poor man's GT3 RS\":",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=Us6LILqSWfc&t=35",
+            "thumbnail": "https://i.ytimg.com/vi/Us6LILqSWfc/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lPK_XaPAgJ_PSVjt_lKwCaU2MPNQ",
+            "source": "JackUltraMotive",
+            "date": "Jul 26, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Porsches That Were Once \"Poor Man's Porsches\""
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Porsche Boxster (986):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+Boxster+(986)&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegQIehAB",
+              "snippet": "Launched as an affordable entry-point into Porsche ownership, sharing parts with the 996 911 and becoming a huge success.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Porsche Cayman:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+Cayman&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QxccNegUIlQEQAw",
+              "snippet": "The coupe version of the Boxster, offering mid-engine dynamics that some felt were dynamically superior to the rear-engine 911 but at a lower cost.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "What is the poor man's Porsche? - Quora",
+          "link": "https://www.quora.com/What-is-the-poor-mans-Porsche",
+          "snippet": "Apr 26, 2020 — * It had similar characteristics to Porsche's 356 with independent suspension and a 4-on-the-floor shifter, but was p...",
+          "source": "Quora",
+          "index": 0
+        },
+        {
+          "title": "The 'Poor Man's Porsche': Explained - Torque News",
+          "link": "https://www.torquenews.com/9900/poor-man-s-porsche-explained#:~:text=Follow%20us%20today...,years%20will%20be%20reasonably%20priced.",
+          "snippet": "May 2, 2021 — Follow us today... You may have heard your dad, grandpa, uncle or other car enthusiasts call their own car a “poor man'",
+          "source": "Torque News",
+          "index": 1
+        },
+        {
+          "title": "The Poor Man's Porsche 911: 9 Alternatives To The Go-To Sports Car",
+          "link": "https://carbuzz.com/excellent-poor-mans-porsche-911/#:~:text=You%20could%20go%20with%20the,has%20strong%20Toyota%202JZ%20vibes.",
+          "snippet": "Dec 18, 2025 — You could go with the BMW Z4 instead, but it's more fun to suggest looking at a Toyota as a Porsche 911 alternative. T...",
+          "source": "CarBuzz",
+          "index": 2
+        },
+        {
+          "title": "What would you consider a poor man's Porsche?",
+          "link": "https://www.quora.com/What-would-you-consider-a-poor-mans-Porsche",
+          "snippet": "Aug 12, 2019",
+          "source": "Quora",
+          "index": 3
+        },
+        {
+          "title": "End of the road for the 'poor man's Porsche': Boxster axed as orders ...",
+          "link": "https://www.thisismoney.co.uk/money/cars/article-15061951/End-road-poor-mans-Porsche-EV-replacement.html#:~:text=This%20was%20the%20result%20of,across%20the%20globe%20in%20total.",
+          "snippet": "Sep 6, 2025 — This was the result of faltering economies, with both the UK and US in recession in the early 1990s, which made expensi...",
+          "source": "This is Money",
+          "index": 4
+        },
+        {
+          "title": "Here's Why The Cayman Is Called The Poor Man's Porsche - HotCars",
+          "link": "https://www.hotcars.com/heres-why-the-cayman-is-called-the-poor-mans-porsche/#:~:text=To%20understand%20why%20the%20Cayman,the%20Cayman%20is%20dynamically%20flawless.",
+          "snippet": "Sep 10, 2021 — To understand why the Cayman is often called the “poor man's Porsche” we need to put into perspective the price differ...",
+          "source": "HotCars",
+          "index": 5
+        },
+        {
+          "title": "The Poor Man’s Porsche - Heritage Museums & Gardens",
+          "link": "https://heritagemuseumsandgardens.org/the-poor-mans-porsche/",
+          "snippet": "Aug 24, 2020",
+          "source": "Heritage Museums & Gardens",
+          "index": 6
+        },
+        {
+          "title": "Affordable Dream Car: The Poor Man’s Porsche - Gear Patrol",
+          "link": "https://www.gearpatrol.com/cars/a534039/affordable-dream-car-the-poor-mans-porsche-944/#:~:text=Between%20the%20147%20horsepower%20of,part%20of%20the%20Porsche%20party.",
+          "snippet": "Mar 28, 2019 — Between the 147 horsepower of the base model and the 247 hp output of the turbo, the chassis was never overpowered. Ro...",
+          "source": "Gear Patrol",
+          "index": 7
+        },
+        {
+          "title": "Air-Cooled Legends: Porsche and the Volkswagen Karmann Ghia",
+          "link": "https://www.californianclassics.co.uk/news/air-cooled-legends-porsche-and-the-volkswagen-karmann-ghia/#:~:text=While%20these%20two%20brands%20may,and%20the%20Volkswagen%20Karmann%20Ghia.",
+          "snippet": "While these two brands may seem worlds apart in terms of performance and luxury (after all, the Karmann Ghia is often referred to ...",
+          "source": "Californian Classics",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJXaGljaCBjYXIgaXMgY2FsbGVkIHRoZSBwb29yIG1hbidzIFBvcnNjaGU/IiwibGsiOiJjNVBTS3NfSVRNNVFTRTRzVXNnc0JsSTVPYWtwQ2lVWnFRb0YtZmxGQ3JtSmVlckZRR1pSY1hKR0tnQSIsImJzIjoiYzQyUHY0ckNRQkRHT2N1dExFTTRaUkJCOEFRMUx4QzAwazRRc1ZBNHhuVnhGemFac0xNeGhROWdxWTlzeEJodDVLNmE0dnZOOTBkTVJXdEdCZXdKNWlBcDlTZzlMTWl4MUFwV3kwa2NYSDZqZHZpdEg0eXBtYXhpY2theEVUOXJiYVFHaVE0TWw4ZGF0UWRmeWhtUmd3VFRIajlkNDJnUTlvdV84U3BBYk1YNHJXQ1NXVFFwNEk3eVYwLVpzNmRFT1dEbGprYXFPTGcyb203WXlUN290WThYV296bWZJOTJDaENrUldZbzV4bEt3V0xCdWZHQWg1TGtPaTBPenFkb0hBN05QOS1xRXMydkd3IiwiaWQiOiJmY19POU9NYWMzeUlQNm5xdHNQdXQyTTZBOF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJXaGljaCBjYXIgaXMgY2FsbGVkIHRoZSBwb29yIG1hbidzIFBvcnNjaGU%2FIiwibGsiOiJjNVBTS3NfSVRNNVFTRTRzVXNnc0JsSTVPYWtwQ2lVWnFRb0YtZmxGQ3JtSmVlckZRR1pSY1hKR0tnQSIsImJzIjoiYzQyUHY0ckNRQkRHT2N1dExFTTRaUkJCOEFRMUx4QzAwazRRc1ZBNHhuVnhGemFac0xNeGhROWdxWTlzeEJodDVLNmE0dnZOOTBkTVJXdEdCZXdKNWlBcDlTZzlMTWl4MUFwV3kwa2NYSDZqZHZpdEg0eXBtYXhpY2theEVUOXJiYVFHaVE0TWw4ZGF0UWRmeWhtUmd3VFRIajlkNDJnUTlvdV84U3BBYk1YNHJXQ1NXVFFwNEk3eVYwLVpzNmRFT1dEbGprYXFPTGcyb203WXlUN290WThYV296bWZJOTJDaENrUldZbzV4bEt3V0xCdWZHQWg1TGtPaTBPenFkb0hBN05QOS1xRXMydkd3IiwiaWQiOiJmY19POU9NYWMzeUlQNm5xdHNQdXQyTTZBOF8xIn0%3D"
+    },
+    {
+      "question": "How do I complain about Porsche customer service?",
+      "type": "featured_snippet",
+      "snippet": "Do you have any concern or feedback regarding a Porsche product or service? If you have any questions or concerns regarding your new or used vehicle, have feedback or complaints about services provided by Porsche or our business partners (e.g. car dealerships, workshops), please contact us at contact@porsche.de.",
+      "title": "Whistleblower-System | Porsche USA",
+      "link": "https://www.porsche.com/usa/legal/compliance/whistleblower-system/#:~:text=Do%20you%20have%20any%20concern%20or%20feedback%20regarding%20a%20Porsche,at%20contact%40porsche.de.",
+      "displayed_link": "https://www.porsche.com › usa › legal › compliance › w...",
+      "source_logo": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/Dc6xaG0hJaPW2njUqdIE6XWCbum8lnR4I1_BPYsNXJw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb21wbGFpbiBhYm91dCBQb3JzY2hlIGN1c3RvbWVyIHNlcnZpY2U/IiwibGsiOiJHaUp3YjNKelkyaGxJR04xYzNSdmJXVnlJSE5sY25acFkyVWdZMjl0Y0d4aGFXNTAiLCJicyI6ImM0MlB2NHJDUUJER09jdXRMRU00WlJCQjhBUTFMeEMwMGs0UXNWQTR4blZ4RnphWnNMTXhoUTlncVk5c3hCaHQ1SzZhNHZ2TjkwZE1SV3RHQmV3SjVpQXA5U2c5TE1peDFBcFd5MGtjWEg2amR2aXRINHlwbWF4aWNrYXhFVDlyYmFRR2lRNE1sOGRhdFFkZnlobVJnd1RUSGo5ZDQyZ1E5b3VfOFNwQWJNWDRyV0NTV1RRcDRJN3lWMC1aczZkRU9XRGxqa2FxT0xnMm9tN1l5VDdvdFk4WFdvem1mSTkyQ2hDa1JXWW81eGxLd1dMQnVmR0FoNUxrT2kwT3pxZG9IQTdOUDktcUVzMnZHdyIsImlkIjoiZmNfTzlPTWFjM3lJUDZucXRzUHV0Mk02QThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb21wbGFpbiBhYm91dCBQb3JzY2hlIGN1c3RvbWVyIHNlcnZpY2U%2FIiwibGsiOiJHaUp3YjNKelkyaGxJR04xYzNSdmJXVnlJSE5sY25acFkyVWdZMjl0Y0d4aGFXNTAiLCJicyI6ImM0MlB2NHJDUUJER09jdXRMRU00WlJCQjhBUTFMeEMwMGs0UXNWQTR4blZ4RnphWnNMTXhoUTlncVk5c3hCaHQ1SzZhNHZ2TjkwZE1SV3RHQmV3SjVpQXA5U2c5TE1peDFBcFd5MGtjWEg2amR2aXRINHlwbWF4aWNrYXhFVDlyYmFRR2lRNE1sOGRhdFFkZnlobVJnd1RUSGo5ZDQyZ1E5b3VfOFNwQWJNWDRyV0NTV1RRcDRJN3lWMC1aczZkRU9XRGxqa2FxT0xnMm9tN1l5VDdvdFk4WFdvem1mSTkyQ2hDa1JXWW81eGxLd1dMQnVmR0FoNUxrT2kwT3pxZG9IQTdOUDktcUVzMnZHdyIsImlkIjoiZmNfTzlPTWFjM3lJUDZucXRzUHV0Mk02QThfMSJ9"
+    },
+    {
+      "question": "Is there a class action lawsuit against Porsche?",
+      "type": "featured_snippet",
+      "snippet": "Porsche is recalling its Taycan electric vehicle models due to potential short circuiting of its high-voltage battery systems which could increase risk of a car fire. Our firm has filed a class action lawsuit on behalf of consumers who purchased Porsche Taycan models with this potentially dangerous battery defect.",
+      "title": "2024/2025 Porsche Taycan Battery Class Action Lawsuit - Gibbs Mura",
+      "link": "https://www.classlawgroup.com/consumer-protection/porsche-taycan-electric-battery-lawsuit#:~:text=Porsche%20is%20recalling%20its%20Taycan,this%20potentially%20dangerous%20battery%20defect.",
+      "displayed_link": "https://www.classlawgroup.com › consumer-protection",
+      "source_logo": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/Dc6xaG0hJaPW2njUqdIE6Sj2Y66-a5Ssj3UXnMqk68o.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJJcyB0aGVyZSBhIGNsYXNzIGFjdGlvbiBsYXdzdWl0IGFnYWluc3QgUG9yc2NoZT8iLCJsayI6IkdpOXBjeUIwYUdWeVpTQmhJR05zWVhOeklHRmpkR2x2YmlCc1lYZHpkV2wwSUdGbllXbHVjM1FnY0c5eWMyTm9aUSIsImJzIjoiYzQyUHY0ckNRQkRHT2N1dExFTTRaUkJCOEFRMUx4QzAwazRRc1ZBNHhuVnhGemFac0xNeGhROWdxWTlzeEJodDVLNmE0dnZOOTBkTVJXdEdCZXdKNWlBcDlTZzlMTWl4MUFwV3kwa2NYSDZqZHZpdEg0eXBtYXhpY2theEVUOXJiYVFHaVE0TWw4ZGF0UWRmeWhtUmd3VFRIajlkNDJnUTlvdV84U3BBYk1YNHJXQ1NXVFFwNEk3eVYwLVpzNmRFT1dEbGprYXFPTGcyb203WXlUN290WThYV296bWZJOTJDaENrUldZbzV4bEt3V0xCdWZHQWg1TGtPaTBPenFkb0hBN05QOS1xRXMydkd3IiwiaWQiOiJmY19POU9NYWMzeUlQNm5xdHNQdXQyTTZBOF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09WVlZXRFpPWVVGbldFbE1UVEZrYms1bU5XUnJlbVowVGsxSU1sbEZSRzFCVkRaa2RrbG5iMHN5V1cxbVJsTkRVVjlqVVVKSldUWmxXRFU1Y25WbVVtdzNPVVZ2UXpoSExWWnlUbEpLVUMxb2FtUXllakkwUWxGMmR4SVhUemxQVFdGak0zbEpVRFp1Y1hSelVIVjBNazAyUVRnYUlrRktTMHhHYlVsbGNYZFNUbE5MZWs1WWJWbFRObWhDUjBsUVYxbDJkek5CWTBFIiwiZmN2IjoiMyIsImVpIjoiTzlPTWFjM3lJUDZucXRzUHV0Mk02QTgiLCJxYyI6IkNoaGpiMjUwWVdOMElIQmhaMlVnWm05eUlIQnZjbk5qYUdVUUFIM0tyMU1fIiwicXVlc3Rpb24iOiJJcyB0aGVyZSBhIGNsYXNzIGFjdGlvbiBsYXdzdWl0IGFnYWluc3QgUG9yc2NoZT8iLCJsayI6IkdpOXBjeUIwYUdWeVpTQmhJR05zWVhOeklHRmpkR2x2YmlCc1lYZHpkV2wwSUdGbllXbHVjM1FnY0c5eWMyTm9aUSIsImJzIjoiYzQyUHY0ckNRQkRHT2N1dExFTTRaUkJCOEFRMUx4QzAwazRRc1ZBNHhuVnhGemFac0xNeGhROWdxWTlzeEJodDVLNmE0dnZOOTBkTVJXdEdCZXdKNWlBcDlTZzlMTWl4MUFwV3kwa2NYSDZqZHZpdEg0eXBtYXhpY2theEVUOXJiYVFHaVE0TWw4ZGF0UWRmeWhtUmd3VFRIajlkNDJnUTlvdV84U3BBYk1YNHJXQ1NXVFFwNEk3eVYwLVpzNmRFT1dEbGprYXFPTGcyb203WXlUN290WThYV296bWZJOTJDaENrUldZbzV4bEt3V0xCdWZHQWg1TGtPaTBPenFkb0hBN05QOS1xRXMydkd3IiwiaWQiOiJmY19POU9NYWMzeUlQNm5xdHNQdXQyTTZBOF8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "ylwphXicxZTdkqo4EICv90HWmzkr_oCjU0WdCr_iiMr4N-MNBQEDIqIGRb3bJ9mbfap9mhMQFHScranaqm3LENKd7k7zpf_8e-muvH9--8sJwzV-oagoisooCNDSLsPApwx8XEFqHizxFjo_j3u2XoKYrZRsl-23-qoB60dl0FhtQjzYhTW1AZqlZAurmwa2F8TjYYEpnSKD93tdIC9lXLZXZaVijLrezliIzXKtUm2V-5ThEwPwn4tI_opCBokHfFHFkb-WjA9EE5MtnJJf5DOvmcgkQBLk9ezq9TNPPIkU7_MQiAZ6zTlpmQrd2g5zobjYTOw48YsCNOXW9tPszx6lG6V2Z3EVMTsQnS7cB7qkJKrpNIj9C01wqUb_7PscVUDAU0SQ1ouMbaRCoS--aeCBcCLgZGAP2wf-kUki0lQaTVCFuKQsRJipUOaWPKqUCx2YTLY4RokftSqBtNLaIWoMmKG7ceqQkVrMgTlFjkW7gIImsVsGhmVbuqNXfiTQQnyhFuep9Zt_yOuPIz3ZReVumatekE0-frGk5CS3sH0ljxBMnHRIoS_e21E8rq8WNODcHJ9iWu9PkM30qZyRLVCRhzrZNcwvI-GWmjSGBj6AnM7VwtflM-oIyOTnaUBMb7icO6QaVw_xxFKKQyGgFjxkknhCikZss6ySCZOmd3ZKLlqPBod4pUP8xndeSA6aJBjwoAi_fD00JsgqZ2S_LeN_0YsgY_QGuQKqfLs-GzWl3bvk8eOm-XZ6PjQnTLfWxFqKZuCb3-io8P-AN9dvef4eXu0reDWR_6rfpp_m2m_fkvdXkFOmoqXwXvttlKnSbK7wDi_wDj_ttwV4OfAFvFweXi1XRHQHr1iEV3kMr6he4CXBF4V-m1yCOKUcvN_ut-_f6LcJw_b5UWy-uwV62IRF35tbm8WH3Ot2TIfZfAyY-V7QGW-iR_dNeO6HL4a1_KG71gtX64RHq7RhYbAKDRg-rQ1kP82D7dMg2GLo2CV_uQ3YitHoL6ZjzhwNR27kjEPcnXTGstla2sOD3m3MbNUeyEZPGvOTqH1wbH4m7BVGDsEM0mLTp6ecHZzG81mtBa3Vc0eYHZUgEBlk7zWltjAl4FaldSt4pld0G9DdJXKWqn8Ye85EsXr8puMbk9nbfPQ89U7MRKir_DhJDLPdd0tWt6EbSWrJ30KWlJpGoKeBKQIQgBKGhm7jPcuYDWtuwOq8Bes1xoIlH4XHNUvXS3i1Zau_ANS_wIk",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ylwphXicxZTdkqo4EICv90HWmzkr_oCjU0WdCr_iiMr4N-MNBQEDIqIGRb3bJ9mbfap9mhMQFHScranaqm3LENKd7k7zpf_8e-muvH9--8sJwzV-oagoisooCNDSLsPApwx8XEFqHizxFjo_j3u2XoKYrZRsl-23-qoB60dl0FhtQjzYhTW1AZqlZAurmwa2F8TjYYEpnSKD93tdIC9lXLZXZaVijLrezliIzXKtUm2V-5ThEwPwn4tI_opCBokHfFHFkb-WjA9EE5MtnJJf5DOvmcgkQBLk9ezq9TNPPIkU7_MQiAZ6zTlpmQrd2g5zobjYTOw48YsCNOXW9tPszx6lG6V2Z3EVMTsQnS7cB7qkJKrpNIj9C01wqUb_7PscVUDAU0SQ1ouMbaRCoS--aeCBcCLgZGAP2wf-kUki0lQaTVCFuKQsRJipUOaWPKqUCx2YTLY4RokftSqBtNLaIWoMmKG7ceqQkVrMgTlFjkW7gIImsVsGhmVbuqNXfiTQQnyhFuep9Zt_yOuPIz3ZReVumatekE0-frGk5CS3sH0ljxBMnHRIoS_e21E8rq8WNODcHJ9iWu9PkM30qZyRLVCRhzrZNcwvI-GWmjSGBj6AnM7VwtflM-oIyOTnaUBMb7icO6QaVw_xxFKKQyGgFjxkknhCikZss6ySCZOmd3ZKLlqPBod4pUP8xndeSA6aJBjwoAi_fD00JsgqZ2S_LeN_0YsgY_QGuQKqfLs-GzWl3bvk8eOm-XZ6PjQnTLfWxFqKZuCb3-io8P-AN9dvef4eXu0reDWR_6rfpp_m2m_fkvdXkFOmoqXwXvttlKnSbK7wDi_wDj_ttwV4OfAFvFweXi1XRHQHr1iEV3kMr6he4CXBF4V-m1yCOKUcvN_ut-_f6LcJw_b5UWy-uwV62IRF35tbm8WH3Ot2TIfZfAyY-V7QGW-iR_dNeO6HL4a1_KG71gtX64RHq7RhYbAKDRg-rQ1kP82D7dMg2GLo2CV_uQ3YitHoL6ZjzhwNR27kjEPcnXTGstla2sOD3m3MbNUeyEZPGvOTqH1wbH4m7BVGDsEM0mLTp6ecHZzG81mtBa3Vc0eYHZUgEBlk7zWltjAl4FaldSt4pld0G9DdJXKWqn8Ye85EsXr8puMbk9nbfPQ89U7MRKir_DhJDLPdd0tWt6EbSWrJ30KWlJpGoKeBKQIQgBKGhm7jPcuYDWtuwOq8Bes1xoIlH4XHNUvXS3i1Zau_ANS_wIk"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Contact form | Porsche USA",
+      "link": "https://www.porsche.com/usa/models-contact/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.porsche.com/usa/models-contact/&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECAwQAQ",
+      "displayed_link": "https://www.porsche.com › usa › models-contact",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUabOokTzFqix4YX9nZ9QOp0k.png",
+      "snippet": "You may opt out at any time by calling 1-800-PORSCHE or by sending an email to privacy@porsche.us. California residents may view information about Porsche Sales ...",
+      "snippet_highlighted_words": [
+        "PORSCHE",
+        "porsche",
+        "us",
+        "Porsche"
+      ],
+      "source": "Porsche"
+    },
+    {
+      "position": 2,
+      "title": "Contact & Information - Porsche Newsroom USA",
+      "link": "https://newsroom.porsche.com/en_US/contact-and-information.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://newsroom.porsche.com/en_US/contact-and-information.html&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECA0QAQ",
+      "displayed_link": "https://newsroom.porsche.com › en_US › contact-and-i...",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUaTqTbKmvWFVtt-k7uzeUNJ4.png",
+      "snippet": "If you experience any difficulty in accessing any part of this website, please feel free to contact us at 1-800-PORSCHE or accessibility@porsche.us. Porsche is ...",
+      "snippet_highlighted_words": [
+        "contact us",
+        "PORSCHE",
+        "porsche",
+        "Porsche"
+      ],
+      "source": "Porsche Newsroom"
+    },
+    {
+      "position": 3,
+      "title": "Locations and contacts | Porsche USA",
+      "link": "https://www.porsche.com/usa/locations-and-contact/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.porsche.com/usa/locations-and-contact/&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDIQAQ",
+      "displayed_link": "https://www.porsche.com › usa › locations-and-contact",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUaTYW7wnF7Pp0EjoZKSsMlek.png",
+      "snippet": "Consultation at the Porsche Centre. Contact Porsche Customer Service. We are happy to help you. If you have any further questions, please contact ...",
+      "snippet_highlighted_words": [
+        "Porsche",
+        "Contact Porsche",
+        "contact"
+      ],
+      "source": "Porsche"
+    },
+    {
+      "position": 4,
+      "title": "Ask Porsche",
+      "link": "https://ask.porsche.com/us/en-US/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ask.porsche.com/us/en-US/&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDcQAQ",
+      "displayed_link": "https://ask.porsche.com › en-US",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUaaiq7T-AhbZGW40DOZYlZMs.png",
+      "snippet": "If you have any further questions, please contact our customer support team. Phone: +33 800 905 149 (free). Lun - Dim: 7h - 21h. Open contact form. Would you ...",
+      "snippet_highlighted_words": [
+        "contact form"
+      ],
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q5t4CegQIThAB"
+      },
+      "source": "Ask Porsche"
+    },
+    {
+      "position": 5,
+      "title": "Contact",
+      "link": "https://shop.porsche.com/us/en-US/faq/contact",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://shop.porsche.com/us/en-US/faq/contact&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDQQAQ",
+      "displayed_link": "https://shop.porsche.com › ... › Contact",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUaWYpayI3tu9BCHMhu76P9dM.png",
+      "snippet": "Porsche Sales and Marketplace, Inc. ; Inquiries by email ; By telephone ; By Email customerservice@porsche-design.com ; By Telephone National: 1-800-521-5152.",
+      "snippet_highlighted_words": [
+        "Porsche",
+        "porsche"
+      ],
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q5t4CegQISxAB"
+      },
+      "source": "Porsche Design"
+    },
+    {
+      "position": 6,
+      "title": "Press Contacts Porsche Cars North America",
+      "link": "https://press.porsche.com/prod/presse_pag/PressBasicData.nsf/press/PCNAenContact?OpenDocument",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://press.porsche.com/prod/presse_pag/PressBasicData.nsf/press/PCNAenContact%3FOpenDocument&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDwQAQ",
+      "displayed_link": "https://press.porsche.com › press › PCNAenContact › O...",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUaRNZ_1R2gd97AblOjFQB5A8.jpeg",
+      "snippet": "Press Contacts Porsche Cars North America Angus Fitton Vice President, Public Relations E-Mail: angus.fitton@porsche.us Phone: 404-406-8771",
+      "snippet_highlighted_words": [
+        "Contacts Porsche",
+        "porsche",
+        "us"
+      ],
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q5t4CegQIVRAB"
+      },
+      "source": "Porsche"
+    },
+    {
+      "position": 7,
+      "title": "Contact",
+      "link": "https://experience.porsche.com/en/contact",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://experience.porsche.com/en/contact&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDoQAQ",
+      "displayed_link": "https://experience.porsche.com › contact",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUaXBUoPpkfrNU8QTQeg3Yl9A.png",
+      "snippet": "Contact. You are welcome to send your inquiry to the Porsche Experience Team via this contact form. Your message. All fields marked with * are required.",
+      "snippet_highlighted_words": [
+        "Porsche",
+        "contact form"
+      ],
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q5t4CegQIVBAB"
+      },
+      "source": "Porsche Experience"
+    },
+    {
+      "position": 8,
+      "title": "Contact",
+      "link": "https://www.porschedriving.com/contact/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.porschedriving.com/contact/&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDYQAQ",
+      "displayed_link": "https://www.porschedriving.com › contact",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUabO9a8ihwMZ9pKTAqab_p3U.png",
+      "snippet": "You may opt out at any time by calling 1-800-PORSCHE or sending an email to privacy@porsche.us. California residents may view information about PCNA's privacy ...",
+      "snippet_highlighted_words": [
+        "PORSCHE",
+        "porsche",
+        "us"
+      ],
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q5t4CegQITBAB"
+      },
+      "source": "Porsche Driving"
+    },
+    {
+      "position": 9,
+      "title": "How to Contact Porsche: Finding the Right Email Address",
+      "link": "https://www.oreateai.com/blog/how-to-contact-porsche-finding-the-right-email-address/2ec684a7df5691b68269760a207c221d",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.oreateai.com/blog/how-to-contact-porsche-finding-the-right-email-address/2ec684a7df5691b68269760a207c221d&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDMQAQ",
+      "displayed_link": "https://www.oreateai.com › blog › how-to-contact-porsc...",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUacobROkdgZyzgS_uGojMjRc.png",
+      "date": "Jan 7, 2026",
+      "snippet": "... contact them effectively is key. Porsche's official website serves as the primary hub for communication. Here, you'll find various resources ...",
+      "snippet_highlighted_words": [
+        "contact",
+        "Porsche's",
+        "website"
+      ],
+      "source": "Oreate AI"
+    },
+    {
+      "position": 10,
+      "title": "Press contacts",
+      "link": "https://newsroom.porsche.com/en/contact-and-information.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://newsroom.porsche.com/en/contact-and-information.html&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0QFnoECDUQAQ",
+      "displayed_link": "https://newsroom.porsche.com › contact-and-information",
+      "favicon": "https://serpapi.com/searches/698cd3350d0b299e27fed482/images/gFV6TKxkkV7WohZo3XrUaVb6Vcm-dz3RfKmaQ5SjmoM.png",
+      "snippet": "Corporate Communications ; Matthias Rauter. Head of Corporate Communications. matthias.rauter@porsche.de. +49 (0) 170 / 911 6346 ; Jan Klonz. Spokesperson ...",
+      "snippet_highlighted_words": [
+        "porsche"
+      ],
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q5t4CegQITRAB"
+      },
+      "source": "Porsche Newsroom"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "How to write contact page for porsche",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+to+write+contact+page+for+porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+to+write+contact+page+for+porsche"
+    },
+    {
+      "block_position": 1,
+      "query": "Contact page for porsche 911",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Contact+page+for+porsche+911&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Contact+page+for+porsche+911"
+    },
+    {
+      "block_position": 1,
+      "query": "Free contact page for porsche",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Free+contact+page+for+porsche&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Free+contact+page+for+porsche"
+    },
+    {
+      "block_position": 1,
+      "query": "Porsche customer service phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+customer+service+phone+number&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Porsche+customer+service+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Porsche customer service email",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+customer+service+email&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Porsche+customer+service+email"
+    },
+    {
+      "block_position": 1,
+      "query": "1 800 PORSCHE number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=1+800+PORSCHE+number&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1+800+PORSCHE+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Porsche headquarters address",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+headquarters+address&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Porsche+headquarters+address"
+    },
+    {
+      "block_position": 1,
+      "query": "Porsche North America contact",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Porsche+North+America+contact&sa=X&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Porsche+North+America+contact"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=10&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8NMDegQIJRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=10&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAE",
+      "3": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=20&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAG",
+      "4": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=30&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAI",
+      "5": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=40&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAK",
+      "6": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=50&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAM",
+      "7": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=60&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAO",
+      "8": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=70&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAQ",
+      "9": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=80&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAS",
+      "10": "https://www.google.com/search?q=contact+page+for+Porsche&sca_esv=5b6dfac1f9c325dc&ei=O9OMac3yIP6nqtsPut2M6A8&start=90&sa=N&sstk=Af77f_fRD6CiQhWlit1MMBcIJboAZcCe_IH9G127N4jJ2ZNlddZupyJVrnba1IApfzpvlDNqHTEixkIOr0-7vqhFORpYzCZi5bg9kw&ved=2ahUKEwiN_JyRkdKSAxX-k2oFHbouA_0Q8tMDegQIJRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Porsche&start=90"
+    }
+  }
+}

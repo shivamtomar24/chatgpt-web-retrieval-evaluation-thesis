@@ -1,0 +1,649 @@
+{
+  "search_metadata": {
+    "id": "698cd17566bc78df65fdfce8",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/FaPgF1ueSHfBtLSRmpleEA/698cd17566bc78df65fdfce8.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/FaPgF1ueSHfBtLSRmpleEA/698cd17566bc78df65fdfce8.json_with_pixel_position",
+    "created_at": "2026-02-11 18:59:01 UTC",
+    "processed_at": "2026-02-11 18:59:01 UTC",
+    "google_url": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&oq=Where+to+buy+iPhone+15+in+Germany&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/FaPgF1ueSHfBtLSRmpleEA/698cd17566bc78df65fdfce8.html",
+    "total_time_taken": 2.18
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Where to buy iPhone 15 in Germany",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Where to buy iPhone 15 in Germany",
+    "total_results": 296000000,
+    "time_taken_displayed": 0.39,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=WhBBHH9eX74-1JeqBA3TKv5YLM-eIAby9Umz9TUTOEwpoS6VBsB0reQlMR7KAAnuibQYKluOfx9NLTTcyQwpdF2YfPsggf3EFLKiM56yPt4eQjChsgd3y1Ix2HafkvZZv7SrgUi8phAcD1VzyRM33ANBj8DBPM5j2Tls0zjIqERUbWsdmbIMKvybvS1hGJ0HTDmBIjZlQg0ePNVL5KBaakOyE29mRpIv0S8q7-B-4Ic0mXBEpijHWCSTfFUA2Ib9y9CTv-pN1Vb7Ffj36ghl2Wam9dcAQZDKSUhGp16vkS08xyHhqgW39gS1gbQZkdosLdrNHBvPruxGRbbIm9HwmGoJEvQi5gOKuqbrxuBsRN5jbS7b8J-uMML6d9verh760U-jCC_xSDNrmQOztVxZfA1e7PLkJgUJzH6iKJt7fyQOvBZhLGk-DPpFEGoSSVg2D2N7IsfjRRrcgLfTS-LqXgGInvriRoLK32JACJKodPO20XzxouVknn1D2w9lFC3XUiJVID7VukruKbS3wgvNaMHQ1fPHUna8Wcy8N5cvyLVYfhDLx9CHrjHLoF_yZiNXDl_yR2D867ygEnaYk0mwbet2YdbVuuKdNC76LSz6YuqX5tFLYLUHuQiO0njZmKoJhW9fnqiqDGHW7O5c8cPs3j7MUcOiMrPNACfEUqOLwiq9U_iG6FPtP9_Cw0gTZ-FmoRj2-JdEuNcSHVcRYB15U_fHIsFhYC7Wql7Gt3XawtsxjuS4xGKKR0-DkXTREDjNdl7GclI3-ls4uIKqjyAkU85yvmOUHTtYbixXFYn7hyzqsFt2khkHR2TkyVuPdql_RyOznR3lCBWSePiBQPiBlPDaSWWBiLcdkbn-cqfDxYaOX0HyMcLrajr37WxvcuE-vQDPhj8sS4tskfB6wXGxLwkFNrZxUOpVHS6SbDto2zTwVUBpcNVM1B7Qy2N44sPunsxqKHaDqTqx37ILc5gNZvYWpwNMe3wYrZi2H8agm8ojwmmJmqa9UCndUdX2See9HpgzDtm3BVCC_E-zqr3RKcT29Rq3VC9pGSPALF01IQ1eV7ALmp2M6812v6FBKJr6Qdh6sjsSfvb1mceczc6-hux0FP44VCZ5ih6_WDx-JU-tBFyapPbmXdOQpgI-QwfB9wHGvms1LG1_pD0J1_QKkC8UzH6ejs5Hnzk07ihzx2sKO1zpra6tuVLvtR9XReVmxLXoZ92ayhKA9Spd-6xpdbzC-J4rKv9uuBsFKf5_COZgPPDiwXPyDejo1b8nD7B9hsn8E3oqH9H8pXaGhgXlf18BZhAqDOjCqxUpqjh4oX7Plh9YL1V_LXMNPvhyK0IWiqDpjuTgvjBorc6MBzGeayFqPIYcIPTvwXyO5eUV0AQ3IrgldgqjZWXa4fT64QBoOkCb_ivg7SoA-G6amTf48q1s14ByFRV0ZazmR3NStlr-dEig8PyaaKgdTCyCf4SCfF7X3i6iQLLcoZ4tncHr2A",
+    "gps_coordinates": {
+      "latitude": 50.56928287,
+      "longitude": 10.10742188
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "description": "\"Booked a new iPhone and arranged an appointment online to pick the phone up.\"",
+        "lsig": "AB86z5WWzx7aknSMmaKMmmssmW97",
+        "links": {
+          "website": "https://www.apple.com/de/retail/grossebockenheimerstrasse/?cid=aos-de-seo-maps",
+          "directions": "https://www.google.com/maps/dir//Apple+Gro%C3%9Fe+Bockenheimer+Stra%C3%9Fe,+Gro%C3%9Fe+Bockenheimer+Str.+30,+60313+Frankfurt+am+Main,+Germany/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x47bd0eadd39f0689:0x8e0b4935dc9c6197?sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ48ADegQIGxAA"
+        },
+        "place_id": "10235355073812914583",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=10235355073812914583&num=10&q=Where+to+buy+iPhone+15+in+Germany",
+        "gps_coordinates": {
+          "latitude": 50.11474,
+          "longitude": 8.674963
+        },
+        "title": "Apple Große Bockenheimer Straße",
+        "address": "Frankfurt am Main, Germany",
+        "type": "Electronics store",
+        "phone": "+49 69 219308000",
+        "hours": "Closes soon · 8 PM"
+      },
+      {
+        "position": 2,
+        "description": "\"Much better than MediaMarkt\"",
+        "lsig": "AB86z5Xj4KUBKqoboqcoc9wGX0WK",
+        "links": {
+          "website": "https://www.saturn.de/de/store/berlin-alexanderplatz-12?utm_source=google%20places&utm_medium=seo-places%20link&utm_term=Saturn%20Berlin-Alexanderplatz%20StoreId%2012",
+          "directions": "https://www.google.com/maps/dir//SATURN,+Alexanderpl.+3,+10178+Berlin,+Germany/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x47a84e18ca14435d:0x5cf51ad5c594b1e9?sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ48ADegQIGhAA"
+        },
+        "place_id": "6698289526228693481",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=6698289526228693481&num=10&q=Where+to+buy+iPhone+15+in+Germany",
+        "gps_coordinates": {
+          "latitude": 52.521523,
+          "longitude": 13.414881
+        },
+        "title": "SATURN",
+        "address": "Berlin, Germany",
+        "type": "Electronics store",
+        "phone": "+49 221 22243333",
+        "hours": "Closes soon · 8 PM"
+      },
+      {
+        "position": 3,
+        "description": "\"Is iPhone 14 available there for a quick look?\"",
+        "lsig": "AB86z5URk1ZK5V5KUegDYzJ2dea2",
+        "links": {
+          "website": "https://www.apple.com/de/retail/kurfuerstendamm?cid=aos-de-seo-maps",
+          "directions": "https://www.google.com/maps/dir//Apple+Kurf%C3%BCrstendamm,+Kurf%C3%BCrstendamm+26,+10719+Berlin,+Germany/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x47a850fc02154f0d:0xde86994517eb8d18?sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ48ADegQIHBAA"
+        },
+        "place_id": "16034672045332335896",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=16034672045332335896&num=10&q=Where+to+buy+iPhone+15+in+Germany",
+        "gps_coordinates": {
+          "latitude": 52.50373,
+          "longitude": 13.328903
+        },
+        "title": "Apple Kurfürstendamm",
+        "address": "Berlin, Germany",
+        "type": "Electronics store",
+        "phone": "+49 30 590090000",
+        "hours": "Closes soon · 8 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=dtGMaemMNK66qtsPoYC24AM&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQjGp6BAg2EAA"
+  },
+  "related_questions": [
+    {
+      "question": "Is it cheaper to buy an iPhone in Germany?",
+      "type": "featured_snippet",
+      "snippet": "Switzerland and the UK have the lowest iPhone prices Among Europe's five largest economies, the UK offers the cheapest iPhone 16 Pro at €1,095, followed by Germany (€1,119) and Spain (€1,138). Meanwhile, Switzerland —though not in the EU — has the lowest iPhone 16 Pro price in Europe overall, at €1,045.",
+      "title": "Europe's iPhone price gap: Where you'll pay the most and least",
+      "date": "Jul 9, 2025",
+      "link": "https://uk.finance.yahoo.com/news/europe-iphone-price-gap-where-043040529.html#:~:text=Switzerland%20and%20the%20UK%20have,Europe%20overall%2C%20at%20%E2%82%AC1%2C045.",
+      "displayed_link": "https://uk.finance.yahoo.com › news › europe-iphone-pr...",
+      "source_logo": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/osmGcruCdzj8xbZSIGmwoNQMqVaSFwfda2vacNNPMr0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJJcyBpdCBjaGVhcGVyIHRvIGJ1eSBhbiBpUGhvbmUgaW4gR2VybWFueT8iLCJsayI6IkdpbHBjeUJwZENCamFHVmhjR1Z5SUhSdklHSjFlU0JoYmlCcGNHaHZibVVnYVc0Z1oyVnliV0Z1ZVEiLCJicyI6ImMzV1F2YW9DTVJTRXNVMGxWckxWQVJIOHFlNkNXaTRpSXRzSkt0N0NKc2FEQ2F4SnlJLXlULWhELUE3M0dXNTJYVkZYTEhPWWIyWXlaRWNHcVFYaGdIR2tHZzA0Qlh1ZkE1VWdsbHhKQkNGaGdlWkVaWjYwYnlJZVJuM3hEZEFQNEhnSHlDX3BiN2xnSEpqeTBwa2NPTFhnT0Zhd2RZLVFuMUZTT3V2cTlSUm9JMWpwZVhrMUlvNk1aeUV5clpVTlpKQVdDWnRWT0JfQVd5ektodVBjRzZVeGFWOHhua1FqVmpDMTRrX1kyeHFNSlV6V3BKZmVQekRWT2tOWU9XVVE2Sm1Lak82ejk2My1XbkUzNm9TdGFDbTFuOUpxcFdiakh3IiwiaWQiOiJmY19kdEdNYWVtTU5LNjZxdHNQb1lDMjRBTV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJJcyBpdCBjaGVhcGVyIHRvIGJ1eSBhbiBpUGhvbmUgaW4gR2VybWFueT8iLCJsayI6IkdpbHBjeUJwZENCamFHVmhjR1Z5SUhSdklHSjFlU0JoYmlCcGNHaHZibVVnYVc0Z1oyVnliV0Z1ZVEiLCJicyI6ImMzV1F2YW9DTVJTRXNVMGxWckxWQVJIOHFlNkNXaTRpSXRzSkt0N0NKc2FEQ2F4SnlJLXlULWhELUE3M0dXNTJYVkZYTEhPWWIyWXlaRWNHcVFYaGdIR2tHZzA0Qlh1ZkE1VWdsbHhKQkNGaGdlWkVaWjYwYnlJZVJuM3hEZEFQNEhnSHlDX3BiN2xnSEpqeTBwa2NPTFhnT0Zhd2RZLVFuMUZTT3V2cTlSUm9JMWpwZVhrMUlvNk1aeUV5clpVTlpKQVdDWnRWT0JfQVd5ektodVBjRzZVeGFWOHhua1FqVmpDMTRrX1kyeHFNSlV6V3BKZmVQekRWT2tOWU9XVVE2Sm1Lak82ejk2My1XbkUzNm9TdGFDbTFuOUpxcFdiakh3IiwiaWQiOiJmY19kdEdNYWVtTU5LNjZxdHNQb1lDMjRBTV8yIn0%3D"
+    },
+    {
+      "question": "Which country has the cheapest iPhone 15?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The cheapest country to buy an iPhone 15 is often Japan, followed closely by the United States, due to favorable exchange rates and lower taxes, though prices fluctuate; China, Canada, and South Korea also offer competitive pricing, while countries like Brazil have much higher costs due to heavy taxes. Always check current exchange rates and local taxes (including potential tourist tax refunds in Japan) for the most accurate comparison before buying.",
+          "snippet_links": [
+            {
+              "text": "South Korea",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=South+Korea&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQxccNegUIiAEQAQ"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Japan"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Cheapest Countries (General Trend):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Japan: Frequently cited as the cheapest due to lower base prices and potential sales tax refunds for tourists.",
+              "reference_indexes": [
+                1,
+                2,
+                7
+              ]
+            },
+            {
+              "snippet": "United States: Very competitive, especially with a strong dollar, though sales tax varies by state.",
+              "reference_indexes": [
+                2,
+                5,
+                6
+              ]
+            },
+            {
+              "snippet": "China: Offers lower prices compared to many other markets.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Canada & South Korea: Consistently among the more affordable options.",
+              "reference_indexes": [
+                0,
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Most Expensive:",
+          "reference_indexes": [
+            2,
+            5
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Brazil: Known for high prices, sometimes doubling the cost due to significant taxes and import duties."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Factors to Consider:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Exchange Rates: Fluctuations mean prices change constantly.",
+              "snippet_links": [
+                {
+                  "text": "Exchange Rates",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Exchange+Rates&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQxccNegQIexAB"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Sales Tax: The US price doesn't include tax; Japan offers tax-free purchases for tourists.",
+              "snippet_links": [
+                {
+                  "text": "Sales Tax",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Sales+Tax&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQxccNegUIiwEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                7
+              ]
+            },
+            {
+              "snippet": "Import Duties & Tariffs: Countries like Brazil impose heavy taxes on electronics.",
+              "snippet_links": [
+                {
+                  "text": "Import Duties",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Import+Duties&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQxccNegUIjgEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Recommendation: If traveling from a high-tax country (like India or Brazil), buying in Japan, the US, or Canada is often significantly cheaper, potentially even covering travel costs. Always verify the current price in USD (or your home currency) including any applicable taxes before making a decision.",
+          "reference_indexes": [
+            0,
+            2,
+            4
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Top 5 CHEAPEST Countries to Buy iPhone 15 - YouTube",
+          "link": "https://www.youtube.com/watch?v=U6448vyplRI",
+          "snippet": "Feb 6, 2024 — SRP is 85,000. and in Japan. you can buy one at 65,000. pesos that's a 20,000 peso difference and that's super substant...",
+          "source": "YouTube · Marion Serrano",
+          "index": 0
+        },
+        {
+          "title": "The cheapest countries in which to buy an iPhone 15 - Android Authority",
+          "link": "https://www.androidauthority.com/cheapest-place-to-buy-iphone-15-3363813/",
+          "source": "Android Authority",
+          "index": 1
+        },
+        {
+          "title": "The Cheapest countries to buy an iPhone 15",
+          "link": "https://www.youtube.com/watch?v=G3kzC1itZhA",
+          "snippet": "Jan 16, 2025 — the iPhone 15 is no doubt a stellar phone people love it all around the world in this video we're going to look at the...",
+          "source": "YouTube · How-To Authority",
+          "index": 2
+        },
+        {
+          "title": "Where is the Cheapest Country to Buy an iPhone? The Top 10 List",
+          "link": "https://en.tempo.co/read/1988106/where-is-the-cheapest-country-to-buy-an-iphone-the-top-10-list#:~:text=Citing%20Travel%20Biz%2C%20here%20is,Thailand%20=%20US$1%2C186",
+          "snippet": "Mar 19, 2025 — Citing Travel Biz, here is a closer look at the variation of retail prices in multiple countries, including the cheape...",
+          "source": "Tempo.co English",
+          "index": 3
+        },
+        {
+          "title": "Apple iPhone 15 Price Varies In Different Countries: Check Now!",
+          "link": "https://www.cashify.in/iphone-15-price-varies-usa-singapore-uae-china-india-world#:~:text=Let's%20check%20out%20how%20much%20each%20phone%20will%20cost%20globally.&text=In%20short%2C%20the%20iPhone%2015,15:%20Expected%20Features%20And%20Upgrades!",
+          "snippet": "Oct 7, 2025 — Let's check out how much each phone will cost globally. ... In short, the iPhone 15 Pro and iPhone 15 Pro Max are the m...",
+          "source": "Cashify",
+          "index": 4
+        },
+        {
+          "title": "Japan and the U.S. are the cheapest countries to buy an iPhone 15 ...",
+          "link": "https://www.voronoiapp.com/Technology/Japan-and-the-U.S.-are-the-cheapest-countries-to-buy-an-iPhone-15-Pro-%F0%9F%93%B1-1044#:~:text=iPhone%2015%20is%20Cheaper%20in,burden%20imposed%20in%20the%20country.",
+          "snippet": "Apr 15, 2024 — iPhone 15 is Cheaper in the U.S and Japan The iPhone remains one of the most recognizable modern products globally. Si...",
+          "source": "Voronoi by Visual Capitalist",
+          "index": 5
+        },
+        {
+          "title": "Global iPhone Price Comparison 2025 | Compare the Market AU",
+          "link": "https://www.comparethemarket.com.au/home-contents-insurance/features/iphone-price-index/#:~:text=How%20to%20use%20this%20data,valuable%20context%20for%20smarter%20decisions.",
+          "snippet": "Aug 14, 2025 — How to use this data to your advantage. If you're looking to upgrade your device, understanding global price trends ca...",
+          "source": "Compare the Market",
+          "index": 6
+        },
+        {
+          "title": "Is apple products cheaper? : r/JapanTravelTips - Reddit",
+          "link": "https://www.reddit.com/r/JapanTravelTips/comments/1bjg76n/is_apple_products_cheaper/#:~:text=Depends%20on%20where%20you're,before%20tax%20in%20the%20US).",
+          "snippet": "Mar 20, 2024 — Depends on where you're coming from. If you're going from the US, Apple products may be a little cheaper or equal pric...",
+          "source": "Reddit",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJXaGljaCBjb3VudHJ5IGhhcyB0aGUgY2hlYXBlc3QgaVBob25lIDE1PyIsImxrIjoiR2lscGNHaHZibVVnTVRVZ1kyaGxZWEJsYzNRZ2NISnBZMlVnYVc0Z2QyaHBZMmdnWTI5MWJuUnllUSIsImJzIjoiYzNXUXZhb0NNUlNFc1UwbFZyTFZBUkg4cWU2Q1dpNGlJdHNKS3Q3Q0pzYURDYXhKeUkteVQtaEQtQTczR1c1MlhWRlhMSE9ZYjJZeVpFY0dxUVhoZ0hHa0dnMDRCWHVmQTVVZ2xseEpCQ0ZoZ2VaRVpaNjBieUllUm4zeERkQVA0SGdIeUNfcGI3bGdISmp5MHBrY09MWGdPRmF3ZFktUW4xRlNPdXZxOVJSb0kxanBlWGsxSW82TVp5RXlyWlVOWkpBV0NadFZPQl9BV3l6S2h1UGNHNlV4YVY4eG5rUWpWakMxNGtfWTJ4cU1KVXpXcEpmZVB6RFZPa05ZT1dVUTZKbUtqTzZ6OTYzLVduRTM2b1N0YUNtMW45SnFwV2JqSHciLCJpZCI6ImZjX2R0R01hZW1NTks2NnF0c1BvWUMyNEFNXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJXaGljaCBjb3VudHJ5IGhhcyB0aGUgY2hlYXBlc3QgaVBob25lIDE1PyIsImxrIjoiR2lscGNHaHZibVVnTVRVZ1kyaGxZWEJsYzNRZ2NISnBZMlVnYVc0Z2QyaHBZMmdnWTI5MWJuUnllUSIsImJzIjoiYzNXUXZhb0NNUlNFc1UwbFZyTFZBUkg4cWU2Q1dpNGlJdHNKS3Q3Q0pzYURDYXhKeUkteVQtaEQtQTczR1c1MlhWRlhMSE9ZYjJZeVpFY0dxUVhoZ0hHa0dnMDRCWHVmQTVVZ2xseEpCQ0ZoZ2VaRVpaNjBieUllUm4zeERkQVA0SGdIeUNfcGI3bGdISmp5MHBrY09MWGdPRmF3ZFktUW4xRlNPdXZxOVJSb0kxanBlWGsxSW82TVp5RXlyWlVOWkpBV0NadFZPQl9BV3l6S2h1UGNHNlV4YVY4eG5rUWpWakMxNGtfWTJ4cU1KVXpXcEpmZVB6RFZPa05ZT1dVUTZKbUtqTzZ6OTYzLVduRTM2b1N0YUNtMW45SnFwV2JqSHciLCJpZCI6ImZjX2R0R01hZW1NTks2NnF0c1BvWUMyNEFNXzIifQ%3D%3D"
+    },
+    {
+      "question": "Can I buy an iPhone 15 in the US and use it in Europe?",
+      "type": "featured_snippet",
+      "snippet": "Yes, you can! iPhones are compatible with GSM networks, which is the standard in Europe. Make sure you have an unlocked phone to avoid restrictions from your carrier.",
+      "title": "Can I Use My iPhone in Europe? Here's What You Need To Know",
+      "date": "Mar 4, 2024",
+      "link": "https://www.airalo.com/blog/can-i-use-my-iphone-in-europe-heres-what-you-need-to-know#:~:text=iPhone%20to%20Europe%3F-,Yes%2C%20you%20can!,avoid%20restrictions%20from%20your%20carrier.",
+      "displayed_link": "https://www.airalo.com › blog › can-i-use-my-iphone-in-...",
+      "source_logo": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/osmGcruCdzj8xbZSIGmwoC1wtaLUhgiV-tp9WAvwy-0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJDYW4gSSBidXkgYW4gaVBob25lIDE1IGluIHRoZSBVUyBhbmQgdXNlIGl0IGluIEV1cm9wZT8iLCJsayI6ImM1TXlUVTdNVThoVVNDcXRWQUF4Q2pMeTgxSVZERTBWTXZNVVNqSlNGVXFMZ2NJcFFDcFZJYk1FSkpoYVdwUmZrQW9BIiwiYnMiOiJjM1dRdmFvQ01SU0VzVTBsVnJMVkFSSDhxZTZDV2k0aUl0c0pLdDdDSnNhRENheEp5SS15VC1oRC1BNzNHVzUyWFZGWExIT1liMll5WkVjR3FRWGhnSEdrR2cwNEJYdWZBNVVnbGx4SkJDRmhnZVpFWlo2MGJ5SWVSbjN4RGRBUDRIZ0h5Q19wYjdsZ0hKankwcGtjT0xYZ09GYXdkWS1RbjFGU091dnE5UlJvSTFqcGVYazFJbzZNWnlFeXJaVU5aSkFXQ1p0Vk9CX0FXeXpLaHVQY0c2VXhhVjh4bmtRalZqQzE0a19ZMnhxTUpVeldwSmZlUHpEVk9rTllPV1VRNkptS2pPNno5NjMtV25FMzZvU3RhQ20xbjlKcXBXYmpIdyIsImlkIjoiZmNfZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU1fMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJDYW4gSSBidXkgYW4gaVBob25lIDE1IGluIHRoZSBVUyBhbmQgdXNlIGl0IGluIEV1cm9wZT8iLCJsayI6ImM1TXlUVTdNVThoVVNDcXRWQUF4Q2pMeTgxSVZERTBWTXZNVVNqSlNGVXFMZ2NJcFFDcFZJYk1FSkpoYVdwUmZrQW9BIiwiYnMiOiJjM1dRdmFvQ01SU0VzVTBsVnJMVkFSSDhxZTZDV2k0aUl0c0pLdDdDSnNhRENheEp5SS15VC1oRC1BNzNHVzUyWFZGWExIT1liMll5WkVjR3FRWGhnSEdrR2cwNEJYdWZBNVVnbGx4SkJDRmhnZVpFWlo2MGJ5SWVSbjN4RGRBUDRIZ0h5Q19wYjdsZ0hKankwcGtjT0xYZ09GYXdkWS1RbjFGU091dnE5UlJvSTFqcGVYazFJbzZNWnlFeXJaVU5aSkFXQ1p0Vk9CX0FXeXpLaHVQY0c2VXhhVjh4bmtRalZqQzE0a19ZMnhxTUpVeldwSmZlUHpEVk9rTllPV1VRNkptS2pPNno5NjMtV25FMzZvU3RhQ20xbjlKcXBXYmpIdyIsImlkIjoiZmNfZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU1fMiJ9"
+    },
+    {
+      "question": "Is the Apple Store available in Germany?",
+      "type": "featured_snippet",
+      "snippet": "Apple Store Berlin, Germany.",
+      "title": "Apple Store Berlin, Germany - Last Updated February 2026 - Yelp",
+      "link": "https://m.yelp.com/search?find_desc=Apple+Store&find_loc=Berlin",
+      "displayed_link": "https://m.yelp.com › search",
+      "source_logo": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/osmGcruCdzj8xbZSIGmwoB011VFolDy6oTVCPfnxBG8.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJJcyB0aGUgQXBwbGUgU3RvcmUgYXZhaWxhYmxlIGluIEdlcm1hbnk/IiwibGsiOiJHaU5wY3lCaGNIQnNaU0J6ZEc5eVpTQmhkbUZwYkdGaWJHVWdhVzRnWjJWeWJXRnVlUSIsImJzIjoiYzNXUXZhb0NNUlNFc1UwbFZyTFZBUkg4cWU2Q1dpNGlJdHNKS3Q3Q0pzYURDYXhKeUkteVQtaEQtQTczR1c1MlhWRlhMSE9ZYjJZeVpFY0dxUVhoZ0hHa0dnMDRCWHVmQTVVZ2xseEpCQ0ZoZ2VaRVpaNjBieUllUm4zeERkQVA0SGdIeUNfcGI3bGdISmp5MHBrY09MWGdPRmF3ZFktUW4xRlNPdXZxOVJSb0kxanBlWGsxSW82TVp5RXlyWlVOWkpBV0NadFZPQl9BV3l6S2h1UGNHNlV4YVY4eG5rUWpWakMxNGtfWTJ4cU1KVXpXcEpmZVB6RFZPa05ZT1dVUTZKbUtqTzZ6OTYzLVduRTM2b1N0YUNtMW45SnFwV2JqSHciLCJpZCI6ImZjX2R0R01hZW1NTks2NnF0c1BvWUMyNEFNXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU0xWWnZWVjgwYkZwSFVUTnllSGxpVVZkMWFERkRRbXc0YmxweU9WSlRhelp3U1hFemVDMXFWbmRGTkdaNlNqVnBWRUl5ZEVJMVlsZGhkMWszVjFkTFZDMHhjV1owVVhOMGRYcExVVWR5ZDIxd1pIaEdTMnhUWlZkd1p4SVhaSFJIVFdGbGJVMU9TelkyY1hSelVHOVpRekkwUVUwYUlrRktTMHhHYlVwSWFrUlJaMjU0TXpGcFZsZDVXbGg2ZEZGdGJtOTVVa3BwVEdjIiwiZmN2IjoiMyIsImVpIjoiZHRHTWFlbU1OSzY2cXRzUG9ZQzI0QU0iLCJxYyI6IkNpRjNhR1Z5WlNCMGJ5QmlkWGtnYVhCb2IyNWxJREUxSUdsdUlHZGxjbTFoYm5rUUFIMjdRaUlfIiwicXVlc3Rpb24iOiJJcyB0aGUgQXBwbGUgU3RvcmUgYXZhaWxhYmxlIGluIEdlcm1hbnk%2FIiwibGsiOiJHaU5wY3lCaGNIQnNaU0J6ZEc5eVpTQmhkbUZwYkdGaWJHVWdhVzRnWjJWeWJXRnVlUSIsImJzIjoiYzNXUXZhb0NNUlNFc1UwbFZyTFZBUkg4cWU2Q1dpNGlJdHNKS3Q3Q0pzYURDYXhKeUkteVQtaEQtQTczR1c1MlhWRlhMSE9ZYjJZeVpFY0dxUVhoZ0hHa0dnMDRCWHVmQTVVZ2xseEpCQ0ZoZ2VaRVpaNjBieUllUm4zeERkQVA0SGdIeUNfcGI3bGdISmp5MHBrY09MWGdPRmF3ZFktUW4xRlNPdXZxOVJSb0kxanBlWGsxSW82TVp5RXlyWlVOWkpBV0NadFZPQl9BV3l6S2h1UGNHNlV4YVY4eG5rUWpWakMxNGtfWTJ4cU1KVXpXcEpmZVB6RFZPa05ZT1dVUTZKbUtqTzZ6OTYzLVduRTM2b1N0YUNtMW45SnFwV2JqSHciLCJpZCI6ImZjX2R0R01hZW1NTks2NnF0c1BvWUMyNEFNXzIifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Apple iPhone 15 (128GB) - Black",
+      "link": "https://www.amazon.de/-/en/Apple-iPhone-15-128GB-Black/dp/B0CHXFCYCR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.de/-/en/Apple-iPhone-15-128GB-Black/dp/B0CHXFCYCR&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECCoQAQ",
+      "displayed_link": "https://www.amazon.de › Apple-iPhone-15-128GB-Black",
+      "thumbnail": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaJTbwREnISFLRriCNYQInQk.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaJV5UpbKpM-3kBdgH0wRExU.png",
+      "snippet": "Black : Amazon.de: With the iPhone 15, you get Dynamic Island, a 48MP main camera and USB-C – all in a solid glass and aluminium design. Reviewed in Germany on ...",
+      "snippet_highlighted_words": [
+        "Amazon.de"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 609.0,
+            "currency": "€",
+            "rating": 4.6,
+            "reviews": 6472
+          },
+          "extensions": [
+            "€609.00",
+            "In stock",
+            "4.6(6,472)",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "Amazon.de"
+    },
+    {
+      "position": 2,
+      "title": "Is buying an iphone 15 from Germany now worth it ...",
+      "link": "https://www.reddit.com/r/AskAGerman/comments/1lniplk/is_buying_an_iphone_15_from_germany_now_worth_it/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/AskAGerman/comments/1lniplk/is_buying_an_iphone_15_from_germany_now_worth_it/&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECE4QAQ",
+      "displayed_link": "8 comments · 7 months ago",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaIAUEoKHdcYNpRrl1hY3vUM.png",
+      "snippet": "My question is: is buying an iphone 15 from Germany really worth it now? to 586 euros. In google, apple.de shows 849 euros. iPhone 15 models ...",
+      "snippet_highlighted_words": [
+        "buying",
+        "iphone 15",
+        "Germany",
+        "iPhone 15"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Why cost the iPhone 15 in EU (germany) 27% more than ...",
+            "link": "https://www.reddit.com/r/iphone/comments/16hhyug/why_cost_the_iphone_15_in_eu_germany_27_more_than/",
+            "answer_count": 53,
+            "date": "Sep 13, 2023"
+          },
+          {
+            "title": "Planing to buy an iPhone in Germany. : r/AskAGerman ...",
+            "link": "https://www.reddit.com/r/AskAGerman/comments/1lfo567/planing_to_buy_an_iphone_in_germany/",
+            "answer_count": 29,
+            "date": "Jun 19, 2025"
+          }
+        ]
+      },
+      "source": "Reddit · r/AskAGerman"
+    },
+    {
+      "position": 3,
+      "title": "Buy Apple iPhone 15 128GB Black (MTP03ZD/A)",
+      "link": "https://www.bechtle.com/de-en/shop/apple-iphone-15-128gb-black--4752791--p",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bechtle.com/de-en/shop/apple-iphone-15-128gb-black--4752791--p&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECFUQAQ",
+      "displayed_link": "https://www.bechtle.com › de-en › shop › apple-iphone-...",
+      "thumbnail": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaPpOv_uuLy01sFkkmrv4yMY.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaBSzb6m6eFQvAyngsrT9W3k.png",
+      "snippet": "Black now and enjoy easy B2B shopping at Bechtle. 100+ items in stock. Display size: 15.5 cm (6.1\") - Material: Recycled TPU.",
+      "snippet_highlighted_words": [
+        "Bechtle"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 534.02,
+            "currency": "€"
+          },
+          "extensions": [
+            "€534.02",
+            "7-day returns"
+          ]
+        }
+      },
+      "source": "Bechtle"
+    },
+    {
+      "position": 4,
+      "title": "iPhone 15 128GB Black - From €469",
+      "link": "https://swappie.com/en/iphone/iphone-15/iphone-15-128gb-black/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://swappie.com/en/iphone/iphone-15/iphone-15-128gb-black/&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECFYQAQ",
+      "displayed_link": "https://swappie.com › iphone › iphone-15-128gb-black",
+      "thumbnail": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaGGyH8BK8I0hgUrAZhClEFI.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaLHZwswOkCNSxj82WYMPvsc.png",
+      "snippet": "Get the best deals on the Apple iPhone 15. Starting from €469. 2-year warranty and 14-day free returns. Shop now on Swappie!",
+      "snippet_highlighted_words": [
+        "Get",
+        "iPhone 15",
+        "Shop"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 469.0,
+            "currency": "€",
+            "rating": 4.7,
+            "reviews": 22340
+          },
+          "extensions": [
+            "€469.00",
+            "In stock",
+            "4.7(22,340)"
+          ]
+        }
+      },
+      "source": "Swappie"
+    },
+    {
+      "position": 5,
+      "title": "Buy Refurbished iPhones in Germany | Certified & Tested",
+      "link": "https://remobile.eu/de-en/collections/iphones/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://remobile.eu/de-en/collections/iphones/&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECD8QAQ",
+      "displayed_link": "https://remobile.eu › de-en › collections › iphones",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaNfBjpohP4NePVh-NymlOLE.png",
+      "snippet": "iPhone 15 iPhone 15 •from €475. At Remobile, you can buy refurbished iPhone models that look. Each refurbished iPhone in Germany",
+      "snippet_highlighted_words": [
+        "iPhone 15"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 159,
+            "price_to": 1199,
+            "currency": "€"
+          },
+          "extensions": [
+            "€159 to €1,199"
+          ]
+        }
+      },
+      "source": "Remobile.eu"
+    },
+    {
+      "position": 6,
+      "title": "Apple iPhone 15 - Completely Renewed Smartphone",
+      "link": "https://www.refurbed.de/en-de/p/iphone-15/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.refurbed.de/en-de/p/iphone-15/&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECEYQAQ",
+      "displayed_link": "https://www.refurbed.de › ... › iPhones",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaPzJUy8m_wWkzMtsKWs6AoI.png",
+      "snippet": "Get the refurbished iPhone 15 with a stunning design, A16 Bionic chip, and a pro-quality camera for exceptional performance and creativity.",
+      "snippet_highlighted_words": [
+        "Get the refurbished iPhone 15"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 462.99,
+            "price_to": 661.83,
+            "currency": "€",
+            "rating": 4.5,
+            "reviews": 180788
+          },
+          "extensions": [
+            "€462.99 to €661.83",
+            "In stock",
+            "4.5(180,788)"
+          ]
+        }
+      },
+      "source": "refurbed Deutschland"
+    },
+    {
+      "position": 7,
+      "title": "Buying iPhone 15 Pro in US",
+      "link": "https://discussions.apple.com/thread/255459948",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://discussions.apple.com/thread/255459948&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECEMQAQ",
+      "displayed_link": "https://discussions.apple.com › thread",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaHDHf60hJyeLJrOCMGsBJBY.png",
+      "date": "Feb 5, 2024",
+      "snippet": "I was wondering if I buy an iPhone 15 pro here in the US with the “connect to any carrier later” option, will I have any problems using it later in Germany?",
+      "snippet_highlighted_words": [
+        "buy",
+        "iPhone 15"
+      ],
+      "source": "Apple Discussions"
+    },
+    {
+      "position": 8,
+      "title": "Buy Apple iPhone 15 128GB Black MTP03",
+      "link": "https://dakauf.eu/en/product/apple-iphone-15-128gb-black/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://dakauf.eu/en/product/apple-iphone-15-128gb-black/&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECD4QAQ",
+      "displayed_link": "https://dakauf.eu › ... › Products › Phones › Smartphones",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaOYCJoiLxhDtQkvR2AaF-yU.png",
+      "snippet": "128GB Black MTP03 - best price in Europe, fast delivery, 2 years warranty, flexible financing. Original price was: 799,00€. Current price is: 740,68€.",
+      "snippet_highlighted_words": [
+        "best price in Europe"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 626.61,
+            "currency": "€"
+          },
+          "extensions": [
+            "€626.61"
+          ]
+        }
+      },
+      "source": "Dakauf"
+    },
+    {
+      "position": 9,
+      "title": "Apple Now Selling Discontinued iPhone 15 Pro Refurbs in ...",
+      "link": "https://forums.macrumors.com/threads/apple-now-selling-discontinued-iphone-15-pro-refurbs-in-europe.2447123/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://forums.macrumors.com/threads/apple-now-selling-discontinued-iphone-15-pro-refurbs-in-europe.2447123/&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQFnoECEAQAQ",
+      "displayed_link": "https://forums.macrumors.com › threads › apple-now-s...",
+      "favicon": "https://serpapi.com/searches/698cd17566bc78df65fdfce8/images/apaYCnUuNsBu7icArZtpaC-oa42WzKzeEgCux1idWDg.png",
+      "date": "Jan 10, 2025",
+      "snippet": "Apple today started selling refurbished iPhone 15 Pro models in France, Germany, Italy, and Spain, offering the discontinued iPhones at a discount.",
+      "snippet_highlighted_words": [
+        "Apple today started selling refurbished iPhone 15 Pro models in France, Germany"
+      ],
+      "source": "MacRumors Forums"
+    }
+  ],
+  "filters": [
+    {
+      "name": "Open now",
+      "parameters": {
+        "uds": "ALYpb_ncDc7jTlmw6Mmq7NjuX5c-8-RZjPtuKxwBHaQJAUAEMpfeSsR6WltUqruxiVCKFlOacRYG751Ri7MzqRu8ts6bik2YAEXi4S5Cpv7hOTplHrpFTqS0lTzXZXpiH44giW-oULEUBNQFBcp6QXvl06EKs8S9f-IOMQ7oq-sTRwCHlbj5CAOtKf7e7Jgq2OAi5yEhk8cueUwuFrzQ_38RBudPgNQ0EA",
+        "q": "Where to buy iPhone 15 in Germany open now"
+      },
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Where+to+buy+iPhone+15+in+Germany+open+now&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-8-RZjPtuKxwBHaQJAUAEMpfeSsR6WltUqruxiVCKFlOacRYG751Ri7MzqRu8ts6bik2YAEXi4S5Cpv7hOTplHrpFTqS0lTzXZXpiH44giW-oULEUBNQFBcp6QXvl06EKs8S9f-IOMQ7oq-sTRwCHlbj5CAOtKf7e7Jgq2OAi5yEhk8cueUwuFrzQ_38RBudPgNQ0EA&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQxKsJKAB6BAgTEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany+open+now&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-8-RZjPtuKxwBHaQJAUAEMpfeSsR6WltUqruxiVCKFlOacRYG751Ri7MzqRu8ts6bik2YAEXi4S5Cpv7hOTplHrpFTqS0lTzXZXpiH44giW-oULEUBNQFBcp6QXvl06EKs8S9f-IOMQ7oq-sTRwCHlbj5CAOtKf7e7Jgq2OAi5yEhk8cueUwuFrzQ_38RBudPgNQ0EA"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Where to buy iphone 15 in germany in usa",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Where+to+buy+iphone+15+in+germany+in+usa&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iphone+15+in+germany+in+usa"
+    },
+    {
+      "block_position": 1,
+      "query": "Where to buy iphone 15 in germany reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Where+to+buy+iphone+15+in+germany+reddit&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iphone+15+in+germany+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "Where to buy iphone 15 in germany cheap",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Where+to+buy+iphone+15+in+germany+cheap&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iphone+15+in+germany+cheap"
+    },
+    {
+      "block_position": 1,
+      "query": "Where to buy iphone 15 in germany online",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Where+to+buy+iphone+15+in+germany+online&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iphone+15+in+germany+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Where to buy iphone 15 in germany amazon",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Where+to+buy+iphone+15+in+germany+amazon&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iphone+15+in+germany+amazon"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 15 price in Germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=iPhone+15+price+in+Germany&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=iPhone+15+price+in+Germany"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 15 Pro Max price in Germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=iPhone+15+Pro+Max+price+in+Germany&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=iPhone+15+Pro+Max+price+in+Germany"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 15 price in germany 128GB",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=iPhone+15+price+in+germany+128GB&sa=X&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=iPhone+15+price+in+germany+128GB"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=10&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8NMDegQICxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=10&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAE",
+      "3": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=20&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAG",
+      "4": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=30&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAI",
+      "5": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=40&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAK",
+      "6": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=50&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAM",
+      "7": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=60&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAO",
+      "8": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=70&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAQ",
+      "9": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=80&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAS",
+      "10": "https://www.google.com/search?q=Where+to+buy+iPhone+15+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=dtGMaemMNK66qtsPoYC24AM&start=90&sa=N&sstk=Af77f_ePqfX7eH1hm3NzU4LQc2O8Y23n6NOplua_lk6YDTFqSJKaBWrMdmQkjt4wsnkG3ZzhN8h8BuxS6ALaH_vksFDvRHh-feBvaw&ved=2ahUKEwjpn6-5j9KSAxUunWoFHSGADTwQ8tMDegQICxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+to+buy+iPhone+15+in+Germany&start=90"
+    }
+  }
+}

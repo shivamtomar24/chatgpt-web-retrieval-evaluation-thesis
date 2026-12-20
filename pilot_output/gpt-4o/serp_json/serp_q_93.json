@@ -1,0 +1,599 @@
+{
+  "search_metadata": {
+    "id": "698d9d2d5abea5ea3f5c38f4",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/q9MeaEGm50NLC9ruGNL8gA/698d9d2d5abea5ea3f5c38f4.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/q9MeaEGm50NLC9ruGNL8gA/698d9d2d5abea5ea3f5c38f4.json_with_pixel_position",
+    "created_at": "2026-02-12 09:28:13 UTC",
+    "processed_at": "2026-02-12 09:28:13 UTC",
+    "google_url": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&oq=NVIDIA+recent+announcement+at+GTC+2025&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/q9MeaEGm50NLC9ruGNL8gA/698d9d2d5abea5ea3f5c38f4.html",
+    "total_time_taken": 2.59
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "NVIDIA recent announcement at GTC 2025",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "NVIDIA recent announcement at GTC 2025",
+    "total_results": 374000,
+    "time_taken_displayed": 0.32,
+    "organic_results_state": "Showing results for exact spelling despite spelling suggestion",
+    "spelling_fix": "NVIDIA recent announcements at GTC 2025"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "NVIDIA GTC DC 2025: Healthcare Special Address",
+      "link": "https://www.youtube.com/watch?v=cW_POtTfJVM",
+      "thumbnail": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/B2irGLOsDOzjRifkiN74RajVd-ymkMkLmRkuWQGWtKU.jpeg",
+      "channel": "NVIDIA",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "NVIDIA GTC 2025: Reimagining Healthcare — Driving ...",
+      "link": "https://www.youtube.com/watch?v=zsqQUVYR7BY",
+      "thumbnail": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/THozkFBHEPfQSxkHIn9_l6zw19DWpVu3g7XXQGGrQxQ.jpeg",
+      "channel": "NVIDIA",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "NVIDIA GTC 2025: Accelerate the Future of Healthcare with ...",
+      "link": "https://www.youtube.com/watch?v=JD3icYmKKfw",
+      "thumbnail": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/ay3C-QK4MO6FrtBqOlum-yb38BNxmnwElDZOGda17SY.jpeg",
+      "channel": "NVIDIA",
+      "platform": "YouTube"
+    },
+    {
+      "position": 4,
+      "title": "NVIDIA GTC DC 2025: Agentic AI and a Patient-First Digital ...",
+      "link": "https://www.youtube.com/watch?v=LkjArpd1VoM",
+      "thumbnail": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/foDfgCJURIZAzNJPEojyKut1kTSzaSFCT-3MYqOp4aU.jpeg",
+      "channel": "NVIDIA",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the NVIDIA GTC announcement 2025?",
+      "type": "featured_snippet",
+      "snippet": "At the GTC Paris 2025 conference, NVIDIA CEO Jensen Huang outlined a bold vision for Europe's new 'intelligence infrastructure,' built on agentic AI, AI factories, sovereign clouds, and industrial AI adoption. Here are our key takeaways from the keynote: Enter the Agentic Era.",
+      "title": "NVIDIA GTC Paris 2025: Key Announcements - ML6",
+      "date": "Jun 15, 2025",
+      "link": "https://www.ml6.eu/en/blog/nvidia-gtc-paris-2025-key-announcements#:~:text=At%20the%20GTC%20Paris%202025,Enter%20the%20Agentic%20Era",
+      "displayed_link": "https://www.ml6.eu › blog › nvidia-gtc-paris-2025-key-a...",
+      "source_logo": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/CRB6e3bAQCSc0GRxMYPbEZhVkyczK1DXsFHL_TR4TlU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgTlZJRElBIEdUQyBhbm5vdW5jZW1lbnQgMjAyNT8iLCJsayI6IkdoMXVkbWxrYVdFZ1ozUmpJR0Z1Ym05MWJtTmxiV1Z1ZEhNZ01qQXlOUSIsImJzIjoiYzIyUHpRcUNRQlJHYWRtc1dvb2gzaFpCMWlZR1drc1VwQkRWb2g5YWlsNmNnUm9seDZ6bjZBRjZ5OVpwellSQzI0X0Q0WHhrVFp3REN5VHdEQ1JEV08zOXVULUZ4WFlHZ1JCSkxrSThvNUJBeDNUaUdvODd0VTFMWEhuRUE0aGwyR0N5RDBTT1pPZ2xCVEFlczBxcWhIaExNWlFZZ1V3Z1RvQ0xyNUdPVElmVmFLWC1UeE9Qd0tjMTRwSDI2Z0FvNXpMYU5WNTkyalB0UW1OS1dNZkticklrZ19wcmdjWHYtV1lIRnp4aGtLRTZfV3hUeS14V2lENmU1ZzJrMDNvRCIsImlkIjoiZmNfTDUyTmFjYTBHLVNYd3QwUF80N01tUXNfNyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgTlZJRElBIEdUQyBhbm5vdW5jZW1lbnQgMjAyNT8iLCJsayI6IkdoMXVkbWxrYVdFZ1ozUmpJR0Z1Ym05MWJtTmxiV1Z1ZEhNZ01qQXlOUSIsImJzIjoiYzIyUHpRcUNRQlJHYWRtc1dvb2gzaFpCMWlZR1drc1VwQkRWb2g5YWlsNmNnUm9seDZ6bjZBRjZ5OVpwellSQzI0X0Q0WHhrVFp3REN5VHdEQ1JEV08zOXVULUZ4WFlHZ1JCSkxrSThvNUJBeDNUaUdvODd0VTFMWEhuRUE0aGwyR0N5RDBTT1pPZ2xCVEFlczBxcWhIaExNWlFZZ1V3Z1RvQ0xyNUdPVElmVmFLWC1UeE9Qd0tjMTRwSDI2Z0FvNXpMYU5WNTkyalB0UW1OS1dNZkticklrZ19wcmdjWHYtV1lIRnp4aGtLRTZfV3hUeS14V2lENmU1ZzJrMDNvRCIsImlkIjoiZmNfTDUyTmFjYTBHLVNYd3QwUF80N01tUXNfNyJ9"
+    },
+    {
+      "question": "How high is NVIDIA expected to go in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Nvidia's (NVDA) stock price in 2025 saw significant bullish predictions, with targets ranging from over $200 to potentially $250+, driven by AI dominance, strong demand for data center chips (like Blackwell), and potential for substantial earnings growth, though analysts also noted risks like valuation concerns and geopolitical factors. While specific price points varied, the general consensus pointed towards continued strong performance, with some forecasts suggesting potential for ~80% upside or even hitting a $5 trillion market cap, though tempered by cautions about economic slowdowns or competition.",
+          "reference_indexes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Bullish Arguments & Price Targets"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Strong AI Demand:",
+              "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Strong+AI+Demand&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQxccNegUIjAEQAw",
+              "snippet": "Continued demand for GPUs in AI, robotics, and autonomous vehicles fuels growth.",
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "title": "Earnings & Margins:",
+              "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Earnings+%26+Margins&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQxccNegUIhQEQAw",
+              "snippet": "High pricing power in data centers boosts profit margins, leading to earnings growth.",
+              "reference_indexes": [
+                5,
+                7
+              ]
+            },
+            {
+              "title": "Specific Price Predictions:",
+              "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Specific+Price+Predictions&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQxccNegUImgEQAw",
+              "snippet": "Some analysts projected Nvidia could reach $200, $225, or even $250+ in 2025, citing significant upside potential.",
+              "reference_indexes": [
+                1,
+                2,
+                3,
+                5
+              ]
+            },
+            {
+              "title": "Market Cap Growth:",
+              "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Market+Cap+Growth&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQxccNegUIlwEQAw",
+              "snippet": "Predictions included hitting a $5 trillion market cap during 2025.",
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Factors for Caution"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Valuation Concerns: The stock's high valuation leaves little room for error.",
+              "reference_indexes": [
+                0,
+                6
+              ]
+            },
+            {
+              "snippet": "Economic Headwinds: Broader economic slowdowns or inflation could impact growth.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            },
+            {
+              "snippet": "Geopolitical Risks: U.S.-China tensions and potential tariffs pose risks.",
+              "reference_indexes": [
+                3,
+                6
+              ]
+            },
+            {
+              "snippet": "Competition: Intense competition in the AI space could emerge.",
+              "reference_indexes": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Overall Outlook Analysts remained cautiously optimistic, viewing Nvidia as a strong buy for growth investors but advising caution due to its premium valuation. The year was seen as critical, with its trajectory dependent on continued execution and market dynamics.",
+          "reference_indexes": [
+            0,
+            3,
+            6
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "NVDA Stock Price Prediction: Where Nvidia Could Be by 2025, 2026, 2030",
+          "link": "https://finance.yahoo.com/news/nvda-stock-price-prediction-where-070852948.html#:~:text=Nvidia%20Stock%20Price%20Prediction%20for,Bearish%20Prediction:%20170.15%20dollars",
+          "snippet": "Dec 19, 2025 — Nvidia Stock Price Prediction for 2025. Bullish Prediction: 183.13 dollars. Average Prediction: 178.84 dollars. Bearis...",
+          "source": "Yahoo Finance",
+          "index": 0
+        },
+        {
+          "title": "NEW Nvidia Stock Prediction Just Dropped — $250 in 2025!",
+          "link": "https://www.youtube.com/watch?v=4XYE3039RdY",
+          "snippet": "May 12, 2025 — currently in my stock portfolio. I have 15 different companies that I'm invested in however Nvidia now makes up for ov...",
+          "source": "YouTube · Future Investing",
+          "index": 1
+        },
+        {
+          "title": "2 Key Reasons I'm Predicting Nvidia Stock Will Reach $200 in 2025",
+          "link": "https://www.fool.com/investing/2025/01/09/2-key-reasons-predicting-nvidia-stock-200-in-2025/#:~:text=NASDAQ:%20NVDA&text=It%20has%20grown%20to%20a,Image%20source:%20Nvidia.",
+          "snippet": "Jan 9, 2025 — NASDAQ: NVDA ... It has grown to a staggering $3.5 trillion since then, with more than $3 trillion of that value create...",
+          "source": "The Motley Fool",
+          "index": 2
+        },
+        {
+          "title": "Can Nvidia Hit $200 in 2025? Analysts Are Split on the AI Giant's ...",
+          "link": "https://finance.yahoo.com/news/nvidia-hit-200-2025-analysts-141954321.html#:~:text=Cantor%20Fitzgerald%20and%20Truist%20rank,article%20first%20appeared%20on%20GuruFocus.",
+          "snippet": "Dec 26, 2024 — Cantor Fitzgerald and Truist rank among the four most notable ratings for December, forecasting price targets of $200 ...",
+          "source": "Yahoo Finance",
+          "index": 3
+        },
+        {
+          "title": "I Nailed My Nvidia Market Cap Prediction in 2025. Here's Where I ...",
+          "link": "https://www.fool.com/investing/2026/01/22/i-nailed-my-nvidia-market-cap-prediction-in-2025-h/#:~:text=Nvidia-,Market%20Cap,$6%20trillion%20easily%20in%202026.",
+          "snippet": "Jan 22, 2026 — Market Cap. Today's Change. At one point in 2025, Nvidia's value hit $5 trillion. I foresee it going much higher in 20...",
+          "source": "The Motley Fool",
+          "index": 4
+        },
+        {
+          "title": "Prediction: Nvidia Stock Is Going to Soar Past $200 in 2025 - Nasdaq",
+          "link": "https://www.nasdaq.com/articles/prediction-nvidia-stock-going-soar-past-200-2025#:~:text=Nvidia%20has%20a%20mathematical%20path,a%20stock%20price%20of%20$259!",
+          "snippet": "Dec 12, 2024 — Nvidia has a mathematical path to over $200 per share in 2025. Nvidia's dominant market share in the data center GPU s...",
+          "source": "Nasdaq",
+          "index": 5
+        },
+        {
+          "title": "Nvidia (NASDAQ: NVDA) Stock Price Prediction for 2026: Where Will ...",
+          "link": "https://247wallst.com/investing/2026/01/28/nvidia-nasdaq-nvda-stock-price-prediction-for-2025-where-will-it-be-in-1-year/#:~:text=Targets%20range%20from%20$140%20to,Burry%20is%20bearish%20on%20Nvidia.&text=Nvidia's%20AI%20dominance%2C%2093%25%20data,dominance%20and%202026%20revenue%20guidance.",
+          "snippet": "Jan 28, 2026 — Targets range from $140 to $352 per share. BofA, Stifel, Truist, and others recently maintained their Buy-equivalent r...",
+          "source": "24/7 Wall St.",
+          "index": 6
+        },
+        {
+          "title": "My Prediction For Nvidia Stock in 2025 Came True. Here's What I ...",
+          "link": "https://www.fool.com/investing/2026/01/28/my-prediction-for-nvidia-stock-in-2025-came-true-h/#:~:text=Artificial%20intelligence%20(AI)%20stocks%20climbed,Image%20source:%20Getty%20Images.",
+          "snippet": "Jan 28, 2026 — Artificial intelligence (AI) stocks climbed last year, but it wasn't a particularly smooth road. From concerns about A...",
+          "source": "The Motley Fool",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiSG93IGhpZ2ggaXMgTlZJRElBIGV4cGVjdGVkIHRvIGdvIGluIDIwMjU/IiwibGsiOiJHaWxvYjNjZ2FHbG5hQ0JwY3lCdWRtbGthV0VnWlhod1pXTjBaV1FnZEc4Z1oyOGdhVzRnTWpBeU5RIiwiYnMiOiJjMjJQelFxQ1FCUkdhZG1zV29vaDNoWkIxaVlHV2tzVXBCRFZvaDlhaWw2Y2dSb2x4NnpuNkFGNnk5WnB6WVJDMjRfRDRYeGtUWndEQ3lUd0RDUkRXTzM5dVQtRnhYWUdnUkJKTGtJOG81QkF4M1RpR284N3RVMUxYSG5FQTRobDJHQ3lEMFNPWk9nbEJUQWVzMHFxaEhoTE1aUVlnVXdnVG9DTHI1R09USWZWYUtYLVR4T1B3S2MxNHBIMjZnQW81ekxhTlY1OTJqUHRRbU5LV01mS2JySWtnX3ByZ2NYdi1XWUhGenhoa0tFNl9XeFR5LXhXaUQ2ZTVnMmswM29EIiwiaWQiOiJmY19MNTJOYWNhMEctU1h3dDBQXzQ3TW1Rc183In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiSG93IGhpZ2ggaXMgTlZJRElBIGV4cGVjdGVkIHRvIGdvIGluIDIwMjU%2FIiwibGsiOiJHaWxvYjNjZ2FHbG5hQ0JwY3lCdWRtbGthV0VnWlhod1pXTjBaV1FnZEc4Z1oyOGdhVzRnTWpBeU5RIiwiYnMiOiJjMjJQelFxQ1FCUkdhZG1zV29vaDNoWkIxaVlHV2tzVXBCRFZvaDlhaWw2Y2dSb2x4NnpuNkFGNnk5WnB6WVJDMjRfRDRYeGtUWndEQ3lUd0RDUkRXTzM5dVQtRnhYWUdnUkJKTGtJOG81QkF4M1RpR284N3RVMUxYSG5FQTRobDJHQ3lEMFNPWk9nbEJUQWVzMHFxaEhoTE1aUVlnVXdnVG9DTHI1R09USWZWYUtYLVR4T1B3S2MxNHBIMjZnQW81ekxhTlY1OTJqUHRRbU5LV01mS2JySWtnX3ByZ2NYdi1XWUhGenhoa0tFNl9XeFR5LXhXaUQ2ZTVnMmswM29EIiwiaWQiOiJmY19MNTJOYWNhMEctU1h3dDBQXzQ3TW1Rc183In0%3D"
+    },
+    {
+      "question": "What did NVIDIA announce at GTC?",
+      "type": "featured_snippet",
+      "snippet": "At GTC Washington, D.C., NVIDIA announced NVIDIA NVQLink, an open system architecture for tightly coupling the extreme performance of GPU computing with quantum processors to build accelerated quantum supercomputers. In the expo hall, accelerated quantum computing was a centerpiece of the NVIDIA booth.",
+      "title": "NVIDIA GTC Washington, DC: Live Updates on What's Next in AI",
+      "date": "Oct 28, 2025",
+      "link": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/#:~:text=At%20GTC%20Washington%2C%20D.C.%2C%20NVIDIA,centerpiece%20of%20the%20NVIDIA%20booth.",
+      "displayed_link": "https://blogs.nvidia.com › blog › nvidia-gtc-washington-...",
+      "source_logo": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/CRB6e3bAQCSc0GRxMYPbERigXl00ZRmc_aCwx0EPKWg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiV2hhdCBkaWQgTlZJRElBIGFubm91bmNlIGF0IEdUQz8iLCJsayI6IkdoOTNhR0YwSUdScFpDQnVkbWxrYVdFZ1lXNXViM1Z1WTJVZ1lYUWdaM1JqIiwiYnMiOiJjMjJQelFxQ1FCUkdhZG1zV29vaDNoWkIxaVlHV2tzVXBCRFZvaDlhaWw2Y2dSb2x4NnpuNkFGNnk5WnB6WVJDMjRfRDRYeGtUWndEQ3lUd0RDUkRXTzM5dVQtRnhYWUdnUkJKTGtJOG81QkF4M1RpR284N3RVMUxYSG5FQTRobDJHQ3lEMFNPWk9nbEJUQWVzMHFxaEhoTE1aUVlnVXdnVG9DTHI1R09USWZWYUtYLVR4T1B3S2MxNHBIMjZnQW81ekxhTlY1OTJqUHRRbU5LV01mS2JySWtnX3ByZ2NYdi1XWUhGenhoa0tFNl9XeFR5LXhXaUQ2ZTVnMmswM29EIiwiaWQiOiJmY19MNTJOYWNhMEctU1h3dDBQXzQ3TW1Rc183In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiV2hhdCBkaWQgTlZJRElBIGFubm91bmNlIGF0IEdUQz8iLCJsayI6IkdoOTNhR0YwSUdScFpDQnVkbWxrYVdFZ1lXNXViM1Z1WTJVZ1lYUWdaM1JqIiwiYnMiOiJjMjJQelFxQ1FCUkdhZG1zV29vaDNoWkIxaVlHV2tzVXBCRFZvaDlhaWw2Y2dSb2x4NnpuNkFGNnk5WnB6WVJDMjRfRDRYeGtUWndEQ3lUd0RDUkRXTzM5dVQtRnhYWUdnUkJKTGtJOG81QkF4M1RpR284N3RVMUxYSG5FQTRobDJHQ3lEMFNPWk9nbEJUQWVzMHFxaEhoTE1aUVlnVXdnVG9DTHI1R09USWZWYUtYLVR4T1B3S2MxNHBIMjZnQW81ekxhTlY1OTJqUHRRbU5LV01mS2JySWtnX3ByZ2NYdi1XWUhGenhoa0tFNl9XeFR5LXhXaUQ2ZTVnMmswM29EIiwiaWQiOiJmY19MNTJOYWNhMEctU1h3dDBQXzQ3TW1Rc183In0%3D"
+    },
+    {
+      "question": "What is the new NVIDIA GPU release 2025?",
+      "type": "featured_snippet",
+      "snippet": "The GeForce RTX 50 series of consumer graphics cards is the successor of Nvidia's GeForce 40 series. Announced at CES 2025, it debuted with the release of the RTX 5070, RTX 5080 and RTX 5090 in January 2025.",
+      "title": "GeForce RTX 50 series",
+      "link": "https://en.wikipedia.org/wiki/GeForce_RTX_50_series#:~:text=The%20GeForce%20RTX%2050%20series,RTX%205090%20in%20January%202025.",
+      "displayed_link": "https://en.wikipedia.org › wiki › GeForce_RTX_50_series",
+      "source_logo": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/CRB6e3bAQCSc0GRxMYPbEWeabRxw4xNffYlOvlhGS3s.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbmV3IE5WSURJQSBHUFUgcmVsZWFzZSAyMDI1PyIsImxrIjoiR2h0dVpYY2diblpwWkdsaElHZHdkU0J5Wld4bFlYTmxJREl3TWpVIiwiYnMiOiJjMjJQelFxQ1FCUkdhZG1zV29vaDNoWkIxaVlHV2tzVXBCRFZvaDlhaWw2Y2dSb2x4NnpuNkFGNnk5WnB6WVJDMjRfRDRYeGtUWndEQ3lUd0RDUkRXTzM5dVQtRnhYWUdnUkJKTGtJOG81QkF4M1RpR284N3RVMUxYSG5FQTRobDJHQ3lEMFNPWk9nbEJUQWVzMHFxaEhoTE1aUVlnVXdnVG9DTHI1R09USWZWYUtYLVR4T1B3S2MxNHBIMjZnQW81ekxhTlY1OTJqUHRRbU5LV01mS2JySWtnX3ByZ2NYdi1XWUhGenhoa0tFNl9XeFR5LXhXaUQ2ZTVnMmswM29EIiwiaWQiOiJmY19MNTJOYWNhMEctU1h3dDBQXzQ3TW1Rc183In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNGSklMVFo1UVhrNFdtUmxNMDlyTUVaUVl5MVhhblZEWmtveFdEQk5MVlJNVXpsVVdFaEhVRGhvWkVKRlJtUjRNRFF6Y1U1NGVXRXhSREpOVDFGR09GTk9WVVIzVGpOaU5WQk1aWGhMZWt0RlFrUlBPR05zYVhCVlFSSVhURFV5VG1GallUQkhMVk5ZZDNRd1VGODBOMDF0VVhNYUlrRktTMHhHYlV4aVgwWk9VRGhwVmxjMlUzWTFlbk56WlVoMmEzb3hTMEpYWTBFIiwiZmN2IjoiMyIsImVpIjoiTDUyTmFjYTBHLVNYd3QwUF80N01tUXMiLCJxYyI6ImMtTlN5eXZMVE1sTVZDaEtUVTdOSzFGSXpNdkxMODFMVHMwRmMwb1Uwa3VTRll3TWpFd0ZHR3I3X3R2WkF3QSIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbmV3IE5WSURJQSBHUFUgcmVsZWFzZSAyMDI1PyIsImxrIjoiR2h0dVpYY2diblpwWkdsaElHZHdkU0J5Wld4bFlYTmxJREl3TWpVIiwiYnMiOiJjMjJQelFxQ1FCUkdhZG1zV29vaDNoWkIxaVlHV2tzVXBCRFZvaDlhaWw2Y2dSb2x4NnpuNkFGNnk5WnB6WVJDMjRfRDRYeGtUWndEQ3lUd0RDUkRXTzM5dVQtRnhYWUdnUkJKTGtJOG81QkF4M1RpR284N3RVMUxYSG5FQTRobDJHQ3lEMFNPWk9nbEJUQWVzMHFxaEhoTE1aUVlnVXdnVG9DTHI1R09USWZWYUtYLVR4T1B3S2MxNHBIMjZnQW81ekxhTlY1OTJqUHRRbU5LV01mS2JySWtnX3ByZ2NYdi1XWUhGenhoa0tFNl9XeFR5LXhXaUQ2ZTVnMmswM29EIiwiaWQiOiJmY19MNTJOYWNhMEctU1h3dDBQXzQ3TW1Rc183In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "DFHh0XicxZTbcqJIGMev90GWm4xy9ECqqK0GQVtFwXPmhkLAFhUwNBM0d_su-wjzNPM02yAajCa7qdqq7SqgD19_h-4f_z__2vnh9tdvP9dJssePNJ2maRVFEdp5VScKaBsfQ4deRTscO-s_ji8STzlYYijPl_o1bmA7NtOujBdpwhiW0NADE1P5Fsla2tjbEI-HDaYtmry2v_MtMqjiqhdW977Nz9OlJjJqlWNYsTqk7YAYgP-8QfKYJnn11GxolpYU8qD8_UFDEGSblPKmfCb3em76yatpqoqcjaf3PKkkEmndLukbVtLiULEi39huyymmWbBJlqNqAmTeGN_JvvDYu7t4PyY8F5SeygO3gd5sn4qOCdoAdARwOQ09cywXUVtAfjKzhZNDFQwBbHYc6KMbj-dSIFB0IGyN4-cJ9HAviOWIuKRdRJhh6GVMPiztO2sn78Q4Q0mZiEzU-R7DxdDr8pX6a8OYg50-sJAw2Wynmkk7S2K3i2zXc621xXzLoXXwhVpcprZp9pDdFgSh0qz2qzJ7QTavXr46U1JJUfe_ah_dU-5kLJtvF2ZkpyePLxatFLTUEp-wOO87yJ7Xi3ZCFpRvowx1vmt7Nd15n14RAxFq9KIPUfkcVFD4V0kpigwRgMppm14qEoIROT2VWPZOoZx7meeeZGCi4qThGeNjbiSfpkzyo_XTkZ_NKWBEPlnoLOQoz1hVr-HX34p-IgWOTsh-uUX_sA7BmdF3yF2hesDivIPX_BBz2mHScrdK1xVUpbavmQWaUbD8gqI6_we8Jb3N4B29gxd9Bi-C6md6e5GZs976Jb29vjdUwHvRW_693r7Buy3Be09vr-Adg0_gzbbdg1e-hRdew2t-DG-mtwW8bSBf6233rLcleL-sty9f0NucYe_0uRbfHxv0oQi33chm_O-T3qEF3EN7u1_o-spgW5zCg1sRXgXJo-3uvlm--yhz3eToUs_SYAZbEDzEnuOFyYMdhtGP0PGCfJA8tCfKA8dwNSrYxZHE2PWw_nqMmro7YxusmD7VNUuEKstpQWW6mUarfidpW9CN9GGNe61p6cxYJil61vz5OFSNXrAWrUHfnYQvcKo2ZnvNex0zc9gx-sMJb1T2G_cQdBfGIVW72l7TVX6z7_dHXv2wMTaVSswc67Np3LQD9MRNmvWjifK8sNReDcfRs3joLAAV2C72JJYKYkciNyggMDDBHMmEHwo7tuXhF2lpL2uuLbJOw-FZcbWkApQc95LAUjiMJfZvf63DwA",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=DFHh0XicxZTbcqJIGMev90GWm4xy9ECqqK0GQVtFwXPmhkLAFhUwNBM0d_su-wjzNPM02yAajCa7qdqq7SqgD19_h-4f_z__2vnh9tdvP9dJssePNJ2maRVFEdp5VScKaBsfQ4deRTscO-s_ji8STzlYYijPl_o1bmA7NtOujBdpwhiW0NADE1P5Fsla2tjbEI-HDaYtmry2v_MtMqjiqhdW977Nz9OlJjJqlWNYsTqk7YAYgP-8QfKYJnn11GxolpYU8qD8_UFDEGSblPKmfCb3em76yatpqoqcjaf3PKkkEmndLukbVtLiULEi39huyymmWbBJlqNqAmTeGN_JvvDYu7t4PyY8F5SeygO3gd5sn4qOCdoAdARwOQ09cywXUVtAfjKzhZNDFQwBbHYc6KMbj-dSIFB0IGyN4-cJ9HAviOWIuKRdRJhh6GVMPiztO2sn78Q4Q0mZiEzU-R7DxdDr8pX6a8OYg50-sJAw2Wynmkk7S2K3i2zXc621xXzLoXXwhVpcprZp9pDdFgSh0qz2qzJ7QTavXr46U1JJUfe_ah_dU-5kLJtvF2ZkpyePLxatFLTUEp-wOO87yJ7Xi3ZCFpRvowx1vmt7Nd15n14RAxFq9KIPUfkcVFD4V0kpigwRgMppm14qEoIROT2VWPZOoZx7meeeZGCi4qThGeNjbiSfpkzyo_XTkZ_NKWBEPlnoLOQoz1hVr-HX34p-IgWOTsh-uUX_sA7BmdF3yF2hesDivIPX_BBz2mHScrdK1xVUpbavmQWaUbD8gqI6_we8Jb3N4B29gxd9Bi-C6md6e5GZs976Jb29vjdUwHvRW_693r7Buy3Be09vr-Adg0_gzbbdg1e-hRdew2t-DG-mtwW8bSBf6233rLcleL-sty9f0NucYe_0uRbfHxv0oQi33chm_O-T3qEF3EN7u1_o-spgW5zCg1sRXgXJo-3uvlm--yhz3eToUs_SYAZbEDzEnuOFyYMdhtGP0PGCfJA8tCfKA8dwNSrYxZHE2PWw_nqMmro7YxusmD7VNUuEKstpQWW6mUarfidpW9CN9GGNe61p6cxYJil61vz5OFSNXrAWrUHfnYQvcKo2ZnvNex0zc9gx-sMJb1T2G_cQdBfGIVW72l7TVX6z7_dHXv2wMTaVSswc67Np3LQD9MRNmvWjifK8sNReDcfRs3joLAAV2C72JJYKYkciNyggMDDBHMmEHwo7tuXhF2lpL2uuLbJOw-FZcbWkApQc95LAUjiMJfZvf63DwA"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "NVIDIA GTC Washington,D.C. - AI Conference",
+      "link": "https://www.nvidia.com/gtc/dc/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nvidia.com/gtc/dc/&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQFnoECB8QAQ",
+      "displayed_link": "https://www.nvidia.com › gtc",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrMUZu5QQZoIamsIBmsYj7x4.png",
+      "snippet": "NVIDIA CEO Keynote. Watch the replay of Jensen Huang's keynote at the Walter E. Washington Convention Center.",
+      "snippet_highlighted_words": [
+        "NVIDIA CEO Keynote"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "NVIDIA CEO Keynote. Watch the replay of Jensen Huang's keynote at the Walter E. Washington Convention Center.",
+          "source_info_link": "https://www.nvidia.com/gtc/dc/",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrOi3yYalw8nvy1D05DKXBFxtWN_H3fbsiEZUxHaOUSh6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nvidia.com/gtc/dc/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nvidia.com%2Fgtc%2Fdc%2F",
+      "source": "NVIDIA"
+    },
+    {
+      "position": 2,
+      "title": "NVIDIA GTC Washington, DC: Live Updates on What's ...",
+      "link": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQFnoECCAQAQ",
+      "displayed_link": "https://blogs.nvidia.com › blog › nvidia-gtc-washington-...",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrDAaCe-3-zBxV1qxu1Wzwu4.png",
+      "date": "Oct 28, 2025",
+      "snippet": "At GTC Washington, D.C., NVIDIA announced NVIDIA NVQLink, an open system architecture for tightly coupling the extreme performance of GPU ...",
+      "snippet_highlighted_words": [
+        "NVIDIA NVQLink"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At GTC Washington, D.C., NVIDIA announced NVIDIA NVQLink, an open system architecture for tightly coupling the extreme performance of GPU ...",
+          "source_info_link": "https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrKt0UgvHZq4Ert_5MuypJKeQCCOhm8NLkBFsiQiWcTZj.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://blogs.nvidia.com/blog/nvidia-gtc-washington-dc-2025-news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fblogs.nvidia.com%2Fblog%2Fnvidia-gtc-washington-dc-2025-news%2F",
+      "source": "NVIDIA Blog"
+    },
+    {
+      "position": 3,
+      "title": "NVIDIA GTC Washington, D.C. Keynote with CEO Jensen ...",
+      "link": "https://www.youtube.com/watch?v=lQHK61IDFH4",
+      "displayed_link": "9.8M+ views · 3 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmKv4e5KeCTyxZ_xNeCeLgan0OdxZyjc7Jorh1xWo0eUoanLtfBdBiEw&s",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrK6VlY5wzzqe1KkNgoGFEX4.png",
+      "snippet": "NVIDIA CEO Jensen Huang outlines the next phase of accelerated computing and AI — from national AI infrastructure and quantum computing to ...",
+      "duration": "1:43:14",
+      "about_this_result": {
+        "source": {
+          "description": "NVIDIA CEO Jensen Huang outlines the next phase of accelerated computing and AI — from national AI infrastructure and quantum computing to ...",
+          "source_info_link": "https://www.youtube.com/watch?v=lQHK61IDFH4",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrN5mUpdfXGfBuyv3xNtC7PSaoswCy_lVdI3uPY5YKa5Z.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=lQHK61IDFH4&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DlQHK61IDFH4",
+      "source": "YouTube · NVIDIA"
+    },
+    {
+      "position": 4,
+      "title": "GTC 2025 – Announcements and Live Updates",
+      "link": "https://blogs.nvidia.com/blog/nvidia-keynote-at-gtc-2025-ai-news-live-updates/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://blogs.nvidia.com/blog/nvidia-keynote-at-gtc-2025-ai-news-live-updates/&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQFnoECCEQAQ",
+      "displayed_link": "https://blogs.nvidia.com › blog › nvidia-keynote-at-gtc-2...",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrAhcOfbgV-UUo_EOQZp3JRU.png",
+      "date": "Mar 25, 2025",
+      "snippet": "NVIDIA is diving deeper into quantum computing with plans to open a dedicated research lab in Boston, founder and CEO Jensen Huang announced ...",
+      "snippet_highlighted_words": [
+        "NVIDIA is diving deeper into quantum computing"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "NVIDIA is diving deeper into quantum computing with plans to open a dedicated research lab in Boston, founder and CEO Jensen Huang announced ...",
+          "source_info_link": "https://blogs.nvidia.com/blog/nvidia-keynote-at-gtc-2025-ai-news-live-updates/",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrDBSyTrEO3v-ach_SP5JjLYIrT6-ME0S-01OAMlyL88G.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://blogs.nvidia.com/blog/nvidia-keynote-at-gtc-2025-ai-news-live-updates/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fblogs.nvidia.com%2Fblog%2Fnvidia-keynote-at-gtc-2025-ai-news-live-updates%2F",
+      "source": "NVIDIA Blog"
+    },
+    {
+      "position": 5,
+      "title": "CNET: Nvidia's GTC 2025 Keynote— Everything Announced ...",
+      "link": "https://www.reddit.com/r/accelerate/comments/1jewe4n/cnet_nvidias_gtc_2025_keynote_everything/",
+      "displayed_link": "11 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmVra__sPG6QobRKgFtJf72i1b4sMmpmRwhjcZ392TJxfm0Qo_x7d2NQ&s",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrBU7EEJtkTMO5SfYuivbZVM.png",
+      "snippet": "Nvidia becomes world's first $5tn company · Nvidia's GTC 2025 Keynote: Everything Announced in 16 Minutes · At CES, NVIDIA Revealed What Comes ...",
+      "duration": "16:27",
+      "about_this_result": {
+        "source": {
+          "description": "Nvidia becomes world's first $5tn company · Nvidia's GTC 2025 Keynote: Everything Announced in 16 Minutes · At CES, NVIDIA Revealed What Comes ...",
+          "source_info_link": "https://www.reddit.com/r/accelerate/comments/1jewe4n/cnet_nvidias_gtc_2025_keynote_everything/",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrF3iI0z3y-2Edy96DgLxKT_0JjLxWn25-Hlp3SGHwbmK.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/accelerate/comments/1jewe4n/cnet_nvidias_gtc_2025_keynote_everything/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Faccelerate%2Fcomments%2F1jewe4n%2Fcnet_nvidias_gtc_2025_keynote_everything%2F",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQGWIu2LtU_lHG3x8w6Y2no6tZQyI6EC9qKBg",
+      "source": "Reddit · r/accelerate"
+    },
+    {
+      "position": 6,
+      "title": "NVIDIA GTC Washington D.C. Keynote | Jensen Huang",
+      "link": "https://www.nvidia.com/gtc/dc/keynote/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nvidia.com/gtc/dc/keynote/&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQFnoECDEQAQ",
+      "displayed_link": "https://www.nvidia.com › gtc › keynote",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrOMxEkPilYx6rJacDN1R8vw.png",
+      "snippet": "Join NVIDIA CEO Jensen Huang live at GTC Washington, D.C., on Oct 28, 2025, at 12 p.m. EDT. Attend in person with a Conference pass or watch the live stream.",
+      "snippet_highlighted_words": [
+        "NVIDIA",
+        "GTC",
+        "2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Join NVIDIA CEO Jensen Huang live at GTC Washington, D.C., on Oct 28, 2025, at 12 p.m. EDT. Attend in person with a Conference pass or watch the live stream.",
+          "source_info_link": "https://www.nvidia.com/gtc/dc/keynote/",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrGzc52SPI6exRlQbZCbqbJqtnpn344_uTPu3eAjjRjvZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nvidia.com/gtc/dc/keynote/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nvidia.com%2Fgtc%2Fdc%2Fkeynote%2F",
+      "source": "NVIDIA"
+    },
+    {
+      "position": 7,
+      "title": "NVIDIA expands the boundaries of AI at GTC 2025",
+      "link": "https://www.centific.com/blog/nvidia-expands-the-boundaries-of-ai-at-gtc-2025",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.centific.com/blog/nvidia-expands-the-boundaries-of-ai-at-gtc-2025&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQFnoECCIQAQ",
+      "displayed_link": "https://www.centific.com › blog › nvidia-expands-the-bo...",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrNYBtM0988QDMV2zNsLaO5w.png",
+      "date": "Nov 4, 2025",
+      "snippet": "At GTC 2025 in Washington, D.C., NVIDIA signaled AI's next era as critical infrastructure. This included seven new AI supercomputers with ...",
+      "snippet_highlighted_words": [
+        "NVIDIA signaled AI's next era as critical infrastructure"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At GTC 2025 in Washington, D.C., NVIDIA signaled AI's next era as critical infrastructure. This included seven new AI supercomputers with ...",
+          "source_info_link": "https://www.centific.com/blog/nvidia-expands-the-boundaries-of-ai-at-gtc-2025",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrOWxrB_Ks74TAqbmLPbFyT56i_HjG6wEK6rUEwaCa6bt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.centific.com/blog/nvidia-expands-the-boundaries-of-ai-at-gtc-2025&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.centific.com%2Fblog%2Fnvidia-expands-the-boundaries-of-ai-at-gtc-2025",
+      "source": "Centific"
+    },
+    {
+      "position": 8,
+      "title": "NVIDIA Omniverse at GTC 2025 | Announcements",
+      "link": "https://forums.developer.nvidia.com/t/nvidia-omniverse-at-gtc-2025-announcements/327489",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://forums.developer.nvidia.com/t/nvidia-omniverse-at-gtc-2025-announcements/327489&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQFnoECCMQAQ",
+      "displayed_link": "https://forums.developer.nvidia.com › nvidia-omnivers...",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrAZHBc8SGsnHP951QF1bSSA.jpeg",
+      "date": "Mar 18, 2025",
+      "snippet": "NVIDIA Omniverse Physical AI Operating System Expands to More Industries and Partners. · NVIDIA Announces Major Release of Cosmos World ...",
+      "snippet_highlighted_words": [
+        "NVIDIA",
+        "NVIDIA"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "NVIDIA Omniverse Physical AI Operating System Expands to More Industries and Partners. · NVIDIA Announces Major Release of Cosmos World ...",
+          "source_info_link": "https://forums.developer.nvidia.com/t/nvidia-omniverse-at-gtc-2025-announcements/327489",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrLa5URRYsp2XMNQ_Iq7I04L__H-qvYJ4uhxl2WL647PA.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://forums.developer.nvidia.com/t/nvidia-omniverse-at-gtc-2025-announcements/327489&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fforums.developer.nvidia.com%2Ft%2Fnvidia-omniverse-at-gtc-2025-announcements%2F327489",
+      "source": "NVIDIA Developer Forums"
+    },
+    {
+      "position": 9,
+      "title": "GTC March 2025 Keynote with NVIDIA CEO Jensen Huang",
+      "link": "https://www.reddit.com/r/nvidia/comments/1jeabwo/gtc_march_2025_keynote_with_nvidia_ceo_jensen/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/nvidia/comments/1jeabwo/gtc_march_2025_keynote_with_nvidia_ceo_jensen/&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQFnoECCQQAQ",
+      "displayed_link": "20+ comments · 11 months ago",
+      "favicon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrKoTn1n_DQLHv3cJzRrhGcs.png",
+      "snippet": "CEO Jensen Huang says Nvidia could potentially resurrect old GPUs to address shortages and high pricing — adding performance-boosting advanced ...",
+      "snippet_highlighted_words": [
+        "Nvidia could potentially resurrect old GPUs"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "CEO Jensen Huang says Nvidia could potentially resurrect old GPUs to address shortages and high pricing — adding performance-boosting advanced ...",
+          "source_info_link": "https://www.reddit.com/r/nvidia/comments/1jeabwo/gtc_march_2025_keynote_with_nvidia_ceo_jensen/",
+          "icon": "https://serpapi.com/searches/698d9d2d5abea5ea3f5c38f4/images/Rt6MeBRBDD_q5wmG1ZShrBLCFkJKks6Z-bXSB1P4ivrSsFyEwTzE5dFei-3XtZ9R.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/nvidia/comments/1jeabwo/gtc_march_2025_keynote_with_nvidia_ceo_jensen/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fnvidia%2Fcomments%2F1jeabwo%2Fgtc_march_2025_keynote_with_nvidia_ceo_jensen%2F",
+      "source": "Reddit · r/nvidia"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Nvidia recent announcement at gtc 2025 today",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Nvidia+recent+announcement+at+gtc+2025+today&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nvidia+recent+announcement+at+gtc+2025+today"
+    },
+    {
+      "block_position": 1,
+      "query": "NVIDIA GTC 2025",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=NVIDIA+GTC+2025&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+GTC+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Nvidia recent announcement at gtc 2025 download",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Nvidia+recent+announcement+at+gtc+2025+download&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhWEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nvidia+recent+announcement+at+gtc+2025+download"
+    },
+    {
+      "block_position": 1,
+      "query": "NVIDIA GTC 2024",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=NVIDIA+GTC+2024&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhZEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+GTC+2024"
+    },
+    {
+      "block_position": 1,
+      "query": "NVIDIA GTC 2026",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=NVIDIA+GTC+2026&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhYEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+GTC+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "NVIDIA GTC keynote 2025",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=NVIDIA+GTC+keynote+2025&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhXEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+GTC+keynote+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "NVIDIA GTC schedule",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=NVIDIA+GTC+schedule&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+GTC+schedule"
+    },
+    {
+      "block_position": 1,
+      "query": "NVIDIA GTC live",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=NVIDIA+GTC+live&sa=X&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+GTC+live"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=10&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8NMDegQICxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=10&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAE",
+      "3": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=20&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAG",
+      "4": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=30&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAI",
+      "5": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=40&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAK",
+      "6": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=50&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAM",
+      "7": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=60&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAO",
+      "8": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=70&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAQ",
+      "9": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=80&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAS",
+      "10": "https://www.google.com/search?q=NVIDIA+recent+announcement+at+GTC+2025&sca_esv=bab5da91c7c319fb&ei=L52Naca0G-SXwt0P_47MmQs&start=90&sa=N&sstk=Af77f_dBxpU8kpMYFvTF-Ofi0w43H185hqlsWlW2-T7vwLuOyfImck_L4q8uyxRmHyOXBmOpMTqLU_x7hzeNMbIVCeWzNACtDqkZGA&ved=2ahUKEwiGiNXd0dOSAxXki7AFHX8HM7MQ8tMDegQICxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NVIDIA+recent+announcement+at+GTC+2025&start=90"
+    }
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "search_metadata": {
+    "id": "698cd41b89ec19305b9f135e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/HSyAg8uiK5HjV-mJLYfadw/698cd41b89ec19305b9f135e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/HSyAg8uiK5HjV-mJLYfadw/698cd41b89ec19305b9f135e.json_with_pixel_position",
+    "created_at": "2026-02-11 19:10:19 UTC",
+    "processed_at": "2026-02-11 19:10:19 UTC",
+    "google_url": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&oq=Official+product+page+for+Apple+Watch&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/HSyAg8uiK5HjV-mJLYfadw/698cd41b89ec19305b9f135e.html",
+    "total_time_taken": 4.6
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official product page for Apple Watch",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official product page for Apple Watch",
+    "total_results": 756000000,
+    "time_taken_displayed": 0.64,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How to check if an Apple Watch product is original?",
+      "type": "featured_snippet",
+      "snippet": "Number on your Apple Watch go to settings. General about and you'll see the serial number listed. There open the website check coverage.apple.com apple.com on your phone or laptop and enter that.",
+      "title": "How To Check If Apple Watch Is Real? Know If Your ... - YouTube",
+      "link": "https://www.youtube.com/watch?v=i-k13FMLRZw",
+      "displayed_link": "https://www.youtube.com · Wearholic",
+      "source_logo": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/Cl2V5g1-UAYFoZn-eW4oo8wF1QTWP21jmGIhfKzfBd8.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IkhvdyB0byBjaGVjayBpZiBhbiBBcHBsZSBXYXRjaCBwcm9kdWN0IGlzIG9yaWdpbmFsPyIsImxrIjoiR2l4b2IzY2dkRzhnWTJobFkyc2dZWEJ3YkdVZ2QyRjBZMmdnY0hKdlpIVmpkQ0JwY3lCdmNtbG5hVzVoYkEiLCJicyI6ImMzMlFzUXJDTUJDR2NjM2tab2tvSjZpREZvZjZBTUZOVjVjT1RpRk5tcU9oS1dta3ItUkRPcGdXd1JUVTdlRC03Xy1PSTVvY3o3WURiMEZvS1NwQUJieUdVOU1ZQ1RuM1FrUGpiSEVYSHJBRjY3REVtaHVXUEdiWmdhWTZKdm5BZEw4WWNpV2JTd3RlU3lkN2hWVUtCWEl6Y29VT2xqeFgyWmF1OFZzMmRvU1ozTWctMTl4REVZN2dya0JyYkltdDcxR3NxOERGN1N4TDZhNzdINDhFaEpIbC16V2w5TUJCT1NuSGZRczYxNV9Fc0k4S3BwTVgiLCJpZCI6ImZjX0h0U01hZGo5RWIyeTVPVVA4dEdkRUFfMyJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IkhvdyB0byBjaGVjayBpZiBhbiBBcHBsZSBXYXRjaCBwcm9kdWN0IGlzIG9yaWdpbmFsPyIsImxrIjoiR2l4b2IzY2dkRzhnWTJobFkyc2dZWEJ3YkdVZ2QyRjBZMmdnY0hKdlpIVmpkQ0JwY3lCdmNtbG5hVzVoYkEiLCJicyI6ImMzMlFzUXJDTUJDR2NjM2tab2tvSjZpREZvZjZBTUZOVjVjT1RpRk5tcU9oS1dta3ItUkRPcGdXd1JUVTdlRC03Xy1PSTVvY3o3WURiMEZvS1NwQUJieUdVOU1ZQ1RuM1FrUGpiSEVYSHJBRjY3REVtaHVXUEdiWmdhWTZKdm5BZEw4WWNpV2JTd3RlU3lkN2hWVUtCWEl6Y29VT2xqeFgyWmF1OFZzMmRvU1ozTWctMTl4REVZN2dya0JyYkltdDcxR3NxOERGN1N4TDZhNzdINDhFaEpIbC16V2w5TUJCT1NuSGZRczYxNV9Fc0k4S3BwTVgiLCJpZCI6ImZjX0h0U01hZGo5RWIyeTVPVVA4dEdkRUFfMyJ9"
+    },
+    {
+      "question": "Is there an official Apple Watch app?",
+      "type": "featured_snippet",
+      "snippet": "Use the Apple Watch app on your iPhone to customize watch faces, adjust preferences and notifications, install apps, and more. Go to the Apple Watch app on your iPhone. Tap My Watch to see the settings for your Apple Watch.",
+      "title": "Change the settings on Apple Watch",
+      "link": "https://support.apple.com/guide/watch/change-the-settings-apd65b3ed73d/watchos#:~:text=Use%20the%20Apple%20Watch%20app,settings%20for%20your%20Apple%20Watch.",
+      "displayed_link": "https://support.apple.com › guide › watch › watchos",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyBYUkIcqZj5BdezEgnqmkIEEmfsAPAxfFHIXY8dWr&s",
+      "source_logo": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/Cl2V5g1-UAYFoZn-eW4oo_Nc1kFM-sjf_TuPEml5Klo.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIG9mZmljaWFsIEFwcGxlIFdhdGNoIGFwcD8iLCJsayI6ImM1TlN5U3hXS01sSUxVcFZTTXhUeUU5THkwek9UTXhSU0N3b3lFbFZLRThzU2M0QXNRRSIsImJzIjoiYzMyUXNRckNNQkNHY2Mza1pva29KNmlERm9mNkFNRk5WNWNPVGlGTm1xT2hLV21rci1SRE9wZ1d3UlRVN2VELTdfLU9JNW9jejdZRGIwRm9LU3BBQmJ5R1U5TVlDVG4zUWtQamJIRVhIckFGNjdERW1odVdQR2JaZ2FZNkp2bkFkTDhZY2lXYlN3dGVTeWQ3aFZVS0JYSXpjb1VPbGp4WDJaYXU4VnMyZG9TWjNNZy0xOXhERVk3Z3JrQnJiSW10NzFHc3E4REY3U3hMNmE3N0g0OEVoSkhsLXpXbDlNQkJPU25IZlFzNjE1X0VzSThLcHBNWCIsImlkIjoiZmNfSHRTTWFkajlFYjJ5NU9VUDh0R2RFQV8zIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIG9mZmljaWFsIEFwcGxlIFdhdGNoIGFwcD8iLCJsayI6ImM1TlN5U3hXS01sSUxVcFZTTXhUeUU5THkwek9UTXhSU0N3b3lFbFZLRThzU2M0QXNRRSIsImJzIjoiYzMyUXNRckNNQkNHY2Mza1pva29KNmlERm9mNkFNRk5WNWNPVGlGTm1xT2hLV21rci1SRE9wZ1d3UlRVN2VELTdfLU9JNW9jejdZRGIwRm9LU3BBQmJ5R1U5TVlDVG4zUWtQamJIRVhIckFGNjdERW1odVdQR2JaZ2FZNkp2bkFkTDhZY2lXYlN3dGVTeWQ3aFZVS0JYSXpjb1VPbGp4WDJaYXU4VnMyZG9TWjNNZy0xOXhERVk3Z3JrQnJiSW10NzFHc3E4REY3U3hMNmE3N0g0OEVoSkhsLXpXbDlNQkJPU25IZlFzNjE1X0VzSThLcHBNWCIsImlkIjoiZmNfSHRTTWFkajlFYjJ5NU9VUDh0R2RFQV8zIn0%3D"
+    },
+    {
+      "question": "What do cardiologists think of Apple Watch?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Cardiologists view the Apple Watch as a powerful, patient-empowering tool for general wellness and detecting atrial fibrillation (AFib), but with significant caveats: it's not a replacement for clinical diagnosis, can cause unnecessary anxiety from false positives, and its data needs medical confirmation, though studies show good accuracy for AFib detection. They recommend it for tracking trends and managing known conditions, not for self-diagnosis, emphasizing that real-time, critical alerts require medical-grade devices, and it cannot detect heart attacks.",
+          "snippet_highlighted_words": [
+            "a powerful, patient-empowering tool for general wellness and detecting atrial fibrillation (AFib)"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "The Good: Patient Empowerment & AFib Detection"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Empowers Patients:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Empowers+Patients&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQxccNegUImAEQAw",
+              "snippet": "Helps users understand how lifestyle affects heart health and can motivate positive changes, say CBS News.",
+              "snippet_links": [
+                {
+                  "text": "CBS News",
+                  "link": "https://www.cbsnews.com/news/doctors-recommending-apple-watches-manage-health-conditions/"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Remote Monitoring:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Remote+Monitoring&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQxccNegUImQEQAQ",
+              "snippet": "Allows doctors to remotely monitor heart rhythms over time, especially for patients with known arrhythmias like AFib.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Effective for AFib:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Effective+for+AFib&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQxccNegUI1gEQAw",
+              "snippet": "Studies show it's sensitive and specific in detecting AFib, even in asymptomatic individuals, with low false positive rates in some tests, note Indiana University Health and PMC.",
+              "snippet_links": [
+                {
+                  "text": "Indiana University Health",
+                  "link": "https://iuhealth.org/thrive/should-i-get-a-smart-watch-if-i-have-heart-issues"
+                },
+                {
+                  "text": "PMC",
+                  "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11780081/"
+                }
+              ],
+              "reference_indexes": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "The Cautions: Anxiety & Accuracy Issues"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "False Positives & Anxiety:",
+              "snippet": "Can trigger unnecessary anxiety and doctor visits due to false alerts, warns Hartford HealthCare and The Washington Post.",
+              "snippet_links": [
+                {
+                  "text": "Hartford HealthCare",
+                  "link": "https://hartfordhealthcare.org/services/heart-vascular/departments/electrophysiology/atrial-fibrillation-center"
+                },
+                {
+                  "text": "The Washington Post",
+                  "link": "https://www.washingtonpost.com/technology/2018/09/14/what-cardiologists-think-about-apple-watchs-heart-tracking-feature/"
+                }
+              ],
+              "reference_indexes": [
+                3,
+                9
+              ]
+            },
+            {
+              "title": "Not a Medical Device:",
+              "snippet": "It's not a substitute for a doctor or certified medical equipment; data needs clinical validation, say Indiana University Health, The Washington Post, and UChicago Medicine.",
+              "reference_indexes": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Movement & Intensity:",
+              "snippet": "Accuracy for heart rate can decrease during intense exercise or with movement artifacts, note UChicago Medicine and NIH/PMC.",
+              "snippet_links": [
+                {
+                  "text": "NIH/PMC",
+                  "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226089/"
+                }
+              ],
+              "reference_indexes": [
+                5,
+                8
+              ]
+            },
+            {
+              "title": "Cannot Detect Heart Attacks:",
+              "snippet": "It's crucial to understand the watch cannot identify an acute heart attack, say Indiana University Health and The Washington Post.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Cardiologist Guidance"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Use for general tracking and known condition management (like AFib burden).",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Bring data to your doctor, but don't self-diagnose or delay care.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            },
+            {
+              "snippet": "Seek immediate medical attention if experiencing symptoms like chest pain.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStClEis8MkKIISiJ2OH4z4wkUeXpYA9V75X0Jm8pQ4xQ&s",
+      "references": [
+        {
+          "title": "Do doctors find the Apple Watch useful? : r/AppleWatch - Reddit",
+          "link": "https://www.reddit.com/r/AppleWatch/comments/1f6rr41/do_doctors_find_the_apple_watch_useful/",
+          "snippet": "Sep 2, 2024 — They don't like being outsourced by newish technology available to patients like the Internet or watches etc. * El_Mno...",
+          "source": "RReddit · r/AppleWatch",
+          "index": 0
+        },
+        {
+          "title": "American College of Cardiology Issues Guidance on Using Apple ...",
+          "link": "https://www.acc.org/About-ACC/Press-Releases/2025/05/20/18/09/American-College-of-Cardiology-Issues-Guidance-on-Using-Apple-Watch-for-Heart-Health-Monitoring#:~:text=Through%20the%20Leveraging%20Apple%20Watch,funding%20and%20support%20from%20Apple.",
+          "snippet": "May 20, 2025 — Through the Leveraging Apple Watch for Cardiovascular Care tool, clinicians can establish best practices for incorpora...",
+          "source": "American College of Cardiology",
+          "index": 1
+        },
+        {
+          "title": "Why some doctors are recommending Apple Watches to manage health conditions - CBS News",
+          "link": "https://www.cbsnews.com/news/doctors-recommending-apple-watches-manage-health-conditions/",
+          "snippet": "Jul 8, 2024",
+          "source": "CBS News",
+          "index": 2
+        },
+        {
+          "title": "What cardiologists think about the Apple Watch’s heart-tracking feature - The Washington Post",
+          "link": "https://www.washingtonpost.com/technology/2018/09/14/what-cardiologists-think-about-apple-watchs-heart-tracking-feature/#:~:text=Some%20doctors%20say%20that%20including%20heart%2Dmonitoring%20tools,anxious%20Apple%20Watch%20users%20getting%20false%20signals**",
+          "snippet": "Sep 14, 2018 — Some doctors say that including heart-monitoring tools in a popular consumer product could trigger unnecessary anxiety...",
+          "source": "The Washington Post",
+          "index": 3
+        },
+        {
+          "title": "Some doctors recommending Apple Watches to manage health conditions",
+          "link": "https://www.youtube.com/watch?t=1&v=UENqFFzAb08",
+          "snippet": "Jul 8, 2024 — so apparently that Apple Watch on your wrist may be more useful to your long-term health goals than you think that's ac...",
+          "source": "YouTube · CBS News",
+          "index": 4
+        },
+        {
+          "title": "How the Apple Watch Series 4 can track heart health - UChicago ...",
+          "link": "https://www.uchicagomedicine.org/forefront/health-and-wellness-articles/how-the-apple-watch-series-4-can-track-heart-health#:~:text=This%20is%20because%20a%20symptom,heart%20rhythm%20specialist%20or%20cardiologist.%E2%80%9D",
+          "snippet": "Sep 28, 2018 — This is because a symptom-rhythm correlation, which is electrocardiographic evidence of the patient's cardiac rhythm o...",
+          "source": "UChicago Medicine",
+          "index": 5
+        },
+        {
+          "title": "Diagnostic Accuracy of Apple Watch Electrocardiogram for Atrial ...",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11780081/#:~:text=The%20receiver%20operating%20characteristic%20curve's,consistent%20with%20Belani%20et%20al.&text=(96.99%25%20sensitivity%2C%2095%25,health%20applications%20into%20clinical%20practice.",
+          "snippet": "Jan 9, 2025 — The receiver operating characteristic curve's area under the curve was found to be 0.96, indicating excellent diagnosti...",
+          "source": "National Institutes of Health (NIH) | (.gov)",
+          "index": 6
+        },
+        {
+          "title": "Should I get a smart watch if I have heart issues? - IU Health",
+          "link": "https://iuhealth.org/thrive/should-i-get-a-smart-watch-if-i-have-heart-issues#:~:text=A%20study%20by%20the%20prestigious,watches%20as%20heart%20rate%20monitors.",
+          "snippet": "Mar 26, 2025 — A study by the prestigious American College of Cardiology (ACC) found that overall, smart watches are very sensitive a...",
+          "source": "Indiana University Health",
+          "index": 7
+        },
+        {
+          "title": "Validity and Reliability of the Apple Watch for Measuring Heart Rate ...",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226089/#:~:text=Although%20we%20did%20not%20measure,device%20reliability%20is%20very%20good.",
+          "snippet": "Although we did not measure gait parameters during trials, there is clearly variation in the arm movement of participants within a...",
+          "source": "National Institutes of Health (NIH) | (.gov)",
+          "index": 8
+        },
+        {
+          "title": "Why Heart Patients Shouldn’t Use Apple Watch to Detect AFib",
+          "link": "https://hartfordhospital.org/about-hh/news-center/news-detail?articleId=18502&publicid=461#:~:text=Steven%20Zweibel%2C%20director%20of%20electrophysiology%20at%20the,all%20by%20subjecting%20them%20to%20unnecessary%20treatments.",
+          "snippet": "Jan 15, 2019 — Steven Zweibel, director of electrophysiology at the Hartford HealthCare Heart & Vascular Institute, said the Apple wa...",
+          "source": "Hartford Hospital",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IldoYXQgZG8gY2FyZGlvbG9naXN0cyB0aGluayBvZiBBcHBsZSBXYXRjaD8iLCJsayI6IkdpcDNhR0YwSUdSdklHTmhjbVJwYjJ4dloybHpkSE1nZEdocGJtc2diMllnWVhCd2JHVWdkMkYwWTJnIiwiYnMiOiJjMzJRc1FyQ01CQ0djYzNrWm9rb0o2aURGb2Y2QU1GTlY1Y09UaUZObXFPaEtXbWtyLVJET3BnV3dSVFU3ZUQtN18tT0k1b2N6N1lEYjBGb0tTcEFCYnlHVTlNWUNUbjNRa1BqYkhFWEhyQUY2N0RFbWh1V1BHYlpnYVk2SnZuQWRMOFljaVdiU3d0ZVN5ZDdoVlVLQlhJemNvVU9sanhYMlphdThWczJkb1NaM01nLTE5eERFWTdncmtCcmJJbXQ3MUdzcThERjdTeEw2YTc3SDQ4RWhKSGwteldsOU1CQk9TbkhmUXM2MTVfRXNJOEtwcE1YIiwiaWQiOiJmY19IdFNNYWRqOUViMnk1T1VQOHRHZEVBXzMifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IldoYXQgZG8gY2FyZGlvbG9naXN0cyB0aGluayBvZiBBcHBsZSBXYXRjaD8iLCJsayI6IkdpcDNhR0YwSUdSdklHTmhjbVJwYjJ4dloybHpkSE1nZEdocGJtc2diMllnWVhCd2JHVWdkMkYwWTJnIiwiYnMiOiJjMzJRc1FyQ01CQ0djYzNrWm9rb0o2aURGb2Y2QU1GTlY1Y09UaUZObXFPaEtXbWtyLVJET3BnV3dSVFU3ZUQtN18tT0k1b2N6N1lEYjBGb0tTcEFCYnlHVTlNWUNUbjNRa1BqYkhFWEhyQUY2N0RFbWh1V1BHYlpnYVk2SnZuQWRMOFljaVdiU3d0ZVN5ZDdoVlVLQlhJemNvVU9sanhYMlphdThWczJkb1NaM01nLTE5eERFWTdncmtCcmJJbXQ3MUdzcThERjdTeEw2YTc3SDQ4RWhKSGwteldsOU1CQk9TbkhmUXM2MTVfRXNJOEtwcE1YIiwiaWQiOiJmY19IdFNNYWRqOUViMnk1T1VQOHRHZEVBXzMifQ%3D%3D"
+    },
+    {
+      "question": "How to get a free Apple Watch?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "You can get an Apple Watch for \"almost free\" through fitness-reward programs like John Hancock Vitality or Manulife Vitality, where you earn points for exercise to cover monthly costs, or by taking advantage of carrier promotions (like Verizon or T-Mobile) with long-term service commitments, but true completely free offers are rare and often scams, requiring caution and checking with your existing health insurer or mobile provider for wellness incentives.",
+          "snippet_highlighted_words": [
+            "through fitness-reward programs like John Hancock Vitality or Manulife Vitality"
+          ],
+          "reference_indexes": [
+            1,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains how some insurance programs offer an Apple Watch for free:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=4f1_EEhjXQ0&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/4f1_EEhjXQ0/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lL9_AgmFTCCHzKdAuvp3vvJf0GYg",
+            "source": "Fitness With Frost",
+            "date": "May 20, 2022"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Through Health & Life Insurance (Fitness Rewards)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Vitality Programs (John Hancock/Manulife):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Vitality+Programs+(John+Hancock/Manulife)&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQxccNegUIsAEQAw",
+              "snippet": "Sign up for their life insurance, link your watch, and earn points for workouts (walking, swimming) to reduce or eliminate monthly payments over 24 months, often starting with a small initial fee.",
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "title": "Other Insurers:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Other+Insurers&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQxccNegUI1AEQAw",
+              "snippet": "Check with your own health insurance provider, as many offer wellness programs that reward activity with fitness trackers or discounts on them.",
+              "reference_indexes": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Through Mobile Carriers (Promotional Deals)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Carrier Promotions:",
+              "snippet": "Look for deals from carriers like T-Mobile or Verizon, which sometimes offer significant discounts or free watches when you add lines or sign up for specific plans, often requiring a 36-month commitment via bill credits.",
+              "reference_indexes": [
+                0,
+                4,
+                8
+              ]
+            },
+            {
+              "title": "Inquire Directly:",
+              "snippet": "Call your current provider (like Xfinity or others) to see if they have loyalty or promotional offers for long-term customers, as sometimes these come with an Apple Watch.",
+              "reference_indexes": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Important Considerations"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Be Skeptical:",
+              "snippet": "Legitimate offers are tied to specific programs; be wary of general \"giveaways\" that seem too good to be true, as they might be scams."
+            },
+            {
+              "title": "Data Sharing:",
+              "snippet": "Programs like Vitality and HDFC Erggo (India) involve sharing health data in exchange for rewards, so understand the privacy implications.",
+              "reference_indexes": [
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "title": "Commitment:",
+              "snippet": "Carrier deals often lock you into long contracts and monthly service fees for the watch itself.",
+              "reference_indexes": [
+                0,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Verizon promised me a free apple watch with my iPhone. Now I'm ...",
+          "link": "https://www.reddit.com/r/verizon/comments/1mjbx9m/verizon_promised_me_a_free_apple_watch_with_my/#:~:text=Unless%20you%20were%20on%20Unlimited,get%20protection%20on%20the%20watch.",
+          "snippet": "Aug 6, 2025 — Unless you were on Unlimited Plus , Welcome, Ultimate, the discount for adding a watch was $3.33 for 36 months which is...",
+          "source": "RReddit · r/verizon",
+          "index": 0
+        },
+        {
+          "title": "How to get an Apple Watch Series 11 or Ultra 3 for (almost) free - 9to5Mac",
+          "link": "https://9to5mac.com/2026/01/13/free-apple-watch-for-exercise/#:~:text=Chance%20Miller%20%7C%20Jan%2013%202026,first%20$25%20payment%20plus%20tax.",
+          "snippet": "Jan 13, 2026 — Chance Miller | Jan 13 2026 - 9:58 am PT. 1 Comment. For years, John Hancock has offered Vitality Plus life insurance ...",
+          "source": "9to5Mac",
+          "index": 1
+        },
+        {
+          "title": "How bout free Apple Watch",
+          "link": "https://discussions.apple.com/thread/254131479#:~:text=response%20to%20IOSDummie-,There%20are%20no%20free%20Apple%20Watch%20promotions%20going%20on%20that,How%20bout%20free%20Apple%20Watch",
+          "snippet": "Aug 22, 2022 — There are no free Apple Watch promotions going on that I've heard of. You may want to check with your cellular carrier...",
+          "source": "Apple Discussions",
+          "index": 2
+        },
+        {
+          "title": "\"FREE\" apple watch - Xfinity Community Forum",
+          "link": "https://forums.xfinity.com/conversations/devices/free-apple-watch/684c42db10321c7b589a0027#:~:text=I%20contacted%20Xfinity%20to%20cancel,I%20was%20a%20longtime%20customer.",
+          "snippet": "Jun 13, 2025 — I contacted Xfinity to cancel my service because my internet bill kept increasing. It had nearly doubled. I am a singl...",
+          "source": "Xfinity Community Forum",
+          "index": 3
+        },
+        {
+          "title": "Free Smartwatch Deals on Apple & Samsung Watches | T-Mobile",
+          "link": "https://www.t-mobile.com/smart-watches/deals/free#:~:text=Free%20Smartwatch%20Deals%20on%20Apple%20&%20Samsung%20Watches%20%7C%20T%2DMobile",
+          "snippet": "Free Smartwatch Deals on Apple & Samsung Watches | T-Mobile.",
+          "source": "T-Mobile",
+          "index": 4
+        },
+        {
+          "title": "Get a FREE Apple Watch ( Through Your Insurance )",
+          "link": "https://www.youtube.com/watch?v=4f1_EEhjXQ0",
+          "snippet": "May 20, 2022 — what up what up everybody welcome to Fitness with Frost. in today's video we're going to be going over some things tha...",
+          "source": "YouTube · Fitness With Frost",
+          "index": 5
+        },
+        {
+          "title": "Get Apple Watch | Manulife Vitality offers, benefits & rewards",
+          "link": "https://www.manulife.ca/personal/vitality/rewards-and-benefits/apple-watch.html#:~:text=With%20the%20Apple%20Watch%20offer,over%20a%2024%2Dmonth%20period.",
+          "snippet": "With the Apple Watch offer, Manulife Vitality Plus members can earn discounted payments on a NEW Apple Watch each month through th...",
+          "source": "Manulife",
+          "index": 6
+        },
+        {
+          "title": "Apple Watch For Free: Tech Hack | Tech Today",
+          "link": "https://www.youtube.com/watch?t=291&v=o9XLILRKNvg",
+          "snippet": "Dec 13, 2024 — i don't think so 15,000 steps every single day probably not my cup of tea i can do it maybe one day maybe twice in a m...",
+          "source": "YouTube · Business Today",
+          "index": 7
+        },
+        {
+          "title": "Here's How to Get the New iPhone 17, Apple Watch Series 11 ... - CNET",
+          "link": "https://www.cnet.com/deals/heres-how-to-get-the-new-iphone-17-apple-watch-series-11-and-ipad-for-free/#:~:text=Importantly%2C%20note%20that%20there%20is,signing%20up%20for%20this%20deal.",
+          "snippet": "Nov 7, 2025 — Importantly, note that there is a one-time activation fee of $40 per device, so you will need to cover those fees up-fr...",
+          "source": "CNET",
+          "index": 8
+        },
+        {
+          "title": "Apple Watch for Free: Tech Hack | Tech Today",
+          "link": "https://www.youtube.com/watch?v=FO52X3mPtXo",
+          "snippet": "Dec 10, 2024 — well that seems to be the norm are you walk 15,000 steps every day for a year get an Apple Watch for free this seems t...",
+          "source": "YouTube · India Today",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IkhvdyB0byBnZXQgYSBmcmVlIEFwcGxlIFdhdGNoPyIsImxrIjoiR2h0b2IzY2dkRzhnWjJWMElHWnlaV1VnWVhCd2JHVWdkMkYwWTJnIiwiYnMiOiJjMzJRc1FyQ01CQ0djYzNrWm9rb0o2aURGb2Y2QU1GTlY1Y09UaUZObXFPaEtXbWtyLVJET3BnV3dSVFU3ZUQtN18tT0k1b2N6N1lEYjBGb0tTcEFCYnlHVTlNWUNUbjNRa1BqYkhFWEhyQUY2N0RFbWh1V1BHYlpnYVk2SnZuQWRMOFljaVdiU3d0ZVN5ZDdoVlVLQlhJemNvVU9sanhYMlphdThWczJkb1NaM01nLTE5eERFWTdncmtCcmJJbXQ3MUdzcThERjdTeEw2YTc3SDQ4RWhKSGwteldsOU1CQk9TbkhmUXM2MTVfRXNJOEtwcE1YIiwiaWQiOiJmY19IdFNNYWRqOUViMnk1T1VQOHRHZEVBXzMifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUVDQ3FJQ1FVMXVNeTE1VVZsTmJsOUhWblZuZUdobmJVbGlRMWx0ZFZsSloweG9OV2x0YTNSSVR6ZFJiR296UW5sb1gwdDBRekpSZDI5RWRtbEVSRXN4VW5kcVZsbFlNRjl2WlZSbFpYb3hjaTFMZGxseE5qVTJTVTE2UW5rNU4xQldiR0ZEYlVGRVRHeE1ibmgzYjIxWVpWbGxiRFkxZG1sTFgyRjNTRFpmU0RsRE1tbGtUV1JhZUdkNVptWnhaVVpvVDNOa1UxWjBaRVZWWXpacFRrWkdhamhIUkZrMGVHZEdObTE0WVUxc1NsQklXRjl5T0dKMlEyRnVhVEpPVlV4QmRHRktlbEo2TkdwWVgzTktjV1JpWm5BNU16aDJTalF0ZFU1NFlsQXhXVkJMZGs1RFYyMDJPSE5OZVdwa2VVOUNiV1ZJTkVKVWNEWmhOVXg1Y2psS05IWjBTM1ZoZFc5MVkwTjBYMlJYVFV0aWNGVlpNbkIxTVdGMVlrVnBZbDk1V0RjNVJYY1NGa2gwVTAxaFpHbzVSV0l5ZVRWUFZWQTRkRWRrUlVFYUlrRktTMHhHYlV0VmJraHViMXBFWkd3d2NWbEllRkkwWjBwSlIySm5jbEZHYzJjIiwiZmN2IjoiMyIsImVpIjoiSHRTTWFkajlFYjJ5NU9VUDh0R2RFQSIsInFjIjoiQ2lWdlptWnBZMmxoYkNCd2NtOWtkV04wSUhCaFoyVWdabTl5SUdGd2NHeGxJSGRoZEdOb0VBQjljUEJXUHciLCJxdWVzdGlvbiI6IkhvdyB0byBnZXQgYSBmcmVlIEFwcGxlIFdhdGNoPyIsImxrIjoiR2h0b2IzY2dkRzhnWjJWMElHWnlaV1VnWVhCd2JHVWdkMkYwWTJnIiwiYnMiOiJjMzJRc1FyQ01CQ0djYzNrWm9rb0o2aURGb2Y2QU1GTlY1Y09UaUZObXFPaEtXbWtyLVJET3BnV3dSVFU3ZUQtN18tT0k1b2N6N1lEYjBGb0tTcEFCYnlHVTlNWUNUbjNRa1BqYkhFWEhyQUY2N0RFbWh1V1BHYlpnYVk2SnZuQWRMOFljaVdiU3d0ZVN5ZDdoVlVLQlhJemNvVU9sanhYMlphdThWczJkb1NaM01nLTE5eERFWTdncmtCcmJJbXQ3MUdzcThERjdTeEw2YTc3SDQ4RWhKSGwteldsOU1CQk9TbkhmUXM2MTVfRXNJOEtwcE1YIiwiaWQiOiJmY19IdFNNYWRqOUViMnk1T1VQOHRHZEVBXzMifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Apple Watch - Apple",
+      "link": "https://www.apple.com/watch/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/watch/&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECB8QAQ",
+      "displayed_link": "https://www.apple.com › watch",
+      "thumbnail": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2LyAuX1Q6SVsUxijbFe4c9o.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2G4f07sXrX43T_aFmdSBIJ0.png",
+      "snippet": "Apple Watch is the ultimate device for a healthy life. Available in three models: Apple Watch Series 11, Apple Watch SE 3, and Apple Watch Ultra 3.",
+      "snippet_highlighted_words": [
+        "Apple Watch"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Apple Watch is the ultimate device for a healthy life. Available in three models: Apple Watch Series 11, Apple Watch SE 3, and Apple Watch Ultra 3.",
+          "source_info_link": "https://www.apple.com/watch/",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2PKMheFLhAk46RKZ6rjlFWlln4j284x85Kx_NEjhiHqH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/watch/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fwatch%2F",
+      "source": "Apple"
+    },
+    {
+      "position": 2,
+      "title": "Buy Apple Watch",
+      "link": "https://www.apple.com/shop/buy-watch",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/shop/buy-watch&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECBYQAQ",
+      "displayed_link": "https://www.apple.com › shop › buy-watch",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2LVE6ekusRYZn7VSCbUJlno.png",
+      "snippet": "Shop the latest Apple Watch models and bands. Create your own style. Save with Apple Trade In and flexible monthly payment options. Get online help.",
+      "snippet_highlighted_words": [
+        "Shop the latest Apple Watch models and bands"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop the latest Apple Watch models and bands. Create your own style. Save with Apple Trade In and flexible monthly payment options. Get online help.",
+          "source_info_link": "https://www.apple.com/shop/buy-watch",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2GsycC2lF2YAqqRuT_Nn5CZVLZgOn2_hAUuM-4PmLmH4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/shop/buy-watch&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fshop%2Fbuy-watch",
+      "source": "Apple"
+    },
+    {
+      "position": 3,
+      "title": "Buy Apple Watch Series 11",
+      "link": "https://www.apple.com/shop/buy-watch/apple-watch",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/shop/buy-watch/apple-watch&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECB4QAQ",
+      "displayed_link": "https://www.apple.com › shop › buy-watch › apple-watch",
+      "thumbnail": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2M0_Kb-54C6D7b-eBX8KaA8.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2N1xHAKCNDsPrTFfNZb0iKc.png",
+      "snippet": "Get $25 – $335 off a new Apple Watch Series 11 when you trade in an Apple Watch. Buy now at apple.com.",
+      "snippet_highlighted_words": [
+        "Get $25 – $335 off a new Apple Watch Series 11"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Get $25 – $335 off a new Apple Watch Series 11 when you trade in an Apple Watch. Buy now at apple.com.",
+          "source_info_link": "https://www.apple.com/shop/buy-watch/apple-watch",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2ARGOIad5zdYMon9OQp8pmEIWfEJrVM4P6HZIg0CKEq-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/shop/buy-watch/apple-watch&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fshop%2Fbuy-watch%2Fapple-watch",
+      "source": "Apple"
+    },
+    {
+      "position": 4,
+      "title": "Apple Watch Series 11",
+      "link": "https://www.apple.com/apple-watch-series-11/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/apple-watch-series-11/&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECCAQAQ",
+      "displayed_link": "https://www.apple.com › apple-watch-series-11",
+      "thumbnail": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2A_nxeJKY861byzVvlxexDE.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2GKS9G11azp9wMc9EP1TZoQ.png",
+      "snippet": "Apple Watch Series 11 with hypertension notifications, sleep score, Workout Buddy powered by Apple Intelligence, and up to 24 hrs of battery life.",
+      "snippet_highlighted_words": [
+        "Apple Watch Series 11"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 399.0,
+            "currency": "$"
+          },
+          "extensions": [
+            "$399.00",
+            "Free delivery",
+            "Free 14-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Apple Watch Series 11 with hypertension notifications, sleep score, Workout Buddy powered by Apple Intelligence, and up to 24 hrs of battery life.",
+          "source_info_link": "https://www.apple.com/apple-watch-series-11/",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2Lk98HiIVA0UjVc83EMRMwTOf9BJaLSRt2LKqqxIZa-l.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/apple-watch-series-11/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fapple-watch-series-11%2F",
+      "source": "Apple"
+    },
+    {
+      "position": 5,
+      "title": "Why Apple Watch",
+      "link": "https://www.apple.com/watch/why-apple-watch/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/watch/why-apple-watch/&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECBgQAQ",
+      "displayed_link": "https://www.apple.com › watch › why-apple-watch",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2KDn0De1042HlO3Fqak_stM.png",
+      "snippet": "Call, text, pay, listen to music, and more — Apple Watch makes it easy for you stay connected on the go, even when you don't have your iPhone nearby. And now ...",
+      "snippet_highlighted_words": [
+        "Apple Watch"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Call, text, pay, listen to music, and more — Apple Watch makes it easy for you stay connected on the go, even when you don't have your iPhone nearby. And now ...",
+          "source_info_link": "https://www.apple.com/watch/why-apple-watch/",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2BoXRzmDwFAcDRUtckU5saIhpmhWcpUaqm2r4ZI0XHR6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/watch/why-apple-watch/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fwatch%2Fwhy-apple-watch%2F",
+      "source": "Apple"
+    },
+    {
+      "position": 6,
+      "title": "Buy Apple Watch Accessories",
+      "link": "https://www.apple.com/shop/watch/accessories",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/shop/watch/accessories&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECBcQAQ",
+      "displayed_link": "https://www.apple.com › shop › watch › accessories",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2OMdfcGLYehBOK38uCPh548.png",
+      "snippet": "Choose from Apple Watch accessories including straps, wireless earphones, chargers and stands. Buy now with fast, free shipping.",
+      "snippet_highlighted_words": [
+        "Apple Watch accessories"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 49,
+            "price_to": 99,
+            "currency": "$"
+          },
+          "extensions": [
+            "4.7 store rating (15K)",
+            "$49 to $99",
+            "Free delivery",
+            "Free 14-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Choose from Apple Watch accessories including straps, wireless earphones, chargers and stands. Buy now with fast, free shipping.",
+          "source_info_link": "https://www.apple.com/shop/watch/accessories",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2JL9hirV6BOEDsJMAU4_YVKGUeWqF_0dcyCChZx13rWo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/shop/watch/accessories&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fshop%2Fwatch%2Faccessories",
+      "source": "Apple"
+    },
+    {
+      "position": 7,
+      "title": "OS - watchOS 26",
+      "link": "https://www.apple.com/os/watchos/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/os/watchos/&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECDUQAQ",
+      "displayed_link": "https://www.apple.com › watchos",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2KtOC4ZgYiwQGOSRqqLYK6U.png",
+      "snippet": "watchOS 26 brings a new design, Workout Buddy, and a wrist flick to dismiss notifications on Apple Watch so you can breeze through your day.",
+      "snippet_highlighted_words": [
+        "watchOS 26"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "watchOS 26 brings a new design, Workout Buddy, and a wrist flick to dismiss notifications on Apple Watch so you can breeze through your day.",
+          "source_info_link": "https://www.apple.com/os/watchos/",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2IbDEnZAB2APoD-BnfS29t33QBnAtCmaX8jmKnqAszUV.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/os/watchos/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fos%2Fwatchos%2F",
+      "source": "Apple"
+    },
+    {
+      "position": 8,
+      "title": "Apple Watch Support",
+      "link": "https://support.apple.com/watch",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.apple.com/watch&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECDQQAQ",
+      "displayed_link": "https://support.apple.com › watch",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2E6HHQgQsQbmKcOvrecEeCc.png",
+      "snippet": "Learn how to set up and use your Apple Watch. Find all the topics, resources, and contact options you need for Apple Watch.",
+      "snippet_highlighted_words": [
+        "Learn how to set up and use your Apple Watch"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn how to set up and use your Apple Watch. Find all the topics, resources, and contact options you need for Apple Watch.",
+          "source_info_link": "https://support.apple.com/watch",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2OXYDsAn1P3ma7JUFjKbMgeuTIr25gYCue8FYlc_lZpS.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://support.apple.com/watch&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsupport.apple.com%2Fwatch",
+      "source": "Apple Support"
+    },
+    {
+      "position": 9,
+      "title": "‎Watch App - App Store",
+      "link": "https://apps.apple.com/us/app/watch/id1069511734",
+      "displayed_link": "https://apps.apple.com · Oct 6, 2025",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVD7kjd6XIorEpAiT2dCS6mTBWLE_6LId8OXfu3h70sxFZd6_4a9ENRA&s",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2Mpc0LQmYG_NZFJJJ0Tr6bw.png",
+      "snippet": "Use the Apple Watch app to pair and sync your Apple Watch with your iPhone. Customize your watch faces and app notifications.",
+      "about_this_result": {
+        "source": {
+          "description": "Use the Apple Watch app to pair and sync your Apple Watch with your iPhone. Customize your watch faces and app notifications.",
+          "source_info_link": "https://apps.apple.com/us/app/watch/id1069511734",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2PuXspdWVBZGm5Gu6CxL1eDW5QKVdO6AMSBzX0gEnsWn.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://apps.apple.com/us/app/watch/id1069511734&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fwatch%2Fid1069511734",
+      "source": "App Store"
+    },
+    {
+      "position": 10,
+      "title": "Apple Watch SE 3",
+      "link": "https://www.apple.com/apple-watch-se-3/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/apple-watch-se-3/&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQFnoECD8QAQ",
+      "displayed_link": "https://www.apple.com › apple-watch-se-3",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh64v-I5HgMs9Z9hUHnPJYSMIWpwL24Qi2zZ6ketePj9ikvheXhUEG&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2CoEPOdWRjmJursDTOpkOhE.png",
+      "snippet": "Apple Watch SE 3 is packed with powerful health, fitness, connectivity, and safety features. Available in two great finishes. All for a great value.",
+      "snippet_highlighted_words": [
+        "Apple Watch SE 3"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 249.0,
+            "currency": "$"
+          },
+          "extensions": [
+            "$249.00",
+            "Free delivery",
+            "Free 14-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Apple Watch SE 3 is packed with powerful health, fitness, connectivity, and safety features. Available in two great finishes. All for a great value.",
+          "source_info_link": "https://www.apple.com/apple-watch-se-3/",
+          "icon": "https://serpapi.com/searches/698cd41b89ec19305b9f135e/images/iFKbvWNOohg57DVYd-5v2Luk_kywaqsyP_O8jMpE4DDBZPzsryvx_SyvpqrJLVZ-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/apple-watch-se-3/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fapple-watch-se-3%2F",
+      "source": "Apple"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "7 Series Apple Watch",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBQJIWDF7Kr3fgggb1qiEkSVnjz4DE2jOavXIQkOeZvgofRvwlehV7&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+7&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCyqqCgpNsxN-sXIsIGFYRErr2NBQU6qQnhiSXKGgvktNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS80GKE3OK8xWKUxOLgFrS8otWcDACAFhBcY9fAAAA&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQs9oBKAB6BAgwEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+7&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCyqqCgpNsxN-sXIsIGFYRErr2NBQU6qQnhiSXKGgvktNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS80GKE3OK8xWKUxOLgFrS8otWcDACAFhBcY9fAAAA"
+        },
+        {
+          "name": "APPLE Watch Series 11 42MM Space Grey Aluminum Case With Sport Band",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR82KEQc61we1s6Ps0g5RXOaCQwPW30TWB6KWjw&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+Series+11&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKzMTspOMjI3-MXIsIGFYRGrqGNBQU6qQnhiSXKGQnBqUWZqsYKh4S02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQZoSc4rzFYpTE4uAWtPyi1ZwMAIARmw4LGcAAAA&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQs9oBKAB6BAgwEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+Series+11&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKzMTspOMjI3-MXIsIGFYRGrqGNBQU6qQnhiSXKGQnBqUWZqsYKh4S02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQZoSc4rzFYpTE4uAWtPyi1ZwMAIARmw4LGcAAAA"
+        },
+        {
+          "name": "1円 Apple Watch Series10 42mm GPSモデル アルミニウム ジェットブラック MWWX3J/A アップルウォッチ",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjM4AhwITixkcA4OfVWh3e9YOrmkmhMu3d5Yfc&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+Series+10&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzPSDewSDYz-8XIsIGFYRGrqGNBQU6qQnhiSXKGQnBqUWZqsYKhwS02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQZoSc4rzFYpTE4uAWtPyi1ZwMAIA7MKe2GcAAAA&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQs9oBKAB6BAgwEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+Series+10&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzPSDewSDYz-8XIsIGFYRGrqGNBQU6qQnhiSXKGQnBqUWZqsYKhwS02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQZoSc4rzFYpTE4uAWtPyi1ZwMAIA7MKe2GcAAAA"
+        },
+        {
+          "name": "Apple Watch SERIES 9",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGXrlKpb1SDXPeYc5ouxcNaeweXZhQhdiHE5ZfNYVcGvLRAj4OBjsE&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+SERIES+9&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxLSipJS06p_MXIsIGFYRGriGNBQU6qQnhiSXKGQrBrkKdrsILlLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvNBehJzivMVilMTi4A60_KLVnAwAgBAsi7uZgAAAA&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQs9oBKAB6BAgwEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+SERIES+9&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxLSipJS06p_MXIsIGFYRGriGNBQU6qQnhiSXKGQrBrkKdrsILlLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvNBehJzivMVilMTi4A60_KLVnAwAgBAsi7uZgAAAA"
+        },
+        {
+          "name": "APPLE WATCH ULTRA 2 TITANIO GPS + CELLULAR",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9CbPqEVce5mkurDbs9TiTzH8cwE3eZVeeYyjXuFH7bIBOMtsYTc_8&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=APPLE+WATCH+ULTRA+2&stick=H4sIAAAAAAAAAAFlAJr_CDEiDS9nLzExdno4cGg1eDj6AQCwBACiBRNBUFBMRSBXQVRDSCBVTFRSQSAy2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAHogXyTZQAAAA&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQs9oBKAB6BAgwEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=APPLE+WATCH+ULTRA+2&stick=H4sIAAAAAAAAAAFlAJr_CDEiDS9nLzExdno4cGg1eDj6AQCwBACiBRNBUFBMRSBXQVRDSCBVTFRSQSAy2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAHogXyTZQAAAA"
+        },
+        {
+          "name": "Apple Watch",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAfm450wm16AAg2nxMA32CrellpNHKROw7gmUnNNnLRjbQAvK9xGfE&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch&stick=H4sIAAAAAAAAAOMwVOLWz9U3MDQszk0yMfrFyLCBhWERK7djQUFOqkJ4Yklyxi02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQUoTc4rzFYpTE4uSMxTS8otWcDACAEF0ck1bAAAA&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQs9oBKAB6BAgwECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch&stick=H4sIAAAAAAAAAOMwVOLWz9U3MDQszk0yMfrFyLCBhWERK7djQUFOqkJ4Yklyxi02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQUoTc4rzFYpTE4uSMxTS8otWcDACAEF0ck1bAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Official product page for apple watch series 3",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+product+page+for+apple+watch+series+3&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+apple+watch+series+3"
+    },
+    {
+      "block_position": 1,
+      "query": "Official product page for apple watch series 2",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+product+page+for+apple+watch+series+2&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+apple+watch+series+2"
+    },
+    {
+      "block_position": 1,
+      "query": "Official product page for apple watch series 6",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+product+page+for+apple+watch+series+6&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+apple+watch+series+6"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple Watch Series 8",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+Series+8&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+Series+8"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple Watch Series 9",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+Series+9&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+Series+9"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple Watch Series 9 price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+Series+9+price&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+Series+9+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple Watch Series 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+Series+10&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+Series+10"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple Watch Series 10 release date",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Apple+Watch+Series+10+release+date&sa=X&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Apple+Watch+Series+10+release+date"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=10&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=10&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=20&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=30&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=40&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=50&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=60&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=70&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=80&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=Official+product+page+for+Apple+Watch&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=HtSMadj9Eb2y5OUP8tGdEA&start=90&sa=N&sstk=Af77f_dZrpxVkP6DiU9fXeDwoz_aIzUs0u2fAMErJcxewltdts4vCGvIUabbKJ2w7m5HKy-r3SpwyZa5rYwy5bkUZesREOM3ueMKnQ&ved=2ahUKEwjYhK39kdKSAxU9GbkGHfJoBwIQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+product+page+for+Apple+Watch&start=90"
+    }
+  }
+}

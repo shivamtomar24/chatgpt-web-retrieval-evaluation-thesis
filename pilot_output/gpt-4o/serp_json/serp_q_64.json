@@ -1,0 +1,510 @@
+{
+  "search_metadata": {
+    "id": "698d2055cfa23001d2c96ca5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ggzyvHAthxBruDacK8rLSw/698d2055cfa23001d2c96ca5.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ggzyvHAthxBruDacK8rLSw/698d2055cfa23001d2c96ca5.json_with_pixel_position",
+    "created_at": "2026-02-12 00:35:33 UTC",
+    "processed_at": "2026-02-12 00:35:33 UTC",
+    "google_url": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&oq=Explain+information+retrieval+systems+in+search+engines&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/ggzyvHAthxBruDacK8rLSw/698d2055cfa23001d2c96ca5.html",
+    "total_time_taken": 2.11
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Explain information retrieval systems in search engines",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Explain information retrieval systems in search engines",
+    "total_results": 65400000,
+    "time_taken_displayed": 0.8,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What are information retrieval systems?",
+      "type": "featured_snippet",
+      "snippet": "An IR system—information retrieval system—provides material in response to a given query. The system searches collections for items relevant to the user's query. It then returns those items to the user, typically in list form sorted per computed relevance.",
+      "title": "What is information retrieval? - IBM",
+      "link": "https://www.ibm.com/think/topics/information-retrieval#:~:text=An%20IR%20system%E2%80%94information%20retrieval,form%20sorted%20per%20computed%20relevance.",
+      "displayed_link": "https://www.ibm.com › think › topics › information-ret...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSBpbmZvcm1hdGlvbiByZXRyaWV2YWwgc3lzdGVtcz8iLCJsayI6IkdpVjNhR0YwSUdseklHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXoiLCJicyI6ImM2MlF2UTZDTUJTRjQ5ckp3WUYwdW90aE1nWjBjR1AxWnpaTURwVmNvSUcycEsxVzNzWEpaekktallPUUVLT0o2T0wtZmVmY2M4bVctSEhPTERDTndHV3F0R0NXS3drYXJlWjRaQ1dZMmxnVUp2SnV1OUNuWTlmUzNIeUhTVUdDcFhKZ2tPa2tCNVFabDJqQUtWMDA0bWMzOGk0MG5OR2doYmpNUUtYdmVxOUlNaEk4TjlnY0lWVUhEYmF1bXNZbXBLZnN2Z2luZE9KZXZma1BpWndIWkIxMy01a0VQREZSbGRqeURCSWxoT3E1c0h0THU4RGh2cHNWZWRkUnVLRXI5Nl9BNGVBQiIsImlkIjoiZmNfVlNDTmFiVDFQSV9oN19VUGdQalB1QWdfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSBpbmZvcm1hdGlvbiByZXRyaWV2YWwgc3lzdGVtcz8iLCJsayI6IkdpVjNhR0YwSUdseklHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXoiLCJicyI6ImM2MlF2UTZDTUJTRjQ5ckp3WUYwdW90aE1nWjBjR1AxWnpaTURwVmNvSUcycEsxVzNzWEpaekktallPUUVLT0o2T0wtZmVmY2M4bVctSEhPTERDTndHV3F0R0NXS3drYXJlWjRaQ1dZMmxnVUp2SnV1OUNuWTlmUzNIeUhTVUdDcFhKZ2tPa2tCNVFabDJqQUtWMDA0bWMzOGk0MG5OR2doYmpNUUtYdmVxOUlNaEk4TjlnY0lWVUhEYmF1bXNZbXBLZnN2Z2luZE9KZXZma1BpWndIWkIxMy01a0VQREZSbGRqeURCSWxoT3E1c0h0THU4RGh2cHNWZWRkUnVLRXI5Nl9BNGVBQiIsImlkIjoiZmNfVlNDTmFiVDFQSV9oN19VUGdQalB1QWdfMiJ9"
+    },
+    {
+      "question": "How search engines work in information retrieval?",
+      "type": "featured_snippet",
+      "snippet": "Search engines work by indexing and cataloging content from various sources and then providing users with a list of relevant results based on their search queries. Search engines are useful tools for users looking to find specific information quickly and efficiently.",
+      "title": "What is a Search Engine? - Elastic",
+      "link": "https://www.elastic.co/what-is/search-engine#:~:text=Search%20engines%20work%20by%20indexing,specific%20information%20quickly%20and%20efficiently.",
+      "displayed_link": "https://www.elastic.co › what-is › search-engine",
+      "source_logo": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/W-o_BZhN9pHm0vuaJUoRRBizCEeMGQ4KDQJ_Bd_c3rY.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJIb3cgc2VhcmNoIGVuZ2luZXMgd29yayBpbiBpbmZvcm1hdGlvbiByZXRyaWV2YWw/IiwibGsiOiJHakYzYjNKcmFXNW5JRzltSUhObFlYSmphQ0JsYm1kcGJtVWdhVzRnYVc1bWIzSnRZWFJwYjI0Z2NtVjBjbWxsZG1GcyIsImJzIjoiYzYyUXZRNkNNQlNGNDlySndZRjB1b3RoTWdaMGNHUDFaelpNRHBWY29JRzJwSzFXM3NYSlp6SS1qWU9RRUtPSjZPTC1mZWZjYzhtVy1ISE9MRENOd0dXcXRHQ1dLd2thcmVaNFpDV1kybGdVSnZKdXU5Q25ZOWZTM0h5SFNVR0NwWEpna09ra0I1UVpsMmpBS1YwMDRtYzM4aTQwbk5HZ2hiak1RS1h2ZXE5SU1oSThOOWdjSVZVSERiYXVtc1ltcEtmc3ZnaW5kT0pldmZrUGlad0haQjEzLTVrRVBERlJsZGp5REJJbGhPcTVzSHRMdThEaHZwc1ZlZGRSdUtFcjk2X0E0ZUFCIiwiaWQiOiJmY19WU0NOYWJUMVBJX2g3X1VQZ1BqUHVBZ18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJIb3cgc2VhcmNoIGVuZ2luZXMgd29yayBpbiBpbmZvcm1hdGlvbiByZXRyaWV2YWw%2FIiwibGsiOiJHakYzYjNKcmFXNW5JRzltSUhObFlYSmphQ0JsYm1kcGJtVWdhVzRnYVc1bWIzSnRZWFJwYjI0Z2NtVjBjbWxsZG1GcyIsImJzIjoiYzYyUXZRNkNNQlNGNDlySndZRjB1b3RoTWdaMGNHUDFaelpNRHBWY29JRzJwSzFXM3NYSlp6SS1qWU9RRUtPSjZPTC1mZWZjYzhtVy1ISE9MRENOd0dXcXRHQ1dLd2thcmVaNFpDV1kybGdVSnZKdXU5Q25ZOWZTM0h5SFNVR0NwWEpna09ra0I1UVpsMmpBS1YwMDRtYzM4aTQwbk5HZ2hiak1RS1h2ZXE5SU1oSThOOWdjSVZVSERiYXVtc1ltcEtmc3ZnaW5kT0pldmZrUGlad0haQjEzLTVrRVBERlJsZGp5REJJbGhPcTVzSHRMdThEaHZwc1ZlZGRSdUtFcjk2X0E0ZUFCIiwiaWQiOiJmY19WU0NOYWJUMVBJX2g3X1VQZ1BqUHVBZ18yIn0%3D"
+    },
+    {
+      "question": "What are the four types of information retrieval?",
+      "type": "featured_snippet",
+      "title": "Types of information retrieval models",
+      "link": "https://www.elastic.co/what-is/information-retrieval",
+      "list": [
+        "Boolean model. One of the simplest and earliest information retrieval models, the Boolean model is based on Boolean logic, which uses operators including AND, OR, and NOT to combine query terms. ... ",
+        "Vector space model. ... ",
+        "Probabilistic model. ... ",
+        "Latent semantic indexing (LSI) ... ",
+        "Okapi BM25."
+      ],
+      "displayed_link": "https://www.elastic.co › what-is › information-retrieval",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgZm91ciB0eXBlcyBvZiBpbmZvcm1hdGlvbiByZXRyaWV2YWw/IiwibGsiOiJHaTEzYUdGMElHRnlaU0IwYUdVZ05DQjBlWEJsY3lCdlppQnBibVp2Y20xaGRHbHZiaUJ5WlhSeWFXVjJZV3ciLCJicyI6ImM2MlF2UTZDTUJTRjQ5ckp3WUYwdW90aE1nWjBjR1AxWnpaTURwVmNvSUcycEsxVzNzWEpaekktallPUUVLT0o2T0wtZmVmY2M4bVctSEhPTERDTndHV3F0R0NXS3drYXJlWjRaQ1dZMmxnVUp2SnV1OUNuWTlmUzNIeUhTVUdDcFhKZ2tPa2tCNVFabDJqQUtWMDA0bWMzOGk0MG5OR2doYmpNUUtYdmVxOUlNaEk4TjlnY0lWVUhEYmF1bXNZbXBLZnN2Z2luZE9KZXZma1BpWndIWkIxMy01a0VQREZSbGRqeURCSWxoT3E1c0h0THU4RGh2cHNWZWRkUnVLRXI5Nl9BNGVBQiIsImlkIjoiZmNfVlNDTmFiVDFQSV9oN19VUGdQalB1QWdfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgZm91ciB0eXBlcyBvZiBpbmZvcm1hdGlvbiByZXRyaWV2YWw%2FIiwibGsiOiJHaTEzYUdGMElHRnlaU0IwYUdVZ05DQjBlWEJsY3lCdlppQnBibVp2Y20xaGRHbHZiaUJ5WlhSeWFXVjJZV3ciLCJicyI6ImM2MlF2UTZDTUJTRjQ5ckp3WUYwdW90aE1nWjBjR1AxWnpaTURwVmNvSUcycEsxVzNzWEpaekktallPUUVLT0o2T0wtZmVmY2M4bVctSEhPTERDTndHV3F0R0NXS3drYXJlWjRaQ1dZMmxnVUp2SnV1OUNuWTlmUzNIeUhTVUdDcFhKZ2tPa2tCNVFabDJqQUtWMDA0bWMzOGk0MG5OR2doYmpNUUtYdmVxOUlNaEk4TjlnY0lWVUhEYmF1bXNZbXBLZnN2Z2luZE9KZXZma1BpWndIWkIxMy01a0VQREZSbGRqeURCSWxoT3E1c0h0THU4RGh2cHNWZWRkUnVLRXI5Nl9BNGVBQiIsImlkIjoiZmNfVlNDTmFiVDFQSV9oN19VUGdQalB1QWdfMiJ9"
+    },
+    {
+      "question": "What is an example of a common information retrieval system in web search?",
+      "type": "featured_snippet",
+      "snippet": "Examples of software that use information retrieval systems include web search engines like Google, internal enterprise search tools, document and knowledge management systems, and retrieval-augmented generation (RAG) systems that help power today's AI assistants.",
+      "title": "Information Retrieval Systems: Definitions and Use Cases",
+      "date": "Jun 27, 2025",
+      "link": "https://www.moveworks.com/us/en/resources/blog/what-are-information-retrieval-systems#:~:text=Examples%20of%20software%20that%20use,help%20power%20today's%20AI%20assistants.",
+      "displayed_link": "https://www.moveworks.com › Resources › Blogs",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUHKR3p1Bp5irquxURcJ8Yi3yj0bvkZAYCyPXgKV4jMQ&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgYSBjb21tb24gaW5mb3JtYXRpb24gcmV0cmlldmFsIHN5c3RlbSBpbiB3ZWIgc2VhcmNoPyIsImxrIjoiY3czSjBRMkFNQWdGd0QzOGV1czRCalkwSlNsZ2dGamQzdjVkY3NlNUJoVWtRUVotU2VfSjhBNUNjMVUzaUhVUHBaTHQ0QXJoaHlieXkyTGRpY1VYa2luYS1BRSIsImJzIjoiYzYyUXZRNkNNQlNGNDlySndZRjB1b3RoTWdaMGNHUDFaelpNRHBWY29JRzJwSzFXM3NYSlp6SS1qWU9RRUtPSjZPTC1mZWZjYzhtVy1ISE9MRENOd0dXcXRHQ1dLd2thcmVaNFpDV1kybGdVSnZKdXU5Q25ZOWZTM0h5SFNVR0NwWEpna09ra0I1UVpsMmpBS1YwMDRtYzM4aTQwbk5HZ2hiak1RS1h2ZXE5SU1oSThOOWdjSVZVSERiYXVtc1ltcEtmc3ZnaW5kT0pldmZrUGlad0haQjEzLTVrRVBERlJsZGp5REJJbGhPcTVzSHRMdThEaHZwc1ZlZGRSdUtFcjk2X0E0ZUFCIiwiaWQiOiJmY19WU0NOYWJUMVBJX2g3X1VQZ1BqUHVBZ18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmVXUnNNblpoVlZWVWNFVTBjbVYzYTFSYWExQlBORmRUTUhkMlNVeFhMVU0zVkdGTE4wdFRTa0V6TkZKVVExSk9RWEEwWmtsek9FRjZkekZMWDJoRWVtNVdiMGRCT0dSb2QxVTJXWEkwYjBaQ1ZIRlFSbGd6YkZselp4SVhWbE5EVG1GaVZERlFTVjlvTjE5VlVHZFFhbEIxUVdjYUlrRktTMHhHYlVveVVFNHpUSEpDY25KcVpsVlBkMFZyVERaTFZsOVdkbVZYU0ZFIiwiZmN2IjoiMyIsImVpIjoiVlNDTmFiVDFQSV9oN19VUGdQalB1QWciLCJxYyI6IkNqZGxlSEJzWVdsdUlHbHVabTl5YldGMGFXOXVJSEpsZEhKcFpYWmhiQ0J6ZVhOMFpXMXpJR2x1SUhObFlYSmphQ0JsYm1kcGJtVnpFQUI5X3Q0cVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgYSBjb21tb24gaW5mb3JtYXRpb24gcmV0cmlldmFsIHN5c3RlbSBpbiB3ZWIgc2VhcmNoPyIsImxrIjoiY3czSjBRMkFNQWdGd0QzOGV1czRCalkwSlNsZ2dGamQzdjVkY3NlNUJoVWtRUVotU2VfSjhBNUNjMVUzaUhVUHBaTHQ0QXJoaHlieXkyTGRpY1VYa2luYS1BRSIsImJzIjoiYzYyUXZRNkNNQlNGNDlySndZRjB1b3RoTWdaMGNHUDFaelpNRHBWY29JRzJwSzFXM3NYSlp6SS1qWU9RRUtPSjZPTC1mZWZjYzhtVy1ISE9MRENOd0dXcXRHQ1dLd2thcmVaNFpDV1kybGdVSnZKdXU5Q25ZOWZTM0h5SFNVR0NwWEpna09ra0I1UVpsMmpBS1YwMDRtYzM4aTQwbk5HZ2hiak1RS1h2ZXE5SU1oSThOOWdjSVZVSERiYXVtc1ltcEtmc3ZnaW5kT0pldmZrUGlad0haQjEzLTVrRVBERlJsZGp5REJJbGhPcTVzSHRMdThEaHZwc1ZlZGRSdUtFcjk2X0E0ZUFCIiwiaWQiOiJmY19WU0NOYWJUMVBJX2g3X1VQZ1BqUHVBZ18yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "0JwPi3icxZbZcqpIGMev50HGG08Ed00VdapB1FaJgBpjbijWlrBKo6h38y7zFPMo8zSnQTQYTWZSNVXzVdk0vXxL98-__vGna_vO37_9tY7jED9SVJIkFRQEyDUreuBRKj74OmUFLo709c_DjqmXdMzQJdNmnmfck6rNqyJU1m1lISLxTdwCVMq2MIqmYvONeNy_YUqhSOP8Xu-RlwqumH5FFpdSt2HREzmp1OhqtzKlVI8sAP-5QfKRJNKM-fRVKkxx5IOy9hNDEKSbuOKmbCTzejbh5FWSeI5N3xf3PPEkErHRiPRFJe7VUD7D3qx1iikmabB5miMvASTdLL6Tfe5xfHfyfkx4Lig5lQduA-XGA7jKuxIYADBsgMtpCKljNo_aA-xKGoH8vEg7BbAz1KGNbnyeS4GAE0DDEQ9fJUAKw2MvYgPikjIQYYamtIg8qpStr_WsE-EUJW7epYPB674XABSoY9mR1NDT8WaJI1behA6idI2scwPVMA1lrdA_Mmh1fKEWF6ntu_5y0Oi_zLt6ZVJhqxdks-rZqzMlleR1_yv77J4yJyorvV-YmJ4eO7us6CWgxxf4hPl530H2PJ_bCVlQvI0i1Nku52p4-DG9PAYi1Ah5H6LiOfAg98-TUjgWIgC50zahUCQEMjk9nqwcn0Lp9zLPPLFAQvlJwzPGh2wRexqSyBdtkrB2OsYBmTz4lFISUs4y5vlr-IX3olekQPmE7Lct-Id5CM6MfkCuiGq_uoT1GO9ZuR4Kx9GwVeskDyrvx-AIcjQDT_uGour_B7wFvU3hlT_Ai76CF0H-K729yMxZb-2C3l7Di3J4L3pb_6i37_A6BXjv6e0VvDPwBbzptnvwsrfwwmt4pc_hTfU2h3cA2Gu9HZ31tgDvt_V29w29zRg2T49r8d2-oU9FuB9Z9PyV1sdya716TjrqkyV2ppoD9y_SrQhbXvyoGu4PxTYe2dooPhilDcPvQ1e1_bLtW0HkqbEd-OXIjCPb3KluGR9wbHqYzJaxqZK_KmXTR7Zv4pLnRgFDq-1ueFT9drCG0AonkgFftwvZeUro5cvKEYwO3RdrHWXhjXbeZuutWnw4fVZ2w0FrxndHb2uhsVk9gImFPGWlWQ-OvSC_rt52EbU8DXuH17ojb15gk_Y3_dCc9I8LfrqFzzNH4IZJ0xDWzdjR1qbmYuQctmwrywozzcbRXYRLbzejS16kM-QiGwg8SWCJUoxKWFcVE-8Ys103amq32W52rRatWyUPxYeQ6ZSwHzHVX3pYzlc",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=0JwPi3icxZbZcqpIGMev50HGG08Ed00VdapB1FaJgBpjbijWlrBKo6h38y7zFPMo8zSnQTQYTWZSNVXzVdk0vXxL98-__vGna_vO37_9tY7jED9SVJIkFRQEyDUreuBRKj74OmUFLo709c_DjqmXdMzQJdNmnmfck6rNqyJU1m1lISLxTdwCVMq2MIqmYvONeNy_YUqhSOP8Xu-RlwqumH5FFpdSt2HREzmp1OhqtzKlVI8sAP-5QfKRJNKM-fRVKkxx5IOy9hNDEKSbuOKmbCTzejbh5FWSeI5N3xf3PPEkErHRiPRFJe7VUD7D3qx1iikmabB5miMvASTdLL6Tfe5xfHfyfkx4Lig5lQduA-XGA7jKuxIYADBsgMtpCKljNo_aA-xKGoH8vEg7BbAz1KGNbnyeS4GAE0DDEQ9fJUAKw2MvYgPikjIQYYamtIg8qpStr_WsE-EUJW7epYPB674XABSoY9mR1NDT8WaJI1behA6idI2scwPVMA1lrdA_Mmh1fKEWF6ntu_5y0Oi_zLt6ZVJhqxdks-rZqzMlleR1_yv77J4yJyorvV-YmJ4eO7us6CWgxxf4hPl530H2PJ_bCVlQvI0i1Nku52p4-DG9PAYi1Ah5H6LiOfAg98-TUjgWIgC50zahUCQEMjk9nqwcn0Lp9zLPPLFAQvlJwzPGh2wRexqSyBdtkrB2OsYBmTz4lFISUs4y5vlr-IX3olekQPmE7Lct-Id5CM6MfkCuiGq_uoT1GO9ZuR4Kx9GwVeskDyrvx-AIcjQDT_uGour_B7wFvU3hlT_Ai76CF0H-K729yMxZb-2C3l7Di3J4L3pb_6i37_A6BXjv6e0VvDPwBbzptnvwsrfwwmt4pc_hTfU2h3cA2Gu9HZ31tgDvt_V29w29zRg2T49r8d2-oU9FuB9Z9PyV1sdya716TjrqkyV2ppoD9y_SrQhbXvyoGu4PxTYe2dooPhilDcPvQ1e1_bLtW0HkqbEd-OXIjCPb3KluGR9wbHqYzJaxqZK_KmXTR7Zv4pLnRgFDq-1ueFT9drCG0AonkgFftwvZeUro5cvKEYwO3RdrHWXhjXbeZuutWnw4fVZ2w0FrxndHb2uhsVk9gImFPGWlWQ-OvSC_rt52EbU8DXuH17ojb15gk_Y3_dCc9I8LfrqFzzNH4IZJ0xDWzdjR1qbmYuQctmwrywozzcbRXYRLbzejS16kM-QiGwg8SWCJUoxKWFcVE-8Ys103amq32W52rRatWyUPxYeQ6ZSwHzHVX3pYzlc"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Information Retrieval Systems: Definitions and Use Cases",
+      "link": "https://www.moveworks.com/us/en/resources/blog/what-are-information-retrieval-systems",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.moveworks.com/us/en/resources/blog/what-are-information-retrieval-systems&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECBwQAQ",
+      "displayed_link": "https://www.moveworks.com › Resources › Blogs",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf7R0mVX9v4WjzUzmfnx-xWY.png",
+      "date": "Jun 27, 2025",
+      "snippet": "An information retrieval system is a type of software built to find and deliver relevant information from a wide range of sources — both ...",
+      "snippet_highlighted_words": [
+        "a type of software built to find and deliver relevant information"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is an information retrieval...",
+            "link": "https://www.moveworks.com/us/en/resources/blog/what-are-information-retrieval-systems#what-is-an-information-retrieval-system"
+          },
+          {
+            "title": "How information retrieval...",
+            "link": "https://www.moveworks.com/us/en/resources/blog/what-are-information-retrieval-systems#how-information-retrieval-systems-work"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "An information retrieval system is a type of software built to find and deliver relevant information from a wide range of sources — both ...",
+          "source_info_link": "https://www.moveworks.com/us/en/resources/blog/what-are-information-retrieval-systems",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf-VQo_IRLrVaqk3idk60N--V9auONgqlyFEeDqAdzQPt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.moveworks.com/us/en/resources/blog/what-are-information-retrieval-systems&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.moveworks.com%2Fus%2Fen%2Fresources%2Fblog%2Fwhat-are-information-retrieval-systems",
+      "source": "Moveworks"
+    },
+    {
+      "position": 2,
+      "title": "What Is An Information Retrieval System?",
+      "link": "https://www.coveo.com/en/information-retrieval",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.coveo.com/en/information-retrieval&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECCMQAQ",
+      "displayed_link": "https://www.coveo.com › information-retrieval",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYfx3Dpr3aOcnTHLQoaFoiEE8.png",
+      "snippet": "Information retrieval systems (or IR system), commonly referred to as search platforms, provide an interface between users and the information in data ...",
+      "snippet_highlighted_words": [
+        "provide an interface between users and the information in data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Information retrieval systems (or IR system), commonly referred to as search platforms, provide an interface between users and the information in data ...",
+          "source_info_link": "https://www.coveo.com/en/information-retrieval",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYfysEJnO-1AK6ydQZ1--lcTwKCKgvSIgZBGZIv73Mfz03.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.coveo.com/en/information-retrieval&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.coveo.com%2Fen%2Finformation-retrieval",
+      "source": "Coveo"
+    },
+    {
+      "position": 3,
+      "title": "What is information retrieval?",
+      "link": "https://www.ibm.com/think/topics/information-retrieval",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/information-retrieval&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECBsQAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › information-ret...",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf8gaLrE3lJPy9h90L1ZeahA.png",
+      "snippet": "An IR system—information retrieval system—provides material in response to a given query.",
+      "about_this_result": {
+        "source": {
+          "description": "An IR system—information retrieval system—provides material in response to a given query.",
+          "source_info_link": "https://www.ibm.com/think/topics/information-retrieval",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf__kT3Jn12AU77QZ0w2nU6t2juegT5i63YoIjeW7AFB6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/information-retrieval&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Finformation-retrieval",
+      "source": "IBM"
+    },
+    {
+      "position": 4,
+      "title": "What is Information Retrieval?",
+      "link": "https://www.geeksforgeeks.org/nlp/what-is-information-retrieval/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.geeksforgeeks.org/nlp/what-is-information-retrieval/&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECCUQAQ",
+      "displayed_link": "https://www.geeksforgeeks.org › nlp › what-is-informat...",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYfzMHGSIRRWlzIoobjP4AXcU.png",
+      "date": "Jul 15, 2025",
+      "snippet": "Information Retrieval (IR) helps to find relevant information from large collections of documents. It can be defined as a software program that deals with the ...",
+      "snippet_highlighted_words": [
+        "helps to find relevant information from large collections of documents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Information Retrieval (IR) helps to find relevant information from large collections of documents. It can be defined as a software program that deals with the ...",
+          "source_info_link": "https://www.geeksforgeeks.org/nlp/what-is-information-retrieval/",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf2T_8ssT6wP4Bf0FpgnZ3np7p8VT_ClFyZl8woM4I8am.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.geeksforgeeks.org/nlp/what-is-information-retrieval/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.geeksforgeeks.org%2Fnlp%2Fwhat-is-information-retrieval%2F",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 5,
+      "title": "Explanation of Information Retrieval | Sapien's AI Glossary",
+      "link": "https://www.sapien.io/glossary/definition/information-retrieval",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sapien.io/glossary/definition/information-retrieval&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECDMQAQ",
+      "displayed_link": "https://www.sapien.io › glossary › definition › informat...",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf7qjbMsRB5XNwyTkpznZ3pU.png",
+      "snippet": "Information retrieval systems are designed to help users find the information they need quickly and accurately. These systems work by indexing large collections ...",
+      "snippet_highlighted_words": [
+        "designed to help users find the information they need quickly and accurately"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Information retrieval systems are designed to help users find the information they need quickly and accurately. These systems work by indexing large collections ...",
+          "source_info_link": "https://www.sapien.io/glossary/definition/information-retrieval",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf1vw6tzfnai_DJCgFH5pR5-8ehaL1t135FohIqKU7owb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sapien.io/glossary/definition/information-retrieval&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sapien.io%2Fglossary%2Fdefinition%2Finformation-retrieval",
+      "source": "Sapien"
+    },
+    {
+      "position": 6,
+      "title": "Information Retrieval and the Web",
+      "link": "https://research.google/research-areas/information-retrieval-and-the-web/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://research.google/research-areas/information-retrieval-and-the-web/&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECCwQAQ",
+      "displayed_link": "https://research.google › research-areas › information-ret...",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf7rCDaYYwKF9GrjIWbqhVzs.png",
+      "snippet": "The science surrounding search engines is commonly referred to as information retrieval, in which algorithmic principles are developed to match user interests.",
+      "snippet_highlighted_words": [
+        "search engines",
+        "information retrieval"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The science surrounding search engines is commonly referred to as information retrieval, in which algorithmic principles are developed to match user interests.",
+          "source_info_link": "https://research.google/research-areas/information-retrieval-and-the-web/",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf3eXGpnh9-Rsm4ux2-n1rXyOFRrr4k-A3tqYjeK-75KW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://research.google/research-areas/information-retrieval-and-the-web/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fresearch.google%2Fresearch-areas%2Finformation-retrieval-and-the-web%2F",
+      "missing": [
+        "Explain"
+      ],
+      "must_include": {
+        "word": "Explain",
+        "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=%22Explain%22+information+retrieval+systems+in+search+engines&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ5t4CegQIPxAB"
+      },
+      "source": "Google Research"
+    },
+    {
+      "position": 7,
+      "title": "What is Information Retrieval?",
+      "link": "https://www.elastic.co/what-is/information-retrieval",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.elastic.co/what-is/information-retrieval&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECCsQAQ",
+      "displayed_link": "https://www.elastic.co › what-is › information-retrieval",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYfwdaLxJu1ZfLLn6Xokuf6g8.png",
+      "snippet": "IR systems assist in searching for, locating, and presenting information that matches a user's search query or information need. As the dominant form of ...",
+      "snippet_highlighted_words": [
+        "IR systems assist in searching for, locating, and presenting information"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Information retrieval definition",
+            "link": "https://www.elastic.co/what-is/information-retrieval#information-retrieval-definition"
+          },
+          {
+            "title": "Types of information retrieval...",
+            "link": "https://www.elastic.co/what-is/information-retrieval#types-of-information-retrieval-models"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "IR systems assist in searching for, locating, and presenting information that matches a user's search query or information need. As the dominant form of ...",
+          "source_info_link": "https://www.elastic.co/what-is/information-retrieval",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf6N-HJX2t_ak8SADt3PopmXQtInIAZiV-XlyTyerPeSX.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.elastic.co/what-is/information-retrieval&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.elastic.co%2Fwhat-is%2Finformation-retrieval",
+      "source": "Elastic"
+    },
+    {
+      "position": 8,
+      "title": "What is Information Retrieval? A Comprehensive Guide.",
+      "link": "https://zilliz.com/learn/what-is-information-retrieval",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zilliz.com/learn/what-is-information-retrieval&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECC0QAQ",
+      "displayed_link": "https://zilliz.com › learn › what-is-information-retrieval",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYfyledU1ez5hC03mM3kzwr1M.png",
+      "date": "Aug 10, 2024",
+      "snippet": "Information retrieval (IR) is the process of efficiently retrieving relevant information from large collections of unstructured or semi-structured data.",
+      "snippet_highlighted_words": [
+        "efficiently retrieving relevant information"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Key Concepts In Information...",
+            "link": "https://zilliz.com/learn/what-is-information-retrieval#:~:text="
+          },
+          {
+            "title": "Query Processing",
+            "link": "https://zilliz.com/learn/what-is-information-retrieval#:~:text="
+          },
+          {
+            "title": "Different Types Of...",
+            "link": "https://zilliz.com/learn/what-is-information-retrieval#:~:text="
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Information retrieval (IR) is the process of efficiently retrieving relevant information from large collections of unstructured or semi-structured data.",
+          "source_info_link": "https://zilliz.com/learn/what-is-information-retrieval",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf2xyJzJsYDQbRh3nGFpkxqMwiAscuvjN6uy5btwVrRin.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://zilliz.com/learn/what-is-information-retrieval&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzilliz.com%2Flearn%2Fwhat-is-information-retrieval",
+      "source": "Zilliz: Vector Database"
+    },
+    {
+      "position": 9,
+      "title": "How a Search Engine Works",
+      "link": "https://www.infotoday.com/searcher/may01/liddy.htm",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.infotoday.com/searcher/may01/liddy.htm&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECDgQAQ",
+      "displayed_link": "https://www.infotoday.com › searcher › may01 › liddy",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf6-mGo-Z--shh76t0_JBfVs.png",
+      "date": "May 5, 2001",
+      "snippet": "Search engine is the popular term for an information retrieval (IR) system. While researchers and developers take a broader view of IR systems ...",
+      "snippet_highlighted_words": [
+        "Search engine is the popular term for an information retrieval (IR) system"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Search engine is the popular term for an information retrieval (IR) system. While researchers and developers take a broader view of IR systems ...",
+          "source_info_link": "https://www.infotoday.com/searcher/may01/liddy.htm",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf44FUbSl2t3T8bqY2xapMBonMMKOIqHe3bzj_cLNMzwp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.infotoday.com/searcher/may01/liddy.htm&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.infotoday.com%2Fsearcher%2Fmay01%2Fliddy.htm",
+      "source": "Information Today, Inc."
+    },
+    {
+      "position": 10,
+      "title": "Information Retrieval & Intelligence: How It Works for AI",
+      "link": "https://www.splunk.com/en_us/blog/learn/information-retrieval.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.splunk.com/en_us/blog/learn/information-retrieval.html&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQFnoECDIQAQ",
+      "displayed_link": "https://www.splunk.com › en_us › blog › learn › infor...",
+      "favicon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf6EmfdSd833Jg4DAAWJAZ9o.png",
+      "date": "Mar 27, 2024",
+      "snippet": "Information retrieval (IR) is the process of obtaining relevant information from large datasets or unstructured data sources, such as documents, ...",
+      "snippet_highlighted_words": [
+        "Information retrieval (IR"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Key Takeaways",
+            "link": "https://www.splunk.com/en_us/blog/learn/information-retrieval.html#:~:text=Key%20Takeaways"
+          },
+          {
+            "title": "Fact Retrieval",
+            "link": "https://www.splunk.com/en_us/blog/learn/information-retrieval.html#:~:text=Fact%20retrieval"
+          },
+          {
+            "title": "Ai Methods For Information...",
+            "link": "https://www.splunk.com/en_us/blog/learn/information-retrieval.html#:~:text=AI%20methods%20for%20information%20retrieval,-So%20what%20are%20some%20of"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Information retrieval (IR) is the process of obtaining relevant information from large datasets or unstructured data sources, such as documents, ...",
+          "source_info_link": "https://www.splunk.com/en_us/blog/learn/information-retrieval.html",
+          "icon": "https://serpapi.com/searches/698d2055cfa23001d2c96ca5/images/Gn7VJBe8cwCOzMpTzImYf0XTFjIIqAi0XRzqTJ5x6zxLUGbxkkxTqK5j4_ka8rQp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.splunk.com/en_us/blog/learn/information-retrieval.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.splunk.com%2Fen_us%2Fblog%2Flearn%2Finformation-retrieval.html",
+      "source": "Splunk"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Examples of information retrieval systems",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=Examples+of+information+retrieval+systems&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAgpEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Examples+of+information+retrieval+systems"
+    },
+    {
+      "block_position": 1,
+      "query": "Information retrieval system PDF",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=Information+retrieval+system+PDF&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Information+retrieval+system+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "Information retrieval example",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=Information+retrieval+example&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Information+retrieval+example"
+    },
+    {
+      "block_position": 1,
+      "query": "Types of information retrieval systems",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=Types+of+information+retrieval+systems&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Types+of+information+retrieval+systems"
+    },
+    {
+      "block_position": 1,
+      "query": "Information retrieval tools",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=Information+retrieval+tools&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Information+retrieval+tools"
+    },
+    {
+      "block_position": 1,
+      "query": "Information retrieval algorithms",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=Information+retrieval+algorithms&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Information+retrieval+algorithms"
+    },
+    {
+      "block_position": 1,
+      "query": "What is information retrieval",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=What+is+information+retrieval&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+information+retrieval"
+    },
+    {
+      "block_position": 1,
+      "query": "Information retrieval system in library Science",
+      "link": "https://www.google.com/search?sca_esv=e73d2a95759f60cf&q=Information+retrieval+system+in+library+Science&sa=X&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Information+retrieval+system+in+library+Science"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=10&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=10&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=20&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=30&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=40&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=50&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=60&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=70&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=80&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=Explain+information+retrieval+systems+in+search+engines&sca_esv=e73d2a95759f60cf&ei=VSCNabT1PI_h7_UPgPjPuAg&start=90&sa=N&sstk=Af77f_co4MwsYIJD_7ANOcb777iQeS2hZTohOpxZ1k-zmuo1fQBEnPHD8DomQowZIkX3B264VNzO6l9KVl-PpYtgvPTbSzJZTgomwA&ved=2ahUKEwj086DV2tKSAxWP8LsIHQD8E4cQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+information+retrieval+systems+in+search+engines&start=90"
+    }
+  }
+}

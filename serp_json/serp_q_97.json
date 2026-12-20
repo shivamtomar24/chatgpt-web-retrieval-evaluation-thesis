@@ -1,0 +1,403 @@
+{
+  "search_metadata": {
+    "id": "698cd56e3d3656aaa283b314",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/zmyRQCzDZej0lUS176nPkA/698cd56e3d3656aaa283b314.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/zmyRQCzDZej0lUS176nPkA/698cd56e3d3656aaa283b314.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:58 UTC",
+    "processed_at": "2026-02-11 19:15:58 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&oq=Recent+EU+tech+regulation+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/zmyRQCzDZej0lUS176nPkA/698cd56e3d3656aaa283b314.html",
+    "total_time_taken": 9.76
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent EU tech regulation news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent EU tech regulation news",
+    "total_results": 971000000,
+    "time_taken_displayed": 0.45,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "US Targets EU Online Laws, Announces Funding For 'Free ...",
+      "link": "https://www.youtube.com/watch?v=drKtUyw5fYE",
+      "thumbnail": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/CjmAfRpxN7tm4wFCwm-FwGpBElBfI1SZrCmIQOkYhK8.jpeg",
+      "channel": "Mint",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Meta Hit by EU Warning to Open WhatsApp to Rival AI Chatbots",
+      "link": "https://www.youtube.com/watch?v=TbZfDpCxHNc",
+      "thumbnail": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/VKW27lkCduahlLUihqOcOBZKRyy-oOUteFMrL8hf1wc.jpeg",
+      "channel": "Bloomberg Television",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "EU Says Meta Warning Is About Protecting Consumers",
+      "link": "https://finance.yahoo.com/video/eu-says-meta-warning-protecting-102253450.html",
+      "thumbnail": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/MuwgHzUs_i1FAuPOMEM5NnuK3gWAwFJRwJ7ra_CXcVQ.jpeg",
+      "channel": "Bloomberg",
+      "platform": "Yahoo Finance"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "MeGWVHicxZTdkqo4EICv90HWmzkj-Ls6VdSpgIHBf0Tx54bCgEEBUUAZvNt32X2pfZoNiAqOzqmp2qptywDpTne686X__Mteb61_fvvbDIKd_0ZRYRgWseti2ygi16E0P9oiauXavofMn9GRqRSQz9AFY83ozWlP09R3cOQcJ7CGdPAa0JJYSJYw6lLzjQ3x-LHxKZUig_V7pUU-in7R2BZFWht3rYO2gY1imS41iwNKc4gB-M8Fkr8okoHnAJdXseQvJeMTkWCyhBWzk9zF60UEEiAJ0jm76jzyxJFI8ToLg3ColtmTdFFh6c5WzoRiYyVsm_GHCCQR3Muj3eNk5B8rMxY3gZeEqunE50DXLcFe-urG_lsNcK3G4Oz7HLWFgSVCkNaLjO-4h1oDOLpP95YKBKwADPn9g3tmkgg_5ccKpolLSseEGZpaeuRRotbIRMmL58coceMm7fKCzQLHijYV-SiLhxOvLofdD88d7h1MoSWxs11NN3TVVOkfCbTIv1LrZ6l1Gq_Cbh5VlUNY7BbZ0hXZ5PDzJSWZ3MP2lTw7p8RJmxT66v09jMfdzaIK2HWGT5jW-wGyF30qZ2RB9jSyUCer5Nx0656aNIYE5kBI33u50-VA6p-ATH6WBGB6w4VMkr24epgjlnwcCoNezsNFEk9YlIjtZVfJS-2sxmen5KL1q-AjnmkTv_GdbyWJJht0OZCHX7gl7ZMExTOy35bJL_QQXBi9Qy6LKrSDcbtenYr2cLQX9qhR17R1bdiQj0KYouk6y290VPR_wJvptxz3GV7pK3glyH3Vb9OjufXbUfLdARllKlIK763fhhdV2m9v8MpXeOWH_TYHLwu-gJd9Bi_-BC_Mwys-hxf2rvCS4Jtcv00uQbylDLzf7rezb_TbhGHj_Mg338MGP23CEPp1ddGfdYW-JZ3kzUTR2ge1a88Gi_BzE145wZum2z_Utf7GlttBpBf2zMhAxjZ4gZOXwEDmi2fgg60Fa3f7sjVCv-DYnsvQWn3aj6rWzDlFlqmTspUN7yCMGyMNmAHQLH-32Hmo2hnt_dr8ddUer8cDCSndbuvUN8dlATd4fsxVWlKNd2oNMGtW-9M-nCpbWZnLnXY39ErKvB5MzPIfLt4tFlHobmDPnXV6otsoKwtDYduSM7M1A8MJr9NKmGzMZ95Zi25u7GixAgXHQwwpeBWDvgSmGCAACj7SVMM_MrVlXV9pqLRqokq5pqOCg4NoxzTpgr_1mNK_dSTDpQ",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=MeGWVHicxZTdkqo4EICv90HWmzkj-Ls6VdSpgIHBf0Tx54bCgEEBUUAZvNt32X2pfZoNiAqOzqmp2qptywDpTne686X__Mteb61_fvvbDIKd_0ZRYRgWseti2ygi16E0P9oiauXavofMn9GRqRSQz9AFY83ozWlP09R3cOQcJ7CGdPAa0JJYSJYw6lLzjQ3x-LHxKZUig_V7pUU-in7R2BZFWht3rYO2gY1imS41iwNKc4gB-M8Fkr8okoHnAJdXseQvJeMTkWCyhBWzk9zF60UEEiAJ0jm76jzyxJFI8ToLg3ColtmTdFFh6c5WzoRiYyVsm_GHCCQR3Muj3eNk5B8rMxY3gZeEqunE50DXLcFe-urG_lsNcK3G4Oz7HLWFgSVCkNaLjO-4h1oDOLpP95YKBKwADPn9g3tmkgg_5ccKpolLSseEGZpaeuRRotbIRMmL58coceMm7fKCzQLHijYV-SiLhxOvLofdD88d7h1MoSWxs11NN3TVVOkfCbTIv1LrZ6l1Gq_Cbh5VlUNY7BbZ0hXZ5PDzJSWZ3MP2lTw7p8RJmxT66v09jMfdzaIK2HWGT5jW-wGyF30qZ2RB9jSyUCer5Nx0656aNIYE5kBI33u50-VA6p-ATH6WBGB6w4VMkr24epgjlnwcCoNezsNFEk9YlIjtZVfJS-2sxmen5KL1q-AjnmkTv_GdbyWJJht0OZCHX7gl7ZMExTOy35bJL_QQXBi9Qy6LKrSDcbtenYr2cLQX9qhR17R1bdiQj0KYouk6y290VPR_wJvptxz3GV7pK3glyH3Vb9OjufXbUfLdARllKlIK763fhhdV2m9v8MpXeOWH_TYHLwu-gJd9Bi_-BC_Mwys-hxf2rvCS4Jtcv00uQbylDLzf7rezb_TbhGHj_Mg338MGP23CEPp1ddGfdYW-JZ3kzUTR2ge1a88Gi_BzE145wZum2z_Utf7GlttBpBf2zMhAxjZ4gZOXwEDmi2fgg60Fa3f7sjVCv-DYnsvQWn3aj6rWzDlFlqmTspUN7yCMGyMNmAHQLH-32Hmo2hnt_dr8ddUer8cDCSndbuvUN8dlATd4fsxVWlKNd2oNMGtW-9M-nCpbWZnLnXY39ErKvB5MzPIfLt4tFlHobmDPnXV6otsoKwtDYduSM7M1A8MJr9NKmGzMZ95Zi25u7GixAgXHQwwpeBWDvgSmGCAACj7SVMM_MrVlXV9pqLRqokq5pqOCg4NoxzTpgr_1mNK_dSTDpQ"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "After EU approval, what comes next for Wiz and Israeli ...",
+      "link": "https://www.calcalistech.com/ctechnews/article/s1oox2twwe",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.calcalistech.com/ctechnews/article/s1oox2twwe&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECCAQAQ",
+      "displayed_link": "https://www.calcalistech.com › CTech › News",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SSQBuTVc_ieK746DQBpybuc.jpeg",
+      "date": "11 hours ago",
+      "snippet": "The European Union's decision on Tuesday to approve Google's $32 billion acquisition of Wiz removes the largest regulatory obstacle facing ...",
+      "snippet_highlighted_words": [
+        "Google's $32 billion acquisition of Wiz"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The European Union's decision on Tuesday to approve Google's $32 billion acquisition of Wiz removes the largest regulatory obstacle facing ...",
+          "source_info_link": "https://www.calcalistech.com/ctechnews/article/s1oox2twwe",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SROAuV4Fm-91kfITfp5R5O9ov06kIb-9va3VfU6K4PZq.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.calcalistech.com/ctechnews/article/s1oox2twwe&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.calcalistech.com%2Fctechnews%2Farticle%2Fs1oox2twwe",
+      "source": "CTech"
+    },
+    {
+      "position": 2,
+      "title": "EU must simplify regulation to compete with US, China, ...",
+      "link": "https://www.reuters.com/world/china/eu-meet-belgian-castle-tackle-economic-rivalry-with-us-china-2026-02-11/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reuters.com/world/china/eu-meet-belgian-castle-tackle-economic-rivalry-with-us-china-2026-02-11/&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECCQQAQ",
+      "displayed_link": "https://www.reuters.com › world › china › eu-meet-bel...",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3Sd_E1p9nI6T6BMRbQbuM8uc.png",
+      "date": "12 hours ago",
+      "snippet": "The EU is drafting a law to set \"Made in Europe\" requirements for goods bought through public contracts, to attempt to reduce its heavy reliance ...",
+      "snippet_highlighted_words": [
+        "EU",
+        "Europe"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The EU is drafting a law to set \"Made in Europe\" requirements for goods bought through public contracts, to attempt to reduce its heavy reliance ...",
+          "source_info_link": "https://www.reuters.com/world/china/eu-meet-belgian-castle-tackle-economic-rivalry-with-us-china-2026-02-11/",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SbXbEeHzmOavgpw4I-ryYJLvcETR-hkBnZD8tL4bk8ls.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reuters.com/world/china/eu-meet-belgian-castle-tackle-economic-rivalry-with-us-china-2026-02-11/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reuters.com%2Fworld%2Fchina%2Feu-meet-belgian-castle-tackle-economic-rivalry-with-us-china-2026-02-11%2F",
+      "source": "Reuters"
+    },
+    {
+      "position": 3,
+      "title": "EU tech regulation",
+      "link": "https://www.ft.com/eu-tech-regulation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ft.com/eu-tech-regulation&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECBsQAQ",
+      "displayed_link": "https://www.ft.com › eu-tech-regulation",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3STww_ZDU5YKEj-eTFNbEIt4.png",
+      "snippet": "EU tech regulation ; February 10 2026. WhatsApp wins right to challenge €225mn EU privacy fine ; February 9 2026 · EU-US tensions over Greenland and tech are far ...",
+      "snippet_highlighted_words": [
+        "EU tech regulation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "EU tech regulation ; February 10 2026. WhatsApp wins right to challenge €225mn EU privacy fine ; February 9 2026 · EU-US tensions over Greenland and tech are far ...",
+          "source_info_link": "https://www.ft.com/eu-tech-regulation",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SXwM3cOIBAM9tyJFFsz9pAvO-IjeQ48oI-FXjH5eiZyB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ft.com/eu-tech-regulation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ft.com%2Feu-tech-regulation",
+      "source": "Financial Times"
+    },
+    {
+      "position": 4,
+      "title": "How the EU's trade 'bazooka' could hit the US tech sector",
+      "link": "https://www.computerworld.com/article/4127546/how-the-eus-trade-bazooka-could-hit-the-us-tech-sector.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.computerworld.com/article/4127546/how-the-eus-trade-bazooka-could-hit-the-us-tech-sector.html&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECBwQAQ",
+      "displayed_link": "https://www.computerworld.com › article › how-the-eu...",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SSnAtoEJDhLI2bog56d5Pxk.png",
+      "date": "3 days ago",
+      "snippet": "One possibility would be increased customs duties and additional charges on imports. The Commission could also exclude US technology companies ...",
+      "snippet_highlighted_words": [
+        "increased customs duties and additional charges on imports"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "One possibility would be increased customs duties and additional charges on imports. The Commission could also exclude US technology companies ...",
+          "source_info_link": "https://www.computerworld.com/article/4127546/how-the-eus-trade-bazooka-could-hit-the-us-tech-sector.html",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SYRm_jOPWf9JHCVB3OYx4fOZ681z9GwoVUnT4_Liatnx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.computerworld.com/article/4127546/how-the-eus-trade-bazooka-could-hit-the-us-tech-sector.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.computerworld.com%2Farticle%2F4127546%2Fhow-the-eus-trade-bazooka-could-hit-the-us-tech-sector.html",
+      "source": "Computerworld"
+    },
+    {
+      "position": 5,
+      "title": "Bird & Bird, OXYGY, and EU Commission unveil final best ...",
+      "link": "https://www.twobirds.com/en/news-and-deals/2026/global/bird-and-bird-oxygy-and-eu-commission-unveil-practices-report-for-the-european-blockchain-sandbox",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.twobirds.com/en/news-and-deals/2026/global/bird-and-bird-oxygy-and-eu-commission-unveil-practices-report-for-the-european-blockchain-sandbox&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECCkQAQ",
+      "displayed_link": "https://www.twobirds.com › news-and-deals › global",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SQ1QVTH-5YpP0EU5BQ6qn4M.png",
+      "date": "6 hours ago",
+      "snippet": "A broad range of regulatory areas were covered during the dialogues, ranging from data protection/data regulation, cyber security and the AI Act ...",
+      "snippet_highlighted_words": [
+        "regulatory",
+        "regulation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A broad range of regulatory areas were covered during the dialogues, ranging from data protection/data regulation, cyber security and the AI Act ...",
+          "source_info_link": "https://www.twobirds.com/en/news-and-deals/2026/global/bird-and-bird-oxygy-and-eu-commission-unveil-practices-report-for-the-european-blockchain-sandbox",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3ScbXEcL5PyW1TFmcGvxHp2DP_DHTJMVx9EvkEGB2voXC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.twobirds.com/en/news-and-deals/2026/global/bird-and-bird-oxygy-and-eu-commission-unveil-practices-report-for-the-european-blockchain-sandbox&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.twobirds.com%2Fen%2Fnews-and-deals%2F2026%2Fglobal%2Fbird-and-bird-oxygy-and-eu-commission-unveil-practices-report-for-the-european-blockchain-sandbox",
+      "source": "Bird & Bird"
+    },
+    {
+      "position": 6,
+      "title": "Ahead of the EU retreat, 75 European CEOs call for urgent ...",
+      "link": "https://www.digitaleurope.org/news/ahead-of-the-eu-retreat-75-european-ceos-call-for-urgent-eu-tech-investment-procurement-and-regulatory-simplification/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.digitaleurope.org/news/ahead-of-the-eu-retreat-75-european-ceos-call-for-urgent-eu-tech-investment-procurement-and-regulatory-simplification/&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECDYQAQ",
+      "displayed_link": "https://www.digitaleurope.org › news › ahead-of-the-eu...",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SVgOCLNWLJtrN8QNpdB8V_0.png",
+      "date": "5 hours ago",
+      "snippet": "Ahead of the EU retreat, 75 European CEOs call for urgent EU tech investment, procurement and regulatory simplification.",
+      "snippet_highlighted_words": [
+        "EU tech investment, procurement and regulatory simplification"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Ahead of the EU retreat, 75 European CEOs call for urgent EU tech investment, procurement and regulatory simplification.",
+          "source_info_link": "https://www.digitaleurope.org/news/ahead-of-the-eu-retreat-75-european-ceos-call-for-urgent-eu-tech-investment-procurement-and-regulatory-simplification/",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SV06QnTCqCe7BKGb0shVt5pSsMbNVMAWrL9d7vx0ak6s.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.digitaleurope.org/news/ahead-of-the-eu-retreat-75-european-ceos-call-for-urgent-eu-tech-investment-procurement-and-regulatory-simplification/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.digitaleurope.org%2Fnews%2Fahead-of-the-eu-retreat-75-european-ceos-call-for-urgent-eu-tech-investment-procurement-and-regulatory-simplification%2F",
+      "source": "DigitalEurope"
+    },
+    {
+      "position": 7,
+      "title": "AI Act | Shaping Europe's digital future - European Union",
+      "link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECDUQAQ",
+      "displayed_link": "https://digital-strategy.ec.europa.eu › policies › regulato...",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SVqD7F4JG8mv6KCblQx_BRc.png",
+      "snippet": "The AI Act is the first-ever legal framework on AI, which addresses the risks of AI and positions Europe to play a leading role globally.",
+      "snippet_highlighted_words": [
+        "Europe"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The AI Act is the first-ever legal framework on AI, which addresses the risks of AI and positions Europe to play a leading role globally.",
+          "source_info_link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SXxMqkhuIOAbqfSj2D3H9zrcnzHhjdiG9sX3nL7dwpDB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdigital-strategy.ec.europa.eu%2Fen%2Fpolicies%2Fregulatory-framework-ai",
+      "source": "Shaping Europe’s digital future"
+    },
+    {
+      "position": 8,
+      "title": "Report: EU regulations cost billions for American tech ...",
+      "link": "https://www.thecentersquare.com/national/article_ca9f6df9-94cd-4b06-bb68-9def6863ce81.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.thecentersquare.com/national/article_ca9f6df9-94cd-4b06-bb68-9def6863ce81.html&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECDQQAQ",
+      "displayed_link": "https://www.thecentersquare.com › national",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3STt-Aq3DL6BGZzAS7YtCYaU.png",
+      "date": "Jan 27, 2026",
+      "snippet": "\"European tech thrives in America's open market, but U.S. innovators are smothered by EU regulations abroad,” Nuzzo said in a statement to TCS.",
+      "snippet_highlighted_words": [
+        "European tech",
+        "EU regulations"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "\"European tech thrives in America's open market, but U.S. innovators are smothered by EU regulations abroad,” Nuzzo said in a statement to TCS.",
+          "source_info_link": "https://www.thecentersquare.com/national/article_ca9f6df9-94cd-4b06-bb68-9def6863ce81.html",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SYpoZuJ869q4DN3WIrcIb8jAU6pKdyDW7mVOR8McQ5Xs.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.thecentersquare.com/national/article_ca9f6df9-94cd-4b06-bb68-9def6863ce81.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.thecentersquare.com%2Fnational%2Farticle_ca9f6df9-94cd-4b06-bb68-9def6863ce81.html",
+      "source": "The Center Square"
+    },
+    {
+      "position": 9,
+      "title": "Don't Let Harmful EU Tech Regulations Spread Across the ...",
+      "link": "https://cei.org/opeds_articles/dont-let-harmful-eu-tech-regulations-spread-across-the-globe/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cei.org/opeds_articles/dont-let-harmful-eu-tech-regulations-spread-across-the-globe/&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQFnoECDMQAQ",
+      "displayed_link": "https://cei.org › Op-Eds/Articles",
+      "favicon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SQcinqFJFQnKGAwGr6TyUgQ.jpeg",
+      "date": "Jan 15, 2026",
+      "snippet": "The EU has already issued $800 million in fines to U.S. “gatekeepers” under the DMA. More broadly, various EU digital regulations resulted in ...",
+      "snippet_highlighted_words": [
+        "EU",
+        "EU",
+        "regulations"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The EU has already issued $800 million in fines to U.S. “gatekeepers” under the DMA. More broadly, various EU digital regulations resulted in ...",
+          "source_info_link": "https://cei.org/opeds_articles/dont-let-harmful-eu-tech-regulations-spread-across-the-globe/",
+          "icon": "https://serpapi.com/searches/698cd56e3d3656aaa283b314/images/evoErxNATLO5s3nyHzC3SX4-ws16i9Zzq8e6tuOa7VbrofMDh-0svZfS0lgU_pLi.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cei.org/opeds_articles/dont-let-harmful-eu-tech-regulations-spread-across-the-globe/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcei.org%2Fopeds_articles%2Fdont-let-harmful-eu-tech-regulations-spread-across-the-globe%2F",
+      "source": "Competitive Enterprise Institute"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Eu to block big tech from new financial data sharing system financial times",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Eu+to+block+big+tech+from+new+financial+data+sharing+system+financial+times&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Eu+to+block+big+tech+from+new+financial+data+sharing+system+financial+times"
+    },
+    {
+      "block_position": 1,
+      "query": "EU readies new investigation into Google over news publisher rankings",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=EU+readies+new+investigation+into+Google+over+news+publisher+rankings&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=EU+readies+new+investigation+into+Google+over+news+publisher+rankings"
+    },
+    {
+      "block_position": 1,
+      "query": "Google set to sign eu code of practice on development of ai",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+set+to+sign+eu+code+of+practice+on+development+of+ai&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+set+to+sign+eu+code+of+practice+on+development+of+ai"
+    },
+    {
+      "block_position": 1,
+      "query": "Eu pushes ahead with ai code of practice",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Eu+pushes+ahead+with+ai+code+of+practice&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Eu+pushes+ahead+with+ai+code+of+practice"
+    },
+    {
+      "block_position": 1,
+      "query": "Big tech news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Big+tech+news&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Big+tech+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple demands eu scrap landmark digital rules",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+demands+eu+scrap+landmark+digital+rules&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+demands+eu+scrap+landmark+digital+rules"
+    },
+    {
+      "block_position": 1,
+      "query": "Ft big tech",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Ft+big+tech&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Ft+big+tech"
+    },
+    {
+      "block_position": 1,
+      "query": "EU AI news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=EU+AI+news&sa=X&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=EU+AI+news"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=10&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8NMDegQIEBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=10&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAE",
+      "3": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=20&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAG",
+      "4": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=30&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAI",
+      "5": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=40&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAK",
+      "6": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=50&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAM",
+      "7": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=60&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAO",
+      "8": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=70&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAQ",
+      "9": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=80&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAS",
+      "10": "https://www.google.com/search?q=Recent+EU+tech+regulation+news&sca_esv=5b6dfac1f9c325dc&ei=d9WMaa_HAvCmmtkP0t-t0QI&start=90&sa=N&sstk=Af77f_d5ZEWoImnThvLJZVTBLnzEWWwRGwLDQXY9eQt8EuUxinGEWCAkU05qGDboO9do7v5cEzs8xfiRm18qhSqIg9O6wvHMlHe9bQ&ved=2ahUKEwjv3t6hk9KSAxVwkyYFHdJvKyoQ8tMDegQIEBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+EU+tech+regulation+news&start=90"
+    }
+  }
+}

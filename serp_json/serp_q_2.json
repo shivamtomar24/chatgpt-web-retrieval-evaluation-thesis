@@ -1,0 +1,477 @@
+{
+  "search_metadata": {
+    "id": "698cd2f05b92f834249a2c42",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tt9ksmyT4WPGploSoKpVHQ/698cd2f05b92f834249a2c42.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/tt9ksmyT4WPGploSoKpVHQ/698cd2f05b92f834249a2c42.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:20 UTC",
+    "processed_at": "2026-02-11 19:05:20 UTC",
+    "google_url": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&oq=contact+page+for+Siemens+Germany&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/tt9ksmyT4WPGploSoKpVHQ/698cd2f05b92f834249a2c42.html",
+    "total_time_taken": 5.15
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "contact page for Siemens Germany",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "contact page for Siemens Germany",
+    "total_results": 24400000,
+    "time_taken_displayed": 0.29,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I contact Siemens directly?",
+      "type": "featured_snippet",
+      "snippet": "Customer Care Center Please call 800-888-7436 (SIEM) and listen to existing phone prompts to route to a Customer Service Specialist who can best help you with your needs.",
+      "title": "Contact Us - Siemens Healthineers USA",
+      "link": "https://www.siemens-healthineers.com/en-us/how-can-we-help-you#:~:text=Customer%20Care%20Center&text=Please%20call%20800%2D888%2D7436,help%20you%20with%20your%20needs.",
+      "displayed_link": "https://www.siemens-healthineers.com › en-us › how-ca...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNvbnRhY3QgU2llbWVucyBkaXJlY3RseT8iLCJsayI6IkdoaGpiMjUwWVdOMElITnBaVzFsYm5NZ1pHbHlaV04wYkhrIiwiYnMiOiJjM1dPc1FyQ01CUkZjYzBrcUZnelBRcUN1cGtQc0VNcDZpVG9VSEFMN2FzSnRBa21rZUxxN0NmNEtYNmNMVFVkQktjMzNIUFB1eVFtNFU3WGtHdllRNmFWNDVtRGs4UUtsWVZjR3N4Y2VZLUN4NXBSR3ZqY191VGtUSmFwUUlNZ2JWOFd5UFByalJ1SHhvSlVzRVZUY2RXNDNrZTJvb3ZhOF9ZUGYtbDRrcEI1S3JoclVTY1FzT0t5aEVJM29XdVBfeGNGcjVqTjZOVHJPazdtWDVSc1NKZ0s3UzF4Y2dCZDlGdjdiYzh4bTlDUmQyU29fWXpoNEFNIiwiaWQiOiJmY185TktNYVoySE5wQ2xxdHNQazllY2dBY18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNvbnRhY3QgU2llbWVucyBkaXJlY3RseT8iLCJsayI6IkdoaGpiMjUwWVdOMElITnBaVzFsYm5NZ1pHbHlaV04wYkhrIiwiYnMiOiJjM1dPc1FyQ01CUkZjYzBrcUZnelBRcUN1cGtQc0VNcDZpVG9VSEFMN2FzSnRBa21rZUxxN0NmNEtYNmNMVFVkQktjMzNIUFB1eVFtNFU3WGtHdllRNmFWNDVtRGs4UUtsWVZjR3N4Y2VZLUN4NXBSR3ZqY191VGtUSmFwUUlNZ2JWOFd5UFByalJ1SHhvSlVzRVZUY2RXNDNrZTJvb3ZhOF9ZUGYtbDRrcEI1S3JoclVTY1FzT0t5aEVJM29XdVBfeGNGcjVqTjZOVHJPazdtWDVSc1NKZ0s3UzF4Y2dCZDlGdjdiYzh4bTlDUmQyU29fWXpoNEFNIiwiaWQiOiJmY185TktNYVoySE5wQ2xxdHNQazllY2dBY18xIn0%3D"
+    },
+    {
+      "question": "Where is Siemens headquarters in Germany?",
+      "type": "featured_snippet",
+      "snippet": "Today headquartered in Munich and Berlin, Siemens and its subsidiaries employ approximately 320,000 people worldwide and reported a global revenue of around €78 billion in 2023. The company is a component of the DAX and Euro Stoxx 50 stock market indices.",
+      "title": "Munich",
+      "link": "https://en.wikipedia.org/wiki/Siemens#:~:text=Today%20headquartered%20in%20Munich%20and,Stoxx%2050%20stock%20market%20indices.",
+      "displayed_link": "https://en.wikipedia.org › wiki › Siemens",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0DNl2UBprJkuAxS_lG2TIBfw0lLubb0GK_kseV0aq6Q&s",
+      "source_logo": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/jMU9Rur1EGBisq4sFHIm2sxNSECY3nMFcn45yAMms4s.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IldoZXJlIGlzIFNpZW1lbnMgaGVhZHF1YXJ0ZXJzIGluIEdlcm1hbnk/IiwibGsiOiJHaWgzYUdWeVpTQnBjeUJ6YVdWdFpXNXpJR2hsWVdSeGRXRnlkR1Z5Y3lCcGJpQm5aWEp0WVc1NSIsImJzIjoiYzNXT3NRckNNQlJGY2Mwa3FGZ3pQUXFDdXBrUHNFTXA2aVRvVUhBTDdhc0p0QWtta2VMcTdDZjRLWDZjTFRVZEJLYzMzSFBQdXlRbTRVN1hrR3ZZUTZhVjQ1bURrOFFLbFlWY0dzeGNlWS1DeDVwUkd2amNfdVRrVEphcFFJTWdiVjhXeVBQcmpSdUh4b0pVc0VWVGNkVzQza2Uyb292YThfWVBmLWw0a3BCNUtyaHJVU2NRc09LeWhFSTNvV3VQX3hjRnI1ak42TlRyT2s3bVg1UnNTSmdLN1MxeGNnQmQ5RnY3YmM4eG05Q1JkMlNvX1l6aDRBTSIsImlkIjoiZmNfOU5LTWFaMkhOcENscXRzUGs5ZWNnQWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IldoZXJlIGlzIFNpZW1lbnMgaGVhZHF1YXJ0ZXJzIGluIEdlcm1hbnk%2FIiwibGsiOiJHaWgzYUdWeVpTQnBjeUJ6YVdWdFpXNXpJR2hsWVdSeGRXRnlkR1Z5Y3lCcGJpQm5aWEp0WVc1NSIsImJzIjoiYzNXT3NRckNNQlJGY2Mwa3FGZ3pQUXFDdXBrUHNFTXA2aVRvVUhBTDdhc0p0QWtta2VMcTdDZjRLWDZjTFRVZEJLYzMzSFBQdXlRbTRVN1hrR3ZZUTZhVjQ1bURrOFFLbFlWY0dzeGNlWS1DeDVwUkd2amNfdVRrVEphcFFJTWdiVjhXeVBQcmpSdUh4b0pVc0VWVGNkVzQza2Uyb292YThfWVBmLWw0a3BCNUtyaHJVU2NRc09LeWhFSTNvV3VQX3hjRnI1ak42TlRyT2s3bVg1UnNTSmdLN1MxeGNnQmQ5RnY3YmM4eG05Q1JkMlNvX1l6aDRBTSIsImlkIjoiZmNfOU5LTWFaMkhOcENscXRzUGs5ZWNnQWNfMSJ9"
+    },
+    {
+      "question": "What is the email format for Siemens?",
+      "type": "featured_snippet",
+      "snippet": "The Siemens Ltd Email ID Format might be firstname@new.siemens.com, lastname@new.siemens.com, or firstname.lastname@new.siemens.com. This company has its headquarters in Mumbai, Maharashtra , and has a strength of 5000 & Above employees.",
+      "title": "Siemens Ltd Email ID Format | Official Contacts - SalezShark",
+      "link": "https://www.salezshark.com/company/siemens-ltd#:~:text=The%20Siemens%20Ltd%20Email%20ID,strength%20of%205000%20%26%20Above%20employees.",
+      "displayed_link": "https://www.salezshark.com › company › siemens-ltd",
+      "source_logo": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/jMU9Rur1EGBisq4sFHIm2i2taEFriZRe5qo1g7n44ts.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGVtYWlsIGZvcm1hdCBmb3IgU2llbWVucz8iLCJsayI6IkdoZHphV1Z0Wlc1eklHVnRZV2xzSUdsa0lHWnZjbTFoZEEiLCJicyI6ImMzV09zUXJDTUJSRmNjMGtxRmd6UFFxQ3Vwa1BzRU1wNmlUb1VIQUw3YXNKdEFrbWtlTHE3Q2Y0S1g2Y0xUVWRCS2MzM0hQUHV5UW00VTdYa0d2WVE2YVY0NW1EazhRS2xZVmNHc3hjZVktQ3g1cFJHdmpjX3VUa1RKYXBRSU1nYlY4V3lQUHJqUnVIeG9KVXNFVlRjZFc0M2tlMm9vdmE4X1lQZi1sNGtwQjVLcmhyVVNjUXNPS3loRUkzb1d1UF94Y0ZyNWpONk5Uck9rN21YNVJzU0pnSzdTMXhjZ0JkOUZ2N2JjOHhtOUNSZDJTb19Zemg0QU0iLCJpZCI6ImZjXzlOS01hWjJITnBDbHF0c1BrOWVjZ0FjXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGVtYWlsIGZvcm1hdCBmb3IgU2llbWVucz8iLCJsayI6IkdoZHphV1Z0Wlc1eklHVnRZV2xzSUdsa0lHWnZjbTFoZEEiLCJicyI6ImMzV09zUXJDTUJSRmNjMGtxRmd6UFFxQ3Vwa1BzRU1wNmlUb1VIQUw3YXNKdEFrbWtlTHE3Q2Y0S1g2Y0xUVWRCS2MzM0hQUHV5UW00VTdYa0d2WVE2YVY0NW1EazhRS2xZVmNHc3hjZVktQ3g1cFJHdmpjX3VUa1RKYXBRSU1nYlY4V3lQUHJqUnVIeG9KVXNFVlRjZFc0M2tlMm9vdmE4X1lQZi1sNGtwQjVLcmhyVVNjUXNPS3loRUkzb1d1UF94Y0ZyNWpONk5Uck9rN21YNVJzU0pnSzdTMXhjZ0JkOUZ2N2JjOHhtOUNSZDJTb19Zemg0QU0iLCJpZCI6ImZjXzlOS01hWjJITnBDbHF0c1BrOWVjZ0FjXzEifQ%3D%3D"
+    },
+    {
+      "question": "Who is the CEO of Siemens Germany?",
+      "type": "featured_snippet",
+      "snippet": "Roland Busch – President and CEO of Siemens AG | LinkedIn.",
+      "title": "Roland Busch",
+      "link": "https://de.linkedin.com/in/buschroland#:~:text=Roland%20Busch%20%E2%80%93%20President%20and%20CEO%20of%20Siemens%20AG%20%7C%20LinkedIn",
+      "displayed_link": "https://de.linkedin.com › buschroland",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_AXyDF8vsHQ_BvqT7nDwgC5VogQTwdsNndWs1iAH0Xw&s",
+      "source_logo": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/jMU9Rur1EGBisq4sFHIm2v4SJHIRcvsVQjnvbhBG6Zw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IldobyBpcyB0aGUgQ0VPIG9mIFNpZW1lbnMgR2VybWFueT8iLCJsayI6IkdoTnphV1Z0Wlc1eklHTmxieUJuWlhKdFlXNTUiLCJicyI6ImMzV09zUXJDTUJSRmNjMGtxRmd6UFFxQ3Vwa1BzRU1wNmlUb1VIQUw3YXNKdEFrbWtlTHE3Q2Y0S1g2Y0xUVWRCS2MzM0hQUHV5UW00VTdYa0d2WVE2YVY0NW1EazhRS2xZVmNHc3hjZVktQ3g1cFJHdmpjX3VUa1RKYXBRSU1nYlY4V3lQUHJqUnVIeG9KVXNFVlRjZFc0M2tlMm9vdmE4X1lQZi1sNGtwQjVLcmhyVVNjUXNPS3loRUkzb1d1UF94Y0ZyNWpONk5Uck9rN21YNVJzU0pnSzdTMXhjZ0JkOUZ2N2JjOHhtOUNSZDJTb19Zemg0QU0iLCJpZCI6ImZjXzlOS01hWjJITnBDbHF0c1BrOWVjZ0FjXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1NYZGpaRVpMYW5ONFprbFBkMGwwT0ZsWWNuRlVZVEZ2TjJsUldtWjJhVXB4Y0Y4M09EQnNWVlJMZUdWWFkxb3hla1JOTmpOVFJXeEpiWGhuT1hwcVVYSkJTbFZ2ZUhOQmNFRlhOSGMwVkZKRGVGTjRRVll5TFhNMlp4SVhPVTVMVFdGYU1raE9jRU5zY1hSelVHczVaV05uUVdNYUlrRktTMHhHYlVsME1GUmxWRU5NZGtsbk1HZDVZM0F6TWpkcVJXRk9XVGhNY1ZFIiwiZmN2IjoiMyIsImVpIjoiOU5LTWFaMkhOcENscXRzUGs5ZWNnQWMiLCJxYyI6IkNpQmpiMjUwWVdOMElIQmhaMlVnWm05eUlITnBaVzFsYm5NZ1oyVnliV0Z1ZVJBQWZTelhTRDgiLCJxdWVzdGlvbiI6IldobyBpcyB0aGUgQ0VPIG9mIFNpZW1lbnMgR2VybWFueT8iLCJsayI6IkdoTnphV1Z0Wlc1eklHTmxieUJuWlhKdFlXNTUiLCJicyI6ImMzV09zUXJDTUJSRmNjMGtxRmd6UFFxQ3Vwa1BzRU1wNmlUb1VIQUw3YXNKdEFrbWtlTHE3Q2Y0S1g2Y0xUVWRCS2MzM0hQUHV5UW00VTdYa0d2WVE2YVY0NW1EazhRS2xZVmNHc3hjZVktQ3g1cFJHdmpjX3VUa1RKYXBRSU1nYlY4V3lQUHJqUnVIeG9KVXNFVlRjZFc0M2tlMm9vdmE4X1lQZi1sNGtwQjVLcmhyVVNjUXNPS3loRUkzb1d1UF94Y0ZyNWpONk5Uck9rN21YNVJzU0pnSzdTMXhjZ0JkOUZ2N2JjOHhtOUNSZDJTb19Zemg0QU0iLCJpZCI6ImZjXzlOS01hWjJITnBDbHF0c1BrOWVjZ0FjXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "R9cBOHicxZbdkqo4EICv90GWmzmK_6NTRW0FRERERR0dvbEgYORPkKDouTvvstf7QPs0GxAVHJ2tqdqqbYsQ0p3upPOly19_OubW_vu3vzZh6OM3mo6iqIg8DzlGEXoureLTFtJrz8EB3PxxOjBVCmKmRBkm0xpIsrqsdAc-5-xCPLJbBkQAUskUZqWp2LCIx6OF6RVNGvv3apt8FHHR2BbFkjrt23vV4pvFSqncKg5p1SUG4D8XnjyiSJoOB7i8iiWPkrRPROGTKayYHeQuXi8ikABJEOnsSnrkiSOR4nk2AtFoVWF_KhcVuredZEKxsRnf28QfIlDEe9uHqz977DxWPozJXzZUSwc-B7ouiZfTrhf7bzfBNRvDs-9z1DYCtsiDNF-k7SIZtof8WAFPhOUBKwBj0j1yz0wS6cw70xkqEZe0jggzJVoLyKtMm3ADk06AY5S4aavkddbtYG5LpmDrsm0GM7j92NfN8LA6WgoNNWLneKpu6KvNqvQjgRbiK7U4S63bLAj-4lSb7aNiv8iWr8gmh59PKdnJPWxfybNzSpz0SKKv3rtR3Po3ixpgzQyffJrvB8he9KmckQXZ08hCncya5Ibb99SkMRSwAELal3Ony4HUPwGZ_GwF8OkNFzKblOPsIY5YduJQCMg5DxdJPCFRIbaXVSWd-lmNzk7JRRvUwDEe6RG_8Z1vJxtNFuhxIA-_cNs0JhsUz8h-W97_Rc-DC6N3yGVR5Z1w2mvU5qIzGu-EHWw2VNWsj5qTgxClaHqu9o2KCv8PeDP1luM-w6t8Ba_Cc1_V2_RobvV2nHxLIKNMRUnhvdXb6KJKV3ODd3KFd_Kw3ubgZcEX8LLP4EWf4OXz8IrP4eXlK7wkuJWrt8kliJeUgffb9fbjG_U2Ydg4v_LFd2-hp0W4-2oKOoCij_hOlds0Po6dV6Gx6L6XBw-K8NoN31Td-bEy9Te20gtPOrVjoLcNVRi--CoyXtZe8DIxDdfY4hfBCFx1e6JcJ_CYkvpakLz-sFMIBdwNgsIQFMCSO_Vl-ScXROpyHe2ay6i5rC84uDMCU6rPOF1b6FZ1HvSbQzQwav1T6PtVydcme20nzY9T05JmM_i6HfgFxK3G1mY4qGnlthFFS33MLjeNxkhRBXBAliS7mrlzPsSwwJei5ba9UJJ1YeY0i95DpaVvPEy5qo4Npky5AWRI5msIDBQwJ3-dAKAwVFcGPjB1raGvVVhet2C1Utch5aLw5DO1MoW3AVP-B1_Px3g",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=R9cBOHicxZbdkqo4EICv90GWmzmK_6NTRW0FRERERR0dvbEgYORPkKDouTvvstf7QPs0GxAVHJ2tqdqqbYsQ0p3upPOly19_OubW_vu3vzZh6OM3mo6iqIg8DzlGEXoureLTFtJrz8EB3PxxOjBVCmKmRBkm0xpIsrqsdAc-5-xCPLJbBkQAUskUZqWp2LCIx6OF6RVNGvv3apt8FHHR2BbFkjrt23vV4pvFSqncKg5p1SUG4D8XnjyiSJoOB7i8iiWPkrRPROGTKayYHeQuXi8ikABJEOnsSnrkiSOR4nk2AtFoVWF_KhcVuredZEKxsRnf28QfIlDEe9uHqz977DxWPozJXzZUSwc-B7ouiZfTrhf7bzfBNRvDs-9z1DYCtsiDNF-k7SIZtof8WAFPhOUBKwBj0j1yz0wS6cw70xkqEZe0jggzJVoLyKtMm3ADk06AY5S4aavkddbtYG5LpmDrsm0GM7j92NfN8LA6WgoNNWLneKpu6KvNqvQjgRbiK7U4S63bLAj-4lSb7aNiv8iWr8gmh59PKdnJPWxfybNzSpz0SKKv3rtR3Po3ixpgzQyffJrvB8he9KmckQXZ08hCncya5Ibb99SkMRSwAELal3Ony4HUPwGZ_GwF8OkNFzKblOPsIY5YduJQCMg5DxdJPCFRIbaXVSWd-lmNzk7JRRvUwDEe6RG_8Z1vJxtNFuhxIA-_cNs0JhsUz8h-W97_Rc-DC6N3yGVR5Z1w2mvU5qIzGu-EHWw2VNWsj5qTgxClaHqu9o2KCv8PeDP1luM-w6t8Ba_Cc1_V2_RobvV2nHxLIKNMRUnhvdXb6KJKV3ODd3KFd_Kw3ubgZcEX8LLP4EWf4OXz8IrP4eXlK7wkuJWrt8kliJeUgffb9fbjG_U2Ydg4v_LFd2-hp0W4-2oKOoCij_hOlds0Po6dV6Gx6L6XBw-K8NoN31Td-bEy9Te20gtPOrVjoLcNVRi--CoyXtZe8DIxDdfY4hfBCFx1e6JcJ_CYkvpakLz-sFMIBdwNgsIQFMCSO_Vl-ScXROpyHe2ay6i5rC84uDMCU6rPOF1b6FZ1HvSbQzQwav1T6PtVydcme20nzY9T05JmM_i6HfgFxK3G1mY4qGnlthFFS33MLjeNxkhRBXBAliS7mrlzPsSwwJei5ba9UJJ1YeY0i95DpaVvPEy5qo4Npky5AWRI5msIDBQwJ3-dAKAwVFcGPjB1raGvVVhet2C1Utch5aLw5DO1MoW3AVP-B1_Px3g"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Contact - Siemens Global",
+      "link": "https://www.siemens.com/global/en/general/contact.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens.com/global/en/general/contact.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECBgQAQ",
+      "displayed_link": "https://www.siemens.com › global › general › contact",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UDqswA-oTjEdZiGcG2aNeiU.jpeg",
+      "snippet": "Hotline. International (English): +49 (89) 3803 5491* Germany (German): +49 (800) 225 53 36** * Charges vary depending on service provider and country/region ** ...",
+      "snippet_highlighted_words": [
+        "Germany (German): +49 (800) 225 53 36"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Hotline. International (English): +49 (89) 3803 5491* Germany (German): +49 (800) 225 53 36** * Charges vary depending on service provider and country/region ** ...",
+          "source_info_link": "https://www.siemens.com/global/en/general/contact.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UBdqPH8_gmREY15gIpUtSKBeOUdJAbsqFhy62afKJMCa.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens.com/global/en/general/contact.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens.com%2Fglobal%2Fen%2Fgeneral%2Fcontact.html",
+      "source": "Siemens"
+    },
+    {
+      "position": 2,
+      "title": "Legal information - Siemens Global",
+      "link": "https://www.siemens.com/global/en/general/legal.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens.com/global/en/general/legal.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECBkQAQ",
+      "displayed_link": "https://www.siemens.com › global › general › legal",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UMfNg1Lu-4Ex_xQr1Kck_Wk.jpeg",
+      "snippet": "Corporate Headquarters: Siemens Aktiengesellschaft Werner-von-Siemens-Straße 1 80333 Munich Germany contact@siemens.com Tel. +49 (89) 3803 5491",
+      "snippet_highlighted_words": [
+        "Siemens",
+        "Siemens",
+        "Germany contact",
+        "siemens",
+        "Tel. +49 (89) 3803 5491"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Corporate Headquarters: Siemens Aktiengesellschaft Werner-von-Siemens-Straße 1 80333 Munich Germany contact@siemens.com Tel. +49 (89) 3803 5491",
+          "source_info_link": "https://www.siemens.com/global/en/general/legal.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UGgx0EyS2-JlfwM9N27QneATLaODshcH2fh61CMPcw8f.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens.com/global/en/general/legal.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens.com%2Fglobal%2Fen%2Fgeneral%2Flegal.html",
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Siemens+Germany&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ5t4CegQIGxAB"
+      },
+      "source": "Siemens"
+    },
+    {
+      "position": 3,
+      "title": "Contact",
+      "link": "https://www.siemens-energy.com/us/en/home/contact.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens-energy.com/us/en/home/contact.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECDsQAQ",
+      "displayed_link": "https://www.siemens-energy.com › home › contact",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UPB7Yqv-TWxpmTaW0RDLewY.png",
+      "snippet": "For general questions, technical or sales support, our support team is available 24/7 to assist you in English, Spanish, and German. icon. support@siemens- ...",
+      "snippet_highlighted_words": [
+        "available 24/7"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "For general questions, technical or sales support, our support team is available 24/7 to assist you in English, Spanish, and German. icon. support@siemens- ...",
+          "source_info_link": "https://www.siemens-energy.com/us/en/home/contact.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UBYqjcif0OKqPAxAvfEDWPR-W53i8v6724cC_TCRc27M.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens-energy.com/us/en/home/contact.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens-energy.com%2Fus%2Fen%2Fhome%2Fcontact.html",
+      "source": "Siemens Energy"
+    },
+    {
+      "position": 4,
+      "title": "Contact us",
+      "link": "https://new.siemens.com/us/en/products/services/digital-enterprise-services/contact-us.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://new.siemens.com/us/en/products/services/digital-enterprise-services/contact-us.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECEMQAQ",
+      "displayed_link": "https://new.siemens.com › digital-enterprise-services › c...",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UCzqBy5w_fCK6zSrNPWqYrw.jpeg",
+      "snippet": "Get immediate support 24/7 from the Industry Customer Care Center! Phone: (800) 333-7421 Email: helpline.sii@siemens.com",
+      "snippet_highlighted_words": [
+        "800) 333-7421"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Get immediate support 24/7 from the Industry Customer Care Center! Phone: (800) 333-7421 Email: helpline.sii@siemens.com",
+          "source_info_link": "https://new.siemens.com/us/en/products/services/digital-enterprise-services/contact-us.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UFrV_sFh6T9uv2ywvU1se8scAKdnJEhVAvu7A6-CVPBg.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://new.siemens.com/us/en/products/services/digital-enterprise-services/contact-us.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnew.siemens.com%2Fus%2Fen%2Fproducts%2Fservices%2Fdigital-enterprise-services%2Fcontact-us.html",
+      "missing": [
+        "Germany"
+      ],
+      "must_include": {
+        "word": "Germany",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+page+for+Siemens+%22Germany%22&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ5t4CegQIWRAB"
+      },
+      "source": "Siemens"
+    },
+    {
+      "position": 5,
+      "title": "Contact Us - Siemens Healthineers USA",
+      "link": "https://www.siemens-healthineers.com/en-us/how-can-we-help-you",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens-healthineers.com/en-us/how-can-we-help-you&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECDoQAQ",
+      "displayed_link": "https://www.siemens-healthineers.com › en-us › how-ca...",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UP7TpVVYWPDnykJYkndBTcg.png",
+      "snippet": "Call 800-888-7436 (SIEM) and listen to existing phone prompts to route to a Customer Service Specialist who can best help you with your needs.",
+      "snippet_highlighted_words": [
+        "800-888-7436"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Call 800-888-7436 (SIEM) and listen to existing phone prompts to route to a Customer Service Specialist who can best help you with your needs.",
+          "source_info_link": "https://www.siemens-healthineers.com/en-us/how-can-we-help-you",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UM61JT4X9YDaKROANciaKjbrWHUnV54eVjPeDlsJ8Zqb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens-healthineers.com/en-us/how-can-we-help-you&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens-healthineers.com%2Fen-us%2Fhow-can-we-help-you",
+      "source": "Siemens Healthineers"
+    },
+    {
+      "position": 6,
+      "title": "Contact",
+      "link": "https://www.siemens-stiftung.org/en/contact/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens-stiftung.org/en/contact/&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECDkQAQ",
+      "displayed_link": "https://www.siemens-stiftung.org › contact",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UK2bm_4vNJJNYQbhwZajqAM.png",
+      "snippet": "Feel free to email us at info@siemens-stiftung.org or use the form below. For direct inquiries, you can find the appropriate contacts on our team page.",
+      "snippet_highlighted_words": [
+        "info@siemens-stiftung.org"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Feel free to email us at info@siemens-stiftung.org or use the form below. For direct inquiries, you can find the appropriate contacts on our team page.",
+          "source_info_link": "https://www.siemens-stiftung.org/en/contact/",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UHtHFK1h28tIlRBbXRQ0hMTCO5XTYRgMwK82agcczkCS.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens-stiftung.org/en/contact/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens-stiftung.org%2Fen%2Fcontact%2F",
+      "source": "Siemens Stiftung"
+    },
+    {
+      "position": 7,
+      "title": "Contact Siemens Customer Service - PissedConsumer",
+      "link": "https://siemens.pissedconsumer.com/customer-service.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://siemens.pissedconsumer.com/customer-service.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECDwQAQ",
+      "displayed_link": "https://siemens.pissedconsumer.com › customer-service",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UMTKtVhCcEGfw_Iyj7u-ycw.png",
+      "date": "Jul 18, 2025",
+      "snippet": "The best phone number to call Siemens is 498002255336. 50% of consumers used this number to address their issues and concerns.",
+      "about_this_result": {
+        "source": {
+          "description": "The best phone number to call Siemens is 498002255336. 50% of consumers used this number to address their issues and concerns.",
+          "source_info_link": "https://siemens.pissedconsumer.com/customer-service.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UJ-imVJ1lXl6ChB7sUptzffdAfaAhLdwT_e4ti70iYov.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://siemens.pissedconsumer.com/customer-service.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsiemens.pissedconsumer.com%2Fcustomer-service.html",
+      "source": "PissedConsumer"
+    },
+    {
+      "position": 8,
+      "title": "Contact our Press Team",
+      "link": "https://www.siemens.com/global/en/general/contact/press.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens.com/global/en/general/contact/press.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECEEQAQ",
+      "displayed_link": "https://www.siemens.com › global › general › press",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UFbEBGAi7TU7Y4bQCwVna14.jpeg",
+      "snippet": "Corporate Topics ; Richard Speich. Politics & History; Head of Corporate Media Relations Tel: +49 (173) 1758319 richard.speich@siemens.com ; Jil Huber. Head of ...",
+      "snippet_highlighted_words": [
+        "siemens"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Corporate Topics ; Richard Speich. Politics & History; Head of Corporate Media Relations Tel: +49 (173) 1758319 richard.speich@siemens.com ; Jil Huber. Head of ...",
+          "source_info_link": "https://www.siemens.com/global/en/general/contact/press.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UAWHMhLonjthdrEc-jBn-1HdoDH_wdsWPrcohNINg7Zr.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens.com/global/en/general/contact/press.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens.com%2Fglobal%2Fen%2Fgeneral%2Fcontact%2Fpress.html",
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Siemens+Germany&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ5t4CegQIWhAB"
+      },
+      "source": "Siemens"
+    },
+    {
+      "position": 9,
+      "title": "Legal Corporate Information",
+      "link": "https://www.siemens-energy.com/us/en/home/general/corporate-information.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens-energy.com/us/en/home/general/corporate-information.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECD0QAQ",
+      "displayed_link": "https://www.siemens-energy.com › home › general › co...",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UBznIE6MXz01VvhCxOM7Q-Y.png",
+      "snippet": "Corporate Information. Siemens Energy Global GmbH & Co. KG. Registered office: Munich, Germany. Commercial registry: Munich, HRA 111200.",
+      "snippet_highlighted_words": [
+        "Registered office: Munich, Germany"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Corporate Information. Siemens Energy Global GmbH & Co. KG. Registered office: Munich, Germany. Commercial registry: Munich, HRA 111200.",
+          "source_info_link": "https://www.siemens-energy.com/us/en/home/general/corporate-information.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UK70Fx_qkutehXInmApyFM8KtxRqcf_edgzDaqX-seco.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens-energy.com/us/en/home/general/corporate-information.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens-energy.com%2Fus%2Fen%2Fhome%2Fgeneral%2Fcorporate-information.html",
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Siemens+Germany&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ5t4CegQIUhAB"
+      },
+      "source": "Siemens Energy"
+    },
+    {
+      "position": 10,
+      "title": "Contact - Siemens Global",
+      "link": "https://www.siemens.com/global/en/products/buildings/contact.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.siemens.com/global/en/products/buildings/contact.html&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQFnoECD4QAQ",
+      "displayed_link": "https://www.siemens.com › global › products › buildings",
+      "favicon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UPOTHv7dYI3rU4hPS9Q25oQ.jpeg",
+      "snippet": "Find Siemens contact centers worldwide, get technical support, and submit inquiries for countries not listed in our comprehensive global directory.",
+      "snippet_highlighted_words": [
+        "Siemens contact centers worldwide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find Siemens contact centers worldwide, get technical support, and submit inquiries for countries not listed in our comprehensive global directory.",
+          "source_info_link": "https://www.siemens.com/global/en/products/buildings/contact.html",
+          "icon": "https://serpapi.com/searches/698cd2f05b92f834249a2c42/images/zKmpIb60lOE8lqLKkQl-UJJpx9L4iabJ8o-34x89sF9kyrFl9QNZ4ontGbW1-xtL.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.siemens.com/global/en/products/buildings/contact.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.siemens.com%2Fglobal%2Fen%2Fproducts%2Fbuildings%2Fcontact.html",
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=contact+%22page%22+for+Siemens+Germany&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ5t4CegQIURAB"
+      },
+      "source": "Siemens"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Contact page for siemens germany phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Contact+page+for+siemens+germany+phone+number&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Contact+page+for+siemens+germany+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Contact page for siemens germany email",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Contact+page+for+siemens+germany+email&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Contact+page+for+siemens+germany+email"
+    },
+    {
+      "block_position": 1,
+      "query": "Contact page for siemens germany email address",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Contact+page+for+siemens+germany+email+address&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Contact+page+for+siemens+germany+email+address"
+    },
+    {
+      "block_position": 1,
+      "query": "Siemens contact email",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Siemens+contact+email&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Siemens+contact+email"
+    },
+    {
+      "block_position": 1,
+      "query": "Siemens hr email address",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Siemens+hr+email+address&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Siemens+hr+email+address"
+    },
+    {
+      "block_position": 1,
+      "query": "Contact page for siemens germany contact number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Contact+page+for+siemens+germany+contact+number&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Contact+page+for+siemens+germany+contact+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Siemens customer service phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Siemens+customer+service+phone+number&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Siemens+customer+service+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Siemens address germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Siemens+address+germany&sa=X&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Siemens+address+germany"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=10&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8NMDegQIFRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=10&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAE",
+      "3": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=20&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAG",
+      "4": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=30&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAI",
+      "5": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=40&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAK",
+      "6": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=50&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAM",
+      "7": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=60&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAO",
+      "8": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=70&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAQ",
+      "9": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=80&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAS",
+      "10": "https://www.google.com/search?q=contact+page+for+Siemens+Germany&sca_esv=5b6dfac1f9c325dc&ei=9NKMaZ2HNpClqtsPk9ecgAc&start=90&sa=N&sstk=Af77f_dMaCQoTFxR58Dq7O-zHNuccmuO8YHEMUc3tLWMNVVW6ddRFMLqwEy5kAIZDzx4uuO0nQAo2jWgWvCl15JZMd9PF8V3p0kV_g&ved=2ahUKEwid0cTvkNKSAxWQkmoFHZMrB3AQ8tMDegQIFRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contact+page+for+Siemens+Germany&start=90"
+    }
+  }
+}

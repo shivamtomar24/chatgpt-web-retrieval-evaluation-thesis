@@ -1,0 +1,251 @@
+{
+  "search_metadata": {
+    "id": "698cd30c55ba657e407ad40c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6SCxaUxGicrUq4l1cT-gmA/698cd30c55ba657e407ad40c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/6SCxaUxGicrUq4l1cT-gmA/698cd30c55ba657e407ad40c.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:48 UTC",
+    "processed_at": "2026-02-11 19:05:48 UTC",
+    "google_url": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&oq=investor+relations+page+of+Deutsche+Telekom&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/6SCxaUxGicrUq4l1cT-gmA/698cd30c55ba657e407ad40c.html",
+    "total_time_taken": 2.56
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "investor relations page of Deutsche Telekom",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "investor relations page of Deutsche Telekom",
+    "total_results": 216000,
+    "time_taken_displayed": 0.39,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "v6VxJHicxZbbjqpIFIav50HGG7ciCt3aCZkUJSiKB7an7r4xWGCBINgUinq332VeYF5nnmYKRAVbe9LJJLMMBdRa9a86fKz460_X9py_f_vLCsMNeWGYKIrK2Pexa5aRv2Z0cvAQs_RdEiDrj8NOqBUQESoF0xaa4aCnG6tXODjKmzo3fPaXKgdIIRkizBc6MVdUcb8izJyhjfN7rUlfyqRsemWloo9VZ6uvpHq5WmEb5QGjr2kA-M9Nopei0EaGAOZdIr20pH1gmpQMEZVsJzyrnq1FEyRJuiep7j0lSDPF4xwMouG8Kh61swvfxo4yqcQ4TOpY8YsCNOU29u7sT4ryfefdnNJ5QVza8TnRNbaXPvixfrMOLrsxOGmfsjYxcBQJpPtF2zbuoeZA-qmBByZKQGwBc9Tew0chickzeTzFFSrJGJgyU2EWAb2xjI0slDwEJEYJjhsVXyKT6cLXvMHQnHhaeOCtt-3YIXPjSdcYtKBxrq8bpjG35pUfCbSIXKglWWrX9VJr83bgptuorJZF9oJscvj5LaUruYXtK3t0TolIh270Rb0dxe3mGsEB0c7wKaX7fQfZsz-1E7IgexpZqJNRo1x385aaNIcG3kArfe7lTheCVJ-CTH-OBqT0C29lFtmLdw9DGinHqTDo5RTOlihhRaOx51klD_zJjU-i9EPrc2Af93SoLkxSxwtNJuhDkIe_dV00oQtUTsh-2yb_4pfAmdEb5LKotj4W9myK1anJdbSgLvc99a16dAGrjrUUTX-9-EZFRf8HvJl6C-FneLWv4NUk-FW9TY_mWm9_Ju9dkHGmpqXwXuttdHals7nCO7rAO7pbb3PwiuALeMVH8OJP8Ep5eJXH8Eq9C7w0-SpXb5OPIJ5SBt5v19vXb9TbhGHzdMsX3-0KPyzC8ususpFTGhz4nQsDdkZWpX7JDBo7D3wuwst1-KIb7o-5bbyI1U54MAofgu3tTBL6QTEwXT20fY8UNzo2i_6y2DS3IUGWWRybrun468LaDXyhovMzuO7r09dxJPKqvZGn7-5xLNvheNc-YkXt8Vpn5JGnUK6ZzZ4m2fasF8HBnnVtrrHbPte7YDPDzRUfVI2JVOrq6ubY6Q-7cIned0tYq3LD4F3Hk8axY-1wEE40x0K6VN-_86oJJem5zR5nKo2efIz6FiuDZF70zxMWkTGoE0OpFNYBEiBQOAf0NdDCAAFQIEifm2Qn8IsnY6kjdtlAtSpvoMIah4eNwLEF4gUC-w-glMge",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=v6VxJHicxZbbjqpIFIav50HGG7ciCt3aCZkUJSiKB7an7r4xWGCBINgUinq332VeYF5nnmYKRAVbe9LJJLMMBdRa9a86fKz460_X9py_f_vLCsMNeWGYKIrK2Pexa5aRv2Z0cvAQs_RdEiDrj8NOqBUQESoF0xaa4aCnG6tXODjKmzo3fPaXKgdIIRkizBc6MVdUcb8izJyhjfN7rUlfyqRsemWloo9VZ6uvpHq5WmEb5QGjr2kA-M9Nopei0EaGAOZdIr20pH1gmpQMEZVsJzyrnq1FEyRJuiep7j0lSDPF4xwMouG8Kh61swvfxo4yqcQ4TOpY8YsCNOU29u7sT4ryfefdnNJ5QVza8TnRNbaXPvixfrMOLrsxOGmfsjYxcBQJpPtF2zbuoeZA-qmBByZKQGwBc9Tew0chickzeTzFFSrJGJgyU2EWAb2xjI0slDwEJEYJjhsVXyKT6cLXvMHQnHhaeOCtt-3YIXPjSdcYtKBxrq8bpjG35pUfCbSIXKglWWrX9VJr83bgptuorJZF9oJscvj5LaUruYXtK3t0TolIh270Rb0dxe3mGsEB0c7wKaX7fQfZsz-1E7IgexpZqJNRo1x385aaNIcG3kArfe7lTheCVJ-CTH-OBqT0C29lFtmLdw9DGinHqTDo5RTOlihhRaOx51klD_zJjU-i9EPrc2Af93SoLkxSxwtNJuhDkIe_dV00oQtUTsh-2yb_4pfAmdEb5LKotj4W9myK1anJdbSgLvc99a16dAGrjrUUTX-9-EZFRf8HvJl6C-FneLWv4NUk-FW9TY_mWm9_Ju9dkHGmpqXwXuttdHals7nCO7rAO7pbb3PwiuALeMVH8OJP8Ep5eJXH8Eq9C7w0-SpXb5OPIJ5SBt5v19vXb9TbhGHzdMsX3-0KPyzC8ususpFTGhz4nQsDdkZWpX7JDBo7D3wuwst1-KIb7o-5bbyI1U54MAofgu3tTBL6QTEwXT20fY8UNzo2i_6y2DS3IUGWWRybrun468LaDXyhovMzuO7r09dxJPKqvZGn7-5xLNvheNc-YkXt8Vpn5JGnUK6ZzZ4m2fasF8HBnnVtrrHbPte7YDPDzRUfVI2JVOrq6ubY6Q-7cIned0tYq3LD4F3Hk8axY-1wEE40x0K6VN-_86oJJem5zR5nKo2efIz6FiuDZF70zxMWkTGoE0OpFNYBEiBQOAf0NdDCAAFQIEifm2Qn8IsnY6kjdtlAtSpvoMIah4eNwLEF4gUC-w-glMge"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Investor Relations",
+      "link": "https://www.telekom.com/en/investor-relations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.telekom.com/en/investor-relations&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECBcQAQ",
+      "displayed_link": "https://www.telekom.com › investor-relations",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXZvEWyuxWUGuy3Q1CgSCtJU.png",
+      "snippet": "Deutsche Telekom's Shareholders' Meeting will be held in Bonn on April 1, 2026. Information and documents at a glance. More Information.",
+      "snippet_highlighted_words": [
+        "Deutsche Telekom's Shareholders' Meeting will be held in Bonn on April 1, 2026"
+      ],
+      "source": "Deutsche Telekom"
+    },
+    {
+      "position": 2,
+      "title": "Financial Results",
+      "link": "https://www.telekom.com/en/investor-relations/publications/financial-results",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.telekom.com/en/investor-relations/publications/financial-results&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECBkQAQ",
+      "displayed_link": "https://www.telekom.com › publications › financial-res...",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXdfb_OIG37p8Nngk-S2o-Mw.png",
+      "snippet": "Contact us! Picture Contact. Investor Relations. Deutsche Telekom. investor.relations@telekom.de · +49 228 181‐88880 · +49 228 181‐88899 · vCard.",
+      "snippet_highlighted_words": [
+        "Investor Relations"
+      ],
+      "source": "Deutsche Telekom"
+    },
+    {
+      "position": 3,
+      "title": "Investor presentation",
+      "link": "https://www.telekom.com/en/investor-relations/publications/investor-presentation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.telekom.com/en/investor-relations/publications/investor-presentation&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECBoQAQ",
+      "displayed_link": "https://www.telekom.com › publications › investor-pres...",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXSYuC7jIokV_PeHJD4vMoW0.png",
+      "snippet": "Contact us! Picture Contact. Investor Relations. Deutsche Telekom. investor.relations@telekom.de · +49 228 181‐88880 · +49 228 181‐88899 · vCard.",
+      "snippet_highlighted_words": [
+        "Investor Relations"
+      ],
+      "source": "Deutsche Telekom"
+    },
+    {
+      "position": 4,
+      "title": "Investor Relations",
+      "link": "https://www.telekom.com/en/investor-relations/investor-relations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.telekom.com/en/investor-relations/investor-relations&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECBgQAQ",
+      "displayed_link": "https://www.telekom.com › investor-relations › investor...",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXcYM7Pr-79Lp0OHKtO40c6w.png",
+      "snippet": "You have questions about the Telekom Share, financial reports or similar topics? Contact us! Picture Contact. Investor Relations. Deutsche Telekom.",
+      "snippet_highlighted_words": [
+        "Investor"
+      ],
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=investor+relations+%22page%22+of+Deutsche+Telekom&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ5t4CegQIJRAB"
+      },
+      "source": "Deutsche Telekom"
+    },
+    {
+      "position": 5,
+      "title": "Deutsche Telekom Investor Relations",
+      "link": "https://www.linkedin.com/showcase/deutsche-telekom-investor-relations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.linkedin.com/showcase/deutsche-telekom-investor-relations&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECB8QAQ",
+      "displayed_link": "https://www.linkedin.com › showcase › deutsche-teleko...",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXUOlCBJ4ZBzlPtcNDbzkP68.png",
+      "snippet": "Welcome to the official Investor Relations LinkedIn page of Deutsche Telekom! Click \"Follow\" to keep up-to-date on: 1. Our latest business and financial ...",
+      "snippet_highlighted_words": [
+        "official Investor Relations LinkedIn page of Deutsche Telekom"
+      ],
+      "source": "LinkedIn"
+    },
+    {
+      "position": 6,
+      "title": "Investor Relations contacts",
+      "link": "https://www.telekom.com/en/investor-relations/ir-contacts",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.telekom.com/en/investor-relations/ir-contacts&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECD8QAQ",
+      "displayed_link": "https://www.telekom.com › ir-contacts",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXTWKORRCz4_Q92JQolfCXpw.png",
+      "snippet": "Investor Relations Deutsche Telekom investor.relations@telekom.de +49 228 181‐88880 +49 228 181‐88899 vCard @DT_IR Address Friedrich-Ebert-Allee 140,",
+      "snippet_highlighted_words": [
+        "Investor Relations"
+      ],
+      "source": "Deutsche Telekom"
+    },
+    {
+      "position": 7,
+      "title": "Publications",
+      "link": "https://www.telekom.com/en/investor-relations/publications",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.telekom.com/en/investor-relations/publications&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECDgQAQ",
+      "displayed_link": "https://www.telekom.com › investor-relations › publicat...",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXU037CNLb3gLDmUulheAeok.png",
+      "snippet": "Contact us! Picture Contact. Investor Relations. Deutsche Telekom. investor.relations@telekom.de · +49 228 181‐88880 · +49 228 181‐88899 · vCard.",
+      "snippet_highlighted_words": [
+        "Investor Relations"
+      ],
+      "source": "Deutsche Telekom"
+    },
+    {
+      "position": 8,
+      "title": "DTE Investor Relations - Deutsche Telekom AG",
+      "link": "https://www.alphaspread.com/security/xetra/dte/investor-relations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.alphaspread.com/security/xetra/dte/investor-relations&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECEUQAQ",
+      "displayed_link": "https://www.alphaspread.com › security › xetra › invest...",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXWT0rcKMFZ8iS04QbJKjKLQ.png",
+      "snippet": "Deutsche Telekom AG (XETRA:DTE) investor relations materials: earnings calls, slides & pdfs, and letter to shareholders.",
+      "snippet_highlighted_words": [
+        "Deutsche Telekom AG (XETRA:DTE) investor"
+      ],
+      "source": "www.alphaspread.com"
+    },
+    {
+      "position": 9,
+      "title": "Financial Results 2024",
+      "link": "https://www.telekom.com/en/investor-relations/publications/financial-results/financial-results-2024",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.telekom.com/en/investor-relations/publications/financial-results/financial-results-2024&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECDoQAQ",
+      "displayed_link": "https://www.telekom.com › publications › financial-res...",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXXuaHiLnSShNmpiSkhg9cdc.png",
+      "snippet": "Contact us! Picture Contact. Investor Relations. Deutsche Telekom. investor.relations@telekom.de · +49 228 181‐88880 · +49 228 181‐88899 · vCard.",
+      "snippet_highlighted_words": [
+        "Investor Relations"
+      ],
+      "source": "Deutsche Telekom"
+    },
+    {
+      "position": 10,
+      "title": "Deutsche Telekom Investor Relations (#DT_IR)",
+      "link": "https://www.youtube.com/channel/UCt5ngfCsXQvQLNY2YdYlc_g",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/channel/UCt5ngfCsXQvQLNY2YdYlc_g&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQFnoECD0QAQ",
+      "displayed_link": "1.9K+ followers",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk6kG9qTE-QdM1jtSCBhtxSrcc0bNAH8eW60OrU8o&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd30c55ba657e407ad40c/images/3cURfLPOEAnmQFo23jHOXYz6lqRpabGHjdU7SeLkEpw.png",
+      "snippet": "Deutsche Telekom Highlights for Investors · Deutsche Telekom's Q4-2025 investor conference call #DT25Q4 · Deutsche Telekom's Q3-2025 investor conference call # ...",
+      "snippet_highlighted_words": [
+        "Deutsche Telekom Highlights for Investors"
+      ],
+      "source": "YouTube · Deutsche Telekom Investor Relations (#DT_IR)"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Investor relations page of deutsche telekom phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Investor+relations+page+of+deutsche+telekom+phone+number&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Investor+relations+page+of+deutsche+telekom+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Investor relations page of deutsche telekom germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Investor+relations+page+of+deutsche+telekom+germany&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Investor+relations+page+of+deutsche+telekom+germany"
+    },
+    {
+      "block_position": 1,
+      "query": "Investor relations page of deutsche telekom email",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Investor+relations+page+of+deutsche+telekom+email&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Investor+relations+page+of+deutsche+telekom+email"
+    },
+    {
+      "block_position": 1,
+      "query": "Deutsche Telekom Investor Relations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Deutsche+Telekom+Investor+Relations&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Deutsche+Telekom+Investor+Relations"
+    },
+    {
+      "block_position": 1,
+      "query": "Telekom Austria Investor Relations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Telekom+Austria+Investor+Relations&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Telekom+Austria+Investor+Relations"
+    },
+    {
+      "block_position": 1,
+      "query": "Deutsche Telekom annual report",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Deutsche+Telekom+annual+report&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Deutsche+Telekom+annual+report"
+    },
+    {
+      "block_position": 1,
+      "query": "Deutsche Telekom quarterly report",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Deutsche+Telekom+quarterly+report&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Deutsche+Telekom+quarterly+report"
+    },
+    {
+      "block_position": 1,
+      "query": "Deutsche Telekom 10k",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Deutsche+Telekom+10k&sa=X&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Deutsche+Telekom+10k"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=10&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8NMDegQIBhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=10&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAE",
+      "3": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=20&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAG",
+      "4": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=30&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAI",
+      "5": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=40&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAK",
+      "6": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=50&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAM",
+      "7": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=60&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAO",
+      "8": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=70&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAQ",
+      "9": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=80&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAS",
+      "10": "https://www.google.com/search?q=investor+relations+page+of+Deutsche+Telekom&sca_esv=5b6dfac1f9c325dc&ei=DtOMadjXCOzFp84P7ofL4As&start=90&sa=N&sstk=Af77f_edzYBhSLoQ8jzyOVMoRioxsZbbygMOVPkQ6WjkaG-HCQ3pgBQ5JMyM9nfOnQapYxKJk3PJP7vp4iqpXI7ApZ-UZNY59BHBJw&ved=2ahUKEwjYlsr7kNKSAxXs4skDHe7DErwQ8tMDegQIBhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=investor+relations+page+of+Deutsche+Telekom&start=90"
+    }
+  }
+}

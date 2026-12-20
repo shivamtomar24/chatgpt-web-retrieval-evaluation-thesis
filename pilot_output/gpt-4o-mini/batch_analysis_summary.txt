@@ -1,0 +1,40 @@
+
+BATCH PROCESSING SUMMARY REPORT
+============================================================
+
+DATASET OVERVIEW:
+• Total queries processed: 100
+• Total webpage analyses: 175
+• Categories covered: company, product, informational, news
+
+KEY FINDINGS:
+
+1. SOURCE RELIABILITY:
+   • Overall success rate: 45.1%
+   • Hallucination rate: 54.9%
+   • Most common error: 404.0
+
+2. CONTENT PREFERENCES:
+   • Pages with structured data: 32.0%
+   • Pages with Q&A format: 14.9%
+   • Average word count: 944
+
+3. DOMAIN CONCENTRATION:
+   • Unique domains: 74
+   • Top 5 domains: searchenginejournal.com, ibm.com, moz.com, apple.com, forbes.com
+
+4. GOOGLE COMPARISON:
+   • Average SERP overlap: 0.0%
+   • 0.0% of overlaps are in Google's top 3
+
+BUSINESS IMPLICATIONS:
+• Companies need to optimize differently for ChatGPT vs Google
+• Structured data and Q&A format crucial for AI visibility
+• Domain authority remains important but different domains succeed
+• Regular monitoring needed as AI preferences may evolve
+
+NEXT STEPS:
+1. Analyze specific success/failure cases
+2. Test with additional models (GPT-4, Claude, etc.)
+3. Longitudinal study to track changes over time
+4. A/B test optimization strategies

@@ -1,0 +1,865 @@
+{
+  "search_metadata": {
+    "id": "698cd36ef0114ae1afc293c1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/WCMOiAKwWcST1TfsGdc0yg/698cd36ef0114ae1afc293c1.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/WCMOiAKwWcST1TfsGdc0yg/698cd36ef0114ae1afc293c1.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:26 UTC",
+    "processed_at": "2026-02-11 19:07:26 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+PayPal&oq=official+website+of+PayPal&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/WCMOiAKwWcST1TfsGdc0yg/698cd36ef0114ae1afc293c1.html",
+    "total_time_taken": 1.05
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of PayPal",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of PayPal",
+    "total_results": 100000000,
+    "time_taken_displayed": 0.45,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "PayPal: Your Solution Partner | PayPal Platform Solutions",
+      "link": "https://www.paypal.com/us/business/platform-payment-solution",
+      "displayed_link": "https://www.paypal.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwix2fepkdKSAxWnVH8AHXeDKmkYACICCAEQABoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIsdn3qZHSkgMVp1R_AB13gyppEAAYASAAEgIsrPD_BwE&cid=CAAS0wHkaDZmjUpOWYeT2A1jHeMqJg_OquoF_hiCI_xdwHZp17RsGgeXg4fN7TzezYYgaAKkDYWO_e955KhCGdk3fJtAQcUTfmVYsGUpgl1sUmXJ9o2lp_iEW4RAasG5UA2ITszhbHu0YxeqrIHwNy-P6WAc68g9KdsuJwy6ZVb5Sj_nl0FgdTuFkXQoKXdYzuceNx_xYh7Wz_Ad8PSWsgTaqnzHSAueXTQPElFdHpMYxxD0d4ICk9MbWK15yEGfRrWwWCqfCXIZF46-YKPWJYTAIFyyAD-m&cce=2&category=acrcp_v1_71&sig=AOD64_2RKJzDQxwV5EJwBgf5Q6cmPOA56A&q&nis=4&adurl",
+      "description": "PayPal Is Here To Help You Thrive In Today's Digital Commerce Landscape. Connect With Us. Discover What PayPal Can Do to Help You to Optimize Your Platform & Add Revenue Streams.",
+      "source": "PayPal",
+      "sitelinks": [
+        {
+          "title": "Mitigate Fraud & Manage Risk",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwix2fepkdKSAxWnVH8AHXeDKmkYACICCAEQBBoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIsdn3qZHSkgMVp1R_AB13gyppEAAYASAEEgKPx_D_BwE&cid=CAAS0wHkaDZmjUpOWYeT2A1jHeMqJg_OquoF_hiCI_xdwHZp17RsGgeXg4fN7TzezYYgaAKkDYWO_e955KhCGdk3fJtAQcUTfmVYsGUpgl1sUmXJ9o2lp_iEW4RAasG5UA2ITszhbHu0YxeqrIHwNy-P6WAc68g9KdsuJwy6ZVb5Sj_nl0FgdTuFkXQoKXdYzuceNx_xYh7Wz_Ad8PSWsgTaqnzHSAueXTQPElFdHpMYxxD0d4ICk9MbWK15yEGfRrWwWCqfCXIZF46-YKPWJYTAIFyyAD-m&cce=2&category=acrcp_v1_71&sig=AOD64_2WLx6MxvKfjYoVLdrlFmjknTZM3w&adurl=&q=",
+          "snippets": [
+            "Flexible, Scalable Platform Solutions to Drive Revenue. Contact Us to Learn More."
+          ]
+        },
+        {
+          "title": "eCommerce Payment Processing",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwix2fepkdKSAxWnVH8AHXeDKmkYACICCAEQBRoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIsdn3qZHSkgMVp1R_AB13gyppEAAYASAFEgLWivD_BwE&cid=CAAS0wHkaDZmjUpOWYeT2A1jHeMqJg_OquoF_hiCI_xdwHZp17RsGgeXg4fN7TzezYYgaAKkDYWO_e955KhCGdk3fJtAQcUTfmVYsGUpgl1sUmXJ9o2lp_iEW4RAasG5UA2ITszhbHu0YxeqrIHwNy-P6WAc68g9KdsuJwy6ZVb5Sj_nl0FgdTuFkXQoKXdYzuceNx_xYh7Wz_Ad8PSWsgTaqnzHSAueXTQPElFdHpMYxxD0d4ICk9MbWK15yEGfRrWwWCqfCXIZF46-YKPWJYTAIFyyAD-m&cce=2&category=acrcp_v1_71&sig=AOD64_2YPpmEqTOSEzf42ud9bVfZ_tG76g&adurl=&q=",
+          "snippets": [
+            "Our Embedded Payments Help Platforms Monetize & Drive Your Merchant's Payment Volume."
+          ]
+        },
+        {
+          "title": "Invoicing Made Simple",
+          "link": "https://www.paypal.com/us/business/accept-payments/invoice",
+          "snippets": [
+            "PayPal Helps You Make, Send & Track Your Own Unique Invoice Template."
+          ]
+        },
+        {
+          "title": "Start An Online Store",
+          "link": "https://www.paypal.com/us/brc/article/how-to-start-online-store",
+          "snippets": [
+            "Launch Your Store with PayPal For Platform & Payment Solutions"
+          ]
+        },
+        {
+          "title": "Customize Your Checkout",
+          "link": "https://www.paypal.com/us/business/pos-system",
+          "snippets": [
+            "PayPal's POS Seamlessly Integrates Managerial & Payment Solutions."
+          ]
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "bottom",
+      "title": "PayPal® - Official App",
+      "link": "https://www.paypal.com/us/digital-wallet/send-receive-money/send-money",
+      "displayed_link": "https://www.paypal.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwix2fepkdKSAxWnVH8AHXeDKmkYACICCAIQABoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIsdn3qZHSkgMVp1R_AB13gyppEAMYASAAEgLDJ_D_BwE&cid=CAAS0wHkaDZmjUpOWYeT2A1jHeMqJg_OquoF_hiCI_xdwHZp17RsGgeXg4fN7TzezYYgaAKkDYWO_e955KhCGdk3fJtAQcUTfmVYsGUpgl1sUmXJ9o2lp_iEW4RAasG5UA2ITszhbHu0YxeqrIHwNy-P6WAc68g9KdsuJwy6ZVb5Sj_nl0FgdTuFkXQoKXdYzuceNx_xYh7Wz_Ad8PSWsgTaqnzHSAueXTQPElFdHpMYxxD0d4ICk9MbWK15yEGfRrWwWCqfCXIZF46-YKPWJYTAIFyyAD-m&cce=2&category=acrcp_v1_71&sig=AOD64_2lRw2ejVX3_qsOtVZHifiAK0mpYg&q&nis=4&adurl",
+      "description": "Trusted Global Transfers — More Places to Shop & More Places to Earn. Get Started with PayPal. Terms Apply. Transactions Are Encrypted to Keep Your Identity & Information Safe. Terms Apply. Send & Receive Money.",
+      "source": "PayPal",
+      "sitelinks": [
+        {
+          "title": "Download The PayPal App",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwix2fepkdKSAxWnVH8AHXeDKmkYACICCAIQAxoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIsdn3qZHSkgMVp1R_AB13gyppEAMYASADEgIQgPD_BwE&cid=CAAS0wHkaDZmjUpOWYeT2A1jHeMqJg_OquoF_hiCI_xdwHZp17RsGgeXg4fN7TzezYYgaAKkDYWO_e955KhCGdk3fJtAQcUTfmVYsGUpgl1sUmXJ9o2lp_iEW4RAasG5UA2ITszhbHu0YxeqrIHwNy-P6WAc68g9KdsuJwy6ZVb5Sj_nl0FgdTuFkXQoKXdYzuceNx_xYh7Wz_Ad8PSWsgTaqnzHSAueXTQPElFdHpMYxxD0d4ICk9MbWK15yEGfRrWwWCqfCXIZF46-YKPWJYTAIFyyAD-m&cce=2&category=acrcp_v1_71&sig=AOD64_004A1tns1_3Fu7bJQq7hm3ROrLdA&adurl=&q="
+        },
+        {
+          "title": "Send & Receive Money",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwix2fepkdKSAxWnVH8AHXeDKmkYACICCAIQBBoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIsdn3qZHSkgMVp1R_AB13gyppEAMYASAEEgIyWfD_BwE&cid=CAAS0wHkaDZmjUpOWYeT2A1jHeMqJg_OquoF_hiCI_xdwHZp17RsGgeXg4fN7TzezYYgaAKkDYWO_e955KhCGdk3fJtAQcUTfmVYsGUpgl1sUmXJ9o2lp_iEW4RAasG5UA2ITszhbHu0YxeqrIHwNy-P6WAc68g9KdsuJwy6ZVb5Sj_nl0FgdTuFkXQoKXdYzuceNx_xYh7Wz_Ad8PSWsgTaqnzHSAueXTQPElFdHpMYxxD0d4ICk9MbWK15yEGfRrWwWCqfCXIZF46-YKPWJYTAIFyyAD-m&cce=2&category=acrcp_v1_71&sig=AOD64_2KAybPkC8RGRIImUKdLBfZRGH6ZQ&adurl=&q="
+        },
+        {
+          "title": "Checkout With PayPal",
+          "link": "https://www.paypal.com/us/digital-wallet/ways-to-pay/buy-now-pay-later?utm_medium=google&utm_source=sitelink"
+        },
+        {
+          "title": "It's All in the App",
+          "link": "https://www.paypal.com/us/digital-wallet/manage-money"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the legitimate PayPal website?",
+      "type": "featured_snippet",
+      "snippet": "If you need to contact us, visit the Contact Us link on any PayPal page for the real phone number. Note the bogus URL in the message. You should be suspicious of text messages containing links. If you are ever in doubt about the validity of a link, manually type www.paypal.com into your browser to log in.",
+      "title": "Recognize fraudulent emails and websites - PayPal",
+      "link": "https://www.paypal.com/lc/webapps/mpp/security/suspicious-activity#:~:text=If%20you%20need%20to%20contact,your%20browser%20to%20log%20in.",
+      "displayed_link": "https://www.paypal.com › security › suspicious-activity",
+      "source_logo": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/X4EUnu0weavIMi8DemoUvqWF8FQdlaP1W48AMeNMRew.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsZWdpdGltYXRlIFBheVBhbCB3ZWJzaXRlPyIsImxrIjoiR2lWM2FHRjBJR2x6SUhSb1pTQnNaV2RwZEdsdFlYUmxJSEJoZVhCaGJDQjNaV0p6YVhSbCIsImJzIjoiYzNYUHV3ckNRQkNGWVd5M3NwUlV4enNpTm5tQnRLWVRFV3hzUmgyemcwazJPS3ZCMHNmMUxZekVXeEhobEI4X0hMTXlvN1VsRDFGNHkwZzVFUzhaZWNhQ3JndEtVZkpXeFhQVXVlX0NjVEFzbTNGQjEtS0x6ZElNNTY3RTNpR0dGa3hIZUFkQ3dTZDFPYXJWOGFoemMtRW9HTmphU3JPdDIyWmpacC1tNXpTRkhCQ1BNMnhaOGdTNm95empfVTg3bkFhVFo3aXF2YmswNkZjOU5yMVkzNTh0WFo1S1ZNLXNPRWxpUFhKWFJtRV82RmJmWDJmX3FIYnJBUSIsImlkIjoiZmNfYjlPTWFlVDVCTld5cXRzUGxwUGY4UVlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsZWdpdGltYXRlIFBheVBhbCB3ZWJzaXRlPyIsImxrIjoiR2lWM2FHRjBJR2x6SUhSb1pTQnNaV2RwZEdsdFlYUmxJSEJoZVhCaGJDQjNaV0p6YVhSbCIsImJzIjoiYzNYUHV3ckNRQkNGWVd5M3NwUlV4enNpTm5tQnRLWVRFV3hzUmgyemcwazJPS3ZCMHNmMUxZekVXeEhobEI4X0hMTXlvN1VsRDFGNHkwZzVFUzhaZWNhQ3JndEtVZkpXeFhQVXVlX0NjVEFzbTNGQjEtS0x6ZElNNTY3RTNpR0dGa3hIZUFkQ3dTZDFPYXJWOGFoemMtRW9HTmphU3JPdDIyWmpacC1tNXpTRkhCQ1BNMnhaOGdTNm95empfVTg3bkFhVFo3aXF2YmswNkZjOU5yMVkzNTh0WFo1S1ZNLXNPRWxpUFhKWFJtRV82RmJmWDJmX3FIYnJBUSIsImlkIjoiZmNfYjlPTWFlVDVCTld5cXRzUGxwUGY4UVlfMSJ9"
+    },
+    {
+      "question": "How do I speak to a person on PayPal?",
+      "type": "featured_snippet",
+      "snippet": "To talk to our customer support team by phone, click Contact at the bottom of any PayPal page. We want to connect you with the right customer support team, so you'll be asked to select the reason for your contact, and then you'll be provided with contact options. To contact us on the website: Go to our Contact Us page.",
+      "title": "How do I contact PayPal customer service?",
+      "link": "https://www.paypal.com/uk/cshelp/article/how-do-i-contact-paypal-customer-service--help378#:~:text=To%20talk%20to%20our%20customer,to%20our%20Contact%20Us%20page.",
+      "displayed_link": "https://www.paypal.com › cshelp › article › how-do-i-co...",
+      "source_logo": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/X4EUnu0weavIMi8DemoUvkfj1HkxErZiA9uirZC_RPU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBzcGVhayB0byBhIHBlcnNvbiBvbiBQYXlQYWw/IiwibGsiOiJHaVJvYjNjZ1pHOGdhU0J6Y0dWaGF5QjBieUJoSUhCbGNuTnZiaUJ2YmlCd1lYbHdZV3ciLCJicyI6ImMzWFB1d3JDUUJDRllXeTNzcFJVeHpzaU5ubUJ0S1lURVd4c1JoMnpnMGsyT0t2QjBzZjFMWXpFV3hIaGxCOF9ITE15bzdVbEQxRjR5MGc1RVM4WmVjYUNyZ3RLVWZKV3hYUFV1ZV9DY1RBc20zRkIxLUtMemRJTTU2N0UzaUdHRmt4SGVBZEN3U2QxT2FyVjhhaHpjLUVvR05qYVNyT3QyMlpqWnAtbTV6U0ZIQkNQTTJ4WjhnUzZveXpqX1U4N25BYVRaN2lxdmJrMDZGYzlOcjFZMzU4dFhaNUtWTS1zT0VsaVBYSlhSbUVfNkZiZlgyZl9xSGJyQVEiLCJpZCI6ImZjX2I5T01hZVQ1Qk5XeXF0c1BscFBmOFFZXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBzcGVhayB0byBhIHBlcnNvbiBvbiBQYXlQYWw%2FIiwibGsiOiJHaVJvYjNjZ1pHOGdhU0J6Y0dWaGF5QjBieUJoSUhCbGNuTnZiaUJ2YmlCd1lYbHdZV3ciLCJicyI6ImMzWFB1d3JDUUJDRllXeTNzcFJVeHpzaU5ubUJ0S1lURVd4c1JoMnpnMGsyT0t2QjBzZjFMWXpFV3hIaGxCOF9ITE15bzdVbEQxRjR5MGc1RVM4WmVjYUNyZ3RLVWZKV3hYUFV1ZV9DY1RBc20zRkIxLUtMemRJTTU2N0UzaUdHRmt4SGVBZEN3U2QxT2FyVjhhaHpjLUVvR05qYVNyT3QyMlpqWnAtbTV6U0ZIQkNQTTJ4WjhnUzZveXpqX1U4N25BYVRaN2lxdmJrMDZGYzlOcjFZMzU4dFhaNUtWTS1zT0VsaVBYSlhSbUVfNkZiZlgyZl9xSGJyQVEiLCJpZCI6ImZjX2I5T01hZVQ1Qk5XeXF0c1BscFBmOFFZXzEifQ%3D%3D"
+    },
+    {
+      "question": "How do I tell if I'm being scammed on PayPal?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "To spot a PayPal scam, watch for fake urgency, generic greetings, requests for sensitive info (passwords, bank details), unknown attachments, suspicious links to fake sites, and offers too good to be true (like \"free\" prizes needing a fee). Always log directly into your PayPal account to check for real notifications, verify sender emails (must be @paypal.com), and never pay to receive money or download software.",
+          "snippet_highlighted_words": [
+            "fake urgency, generic greetings, requests for sensitive info (passwords, bank details), unknown attachments, suspicious links to fake sites, and offers too good to be true"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Signs of Phishing/Fake Emails & Messages"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Impersonal Greetings: \"Dear User\" instead of your name.",
+              "reference_indexes": [
+                4,
+                9
+              ]
+            },
+            {
+              "snippet": "Urgency/Threats: \"Act Now!\" or warnings of account compromise to pressure you.",
+              "reference_indexes": [
+                2,
+                4,
+                9
+              ]
+            },
+            {
+              "snippet": "Generic Sender: Email address isn't from the @paypal.com domain.",
+              "reference_indexes": [
+                6,
+                9
+              ]
+            },
+            {
+              "snippet": "Suspicious Links: Hover over links to check the real URL; they often try to trick you with slight misspellings (e.g., paypa1.com).",
+              "snippet_links": [
+                {
+                  "text": "paypa1.com",
+                  "link": "https://www.paypal.com/"
+                }
+              ],
+              "reference_indexes": [
+                9,
+                12
+              ]
+            },
+            {
+              "snippet": "Attachments: Unknown invoices or files can contain malware.",
+              "reference_indexes": [
+                5,
+                9
+              ]
+            },
+            {
+              "snippet": "Requests for Info: PayPal will never ask for your password, full credit card number, or bank details via email.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Common Scam Types"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Overpayment Scam:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Overpayment+Scam&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QxccNegUImQEQAw",
+              "snippet": "Someone sends too much money (often with a fake check/payment) and asks you to refund the difference.",
+              "reference_indexes": [
+                10
+              ]
+            },
+            {
+              "title": "Fake Invoice:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fake+Invoice&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QxccNegUItgEQAw",
+              "snippet": "A fraudulent invoice arrives, sometimes with an alarmist note and fake customer service number to call.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "title": "Advance Fee Fraud:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Advance+Fee+Fraud&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QxccNegUIywEQAw",
+              "snippet": "Promise of large sums of money in exchange for a small upfront \"fee\".",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "title": "Fake Customer Service:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fake+Customer+Service&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QxccNegUI2AEQAw",
+              "snippet": "Pretending to be support and asking for test payments or software downloads.",
+              "reference_indexes": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "What to Do"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Verify Directly: Log in to your PayPal account (by typing paypal.com in your browser, not via a link) to check notifications in your Resolution Center.",
+              "reference_indexes": [
+                0,
+                11
+              ]
+            },
+            {
+              "snippet": "Report: Forward suspicious emails to phishing@paypal.com.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            },
+            {
+              "snippet": "Don't Pay to Receive: Never send money to claim a prize or \"release\" a payment.",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "snippet": "Protect Your Account: Change passwords and run antivirus scans if you suspect a breach.",
+              "reference_indexes": [
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "How do I spot a fake, fraudulent, or phishing PayPal email or website?",
+          "link": "https://www.paypal.com/us/cshelp/article/how-do-i-spot-a-fake-fraudulent-or-phishing-paypal-email-or-website-help164",
+          "source": "PayPal",
+          "index": 0
+        },
+        {
+          "title": "What are common scams and how do I spot them? - PayPal",
+          "link": "https://www.paypal.com/us/cshelp/article/what-are-common-scams-and-how-do-i-spot-them-help201#:~:text=You%20receive%20an%20invoice%20or,never%20intend%20to%20send%20you.",
+          "snippet": "You receive an invoice or money request through PayPal, but for a product/service/crypto that you never ordered. Don't pay it. You...",
+          "source": "PayPal",
+          "index": 1
+        },
+        {
+          "title": "Learn to Recognize Scams and How to Avoid Them | PayPal DM",
+          "link": "https://www.paypal.com/dm/webapps/mpp/security/common-scams",
+          "source": "PayPal",
+          "index": 2
+        },
+        {
+          "title": "Recognize Suspicious Activity | PayPal LC",
+          "link": "https://www.paypal.com/lc/webapps/mpp/security/suspicious-activity",
+          "source": "PayPal",
+          "index": 3
+        },
+        {
+          "title": "How to Detect Phishing Scams | PayPal US",
+          "link": "https://www.paypal.com/us/security/learn-about-fake-messages#:~:text=Generic%20greetings,help%20consumers%20identify%20real%20messages.",
+          "snippet": "Generic greetings. Phishing messages often begin with impersonal greetings. “Dear user” or “Hello, PayPal member” are definitely s...",
+          "source": "PayPal",
+          "index": 4
+        },
+        {
+          "title": "How do I spot a fake, fraudulent, or phishing PayPal email or website?",
+          "link": "https://www.paypal.com/uk/cshelp/article/how-do-i-spot-a-fake-fraudulent-or-phishing-paypal-email-or-website---help164#:~:text=Contains%20unknown%20attachments.,that%20install%20themselves%20when%20opened.",
+          "snippet": "Contains unknown attachments. Only open an attachment if you're sure its legitimate and secure. Be particularly cautious of invoic...",
+          "source": "PayPal",
+          "index": 5
+        },
+        {
+          "title": "Fraud Dangers | PayPal Scam Email | PayPal CA",
+          "link": "https://www.paypal.com/ca/for-you/account/security/fraud-dangers#:~:text=DEAL%20WITH%20SUSPICIOUS%20ACTIVITY,log%20into%20your%20account%20securely.",
+          "snippet": "DEAL WITH SUSPICIOUS ACTIVITY. Any email from PayPal will address you by your first and last name or your business name in the bod...",
+          "source": "PayPal",
+          "index": 6
+        },
+        {
+          "title": "Common Scams and How to Protect Yourself | PayPal | PayPal SG",
+          "link": "https://www.paypal.com/sg/cshelp/article/what-are-common-scams-and-how-do-i-spot-them-help201#:~:text=get%20your%20payments.-,Prize%20winnings,to%20pay%20to%20receive%20it.",
+          "snippet": "Prize winnings. Messages asking you to pay a small handling fee to collect fabulous prizes are usually scams. You send the handlin...",
+          "source": "PayPal",
+          "index": 7
+        },
+        {
+          "title": "Avoiding Common Type of Scams | PayPal US",
+          "link": "https://www.paypal.com/us/security/learn-about-scams#:~:text=Customer%20service%20impersonation,to%20the%20PayPal%20Help%20Center.",
+          "snippet": "Customer service impersonation. Pretending to represent customer service and requesting that you share personal info such as your ...",
+          "source": "PayPal",
+          "index": 8
+        },
+        {
+          "title": "How do I spot a fake, fraudulent, or phishing PayPal email or website?",
+          "link": "https://www.paypal.com/nc/cshelp/article/how-do-i-spot-a-fake-fraudulent-or-phishing-paypal-email-or-website---help164",
+          "snippet": "How do I spot a fake, fraudulent, or phishing PayPal email or... * Uses impersonal, generic greetings, such as \"Dear user\" or \"De...",
+          "source": "PayPal",
+          "index": 9
+        },
+        {
+          "title": "Avoiding Common Types of Scams | PayPal AU",
+          "link": "https://www.paypal.com/au/security/learn-about-scams#:~:text=Overpayment%20scam,re%20using%20may%20be%20stolen.",
+          "snippet": "Overpayment scam Beware of those who try to overpay for an item with a cheque or credit card and then request a refund for the ove...",
+          "source": "PayPal",
+          "index": 10
+        },
+        {
+          "title": "How do I spot a fake, fraudulent, or phishing PayPal email or website?",
+          "link": "https://securepayments.paypal.com/c2/cshelp/article/how-do-i-spot-a-fake-fraudulent-or-phishing-paypal-email-or-website---help164?locale.x=en_C2#:~:text=Always%20log%20in%20to%20PayPal%20and%20view%20the%20Resolution%20Center%20for%20any%20notifications.",
+          "snippet": "Always log in to PayPal and view the Resolution Center for any notifications.",
+          "source": "PayPal",
+          "index": 11
+        },
+        {
+          "title": "Are You Sure That PayPal Email Is Real? 6 Must-Know Tips to Avoid ...",
+          "link": "https://www.cloaked.com/post/are-you-sure-that-paypal-email-is-real-6-must-know-tips-to-avoid-getting-scammed#:~:text=Double%2Dcheck%20for%20subtle%20misspellings%20or%20extra%20characters%2D%2Dthink%20%60%60paypa1.com''%20instead%20of%20%60%60paypal.com''.",
+          "snippet": "Jul 23, 2025 — Double-check for subtle misspellings or extra characters--think ``paypa1.com'' instead of ``paypal.com''.",
+          "source": "Cloaked",
+          "index": 12
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJIb3cgZG8gSSB0ZWxsIGlmIEknbSBiZWluZyBzY2FtbWVkIG9uIFBheVBhbD8iLCJsayI6IkdpbG9iM2NnZEc4Z2RHVnNiQ0JwWmlCcGJTQmlaV2x1WnlCelkyRnRiV1ZrSUc5dUlIQmhlWEJoYkEiLCJicyI6ImMzWFB1d3JDUUJDRllXeTNzcFJVeHpzaU5ubUJ0S1lURVd4c1JoMnpnMGsyT0t2QjBzZjFMWXpFV3hIaGxCOF9ITE15bzdVbEQxRjR5MGc1RVM4WmVjYUNyZ3RLVWZKV3hYUFV1ZV9DY1RBc20zRkIxLUtMemRJTTU2N0UzaUdHRmt4SGVBZEN3U2QxT2FyVjhhaHpjLUVvR05qYVNyT3QyMlpqWnAtbTV6U0ZIQkNQTTJ4WjhnUzZveXpqX1U4N25BYVRaN2lxdmJrMDZGYzlOcjFZMzU4dFhaNUtWTS1zT0VsaVBYSlhSbUVfNkZiZlgyZl9xSGJyQVEiLCJpZCI6ImZjX2I5T01hZVQ1Qk5XeXF0c1BscFBmOFFZXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJIb3cgZG8gSSB0ZWxsIGlmIEknbSBiZWluZyBzY2FtbWVkIG9uIFBheVBhbD8iLCJsayI6IkdpbG9iM2NnZEc4Z2RHVnNiQ0JwWmlCcGJTQmlaV2x1WnlCelkyRnRiV1ZrSUc5dUlIQmhlWEJoYkEiLCJicyI6ImMzWFB1d3JDUUJDRllXeTNzcFJVeHpzaU5ubUJ0S1lURVd4c1JoMnpnMGsyT0t2QjBzZjFMWXpFV3hIaGxCOF9ITE15bzdVbEQxRjR5MGc1RVM4WmVjYUNyZ3RLVWZKV3hYUFV1ZV9DY1RBc20zRkIxLUtMemRJTTU2N0UzaUdHRmt4SGVBZEN3U2QxT2FyVjhhaHpjLUVvR05qYVNyT3QyMlpqWnAtbTV6U0ZIQkNQTTJ4WjhnUzZveXpqX1U4N25BYVRaN2lxdmJrMDZGYzlOcjFZMzU4dFhaNUtWTS1zT0VsaVBYSlhSbUVfNkZiZlgyZl9xSGJyQVEiLCJpZCI6ImZjX2I5T01hZVQ1Qk5XeXF0c1BscFBmOFFZXzEifQ%3D%3D"
+    },
+    {
+      "question": "Is PayPal having issues right now?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "As of February 11, 2026, user reports and official status pages indicate no widespread PayPal outages or major issues, with services generally reported as stable; however, individual transaction problems can occur due to insufficient funds, card issues, security holds, or verification errors, so checking the PayPal status page or Downdetector for localized issues or contacting support for personal transaction problems are the best next steps.",
+          "snippet_links": [
+            {
+              "text": "PayPal status page",
+              "link": "https://www.paypal-status.com/incident/production"
+            },
+            {
+              "text": "Downdetector",
+              "link": "https://az.downdetector.com/status/paypal/"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            4,
+            8
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "To Check PayPal's Status:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Official Status Page:",
+              "snippet": "Visit https://www.paypal-status.com/incident/production for official updates on any production incidents or maintenance.",
+              "snippet_links": [
+                {
+                  "text": "https://www.paypal-status.com/incident/production",
+                  "link": "https://www.paypal-status.com/incident/production"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "title": "Downdetector:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Downdetector&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QxccNegUImwEQAQ",
+              "snippet": "Check https://az.downdetector.com/status/paypal/ for user-reported issues and an outage map.",
+              "snippet_links": [
+                {
+                  "text": "https://az.downdetector.com/status/paypal/",
+                  "link": "https://az.downdetector.com/status/paypal/"
+                }
+              ],
+              "reference_indexes": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Common Reasons for Individual Transaction Issues:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Insufficient Funds: or expired card details.",
+              "reference_indexes": [
+                5,
+                7
+              ]
+            },
+            {
+              "snippet": "Security Holds: PayPal may temporarily block transactions for verification.",
+              "reference_indexes": [
+                5,
+                7
+              ]
+            },
+            {
+              "snippet": "Verification Codes: Problems with SMS codes (try email or restarting app/browser).",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Card Issuer Decline: PayPal didn't receive a proper authorization response from your bank.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "If You're Still Having Problems:",
+          "reference_indexes": [
+            2
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Try basic troubleshooting: Clear browser cache, restart the app, or try a different device/internet connection."
+            },
+            {
+              "snippet": "Contact PayPal Support: Use their help center for account-specific issues."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "r/paypal - Reddit",
+          "link": "https://www.reddit.com/r/paypal/#:~:text=Edit:%20I%20did%20get%20a,no%20longer%20shows%20as%20pending.",
+          "snippet": "Edit: I did get a response from their chat support and it was much better: > I have investigated the pending transactions of $***.",
+          "source": "RReddit · r/paypal",
+          "index": 0
+        },
+        {
+          "title": "Current Incidents - PayPal Status Page",
+          "link": "https://www.paypal-status.com/incident/production#:~:text=There%20are%20currently%20no%20production%20incidents%20to%20report.",
+          "snippet": "There are currently no production incidents to report.",
+          "source": "PayPal Status Page",
+          "index": 1
+        },
+        {
+          "title": "FIX: Paypal \"Sorry We Can't Send A New Code Right Now\"",
+          "link": "https://www.youtube.com/watch?t=4&v=r-lH8okKkgM",
+          "snippet": "Sep 9, 2025 — video we are going to show you how to fix the PayPal error that says \"Sorry we can't send a new code right now.\" This u...",
+          "source": "YouTube · How to Hippo 🦛",
+          "index": 2
+        },
+        {
+          "title": "Scheduled Maintenance - PayPal Status Page",
+          "link": "https://www.paypal-status.com/maintenance/production#:~:text=There%20is%20no%20upcoming%20maintenance%20for%20production.",
+          "snippet": "There is no upcoming maintenance for production.",
+          "source": "PayPal Status Page",
+          "index": 3
+        },
+        {
+          "title": "Paypal down? Check current status - Downdetector",
+          "link": "https://az.downdetector.com/status/paypal/#:~:text=User%20reports%20indicate%20no%20current%20problems%20at%20Paypal,-I%20have%20a",
+          "snippet": "User reports indicate no current problems at Paypal.",
+          "source": "az.downdetector.com",
+          "index": 4
+        },
+        {
+          "title": "Why can't I pay with PayPal Credit Card or PayPal Credit digital line?",
+          "link": "https://www.paypal.com/us/cshelp/article/why-cant-i-pay-with-paypal-credit-card-or-paypal-credit-digital-line-help404#:~:text=Your%20purchase%20attempt%20might%20need%20further%20verification.&text=If%20the%20information%20can't,details%20in%20your%20PayPal%20account.",
+          "snippet": "Your purchase attempt might need further verification. If the information can't be verified, the purchase will be declined. Please...",
+          "source": "PayPal",
+          "index": 5
+        },
+        {
+          "title": "PayPal down? Status and current problems. - Downdetector",
+          "link": "https://downdetector.ie/status/paypal/#:~:text=User%20reports%20show%20no%20current,check%20or%20credit%20card%20account.",
+          "snippet": "User reports show no current problems with Paypal PayPal is an online payment system that allows users to pay web stores and other...",
+          "source": "downdetector.ie",
+          "index": 6
+        },
+        {
+          "title": "Why Is PayPal Having Trouble With a Transaction - InterAction",
+          "link": "https://www.interaction.org/wp-content/uploads/ninja-forms/25/gffghg.pdf",
+          "snippet": "What causes PayPal transaction issues? If you experience payment trouble, call +1-[833]-[297]-[5675] for direct PayPal Support. Co...",
+          "source": "interaction.org",
+          "index": 7
+        },
+        {
+          "title": "Is PayPal down? Check current PayPal status - IncidentHub",
+          "link": "https://incidenthub.cloud/status/paypal#:~:text=Frequently%20Asked%20Questions,do%20you%20detect%20PayPal%20maintenance?",
+          "snippet": "Frequently Asked Questions. Is PayPal down right now? No, PayPal is not reporting any issues. How can I check if PayPal is experie...",
+          "source": "IncidentHub",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJJcyBQYXlQYWwgaGF2aW5nIGlzc3VlcyByaWdodCBub3c/IiwibGsiOiJHaUZwY3lCd1lYbHdZV3dnYUdGMmFXNW5JR2x6YzNWbGN5QnlhV2RvZENCdWIzYyIsImJzIjoiYzNYUHV3ckNRQkNGWVd5M3NwUlV4enNpTm5tQnRLWVRFV3hzUmgyemcwazJPS3ZCMHNmMUxZekVXeEhobEI4X0hMTXlvN1VsRDFGNHkwZzVFUzhaZWNhQ3JndEtVZkpXeFhQVXVlX0NjVEFzbTNGQjEtS0x6ZElNNTY3RTNpR0dGa3hIZUFkQ3dTZDFPYXJWOGFoemMtRW9HTmphU3JPdDIyWmpacC1tNXpTRkhCQ1BNMnhaOGdTNm95empfVTg3bkFhVFo3aXF2YmswNkZjOU5yMVkzNTh0WFo1S1ZNLXNPRWxpUFhKWFJtRV82RmJmWDJmX3FIYnJBUSIsImlkIjoiZmNfYjlPTWFlVDVCTld5cXRzUGxwUGY4UVlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWNuUllXRzV0UjFOYVdVRm5ZM2MzVkhBM016Wm9ZMFI0V1ZvM1NXa3RibnAwT0dOM1RGSldTQzB4TmpoNE1uaFlWbGRwU1RsMFEyODFkRU5DU0ZOUlV6VnZUekJQVTNOT1ZWWlhWMTl5VlZrdFRXeGZVbGRTWlVaVVVSSVhZamxQVFdGbFZEVkNUbGQ1Y1hSelVHeHdVR1k0VVZrYUlrRktTMHhHYlVsWE5GbHVhbXBxUjBjMVV6aHFTSGxaYmpCbWNGcDVWMlpuU0ZFIiwiZmN2IjoiMyIsImVpIjoiYjlPTWFlVDVCTld5cXRzUGxwUGY4UVkiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSEJoZVhCaGJCQUFmWUEyTno4IiwicXVlc3Rpb24iOiJJcyBQYXlQYWwgaGF2aW5nIGlzc3VlcyByaWdodCBub3c%2FIiwibGsiOiJHaUZwY3lCd1lYbHdZV3dnYUdGMmFXNW5JR2x6YzNWbGN5QnlhV2RvZENCdWIzYyIsImJzIjoiYzNYUHV3ckNRQkNGWVd5M3NwUlV4enNpTm5tQnRLWVRFV3hzUmgyemcwazJPS3ZCMHNmMUxZekVXeEhobEI4X0hMTXlvN1VsRDFGNHkwZzVFUzhaZWNhQ3JndEtVZkpXeFhQVXVlX0NjVEFzbTNGQjEtS0x6ZElNNTY3RTNpR0dGa3hIZUFkQ3dTZDFPYXJWOGFoemMtRW9HTmphU3JPdDIyWmpacC1tNXpTRkhCQ1BNMnhaOGdTNm95empfVTg3bkFhVFo3aXF2YmswNkZjOU5yMVkzNTh0WFo1S1ZNLXNPRWxpUFhKWFJtRV82RmJmWDJmX3FIYnJBUSIsImlkIjoiZmNfYjlPTWFlVDVCTld5cXRzUGxwUGY4UVlfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Pay, Send and Save Money with PayPal | PayPal US",
+      "link": "https://www.paypal.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.paypal.com/&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QFnoECA0QAQ",
+      "displayed_link": "https://www.paypal.com",
+      "favicon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIL3PbTyuWStPv0_dkubzOYU.png",
+      "snippet": "From paying friends to saving money or getting cash back when you shop, explore what the new PayPal app has to offer.",
+      "snippet_highlighted_words": [
+        "PayPal"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Log in to your PayPal account",
+            "link": "https://www.paypal.com/us/signin",
+            "snippet": "Go to the PayPal website to recover it. PayPal One Touch ..."
+          },
+          {
+            "title": "My Account",
+            "link": "https://www.paypal.com/us/cshelp/topic/help_account_personal",
+            "snippet": "Government Relations. © 1999–2026; Accessibility · Privacy ..."
+          },
+          {
+            "title": "Contact Us",
+            "link": "https://www.paypal.com/us/cshelp/contact-us",
+            "snippet": "Contact PayPal for answers to all of your online payment ..."
+          },
+          {
+            "title": "Sign up for PayPal",
+            "link": "https://www.paypal.com/us/webapps/mpp/account-selection",
+            "snippet": "Create your PayPal account for personal or business use. Send ..."
+          },
+          {
+            "title": "Account",
+            "link": "https://www.paypal.com/signin",
+            "snippet": "Go to the PayPal website to recover it. PayPal One Touch ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "From paying friends to saving money or getting cash back when you shop, explore what the new PayPal app has to offer.",
+          "source_info_link": "https://www.paypal.com/",
+          "icon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIE6X4yrXBIzr300_l1qHdUtIDgx_Oi7zIccyDnWeXjz7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.paypal.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.paypal.com%2F",
+      "source": "PayPal"
+    },
+    {
+      "position": 2,
+      "title": "PayPal, Inc. - About Us",
+      "link": "https://about.pypl.com/about-us/default.aspx",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://about.pypl.com/about-us/default.aspx&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QFnoECCEQAQ",
+      "displayed_link": "https://about.pypl.com › about-us",
+      "favicon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIK3THtWd0-Gcby741SrrftI.png",
+      "snippet": "A global community dedicated to putting more money back in our customers' pockets, faster and with innovative solutions. Explore PayPal.",
+      "snippet_highlighted_words": [
+        "PayPal"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A global community dedicated to putting more money back in our customers' pockets, faster and with innovative solutions. Explore PayPal.",
+          "source_info_link": "https://about.pypl.com/about-us/default.aspx",
+          "icon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AINcOR0SV09865FJu0kP9qyd2ISTb_wSZNV9JHcIC6Rks.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://about.pypl.com/about-us/default.aspx&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fabout.pypl.com%2Fabout-us%2Fdefault.aspx",
+      "source": "PayPal Holdings"
+    },
+    {
+      "position": 3,
+      "title": "PayPal - Pay, Send, Save - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.paypal.android.p2pmobile&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dcom.paypal.android.p2pmobile%26hl%3Den_US&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QFnoECEMQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=com...",
+      "favicon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIAaJE4g3Kb_hAlSdaAG3wDg.png",
+      "snippet": "PayPal is a smart and secure way to shop in-store and online, earn cash back on brands you love, send money to friends and much more. SAVE OFFERS IN THE APP",
+      "snippet_highlighted_words": [
+        "PayPal"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PayPal is a smart and secure way to shop in-store and online, earn cash back on brands you love, send money to friends and much more. SAVE OFFERS IN THE APP",
+          "source_info_link": "https://play.google.com/store/apps/details?id=com.paypal.android.p2pmobile&hl=en_US",
+          "icon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIHSqssvL3MohCRQxci_SRoXYOMRoVyBIsq1va-ZRkOCN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://play.google.com/store/apps/details?id=com.paypal.android.p2pmobile&hl=en_US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.paypal.android.p2pmobile%26hl%3Den_US",
+      "source": "Google Play"
+    },
+    {
+      "position": 4,
+      "title": "PayPal Prepaid Mastercard | PayPal Prepaid",
+      "link": "https://www.paypal-prepaid.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.paypal-prepaid.com/&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QFnoECEUQAQ",
+      "displayed_link": "https://www.paypal-prepaid.com",
+      "favicon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIOHR1O3V67zX2V0jZ4ksqyk.png",
+      "snippet": "Learn more about the PayPal Prepaid Mastercard, a reloadable card with rewards & a savings account. Order today.",
+      "snippet_highlighted_words": [
+        "Learn more about the PayPal Prepaid Mastercard"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn more about the PayPal Prepaid Mastercard, a reloadable card with rewards & a savings account. Order today.",
+          "source_info_link": "https://www.paypal-prepaid.com/",
+          "icon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AII1c3ksOb0KIQeHOJDAWz19Y8-yTuDss503VPJjVREiB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.paypal-prepaid.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.paypal-prepaid.com%2F",
+      "source": "PayPal Prepaid Mastercard"
+    },
+    {
+      "position": 5,
+      "title": "PayPal",
+      "link": "https://en.wikipedia.org/wiki/PayPal",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/PayPal&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QFnoECD0QAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › PayPal",
+      "favicon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIPHGCKn-ymZFOP24KZQJXQo.png",
+      "snippet": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries",
+      "snippet_highlighted_words": [
+        "PayPal"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries",
+          "source_info_link": "https://en.wikipedia.org/wiki/PayPal",
+          "icon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIJG7HZElsxmGt395XfivBZW81bQA0skCOQcTWvIVndWP.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/PayPal&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPayPal",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 6,
+      "title": "PayPal",
+      "link": "https://www.facebook.com/PayPal/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.facebook.com/PayPal/&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QFnoECD4QAQ",
+      "displayed_link": "6.7M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIBNZOVrOXl6KarS4hH34C3U.png",
+      "snippet": "Make secure payments and checkout faster by setting up your PayPal account today. Simply link a credit card, debit card, or bank account to get started.",
+      "snippet_highlighted_words": [
+        "PayPal"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Make secure payments and checkout faster by setting up your PayPal account today. Simply link a credit card, debit card, or bank account to get started.",
+          "source_info_link": "https://www.facebook.com/PayPal/",
+          "icon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AIMIMnAfPMo5EO0eiJRjol__CwZjJj5Jyu60p4cqlJbOA.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.facebook.com/PayPal/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.facebook.com%2FPayPal%2F",
+      "source": "Facebook · PayPal"
+    },
+    {
+      "position": 7,
+      "title": "Google Accounts - Sign in",
+      "link": "https://www.sites.google.com/abcwep.com/paypalloginus/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sites.google.com/abcwep.com/paypalloginus/&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24QFnoECEQQAQ",
+      "displayed_link": "https://www.sites.google.com › paypalloginus",
+      "favicon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AINu-jIw4cHOQ3FuqBw7sbeM.png",
+      "snippet": "Not your computer? Use Guest mode to sign in privately. Learn more about using Guest mode. Next. Create account. For my personal use; For work or my ...",
+      "about_this_result": {
+        "source": {
+          "description": "Not your computer? Use Guest mode to sign in privately. Learn more about using Guest mode. Next. Create account. For my personal use; For work or my ...",
+          "source_info_link": "https://www.sites.google.com/abcwep.com/paypalloginus/",
+          "icon": "https://serpapi.com/searches/698cd36ef0114ae1afc293c1/images/nYJ5ik2kv8OTrEbBJb5AINyFbiX0VPBfPvNjvAEQLF-GON4ugToHl-o-RmkodEmB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sites.google.com/abcwep.com/paypalloginus/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sites.google.com%2Fabcwep.com%2Fpaypalloginus%2F",
+      "source": "Google"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official website of paypal account",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+paypal+account&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+paypal+account"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of paypal login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+paypal+login&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+paypal+login"
+    },
+    {
+      "block_position": 1,
+      "query": "PayPal account",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PayPal+account&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PayPal+account"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of paypal app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+paypal+app&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+paypal+app"
+    },
+    {
+      "block_position": 1,
+      "query": "PayPal sign up",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PayPal+sign+up&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PayPal+sign+up"
+    },
+    {
+      "block_position": 1,
+      "query": "PayPal app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PayPal+app&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PayPal+app"
+    },
+    {
+      "block_position": 1,
+      "query": "Www PayPal com login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Www+PayPal+com+login&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Www+PayPal+com+login"
+    },
+    {
+      "block_position": 1,
+      "query": "PayPal UK",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PayPal+UK&sa=X&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PayPal+UK"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=10&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8NMDegQIMRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=10&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAE",
+      "3": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=20&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAG",
+      "4": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=30&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAI",
+      "5": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=40&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAK",
+      "6": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=50&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAM",
+      "7": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=60&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAO",
+      "8": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=70&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAQ",
+      "9": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=80&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAS",
+      "10": "https://www.google.com/search?q=official+website+of+PayPal&sca_esv=5b6dfac1f9c325dc&ei=b9OMaeT5BNWyqtsPlpPf8QY&start=90&sa=N&sstk=Af77f_f4Ylh90l7zQcAr1H22qriP0uxlSuiwa80_vv7MMy1s8CPyrgZjIWxzy6KGvpDzZ5np_gpbgdVmT-WiB4HmvQaZU52ribEBUw&ved=2ahUKEwik7eapkdKSAxVVmWoFHZbJN24Q8tMDegQIMRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+PayPal&start=90"
+    }
+  }
+}

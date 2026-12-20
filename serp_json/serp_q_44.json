@@ -1,0 +1,1346 @@
+{
+  "search_metadata": {
+    "id": "698cd401d996127574db5100",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JSuMU6e0FVOXh-7vvKgilA/698cd401d996127574db5100.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/JSuMU6e0FVOXh-7vvKgilA/698cd401d996127574db5100.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:53 UTC",
+    "processed_at": "2026-02-11 19:09:53 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+GoPro+Hero+12&oq=Buy+GoPro+Hero+12&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/JSuMU6e0FVOXh-7vvKgilA/698cd401d996127574db5100.html",
+    "total_time_taken": 4.69
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy GoPro Hero 12",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy GoPro Hero 12",
+    "total_results": 25800000,
+    "time_taken_displayed": 0.37,
+    "organic_results_state": "Results for exact spelling",
+    "results_for": "San Bernardino County, CA"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "bottom",
+      "title": "Insta360 Ace Pro 2 vs DJI Osmo | The New Action Cam Standard",
+      "link": "https://store.insta360.com/product/ace-pro-2",
+      "displayed_link": "https://store.insta360.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEg5_xkdKSAxVW1BYFHagMBhcYACICCAIQABoCdGw&co=1&ase=2&gclid=EAIaIQobChMIxIOf8ZHSkgMVVtQWBR2oDAYXEAMYASAAEgK-7fD_BwE&cid=CAAS0wHkaP5FrnkbOBY7s5MJ8h20HmOoefv1eZNN47DdmyQyXq0Z4_GcHXf-HkDcoF95dwYYks0pNjXFm_NyHoqk6E8cOT7bAV2I096skebGUOcKx-RbgQ89r8PTR9V9aCrik8epHLpowBT7gpJVWeY-4Qq8WK2JG-o-roeqtONtqyVoP3HYVMfj-0yb7HWkkb6Be99fBLoYG5kDFdygc8CYlo3eBZzYIEzaYyKd_nEdds_F5zzGhgKj_KNu3aRw4tCXzytZHGB94yybBAMMAAQr8HRWiHU8&cce=2&category=acrcp_v1_32&sig=AOD64_0mIl3cS_of6tHieelaB3uANuEzow&q&nis=4&adurl",
+      "rating": 4.8,
+      "extensions": [
+        "Rating for insta360.com: 4.8 - 129 reviews"
+      ],
+      "reviews": 129,
+      "description": "Insta360 Ace Pro 2 Action Cam — Dual AI Chips, Leica SUMMARIT Lens, 8K30fps—A truly unprecedented shooting experience. 2.5\" flip touchscreen—bright, clear, easy to control, fun to use, more shooting options. View Products. Subscribe To E-Mails. Read Blog. Highlights: Free Shipping...",
+      "source": "Insta360",
+      "sitelinks": [
+        {
+          "title": "Protection And Cases",
+          "link": "https://store.insta360.com/accessory?category=72&from=nav_accessory"
+        },
+        {
+          "title": "Professional Cameras",
+          "link": "https://store.insta360.com/professional?from=nav&_gl=1*zc74cc*_up*MQ..*_ga*OTQxNTEwNDIwLjE3NDczMTQxNjA.*_ga_46QD011RHK*czE3NDczMTQxNTkkbzEkZzAkdDE3NDczMTQxNTkkajAkbDAkaDA.*_ga_7TV2BE92TS*czE3NDczMTQxNjQkbzEkZzAkdDE3NDczMTQxNjQkajAkbDAkaDA."
+        },
+        {
+          "title": "Get Accessories",
+          "link": "https://store.insta360.com/accessory?from=nav&_gl=1*zc74cc*_up*MQ..*_ga*OTQxNTEwNDIwLjE3NDczMTQxNjA.*_ga_46QD011RHK*czE3NDczMTQxNTkkbzEkZzAkdDE3NDczMTQxNTkkajAkbDAkaDA.*_ga_7TV2BE92TS*czE3NDczMTQxNjQkbzEkZzAkdDE3NDczMTQxNjQkajAkbDAkaDA."
+        },
+        {
+          "title": "Custom Leica Filters",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEg5_xkdKSAxVW1BYFHagMBhcYACICCAIQBBoCdGw&co=1&ase=2&gclid=EAIaIQobChMIxIOf8ZHSkgMVVtQWBR2oDAYXEAMYASAEEgLtFPD_BwE&cid=CAAS0wHkaP5FrnkbOBY7s5MJ8h20HmOoefv1eZNN47DdmyQyXq0Z4_GcHXf-HkDcoF95dwYYks0pNjXFm_NyHoqk6E8cOT7bAV2I096skebGUOcKx-RbgQ89r8PTR9V9aCrik8epHLpowBT7gpJVWeY-4Qq8WK2JG-o-roeqtONtqyVoP3HYVMfj-0yb7HWkkb6Be99fBLoYG5kDFdygc8CYlo3eBZzYIEzaYyKd_nEdds_F5zzGhgKj_KNu3aRw4tCXzytZHGB94yybBAMMAAQr8HRWiHU8&cce=2&category=acrcp_v1_32&sig=AOD64_35uOwIoD4LgWApBbwM5Do5tRUgvw&adurl=&q="
+        }
+      ]
+    }
+  ],
+  "local_map": {
+    "link": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=BNSMaaLJMfzS2roPxferkAE&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQtgN6BAg3EAM",
+    "image": "https://serpapi.com/searches/698cd401d996127574db5100/images/o0MS0iQTvzjrgw8T65-CXQ.png",
+    "gps_coordinates": {
+      "latitude": 35.46066995,
+      "longitude": -116.7626953
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "lsig": "AB86z5WjWgsT1W9PvIoyiLvIY7Yi",
+        "links": {
+          "website": "https://www.walmart.com/store/1879-barstow-ca/?veh=seo_loc",
+          "directions": "https://www.google.com/maps/dir//Walmart+Supercenter,+301+Montara+Rd,+Barstow,+CA+92311/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x80c47cb62a11b2e5:0x6d626a394fbf939f?sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ48ADegQIGBAA"
+        },
+        "place_id": "7881979092235424671",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=7881979092235424671&num=10&q=Buy+GoPro+Hero+12",
+        "gps_coordinates": {
+          "latitude": 34.884445,
+          "longitude": -116.99188
+        },
+        "title": "Walmart Supercenter",
+        "address": "26.3 mi · Barstow, CA",
+        "type": "Electronics store",
+        "phone": "(760) 252-5000",
+        "hours": "Open · Closes 11 PM",
+        "extensions": [
+          "In stock: GoPro HD HERO video cameras · Updated today"
+        ]
+      },
+      {
+        "position": 2,
+        "lsig": "AB86z5VtjW8v4FB8lcnAbuuH2nAc",
+        "links": {
+          "website": "https://stores.bestbuy.com/ca/burbank/1501-n-victory-pl-137.html/?ref=NS&loc=ns100",
+          "directions": "https://www.google.com/maps/dir//Best+Buy,+1501+N+Victory+Pl,+Burbank,+CA+91502/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x80c295133600f307:0x7ed193c7db1dbcd6?sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ48ADegQIFxAA"
+        },
+        "place_id": "9138247605495381206",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=9138247605495381206&num=10&q=Buy+GoPro+Hero+12",
+        "gps_coordinates": {
+          "latitude": 34.18845,
+          "longitude": -118.32779
+        },
+        "title": "Best Buy",
+        "address": "103.1 mi · Burbank, CA",
+        "type": "Electronics store",
+        "phone": "(818) 845-5121",
+        "hours": "Open · Closes 9 PM",
+        "extensions": [
+          "In stock: GoPro HD HERO video cameras · Updated today"
+        ]
+      },
+      {
+        "position": 3,
+        "lsig": "AB86z5VlvCM_gNQjO7sI03-keq1V",
+        "links": {
+          "website": "https://www.walmart.com/store/1600-ridgecrest-ca/?veh=seo_loc",
+          "directions": "https://www.google.com/maps/dir//Walmart+Supercenter,+201+E+Bowman+Rd,+Ridgecrest,+CA+93555/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x80c16cedd55b0aa9:0x89aacf0d1f3c0100?sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ48ADegQIGRAA"
+        },
+        "place_id": "9919968784502489344",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=9919968784502489344&num=10&q=Buy+GoPro+Hero+12",
+        "gps_coordinates": {
+          "latitude": 35.606483,
+          "longitude": -117.66743
+        },
+        "title": "Walmart Supercenter",
+        "address": "41.5 mi · Ridgecrest, CA",
+        "type": "Electronics store",
+        "phone": "(760) 371-4974",
+        "hours": "Open · Closes 11 PM",
+        "extensions": [
+          "In stock: GoPro HD HERO video cameras · Updated today"
+        ]
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=BNSMaaLJMfzS2roPxferkAE&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQjGp6BAg5EAE"
+  },
+  "product_result": {
+    "title": "GoPro HERO12 BLACK CREATOR EDITION",
+    "reviews": 4400,
+    "rating": 4.6,
+    "pricing": [
+      {
+        "price": "$319.00",
+        "extracted_price": 319.0,
+        "link": "https://www.walmart.com/ip/GoPro-HERO12-Black-Camera/3048456636?wmlspartner=wlpa&selectedSellerId=0",
+        "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/68GApJ54x8iAbAGduq_EUkH93fiWtWFYzJ-8hEJJuvDhcCnCzHR8DmHSzZNTEnsY.png",
+        "name": "Walmart",
+        "description": "Gopro Hero12 Black Camera",
+        "buying_options": [
+          "In stock online and nearby,26.4 mi",
+          "4.3/5",
+          "Free next-day delivery",
+          "Free 90-day returns"
+        ]
+      },
+      {
+        "price": "$319.99",
+        "extracted_price": 319.99,
+        "original_price": "$370",
+        "extracted_original_price": 370,
+        "tag": "13% off",
+        "link": "https://www.bestbuy.com/product/gopro-hero12-black-action-camera-black/J3GW35FP75/sku/6554864?utm_source=feed",
+        "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/68GApJ54x8iAbAGduq_EUoOscxrMrFz7mlAS3-hZ62pUI5uCnXgfRRF6osPoEwur.png",
+        "name": "Best Buy",
+        "description": "GoPro - HERO12 Black Action Camera - Black",
+        "buying_options": [
+          "In stock online",
+          "4.6/5",
+          "Free delivery by Fri",
+          "15-day returns"
+        ]
+      },
+      {
+        "price": "$319.99",
+        "extracted_price": 319.99,
+        "original_price": "$370",
+        "extracted_original_price": 370,
+        "tag": "13% off",
+        "link": "https://www.target.com/p/gopro-hero12-black/-/A-89161588?TCID=OGS&AFID=google&CPNG=Electronics&adgroup=56-14&srsltid=AfmBOooXhAXMkncHe1JR3gfo7UUpED3C0461_NHMx4T_tC0rcjCblGzW4oo",
+        "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/68GApJ54x8iAbAGduq_EUtMvUEsDqnuHdgfj_NDV4xyXj6TxDQ2xehLzfqQFosN6.png",
+        "name": "Target",
+        "description": "GoPro HERO12 - Black: 5.3K Resolution, 27MP, USB-C, No View Finder",
+        "buying_options": [
+          "In stock online",
+          "4.8/5",
+          "Free delivery between Feb 14 – 18",
+          "Free 90-day returns"
+        ]
+      },
+      {
+        "price": "$319.99",
+        "extracted_price": 319.99,
+        "link": "https://www.chutingstar.com/gopro-hero12-black?srsltid=AfmBOoo01VNc9tcDsR6fRbqk2KEeew9jEr7gcAJDy5PP2v4ijygRMl7ZlCY",
+        "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/68GApJ54x8iAbAGduq_EUuYDUwKYj_IgDuYh1m8K3Wk2oQhCmvchcj6Gc3hTwkEQ.png",
+        "name": "ChutingStar",
+        "description": "GoPro HERO12 Black",
+        "buying_options": [
+          "In stock online",
+          "5.0/5",
+          "Delivery by Tue $18.26",
+          "90-day returns"
+        ]
+      }
+    ],
+    "typical_price": "Typically $296–$354",
+    "description": "Capture stunning video with the GoPro HERO12 Black. Featuring HDR, 5.3K and 4K video, and HyperSmooth 6.0 stabilization, it's perfect for any adventure.",
+    "features": {
+      "optical_zoom": "8x",
+      "video_format": "MOV",
+      "storage_media": "SD Card, microSD Card",
+      "additional_features": "Built-in Speaker",
+      "auto_focus_points": "Points: 27",
+      "battery_rating": "1,720 mAH",
+      "camera_depth": "1.3 in",
+      "camera_height": "2 in",
+      "camera_type": "Mountable",
+      "camera_weight": "4.3 oz",
+      "camera_width": "2.8 in",
+      "color": "Black, Gray",
+      "continuous_shooting_speed": "30 fps",
+      "display_resolution": "4,872 pixels",
+      "features": "Action Camera, Built-in Light, Bundle, High Definition, Image Stabilizing, Manual Zoom Adjustment, Night Mode, Self Timer Delay, Touch Screen, Waterproof, Widescreen Video",
+      "filter_size": "39 mm",
+      "flash_mode": "Auto",
+      "focus_adjustment": "Auto Adjustment, Manual Adjustment",
+      "included_card_size": "64 GB",
+      "interface": "HDMI Connection",
+      "interpolated_photo_resolution": "27 MP",
+      "lens_type": "Wide-angle Lens",
+      "maximum_iso": "120",
+      "maximum_operating_temperature": "95°F",
+      "microphone_features": "Microphone Zoom",
+      "microphone_mode": "Stereo",
+      "minimum_focus_distance": "3 in",
+      "minimum_operating_temperature": "14°F",
+      "minimum_shutter_speed": "1/30 Second",
+      "multipack_quantity": "50 piece",
+      "optical_sensor": "CMOS",
+      "optical_sensor_size": "1/4\"",
+      "photo_resolution": "24.7 MP",
+      "screen_size": "2.27 in",
+      "shooting_programs": "Sports Mode",
+      "underwater_depth": "30 ft",
+      "video_resolution": "27 MP",
+      "viewfinder_type": "LCD",
+      "white_balance_presets": "Underwater",
+      "wireless_interface": "Bluetooth, IEEE",
+      "connectivity": "HDMI, USB, Wireless",
+      "hd_format": "1080p, 4K, 720p",
+      "sensor_resolution": "27 MP"
+    },
+    "thumbnails": [
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjPbohprrk9XjhkH50MJeDYw.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjLTlSWvfc0oBwLCldMOiv5I.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjCetd4hK41-dEitXCERfjlE.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjI1dRn8BviEXIxNhTpxmclY.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjNVBJulHpRaJ04uWqbdkwO4.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjOWC-dvFfyC8eGoLKWoQPhA.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjJk0ppeuDNNnV4B9ktHD6Eg.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjL2cfO7Tdz2gLiIWN-ZIlSs.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjOpoyPJ6F3IbJ1t7Hc6CgYc.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjMW408dN8O67Ufy-8gmoS8M.webp",
+      "https://serpapi.com/searches/698cd401d996127574db5100/images/U9EgJnKtNqLOtykmGFsRjE4PNwI_Rn8tsivFGLXFYXQ.webp"
+    ],
+    "reviews_results": {
+      "user_reviews": {
+        "rating": 4.6,
+        "reviews_original": "4,408 reviews",
+        "reviews": 4408,
+        "review": [
+          {
+            "title": "Not so impressed",
+            "date": "5 months ago",
+            "rating": 3.0,
+            "source": "Reviewed on bhphotovideo.com",
+            "user": "Dave",
+            "snippet": "battery life isn't as advertised it seems like it goes dead after an hour and a half or so. I don't like the fish eye effect so I only use reg video. Unit has a difficult time being recognized by windows 11, you have to keep unplugging- plugging in the cable and it will pop up on your ...More"
+          }
+        ]
+      }
+    }
+  },
+  "related_questions": [
+    {
+      "question": "Is the GoPro 12 worth buying?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the GoPro Hero 12 Black is generally considered worth it, especially for capturing action footage due to significant battery life improvements, better heat management, HDR video, and features like the new 1/4-20 tripod mount and Bluetooth audio support, making it a great value, particularly if you can find it at a discount compared to the newer Hero 13 or as an upgrade from older models.",
+          "snippet_highlighted_words": [
+            "Yes, the GoPro Hero 12 Black is generally considered worth it"
+          ],
+          "reference_indexes": [
+            1,
+            3,
+            6,
+            7,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a review of the GoPro Hero 12 Black and discusses if it's a worthwhile purchase:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=BDZGF-rXwSc&t=242",
+            "thumbnail": "https://i.ytimg.com/vi/BDZGF-rXwSc/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3k3v4XRINFfucL7WkUmYRLmuQzFZQ",
+            "source": "Outta Time Prash",
+            "date": "Jan 31, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Pros of the Hero 12:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Extended Battery Life: Dramatically improved runtime over previous models, often allowing you to get by with fewer spare batteries.",
+              "reference_indexes": [
+                6,
+                7
+              ]
+            },
+            {
+              "snippet": "Heat Management: Better performance in high-demand situations compared to the Hero 11.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            },
+            {
+              "snippet": "Professional Features: Adds 10-bit color, Log video, and HDR video for better color grading and dynamic range.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "snippet": "New Mount: Standard 1/4-20 tripod thread makes mounting to tripods and selfie sticks easier.",
+              "reference_indexes": [
+                5,
+                7
+              ]
+            },
+            {
+              "snippet": "Bluetooth Audio: Supports wireless microphones and earbuds for better audio capture.",
+              "snippet_links": [
+                {
+                  "text": "Bluetooth Audio",
+                  "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Bluetooth+Audio&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQxccNegUIlQIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Max Lens Mod 2.0: Offers an ultra-wide 177° field of view.",
+              "snippet_links": [
+                {
+                  "text": "Max Lens Mod 2.0",
+                  "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Max+Lens+Mod+2.0&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQxccNegUIrAIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                6,
+                10
+              ]
+            },
+            {
+              "snippet": "Price/Value: Often available cheaper than the newer Hero 13, offering strong features for the cost.",
+              "reference_indexes": [
+                1,
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can watch this comparison video to see the key differences between the Hero 12 and the newer Hero 13:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=yvE7xy6xqqM&t=776",
+            "thumbnail": "https://i.ytimg.com/vi/yvE7xy6xqqM/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lMgJJHiQjskkPA_JXigcm3NTFj9g",
+            "source": "Danny Mcgee",
+            "date": "Oct 30, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who should buy it?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Users upgrading from older GoPros (Hero 9, 10, 11) who want significant battery and heat improvements.",
+              "reference_indexes": [
+                6,
+                7
+              ]
+            },
+            {
+              "snippet": "Content creators who need better color depth (10-bit, Log) and HDR video.",
+              "reference_indexes": [
+                4,
+                10
+              ]
+            },
+            {
+              "snippet": "Adventure enthusiasts wanting reliable footage with great stabilization (HyperSmooth 6.0).",
+              "reference_indexes": [
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Considerations:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "It's not a dedicated still camera; photos are good but not its primary strength.",
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "snippet": "The menu system can still be a bit awkward compared to competitors.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "If you absolutely need built-in GPS (removed in the 12), the Hero 11 might be better, but the 12 offers superior battery.",
+              "reference_indexes": [
+                0,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains some reasons why you might not want to buy the GoPro Hero 12:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=59AkkGL-cKQ&t=92",
+            "thumbnail": "https://i.ytimg.com/vi/59AkkGL-cKQ/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nZTky6OUOmhQYjhBOELo8PKxWmtQ",
+            "source": "Chris Rogers",
+            "date": "May 7, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Conclusion: The GoPro Hero 12 is a fantastic action camera that refines the Hero 11 with crucial upgrades, making it a solid, worthwhile purchase for most users, especially considering its excellent value proposition as the newer model (Hero 13) is out.",
+          "reference_indexes": [
+            1,
+            3,
+            9
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnam_7hX9q1NfuWpW362QDnwZ0hDemLRtlyN3hK6DxOPhvboDPn7DDyQw5&s",
+      "references": [
+        {
+          "title": "Thought on the GoPro Hero 12 after using it for a few months. - Reddit",
+          "link": "https://www.reddit.com/r/gopro/comments/1gmke7z/thought_on_the_gopro_hero_12_after_using_it_for_a/#:~:text=tl;dr:%20The%20GoPro%20Hero,t%20get%20with%20my%20iPhone.",
+          "snippet": "Nov 8, 2024 — tl;dr: The GoPro Hero 12 has been outstanding for me, no matter what YouTube reviewers might say. It has allowed me to ...",
+          "source": "RReddit · r/gopro",
+          "index": 0
+        },
+        {
+          "title": "GoPro Hero 12 Black Review | Worth it in 2025 ?",
+          "link": "https://www.youtube.com/watch?t=265&v=BDZGF-rXwSc",
+          "snippet": "Jan 31, 2025 — and you're moving really quick there really isn't much you can do about cooling especially in such a small body like t...",
+          "source": "YouTube · Outta Time Prash",
+          "index": 1
+        },
+        {
+          "title": "GoPro Hero 13 VS Hero 12 | Actually Worth the Upgrade?",
+          "link": "https://www.youtube.com/watch?t=776&v=yvE7xy6xqqM",
+          "snippet": "Oct 30, 2024 — so GoPro if you are listening Please send me one. soon. the last thing I want to talk about is price difference the Go...",
+          "source": "YouTube · Danny Mcgee",
+          "index": 2
+        },
+        {
+          "title": "GoPro Hero 12 Black Review: Refined and Improved - WIRED",
+          "link": "https://www.wired.com/review/gopro-hero-12-black/#:~:text=Review:%20GoPro%20Hero%2012%20Black,is%20awkward%20compared%20to%20competition.",
+          "snippet": "Oct 27, 2023 — Review: GoPro Hero 12 Black. The most well-known action camera now tolerates heat better and has better battery life.",
+          "source": "WIRED",
+          "index": 3
+        },
+        {
+          "title": "GoPro Hero 12 Review – Is GoPro's 2023 Action Camera Worth It in ...",
+          "link": "https://www.youtube.com/watch?v=de5nyC1ja-g",
+          "snippet": "Nov 2, 2025 — hey tech lovers and welcome back to the TechHub. today we're diving into the GoPro Hero 12 in 2025 the specs the real w...",
+          "source": "YouTube · Tech Hub Wilts UK",
+          "index": 4
+        },
+        {
+          "title": "GoPro Hero 12 Review: The Ultimate Action Camera for Adventure ...",
+          "link": "https://www.youtube.com/watch?t=43&v=tDEihavLpyo",
+          "snippet": "Mar 26, 2024 — um but I'm going to talk about the ones that are most important to me there's really only three the first one is this ...",
+          "source": "YouTube · The Bergreens",
+          "index": 5
+        },
+        {
+          "title": "Review: Is the GoPro Hero 12 Black worth it? - Mashable",
+          "link": "https://mashable.com/review/gopro-hero-12-black#:~:text=What's%20new%20with%20the%20GoPro,with%20Max%20Lens%202.0%20attachment)",
+          "snippet": "Sep 13, 2023 — What's new with the GoPro Hero 12 Black camera? The GoPro Hero 12 Black comes with a few key upgrades compared to its ...",
+          "source": "Mashable",
+          "index": 6
+        },
+        {
+          "title": "3 reasons the GoPro Hero 12 Black is my new favorite action camera",
+          "link": "https://www.zdnet.com/home-and-office/3-reasons-the-gopro-hero-12-black-is-my-new-favorite-action-camera/#:~:text=First%20on%20that%20list:%20Battery,one%20more%20thing%20to%20carry.",
+          "snippet": "Sep 8, 2023 — First on that list: Battery life. GoPros have had atrocious battery life in the past, so it's good to see that the engi...",
+          "source": "ZDNET",
+          "index": 7
+        },
+        {
+          "title": "GoPro Hero 12 Black Action Camera Review - Treeline Review",
+          "link": "https://www.treelinereview.com/gearreviews/gopro-hero-12-black-action-camera-review#:~:text=If%20you're%20looking%20for,view%20videos%20for%20your%20sport.",
+          "snippet": "Aug 13, 2024 — If you're looking for a camera to primarily shoot still photography, the GoPro Hero 12 isn't the best option. It takes...",
+          "source": "Treeline Review",
+          "index": 8
+        },
+        {
+          "title": "GoPro Hero 12 Black review: edging closer to perfection - TechRadar",
+          "link": "https://www.techradar.com/cameras/action-cameras/gopro-hero-12-black-review#:~:text=While%20GoPro%20sold%20its%20Hero,Price%20score:%204/5",
+          "snippet": "Nov 28, 2024 — While GoPro sold its Hero cameras at a discount with a subscription and a sky-high subscription-free price in previous...",
+          "source": "TechRadar",
+          "index": 9
+        },
+        {
+          "title": "GoPro HERO12 Black Action Camera (Waterproof + Stabilization)",
+          "link": "https://gopro.com/en/as/shop/cameras/hero12-black/CHDHX-121-master.html#:~:text=HERO12%20Black%20takes%20GoPro's%20best,with%20Max%20Lens%20Mod%202.0.",
+          "snippet": "HERO12 Black takes GoPro's best-in-class image quality to the next level with new HDR (High Dynamic Range) 5.3K and 4K video, upgr...",
+          "source": "GoPro",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJJcyB0aGUgR29Qcm8gMTIgd29ydGggYnV5aW5nPyIsImxrIjoiR2h4cGN5QjBhR1VnWjI5d2NtOGdNVElnZDI5eWRHZ2dZblY1YVc1biIsImJzIjoiYzRXUE93N0NNQkJFUmNsV2xNRUN0T0xUeDBZME5DNkJCbkdGZk5hZkFqc0tqaUxPeG9tNEJWRXNnWlFVbEx2elpuWUhKQ3d2RHd5RzhPUnZ0VWN1c1BWMU1KZzNULXUwRkN1MnNCSFF2aG9EY0lUNTJiY1lQR29LZUVoMzZKV0tZVEo1VHdWamlSbnJmUlpvNFBGNFRYaHZDb09sVmFvYlhFR1lVMmlKM08tdHpKWEk5MUlJbHRwX3B1LXIwUVJYMkF4YmRtaWd1dHRscmhjNGw4bXJFbHUySHRZZGs3UEpCdyIsImlkIjoiZmNfQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUVfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJJcyB0aGUgR29Qcm8gMTIgd29ydGggYnV5aW5nPyIsImxrIjoiR2h4cGN5QjBhR1VnWjI5d2NtOGdNVElnZDI5eWRHZ2dZblY1YVc1biIsImJzIjoiYzRXUE93N0NNQkJFUmNsV2xNRUN0T0xUeDBZME5DNkJCbkdGZk5hZkFqc0tqaUxPeG9tNEJWRXNnWlFVbEx2elpuWUhKQ3d2RHd5RzhPUnZ0VWN1c1BWMU1KZzNULXUwRkN1MnNCSFF2aG9EY0lUNTJiY1lQR29LZUVoMzZKV0tZVEo1VHdWamlSbnJmUlpvNFBGNFRYaHZDb09sVmFvYlhFR1lVMmlKM08tdHpKWEk5MUlJbHRwX3B1LXIwUVJYMkF4YmRtaWd1dHRscmhjNGw4bXJFbHUySHRZZGs3UEpCdyIsImlkIjoiZmNfQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUVfNiJ9"
+    },
+    {
+      "question": "How to get 50% off GoPro?",
+      "type": "featured_snippet",
+      "snippet": "Subscribe to GoPro and get up to 50% off Cameras, Mounts, and other Accessories on GoPro.com. Subscription discounts are applied at checkout on GoPro.com when signed in to your GoPro account. Discounts vary per product. Subscribers can sign in and see discounted prices at GoPro.com/shop.",
+      "title": "GoPro Subscription Discounts",
+      "link": "https://community.gopro.com/s/article/GoPro-Subscription-Discounts#:~:text=Subscribe%20to%20GoPro%20and%20get,at%20GoPro.com%2Fshop.",
+      "displayed_link": "https://community.gopro.com › article › GoPro-Subscrip...",
+      "source_logo": "https://serpapi.com/searches/698cd401d996127574db5100/images/vJSqCHh64tm-2hBtZsrEp1edQey7oPq_sy1K-FSrogo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJIb3cgdG8gZ2V0IDUwJSBvZmYgR29Qcm8/IiwibGsiOiJHaGhvYjNjZ2RHOGdaMlYwSURVd0pTQnZabVlnWjI5d2NtOCIsImJzIjoiYzRXUE93N0NNQkJFUmNsV2xNRUN0T0xUeDBZME5DNkJCbkdGZk5hZkFqc0tqaUxPeG9tNEJWRXNnWlFVbEx2elpuWUhKQ3d2RHd5RzhPUnZ0VWN1c1BWMU1KZzNULXUwRkN1MnNCSFF2aG9EY0lUNTJiY1lQR29LZUVoMzZKV0tZVEo1VHdWamlSbnJmUlpvNFBGNFRYaHZDb09sVmFvYlhFR1lVMmlKM08tdHpKWEk5MUlJbHRwX3B1LXIwUVJYMkF4YmRtaWd1dHRscmhjNGw4bXJFbHUySHRZZGs3UEpCdyIsImlkIjoiZmNfQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUVfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJIb3cgdG8gZ2V0IDUwJSBvZmYgR29Qcm8%2FIiwibGsiOiJHaGhvYjNjZ2RHOGdaMlYwSURVd0pTQnZabVlnWjI5d2NtOCIsImJzIjoiYzRXUE93N0NNQkJFUmNsV2xNRUN0T0xUeDBZME5DNkJCbkdGZk5hZkFqc0tqaUxPeG9tNEJWRXNnWlFVbEx2elpuWUhKQ3d2RHd5RzhPUnZ0VWN1c1BWMU1KZzNULXUwRkN1MnNCSFF2aG9EY0lUNTJiY1lQR29LZUVoMzZKV0tZVEo1VHdWamlSbnJmUlpvNFBGNFRYaHZDb09sVmFvYlhFR1lVMmlKM08tdHpKWEk5MUlJbHRwX3B1LXIwUVJYMkF4YmRtaWd1dHRscmhjNGw4bXJFbHUySHRZZGs3UEpCdyIsImlkIjoiZmNfQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUVfNiJ9"
+    },
+    {
+      "question": "Is there much difference between GoPro 12 and 13?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The GoPro Hero 13 Black offers key upgrades over the Hero 12, primarily GPS functionality, faster Wi-Fi 6, a slightly larger battery, new \"Vocal Enhancer\" audio, and better slow-motion options (like 5.3K at 120fps) with support for new lens mods, though core video quality is similar to the excellent Hero 12, making the upgrade worthwhile for GPS/mod users but less critical for those content with the 12's core features.",
+          "snippet_highlighted_words": [
+            "The GoPro Hero 13 Black offers key upgrades over the Hero 12, primarily GPS functionality, faster Wi-Fi 6, a slightly larger battery, new \"Vocal Enhancer\" audio, and better slow-motion options (like 5.3K at 120fps) with support for new lens mods, though core video quality is similar to the excellent Hero 12"
+          ],
+          "reference_indexes": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a quick overview of the main differences between the GoPro Hero 13 and Hero 12:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=4CLwEL-Gtkc&t=297",
+            "thumbnail": "https://i.ytimg.com/vi/4CLwEL-Gtkc/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3luhjkTEPS6zHK3sYlOtff63acSmw",
+            "source": "Admiral Tim Cruise",
+            "date": "Sep 11, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Upgrades in Hero 13:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "GPS: Returns after being absent on the Hero 12, allowing for telemetry data overlays (speed, elevation).",
+              "snippet_links": [
+                {
+                  "text": "GPS",
+                  "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GPS&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQxccNegUIoAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                7,
+                8
+              ]
+            },
+            {
+              "snippet": "Connectivity: Faster Wi-Fi 6 for quicker file transfers and Bluetooth 5.3.",
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "snippet": "Slow Motion: Improved high frame rates, including 5.3K at 120fps and 4K at 240fps.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "snippet": "Battery: Slightly larger (1900mAh) with better thermal management, but still uses the Enduro battery.",
+              "reference_indexes": [
+                0,
+                3,
+                7
+              ]
+            },
+            {
+              "snippet": "Lens Mods: Automatic detection and better support for new magnetic lens mods (sold separately).",
+              "reference_indexes": [
+                0,
+                2,
+                6
+              ]
+            },
+            {
+              "snippet": "Audio: Adds a \"Vocal Enhancer\" for clearer voice recording.",
+              "reference_indexes": [
+                3,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this comparison to see the slow-motion capabilities of both cameras:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=ArjnCIfTkok&t=95",
+            "thumbnail": "https://i.ytimg.com/vi/ArjnCIfTkok/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lcT2eZMuFRRzjH7xCLv516Vm1k0g",
+            "source": "Jake Sloan",
+            "date": "Oct 23, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Similarities:",
+          "reference_indexes": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Image Quality: Both offer excellent 5.3K video, with similar overall quality and stabilization (HyperSmooth 7.0 on the 13 is an iteration)."
+            },
+            {
+              "snippet": "Photo Resolution: Both capture 27MP photos."
+            },
+            {
+              "snippet": "Night Modes: Share similar Night Effects modes (light painting, star trails)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who Should Upgrade to Hero 13?",
+          "reference_indexes": [
+            1,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Those who need GPS for data overlays."
+            },
+            {
+              "snippet": "Users who want the latest lens mods and faster transfers."
+            },
+            {
+              "snippet": "Creators needing more extreme slow-motion options."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who is Fine with Hero 12?",
+          "reference_indexes": [
+            6
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Anyone primarily focused on great 5.3K video, as the core footage quality is very close, and the Hero 12 can be found at a discount."
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXucEOcz3PQPeh7Pn3k2bEbUoR1WN_0WzMNdo7ADH_IAD8wni6wBcHf2tW&s",
+      "references": [
+        {
+          "title": "Go pro 12 vs 13 : r/gopro - Reddit",
+          "link": "https://www.reddit.com/r/gopro/comments/1grvs7s/go_pro_12_vs_13/#:~:text=13%20is%20objectively%20the%20better,in%20go%20pro%20or%20not?",
+          "snippet": "Nov 15, 2024 — 13 is objectively the better camera. That being said, the 12 is still fantastic (I own one and love it), so you can't ...",
+          "source": "RReddit · r/gopro",
+          "index": 0
+        },
+        {
+          "title": "GoPro Hero 13 VS 12 | Comparison | WORTH THE UPGRADE?",
+          "link": "https://www.youtube.com/watch?t=134&v=Oa2rGWlGOhU",
+          "snippet": "Sep 13, 2024 — but the stabilization is so good but they really didn't need to improve upon that both cameras have the same modes thr...",
+          "source": "YouTube · JORDAN HETRICK",
+          "index": 1
+        },
+        {
+          "title": "GoPro HERO 13 vs 12 vs 11: Worth the Upgrade? (Non-sponsored!)",
+          "link": "https://www.youtube.com/watch?t=105&v=hyGKmg9FMdI",
+          "snippet": "Sep 14, 2024 — and 12 which would clearly make sense if all these visuals are looking the same now this is good news if you already h...",
+          "source": "YouTube · AuthenTech - Ben Schmanke",
+          "index": 2
+        },
+        {
+          "title": "GoPro Hero 12 vs 13 - Reddit",
+          "link": "https://www.reddit.com/r/gopro/comments/1p4jgkf/gopro_hero_12_vs_13/#:~:text=Here's%20what%20the%20Hero%2013%20offers%20that%20the%20Hero%2012%20does%20not.&text=Larger%20longer%20lasting%20battery%20(settings,New%20vocal%20enhancer%20option.",
+          "snippet": "Nov 23, 2025 — Here's what the Hero 13 offers that the Hero 12 does not. Larger longer lasting battery (settings dependent). Better t...",
+          "source": "Reddit",
+          "index": 3
+        },
+        {
+          "title": "GoPro Hero 13 Black vs GoPro Hero 12 Black: 5 headline upgrades in ...",
+          "link": "https://www.techradar.com/cameras/action-cameras/gopro-hero-13-black-vs-gopro-hero-12-black-5-headline-upgrades-in-gopros-latest-flagship#:~:text=Hero%2013%20Black:%205.3k,2.7K%20up%20to%20200fps",
+          "snippet": "Sep 4, 2024 — Hero 13 Black: 5.3k up to 120fps, 720p up to 400fps. Hero 12 Black: 5.3K up to 60fps, 2.7K up to 200fps.",
+          "source": "TechRadar",
+          "index": 4
+        },
+        {
+          "title": "GoPro Hero 12 Black vs GoPro Hero 13 Black | by Ibrahim - Medium",
+          "link": "https://medium.com/@muteebhussain1310/gopro-hero-12-black-vs-gopro-hero-13-black-5a1e53458264#:~:text=Hero%2012%20vs%20Hero%2013,lasts%20longer%20during%20heavy%20recording.",
+          "snippet": "Aug 14, 2025 — Hero 12 vs Hero 13: My Verdict Both cameras are incredible, but here's what stood out for me: Video Quality: Hero 13's...",
+          "source": "Medium",
+          "index": 5
+        },
+        {
+          "title": "GoPro Hero 13 vs Hero 12 vs Hero 11! Should You Really Upgrade??",
+          "link": "https://www.youtube.com/watch?t=640&v=BNCEiUpA2pU",
+          "snippet": "Dec 11, 2024 — it's a completely different story compared to daytime shots with all the cameras. really underperforming in this first...",
+          "source": "YouTube · Versus",
+          "index": 6
+        },
+        {
+          "title": "GoPro Hero 12 Black vs GoPro Hero13 Black: What is the difference?",
+          "link": "https://versus.com/en/gopro-hero-12-black-vs-gopro-hero13-black",
+          "snippet": "Why is Hero13 Black better than Hero 12 Black? * Has GPS. * 10.47% more battery power. 1900 mAhvs1720 mAh. * Higher Ingress Prote...",
+          "source": "Versus",
+          "index": 7
+        },
+        {
+          "title": "GoPro Hero13 Black vs Hero12 Black – what's new and should you ...",
+          "link": "https://www.digitalcameraworld.com/buying-guides/gopro-hero13-black-vs-hero12-black-whats-new-and-should-you-upgrade#:~:text=Connectivity,-GoPro%20Hero13%20Black&text=Both%20cameras%20work%20alongside%20the,model%20is%20your%20best%20bet.",
+          "snippet": "Sep 4, 2024 — Connectivity. ... Both cameras work alongside the GoPro Quik app for offloading content to your other devices, but the ...",
+          "source": "Digital Camera World",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJJcyB0aGVyZSBtdWNoIGRpZmZlcmVuY2UgYmV0d2VlbiBHb1BybyAxMiBhbmQgMTM/IiwibGsiOiJHakJwY3lCMGFHVnlaU0J0ZFdOb0lHUnBabVpsY21WdVkyVWdZbVYwZDJWbGJpQm5iM0J5YnlBeE1pQmhibVFnTVRNIiwiYnMiOiJjNFdQT3c3Q01CQkVSY2xXbE1FQ3RPTFR4MFkwTkM2QkJuR0ZmTmFmQWpzS2ppTE94b200QlZFc2daUVVsTHZ6Wm5ZSEpDd3ZEd3lHOE9SdnRVY3VzUFYxTUpnM1QtdTBGQ3Uyc0JIUXZob0RjSVQ1MmJjWVBHb0tlRWgzNkpXS1lUSjVUd1ZqaVJucmZSWm80UEY0VFhodkNvT2xWYW9iWEVHWVUyaUozTy10ekpYSTkxSUlsdHBfcHUtcjBRUlgyQXhiZG1pZ3V0dGxyaGM0bDhtckVsdTJIdFlkazdQSkJ3IiwiaWQiOiJmY19CTlNNYWFMSk1melMycm9QeGZlcmtBRV82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJJcyB0aGVyZSBtdWNoIGRpZmZlcmVuY2UgYmV0d2VlbiBHb1BybyAxMiBhbmQgMTM%2FIiwibGsiOiJHakJwY3lCMGFHVnlaU0J0ZFdOb0lHUnBabVpsY21WdVkyVWdZbVYwZDJWbGJpQm5iM0J5YnlBeE1pQmhibVFnTVRNIiwiYnMiOiJjNFdQT3c3Q01CQkVSY2xXbE1FQ3RPTFR4MFkwTkM2QkJuR0ZmTmFmQWpzS2ppTE94b200QlZFc2daUVVsTHZ6Wm5ZSEpDd3ZEd3lHOE9SdnRVY3VzUFYxTUpnM1QtdTBGQ3Uyc0JIUXZob0RjSVQ1MmJjWVBHb0tlRWgzNkpXS1lUSjVUd1ZqaVJucmZSWm80UEY0VFhodkNvT2xWYW9iWEVHWVUyaUozTy10ekpYSTkxSUlsdHBfcHUtcjBRUlgyQXhiZG1pZ3V0dGxyaGM0bDhtckVsdTJIdFlkazdQSkJ3IiwiaWQiOiJmY19CTlNNYWFMSk1melMycm9QeGZlcmtBRV82In0%3D"
+    },
+    {
+      "question": "Is the GoPro 12 better than the 11?",
+      "type": "featured_snippet",
+      "snippet": "GoPro HERO 12 Black: 5.3K resolution at 60fps with HyperSmooth 5.0. Although similar to the HERO 11, it benefits from improvements in color and sharpness. GoPro HERO 11 Black: 5.3K at 60fps, with HyperSmooth 4.0. A solid camera for high-resolution image capture, but less capable in low light than more recent models.",
+      "title": "Diveavenue compares the latest Gopro Hero 11, 12 and 13 cameras",
+      "date": "Nov 14, 2025",
+      "link": "https://www.diveavenue.com/en/blog/gopro-hero13-black-vs-hero12-black-vs-hero11-black-comparison-of-gopro-cameras-n15#:~:text=GoPro%20HERO%2012%20Black%3A%205.3,light%20than%20more%20recent%20models.",
+      "displayed_link": "https://www.diveavenue.com › blog › gopro-hero13-bla...",
+      "source_logo": "https://serpapi.com/searches/698cd401d996127574db5100/images/vJSqCHh64tm-2hBtZsrEp-cm0rPXQzLjK03mPlxA22s.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJJcyB0aGUgR29Qcm8gMTIgYmV0dGVyIHRoYW4gdGhlIDExPyIsImxrIjoiYzVOU3lpeFdLTWxJVlVqUEx5aktWekEwVWtoS0xTbEpMUUtLSmVhQkpRd05BUSIsImJzIjoiYzRXUE93N0NNQkJFUmNsV2xNRUN0T0xUeDBZME5DNkJCbkdGZk5hZkFqc0tqaUxPeG9tNEJWRXNnWlFVbEx2elpuWUhKQ3d2RHd5RzhPUnZ0VWN1c1BWMU1KZzNULXUwRkN1MnNCSFF2aG9EY0lUNTJiY1lQR29LZUVoMzZKV0tZVEo1VHdWamlSbnJmUlpvNFBGNFRYaHZDb09sVmFvYlhFR1lVMmlKM08tdHpKWEk5MUlJbHRwX3B1LXIwUVJYMkF4YmRtaWd1dHRscmhjNGw4bXJFbHUySHRZZGs3UEpCdyIsImlkIjoiZmNfQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUVfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2NYQkNNMFIyVWpKV1dtSjRkbFpHY1ZoaVdqSmliV3BhVnpkWmJEazNhSGROU0dsMVdXVkxSRXR4UjFnemJrbFdXakV6WDNsc01USXpSeTExWjJrNGQwWkJhbmcxY210d2VXSnRjVUpCWVhjdFZFdElZbVk0VWxFM1VSSVhRazVUVFdGaFRFcE5abnBUTW5KdlVIaG1aWEpyUVVVYUlrRktTMHhHYlV0V2IyRXRNbGREVUhJeU0xaDRiMDFZWDBSb2NITkJPVnBZVFZFIiwiZmN2IjoiMyIsImVpIjoiQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUUiLCJxYyI6IkNoRmlkWGtnWjI5d2NtOGdhR1Z5YnlBeE1oQUFmUzd4Umo4IiwicXVlc3Rpb24iOiJJcyB0aGUgR29Qcm8gMTIgYmV0dGVyIHRoYW4gdGhlIDExPyIsImxrIjoiYzVOU3lpeFdLTWxJVlVqUEx5aktWekEwVWtoS0xTbEpMUUtLSmVhQkpRd05BUSIsImJzIjoiYzRXUE93N0NNQkJFUmNsV2xNRUN0T0xUeDBZME5DNkJCbkdGZk5hZkFqc0tqaUxPeG9tNEJWRXNnWlFVbEx2elpuWUhKQ3d2RHd5RzhPUnZ0VWN1c1BWMU1KZzNULXUwRkN1MnNCSFF2aG9EY0lUNTJiY1lQR29LZUVoMzZKV0tZVEo1VHdWamlSbnJmUlpvNFBGNFRYaHZDb09sVmFvYlhFR1lVMmlKM08tdHpKWEk5MUlJbHRwX3B1LXIwUVJYMkF4YmRtaWd1dHRscmhjNGw4bXJFbHUySHRZZGs3UEpCdyIsImlkIjoiZmNfQk5TTWFhTEpNZnpTMnJvUHhmZXJrQUVfNiJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Amazon.com : GoPro HERO12 (Hero 12) Black",
+      "link": "https://www.amazon.com/GoPro-HERO12-Hero-Black-Stabilization/dp/B0CHZ5WBTH",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/GoPro-HERO12-Hero-Black-Stabilization/dp/B0CHZ5WBTH&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQFnoECBoQAQ",
+      "displayed_link": "https://www.amazon.com › GoPro-HERO12-Hero-Blac...",
+      "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEKoCjicXFXni4BHV0S79czc.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEDHVXFU1JH74iZYoNmddfww.png",
+      "snippet": "Waterproof Action Camera with 5.3K HDR Video, 27MP Photos, 1/1.9\" Image Sensor, Live Streaming, Webcam, Stabilization + 64GB Card & 50 Piece Accessory Kit - ...",
+      "about_this_result": {
+        "source": {
+          "description": "Waterproof Action Camera with 5.3K HDR Video, 27MP Photos, 1/1.9\" Image Sensor, Live Streaming, Webcam, Stabilization + 64GB Card & 50 Piece Accessory Kit - ...",
+          "source_info_link": "https://www.amazon.com/GoPro-HERO12-Hero-Black-Stabilization/dp/B0CHZ5WBTH",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEOoYmsZ8-TAtWi5F9btku18PsxEGaAVlc66f8XYG4M2T.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.com/GoPro-HERO12-Hero-Black-Stabilization/dp/B0CHZ5WBTH&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.com%2FGoPro-HERO12-Hero-Black-Stabilization%2Fdp%2FB0CHZ5WBTH",
+      "source": "Amazon.com"
+    },
+    {
+      "position": 2,
+      "title": "GoPro Hero12 Black",
+      "link": "https://mikescamera.com/shop/gopro-hero12-black/ccd10690-2ef4-013c-acc5-00163ecd2826?variation=3593766&srsltid=AfmBOopWl0nLhRDQuznhpQcUPJmvOD0iMWe35C7eMyJYhPAR5Vf14reg",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mikescamera.com/shop/gopro-hero12-black/ccd10690-2ef4-013c-acc5-00163ecd2826%3Fvariation%3D3593766%26srsltid%3DAfmBOopWl0nLhRDQuznhpQcUPJmvOD0iMWe35C7eMyJYhPAR5Vf14reg&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQFnoECB4QAQ",
+      "displayed_link": "https://mikescamera.com › shop › gopro-hero12-black",
+      "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEIBRxD7iAUjWHC0y7oDkotc.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEHmVsHwiJtMbH_1rqLZVJWs.png",
+      "snippet": "GoProHero12 Black · In Stock. MPN: CHDHX-121-CN. SKU: 95288 · $349.99 · Includes 64GB Micro SD Card · Monitor Size. 2.27\" · Quantity.",
+      "snippet_highlighted_words": [
+        "12 Black"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 349.99,
+            "currency": "$",
+            "rating": 4.8,
+            "reviews": 7924
+          },
+          "extensions": [
+            "$349.99",
+            "In stock",
+            "4.8(7,924)",
+            "Free delivery",
+            "7-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "GoProHero12 Black · In Stock. MPN: CHDHX-121-CN. SKU: 95288 · $349.99 · Includes 64GB Micro SD Card · Monitor Size. 2.27\" · Quantity.",
+          "source_info_link": "https://mikescamera.com/shop/gopro-hero12-black/ccd10690-2ef4-013c-acc5-00163ecd2826?variation=3593766&srsltid=AfmBOopWl0nLhRDQuznhpQcUPJmvOD0iMWe35C7eMyJYhPAR5Vf14reg",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEHQloJrqEfmOEg_QhFZncm69otzDFgPzrCu7W-oVFGh3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mikescamera.com/shop/gopro-hero12-black/ccd10690-2ef4-013c-acc5-00163ecd2826?variation=3593766&srsltid=AfmBOopWl0nLhRDQuznhpQcUPJmvOD0iMWe35C7eMyJYhPAR5Vf14reg&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmikescamera.com%2Fshop%2Fgopro-hero12-black%2Fccd10690-2ef4-013c-acc5-00163ecd2826%3Fvariation%3D3593766%26srsltid%3DAfmBOopWl0nLhRDQuznhpQcUPJmvOD0iMWe35C7eMyJYhPAR5Vf14reg",
+      "source": "Mike’s Camera"
+    },
+    {
+      "position": 3,
+      "title": "GoPro HERO12 Black Action Camera (Waterproof + ...",
+      "link": "https://gopro.com/en/as/shop/cameras/hero12-black/CHDHX-121-master.html?srsltid=AfmBOoqsq3YSWSidGgOBe_xqSryDf2KuJ3agZc9SPUwZjUF_-uE0DUXF",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://gopro.com/en/as/shop/cameras/hero12-black/CHDHX-121-master.html%3Fsrsltid%3DAfmBOoqsq3YSWSidGgOBe_xqSryDf2KuJ3agZc9SPUwZjUF_-uE0DUXF&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQFnoECFsQAQ",
+      "displayed_link": "https://gopro.com › hero12-black › CHDHX-121-master",
+      "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEN8xiLNhsincLmIKAOC9RE4.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEB9betBYwSd1fVGGYPGCsSs.png",
+      "snippet": "HERO12 Black takes GoPro's best-in-class image quality to the next level with new HDR (High Dynamic Range) 5.3K and 4K video, upgraded HyperSmooth 6.0 video ...",
+      "snippet_highlighted_words": [
+        "HERO12 Black"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 319.99,
+            "currency": "$",
+            "rating": 4.2,
+            "reviews": 283
+          },
+          "extensions": [
+            "$319.99",
+            "Old price $370",
+            "$370",
+            "Out of stock",
+            "4.2(283)"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "HERO12 Black takes GoPro's best-in-class image quality to the next level with new HDR (High Dynamic Range) 5.3K and 4K video, upgraded HyperSmooth 6.0 video ...",
+          "source_info_link": "https://gopro.com/en/as/shop/cameras/hero12-black/CHDHX-121-master.html?srsltid=AfmBOoqsq3YSWSidGgOBe_xqSryDf2KuJ3agZc9SPUwZjUF_-uE0DUXF",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEFXHJTy7NqIsQxfrrThIJ6XxjeI0cKcMVEwO_ZoXx_WT.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://gopro.com/en/as/shop/cameras/hero12-black/CHDHX-121-master.html?srsltid=AfmBOoqsq3YSWSidGgOBe_xqSryDf2KuJ3agZc9SPUwZjUF_-uE0DUXF&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgopro.com%2Fen%2Fas%2Fshop%2Fcameras%2Fhero12-black%2FCHDHX-121-master.html%3Fsrsltid%3DAfmBOoqsq3YSWSidGgOBe_xqSryDf2KuJ3agZc9SPUwZjUF_-uE0DUXF",
+      "source": "GoPro"
+    },
+    {
+      "position": 4,
+      "title": "GoPro - HERO12 Black Action Camera - Black",
+      "link": "https://www.bestbuy.com/product/gopro-hero12-black-action-camera-black/J3GW35FP75",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bestbuy.com/product/gopro-hero12-black-action-camera-black/J3GW35FP75&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQFnoECF0QAQ",
+      "displayed_link": "https://www.bestbuy.com › ... › Action Cameras",
+      "thumbnail": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEDn0sHaNnurKYNkweyttFZM.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEDAl-c3rOmaHcDYC3tE60Og.png",
+      "snippet": "Shop GoPro HERO12 Black Action Camera Black products at Best Buy. Find low everyday prices and buy online for delivery or in-store pick-up.",
+      "snippet_highlighted_words": [
+        "GoPro HERO12 Black Action Camera Black products at Best Buy"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 319.99,
+            "currency": "$",
+            "rating": 4.6,
+            "reviews": 608
+          },
+          "extensions": [
+            "$319.99",
+            "In stock",
+            "4.6(608)",
+            "15-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop GoPro HERO12 Black Action Camera Black products at Best Buy. Find low everyday prices and buy online for delivery or in-store pick-up.",
+          "source_info_link": "https://www.bestbuy.com/product/gopro-hero12-black-action-camera-black/J3GW35FP75",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEOtoHJpJQgiBIFuU91qetY4HIXCFekJs0nyOCq2s_XZs.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bestbuy.com/product/gopro-hero12-black-action-camera-black/J3GW35FP75&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bestbuy.com%2Fproduct%2Fgopro-hero12-black-action-camera-black%2FJ3GW35FP75",
+      "source": "Best Buy"
+    },
+    {
+      "position": 5,
+      "title": "Action Cameras for Sports, Adventure & Everyday ... - GoPro",
+      "link": "https://gopro.com/en/us/shop/cameras?srsltid=AfmBOopHx3PN27PrZAv-R-aHF9b4vqwKXJKysUbG7SrjR8EIkFz3HB6k",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://gopro.com/en/us/shop/cameras%3Fsrsltid%3DAfmBOopHx3PN27PrZAv-R-aHF9b4vqwKXJKysUbG7SrjR8EIkFz3HB6k&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQFnoECFkQAQ",
+      "displayed_link": "https://gopro.com › shop › cameras",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8Jc95DNyTIlTfp-hEGcdgACoTtcm9uxjGOU857_Nnc2FFFE6P6x4S&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEO6Bj-Ffu4oPPEEbEeXhUW0.png",
+      "snippet": "Shop all GoPro action cameras. Go big. Save big. Bonus value with bundle deals. Free shipping and money-back guarantee through GoPro.com.",
+      "snippet_highlighted_words": [
+        "Shop all GoPro action cameras"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop all GoPro action cameras. Go big. Save big. Bonus value with bundle deals. Free shipping and money-back guarantee through GoPro.com.",
+          "source_info_link": "https://gopro.com/en/us/shop/cameras?srsltid=AfmBOopHx3PN27PrZAv-R-aHF9b4vqwKXJKysUbG7SrjR8EIkFz3HB6k",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEMii9nAh31goeKmPs0aDxnBukrfCFozl_eT-zIur8YX3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://gopro.com/en/us/shop/cameras?srsltid=AfmBOopHx3PN27PrZAv-R-aHF9b4vqwKXJKysUbG7SrjR8EIkFz3HB6k&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgopro.com%2Fen%2Fus%2Fshop%2Fcameras%3Fsrsltid%3DAfmBOopHx3PN27PrZAv-R-aHF9b4vqwKXJKysUbG7SrjR8EIkFz3HB6k",
+      "source": "GoPro"
+    },
+    {
+      "position": 6,
+      "title": "GoPro Hero 12 Black Speciality Bundle",
+      "link": "https://www.evogimbals.com/products/gopro-hero-12-black-speciality-bundle?srsltid=AfmBOorETOE9hBGt9atpHhA81K5HG4QDXCU1876zGhengYrPKLF0-89a",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.evogimbals.com/products/gopro-hero-12-black-speciality-bundle%3Fsrsltid%3DAfmBOorETOE9hBGt9atpHhA81K5HG4QDXCU1876zGhengYrPKLF0-89a&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQFnoECF8QAQ",
+      "displayed_link": "https://www.evogimbals.com › products › gopro-hero-...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ905uubgSM89ND_eOHvTsNxnVq1f5A1WjbFdDox0Yk4PmqJv_d6S7&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEFvY50men-EdUGBIctRL5ew.png",
+      "snippet": "GoPro Hero 12 Black Speciality Bundle. Sale price $249.99 USD​ Regular price $399.99 USD ...",
+      "snippet_highlighted_words": [
+        "GoPro Hero 12 Black Speciality Bundle"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 249.99,
+            "currency": "$",
+            "rating": 4.6,
+            "reviews": 4351
+          },
+          "extensions": [
+            "$249.99",
+            "Old price $400",
+            "$400",
+            "Out of stock",
+            "4.6 (4,351)"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "GoPro Hero 12 Black Speciality Bundle. Sale price $249.99 USD​ Regular price $399.99 USD ...",
+          "source_info_link": "https://www.evogimbals.com/products/gopro-hero-12-black-speciality-bundle?srsltid=AfmBOorETOE9hBGt9atpHhA81K5HG4QDXCU1876zGhengYrPKLF0-89a",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEN54UfVH0O1RWSijBlx5bj3-dOx6xaYf68u536n3JB2v.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.evogimbals.com/products/gopro-hero-12-black-speciality-bundle?srsltid=AfmBOorETOE9hBGt9atpHhA81K5HG4QDXCU1876zGhengYrPKLF0-89a&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.evogimbals.com%2Fproducts%2Fgopro-hero-12-black-speciality-bundle%3Fsrsltid%3DAfmBOorETOE9hBGt9atpHhA81K5HG4QDXCU1876zGhengYrPKLF0-89a",
+      "source": "EVO Gimbals"
+    },
+    {
+      "position": 7,
+      "title": "GoPro HERO12 Black",
+      "link": "https://www.walmart.com/ip/GoPro-HERO12-Black/5584102262",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.walmart.com/ip/GoPro-HERO12-Black/5584102262&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQFnoECGMQAQ",
+      "displayed_link": "https://www.walmart.com › GoPro-HERO12-Black",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1ArJKOELgrMLk_Rmi9WXhXhXx71hGabKYBrEQIPQRlml4XpUw-nwF&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEFgWfPYwQ9FXTOatvi0jOYQ.png",
+      "snippet": "GoPro HERO12 Black captures 5.3K video with HDR, offers 2x longer battery life, rugged waterproof design, advanced stabilization, and automatic cloud upload ...",
+      "snippet_highlighted_words": [
+        "GoPro HERO12 Black"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 299.95,
+            "price_to": 319.0,
+            "currency": "$",
+            "rating": 4.2,
+            "reviews": 66
+          },
+          "extensions": [
+            "$299.95 to $319.00",
+            "In stock",
+            "4.2(66)",
+            "$24.99 delivery",
+            "Free 90-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "GoPro HERO12 Black captures 5.3K video with HDR, offers 2x longer battery life, rugged waterproof design, advanced stabilization, and automatic cloud upload ...",
+          "source_info_link": "https://www.walmart.com/ip/GoPro-HERO12-Black/5584102262",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEHipRgvHLTeRNpsfO07O0_0w3EZmVtUvgOdJ0tvMfxY0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.walmart.com/ip/GoPro-HERO12-Black/5584102262&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.walmart.com%2Fip%2FGoPro-HERO12-Black%2F5584102262",
+      "source": "Walmart"
+    },
+    {
+      "position": 8,
+      "title": "YouTube",
+      "link": "https://www.youtube.com/watch?v=59AkkGL-cKQ",
+      "displayed_link": "160.2K+ views · 1 year ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrQvmyPoXo98S-8x2WewbDjC0UoZH6rlptoKJJ5b6vvvoZ5RqaMFQDUA&s",
+      "favicon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEB4WwJDU0ZcYaoNbaFPkPbQ.png",
+      "snippet": "Today is going to be a super quick and easy video as we break down the five reasons to not buy the hero 12 black.",
+      "duration": "4:53",
+      "about_this_result": {
+        "source": {
+          "description": "Today is going to be a super quick and easy video as we break down the five reasons to not buy the hero 12 black.",
+          "source_info_link": "https://www.youtube.com/watch?v=59AkkGL-cKQ",
+          "icon": "https://serpapi.com/searches/698cd401d996127574db5100/images/2wxBeMg5Xa0gBw722g7eEPgkPNEZve40JbFg6YBALxLS7DuFCiUSeRRRZsAkKUMY.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=59AkkGL-cKQ&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D59AkkGL-cKQ",
+      "source": "YouTube · Chris Rogers"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "gopro",
+      "author_description": "Action camera manufacturer",
+      "source": "Facebook",
+      "extensions": [
+        "190+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu0AEkiYiR-kw_hB6rmlQZRVUoLwYdHFsVOmXhjVF5O5AsmN57rOfI0VAbMA&usqp=CAI&s"
+      ],
+      "title": "Our best deal of the year, up to $150 off cameras 🎁 Early access Black Friday savings are stacking up on GoPro.com. Free Shipping + free 1-year GoPro Premium Subscription included when you score 👇 🎥 HERO13 Black power bundle, $150 off 📹 HERO12 Bl",
+      "link": "https://www.facebook.com/gopro/posts/our-best-deal-of-the-year-up-to-150-off-cameras-early-access-black-friday-saving/1409838837171638/",
+      "date": "Nov 14, 2025"
+    },
+    {
+      "author": "r/gopro",
+      "source": "Reddit",
+      "extensions": [
+        "10+ comments "
+      ],
+      "title": "Hey! I have a question for ya’ll",
+      "snippet": "Popular comment · That is a good buy. Actually the 10 through 13 are all good. The 13 has the best image stabilization but the others do OK.",
+      "link": "https://www.reddit.com/r/gopro/comments/1pawdvh/hey_i_have_a_question_for_yall/",
+      "date": "Nov 30, 2025"
+    },
+    {
+      "author": "BestusefulTips",
+      "author_description": "Android tips & tricks",
+      "source": "YouTube",
+      "duration": "0:32",
+      "extensions": [
+        "1.7K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/Kt5JbYloF_c/hqdefault.jpg"
+      ],
+      "title": "GoPro HERO 12 🔥 Mobile Camera Ka Baap! | Must Buy 2X999/-😱 on Flipkart End Season Sale 2025 #shorts",
+      "link": "https://www.youtube.com/shorts/Kt5JbYloF_c",
+      "date": "1 month ago"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "GoPro HERO12 BLACK CREATOR EDITION",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3JAglZLHLsVjteTh2xHRA_VVDXGl105EwQmWTVShdPMCoeamp_FRJ&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+HERO12+Black&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExbDJibXE5Nnb6AQCwBACiBRJHb1BybyBIRVJPMTIgQmxhY2vaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUhYRqFkAAAA&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQs9oBKAB6BQiLARAK",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+HERO12+Black&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExbDJibXE5Nnb6AQCwBACiBRJHb1BybyBIRVJPMTIgQmxhY2vaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUhYRqFkAAAA"
+        },
+        {
+          "name": "GoPro HERO13 Black",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIKfpILoQZMSwPUye9X63hoiCMR-FDmn79Q0NyEg2fggufA6gmEfdV&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+HERO13+Black&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExd2M2bWJwamL6AQCwBACiBRJHb1BybyBIRVJPMTMgQmxhY2vaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZiJV-dkAAAA&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQs9oBKAB6BQiLARAP",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+HERO13+Black&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExd2M2bWJwamL6AQCwBACiBRJHb1BybyBIRVJPMTMgQmxhY2vaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZiJV-dkAAAA"
+        },
+        {
+          "name": "GoPro Hero11 Black Action Camera",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnhmtQHlWZWyKUxFLX2rFy19t0hvFa48u0pEYd&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+Hero11+Black+Action+Camera&stick=H4sIAAAAAAAAAAFyAI3_CDEiDS9nLzExeTdkaGZ4MTf6AQCwBACiBSBHb1BybyBIZXJvMTEgQmxhY2sgQWN0aW9uIENhbWVyYdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBxhlsl3IAAAA&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQs9oBKAB6BQiLARAU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+Hero11+Black+Action+Camera&stick=H4sIAAAAAAAAAAFyAI3_CDEiDS9nLzExeTdkaGZ4MTf6AQCwBACiBSBHb1BybyBIZXJvMTEgQmxhY2sgQWN0aW9uIENhbWVyYdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBxhlsl3IAAAA"
+        },
+        {
+          "name": "GoPro MAX 360 Action Camera",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTupjkdgoqlV3MJ9dfonmV0tuvJQbG0GIUbwyJY&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+MAX+360+Action+Camera&stick=H4sIAAAAAAAAAAFtAJL_CDEiDS9nLzExZm54dHc5am76AQCwBACiBRtHb1BybyBNQVggMzYwIEFjdGlvbiBDYW1lcmHaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUh5qDptAAAA&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQs9oBKAB6BQiLARAZ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+MAX+360+Action+Camera&stick=H4sIAAAAAAAAAAFtAJL_CDEiDS9nLzExZm54dHc5am76AQCwBACiBRtHb1BybyBNQVggMzYwIEFjdGlvbiBDYW1lcmHaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUh5qDptAAAA"
+        },
+        {
+          "name": "DJI Action 4 Water Kit",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMp7Lmh_xI7kO8CRSa2QU0Cer72lT911c1Lefq&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=dji+action+4&stick=H4sIAAAAAAAAAAFeAKH_CDEiDS9nLzExdzdwbngxNTL6AQCwBACiBQxkamkgYWN0aW9uIDTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAef5sgJeAAAA&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQs9oBKAB6BQiLARAe",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=dji+action+4&stick=H4sIAAAAAAAAAAFeAKH_CDEiDS9nLzExdzdwbngxNTL6AQCwBACiBQxkamkgYWN0aW9uIDTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAef5sgJeAAAA"
+        },
+        {
+          "name": "Insta360 Ace Pro",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4NVezkga7UbZeksFEhIAdiNv5lunDm6iZyPET&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Insta360+Ace+Pro&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExdngydmYwcDn6AQCwBACiBRBJbnN0YTM2MCBBY2UgUHJv2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEF5ztJYgAAAA&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQs9oBKAB6BQiLARAj",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Insta360+Ace+Pro&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExdngydmYwcDn6AQCwBACiBRBJbnN0YTM2MCBBY2UgUHJv2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEF5ztJYgAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro Hero 12 release date",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+Hero+12+release+date&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiUARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+Hero+12+release+date"
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro Hero 12 Black price",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+Hero+12+Black+price&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiTARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+Hero+12+Black+price"
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro Hero 12 price in usa",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+Hero+12+price+in+usa&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiSARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+Hero+12+price+in+usa"
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro HERO 12 best buy",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+HERO+12+best+buy&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiQARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+HERO+12+best+buy"
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro Hero 11",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+Hero+11&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiPARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+Hero+11"
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro Hero 12 waterproof",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+Hero+12+waterproof&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiRARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+Hero+12+waterproof"
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro HERO 12 Walmart",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+HERO+12+Walmart&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiNARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+HERO+12+Walmart"
+    },
+    {
+      "block_position": 1,
+      "query": "GoPro Hero 12 specs",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GoPro+Hero+12+specs&sa=X&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ1QJ6BQiOARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GoPro+Hero+12+specs"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Found out my GoPro HERO12 Black is now $80 cheaper… right after I bought it.",
+      "link": "https://www.reddit.com/r/gopro/comments/1p63uzi/found_out_my_gopro_hero12_black_is_now_80_cheaper/",
+      "date": "2 months ago",
+      "extensions": [
+        "r/gopro",
+        "10+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "First GoPro (Hero 12 Black)… did I buy the wrong camera for long ... Is it worth buying the GoPro Hero 13 with the lens collection for casual us...",
+          "link": "https://www.reddit.com/r/gopro/comments/1p63uzi/found_out_my_gopro_hero12_black_is_now_80_cheaper/"
+        }
+      ]
+    },
+    {
+      "title": "I just purchased the hero 12 on sale, did I make a mistake?",
+      "link": "https://www.reddit.com/r/gopro/comments/1f49qmh/i_just_purchased_the_hero_12_on_sale_did_i_make_a/",
+      "date": "1 year ago",
+      "extensions": [
+        "r/gopro",
+        "30+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "Keep it. Gopros innovation has been stagnant for a long time, you won't notice or care about ...",
+          "link": "https://www.reddit.com/r/gopro/comments/1f49qmh/i_just_purchased_the_hero_12_on_sale_did_i_make_a/lkjna9e/",
+          "extensions": [
+            "Top answer",
+            "22 votes",
+            "a year ago"
+          ]
+        },
+        {
+          "snippet": "Pro hint: Don't do this",
+          "link": "https://www.reddit.com/r/gopro/comments/1f49qmh/i_just_purchased_the_hero_12_on_sale_did_i_make_a/lkk3vi7/",
+          "extensions": [
+            "11 votes",
+            "a year ago"
+          ]
+        },
+        {
+          "snippet": "Do you think you’ll use the new lens mods that are coming out? From leaks, it looks like they’re ...",
+          "link": "https://www.reddit.com/r/gopro/comments/1f49qmh/i_just_purchased_the_hero_12_on_sale_did_i_make_a/lkjqr6v/",
+          "extensions": [
+            "3 votes",
+            "a year ago"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "I want to buy a GoPro 12 and I want to benefit from a $100 discount ...",
+      "link": "https://community.gopro.com/s/question/0D5Uv000006XUdQKAW/i-want-to-buy-a-gopro-12-and-i-want-to-benefit-from-a-100-discount-knowing-that-i-am-a-subscriber?language=en_US",
+      "date": "1 year ago",
+      "source": "GoPro Support",
+      "answers": [
+        {
+          "snippet": "Hello! The GoPro Subscription camera discount limits one camera per year and is available to yearly subscribers only upon Subscription renewal. See https ...",
+          "link": "https://community.gopro.com/s/question/0D5Uv000006XUdQKAW/i-want-to-buy-a-gopro-12-and-i-want-to-benefit-from-a-100-discount-knowing-that-i-am-a-subscriber?language=en_US"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=10&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=10&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=20&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=30&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=40&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=50&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=60&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=70&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=80&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=Buy+GoPro+Hero+12&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=BNSMaaLJMfzS2roPxferkAE&start=90&sa=N&sstk=Af77f_f-Ibt2gL8SW3zDDp3LbWy8qx8fZs6buEXJGLP2baqFr_sWHFICazekPI9rKz4pi1mhUuDXVoWinqcd-Rk4b0_53SE3HWeJMQ&ved=2ahUKEwii25nxkdKSAxV8qVYBHcX7ChIQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+GoPro+Hero+12&start=90"
+    }
+  }
+}

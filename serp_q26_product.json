@@ -1,0 +1,1134 @@
+{
+  "search_metadata": {
+    "id": "698d08a3ae39f3d8057ae3ce",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/7JOpAeIaE1vyEWNdAELYng/698d08a3ae39f3d8057ae3ce.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/7JOpAeIaE1vyEWNdAELYng/698d08a3ae39f3d8057ae3ce.json_with_pixel_position",
+    "created_at": "2026-02-11 22:54:27 UTC",
+    "processed_at": "2026-02-11 22:54:27 UTC",
+    "google_url": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&oq=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&num=5&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/7JOpAeIaE1vyEWNdAELYng/698d08a3ae39f3d8057ae3ce.html",
+    "total_time_taken": 1.55
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Where can I buy the iPhone 15 in Berlin?",
+    "google_domain": "google.com",
+    "num": "5",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Where can I buy the iPhone 15 in Berlin?",
+    "total_results": 50400000,
+    "time_taken_displayed": 0.44,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=0Wh28z8l93X5fkEJfQhQqUO6h5INhwaF0AZjH5blR540jXXFGPWsXwPQSvip5Wc-_2akZWZ_3mPViXZHqyutb3P0vPDZ4EE154Vlbhw8y2P_njnKyEgC8eXXcYQnrN6wyVyTKA_bq01kzAlpBptszoX9ZJOrsWEzY9s3CPAK0rBTGLBK_yEXpsnbaWxYdugon-KeS5P36WiIlK1ROORtLxdnPgTN97_tAC1SA5fO3MnVuEo56NtYFQVcfpJXrGdTvYsBp38_sbEecpV0owrIxrkATMHG3umo1mViVHgjYOtOz7LglDw9uqdkFYCKnQUjxpFXsCPGAEAVek6TG53utc_YjsNL7UDbbWUWawwHHRyaUt4dw1wbf1b_BLeX1eTCrJJSQ_FNtn0QVeUbqhUZiFvmVp0xZFY9nhjBANjgS9bBlyUhR2BB34TxwS6pXTI7RocvcZuVAfr6w4HvvBKWhtXLEin0IkHyiGhpBzNo_V60TZs7hz5KGAqcJgF23jP0h-HN3SqS1JaRJ4E2cZ84FEluICxLo_1tUoSE2503didAq9emZFzZ-arKaH_0NjQryLQwMW1CsT89j286lZ5rUS9s-tWxMwGu687LF84op2DfYdVxrwsXOou2vxry5U3CAzgCvG5_FwBd-eeSXtoxmHVR945lGeZ-padTVzqlkbSV5a5cB3S5wuezTQOShhaiKgEugCDd3XpUoDpFkn7dBx251BtDtlxW_m6dU2vv6_vA4BRuEPiCa3vBBUdNVEuuj9W92Vz4ytkknljAqolKZnXq3J4PEETB_jcM6OQ3zGlAbQTiLDoGRL8M4_KzYSVDaGA6R9O8BsOtq8sk_IGCE7hO1mWUhPyCGwFjqi3JKrqoQf-XVY_sfuiPni69L4mekMoHRCIsJm2hHQ6zhqLEOxWgRW40YP--r577po4dRQYfyzuSSbPDUSQSaypKsKNaM9El0n0vq6NiBNmMusj9lcJ5bpGa1x9GuPLkfbWdiHQeWKR1T4pVUMVS-vTncSywLcke7rMP8Mk_q95S2nws5Zt7cG5UKCt4ZW8UUlbt7OTZwO74YyLm0s_9tmyIHtbsJau2O1xOhxIa1Cm7l3TBX7WABbTZcgjJ4ckgV2PMExNxqAnxqEsIX_1rOCVC57ZMqvQ98MSPtlt3QRGXZtzK45pc95_bn88SXh0eplPW9j3FvHrJajZ4zNl60iceRCfvmZY6cOg3i_cXyBLB6_BKH18Wzz0_iGwGXB8JOzKmv1UQA5a2cqS6j39Q38Wub24PVsMW0QpoPscbgXhP86XIx-fj2ZGegpJ_cJatbSsZuNT9kYfIS-0i-VzVdmMbIv_4EQa8Zqmh9Fub_6Bq6tnDX1vJoWaDxwRpFIuHo6SBxtI7PCziIV9QvIwjIQQ77G5WPmOU2jA44Fugmkr4OSfYQTzxtUxa3hEdI_TXM13k_i5gatL1JKOdZk8",
+    "gps_coordinates": {
+      "latitude": 52.53167856,
+      "longitude": 13.36967468
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 3.7,
+        "reviews": 6800,
+        "reviews_original": "(6.8K)",
+        "price": "$$$",
+        "description": "\"hi, when will the iPhone 15 pro be back in stock?\"",
+        "lsig": "AB86z5URk1ZK5V5KUegDYzJ2dea2",
+        "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/Ij6Uv9eiIO5RwPZIPUT4bU--jvf9Nzg7tIy3LgIRLT_S_L6IXxEY9NOfo22v-dom.jpeg",
+        "place_id": "16034672045332335896",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=16034672045332335896&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F",
+        "gps_coordinates": {
+          "latitude": 52.50373,
+          "longitude": 13.328903
+        },
+        "title": "Apple Kurfürstendamm",
+        "type": "Electronics store",
+        "phone": "+49 30 590090000",
+        "address": "Berlin, Germany",
+        "hours": "Closed · Opens 10 AM Thu"
+      },
+      {
+        "position": 2,
+        "rating": 4.1,
+        "reviews": 3700,
+        "reviews_original": "(3.7K)",
+        "description": "\"Much nicer of all the other Saturn shops we visited in Berlin\"",
+        "lsig": "AB86z5WN7s3qaxS0z8BfOiVZ3tBo",
+        "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/Ij6Uv9eiIO5RwPZIPUT4baE5mgEMcyx-cdGECiV5hvvle5-12DUK04js-mijkAdv.jpeg",
+        "place_id": "3453266304374432532",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=3453266304374432532&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F",
+        "gps_coordinates": {
+          "latitude": 52.51069,
+          "longitude": 13.379121
+        },
+        "title": "MediaMarkt",
+        "type": "Electronics store",
+        "phone": "+49 221 22243333",
+        "address": "Berlin, Germany",
+        "hours": "Closed · Opens 10 AM Thu"
+      },
+      {
+        "position": 3,
+        "rating": 3.5,
+        "reviews": 1400,
+        "reviews_original": "(1.4K)",
+        "description": "\"I ordered a motherboard and picked it up from the Berlin store.\"",
+        "lsig": "AB86z5UsRtI7iSmjZOuvaQpwERSC",
+        "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/Ij6Uv9eiIO5RwPZIPUT4bRwJKMnBZQq_xefrLSz6g6pjmKX1k-S3p0HujsE2DfE3.jpeg",
+        "place_id": "5755427299499245807",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=5755427299499245807&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F",
+        "gps_coordinates": {
+          "latitude": 52.509087,
+          "longitude": 13.390323
+        },
+        "title": "Cyberport",
+        "type": "Electronics store",
+        "phone": "+49 351 316460",
+        "address": "Berlin, Germany",
+        "hours": "Closed · Opens 10 AM Thu"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&num=5&sca_esv=e8bb71c9cc7ce2dd&udm=1&lsack=pAiNafPxGqSlqtsPxrLB4Qw&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQjGp6BAgtEAA"
+  },
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M0LY1Djb3OOxu1VHgrXN_6s.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M8D46nNi1lGkmYb3yhwk-_bz6hY1sa8Um1JwE3LErJiy.png",
+      "source": "Walmart",
+      "title": "Apple iPhone 15 Restored",
+      "rating": 4.6,
+      "reviews": 202000,
+      "price": "$429.00",
+      "extracted_price": 429.0,
+      "original_price": "$529",
+      "extracted_original_price": 529,
+      "location": "Nearby, 16 mi",
+      "extensions": [
+        "18% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTE3MDU3OTQ4MjU2NDM3Njg3NjciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI5NDY3MTk0MTEzMTk2MzE4MTIxIiwiaW1hZ2VEb2NpZCI6IjEwMjMwNjI1MTgzMTIxNDU3ODY5IiwicmRzIjoiUENfNjYwMTY0ODY5NTQzMjQzMzYzNXxQUk9EX1BDXzY2MDE2NDg2OTU0MzI0MzM2MzUiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiNjYwMTY0ODY5NTQzMjQzMzYzNSIsIm1pZCI6IjU3NjQ2MjUzODQxMjMzMjY5NSIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTE3MDU3OTQ4MjU2NDM3Njg3NjciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI5NDY3MTk0MTEzMTk2MzE4MTIxIiwiaW1hZ2VEb2NpZCI6IjEwMjMwNjI1MTgzMTIxNDU3ODY5IiwicmRzIjoiUENfNjYwMTY0ODY5NTQzMjQzMzYzNXxQUk9EX1BDXzY2MDE2NDg2OTU0MzI0MzM2MzUiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiNjYwMTY0ODY5NTQzMjQzMzYzNSIsIm1pZCI6IjU3NjQ2MjUzODQxMjMzMjY5NSIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M3JHtciP4Ni6jeOD3nOgmhE.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MxIftZPt1XmpLzvQn7PEWPXrIvoIOVZoYvEAzxrv1Mss.png",
+      "source": "Back Market",
+      "title": "iPhone 15 128GB - Yellow - Unlocked",
+      "rating": 4.6,
+      "reviews": 202000,
+      "price": "$369.19",
+      "extracted_price": 369.19,
+      "extensions": [
+        "49% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiOTM4MjkxODM1MTE2MDM5NzA0NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkzODI5MTgzNTExNjAzOTcwNDYiLCJpbWFnZURvY2lkIjoiOTcyMTI4ODUwMzY4ODkzNTA5MyIsInJkcyI6IlBDXzY2MDE2NDg2OTU0MzI0MzM2MzV8UFJPRF9QQ182NjAxNjQ4Njk1NDMyNDMzNjM1IiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiOTM4MjkxODM1MTE2MDM5NzA0NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkzODI5MTgzNTExNjAzOTcwNDYiLCJpbWFnZURvY2lkIjoiOTcyMTI4ODUwMzY4ODkzNTA5MyIsInJkcyI6IlBDXzY2MDE2NDg2OTU0MzI0MzM2MzV8UFJPRF9QQ182NjAxNjQ4Njk1NDMyNDMzNjM1IiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6Mwoi1RSA8Et6Fy6py1ThhgI.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M-xsklJZfrXll89oRGHt6D9z8JP_8ZYBAjxmAVnfRkIL.png",
+      "source": "Gazelle Store",
+      "title": "iPhone 15 128GB (Unlocked) in Blue",
+      "rating": 4.2,
+      "reviews": 63,
+      "price": "$394.99",
+      "extracted_price": 394.99,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiODA5Njc5MDQ0ODYyNTA0OTUyIiwiY2F0YWxvZ2lkIjoiIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiODA5Njc5MDQ0ODYyNTA0OTUyIiwiaW1hZ2VEb2NpZCI6IjE0MDU4ODgyNDk1MDIzMjQ1ODk4IiwicmRzIjoiTE9fODA5Njc5MDQ0ODYyNTA0OTUyfFBST0RfTE9fODA5Njc5MDQ0ODYyNTA0OTUyIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiODA5Njc5MDQ0ODYyNTA0OTUyIiwiY2F0YWxvZ2lkIjoiIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiODA5Njc5MDQ0ODYyNTA0OTUyIiwiaW1hZ2VEb2NpZCI6IjE0MDU4ODgyNDk1MDIzMjQ1ODk4IiwicmRzIjoiTE9fODA5Njc5MDQ0ODYyNTA0OTUyfFBST0RfTE9fODA5Njc5MDQ0ODYyNTA0OTUyIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M1IansDkUVsfNDY0AGDj_Ik.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MxB6csMcwcx65cfn5FfpDtiPKbz073ASaeRpfMcyvvg3.png",
+      "source": "Back Market",
+      "title": "iPhone 15 Pro 512GB - Black Titanium - Unlocked",
+      "rating": 4.4,
+      "reviews": 16000,
+      "price": "$499.00",
+      "extracted_price": 499.0,
+      "extensions": [
+        "61% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNjc3OTA1MzI3NDk5NjI5NzA0MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY3NzkwNTMyNzQ5OTYyOTcwNDIiLCJpbWFnZURvY2lkIjoiMTE5OTUwMjc4ODMyMDMwNzU0NyIsInJkcyI6IlBDXzExNzk1Nzk2MTIzMTQ1NzIwMTUxfFBST0RfUENfMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNjc3OTA1MzI3NDk5NjI5NzA0MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY3NzkwNTMyNzQ5OTYyOTcwNDIiLCJpbWFnZURvY2lkIjoiMTE5OTUwMjc4ODMyMDMwNzU0NyIsInJkcyI6IlBDXzExNzk1Nzk2MTIzMTQ1NzIwMTUxfFBST0RfUENfMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M52zD5HNyc1HFdDrRbyGOoQ.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M6B0nXByiJb1CORTHd9yxEgrjJeETuScN3EAY1YfNUP9.png",
+      "source": "Gazelle Store",
+      "title": "iPhone 15 256GB (Unlocked) in Blue",
+      "rating": 4.6,
+      "reviews": 202000,
+      "price": "$464.99",
+      "extracted_price": 464.99,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNzU0MDE5MTg2NDE1NjYxODUwOCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc1NDAxOTE4NjQxNTY2MTg1MDgiLCJpbWFnZURvY2lkIjoiNDIyMzYyOTIxMDEwOTIyNzg5NiIsInJkcyI6IlBDXzY2MDE2NDg2OTU0MzI0MzM2MzV8UFJPRF9QQ182NjAxNjQ4Njk1NDMyNDMzNjM1IiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNzU0MDE5MTg2NDE1NjYxODUwOCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc1NDAxOTE4NjQxNTY2MTg1MDgiLCJpbWFnZURvY2lkIjoiNDIyMzYyOTIxMDEwOTIyNzg5NiIsInJkcyI6IlBDXzY2MDE2NDg2OTU0MzI0MzM2MzV8UFJPRF9QQ182NjAxNjQ4Njk1NDMyNDMzNjM1IiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6My22kh9qUrIGvjiOQEsyFe4.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M5I9lONEICDZfcrsNvvtx5FL49VdMMEzAf3tQEqQjfsw.png",
+      "source": "Plug",
+      "title": "Restored Apple iPhone 15 Pro",
+      "rating": 4.4,
+      "reviews": 16000,
+      "price": "$460.99",
+      "extracted_price": 460.99,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTA3OTg2ODk4OTA3MTMwNDg0NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEwMzgyOTQzNDQwNzg1NzM1NjgiLCJpbWFnZURvY2lkIjoiMjUyNjYwMDc4NDg0NzMyMDQ3MyIsInJkcyI6IlBDXzExNzk1Nzk2MTIzMTQ1NzIwMTUxfFBST0RfUENfMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTA3OTg2ODk4OTA3MTMwNDg0NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEwMzgyOTQzNDQwNzg1NzM1NjgiLCJpbWFnZURvY2lkIjoiMjUyNjYwMDc4NDg0NzMyMDQ3MyIsInJkcyI6IlBDXzExNzk1Nzk2MTIzMTQ1NzIwMTUxfFBST0RfUENfMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MyrPMtQLBNRA9yeip3Jgwzk.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M1cFSOVNIFdpA3WiHq5EBRkDBwuG3RUqYAKFK3jGD6Bm.png",
+      "source": "Back Market",
+      "title": "iPhone 15 Plus 256GB - Blue - Unlocked",
+      "rating": 4.6,
+      "reviews": 10000,
+      "price": "$456.00",
+      "extracted_price": 456.0,
+      "extensions": [
+        "50% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMjQ2ODUwMzE1MjkwODE3OTYxMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjI0Njg1MDMxNTI5MDgxNzk2MTAiLCJpbWFnZURvY2lkIjoiMTIyMTA2Nzc1MTExNDc1NDEwNDUiLCJyZHMiOiJQQ180NzAyNTI2OTU0NTkyMTYxODcyfFBST0RfUENfNDcwMjUyNjk1NDU5MjE2MTg3MiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMjQ2ODUwMzE1MjkwODE3OTYxMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjI0Njg1MDMxNTI5MDgxNzk2MTAiLCJpbWFnZURvY2lkIjoiMTIyMTA2Nzc1MTExNDc1NDEwNDUiLCJyZHMiOiJQQ180NzAyNTI2OTU0NTkyMTYxODcyfFBST0RfUENfNDcwMjUyNjk1NDU5MjE2MTg3MiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MwXjQmqSRt8SkhD_tSeDbSc.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M_HwdVo00aO7O_s7u5Xi39gwMy6-Ka2x7B4_-EvEau6S.png",
+      "source": "Mercari",
+      "title": "Apple iPhone 15 128GB Black Refurbished",
+      "rating": 4.8,
+      "reviews": 116,
+      "price": "$500.00",
+      "extracted_price": 500.0,
+      "extensions": [
+        "28% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTc3Mzk0NDMwMDE1MTEzNzk5MSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyNTg0Njk4NzIzMDc1NDg1ODc2IiwiaW1hZ2VEb2NpZCI6IjEyMDQ0MjQ1NDcyMzYzODUzNDkiLCJyZHMiOiJQQ182MTE3MjQzNzIxNjczNDc1NjQxfFBST0RfUENfNjExNzI0MzcyMTY3MzQ3NTY0MSIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiI2MTE3MjQzNzIxNjczNDc1NjQxIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTc3Mzk0NDMwMDE1MTEzNzk5MSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyNTg0Njk4NzIzMDc1NDg1ODc2IiwiaW1hZ2VEb2NpZCI6IjEyMDQ0MjQ1NDcyMzYzODUzNDkiLCJyZHMiOiJQQ182MTE3MjQzNzIxNjczNDc1NjQxfFBST0RfUENfNjExNzI0MzcyMTY3MzQ3NTY0MSIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiI2MTE3MjQzNzIxNjczNDc1NjQxIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M3iaKyFV6dPPOf6Rm2n2Vis.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M16XhUzGA5a5tZcSuAbGZwJj05mSFc8X6lkndV6_ESqK.png",
+      "source": "Plug",
+      "title": "Restored Apple iPhone 15 Pro Max",
+      "rating": 4.4,
+      "reviews": 21000,
+      "price": "$663.99",
+      "extracted_price": 663.99,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjA4MzU1MDI1NzQyNDUzMTQ3MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijg4MzQ2ODUwMjAyNzM5MjEyOCIsImltYWdlRG9jaWQiOiIyNTI2NjAwNzg0ODQ3MzIwNDczIiwicmRzIjoiUENfMTc3ODA3ODEzMDk0ODMzNDY5NjF8UFJPRF9QQ18xNzc4MDc4MTMwOTQ4MzM0Njk2MSIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIxNzc4MDc4MTMwOTQ4MzM0Njk2MSIsIm1pZCI6IjU3NjQ2MDgzMjQ0NzM5MjE2OCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjA4MzU1MDI1NzQyNDUzMTQ3MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijg4MzQ2ODUwMjAyNzM5MjEyOCIsImltYWdlRG9jaWQiOiIyNTI2NjAwNzg0ODQ3MzIwNDczIiwicmRzIjoiUENfMTc3ODA3ODEzMDk0ODMzNDY5NjF8UFJPRF9QQ18xNzc4MDc4MTMwOTQ4MzM0Njk2MSIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIxNzc4MDc4MTMwOTQ4MzM0Njk2MSIsIm1pZCI6IjU3NjQ2MDgzMjQ0NzM5MjE2OCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MxHIxkac_VTrMIcQjgUFEWs.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MwzK-Zh9feVETY_yWg6x9ONueG2KowWjNRggEyijMQ0I.png",
+      "source": "Back Market",
+      "title": "iPhone 15 Pro Max 1000GB - Black Titanium - Unlocked",
+      "rating": 4.4,
+      "reviews": 21000,
+      "price": "$646.02",
+      "extracted_price": 646.02,
+      "extensions": [
+        "59% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNDM5OTA1NzgwMzQ0MTU3Njc0OSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQzOTkwNTc4MDM0NDE1NzY3NDkiLCJpbWFnZURvY2lkIjoiMjM0MDQ5NzM1MTAwODI1NjQwNSIsInJkcyI6IlBDXzE3NzgwNzgxMzA5NDgzMzQ2OTYxfFBST0RfUENfMTc3ODA3ODEzMDk0ODMzNDY5NjEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNDM5OTA1NzgwMzQ0MTU3Njc0OSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQzOTkwNTc4MDM0NDE1NzY3NDkiLCJpbWFnZURvY2lkIjoiMjM0MDQ5NzM1MTAwODI1NjQwNSIsInJkcyI6IlBDXzE3NzgwNzgxMzA5NDgzMzQ2OTYxfFBST0RfUENfMTc3ODA3ODEzMDk0ODMzNDY5NjEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M7uFUPj84b3sEMrS015ca5w.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M12Be5WEuouPrwc-ZViWf4WuCiOyEOuJobaUOdN-oqBj.png",
+      "source": "Maxandfix",
+      "title": "Unlocked iPhone 15 | Apple iPhone 15 | Premier Max Tech",
+      "price": "$535.00",
+      "extracted_price": 535.0,
+      "original_price": "$799",
+      "extracted_original_price": 799,
+      "extensions": [
+        "33% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTI3NDQ2MDY2OTA2OTIxMTE0OTciLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjc0NDYwNjY5MDY5MjExMTQ5NyIsImltYWdlRG9jaWQiOiI4MjUzMTAwOTY4MjQ1ODQwNTIwIiwicmRzIjoiIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTI3NDQ2MDY2OTA2OTIxMTE0OTciLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjc0NDYwNjY5MDY5MjExMTQ5NyIsImltYWdlRG9jaWQiOiI4MjUzMTAwOTY4MjQ1ODQwNTIwIiwicmRzIjoiIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M57h8f7KnA-RJWPhrfCeKjw.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M82fQzOoKkZuV-QmGDjEG9ekgEFGpRCqL4706mD0H3QM.png",
+      "source": "ShopSimon",
+      "title": "Apple iPhone 15 Plus 256GB Unlocked Excellent Condition",
+      "price": "$589.00",
+      "extracted_price": 589.0,
+      "extensions": [
+        "34% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTQ0MjUxMzkwNjU4Mzk3NzY2OTQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDQyNTEzOTA2NTgzOTc3NjY5NCIsImltYWdlRG9jaWQiOiIxNzcxMjQ5NDQ0MzUzNzk2MDk1OSIsInJkcyI6IiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTQ0MjUxMzkwNjU4Mzk3NzY2OTQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDQyNTEzOTA2NTgzOTc3NjY5NCIsImltYWdlRG9jaWQiOiIxNzcxMjQ5NDQ0MzUzNzk2MDk1OSIsInJkcyI6IiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M7tMi62cxo4PpGv8vLmt4i0.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M7XmZ2oRlYLdayrKHmFpTuYOVa0h6w7BH2QVmwb8oA4w.png",
+      "source": "Back Market",
+      "title": "iPhone 15 128GB - Black - Locked Verizon",
+      "rating": 4.6,
+      "reviews": 202000,
+      "price": "$363.95",
+      "extracted_price": 363.95,
+      "extensions": [
+        "47% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTgxNjE1MDcwNDAyOTUzMzExMzYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxODE2MTUwNzA0MDI5NTMzMTEzNiIsImltYWdlRG9jaWQiOiI3NzI0NTc4ODk4MjY4MTA5NjU4IiwicmRzIjoiUENfNjYwMTY0ODY5NTQzMjQzMzYzNXxQUk9EX1BDXzY2MDE2NDg2OTU0MzI0MzM2MzUiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTgxNjE1MDcwNDAyOTUzMzExMzYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxODE2MTUwNzA0MDI5NTMzMTEzNiIsImltYWdlRG9jaWQiOiI3NzI0NTc4ODk4MjY4MTA5NjU4IiwicmRzIjoiUENfNjYwMTY0ODY5NTQzMjQzMzYzNXxQUk9EX1BDXzY2MDE2NDg2OTU0MzI0MzM2MzUiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M0u6roK4bFiWTCbQ9ZXbR9g.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M196tFCIZQ8Lodz93Qsp2kbztZpw_W1JbUvYOELPWezZ.png",
+      "source": "Premier Max Tech",
+      "title": "Unlocked iPhone 15 | Apple iPhone 15 | Premier Max Tech Excellent / 512GB / Pink",
+      "price": "$809.00",
+      "extracted_price": 809.0,
+      "extensions": [
+        "26% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTM1NjA2NTQ0Nzg3NTA1MDA1MTQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMzU2MDY1NDQ3ODc1MDUwMDUxNCIsImltYWdlRG9jaWQiOiIxMzMwMDk1NzY2NjAwMzc1Nzk3NCIsInJkcyI6IiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTM1NjA2NTQ0Nzg3NTA1MDA1MTQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMzU2MDY1NDQ3ODc1MDUwMDUxNCIsImltYWdlRG9jaWQiOiIxMzMwMDk1NzY2NjAwMzc1Nzk3NCIsInJkcyI6IiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M09wrqzs6o6P2p2NRxenzUo.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MzW9UoLz9LHINoFpa3Dns71x6sHnvHH-rmYcw4oK9w2-.png",
+      "source": "Plug",
+      "title": "iPhone 15 Pro - Starter Pack - Blue Titanium / 256GB / Ecofriendly",
+      "rating": 4.4,
+      "reviews": 16000,
+      "price": "$526.99",
+      "extracted_price": 526.99,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNjk4MDcxNTI0Nzk3MDE5MTIzOSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5ODA3MTUyNDc5NzAxOTEyMzkiLCJpbWFnZURvY2lkIjoiMzI4Mzk3OTU4NTkxNjI0MTE1MiIsInJkcyI6IlBDXzExNzk1Nzk2MTIzMTQ1NzIwMTUxfFBST0RfUENfMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNjk4MDcxNTI0Nzk3MDE5MTIzOSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5ODA3MTUyNDc5NzAxOTEyMzkiLCJpbWFnZURvY2lkIjoiMzI4Mzk3OTU4NTkxNjI0MTE1MiIsInJkcyI6IlBDXzExNzk1Nzk2MTIzMTQ1NzIwMTUxfFBST0RfUENfMTE3OTU3OTYxMjMxNDU3MjAxNTEiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M-S_U2aysISiy0NFXeRuaZw.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6My74gGU0ACr27D9E8qmUQwepAFDm_XgwbaIiYfkqPkoG.png",
+      "source": "i4al.com",
+      "title": "iPhone 15 Unlocked 128GB financing Options Available",
+      "price": "$492.00",
+      "extracted_price": 492.0,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTA5OTAyMzY3ODg4NDQ1ODg1MTEiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDk5MDIzNjc4ODg0NDU4ODUxMSIsImltYWdlRG9jaWQiOiI5MTEwMDk5Njg3ODg3NzIxNzQ4IiwicmRzIjoiIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTA5OTAyMzY3ODg4NDQ1ODg1MTEiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDk5MDIzNjc4ODg0NDU4ODUxMSIsImltYWdlRG9jaWQiOiI5MTEwMDk5Njg3ODg3NzIxNzQ4IiwicmRzIjoiIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M5LL0FW2fe1EWNwB3S81eIM.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M-JkjpY0Q_7_j3ib8WZbPDLbaqZRbM9CdwPXUcct6rQf.png",
+      "source": "i4al.com",
+      "title": "iPhone 15 128gb",
+      "rating": 4.6,
+      "reviews": 202000,
+      "price": "$558.00",
+      "extracted_price": 558.0,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTYwNDgwNTI0MTA1MjgwOTI4MTciLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjA0ODA1MjQxMDUyODA5MjgxNyIsImltYWdlRG9jaWQiOiI5NTQzOTQwMjI2MzU4NjU0NTg3IiwicmRzIjoiUENfNjYwMTY0ODY5NTQzMjQzMzYzNXxQUk9EX1BDXzY2MDE2NDg2OTU0MzI0MzM2MzUiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiMTYwNDgwNTI0MTA1MjgwOTI4MTciLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjA0ODA1MjQxMDUyODA5MjgxNyIsImltYWdlRG9jaWQiOiI5NTQzOTQwMjI2MzU4NjU0NTg3IiwicmRzIjoiUENfNjYwMTY0ODY5NTQzMjQzMzYzNXxQUk9EX1BDXzY2MDE2NDg2OTU0MzI0MzM2MzUiLCJxdWVyeSI6IldoZXJlK2NhbitJK2J1eSt0aGUraVBob25lKzE1K2luK0JlcmxpbiUzRiIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M0KVrNBCmHtfJ1s5Bx89XpI.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M2acMs-jEUCOwl1TT-MG8Cd1F9uTjqyNCY8sNFu_tGVG.png",
+      "source": "Whatnot",
+      "title": "iPhone 15 -128GB BLACK250",
+      "price": "$414.00",
+      "extracted_price": 414.0,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiOTQxNjU0MDU2NzcyMTE3OTY3MyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijk0MTY1NDA1Njc3MjExNzk2NzMiLCJpbWFnZURvY2lkIjoiNjkwNjExMDQxMjUzNjAzNzUxNCIsInJkcyI6IiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiOTQxNjU0MDU2NzcyMTE3OTY3MyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijk0MTY1NDA1Njc3MjExNzk2NzMiLCJpbWFnZURvY2lkIjoiNjkwNjExMDQxMjUzNjAzNzUxNCIsInJkcyI6IiIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6My5c-SOx7r5B6drPrzSewdY.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6MzGn3eFBoucZBWBIRupVSG6ImL_R-Kkaq1Z_kBrx6B3q.png",
+      "source": "Poshmark",
+      "title": "IPHONE 15 NORMAL 128GB. Buy with safety and guarantee.",
+      "rating": 4.6,
+      "reviews": 202000,
+      "price": "$599.00",
+      "extracted_price": 599.0,
+      "original_price": "$799",
+      "extracted_original_price": 799,
+      "extensions": [
+        "25% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNTkwMTM2MjYxMjQ2OTE4ODI5MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU5MDEzNjI2MTI0NjkxODgyOTIiLCJpbWFnZURvY2lkIjoiMTQ5Mzk3MzkwMDcwNzQ1NDc2MDEiLCJyZHMiOiJQQ182NjAxNjQ4Njk1NDMyNDMzNjM1fFBST0RfUENfNjYwMTY0ODY5NTQzMjQzMzYzNSIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiNTkwMTM2MjYxMjQ2OTE4ODI5MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU5MDEzNjI2MTI0NjkxODgyOTIiLCJpbWFnZURvY2lkIjoiMTQ5Mzk3MzkwMDcwNzQ1NDc2MDEiLCJyZHMiOiJQQ182NjAxNjQ4Njk1NDMyNDMzNjM1fFBST0RfUENfNjYwMTY0ODY5NTQzMjQzMzYzNSIsInF1ZXJ5IjoiV2hlcmUrY2FuK0krYnV5K3RoZStpUGhvbmUrMTUraW4rQmVybGluJTNGIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M7n32KLVD5lCbFT2q94kjC8.webp",
+      "source_logo": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/_GZ6r8y9E056XBY-cWk6M0V3k2EFBEhVmM-pVy5T8WzD1Qs4gGyoixfFPe-sQ6h-.png",
+      "source": "i4al.com",
+      "title": "Apple iPhone 15 128GB Unlocked $600",
+      "price": "$492.00",
+      "extracted_price": 492.0,
+      "immersive_product_page_token": "eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiOTk4MTQ4NjIyNzgxNDk1Njg2IiwiY2F0YWxvZ2lkIjoiIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiOTk4MTQ4NjIyNzgxNDk1Njg2IiwiaW1hZ2VEb2NpZCI6IjEyNzg4ODE1MTE5NDA0ODU2MzYzIiwicmRzIjoiIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InBBaU5hZlB4R3FTbHF0c1B4ckxCNFF3IiwicHJvZHVjdGlkIjoiOTk4MTQ4NjIyNzgxNDk1Njg2IiwiY2F0YWxvZ2lkIjoiIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiOTk4MTQ4NjIyNzgxNDk1Njg2IiwiaW1hZ2VEb2NpZCI6IjEyNzg4ODE1MTE5NDA0ODU2MzYzIiwicmRzIjoiIiwicXVlcnkiOiJXaGVyZStjYW4rSStidXkrdGhlK2lQaG9uZSsxNStpbitCZXJsaW4lM0YiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Apple Store, Kurfürstendamm",
+      "link": "https://www.apple.com/de/retail/kurfuerstendamm/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/de/retail/kurfuerstendamm/&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQFnoECD4QAQ",
+      "displayed_link": "https://www.apple.com › retail › ku...",
+      "favicon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJRBaJ0h152VLOve5vuPOI54.png",
+      "snippet": "Der Apple Store, Kurfürstendamm liegt auf dem Kurfürstendamm in Charlottenburg zwischen Joachimstaler Straße und Fasanenstraße. Parkmöglichkeiten: ...",
+      "snippet_highlighted_words": [
+        "Store"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Der Apple Store, Kurfürstendamm liegt auf dem Kurfürstendamm in Charlottenburg zwischen Joachimstaler Straße und Fasanenstraße. Parkmöglichkeiten: ...",
+          "source_info_link": "https://www.apple.com/de/retail/kurfuerstendamm/",
+          "icon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJbq7YivKJIiwBxhNnIexN6VUSLDK0sPKS_h04JHU19jj.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/de/retail/kurfuerstendamm/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fde%2Fretail%2Fkurfuerstendamm%2F",
+      "source": "Apple"
+    },
+    {
+      "position": 2,
+      "title": "Apple iPhone 15 (128GB) - Black",
+      "link": "https://www.amazon.de/-/en/Apple-iPhone-15-128GB-Black/dp/B0CHXFCYCR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.de/-/en/Apple-iPhone-15-128GB-Black/dp/B0CHXFCYCR&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQFnoECEAQAQ",
+      "displayed_link": "https://www.amazon.de › Apple-iPhone-15-128GB-Black",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT94USO6hrLFizYYObexabyKzH-2uaQnVxz9WkGnbvaib4qx2gw4wCb&usqp=CAE&s=0",
+      "favicon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJbxtZqIB8_02dI8JbVXZbik.png",
+      "snippet": "With the iPhone 15, you get Dynamic Island, a 48MP main camera and USB-C – all in a solid glass and aluminium design. Features & details. Features. DYNAMIC ...",
+      "snippet_highlighted_words": [
+        "iPhone 15",
+        "you get"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 609.0,
+            "currency": "€",
+            "rating": 4.6,
+            "reviews": 6472
+          },
+          "extensions": [
+            "€609.00",
+            "In stock",
+            "4.6(6,472)",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "With the iPhone 15, you get Dynamic Island, a 48MP main camera and USB-C – all in a solid glass and aluminium design. Features & details. Features. DYNAMIC ...",
+          "source_info_link": "https://www.amazon.de/-/en/Apple-iPhone-15-128GB-Black/dp/B0CHXFCYCR",
+          "icon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJYPxjIDyOIpAT_P_lELk3TtLi_bFoR-u8fivfyqE0juJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.de/-/en/Apple-iPhone-15-128GB-Black/dp/B0CHXFCYCR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.de%2F-%2Fen%2FApple-iPhone-15-128GB-Black%2Fdp%2FB0CHXFCYCR",
+      "source": "Amazon.de"
+    },
+    {
+      "position": 3,
+      "title": "Shop iPhone 15 in Berlin, VT",
+      "link": "https://www.att.com/stores/vermont/berlin/iphone-15",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.att.com/stores/vermont/berlin/iphone-15&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQFnoECD8QAQ",
+      "displayed_link": "https://www.att.com › Stores › Vermont › Berlin",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmZ9YwXy1BrFaSv4O3rMKWEn-0rqvNpE68RLyKnhnfdmAENBszVNIo&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJQPJbAowsUP8lbztcHSITog.png",
+      "snippet": "The iPhone 15 will be available for online preorder starting Friday 9/15. It will be released for purchase both online and in-stores Friday 9/22. What ...",
+      "snippet_highlighted_words": [
+        "for online preorder starting Friday 9/15"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The iPhone 15 will be available for online preorder starting Friday 9/15. It will be released for purchase both online and in-stores Friday 9/22. What ...",
+          "source_info_link": "https://www.att.com/stores/vermont/berlin/iphone-15",
+          "icon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJdvgxgYQUK6eWQzIwGYvKfluu8MOrMynWNdxBFgauRq2.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.att.com/stores/vermont/berlin/iphone-15&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.att.com%2Fstores%2Fvermont%2Fberlin%2Fiphone-15",
+      "source": "AT&T"
+    },
+    {
+      "position": 4,
+      "title": "Buy a phone in Berlin : r/askberliners",
+      "link": "https://www.reddit.com/r/askberliners/comments/1m2aanw/buy_a_phone_in_berlin/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/askberliners/comments/1m2aanw/buy_a_phone_in_berlin/&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQFnoECEEQAQ",
+      "displayed_link": "30+ comments · 6 months ago",
+      "favicon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJdrgi83fcfrjGvEB7bkJODQ.png",
+      "snippet": "Try shops like Saturn or MediaMarkt. They offer new phones in that price range.",
+      "snippet_highlighted_words": [
+        "Saturn or MediaMarkt"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Where to buy an iPhone : r/germany - Reddit",
+            "link": "https://www.reddit.com/r/germany/comments/1chi0b5/where_to_buy_an_iphone/",
+            "answer_count": 9,
+            "date": "May 1, 2024"
+          },
+          {
+            "title": "Is it safe to buy an iPhone in Germany outside the ...",
+            "link": "https://www.reddit.com/r/germany/comments/1r1spmg/is_it_safe_to_buy_an_iphone_in_germany_outside/",
+            "answer_count": 11,
+            "date": "Feb 11, 2026"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Try shops like Saturn or MediaMarkt. They offer new phones in that price range.",
+          "source_info_link": "https://www.reddit.com/r/askberliners/comments/1m2aanw/buy_a_phone_in_berlin/",
+          "icon": "https://serpapi.com/searches/698d08a3ae39f3d8057ae3ce/images/INCxSOljPoar0iz1KfUaJa2VKInv1ufqUeKkiuXFuWw83UZ_rGiGCWeXD6-h1ju6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/askberliners/comments/1m2aanw/buy_a_phone_in_berlin/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Faskberliners%2Fcomments%2F1m2aanw%2Fbuy_a_phone_in_berlin%2F",
+      "source": "Reddit · r/askberliners"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Apple Jungfernstieg",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3-Ybq5ulU4SBgXrxHlpqMfge55Zl8K5MN9dSYNrylxiikIWtv7JJE&s=0",
+          "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+Jungfernstieg&stick=H4sIAAAAAAAAAOMwVOLRT9c3LCipLKvMqSj6xciwgYVhEauwY0FBTqqCV2leelpqUV5xSWZq-i02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQVoSc4rzFYpTE4uSMxTS8otWcDACANEWHSVkAAAA&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQs9oBKAB6BAg8EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+Jungfernstieg&stick=H4sIAAAAAAAAAOMwVOLRT9c3LCipLKvMqSj6xciwgYVhEauwY0FBTqqCV2leelpqUV5xSWZq-i02SYalyrf5W3tCFivVdDFkMGY5fpTuPPlp_vG9izjEAlLzQVoSc4rzFYpTE4uSMxTS8otWcDACANEWHSVkAAAA"
+        },
+        {
+          "name": "Apple Rosenstraße",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCn_wqkEWEGck9jElGu5m4CSRKzPPtdAkI_5FQJgRj60Xvpi2ZQMT-&s=0",
+          "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+Rosenstra%C3%9Fe&stick=H4sIAAAAAAAAAOMwVOLWT9c3LEkxNjerMvvFyLCBhWERq5BjQUFOqkJQfnFqXnFJUeLh-am32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzQfpSMwpzlcoTk0sSs5QSMsvWsHBCAAdJtnGYgAAAA&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQs9oBKAB6BAg8EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+Rosenstra%C3%9Fe&stick=H4sIAAAAAAAAAOMwVOLWT9c3LEkxNjerMvvFyLCBhWERq5BjQUFOqkJQfnFqXnFJUeLh-am32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzQfpSMwpzlcoTk0sSs5QSMsvWsHBCAAdJtnGYgAAAA"
+        },
+        {
+          "name": "Apple Düsseldorf",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3HoB8mFbY-dIZL9TCcsPsLsWUW-8zB0OAeqpnIevbF0GhpCs-bU2v&s=0",
+          "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+D%C3%BCsseldorf&stick=H4sIAAAAAAAAAOMwVOLRT9c3LCgzrTBNsyj6xciwgYVhEaugY0FBTqqCy-E9xcWpOSn5RWm32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzQdpSMwpzlcoTk0sSs5QSMsvWsHBCACp7IWnYgAAAA&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQs9oBKAB6BAg8EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+D%C3%BCsseldorf&stick=H4sIAAAAAAAAAOMwVOLRT9c3LCgzrTBNsyj6xciwgYVhEaugY0FBTqqCy-E9xcWpOSn5RWm32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzQdpSMwpzlcoTk0sSs5QSMsvWsHBCACp7IWnYgAAAA"
+        },
+        {
+          "name": "Apple Altmarkt-Galerie",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoQcDPjCeFBZW8pLk16t8ZPsXJDKkyA18ReQ1u8CER1w2XksZEzoCc&s=0",
+          "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+Store+Dresden&stick=H4sIAAAAAAAAAOMwVOLWT9c3LK8yNUwzzf7FyLCBhWERq7BjQUFOqkJwSX5RqoJLUWpxSmreLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvNBWhJzivMVilMTi5IzFNLyi1ZwMAIA72fvb2MAAAA&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQs9oBKAB6BAg8EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+Store+Dresden&stick=H4sIAAAAAAAAAOMwVOLWT9c3LK8yNUwzzf7FyLCBhWERq7BjQUFOqkJwSX5RqoJLUWpxSmreLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvNBWhJzivMVilMTi5IzFNLyi1ZwMAIA72fvb2MAAAA"
+        },
+        {
+          "name": "Apple Große Bockenheimer Straße",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLaybZkeYmGR4Nv7XDt7RNMxvt86rKqDX3Utq5_tsm8sMLru7EXnoM&s=0",
+          "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+Gro%C3%9Fe+Bockenheimer+Stra%C3%9Fe&stick=H4sIAAAAAAAAAOMwVOLWT9c3LEnPqTQqyv3FyLCBhWERq6JjQUFOqoJ7Uf7h-akKTvnJ2al5GamZualFCsElRYlAwVtskgxLlW_zt_aELFaq6WLIYMxy_CjdefLT_ON7F3GIBaTmgwxIzCnOVyhOTSxKzlBIyy9awcEIAA3wSoBxAAAA&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQs9oBKAB6BAg8EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+Gro%C3%9Fe+Bockenheimer+Stra%C3%9Fe&stick=H4sIAAAAAAAAAOMwVOLWT9c3LEnPqTQqyv3FyLCBhWERq6JjQUFOqoJ7Uf7h-akKTvnJ2al5GamZualFCsElRYlAwVtskgxLlW_zt_aELFaq6WLIYMxy_CjdefLT_ON7F3GIBaTmgwxIzCnOVyhOTSxKzlBIyy9awcEIAA3wSoBxAAAA"
+        },
+        {
+          "name": "Apple Rosenthaler Straße",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcRptfjLRYxD6_LyXEj7La8rDXwZ2VUPMhwYzbtGNSNu1bejyvoUfR&s=0",
+          "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+Rosenthaler+Stra%C3%9Fe&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxKsTQwySrJ-MXIsIGFYRGrpGNBQU6qQlB-cWpeSUZiTmqRQnBJUeLh-am32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzQdpTMwpzlcoTk0sSs5QSMsvWsHBCADe9onMawAAAA&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQs9oBKAB6BAg8ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+Rosenthaler+Stra%C3%9Fe&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxKsTQwySrJ-MXIsIGFYRGrpGNBQU6qQlB-cWpeSUZiTmqRQnBJUeLh-am32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzQdpTMwpzlcoTk0sSs5QSMsvWsHBCADe9onMawAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Apple Store in Berlin Germany",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+Store+in+Berlin+Germany&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+Store+in+Berlin+Germany"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple Store Berlin online",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Apple+Store+Berlin+online&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Apple+Store+Berlin+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Iphone 15 price in germany amazon",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Iphone+15+price+in+germany+amazon&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAhdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Iphone+15+price+in+germany+amazon"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 15 in Germany",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=iPhone+15+in+Germany&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAhbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=iPhone+15+in+Germany"
+    },
+    {
+      "block_position": 1,
+      "query": "Genius Bar appointment Berlin",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Genius+Bar+appointment+Berlin&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAhZEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Genius+Bar+appointment+Berlin"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 15 price in germany 128GB",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=iPhone+15+price+in+germany+128GB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=iPhone+15+price+in+germany+128GB"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 15 price in germany second hand",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=iPhone+15+price+in+germany+second+hand&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=iPhone+15+price+in+germany+second+hand"
+    },
+    {
+      "block_position": 1,
+      "query": "iPhone 15 Pro Max price in Germany",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=iPhone+15+Pro+Max+price+in+Germany&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=iPhone+15+Pro+Max+price+in+Germany"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Unlocked",
+      "link": "https://www.google.com/search?q=unlocked+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhkIARIIVW5sb2NrZWQ6CwiVjysQ6biYAjAAWImqIGAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAF6BAgZEHo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=unlocked+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Nearby",
+      "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?+nearby&shoprs=CAEYAyond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMgwIAxIGTmVhcmJ5GAJYiaogYAE&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAJ6BAgZEHs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F+nearby"
+    },
+    {
+      "query": "128 – 256 GB storage",
+      "link": "https://www.google.com/search?q=128+gb+storage+to+256+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAHBAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjJmCAESFjEyOCDigJMgMjU2IEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAHBAKiQKIDEyOCBHQiBzdG9yYWdlIHRvIDI1NiBHQiBzdG9yYWdlGAE6CAirhD0QADAGWImqIGAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAN6BAgZEHw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=128+gb+storage+to+256+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "256 – 512 GB storage",
+      "link": "https://www.google.com/search?q=256+gb+storage+to+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAIBAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjJmCAESFjI1NiDigJMgNTEyIEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAIBAKiQKIDI1NiBHQiBzdG9yYWdlIHRvIDUxMiBHQiBzdG9yYWdlGAE6CAirhD0QADAGWImqIGAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAR6BAgZEH0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=256+gb+storage+to+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Under $500",
+      "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?+under+$500&shoprs=CAESDRILEQAAAABlzb1BGAEYBSond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMiMIBRIKVW5kZXIgJDUwMBgCIg0SCxEAAAAAZc29QRgBKgIYAViJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAV6BAgZEH4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F+under+%24500"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?+sale&shoprs=CAESBEoCGAEYBiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhMIBhIHT24gc2FsZRgCIgRKAhgBWImqIGAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAZ6BAgZEH8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F+sale"
+    },
+    {
+      "query": "Over 512 GB storage",
+      "link": "https://www.google.com/search?q=over+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESESoPCKuEPRIJCQAAAAAAAIBAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjI4CAESE092ZXIgNTEyIEdCIHN0b3JhZ2UiESoPCKuEPRIJCQAAAAAAAIBAKgIYAToICKuEPRAAMAZYiaogYAE&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAd6BQgZEIAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=over+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Verizon",
+      "link": "https://www.google.com/search?q=verizon+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhcIARIHVmVyaXpvbjoKCJWPKxCcjyswAFiJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAh6BQgZEIEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=verizon+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYEiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMgkIEhIFUHJpY2VgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAl6BQgZEIIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=price+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYEiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMgoIEhIGT25saW5lYAE&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAp6BQgZEIMB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=online+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYEiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMgcIEhIDVXNhYAE&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAt6BQgZEIQB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=usa+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Store",
+      "link": "https://www.google.com/search?q=store+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYEiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMgkIEhIFU3RvcmVgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKAx6BQgZEIUB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=store+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "New",
+      "link": "https://www.google.com/search?q=new+Where+can+I+buy+the+iPhone+15+in+Berlin?&shoprs=CAEYCiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMgcIChIDTmV3WImqIGAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKA16BQgZEIYB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=new+Where+can+I+buy+the+iPhone+15+in+Berlin%3F"
+    },
+    {
+      "query": "Used",
+      "link": "https://www.google.com/search?q=used+Where+can+I+buy+the+iPhone+15+in+Berlin?&shoprs=CAEYCiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMggIChIEVXNlZFiJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKA56BQgZEIcB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=used+Where+can+I+buy+the+iPhone+15+in+Berlin%3F"
+    },
+    {
+      "query": "Black",
+      "link": "https://www.google.com/search?q=black+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhUIARIFQmxhY2s6CgiFsFEQh7BRMABYiaogYAE&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKA96BQgZEIgB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=black+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Cell Phones",
+      "link": "https://www.google.com/search?q=cell+phones+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYCSond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMg8ICRILQ2VsbCBQaG9uZXNgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBB6BQgZEIkB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=cell+phones+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Blue",
+      "link": "https://www.google.com/search?q=blue+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhQIARIEQmx1ZToKCIWwURCGsFEwAFiJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBF6BQgZEIoB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=blue+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Pink",
+      "link": "https://www.google.com/search?q=pink+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhQIARIEUGluazoKCIWwURCjrWkwAFiJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBJ6BQgZEIsB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=pink+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Smartphone",
+      "link": "https://www.google.com/search?q=smartphone+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhoIARIKU21hcnRwaG9uZToKCLvdLBC83SwwA1iJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBN6BQgZEIwB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=smartphone+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Free",
+      "link": "https://www.google.com/search?q=free+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYEiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMggIEhIERnJlZWAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBR6BQgZEI0B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=free+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Single SIM",
+      "link": "https://www.google.com/search?q=single+sim+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhoIARIKU2luZ2xlIFNJTToKCLTKOxC1yjswAFiJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBV6BQgZEI4B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=single+sim+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Green",
+      "link": "https://www.google.com/search?q=green+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhYIARIFR3JlZW46CwiFsFEQhZmNAjAAWImqIGAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBZ6BQgZEI8B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=green+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "5G",
+      "link": "https://www.google.com/search?q=5g+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhQIARICNUc6DAi3o_ABELqj8AEwAFiJqiBgAQ&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBd6BQgZEJAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=5g+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Telephoto",
+      "link": "https://www.google.com/search?q=telephoto+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhsIARIJVGVsZXBob3RvOgwIntewAhCi17ACMABYiaogYAE&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBh6BQgZEJEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=telephoto+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    },
+    {
+      "query": "Ultra Wide Angle",
+      "link": "https://www.google.com/search?q=ultra+wide+angle+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMiIIARIQVWx0cmEgV2lkZSBBbmdsZToMCJ7XsAIQoNewAjAAWImqIGAB&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQip4GKBl6BQgZEJIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=ultra+wide+angle+Where+can+I+buy+the+iPhone+15+in+Berlin"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Carrier",
+      "options": [
+        {
+          "title": "Unlocked",
+          "link": "https://www.google.com/search?q=unlocked+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhkIARIIVW5sb2NrZWQ6CwiVjysQ6biYAjAAWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=unlocked+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Verizon",
+          "link": "https://www.google.com/search?q=verizon+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhcIARIHVmVyaXpvbjoKCJWPKxCcjyswAFiJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEAg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=verizon+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Storage Capacity",
+      "options": [
+        {
+          "title": "128 – 256 GB storage",
+          "link": "https://www.google.com/search?q=128+gb+storage+to+256+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAHBAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjJmCAESFjEyOCDigJMgMjU2IEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAHBAKiQKIDEyOCBHQiBzdG9yYWdlIHRvIDI1NiBHQiBzdG9yYWdlGAE6CAirhD0QADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEAw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=128+gb+storage+to+256+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "256 – 512 GB storage",
+          "link": "https://www.google.com/search?q=256+gb+storage+to+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAIBAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjJmCAESFjI1NiDigJMgNTEyIEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAIBAKiQKIDI1NiBHQiBzdG9yYWdlIHRvIDUxMiBHQiBzdG9yYWdlGAE6CAirhD0QADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEA0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=256+gb+storage+to+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Over 512 GB storage",
+          "link": "https://www.google.com/search?q=over+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESESoPCKuEPRIJCQAAAAAAAIBAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjI4CAESE092ZXIgNTEyIEdCIHN0b3JhZ2UiESoPCKuEPRIJCQAAAAAAAIBAKgIYAToICKuEPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAJ6BAgZEA4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=over+512+gb+storage+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Price",
+      "options": [
+        {
+          "title": "Under $500",
+          "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?+under+$500&shoprs=CAESDRILEQAAAABlzb1BGAEYBSond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMiMIBRIKVW5kZXIgJDUwMBgCIg0SCxEAAAAAZc29QRgBKgIYAViJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEBI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F+under+%24500"
+        },
+        {
+          "title": "$500 - $700",
+          "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?+between+$500+and+$700&shoprs=CAESFhIUCQAAAABlzb1BEQAAAICT3MRBGAEYBSond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMi0IBRILJDUwMCAtICQ3MDAYAiIWEhQJAAAAAGXNvUERAAAAgJPcxEEYASoCGAFYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEBM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F+between+%24500+and+%24700"
+        },
+        {
+          "title": "Over $700",
+          "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?+over+$700&shoprs=CAESDRILCQAAAICT3MRBGAEYBSond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMiIIBRIJT3ZlciAkNzAwGAIiDRILCQAAAICT3MRBGAEqAhgBWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAJ6BAgZEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F+over+%24700"
+        }
+      ]
+    },
+    {
+      "type": "Sort by",
+      "options": [
+        {
+          "title": "Price: low to high",
+          "link": "https://www.google.com/search?q=where+can+i+buy+the+iphone+15+in+berlin&shoprs=CAEYFyond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhwIFxISUHJpY2U6IGxvdyB0byBoaWdoKgQQARgBYAKIAQE&udm=3&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEBs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=where+can+i+buy+the+iphone+15+in+berlin"
+        },
+        {
+          "title": "Price: high to low",
+          "link": "https://www.google.com/search?q=where+can+i+buy+the+iphone+15+in+berlin&shoprs=CAEYFyond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhwIFxISUHJpY2U6IGhpZ2ggdG8gbG93KgQQARgBYAKIAQI&udm=3&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEBw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=where+can+i+buy+the+iphone+15+in+berlin"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhUIARIFQmxhY2s6CgiFsFEQh7BRMABYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZECA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=black+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Blue",
+          "link": "https://www.google.com/search?q=blue+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhQIARIEQmx1ZToKCIWwURCGsFEwAFiJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZECE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=blue+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Pink",
+          "link": "https://www.google.com/search?q=pink+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhQIARIEUGluazoKCIWwURCjrWkwAFiJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAJ6BAgZECI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=pink+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Green",
+          "link": "https://www.google.com/search?q=green+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhYIARIFR3JlZW46CwiFsFEQhZmNAjAAWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAN6BAgZECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=green+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Yellow",
+          "link": "https://www.google.com/search?q=yellow+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhcIARIGWWVsbG93OgsIhbBREOOBmgEwAFiJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAR6BAgZECQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=yellow+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&shoprs=CAESBWIDCJADGB4qJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjIVCB4SCDQgYW5kIHVwIgViAwiQA0AEYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZECg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F"
+        }
+      ]
+    },
+    {
+      "type": "Features",
+      "options": [
+        {
+          "title": "Smartphone",
+          "link": "https://www.google.com/search?q=smartphone+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhoIARIKU21hcnRwaG9uZToKCLvdLBC83SwwA1iJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEC0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=smartphone+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Water Resistant",
+          "link": "https://www.google.com/search?q=water+resistant+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMh8IARIPV2F0ZXIgUmVzaXN0YW50OgoIsf1pELL9aTADWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEC4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=water+resistant+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "With Satellite Link",
+          "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+with+satellite+link+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMicIARITV2l0aCBTYXRlbGxpdGUgTGluaxgCOgwIz9meBBCD2p4EMANYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAJ6BAgZEC8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+with+satellite+link+in+Berlin"
+        },
+        {
+          "title": "With OLED Display",
+          "link": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+with+oled+display+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMiUIARIRV2l0aCBPTEVEIERpc3BsYXkYAjoMCIOZ6wEQhJnrATADWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAN6BAgZEDA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+with+oled+display+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Stores",
+      "options": [
+        {
+          "title": "Walmart",
+          "link": "https://www.google.com/search?q=walmart+where+can+i+buy+the+iphone+15+in+berlin&shoprs=CAEYAiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMgsIAhIHV2FsbWFydFiJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEDY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=walmart+where+can+i+buy+the+iphone+15+in+berlin"
+        },
+        {
+          "title": "eBay",
+          "link": "https://www.google.com/search?q=ebay+where+can+i+buy+the+iphone+15+in+berlin&shoprs=CAEYAiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMggIAhIEZUJheViJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEDc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=ebay+where+can+i+buy+the+iphone+15+in+berlin"
+        },
+        {
+          "title": "Back Market",
+          "link": "https://www.google.com/search?q=back+market+where+can+i+buy+the+iphone+15+in+berlin&shoprs=CAEYAiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMg8IAhILQmFjayBNYXJrZXRYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAJ6BAgZEDg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=back+market+where+can+i+buy+the+iphone+15+in+berlin"
+        },
+        {
+          "title": "Plug",
+          "link": "https://www.google.com/search?q=plug+where+can+i+buy+the+iphone+15+in+berlin&shoprs=CAEYAiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMggIAhIEUGx1Z1iJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAN6BAgZEDk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=plug+where+can+i+buy+the+iphone+15+in+berlin"
+        },
+        {
+          "title": "Gazelle Store",
+          "link": "https://www.google.com/search?q=gazelle+store+where+can+i+buy+the+iphone+15+in+berlin&shoprs=CAEYAiond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhEIAhINR2F6ZWxsZSBTdG9yZViJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAR6BAgZEDo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=gazelle+store+where+can+i+buy+the+iphone+15+in+berlin"
+        }
+      ]
+    },
+    {
+      "type": "Lens Type",
+      "options": [
+        {
+          "title": "Telephoto",
+          "link": "https://www.google.com/search?q=telephoto+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhsIARIJVGVsZXBob3RvOgwIntewAhCi17ACMABYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZED4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=telephoto+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Ultra Wide Angle",
+          "link": "https://www.google.com/search?q=ultra+wide+angle+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMiIIARIQVWx0cmEgV2lkZSBBbmdsZToMCJ7XsAIQoNewAjAAWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZED8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=ultra+wide+angle+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Rear Camera Resolution",
+      "options": [
+        {
+          "title": "12 MP rear camera",
+          "link": "https://www.google.com/search?q=12+mp+rear+camera+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCOiHPRISCQAAAAAAAChAEQAAAAAAAChAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjI_CAESETEyIE1QIHJlYXIgY2FtZXJhIhoqGAjohz0SEgkAAAAAAAAoQBEAAAAAAAAoQCoCGAE6CAjohz0QADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEEM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=12+mp+rear+camera+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "48 MP rear camera",
+          "link": "https://www.google.com/search?q=48+mp+rear+camera+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCOiHPRISCQAAAAAAAEhAEQAAAAAAAEhAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjI_CAESETQ4IE1QIHJlYXIgY2FtZXJhIhoqGAjohz0SEgkAAAAAAABIQBEAAAAAAABIQCoCGAE6CAjohz0QADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEEQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=48+mp+rear+camera+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Video Playback",
+      "options": [
+        {
+          "title": "20 – 23 hour video playback",
+          "link": "https://www.google.com/search?q=20+hour+video+playback+to+23+hour+video+playback+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCMjB0QMSEgkAAAAAAAA0QBEAAAAAAAA3QBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yfwgBEh0yMCDigJMgMjMgaG91ciB2aWRlbyBwbGF5YmFjayIbKhkIyMHRAxISCQAAAAAAADRAEQAAAAAAADdAKjQKMDIwIGhvdXIgdmlkZW8gcGxheWJhY2sgdG8gMjMgaG91ciB2aWRlbyBwbGF5YmFjaxgBOgkIyMHRAxAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEEg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=20+hour+video+playback+to+23+hour+video+playback+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "23 – 29 hour video playback",
+          "link": "https://www.google.com/search?q=23+hour+video+playback+to+29+hour+video+playback+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCMjB0QMSEgkAAAAAAAA3QBEAAAAAAAA9QBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yfwgBEh0yMyDigJMgMjkgaG91ciB2aWRlbyBwbGF5YmFjayIbKhkIyMHRAxISCQAAAAAAADdAEQAAAAAAAD1AKjQKMDIzIGhvdXIgdmlkZW8gcGxheWJhY2sgdG8gMjkgaG91ciB2aWRlbyBwbGF5YmFjaxgBOgkIyMHRAxAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEEk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=23+hour+video+playback+to+29+hour+video+playback+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "SIM Card Type",
+      "options": [
+        {
+          "title": "eSIM",
+          "link": "https://www.google.com/search?q=esim+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhYIARIEZVNJTToMCIPZlgIQgIqkAzAAWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEE0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=esim+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Nano SIM",
+          "link": "https://www.google.com/search?q=nano+sim+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhoIARIITmFubyBTSU06DAiD2ZYCEIbZlgIwAFiJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEE4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=nano+sim+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Weight",
+      "options": [
+        {
+          "title": "Under 6.03 oz",
+          "link": "https://www.google.com/search?q=under+6.03+oz+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESESoPCKqEPRIJEQAAAAAAYGVAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjIyCAESDVVuZGVyIDYuMDMgb3oiESoPCKqEPRIJEQAAAAAAYGVAKgIYAToICKqEPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEFI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=under+6.03+oz+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "6.03 – 6.6 oz",
+          "link": "https://www.google.com/search?q=6.03+oz+to+6.6+oz+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCKqEPRISCQAAAAAAYGVAEQAAAGBrY2dAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjJQCAESDzYuMDMg4oCTIDYuNiBveiIaKhgIqoQ9EhIJAAAAAABgZUARAAAAYGtjZ0AqFQoRNi4wMyBveiB0byA2LjYgb3oYAToICKqEPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEFM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=6.03+oz+to+6.6+oz+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "6.6 – 7 oz",
+          "link": "https://www.google.com/search?q=6.6+oz+to+7+oz+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCKqEPRISCQAAAGBrY2dAEQAAAABLzmhAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjJKCAESDDYuNiDigJMgNyBveiIaKhgIqoQ9EhIJAAAAYGtjZ0ARAAAAAEvOaEAqEgoONi42IG96IHRvIDcgb3oYAToICKqEPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAJ6BAgZEFQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=6.6+oz+to+7+oz+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "7 – 7.8 oz",
+          "link": "https://www.google.com/search?q=7+oz+to+7.8+oz+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGioYCKqEPRISCQAAAABLzmhAEQAAAIAKpGtAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjJKCAESDDcg4oCTIDcuOCBveiIaKhgIqoQ9EhIJAAAAAEvOaEARAAAAgAqka0AqEgoONyBveiB0byA3Ljggb3oYAToICKqEPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAN6BAgZEFU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=7+oz+to+7.8+oz+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Over 7.8 oz",
+          "link": "https://www.google.com/search?q=over+7.8+oz+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESESoPCKqEPRIJCQAAAIAKpGtAGAEqJ3doZXJlIGNhbiBpIGJ1eSB0aGUgaXBob25lIDE1IGluIGJlcmxpbjIwCAESC092ZXIgNy44IG96IhEqDwiqhD0SCQkAAACACqRrQCoCGAE6CAiqhD0QADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAR6BAgZEFY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=over+7.8+oz+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Refresh Rate",
+      "options": [
+        {
+          "title": "60Hz refresh rate",
+          "link": "https://www.google.com/search?q=60hz+refresh+rate+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCJKbjQQSEgkAAAAAAABOQBEAAAAAAABOQBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yQQgBEhE2MEh6IHJlZnJlc2ggcmF0ZSIbKhkIkpuNBBISCQAAAAAAAE5AEQAAAAAAAE5AKgIYAToJCJKbjQQQADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEFo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=60hz+refresh+rate+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "120Hz refresh rate",
+          "link": "https://www.google.com/search?q=120hz+refresh+rate+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCJKbjQQSEgkAAAAAAABeQBEAAAAAAABeQBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yQggBEhIxMjBIeiByZWZyZXNoIHJhdGUiGyoZCJKbjQQSEgkAAAAAAABeQBEAAAAAAABeQCoCGAE6CQiSm40EEAAwBliJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEFs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=120hz+refresh+rate+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Lens Quantity",
+      "options": [
+        {
+          "title": "Dual Lens",
+          "link": "https://www.google.com/search?q=dual+lens+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMhsIARIJRHVhbCBMZW5zOgwI6q7qARDrruoBMABYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEF8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=dual+lens+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "Triple Lens",
+          "link": "https://www.google.com/search?q=triple+lens+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAEYASond2hlcmUgY2FuIGkgYnV5IHRoZSBpcGhvbmUgMTUgaW4gYmVybGluMh0IARILVHJpcGxlIExlbnM6DAjqruoBEOyu6gEwAFiJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEGA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=triple+lens+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Battery Life",
+      "options": [
+        {
+          "title": "20 hour battery",
+          "link": "https://www.google.com/search?q=20+hour+battery+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCMTB0QMSEgkAAAAAAAA0QBEAAAAAAAA0QBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yPwgBEg8yMCBob3VyIGJhdHRlcnkiGyoZCMTB0QMSEgkAAAAAAAA0QBEAAAAAAAA0QCoCGAE6CQjEwdEDEAAwBliJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEGQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=20+hour+battery+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "23 hour battery",
+          "link": "https://www.google.com/search?q=23+hour+battery+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCMTB0QMSEgkAAAAAAAA3QBEAAAAAAAA3QBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yPwgBEg8yMyBob3VyIGJhdHRlcnkiGyoZCMTB0QMSEgkAAAAAAAA3QBEAAAAAAAA3QCoCGAE6CQjEwdEDEAAwBliJqiBgAg&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEGU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=23+hour+battery+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "RAM",
+      "options": [
+        {
+          "title": "6 GB RAM",
+          "link": "https://www.google.com/search?q=6+gb+ram+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCPS88AESEgkAAAAAAAAYQBEAAAAAAAAYQBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yOAgBEgg2IEdCIFJBTSIbKhkI9LzwARISCQAAAAAAABhAEQAAAAAAABhAKgIYAToJCPS88AEQADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEGk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=6+gb+ram+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "8 GB RAM",
+          "link": "https://www.google.com/search?q=8+gb+ram+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCPS88AESEgkAAAAAAAAgQBEAAAAAAAAgQBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yOAgBEgg4IEdCIFJBTSIbKhkI9LzwARISCQAAAAAAACBAEQAAAAAAACBAKgIYAToJCPS88AEQADAGWImqIGAC&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEGo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=8+gb+ram+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Audio Playback",
+      "options": [
+        {
+          "title": "29 hour audio playback",
+          "link": "https://www.google.com/search?q=29+hour+audio+playback+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCMXB0QMSEgkAAAAAAAA9QBEAAAAAAAA9QBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yRggBEhYyOSBob3VyIGF1ZGlvIHBsYXliYWNrIhsqGQjFwdEDEhIJAAAAAAAAPUARAAAAAAAAPUAqAhgBOgkIxcHRAxAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEG4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=29+hour+audio+playback+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "80 hour audio playback",
+          "link": "https://www.google.com/search?q=80+hour+audio+playback+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCMXB0QMSEgkAAAAAAABUQBEAAAAAAABUQBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yRggBEhY4MCBob3VyIGF1ZGlvIHBsYXliYWNrIhsqGQjFwdEDEhIJAAAAAAAAVEARAAAAAAAAVEAqAhgBOgkIxcHRAxAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEG8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=80+hour+audio+playback+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    },
+    {
+      "type": "Brightness",
+      "options": [
+        {
+          "title": "1,000 nits",
+          "link": "https://www.google.com/search?q=1,000+nits+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCODnngQSEgkAAAAAAECPQBEAAAAAAECPQBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yOggBEgoxLDAwMCBuaXRzIhsqGQjg554EEhIJAAAAAABAj0ARAAAAAABAj0AqAhgBOgkI4OeeBBAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAB6BAgZEHM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=1%2C000+nits+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        },
+        {
+          "title": "2,000 nits",
+          "link": "https://www.google.com/search?q=2,000+nits+Where+can+I+buy+the+iPhone+15+in+Berlin&shoprs=CAESGyoZCODnngQSEgkAAAAAAECfQBEAAAAAAECfQBgBKid3aGVyZSBjYW4gaSBidXkgdGhlIGlwaG9uZSAxNSBpbiBiZXJsaW4yOggBEgoyLDAwMCBuaXRzIhsqGQjg554EEhIJAAAAAABAn0ARAAAAAABAn0AqAhgBOgkI4OeeBBAAMAZYiaogYAI&sa=X&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ268JKAF6BAgZEHQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=2%2C000+nits+Where+can+I+buy+the+iPhone+15+in+Berlin"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=5&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8NMDegQIDhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=5&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAE",
+      "3": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=10&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAG",
+      "4": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=15&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAI",
+      "5": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=20&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAK",
+      "6": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=25&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAM",
+      "7": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=30&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAO",
+      "8": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=35&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAQ",
+      "9": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=40&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAS",
+      "10": "https://www.google.com/search?q=Where+can+I+buy+the+iPhone+15+in+Berlin?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=pAiNafPxGqSlqtsPxrLB4Qw&start=45&sa=N&sstk=Af77f_d-8kRpXYafFIzJ1h5c8CEFmRftQcN7MU--ygko6VTkf2LgfFVrqjNszjG1WjDrJ3sa9ZAmqawPh_4_hVePpmY9PHIAXDDdJQ&ved=2ahUKEwjz0_yIxNKSAxWkkmoFHUZZMMwQ8tMDegQIDhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=5",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=5",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=5",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=10",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=15",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=20",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=25",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=30",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=35",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=40",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Where+can+I+buy+the+iPhone+15+in+Berlin%3F&start=45"
+    }
+  }
+}

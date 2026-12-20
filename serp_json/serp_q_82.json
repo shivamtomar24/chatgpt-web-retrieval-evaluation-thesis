@@ -1,0 +1,395 @@
+{
+  "search_metadata": {
+    "id": "698cd5043ee4c2fe8ede682c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/z9bdnqKeNf9Mv1BchAb2Og/698cd5043ee4c2fe8ede682c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/z9bdnqKeNf9Mv1BchAb2Og/698cd5043ee4c2fe8ede682c.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:12 UTC",
+    "processed_at": "2026-02-11 19:14:12 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+tech+news+in+Germany&oq=Latest+tech+news+in+Germany&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/z9bdnqKeNf9Mv1BchAb2Og/698cd5043ee4c2fe8ede682c.html",
+    "total_time_taken": 4.1
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest tech news in Germany",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest tech news in Germany",
+    "total_results": 920000000,
+    "time_taken_displayed": 0.7,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "HymBrnicxZTbkqJIEIav50HWm54WEexuO4KYKBAdtG0txPZwY0CBJSdRCkW922fYV9in2qeZAhXx1DsTMRGTERRFZVbyk_WRf__r2XP3vy__zKJoQV4ZJo7jIg4C7FlFFPiMTrZzxEwDj4Ro9m27FrgCIkKpYNmCWB209XG31lzMVberdDl-iErQLaRbhImhE8uhGTcOYSYMHdy_uBp9KJKiNS-GQ-Q9uyHq6m6xXGKrxQ6j-zQA_HZT6AWToS4B6dwlJq50vGkSwNRN7_C0hk9Jj9YGaZSitPaZ6rdESMkWGUgSrPHc5AmI-OiC55FyTqQUp3tnkC7KQJGv8-Lrpb00EV5lzr3iwuAhVIzPctwwjI-7JTprg24uGZ8uHxaGCrBTdWlmWsGXmgPU2G7dSwxAADrv4AW3pRvfmdkS2Mag1qcKGRNTXkqMEdIby9hohtJJSBKMJK1aCuqbmO1XWBU8jlf-UHYDfrcr9dYKmBmQQQaN8wLdtMzJbFL6mgKLSEYsyRPLTcZhazNZ9MSg-FYU2QxXJa3W-TFgunKv9pcm3fWIia9Jq5Jl_54ez-L0GouWF_dyJTwWO1_WzE6Husc1p_EKI_sQfZSXkXFKkG6Lk_neh8VcFinjMInCPSX9mZKDzf_hGl2lOlwapqYC886TuiQHzTY7yoH7CT6KShwyTd8B73sxUpMO6l5B4_AhWLn4yFH2BnFEccX2rZ_p_y341IvBkc8L3PKYNqYDzaj1tbk4lh0OdxrL0e6NRSvWbeIDloFv_EInRX8C3FyflaRrcOF9cGnl4Wd99gDuqc-q6XMdXIOr2Jd9NgMXZkMKrgx6Gbj2jT57Di7-DFx4B1z5Glx4Dq5yD1zaZ0_gupd9Fh76bB7cX-6z5Kf7bMqvtb-dN92Vg-8330h7cXYr1LAWDqe2HqvaeFmpasBC_fi6-U796FU3va8T23wVy81oaxaWwpseWSR6iCw0e5hbMXmw5w8NK_T1-bbge2EglHQ-GG4X6_Y6gGOvFfPS07b8YT0TPAj4jlE15Wd165sV3cCd8mNM7Be5bxvl56nEv8tkUB9-SJXWWpsud-hNW4u8O4CLVRf2R6zDrbzRh-NH1Z0olz3QWm0C0dn0Hj1FRFNuZfRkYzYa-NzSVTeq5a-070-wn6oiQhANQOS2y2ILFvwQCRQW3k3OuIEBAqBAkD6xyFqoGE_mVEfstIq4csVEBR9H24XAswUyDwX2B7Vlxbk",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=HymBrnicxZTbkqJIEIav50HWm54WEexuO4KYKBAdtG0txPZwY0CBJSdRCkW922fYV9in2qeZAhXx1DsTMRGTERRFZVbyk_WRf__r2XP3vy__zKJoQV4ZJo7jIg4C7FlFFPiMTrZzxEwDj4Ro9m27FrgCIkKpYNmCWB209XG31lzMVberdDl-iErQLaRbhImhE8uhGTcOYSYMHdy_uBp9KJKiNS-GQ-Q9uyHq6m6xXGKrxQ6j-zQA_HZT6AWToS4B6dwlJq50vGkSwNRN7_C0hk9Jj9YGaZSitPaZ6rdESMkWGUgSrPHc5AmI-OiC55FyTqQUp3tnkC7KQJGv8-Lrpb00EV5lzr3iwuAhVIzPctwwjI-7JTprg24uGZ8uHxaGCrBTdWlmWsGXmgPU2G7dSwxAADrv4AW3pRvfmdkS2Mag1qcKGRNTXkqMEdIby9hohtJJSBKMJK1aCuqbmO1XWBU8jlf-UHYDfrcr9dYKmBmQQQaN8wLdtMzJbFL6mgKLSEYsyRPLTcZhazNZ9MSg-FYU2QxXJa3W-TFgunKv9pcm3fWIia9Jq5Jl_54ez-L0GouWF_dyJTwWO1_WzE6Husc1p_EKI_sQfZSXkXFKkG6Lk_neh8VcFinjMInCPSX9mZKDzf_hGl2lOlwapqYC886TuiQHzTY7yoH7CT6KShwyTd8B73sxUpMO6l5B4_AhWLn4yFH2BnFEccX2rZ_p_y341IvBkc8L3PKYNqYDzaj1tbk4lh0OdxrL0e6NRSvWbeIDloFv_EInRX8C3FyflaRrcOF9cGnl4Wd99gDuqc-q6XMdXIOr2Jd9NgMXZkMKrgx6Gbj2jT57Di7-DFx4B1z5Glx4Dq5yD1zaZ0_gupd9Fh76bB7cX-6z5Kf7bMqvtb-dN92Vg-8330h7cXYr1LAWDqe2HqvaeFmpasBC_fi6-U796FU3va8T23wVy81oaxaWwpseWSR6iCw0e5hbMXmw5w8NK_T1-bbge2EglHQ-GG4X6_Y6gGOvFfPS07b8YT0TPAj4jlE15Wd165sV3cCd8mNM7Be5bxvl56nEv8tkUB9-SJXWWpsud-hNW4u8O4CLVRf2R6zDrbzRh-NH1Z0olz3QWm0C0dn0Hj1FRFNuZfRkYzYa-NzSVTeq5a-070-wn6oiQhANQOS2y2ILFvwQCRQW3k3OuIEBAqBAkD6xyFqoGE_mVEfstIq4csVEBR9H24XAswUyDwX2B7Vlxbk"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Technology",
+      "link": "https://www.dw.com/en/technology/t-17516578",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dw.com/en/technology/t-17516578&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECBcQAQ",
+      "displayed_link": "https://www.dw.com › technology",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26UmB2FPD-4UuBk8i0UdCr2o.png",
+      "snippet": "In the spotlight · How AI can protect Germany's national parks · Fact check: Content farm videos on Merz, Starmer and Trump · AI chatbots are 'alarmingly' biased ...",
+      "snippet_highlighted_words": [
+        "How AI can protect Germany's national parks"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In the spotlight · How AI can protect Germany's national parks · Fact check: Content farm videos on Merz, Starmer and Trump · AI chatbots are 'alarmingly' biased ...",
+          "source_info_link": "https://www.dw.com/en/technology/t-17516578",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26Xmj3bA2hreSzFhOZ1X2uzz-F-jf-zjqOLut3-p6bqnd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dw.com/en/technology/t-17516578&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dw.com%2Fen%2Ftechnology%2Ft-17516578",
+      "source": "DW.com"
+    },
+    {
+      "position": 2,
+      "title": "Germany Tech News and Insights",
+      "link": "https://therecursive.com/country/germany/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://therecursive.com/country/germany/&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECBkQAQ",
+      "displayed_link": "https://therecursive.com › News",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26QLD_RfMfPhKG9neKyq_iQ8.png",
+      "snippet": "Interested in innovation developed inGermany? Explore all of our news and analyses on technology and startups in the country. This is page 1.",
+      "snippet_highlighted_words": [
+        "Explore all of our news and analyses on technology and startups"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Interested in innovation developed inGermany? Explore all of our news and analyses on technology and startups in the country. This is page 1.",
+          "source_info_link": "https://therecursive.com/country/germany/",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26SHxvLIfl13o76DH4DpwNsPn1viaO347nF7CKHKnAdgZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://therecursive.com/country/germany/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftherecursive.com%2Fcountry%2Fgermany%2F",
+      "source": "TheRecursive.com"
+    },
+    {
+      "position": 3,
+      "title": "Information technology (IT) in Germany",
+      "link": "https://www.computerweekly.com/resources/Germany",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.computerweekly.com/resources/Germany&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECBoQAQ",
+      "displayed_link": "https://www.computerweekly.com › resources › Germany",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26ZiPEjSlnC0t9cezV6TZwrs.png",
+      "snippet": "Read the latest news and trends about information technology (IT) in Germany. Find valuable resources on IT management topics.",
+      "snippet_highlighted_words": [
+        "latest news",
+        "technology",
+        "Germany"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Read the latest news and trends about information technology (IT) in Germany. Find valuable resources on IT management topics.",
+          "source_info_link": "https://www.computerweekly.com/resources/Germany",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26fFtHx8VhsX1Lqxw1jy2tcwWggJXc9gGNVx9FkBOEWm7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.computerweekly.com/resources/Germany&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.computerweekly.com%2Fresources%2FGermany",
+      "source": "Computer Weekly"
+    },
+    {
+      "position": 4,
+      "title": "Germany: Innovation and Technology",
+      "link": "https://www.deutschland.de/en/topic/business/innovation-and-technology",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.deutschland.de/en/topic/business/innovation-and-technology&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECB8QAQ",
+      "displayed_link": "https://www.deutschland.de › topic › business › innovat...",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26aGsvlkG-nlGBFFjitkXMtE.png",
+      "snippet": "The German government's new High-Tech Agenda pools expertise in six key technologies - from AI to fusion research. Three innovative firms demonstrate how ...",
+      "snippet_highlighted_words": [
+        "six key technologies"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The German government's new High-Tech Agenda pools expertise in six key technologies - from AI to fusion research. Three innovative firms demonstrate how ...",
+          "source_info_link": "https://www.deutschland.de/en/topic/business/innovation-and-technology",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26QoVMSmFmaVSE4VKPtJ16Z7p1nymB1h1rVbktePYzsqk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.deutschland.de/en/topic/business/innovation-and-technology&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.deutschland.de%2Fen%2Ftopic%2Fbusiness%2Finnovation-and-technology",
+      "source": "deutschland.de"
+    },
+    {
+      "position": 5,
+      "title": "Germany",
+      "link": "https://techfundingnews.com/tag/germany/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://techfundingnews.com/tag/germany/&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECBgQAQ",
+      "displayed_link": "https://techfundingnews.com › tag › germany",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26agEaTRDrXsYeKnjtTMnyHM.png",
+      "snippet": "Berlin-based AI startup Parloa in talks to raise $200M at $3B valuation · Acquisition News · Europe Tech News · Latest News · Startups News · Top Stories ...",
+      "snippet_highlighted_words": [
+        "Berlin-based AI startup Parloa in talks to raise $200M at $3B valuation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Berlin-based AI startup Parloa in talks to raise $200M at $3B valuation · Acquisition News · Europe Tech News · Latest News · Startups News · Top Stories ...",
+          "source_info_link": "https://techfundingnews.com/tag/germany/",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26Q8ZCnzS9rJkEF_tK437W0Sc4pyr8F9p49evOWjI0yNl.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://techfundingnews.com/tag/germany/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftechfundingnews.com%2Ftag%2Fgermany%2F",
+      "source": "Tech Funding News"
+    },
+    {
+      "position": 6,
+      "title": "germany News & Articles",
+      "link": "https://spectrum.ieee.org/tag/germany",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://spectrum.ieee.org/tag/germany&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECEEQAQ",
+      "displayed_link": "https://spectrum.ieee.org › tag › germany",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26Z_bG9Dk4t8-KizhjJTajMg.png",
+      "snippet": "German EV Motor Could Break Supply-Chain Deadlock · Daimler Truck Fuels Big Rigs With Hydrogen · Is Europe's Nuclear Phaseout Starting to Phase Out? · Solar and ...",
+      "snippet_highlighted_words": [
+        "German EV Motor Could Break Supply-Chain Deadlock"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "German EV Motor Could Break Supply-Chain Deadlock · Daimler Truck Fuels Big Rigs With Hydrogen · Is Europe's Nuclear Phaseout Starting to Phase Out? · Solar and ...",
+          "source_info_link": "https://spectrum.ieee.org/tag/germany",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26WVCRL_y7hU-68q6nRzXfeOqp5TqqALDN6iSa8a6q61a.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://spectrum.ieee.org/tag/germany&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fspectrum.ieee.org%2Ftag%2Fgermany",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "position": 7,
+      "title": "Germany Archives",
+      "link": "https://techcrunch.com/region/europe/germany/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://techcrunch.com/region/europe/germany/&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECEIQAQ",
+      "displayed_link": "https://techcrunch.com › Europe",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26fmiyv8sDCjsPI9YYnFFmmM.jpeg",
+      "snippet": "The latest startup and technology news coming out of Germany. Headlines Only ... Apple loses appeal against Germany's special abuse control for Big Tech.",
+      "snippet_highlighted_words": [
+        "Apple loses appeal against Germany's special abuse control for"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The latest startup and technology news coming out of Germany. Headlines Only ... Apple loses appeal against Germany's special abuse control for Big Tech.",
+          "source_info_link": "https://techcrunch.com/region/europe/germany/",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26WhT83L152HsthhQIdTp9147wscQ7HGfFg15IAnP-TbP.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://techcrunch.com/region/europe/germany/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftechcrunch.com%2Fregion%2Feurope%2Fgermany%2F",
+      "source": "TechCrunch"
+    },
+    {
+      "position": 8,
+      "title": "heise online – IT news, guides and background information",
+      "link": "https://www.heise.de/en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.heise.de/en&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECEMQAQ",
+      "displayed_link": "https://www.heise.de › ...",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26YhgMCZol6Fmr1fchO80cEk.png",
+      "snippet": "News and forums on computers, IT, science, media and politics. Price comparison of hardware and software as well as downloads at Heise Medien.",
+      "snippet_highlighted_words": [
+        "News and forums on computers, IT, science, media and politics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "News and forums on computers, IT, science, media and politics. Price comparison of hardware and software as well as downloads at Heise Medien.",
+          "source_info_link": "https://www.heise.de/en",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26RPuwVhmKHdrzdyWdTYmcecU1U6WI514fBYJAPWL3h4A.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.heise.de/en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.heise.de%2Fen",
+      "source": "heise online"
+    },
+    {
+      "position": 9,
+      "title": "Germany News and Analysis",
+      "link": "https://www.eetimes.com/tag/germany/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.eetimes.com/tag/germany/&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECEcQAQ",
+      "displayed_link": "https://www.eetimes.com › tag › germany",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26aTm9ltYAwMwugoKLWpR4M8.png",
+      "snippet": "Google intends to control energy generation, fueling AI growth and reshaping the tech-power industry.",
+      "snippet_highlighted_words": [
+        "Google intends to control energy generation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Google intends to control energy generation, fueling AI growth and reshaping the tech-power industry.",
+          "source_info_link": "https://www.eetimes.com/tag/germany/",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26SjEcYc3kiqglC4jmrLJoHgMlTob78el5E4R0l_yufG0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.eetimes.com/tag/germany/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.eetimes.com%2Ftag%2Fgermany%2F",
+      "source": "EE Times"
+    },
+    {
+      "position": 10,
+      "title": "Germany News",
+      "link": "https://thenextweb.com/topic/germany",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://thenextweb.com/topic/germany&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQFnoECEYQAQ",
+      "displayed_link": "https://thenextweb.com › topic › germany",
+      "favicon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26QAN5x0Q_WGS32Zwmv_DqzA.png",
+      "snippet": "5 hot German tech trends VCs need to know about · 1 in 5 cars produced in Germany are plug-ins — but it's still dwarfed by China.",
+      "snippet_highlighted_words": [
+        "1 in 5 cars produced in Germany are plug-ins"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "5 hot German tech trends VCs need to know about · 1 in 5 cars produced in Germany are plug-ins — but it's still dwarfed by China.",
+          "source_info_link": "https://thenextweb.com/topic/germany",
+          "icon": "https://serpapi.com/searches/698cd5043ee4c2fe8ede682c/images/WJKVNmmu4Q887MV9PvB26UBzrUQGMcOuFCwKe3nWgZEDAqRjAwH2KT5O45JgDjAs.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://thenextweb.com/topic/germany&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fthenextweb.com%2Ftopic%2Fgermany",
+      "source": "The Next Web"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest tech news in germany today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+tech+news+in+germany+today&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+germany+today"
+    },
+    {
+      "block_position": 1,
+      "query": "German tech News",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=German+tech+News&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=German+tech+News"
+    },
+    {
+      "block_position": 1,
+      "query": "Technology in Germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Technology+in+Germany&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Technology+in+Germany"
+    },
+    {
+      "block_position": 1,
+      "query": "German technology products",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=German+technology+products&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=German+technology+products"
+    },
+    {
+      "block_position": 1,
+      "query": "Germany technology ranking",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Germany+technology+ranking&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Germany+technology+ranking"
+    },
+    {
+      "block_position": 1,
+      "query": "DW Technology",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DW+Technology&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DW+Technology"
+    },
+    {
+      "block_position": 1,
+      "query": "German technology logo",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=German+technology+logo&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=German+technology+logo"
+    },
+    {
+      "block_position": 1,
+      "query": "Startup news Germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Startup+news+Germany&sa=X&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Startup+news+Germany"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=10&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8NMDegQIBxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=10&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAE",
+      "3": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=20&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAG",
+      "4": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=30&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAI",
+      "5": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=40&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAK",
+      "6": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=50&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAM",
+      "7": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=60&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAO",
+      "8": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=70&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAQ",
+      "9": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=80&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAS",
+      "10": "https://www.google.com/search?q=Latest+tech+news+in+Germany&sca_esv=5b6dfac1f9c325dc&ei=B9WMaZPDJpnRkPIP34Xc0Qk&start=90&sa=N&sstk=Af77f_dqwGP3J6D5VyjlKsXpbS_o3UdHt-0UHvCvAcGFALxj5_tS32A-xOA9khhYME8hQi90D0-wYSVjEmBENNt5M5JJ1G8sV-9aWA&ved=2ahUKEwjT4s7sktKSAxWZKEQIHd8CN5oQ8tMDegQIBxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tech+news+in+Germany&start=90"
+    }
+  }
+}

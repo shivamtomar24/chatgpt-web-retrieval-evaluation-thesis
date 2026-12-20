@@ -1,0 +1,764 @@
+{
+  "search_metadata": {
+    "id": "698cd50212eb14d7575b936f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Q15rja0yBvepjVUoAEIlFQ/698cd50212eb14d7575b936f.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Q15rja0yBvepjVUoAEIlFQ/698cd50212eb14d7575b936f.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:10 UTC",
+    "processed_at": "2026-02-11 19:14:10 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+announcement+from+Apple&oq=Recent+announcement+from+Apple&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Q15rja0yBvepjVUoAEIlFQ/698cd50212eb14d7575b936f.html",
+    "total_time_taken": 0.79
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent announcement from Apple",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent announcement from Apple",
+    "total_results": 699000000,
+    "time_taken_displayed": 0.4,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "knowledge_graph": {
+    "title": "Apple News",
+    "entity_type": "kp3_verticals",
+    "kgmid": "/g/11bw7d0hqb",
+    "knowledge_graph_search_link": "https://www.google.com/search?kgmid=/g/11bw7d0hqb&hl=en-US&q=Apple+News",
+    "serpapi_knowledge_graph_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&hl=en-US&kgmid=%2Fg%2F11bw7d0hqb&num=10&q=Apple+News",
+    "description": "Apple News is a news aggregator app developed by Apple for its iOS, iPadOS, watchOS, and macOS operating systems. The iOS version was launched with the release of iOS 9. It is the successor to the Newsstand app included in previous versions of iOS.",
+    "source": {
+      "name": " Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Apple_News"
+    },
+    "developer": "Apple",
+    "developer_links": [
+      {
+        "text": "Apple",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple&si=AL3DRZHc2wVwx_XnEjptFgzJn9Nw5L4X8SsbvzG61iDNy0RWvYNL0vzYMOoJCggjIiF0EKLdeKcVTirKfK3ep7KDNsTtGCiGi6LMmZVYOktoLKXh6PSPBWmF0m5yXa85XqHrQKm1wmGU_qBdLkmm6lN3eOVM8-i-MZoLX36GoWB7Pi8Go4QGUL6bwQG8rq7UxlOd-p9l3h5P&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQmxN6BAgeEAI"
+      }
+    ],
+    "initial_release_date": "September 16, 2015"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Next 3 Apple Events LEAKED - 10 NEW Products!",
+      "link": "https://www.youtube.com/watch?v=HqdsIsRBFvA",
+      "thumbnail": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/Q2_JJkRksRtj81HJmeCdaTSUZ-UTXL1mAkjKHoJJxWk.jpeg",
+      "channel": "Max Tech",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Apple to Debut iPhone 17e, New iPads, Fresh Macs",
+      "link": "https://www.youtube.com/watch?v=vH0ls0LntjI",
+      "thumbnail": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/lm3VGWgTkdGVr-9DKhUHA3EnkIrmfaXlzOB4HAXo-Mg.jpeg",
+      "channel": "Bloomberg Technology",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Apple Spring Event LEAKS! — INSANE New Products ...",
+      "link": "https://www.youtube.com/watch?v=WhZFQlmBDBs",
+      "thumbnail": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/dRsmtxNwxQ4Udj5WhZlA3NzpHugqlop63PDkVCZpQeU.jpeg",
+      "channel": "Matt Talks Tech",
+      "platform": "YouTube"
+    },
+    {
+      "position": 4,
+      "title": "New Apple Products Are Coming Soon — iPhone 17e, iPads ...",
+      "link": "https://www.youtube.com/watch?v=dAoki5U6CTg",
+      "thumbnail": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/RzQ7WBRGHBxudYTV_kAjvACfsuVBGmVDD2UVHa_gUpI.jpeg",
+      "channel": "Phones And Drones",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What all did Apple announce?",
+      "type": "featured_snippet",
+      "title": "Here's what we announced.",
+      "link": "https://www.apple.com/apple-events/",
+      "list": [
+        "iPhone 17 Pro. The most powerful iPhone ever. ... ",
+        "iPhone Air. The thinnest iPhone ever with the power of pro inside. ... ",
+        "iPhone 17. Even more delightful. ... ",
+        "AirPods Pro 3. Featuring the world's best in-ear Active Noise Cancellation. ... ",
+        "Apple Watch Series 11. ... ",
+        "Apple Watch SE 3. ... ",
+        "Apple Watch Ultra 3."
+      ],
+      "displayed_link": "https://www.apple.com › apple-events",
+      "source_logo": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/2d7xUNDElzC2qwR_z1bZA2nzlnMW3P1kEW5K2-bB7UM.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IldoYXQgYWxsIGRpZCBBcHBsZSBhbm5vdW5jZT8iLCJsayI6IkdodDNhR0YwSUdGc2JDQmthV1FnWVhCd2JHVWdZVzV1YjNWdVkyVSIsImJzIjoiYy1OeTRKSUp6MGdzVVVqTXlWRkl5VXhSY0N3b3lFbFZTTXpMeXlfTlMwNjFsOWlYWlNRckpWMk9yQ1FSUlFtWEI1ZXlaN0ZDU1VacUVVaFFJVE1nSXo4dlZjSFFRcUVvTlNjMXNUaFZJU1d4Sk5YZVNGRktQaE9tTExNQW14b3VLeTVKc0Z1QTZpRE84RXN0QjJySlQwbXN0SmM0Vldva0pTVlJEcFdIdUNFUExzX2x6YVVNMHd1MEF5U1RXbHlpVUZvQU1sZ2hQdzFpb0wyUmlwUlNPVDVsWUhNRkdBRSIsImlkIjoiZmNfQXRXTWFlYmJFdWlCNU9NUGplV1JxUVFfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IldoYXQgYWxsIGRpZCBBcHBsZSBhbm5vdW5jZT8iLCJsayI6IkdodDNhR0YwSUdGc2JDQmthV1FnWVhCd2JHVWdZVzV1YjNWdVkyVSIsImJzIjoiYy1OeTRKSUp6MGdzVVVqTXlWRkl5VXhSY0N3b3lFbFZTTXpMeXlfTlMwNjFsOWlYWlNRckpWMk9yQ1FSUlFtWEI1ZXlaN0ZDU1VacUVVaFFJVE1nSXo4dlZjSFFRcUVvTlNjMXNUaFZJU1d4Sk5YZVNGRktQaE9tTExNQW14b3VLeTVKc0Z1QTZpRE84RXN0QjJySlQwbXN0SmM0Vldva0pTVlJEcFdIdUNFUExzX2x6YVVNMHd1MEF5U1RXbHlpVUZvQU1sZ2hQdzFpb0wyUmlwUlNPVDVsWUhNRkdBRSIsImlkIjoiZmNfQXRXTWFlYmJFdWlCNU9NUGplV1JxUVFfMiJ9"
+    },
+    {
+      "question": "Is there an iPhone 18 release date?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Apple is expected to split the iPhone 18 launch: the premium iPhone 18 Pro and Pro Max will likely debut in September 2026, following tradition, while the standard iPhone 18 and iPhone 18e models are rumored to be delayed until spring 2027, possibly March, reports MacRumors and CNET. This new phased release strategy prioritizes high-end models first, with standard models arriving later, say AppleInsider and Forbes.",
+          "snippet_links": [
+            {
+              "text": "iPhone 18e",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=iPhone+18e&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQxccNegQIahAC"
+            },
+            {
+              "text": "MacRumors",
+              "link": "https://www.macrumors.com/roundup/iphone-18/"
+            },
+            {
+              "text": "CNET",
+              "link": "https://www.cnet.com/tech/mobile/iphone-18-pro-rumors-release-date-price-design-specs/"
+            },
+            {
+              "text": "AppleInsider",
+              "link": "https://appleinsider.com/inside/iphone-18"
+            },
+            {
+              "text": "Forbes",
+              "link": "https://www.forbes.com/sites/davidphelan/2026/01/04/apple-wont-release-iphone-18-in-2026-new-report-claims/"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "September 2026"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Expected Timeline:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "September 2026: iPhone 18 Pro, iPhone 18 Pro Max, and a foldable iPhone.",
+              "reference_indexes": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "snippet": "Spring 2027 (Feb/Mar): Standard iPhone 18, iPhone 18e, and potentially an iPhone Air 2.",
+              "reference_indexes": [
+                0,
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Why the Change? Supply chain issues, rising memory costs, and a focus on high-margin Pro models with advanced AI hardware are cited as reasons for the staggered release, according to ABP Live English and MacRumors.",
+          "snippet_links": [
+            {
+              "text": "ABP Live English",
+              "link": "https://news.abplive.com/technology/iphone-18-leaks-price-in-india-release-date-launch-timeline-specifications-1825461"
+            }
+          ],
+          "reference_indexes": [
+            1,
+            7
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "No iPhone 18 Launch This Year, Reports Suggest : r/apple - Reddit",
+          "link": "https://www.reddit.com/r/apple/comments/1q194b3/no_iphone_18_launch_this_year_reports_suggest/#:~:text=%22Apple%20is%20not%20expected%20to,18e%20and%20iPhone%20Air%202%20.%22",
+          "snippet": "Jan 1, 2026 — \"Apple is not expected to ship the ‌ iPhone 18 ‌ in 2026. Instead, reports indicate that Apple plans to launch the ‌iPhone...",
+          "source": "RReddit · r/apple",
+          "index": 0
+        },
+        {
+          "title": "iPhone 18: Everything We Know - MacRumors",
+          "link": "https://www.macrumors.com/roundup/iphone-18/#:~:text=With%20the%20iPhone%2018%20lineup%2C%20Apple%20is%20going%20to%20change,come%20out%20until%20spring%202027.",
+          "snippet": "Jan 28, 2026 — With the iPhone 18 lineup, Apple is going to change the timing for new iPhone releases. The more expensive iPhone 18 P...",
+          "source": "MacRumors",
+          "index": 1
+        },
+        {
+          "title": "iPhone 18: What We Know Right Now About Apple's Next Major Phone",
+          "link": "https://www.cnet.com/tech/mobile/iphone-18-pro-rumors-release-date-price-design-specs/#:~:text=For%20years%2C%20Apple%20has%20held,in%20February%20or%20March%202027.",
+          "snippet": "3 days ago — For years, Apple has held its annual iPhone launch event in the fall. But according to multiple reports, Apple's smartph...",
+          "source": "CNET",
+          "index": 2
+        },
+        {
+          "title": "Apple Won’t Release iPhone 18 In 2026, New Report Claims",
+          "link": "https://www.forbes.com/sites/davidphelan/2026/01/04/apple-wont-release-iphone-18-in-2026-new-report-claims/#:~:text=The%20iPhone%2018%20Pro%20and,in%20the%20iPhone%2016%20range.",
+          "snippet": "Jan 4, 2026 — The iPhone 18 Pro and iPhone 18 Pro Max are still expected to launch this fall, but the regular iPhone, iPhone 18, is g...",
+          "source": "Forbes",
+          "index": 3
+        },
+        {
+          "title": "iPhone 18: Everything we know so far about the 2026 models",
+          "link": "https://www.macworld.com/article/2953687/iphone-18-pro-2026-release-date-design-specs-rumors.html",
+          "snippet": "2026 iPhone 18 series: Summary * iPhone 18 Pro and Pro Max are expected to launch in September 2026. * iPhone 18 and 18e might no...",
+          "source": "Macworld",
+          "index": 4
+        },
+        {
+          "title": "iPhone Latest Rumours 2026: Check Expected iPhone 18 Launch Dates ...",
+          "link": "https://sundayguardianlive.com/tech-news/iphone-latest-rumours-2026-check-expected-iphone-18-launch-dates-camera-upgrades-battery-life-design-changes-more-iphone-foldable-iphone-17e-169396/#:~:text=Apple%20is%20widely%20expected%20to,more%20choice%20throughout%20the%20year.",
+          "snippet": "2 days ago — Apple is widely expected to launch the iPhone 18 Pro and iPhone 18 Pro Max in September 2026, following tradition for it...",
+          "source": "The Sunday Guardian",
+          "index": 5
+        },
+        {
+          "title": "iPhone 18 | Rumors, Specs, Release Date - AppleInsider",
+          "link": "https://appleinsider.com/inside/iphone-18#:~:text=may%20be%20accurate.-,iPhone%2018%20release%20date%20and%20price,announced%20at%20the%20same%20time.",
+          "snippet": "iPhone 18 release date and price Apple is expected to maintain prices year-over-year for the iPhone 18 models. The iPhone Fold cou...",
+          "source": "AppleInsider",
+          "index": 6
+        },
+        {
+          "title": "iPhone 18 Pro & Pro Max Release Timeline & India Prices Leaked",
+          "link": "https://news.abplive.com/technology/iphone-18-leaks-price-in-india-release-date-launch-timeline-specifications-1825461#:~:text=Reports%20also%20claim%20that%20Apple,on%20high%2Dmargin%20Pro%20models.",
+          "snippet": "7 days ago — Reports also claim that Apple may delay the standard iPhone 18 until 2027. Rising memory costs and limited chip supply a...",
+          "source": "ABP Live English",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIGlQaG9uZSAxOCByZWxlYXNlIGRhdGU/IiwibGsiOiJHaDlwY3lCMGFHVnlaU0JwY0dodmJtVWdNVGdnY21Wc1pXRnpaU0JrWVhSbCIsImJzIjoiYy1OeTRKSUp6MGdzVVVqTXlWRkl5VXhSY0N3b3lFbFZTTXpMeXlfTlMwNjFsOWlYWlNRckpWMk9yQ1FSUlFtWEI1ZXlaN0ZDU1VacUVVaFFJVE1nSXo4dlZjSFFRcUVvTlNjMXNUaFZJU1d4Sk5YZVNGRktQaE9tTExNQW14b3VLeTVKc0Z1QTZpRE84RXN0QjJySlQwbXN0SmM0Vldva0pTVlJEcFdIdUNFUExzX2x6YVVNMHd1MEF5U1RXbHlpVUZvQU1sZ2hQdzFpb0wyUmlwUlNPVDVsWUhNRkdBRSIsImlkIjoiZmNfQXRXTWFlYmJFdWlCNU9NUGplV1JxUVFfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIGlQaG9uZSAxOCByZWxlYXNlIGRhdGU%2FIiwibGsiOiJHaDlwY3lCMGFHVnlaU0JwY0dodmJtVWdNVGdnY21Wc1pXRnpaU0JrWVhSbCIsImJzIjoiYy1OeTRKSUp6MGdzVVVqTXlWRkl5VXhSY0N3b3lFbFZTTXpMeXlfTlMwNjFsOWlYWlNRckpWMk9yQ1FSUlFtWEI1ZXlaN0ZDU1VacUVVaFFJVE1nSXo4dlZjSFFRcUVvTlNjMXNUaFZJU1d4Sk5YZVNGRktQaE9tTExNQW14b3VLeTVKc0Z1QTZpRE84RXN0QjJySlQwbXN0SmM0Vldva0pTVlJEcFdIdUNFUExzX2x6YVVNMHd1MEF5U1RXbHlpVUZvQU1sZ2hQdzFpb0wyUmlwUlNPVDVsWUhNRkdBRSIsImlkIjoiZmNfQXRXTWFlYmJFdWlCNU9NUGplV1JxUVFfMiJ9"
+    },
+    {
+      "question": "What is Apple News today?",
+      "type": "featured_snippet",
+      "snippet": "Our editors create an audio briefing called Apple News Today, covering the biggest stories each weekday morning. You can also subscribe to a daily email newsletter from the Apple News editors highlighting the news you need to know to start your day.",
+      "title": "Apple News+ - Apple",
+      "link": "https://www.apple.com/apple-news/#:~:text=Our%20editors%20create%20an%20audio,know%20to%20start%20your%20day.",
+      "displayed_link": "https://www.apple.com › apple-news",
+      "source_logo": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/2d7xUNDElzC2qwR_z1bZA72EtCRLnCWVGe5p7Q6_MIE.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgQXBwbGUgTmV3cyB0b2RheT8iLCJsayI6IkdoaDNhR0YwSUdseklHRndjR3hsSUc1bGQzTWdkRzlrWVhrIiwiYnMiOiJjLU55NEpJSnowZ3NVVWpNeVZGSXlVeFJjQ3dveUVsVlNNekx5eV9OUzA2MWw5aVhaU1FySlYyT3JDUVJSUW1YQjVleVo3RkNTVVpxRVVoUUlUTWdJejh2VmNIUVFxRW9OU2Mxc1RoVklTV3hKTlhlU0ZGS1BoT21MTE1BbXhvdUt5NUpzRnVBNmlETzhFc3RCMnJKVDBtc3RKYzRWV29rSlNWUkRwV0h1Q0VQTHNfbHphVU0wd3UwQXlTVFdseWlVRm9BTWxnaFB3MWlvTDJSaXBSU09UNWxZSE1GR0FFIiwiaWQiOiJmY19BdFdNYWViYkV1aUI1T01QamVXUnFRUV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgQXBwbGUgTmV3cyB0b2RheT8iLCJsayI6IkdoaDNhR0YwSUdseklHRndjR3hsSUc1bGQzTWdkRzlrWVhrIiwiYnMiOiJjLU55NEpJSnowZ3NVVWpNeVZGSXlVeFJjQ3dveUVsVlNNekx5eV9OUzA2MWw5aVhaU1FySlYyT3JDUVJSUW1YQjVleVo3RkNTVVpxRVVoUUlUTWdJejh2VmNIUVFxRW9OU2Mxc1RoVklTV3hKTlhlU0ZGS1BoT21MTE1BbXhvdUt5NUpzRnVBNmlETzhFc3RCMnJKVDBtc3RKYzRWV29rSlNWUkRwV0h1Q0VQTHNfbHphVU0wd3UwQXlTVFdseWlVRm9BTWxnaFB3MWlvTDJSaXBSU09UNWxZSE1GR0FFIiwiaWQiOiJmY19BdFdNYWViYkV1aUI1T01QamVXUnFRUV8yIn0%3D"
+    },
+    {
+      "question": "What is the newest update of Apple?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The latest major Apple updates are around iOS 26.2.1, macOS 26 (Tahoe)**, and watchOS 26.2.1, released in early February 2026, focusing on bug fixes and security for the newer OS versions, though some users report persistent issues like battery drain or Bluetooth problems. Apple also offers older, crucial security updates for devices still on iOS 18 or earlier, like iOS 18.7.3, with the current mainstream OS being iOS 26 featuring the \"Liquid Glass\" design.",
+          "snippet_links": [
+            {
+              "text": "Liquid Glass",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Liquid+Glass&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQxccNegUIlQEQAQ"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "iOS 26.2.1, macOS 26 (Tahoe)**, and watchOS 26.2.1"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a hands-on look at some features in the latest iOS 26.3 release:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=XX8Z8O5Q8lY&t=388",
+            "thumbnail": "https://i.ytimg.com/vi/XX8Z8O5Q8lY/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kTZZwnn6_lghEreL962ypdXHa2og",
+            "source": "zollotech",
+            "date": "Feb 9, 2026"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Updates & Versions:",
+          "reference_indexes": [
+            1,
+            5
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "iOS/iPadOS: 26.2.1 (with 18.7.3 for older devices)."
+            },
+            {
+              "snippet": "macOS: 26 (Tahoe)."
+            },
+            {
+              "snippet": "watchOS: 26.2.1."
+            },
+            {
+              "snippet": "tvOS: 26.2.",
+              "snippet_links": [
+                {
+                  "text": "tvOS",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=tvOS&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQxccNegUIhAEQAQ"
+                }
+              ]
+            },
+            {
+              "snippet": "visionOS: 26.2."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video highlights some of the new features and updates in iOS 26.3:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=X69TtvjFiX8&t=196",
+            "thumbnail": "https://i.ytimg.com/vi/X69TtvjFiX8/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lB_XBGoQQkQ0vnjizBP29Qcnro-A",
+            "source": "iReviews",
+            "date": "Feb 9, 2026"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "What's New (iOS 26):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Design: Features the new \"Liquid Glass\" look with fluid animations, adaptive time, and updated icons.",
+              "snippet_links": [
+                {
+                  "text": "Liquid Glass",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Liquid+Glass&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQxccNegUIvQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Visual Intelligence: Enhanced screen searching and actions.",
+              "reference_indexes": [
+                2,
+                7
+              ]
+            },
+            {
+              "snippet": "Communication: New backgrounds, polls in Messages, Live Translation, and distraction-free tools.",
+              "reference_indexes": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "How to Update:",
+          "reference_indexes": [
+            3,
+            4
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "On iPhone/iPad: Go to Settings > General > Software Update."
+            },
+            {
+              "snippet": "On Mac: Search for Software Update in Spotlight."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "User Feedback:",
+          "reference_indexes": [
+            0,
+            6
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "While security updates are vital, some users report ongoing bugs with battery, performance, and CarPlay since the iOS 26 cycle began, even with recent patches like 26.2.1."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "iOS 26.2.1—Update Now Warning Issued To Millions Of iPhone Users",
+          "link": "https://www.forbes.com/sites/kateoflahertyuk/2026/01/28/ios-2621-update-now-warning-issued-to-millions-of-iphone-users/#:~:text=Some%20figures%20indicated%20that%20iPhone,security%20steps%20people%20can%20take.%E2%80%9D",
+          "snippet": "Jan 28, 2026 — Some figures indicated that iPhone users were still avoiding upgrading despite this risk, citing multiple bugs and the...",
+          "source": "Forbes",
+          "index": 0
+        },
+        {
+          "title": "Apple security releases",
+          "link": "https://support.apple.com/en-us/100100#:~:text=The%20latest%20version%20of%20iOS,on%20your%20Apple%20Vision%20Pro.",
+          "snippet": "The latest version of iOS and iPadOS is 26.2.1. Learn how to update the software on your iPhone or iPad. The latest version of mac...",
+          "source": "Apple Support",
+          "index": 1
+        },
+        {
+          "title": "OS - iOS 26 - Apple",
+          "link": "https://www.apple.com/os/ios/",
+          "snippet": "It gives you a more consistent experience across your apps and devices, making everything you do feel fluid. * A fresh design. Wi...",
+          "source": "Apple",
+          "index": 2
+        },
+        {
+          "title": "Update macOS on Mac - Apple Support",
+          "link": "https://support.apple.com/en-us/108382",
+          "snippet": "Jan 15, 2026",
+          "source": "Apple Support",
+          "index": 3
+        },
+        {
+          "title": "Update iOS on iPhone - Apple Support (PH)",
+          "link": "https://support.apple.com/en-ph/guide/iphone/iph3e504502/ios#:~:text=Update%20iPhone%20manually,then%20follow%20the%20onscreen%20instructions.",
+          "snippet": "Update iPhone manually At any time, you can check for and install software updates. Go to the Settings app on your iPhone. Tap Gen...",
+          "source": "Apple Support",
+          "index": 4
+        },
+        {
+          "title": "Apple security releases - Apple Support (CA)",
+          "link": "https://support.apple.com/en-ca/100100",
+          "source": "Apple Support",
+          "index": 5
+        },
+        {
+          "title": "Apple Users Report Major Bugs After Recent iOS Update—What to Know",
+          "link": "https://www.newsweek.com/apple-users-report-major-bugs-after-recent-ios-update-what-to-know-11466724#:~:text=Some%20note%20that%20problems%20first,dealership%20can't%20help.%22",
+          "snippet": "6 days ago — Some note that problems first introduced earlier in the iOS 26 cycle—such as battery drain or performance hiccups—still ...",
+          "source": "Newsweek",
+          "index": 6
+        },
+        {
+          "title": "OS - iOS 26 - Apple (CA)",
+          "link": "https://www.apple.com/ca/os/ios/#:~:text=Get%20the%20highlights.&text=A%20new%20design%20with%20Liquid,content%20on%20your%20iPhone%20screen.&text=Personalize%20chats%20with%20new%20backgrounds,Messages%2C%202%20FaceTime%20and%20Phone.&text=Eliminate%20distractions%20with%20new%20screening,react%20with%20Tapbacks%20in%20CarPlay.",
+          "snippet": "Get the highlights. ... A new design with Liquid Glass. Beautiful, delightful and instantly familiar. Visual intelligence now lets...",
+          "source": "Apple",
+          "index": 7
+        },
+        {
+          "title": "iOS 26 - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/IOS_26#:~:text=It%20was%20announced%20on%20June,consistency%20across%20its%20operating%20systems.",
+          "snippet": "It was announced on June 9, 2025, at the 2025 Worldwide Developers Conference (WWDC) on June 9, 2025, and released on September 15...",
+          "source": "Wikipedia",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG5ld2VzdCB1cGRhdGUgb2YgQXBwbGU/IiwibGsiOiJHaUozYUdGMElHbHpJSFJvWlNCdVpYZGxjM1FnZFhCa1lYUmxJRzltSUdGd2NHeGwiLCJicyI6ImMtTnk0SklKejBnc1VVak15VkZJeVV4UmNDd295RWxWU016THl5X05TMDYxbDlpWFpTUXJKVjJPckNRUlJRbVhCNWV5WjdGQ1NVWnFFVWhRSVRNZ0l6OHZWY0hRUXFFb05TYzFzVGhWSVNXeEpOWGVTRkZLUGhPbUxMTUFteG91S3k1SnNGdUE2aURPOEVzdEIyckpUMG1zdEpjNFZXb2tKU1ZSRHBXSHVDRVBMc19semFVTTB3dTBBeVNUV2x5aVVGb0FNbGdoUHcxaW9MMlJpcFJTT1Q1bFlITUZHQUUiLCJpZCI6ImZjX0F0V01hZWJiRXVpQjVPTVBqZVdScVFRXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU5VZFRXRzh3VVhwSVRteHZhalExTm5CWWFVZDRlRkZXWldSWmN6UjJRVkZKVVMxRk9XeDFZV1p3YlY4M2IydGFVbTgxU0hSek5GRkVNbmhJYlc5NVgwOVVTRVZRWTFOa09Vb3pjbTVDU0MxTVdUSmhYMEZvUmxONlFSSVhRWFJYVFdGbFltSkZkV2xDTlU5TlVHcGxWMUp4VVZFYUlrRktTMHhHYlVzeWRuWkpWSHBQTm13d01WaHBWR296UW10MFVtNVZWSFp1Ym1jIiwiZmN2IjoiMyIsImVpIjoiQXRXTWFlYmJFdWlCNU9NUGplV1JxUVEiLCJxYyI6IkNoNXlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ1lYQndiR1VRQUgxV25HUV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG5ld2VzdCB1cGRhdGUgb2YgQXBwbGU%2FIiwibGsiOiJHaUozYUdGMElHbHpJSFJvWlNCdVpYZGxjM1FnZFhCa1lYUmxJRzltSUdGd2NHeGwiLCJicyI6ImMtTnk0SklKejBnc1VVak15VkZJeVV4UmNDd295RWxWU016THl5X05TMDYxbDlpWFpTUXJKVjJPckNRUlJRbVhCNWV5WjdGQ1NVWnFFVWhRSVRNZ0l6OHZWY0hRUXFFb05TYzFzVGhWSVNXeEpOWGVTRkZLUGhPbUxMTUFteG91S3k1SnNGdUE2aURPOEVzdEIyckpUMG1zdEpjNFZXb2tKU1ZSRHBXSHVDRVBMc19semFVTTB3dTBBeVNUV2x5aVVGb0FNbGdoUHcxaW9MMlJpcFJTT1Q1bFlITUZHQUUiLCJpZCI6ImZjX0F0V01hZWJiRXVpQjVPTVBqZVdScVFRXzIifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "7h-A6HicxZRbk6o4EICf94esL-eMeB-dKmorQEC8jOLdeaEgYESuAor6dv7L-VX7azYgKjg6W1O1VduWIUl3upPOl_712zIc8-8_fq_D0AveKCqKoiJ2XWzpReTalBIcHUStXCvw0fqv456uFlBAlwq6QYNw3ld0VYU7g6kP-sONPh9tJamQLKFlVQn0DfF42ASUTJHG_LPKkUExKOpOUSwpk565UzawWayUyq3igFJsYgD-c4HkL4qk4VnA5lUM-UtJ-0QkmCxhxOwke_F6EYEESIJ0z666jzyxJFK8zsQgGsoV5iRdVPjedpwJxcRmsLOOByKQxHvbh7s_e-QfKx_GhJcD1dKJz4GuW4L9tOvG_rkmuGZjcPZ9jsphYIoQpPkibRv3ETeAIwk8EQYCRgD6uH1gn5kkws_5yQyXiEtKw4SZEqX65FOmDLRGSccPYpTYSavk8ivOn5tdQzC1vmn4M-QsdnUj3MuHjUQhldhZrqLpmryWSz8TaFFwpTbIUms3XwRveazNdlGxV2TKV2STy8-nlJzkHrav5Nk9JU46JNFX7-0obr2bRQ0wRoZPmOb7AbIXfSpnZEH2NrJQJ6vGuWnunpo0hgSWQEj7_dztsiD1T0AmP1MCMH3hQuaQ_Th7mCWWfBwKg37Ow0UST1iUiO1lV0mnflbjs1Py0N5r4BDPdIjf-M1zyUGTDbosyMMv3A4dkAOKZ2S_LdN_0UNwYfQOuSyq0AonnUZtLlrD0VbYomZDUYz6sDneC1GKpmur36io6P-AN1NvWfYzvNJX8EqQ_arepldzq7ejZNwFGWUqUgrvrd5GF1W6mxu84yu844f1NgcvA76Al3kGL_4EL8zDKz6HF_av8JLgm1y9TR5BvKUMvN-ut4tv1NuEYf38yRff3QY_LcLtV0PQABI9DPkqu24sDvyr0Fi2p-X3B0V4ZYdvimb9lA3tjal0wqNW2NIjHelO-ENxHHfnIN2OByvftX8Az7P0gm35Ll1S6prZ7cLjtiS9nIy2MzHaQwFaQXs5Xxi8JYh-bz-cgcV8Ow0a7nA5gDsUhfPytMUoUbDuTKWyVWmyarcpsFs-ZGbs6WV54o3px6nD2FvuA6un_bs34rpt24qwjFHPs1eoLlaD3qnKy7bvtxDiPryXRnBabwdSsq-Afh2pQ3BazXotULB9RJN81zB4l8AcAwRAIUCKrAd7uq42tJWCyqsWqlbqGirYODx6dK1cCByfLv8DQ33ELw",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=7h-A6HicxZRbk6o4EICf94esL-eMeB-dKmorQEC8jOLdeaEgYESuAor6dv7L-VX7azYgKjg6W1O1VduWIUl3upPOl_712zIc8-8_fq_D0AveKCqKoiJ2XWzpReTalBIcHUStXCvw0fqv456uFlBAlwq6QYNw3ld0VYU7g6kP-sONPh9tJamQLKFlVQn0DfF42ASUTJHG_LPKkUExKOpOUSwpk565UzawWayUyq3igFJsYgD-c4HkL4qk4VnA5lUM-UtJ-0QkmCxhxOwke_F6EYEESIJ0z666jzyxJFK8zsQgGsoV5iRdVPjedpwJxcRmsLOOByKQxHvbh7s_e-QfKx_GhJcD1dKJz4GuW4L9tOvG_rkmuGZjcPZ9jsphYIoQpPkibRv3ETeAIwk8EQYCRgD6uH1gn5kkws_5yQyXiEtKw4SZEqX65FOmDLRGSccPYpTYSavk8ivOn5tdQzC1vmn4M-QsdnUj3MuHjUQhldhZrqLpmryWSz8TaFFwpTbIUms3XwRveazNdlGxV2TKV2STy8-nlJzkHrav5Nk9JU46JNFX7-0obr2bRQ0wRoZPmOb7AbIXfSpnZEH2NrJQJ6vGuWnunpo0hgSWQEj7_dztsiD1T0AmP1MCMH3hQuaQ_Th7mCWWfBwKg37Ow0UST1iUiO1lV0mnflbjs1Py0N5r4BDPdIjf-M1zyUGTDbosyMMv3A4dkAOKZ2S_LdN_0UNwYfQOuSyq0AonnUZtLlrD0VbYomZDUYz6sDneC1GKpmur36io6P-AN1NvWfYzvNJX8EqQ_arepldzq7ejZNwFGWUqUgrvrd5GF1W6mxu84yu844f1NgcvA76Al3kGL_4EL8zDKz6HF_av8JLgm1y9TR5BvKUMvN-ut4tv1NuEYf38yRff3QY_LcLtV0PQABI9DPkqu24sDvyr0Fi2p-X3B0V4ZYdvimb9lA3tjal0wqNW2NIjHelO-ENxHHfnIN2OByvftX8Az7P0gm35Ll1S6prZ7cLjtiS9nIy2MzHaQwFaQXs5Xxi8JYh-bz-cgcV8Ow0a7nA5gDsUhfPytMUoUbDuTKWyVWmyarcpsFs-ZGbs6WV54o3px6nD2FvuA6un_bs34rpt24qwjFHPs1eoLlaD3qnKy7bvtxDiPryXRnBabwdSsq-Afh2pQ3BazXotULB9RJN81zB4l8AcAwRAIUCKrAd7uq42tJWCyqsWqlbqGirYODx6dK1cCByfLv8DQ33ELw"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Newsroom - Apple",
+      "link": "https://www.apple.com/newsroom/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/newsroom/&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQFnoECCMQAQ",
+      "displayed_link": "https://www.apple.com › newsroom",
+      "favicon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-iRXRh753TLrGac2AVykuCk.png",
+      "snippet": "Latest News · UPDATE. The biggest hits of Bad Bunny's Apple Music Super Bowl LX Halftime Show · UPDATE. Apple Sports adds golf to its lineup · UPDATE. Xcode 26.3 ...",
+      "snippet_highlighted_words": [
+        "Latest News",
+        "Apple",
+        "Apple"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "iPhone",
+            "link": "https://www.apple.com/newsroom/topics/iphone/",
+            "snippet": "Get official iPhone news from the Apple Newsroom archive ..."
+          },
+          {
+            "title": "Company News",
+            "link": "https://www.apple.com/newsroom/topics/company-news/",
+            "snippet": "Find news about Apple Company News in the Apple Newsroom ..."
+          },
+          {
+            "title": "iPad News",
+            "link": "https://www.apple.com/newsroom/topics/ipad/",
+            "snippet": "Get official iPad news from the Apple Newsroom archive ..."
+          },
+          {
+            "title": "Introduced the new AirTag",
+            "link": "https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/",
+            "snippet": "Apple today unveiled the new AirTag, now with an expanded ..."
+          },
+          {
+            "title": "New iPad Pro",
+            "link": "https://www.apple.com/newsroom/2025/10/apple-introduces-the-powerful-new-ipad-pro-with-the-m5-chip/",
+            "snippet": "Apple today introduced the new iPad Pro with M5, delivering a ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Latest News · UPDATE. The biggest hits of Bad Bunny's Apple Music Super Bowl LX Halftime Show · UPDATE. Apple Sports adds golf to its lineup · UPDATE. Xcode 26.3 ...",
+          "source_info_link": "https://www.apple.com/newsroom/",
+          "icon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-jJdbtfRgQOLBcVcX_4Je0SfVZyeZu4oFjK0ZUmdI8Ix.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/newsroom/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fnewsroom%2F",
+      "source": "Apple"
+    },
+    {
+      "position": 2,
+      "title": "Apple Events - Apple",
+      "link": "https://www.apple.com/apple-events/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/apple-events/&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQFnoECDQQAQ",
+      "displayed_link": "https://www.apple.com › apple-events",
+      "favicon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-orWKppvqbX0toObyR03x-M.png",
+      "snippet": "View recent Apple events. WWDC June 9, 2025. Introducing our broadest design update ever, a more helpful Apple Intelligence, and exciting new features across ...",
+      "snippet_highlighted_words": [
+        "WWDC June 9, 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "View recent Apple events. WWDC June 9, 2025. Introducing our broadest design update ever, a more helpful Apple Intelligence, and exciting new features across ...",
+          "source_info_link": "https://www.apple.com/apple-events/",
+          "icon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-lmpOzqPlEvbsDD_mSkdOQUVShnpi5IqdqEcXvGBiGwZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/apple-events/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fapple-events%2F",
+      "source": "Apple"
+    },
+    {
+      "position": 3,
+      "title": "MacRumors: Apple News and Rumors",
+      "link": "https://www.macrumors.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.macrumors.com/&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQFnoECDMQAQ",
+      "displayed_link": "https://www.macrumors.com",
+      "favicon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-kbN_NnNgVLpy4pZx89hkoE.png",
+      "snippet": "According to Apple's release notes, iOS 26.3 and iPadOS 26.3 include unspecified bug fixes and security updates, but there are a couple features that Apple ...",
+      "snippet_highlighted_words": [
+        "iOS 26.3 and iPadOS 26.3 include unspecified bug fixes and security updates"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "According to Apple's release notes, iOS 26.3 and iPadOS 26.3 include unspecified bug fixes and security updates, but there are a couple features that Apple ...",
+          "source_info_link": "https://www.macrumors.com/",
+          "icon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-sRGBOzUNn1-nVAdhLbiTz8qqV1KYy8O7t8omNksDYX6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.macrumors.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.macrumors.com%2F",
+      "source": "MacRumors"
+    },
+    {
+      "position": 4,
+      "title": "Latest News - Apple Developer",
+      "link": "https://developer.apple.com/news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developer.apple.com/news/&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQFnoECDgQAQ",
+      "displayed_link": "https://developer.apple.com › news",
+      "favicon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-vMjJwmxAaMKKenV8oSS-qs.png",
+      "date": "5 days ago",
+      "snippet": "New requirement for apps using Sign in with Apple for account creation · Changes in email forwarding preferences. · Ensure any displayed user ...",
+      "snippet_highlighted_words": [
+        "New requirement for apps using Sign in with Apple for account creation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "New requirement for apps using Sign in with Apple for account creation · Changes in email forwarding preferences. · Ensure any displayed user ...",
+          "source_info_link": "https://developer.apple.com/news/",
+          "icon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-qGKBbE8qiUuwx6DV3uPT6-GlgNedmRajeg-PZHwddo3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developer.apple.com/news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdeveloper.apple.com%2Fnews%2F",
+      "source": "Apple Developer"
+    },
+    {
+      "position": 5,
+      "title": "Apple will reportedly launch a new iPhone next week. The ...",
+      "link": "https://www.reddit.com/r/apple/comments/1r1o19d/apple_will_reportedly_launch_a_new_iphone_next/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/apple/comments/1r1o19d/apple_will_reportedly_launch_a_new_iphone_next/&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQFnoECDYQAQ",
+      "displayed_link": "130+ comments · 14 hours ago",
+      "favicon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-rE0S8Tjzm5AFFywuBwi_Rg.png",
+      "snippet": "Apple will reportedly launch a new iPhone next week. The new iPhone 17e is expected to be announced on Thursday, February 19. Discussion.",
+      "snippet_highlighted_words": [
+        "Apple will reportedly launch a new iPhone next week"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Apple will reportedly launch a new iPhone next week. The new iPhone 17e is expected to be announced on Thursday, February 19. Discussion.",
+          "source_info_link": "https://www.reddit.com/r/apple/comments/1r1o19d/apple_will_reportedly_launch_a_new_iphone_next/",
+          "icon": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/vI6AvhJfPa1EyB864YAP-gPPsgQnd0vE6IC1OW0OqLflLJFJXgppWcF43_KqVCmN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/apple/comments/1r1o19d/apple_will_reportedly_launch_a_new_iphone_next/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fapple%2Fcomments%2F1r1o19d%2Fapple_will_reportedly_launch_a_new_iphone_next%2F",
+      "source": "Reddit · r/apple"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Apple Reportedly Unveiling a New iPhone Next Week",
+      "link": "https://www.macrumors.com/2026/02/10/new-iphone-next-week-rumor/",
+      "source": "MacRumors",
+      "source_logo": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/u3uHzR1uiwd0p1tVY9eTZAxVP9hntizDV8OUbZqvez8.png",
+      "date": "21 hours ago"
+    },
+    {
+      "title": "We may see Apple's new iPads and MacBooks in only a matter of weeks",
+      "link": "https://www.engadget.com/computing/we-may-see-apples-new-ipads-and-macbooks-in-only-a-matter-of-weeks-192953977.html",
+      "source": "Engadget",
+      "source_logo": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/x2LJbxzONy_KhSJM2AeAi3eXC-ANDfydNSvWkL6UI0A.png",
+      "date": "2 days ago"
+    },
+    {
+      "title": "Apple Is About to Release a Flood of New Products — Here’s What’s Coming",
+      "link": "https://www.entrepreneur.com/science-technology/apple-is-about-to-release-a-flood-of-new-products/502563",
+      "source": "Entrepreneur",
+      "source_logo": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/JspCRQddDDLWipOjqEKuL1FzNEdx8evhPg8_IH-d3eg.png",
+      "date": "2 days ago"
+    },
+    {
+      "title": "Apple Prepares to Kick Off 2026 With the iPhone 17e, New iPads and Macs",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-02-08/apple-readies-iphone-17e-new-siri-entry-level-ipad-ipad-air-and-macbook-pro-mldr3hpk",
+      "source": "Bloomberg",
+      "source_logo": "https://serpapi.com/searches/698cd50212eb14d7575b936f/images/A26VOeS_10lLpBzDLqoMe0raAHF0IBivvWGgQFunEEE.png",
+      "date": "3 days ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+News&stick=H4sIAAAAAAAAAONgFuLVT9c3NEwqN08xyChMUkLlagkGZ6aklidWFvulVpQEl6QWFP9iFAtIzS_ISVVIzCnOVyhOTSxKzlBIyy9axMrlWAAS90stL77FJsmwVPk2_7PQjIWxFceeKM9693xaU5_VilTTPAASOMjHdQAAAA&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQzO0BKAR6BAgTEBQ",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+News&stick=H4sIAAAAAAAAAONgFuLVT9c3NEwqN08xyChMUkLlagkGZ6aklidWFvulVpQEl6QWFP9iFAtIzS_ISVVIzCnOVyhOTSxKzlBIyy9axMrlWAAS90stL77FJsmwVPk2_7PQjIWxFceeKM9693xaU5_VilTTPAASOMjHdQAAAA",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent announcement from apple today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+announcement+from+apple+today&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+apple+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Breaking news about Apple today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Breaking+news+about+Apple+today&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Breaking+news+about+Apple+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple company news today live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+company+news+today+live&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+company+news+today+live"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest Apple news and rumors",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+Apple+news+and+rumors&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Apple+news+and+rumors"
+    },
+    {
+      "block_position": 1,
+      "query": "What is going on with Apple today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+going+on+with+Apple+today&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+going+on+with+Apple+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple announcement today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+announcement+today&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+announcement+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple iPhone News today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+iPhone+News+today&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+iPhone+News+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Apple News app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+News+app&sa=X&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Apple+News+app"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=10&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=10&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=20&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=30&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=40&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=50&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=60&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=70&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=80&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=Recent+announcement+from+Apple&sca_esv=5b6dfac1f9c325dc&ei=AtWMaebbEuiB5OMPjeWRqQQ&start=90&sa=N&sstk=Af77f_ep6tU9Ep5C9w4l6gab7mfwvBE73JXQkP0MrMFzpzHQN1TE9gd58Df9lyKzRo57qcB21cO3NnN3dgi4sncN6B_dsJBYowS17A&ved=2ahUKEwjm5InqktKSAxXoAHkGHY1yJEUQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Apple&start=90"
+    }
+  }
+}

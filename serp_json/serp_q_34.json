@@ -1,0 +1,598 @@
+{
+  "search_metadata": {
+    "id": "698cd3bfff7aa2050d179801",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/FFdjxkugIFGoF3aod4RPZA/698cd3bfff7aa2050d179801.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/FFdjxkugIFGoF3aod4RPZA/698cd3bfff7aa2050d179801.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:47 UTC",
+    "processed_at": "2026-02-11 19:08:47 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&oq=Buy+BMW+i4+electric+car&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/FFdjxkugIFGoF3aod4RPZA/698cd3bfff7aa2050d179801.html",
+    "total_time_taken": 16.27
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy BMW i4 electric car",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy BMW i4 electric car",
+    "total_results": 17800000,
+    "time_taken_displayed": 0.42,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=GLH36tZF3IwU8ZkhApNqdOYxAYM-HeHmXWh91Clr8j8P5NzjX8Omo6WxdSMSuzH5MgOzsZkSM3XouXrzH3NsHnR_U7Olcewa52yCcG94JBHBt3MH4fgoLDZ1BQfAke0W4dKezNBTXNgR6lRbSuTdyHgIFhx_Pg97c3PZlMBcJCxEPZwu4UrBRi-FrSaZY_jjCZ9ema_-I3zrYXjqz-Wc8k88Bf2IxGrKXIQ1HNUUkONg9kxzkBzcnK1BytPoU4zzzMevFL6K6MejejG8R9oihjC9rbioTjB6uWUrCvZhP4Axd63xv36ZLMVRg_w96JkRPlIaTAGG5EbKakglQb69P_7J7slaFKQej5pygzocxQlLQmU2AGolI3TY5lXEciUV492yn9Vt2p0pT3dmGBJBfRzaCVafTbVlbNs-5FLh6OHW86_wjCaEAJ-zl9YDfcy9HkIk0Il3WNrAmdF0KNDUMfN-rDde9eczAIVRaN6jgnjp9yR-S0OVZ5iEQgCI-O2p-PFzTNFbOrNGC0Z4y4J2TxUY1miZr18k7YLGcexbUhu9osh6tPLLFXofIpLvDFc98Ea9Q_bbjPbvn2G575nqQY-llXt814d9FtcddhHEAt_GRL8JgjISxvUWwiOxXmMMZdBMHkR5Gh85mr398anxRXrp00Koom-iRmO4i7U6m5gnhwL1nhMRKh3yCcD72rrkg2h8Xrr1kYWDfD_03wHBNjh7t7yeyn929m_3XvkbnwPMXfj46KZjzDogF4u6B2_nKX3XzfOaYtFZcc5Y1SzhnAvLzuHA--PWVvwgSy5_PBhBZT-hkswgd9rCQSD51cIdf0zqMog2RcybDa3WNAI5g0_ZzS551K4XLK8hifXydzKXZgPt3TlLmwwIqFh3WrLu_aVZ9-Cby2qNlQQArtK70vj3lemtefYvcFu0CANGTn0TqrFeN0jbBlW5nMwfuJKrGKX37L01nySa49cNn6tHJMdhRKVk9bQalPYaYPdZehUJIMaDysiys0iRsPFqOiXBA0XzzH_qp3GErkIOMgowWEh3kai2vKBaoU9zSGTe37E-gwikEMGnWoiBUSTnUxbm-wvaxsYASKgJJ3oC9vzThiQHT7gGtIBwzk9ZQbSsX51FQUkkzR0oFe9dERyoh4XF2_3TkmMkC7f01yTCwt-ge6nfb0i2087J8iKnHct4nidQ5We2QWn2hl92c0zE6HYIKmTcGhQsCiBlYlFJpI3mDaD8sZHxXezVE68Vv7N3_e_soPjtC_1BqLMqcGoz8WK520lSNGBKuyB8DzEAIH1RZmeFSw_85hMBhdChSu6oToffh9JywtS0Y2Zs1UgEu3W4SQPLjFHWNlUwjCnPSwjZUafU64yU0IU9HCJSsSslAKM_kQH2FUPOHICnUNODuCSh1qS-VIFnNXzhSf5fLPokmOjKYmGqHrWf1WSc78EjlhFNYbD4JE5CaSkPHK-CGr4ysVgmk5Ahw1SKD64GtN1LizgxnDJgegF4tRDa2pPx7lc9p68",
+    "gps_coordinates": {
+      "latitude": 38.62116235,
+      "longitude": -91.44470215
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "description": "\"They made the process painless, my car was even delivered the very same day.\"",
+        "lsig": "AB86z5Vjov1Q9_33_FPuzud87f6m",
+        "links": {
+          "website": "https://www.columbiabmw.com/?utm_source=GMB&utm_medium=GMB&utm_id=GMB",
+          "directions": "https://www.google.com/maps/dir//BMW+of+Columbia,+1900+Interstate+70+Dr+SW,+Columbia,+MO+65203/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x87dcc9dffde36bbd:0x6a876fcdda4cbe66?sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ48ADegQIMBAA"
+        },
+        "place_id": "7676227019797741158",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=7676227019797741158&num=10&q=Buy+BMW+i4+electric+car",
+        "gps_coordinates": {
+          "latitude": 38.96596,
+          "longitude": -92.36712
+        },
+        "title": "BMW of Columbia",
+        "address": "46.8 mi · Columbia, MO",
+        "type": "BMW dealer",
+        "phone": "(866) 938-0474",
+        "hours": "Open · Closes 6 PM"
+      },
+      {
+        "position": 2,
+        "lsig": "AB86z5UakIorQU7r3L37CjXuKSzp",
+        "links": {
+          "website": "https://www.bmwofweststlouis.com/?utm_source=GMB_Profile&utm_medium=organic&utm_campaign=gmb-listing&y_source=1_MTA1MzY3OTE5Ny03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+          "directions": "https://www.google.com/maps/dir//BMW+of+West+St+Louis,+14417+Manchester+Rd,+Manchester,+MO+63011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x87d8d38de68fbc37:0x4ea34ae633a9362f?sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ48ADegQIMRAA"
+        },
+        "place_id": "5666455108731876911",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=5666455108731876911&num=10&q=Buy+BMW+i4+electric+car",
+        "gps_coordinates": {
+          "latitude": 38.59374,
+          "longitude": -90.517296
+        },
+        "title": "BMW of West St Louis",
+        "address": "90.4 mi · Manchester, MO",
+        "type": "BMW dealer",
+        "phone": "(636) 227-5454",
+        "hours": "Open · Closes 8 PM",
+        "extensions": [
+          "Their website mentions electric bmw vehicle"
+        ]
+      },
+      {
+        "position": 3,
+        "lsig": "AB86z5VEixGGDsWnk-j9MlxQGFyL",
+        "links": {
+          "directions": "https://www.google.com/maps/dir//Moving+On+Automotive,+1091+Bluff+Dr,+Osage+Beach,+MO+65065/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x87c4cf84003d29eb:0x102c1d868c7ca010?sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ48ADegQILxAA"
+        },
+        "place_id": "1165338867301916688",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=1165338867301916688&num=10&q=Buy+BMW+i4+electric+car",
+        "gps_coordinates": {
+          "latitude": 38.156868,
+          "longitude": -92.61458
+        },
+        "title": "Moving On Automotive",
+        "address": "27.5 mi · Osage Beach, MO",
+        "type": "BMW dealer",
+        "phone": "(573) 746-1004",
+        "hours": "Open · Closes 8 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=ztOMaf7UM9CzmtkPpOPGyQk&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQjGp6BAg5EAA"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "I Regret Buying an Electric Car | BMW i4 Nightmare",
+      "link": "https://www.youtube.com/watch?v=JOI7Ymzebj4",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgKC9kDxJ3rg1XuG9ft53avC4Eb5aTjufuxUXERxLZK5epNhTMK7lGlA&s",
+      "channel": "Built VS Bought",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "BMW i4 eDrive 35 Review 2026 | Worth the Premium Over ...",
+      "link": "https://www.youtube.com/watch?v=gLsf9JtRpf8",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtwPDgnG0wB6-uRgTKulBkx4nMLbW708Jdm6n6UZ0buscmJyJtdlhSKQ&s",
+      "channel": "the interface Cars",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "BMW i4 eDrive40 Review: Is This Just a 4 Series That ...",
+      "link": "https://www.youtube.com/watch?v=aXMQyX8l1F4",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4v0OOSnwnq7RwhPw1BllczamI5lagxZq3_EsBVxWRE1gGriMpdg5x5A&s",
+      "channel": "Autogefuel",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is the BMW i4 eligible for $7500 tax credit?",
+      "type": "featured_snippet",
+      "snippet": "LEASE A BMW IX OR I4 AND GET $7,500 IN EV CREDITS. Did you know that if you lease a new BMW iX or i4 from BMW of Omaha, you may qualify for an additional $7,500 in EV credits? This lease credit is applicable for BMW i4 eDrive35 or BMW iX xDrive50 models.",
+      "title": "BMW Models Eligible for the Clean Vehicle Tax Credit - BMW of Omaha",
+      "link": "https://www.bmwofomaha.com/bmw-models-eligible-for-the-clean-vehicle-tax-credit/#:~:text=LEASE%20A%20BMW%20IX%20OR,or%20BMW%20iX%20xDrive50%20models.",
+      "displayed_link": "https://www.bmwofomaha.com › bmw-models-eligible-f...",
+      "source_logo": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/trl2_CymOi2C4zckXUBvXaBDRD9gLqtER3JmXr0efkM.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IklzIHRoZSBCTVcgaTQgZWxpZ2libGUgZm9yICQ3NTAwIHRheCBjcmVkaXQ/IiwibGsiOiJHaXRwY3lCMGFHVWdZbTEzSUdrMElHVnNhV2RwWW14bElHWnZjaUFrTnpVd01DQjBZWGdnWTNKbFpHbDAiLCJicyI6ImM0WFFzUXJDTUJBR1lCek41RmlDNEtFRkVSVnFWUndMeFVFSG5ZU3VwdTFwQWltUk5yVzYtVUstbG1fZ2Jtc3JXQmZIZy0tXy16bXlKNk4xQXBvanVCc1B4QXhRaXFQd0pjSkJ4V0F1NXBZRm1sMGdpREVVMmpIdUEzdE1oNktNLUZIMk4wSzJwTGRTR1VScHdDSGhLcFVock9IRXJtX05xck9PY1d2YUp1M3lIeW0tWkhtTk1ETHh1TWhKWHNKSHJURWVmZmZQYVRIdE1KRU1OaXBFQ1ZQSGVBenRBZTFuOWR5bmZ4RjU4NmpreENXZHBjTGFXN2dxMnVnRXpreW02QmhQc051VWhvV3F0dFJGcV9FQyIsImlkIjoiZmNfenRPTWFmN1VNOUN6bXRrUHBPUEd5UWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IklzIHRoZSBCTVcgaTQgZWxpZ2libGUgZm9yICQ3NTAwIHRheCBjcmVkaXQ%2FIiwibGsiOiJHaXRwY3lCMGFHVWdZbTEzSUdrMElHVnNhV2RwWW14bElHWnZjaUFrTnpVd01DQjBZWGdnWTNKbFpHbDAiLCJicyI6ImM0WFFzUXJDTUJBR1lCek41RmlDNEtFRkVSVnFWUndMeFVFSG5ZU3VwdTFwQWltUk5yVzYtVUstbG1fZ2Jtc3JXQmZIZy0tXy16bXlKNk4xQXBvanVCc1B4QXhRaXFQd0pjSkJ4V0F1NXBZRm1sMGdpREVVMmpIdUEzdE1oNktNLUZIMk4wSzJwTGRTR1VScHdDSGhLcFVock9IRXJtX05xck9PY1d2YUp1M3lIeW0tWkhtTk1ETHh1TWhKWHNKSHJURWVmZmZQYVRIdE1KRU1OaXBFQ1ZQSGVBenRBZTFuOWR5bmZ4RjU4NmpreENXZHBjTGFXN2dxMnVnRXpreW02QmhQc051VWhvV3F0dFJGcV9FQyIsImlkIjoiZmNfenRPTWFmN1VNOUN6bXRrUHBPUEd5UWtfMiJ9"
+    },
+    {
+      "question": "How much should I pay for a BMW i4?",
+      "type": "featured_snippet",
+      "snippet": "2025 BMW i4 Features & Specs",
+      "table": [
+        [
+          "Base MSRP Excludes Destination Fee",
+          "$57,900"
+        ],
+        [
+          "Cost to Drive",
+          "$77/month"
+        ],
+        [
+          "Total Charging Time (240V)",
+          "10.0 hours"
+        ],
+        [
+          "Seating",
+          "5 seats"
+        ],
+        [
+          "Cargo Capacity All Seats In Place",
+          "16.6 cu.ft."
+        ]
+      ],
+      "formatted": [
+        {
+          "base_msrp_excludes_destination_fee": "Cost to Drive",
+          "57_900": "$77/month"
+        },
+        {
+          "base_msrp_excludes_destination_fee": "Total Charging Time (240V)",
+          "57_900": "10.0 hours"
+        },
+        {
+          "base_msrp_excludes_destination_fee": "Seating",
+          "57_900": "5 seats"
+        },
+        {
+          "base_msrp_excludes_destination_fee": "Cargo Capacity All Seats In Place",
+          "57_900": "16.6 cu.ft."
+        }
+      ],
+      "title": "2025 BMW i4 Prices, Reviews, and Pictures - Edmunds",
+      "link": "https://www.edmunds.com/bmw/i4/",
+      "displayed_link": "https://www.edmunds.com › bmw › i4",
+      "source_logo": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/trl2_CymOi2C4zckXUBvXRenW31nufJP4-tWM4Qcy1o.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IkhvdyBtdWNoIHNob3VsZCBJIHBheSBmb3IgYSBCTVcgaTQ/IiwibGsiOiJHaUpvYjNjZ2JYVmphQ0J6YUc5MWJHUWdhU0J3WVhrZ1ptOXlJR0VnWW0xM0lHazAiLCJicyI6ImM0WFFzUXJDTUJBR1lCek41RmlDNEtFRkVSVnFWUndMeFVFSG5ZU3VwdTFwQWltUk5yVzYtVUstbG1fZ2Jtc3JXQmZIZy0tXy16bXlKNk4xQXBvanVCc1B4QXhRaXFQd0pjSkJ4V0F1NXBZRm1sMGdpREVVMmpIdUEzdE1oNktNLUZIMk4wSzJwTGRTR1VScHdDSGhLcFVock9IRXJtX05xck9PY1d2YUp1M3lIeW0tWkhtTk1ETHh1TWhKWHNKSHJURWVmZmZQYVRIdE1KRU1OaXBFQ1ZQSGVBenRBZTFuOWR5bmZ4RjU4NmpreENXZHBjTGFXN2dxMnVnRXpreW02QmhQc051VWhvV3F0dFJGcV9FQyIsImlkIjoiZmNfenRPTWFmN1VNOUN6bXRrUHBPUEd5UWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IkhvdyBtdWNoIHNob3VsZCBJIHBheSBmb3IgYSBCTVcgaTQ%2FIiwibGsiOiJHaUpvYjNjZ2JYVmphQ0J6YUc5MWJHUWdhU0J3WVhrZ1ptOXlJR0VnWW0xM0lHazAiLCJicyI6ImM0WFFzUXJDTUJBR1lCek41RmlDNEtFRkVSVnFWUndMeFVFSG5ZU3VwdTFwQWltUk5yVzYtVUstbG1fZ2Jtc3JXQmZIZy0tXy16bXlKNk4xQXBvanVCc1B4QXhRaXFQd0pjSkJ4V0F1NXBZRm1sMGdpREVVMmpIdUEzdE1oNktNLUZIMk4wSzJwTGRTR1VScHdDSGhLcFVock9IRXJtX05xck9PY1d2YUp1M3lIeW0tWkhtTk1ETHh1TWhKWHNKSHJURWVmZmZQYVRIdE1KRU1OaXBFQ1ZQSGVBenRBZTFuOWR5bmZ4RjU4NmpreENXZHBjTGFXN2dxMnVnRXpreW02QmhQc051VWhvV3F0dFJGcV9FQyIsImlkIjoiZmNfenRPTWFmN1VNOUN6bXRrUHBPUEd5UWtfMiJ9"
+    },
+    {
+      "question": "Which is better, the BMW i4 or the Tesla Model 3?",
+      "type": "featured_snippet",
+      "snippet": "BMW i4 vs Tesla Model 3 FAQs The Tesla Model 3 feels like a more modern experience with its ultra-minimalist cabin and high-tech infotainment system. Its driving range and pricing is better than the BMW, but the annoying driver interface and slightly hyperactive handling might put you off.",
+      "title": "BMW i4 vs Tesla Model 3 – which is best? - Motorpoint",
+      "date": "Dec 30, 2025",
+      "link": "https://www.motorpoint.co.uk/comparisons/bmw-i4-vs-tesla-model-3#:~:text=BMW%20i4%20vs%20Tesla%20Model%203%20FAQs&text=The%20Tesla%20Model%203%20feels,handling%20might%20put%20you%20off.",
+      "displayed_link": "https://www.motorpoint.co.uk › comparisons › bmw-i4-...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmqppogLXLyojbtTj_Sob0Q0ETYP2rvXwz-a7WlOw_wg&s",
+      "source_logo": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/trl2_CymOi2C4zckXUBvXZcH1UZQTHTm-L6uaxAuOro.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IldoaWNoIGlzIGJldHRlciwgdGhlIEJNVyBpNCBvciB0aGUgVGVzbGEgTW9kZWwgMz8iLCJsayI6IkdpZDNhR2xqYUNCcGN5QmlaWFIwWlhJZ1ltMTNJR2swSUc5eUlIUmxjMnhoSUcxdlpHVnNJRE0iLCJicyI6ImM0WFFzUXJDTUJBR1lCek41RmlDNEtFRkVSVnFWUndMeFVFSG5ZU3VwdTFwQWltUk5yVzYtVUstbG1fZ2Jtc3JXQmZIZy0tXy16bXlKNk4xQXBvanVCc1B4QXhRaXFQd0pjSkJ4V0F1NXBZRm1sMGdpREVVMmpIdUEzdE1oNktNLUZIMk4wSzJwTGRTR1VScHdDSGhLcFVock9IRXJtX05xck9PY1d2YUp1M3lIeW0tWkhtTk1ETHh1TWhKWHNKSHJURWVmZmZQYVRIdE1KRU1OaXBFQ1ZQSGVBenRBZTFuOWR5bmZ4RjU4NmpreENXZHBjTGFXN2dxMnVnRXpreW02QmhQc051VWhvV3F0dFJGcV9FQyIsImlkIjoiZmNfenRPTWFmN1VNOUN6bXRrUHBPUEd5UWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IldoaWNoIGlzIGJldHRlciwgdGhlIEJNVyBpNCBvciB0aGUgVGVzbGEgTW9kZWwgMz8iLCJsayI6IkdpZDNhR2xqYUNCcGN5QmlaWFIwWlhJZ1ltMTNJR2swSUc5eUlIUmxjMnhoSUcxdlpHVnNJRE0iLCJicyI6ImM0WFFzUXJDTUJBR1lCek41RmlDNEtFRkVSVnFWUndMeFVFSG5ZU3VwdTFwQWltUk5yVzYtVUstbG1fZ2Jtc3JXQmZIZy0tXy16bXlKNk4xQXBvanVCc1B4QXhRaXFQd0pjSkJ4V0F1NXBZRm1sMGdpREVVMmpIdUEzdE1oNktNLUZIMk4wSzJwTGRTR1VScHdDSGhLcFVock9IRXJtX05xck9PY1d2YUp1M3lIeW0tWkhtTk1ETHh1TWhKWHNKSHJURWVmZmZQYVRIdE1KRU1OaXBFQ1ZQSGVBenRBZTFuOWR5bmZ4RjU4NmpreENXZHBjTGFXN2dxMnVnRXpreW02QmhQc051VWhvV3F0dFJGcV9FQyIsImlkIjoiZmNfenRPTWFmN1VNOUN6bXRrUHBPUEd5UWtfMiJ9"
+    },
+    {
+      "question": "Does the BMW i4 hold its value?",
+      "type": "featured_snippet",
+      "snippet": "A 2022 BMW i4 has depreciated $29,459 or 53% in the last 3 years and has a current resale value of $25,900 and trade-in value of $23,900. A 2022 BMW i4 has depreciated $29,459 or 53% in the last 3 years and has a current resale value of $25,900 and trade-in value of $23,900.",
+      "title": "2022 BMW i4 Depreciation Value | Kelley Blue Book",
+      "link": "https://www.kbb.com/bmw/i4/2022/depreciation/#:~:text=A%202022%20BMW%20i4%20has,trade%2Din%20value%20of%20%2423%2C900.",
+      "displayed_link": "https://www.kbb.com › bmw › i4 › depreciation",
+      "source_logo": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/trl2_CymOi2C4zckXUBvXQjkN721vpMkdLfuWalbbpg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IkRvZXMgdGhlIEJNVyBpNCBob2xkIGl0cyB2YWx1ZT8iLCJsayI6IkdocGtiMlZ6SUdKdGR5QnBOQ0JvYjJ4a0lHbDBjeUIyWVd4MVpRIiwiYnMiOiJjNFhRc1FyQ01CQUdZQnpONUZpQzRLRUZFUlZxVlJ3THhVRUhuWVN1cHUxcEFpbVJOclc2LVVLLWxtX2dibXNyV0JmSGctLV8tem15SjZOMUFwb2p1QnNQeEF4UWlxUHdKY0pCeFdBdTVwWUZtbDBnaURFVTJqSHVBM3RNaDZLTS1GSDJOMEsycExkU0dVUnB3Q0hoS3BVaHJPSEVybV9OcXJPT2NXdmFKdTN5SHltLVpIbU5NREx4dU1oSlhzSkhyVEVlZmZmUGFUSHRNSkVNTmlwRUNWUEhlQXp0QWUxbjlkeW5meEY1ODZqa3hDV2RwY0xhVzdncTJ1Z0V6a3ltNkJoUHNOdVVob1dxdHRSRnFfRUMiLCJpZCI6ImZjX3p0T01hZjdVTTlDem10a1BwT1BHeVFrXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1VFOUVUSFl3U25vM2NuaFVWekowVGtVM05rUlBNVlo2U3kxU1FtYzRWRkp4YlZWTldYbFpWbGhGYkdaSWVFSnVPSE5pT0U1RmJGTm1WVGR0UlV3MVduUndaMlZ4UkVkVlIzaG1ObHB5UkVaSWREWnhUR3cxVHpWVFVSSVhlblJQVFdGbU4xVk5PVU42YlhSclVIQlBVRWQ1VVdzYUlrRktTMHhHYlV0NVlrVTJXazlEV1hJdGVVVnNUbUpKUldVeU1WbEVRM2xGVGxFIiwiZmN2IjoiMyIsImVpIjoienRPTWFmN1VNOUN6bXRrUHBPUEd5UWsiLCJxYyI6IkNoZGlkWGtnWW0xM0lHazBJR1ZzWldOMGNtbGpJR05oY2hBQWZjVzRLajgiLCJxdWVzdGlvbiI6IkRvZXMgdGhlIEJNVyBpNCBob2xkIGl0cyB2YWx1ZT8iLCJsayI6IkdocGtiMlZ6SUdKdGR5QnBOQ0JvYjJ4a0lHbDBjeUIyWVd4MVpRIiwiYnMiOiJjNFhRc1FyQ01CQUdZQnpONUZpQzRLRUZFUlZxVlJ3THhVRUhuWVN1cHUxcEFpbVJOclc2LVVLLWxtX2dibXNyV0JmSGctLV8tem15SjZOMUFwb2p1QnNQeEF4UWlxUHdKY0pCeFdBdTVwWUZtbDBnaURFVTJqSHVBM3RNaDZLTS1GSDJOMEsycExkU0dVUnB3Q0hoS3BVaHJPSEVybV9OcXJPT2NXdmFKdTN5SHltLVpIbU5NREx4dU1oSlhzSkhyVEVlZmZmUGFUSHRNSkVNTmlwRUNWUEhlQXp0QWUxbjlkeW5meEY1ODZqa3hDV2RwY0xhVzdncTJ1Z0V6a3ltNkJoUHNOdVVob1dxdHRSRnFfRUMiLCJpZCI6ImZjX3p0T01hZjdVTTlDem10a1BwT1BHeVFrXzIifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "BMW i4 Gran Coupe: Model overview, features, and specs",
+      "link": "https://www.bmwusa.com/vehicles/bmw-i-series/i4/bmw-i4-gran-coupe.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwusa.com/vehicles/bmw-i-series/i4/bmw-i4-gran-coupe.html&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECBAQAQ",
+      "displayed_link": "https://www.bmwusa.com › vehicles › bmw-i-series › b...",
+      "thumbnail": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTEcMOcdHqew2OCOzZ3w9Ce4.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTHye3lgL2iuoYv7LjZWTfhk.png",
+      "snippet": "The BMW i4 xDrive40 and i4 M60 are all-wheel drive electric vehicles with dual electric motors providing power to the four wheels independently. The BMW i4 ...",
+      "snippet_highlighted_words": [
+        "all-wheel drive electric vehicles"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The BMW i4 xDrive40 and i4 M60 are all-wheel drive electric vehicles with dual electric motors providing power to the four wheels independently. The BMW i4 ...",
+          "source_info_link": "https://www.bmwusa.com/vehicles/bmw-i-series/i4/bmw-i4-gran-coupe.html",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTMjYcSkGrnpZIwReCOlESjkeV2Sdy0e0Wbfx4OimWcSE.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bmwusa.com/vehicles/bmw-i-series/i4/bmw-i4-gran-coupe.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bmwusa.com%2Fvehicles%2Fbmw-i-series%2Fi4%2Fbmw-i4-gran-coupe.html",
+      "source": "BMW USA"
+    },
+    {
+      "position": 2,
+      "title": "Used BMW i4 for Sale Near Me",
+      "link": "https://www.carfax.com/Used-BMW-i4_w10200",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.carfax.com/Used-BMW-i4_w10200&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECFQQAQ",
+      "displayed_link": "https://www.carfax.com › Used Cars › BMW",
+      "thumbnail": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTJDzuCJSc0Nu4hAwr7ekgfk.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTA5RePDOoLemt409FgzdFT4.png",
+      "snippet": "We have 763 BMW i4s for sale with Free CARFAX Reports including eDrive40, eDrive35, xDrive40 and other trims. 642 BMW i4s are reported ...",
+      "snippet_highlighted_words": [
+        "763 BMW i4s for sale"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.7,
+            "reviews": 290
+          },
+          "extensions": [
+            "4.7(290)"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "We have 763 BMW i4s for sale with Free CARFAX Reports including eDrive40, eDrive35, xDrive40 and other trims. 642 BMW i4s are reported ...",
+          "source_info_link": "https://www.carfax.com/Used-BMW-i4_w10200",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTDBxDsA2t-JjCwYCEtLEh9Ts1j7Ol0Z0qijoCf1SpmH6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.carfax.com/Used-BMW-i4_w10200&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.carfax.com%2FUsed-BMW-i4_w10200",
+      "source": "Carfax"
+    },
+    {
+      "position": 3,
+      "title": "Used BMW i4 for Sale Nationwide - CarGurus",
+      "link": "https://www.cargurus.com/Cars/l-Used-BMW-i4-d3155",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cargurus.com/Cars/l-Used-BMW-i4-d3155&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECFYQAQ",
+      "displayed_link": "https://www.cargurus.com › Used Cars",
+      "thumbnail": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTOGgWqWu80Ffh0AqD3v5sko.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTC6-0bbmZSn8rgOdP13VE6g.png",
+      "snippet": "Browse the best February 2026 deals on BMW i4 vehicles for sale. Save $14486 this February on a BMW i4 on CarGurus.",
+      "snippet_highlighted_words": [
+        "BMW i4 vehicles for sale"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.9,
+            "reviews": 18
+          },
+          "extensions": [
+            "4.9(18)"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Browse the best February 2026 deals on BMW i4 vehicles for sale. Save $14486 this February on a BMW i4 on CarGurus.",
+          "source_info_link": "https://www.cargurus.com/Cars/l-Used-BMW-i4-d3155",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTKwMXzPbE6JejgMHBs5vc4m9bJOyKhBgk5SFmDoozyxF.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cargurus.com/Cars/l-Used-BMW-i4-d3155&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cargurus.com%2FCars%2Fl-Used-BMW-i4-d3155",
+      "source": "CarGurus.com"
+    },
+    {
+      "position": 4,
+      "title": "Certified Pre-owned BMW electric cars.",
+      "link": "https://www.bmwusa.com/certified-preowned-all-electric.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwusa.com/certified-preowned-all-electric.html&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECE8QAQ",
+      "displayed_link": "https://www.bmwusa.com › certified-preowned-all-elect...",
+      "thumbnail": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTLtsiyQIXhsk0Ad-KT3A--o.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTFlkgY1l3dalMeOeSzOLo6E.png",
+      "snippet": "Exclusive offers on BMW Certified vehicles. ; 1.99% APR up to 72 months. On all 2022-2024 BMW Certified iX Models ; 2.99% APR up to 72 months. On all 2022-2024 i4 ...",
+      "snippet_highlighted_words": [
+        "BMW Certified vehicles"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Exclusive offers on BMW Certified vehicles. ; 1.99% APR up to 72 months. On all 2022-2024 BMW Certified iX Models ; 2.99% APR up to 72 months. On all 2022-2024 i4 ...",
+          "source_info_link": "https://www.bmwusa.com/certified-preowned-all-electric.html",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTHcuNh1DiWQ2qjGL5CCk4VoTFQG0c-5T1_NWePegK74x.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bmwusa.com/certified-preowned-all-electric.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bmwusa.com%2Fcertified-preowned-all-electric.html",
+      "source": "BMW USA"
+    },
+    {
+      "position": 5,
+      "title": "2026 BMW i4 Review, Pricing, and Specs",
+      "link": "https://www.caranddriver.com/bmw/i4",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.caranddriver.com/bmw/i4&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECFUQAQ",
+      "displayed_link": "https://www.caranddriver.com › BMW",
+      "thumbnail": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTL2vDx5bV-bOB_78IreN9gM.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTCrPhfzHMPPnzniIEnzGUho.png",
+      "snippet": "The electric i4 is as practical, agile, and attractive as the 4-series Gran Coupe but with a silent twist.",
+      "snippet_highlighted_words": [
+        "electric i4"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 59250.0,
+            "currency": "$",
+            "rating": 4.8
+          },
+          "extensions": [
+            "$59,250.00",
+            "4.8",
+            "Review by Beth Nichols"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The electric i4 is as practical, agile, and attractive as the 4-series Gran Coupe but with a silent twist.",
+          "source_info_link": "https://www.caranddriver.com/bmw/i4",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTM3Iel74R84StVEIw7SIZqqt3ypF0yUIN8Grd8tTOU71.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.caranddriver.com/bmw/i4&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.caranddriver.com%2Fbmw%2Fi4",
+      "source": "Car and Driver"
+    },
+    {
+      "position": 6,
+      "title": "Used BMW i4 near me for sale",
+      "link": "https://www.carmax.com/cars/bmw/i4",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.carmax.com/cars/bmw/i4&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECEwQAQ",
+      "displayed_link": "https://www.carmax.com › Used Cars › BMW",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_caXShlwvwYbLL5jdIr_IXhCbPLrP8ZUcUBukj_ZOUeSWK5xuVAui&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTJvK99o8yMtOo5NLYldpqfg.jpeg",
+      "snippet": "The most fuel-efficient BMW i4 is the 2026 BMW i4 eDrive40 Gran Coupe Electric, which has up to a 333 mile range. It is important to remember factors such as ...",
+      "snippet_highlighted_words": [
+        "2026 BMW i4 eDrive40 Gran Coupe Electric"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most fuel-efficient BMW i4 is the 2026 BMW i4 eDrive40 Gran Coupe Electric, which has up to a 333 mile range. It is important to remember factors such as ...",
+          "source_info_link": "https://www.carmax.com/cars/bmw/i4",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTMxMzvwYSfW1Nvpq-y9hkfRCMn24sWgHHTInEyll6K6R.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.carmax.com/cars/bmw/i4&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.carmax.com%2Fcars%2Fbmw%2Fi4",
+      "source": "CarMax"
+    },
+    {
+      "position": 7,
+      "title": "2025 BMW i4 Price, Reviews, Pictures & More",
+      "link": "https://www.kbb.com/bmw/i4/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.kbb.com/bmw/i4/&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECEsQAQ",
+      "displayed_link": "https://www.kbb.com › BMW",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaNVuVyyBc7GZqY8yk3WNUATG8fASsOyNAvKCPlt53E16LWYkEV1ST&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTLLAt4aUXwjdw7ChZAyQpiw.png",
+      "snippet": "The 2025 BMW i4 is the all-electric version of the superb 4 Series Gran Coupe, with a maximum range of 307 miles.",
+      "snippet_highlighted_words": [
+        "all-electric version of the superb 4 Series Gran Coupe"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 53975.0,
+            "currency": "$",
+            "rating": 4.6
+          },
+          "extensions": [
+            "$53,975.00",
+            "4.6",
+            "Review by Colin Ryan"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The 2025 BMW i4 is the all-electric version of the superb 4 Series Gran Coupe, with a maximum range of 307 miles.",
+          "source_info_link": "https://www.kbb.com/bmw/i4/",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTHpT49vyu7ixe6txf4qa34bXl-X9EKvjAod4UOvh0_nW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.kbb.com/bmw/i4/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.kbb.com%2Fbmw%2Fi4%2F",
+      "source": "Kbb.com"
+    },
+    {
+      "position": 8,
+      "title": "New BMW i4 for Sale Near Me (with Photos)",
+      "link": "https://www.edmunds.com/new-bmw-i4-for-sale/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.edmunds.com/new-bmw-i4-for-sale/&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQFnoECEcQAQ",
+      "displayed_link": "https://www.edmunds.com › ... › New BMW For Sale",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDDJsbd6xQKYZR37w5fQoSJAzfU1kYuqivdu3kym-fDIf93EHoIB_Q&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTGbKRbEgonHGvj1AaXRzBzU.png",
+      "snippet": "Experience the future of all-electric performance with the NEW 2025 BMW i4 xDrive40. Finished in the modern and sophisticated Skyscraper ...",
+      "snippet_highlighted_words": [
+        "electric",
+        "BMW i4"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience the future of all-electric performance with the NEW 2025 BMW i4 xDrive40. Finished in the modern and sophisticated Skyscraper ...",
+          "source_info_link": "https://www.edmunds.com/new-bmw-i4-for-sale/",
+          "icon": "https://serpapi.com/searches/698cd3bfff7aa2050d179801/images/5kiA67gP4GJ1VQ5KD6iFTDyy98azy-oHYHJGQ0LKsGYZnfpUcTgXR4UV9wnYJVOE.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.edmunds.com/new-bmw-i4-for-sale/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.edmunds.com%2Fnew-bmw-i4-for-sale%2F",
+      "source": "Edmunds"
+    }
+  ],
+  "filters": [
+    {
+      "name": "Within 20 mi",
+      "parameters": {
+        "uds": "ALYpb_ncDc7jTlmw6Mmq7NjuX5c-6c8dHR9MPuMj1YvrykHRdGCjERfCuM-hnL8nxQNh78ExrMEoNQDN2V-JNzMQZhf_kSI_3x5zwwX6KEX9Jc_W4JTLepSNNEdk6R6i6jI4wiUJuWHMutus27YlF765g_eFKy-stETDCqv9agrUN6i24TDItVqFfrKxh9ZHAaQ_RP3xhDEg76KoxZMEoAjJm-zrzMXTbQ",
+        "q": "Buy BMW i4 electric car within 20 mi"
+      },
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+BMW+i4+electric+car+within+20+mi&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-6c8dHR9MPuMj1YvrykHRdGCjERfCuM-hnL8nxQNh78ExrMEoNQDN2V-JNzMQZhf_kSI_3x5zwwX6KEX9Jc_W4JTLepSNNEdk6R6i6jI4wiUJuWHMutus27YlF765g_eFKy-stETDCqv9agrUN6i24TDItVqFfrKxh9ZHAaQ_RP3xhDEg76KoxZMEoAjJm-zrzMXTbQ&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQxKsJKAB6BAgMEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car+within+20+mi&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-6c8dHR9MPuMj1YvrykHRdGCjERfCuM-hnL8nxQNh78ExrMEoNQDN2V-JNzMQZhf_kSI_3x5zwwX6KEX9Jc_W4JTLepSNNEdk6R6i6jI4wiUJuWHMutus27YlF765g_eFKy-stETDCqv9agrUN6i24TDItVqFfrKxh9ZHAaQ_RP3xhDEg76KoxZMEoAjJm-zrzMXTbQ"
+    },
+    {
+      "name": "Open now",
+      "parameters": {
+        "uds": "ALYpb_ncDc7jTlmw6Mmq7NjuX5c-YZ68GFQ6dca1khMx8Eh0Lf3Bdc6VlxdpUJr7zak6iD3HtSI-CGK0nQ-rAoE-_Z2XFj9lA4iIEczCERGx4ozMIxVNAJ9cOWkqirfVACnM3BRU6lTqkqquNbx8g3bAdGpam6XNas9PEDhYBN3arxrVF9PRQ3jI0pbpBBPC-dDFKk4GiBMu",
+        "q": "Buy BMW i4 electric car open now"
+      },
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+BMW+i4+electric+car+open+now&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-YZ68GFQ6dca1khMx8Eh0Lf3Bdc6VlxdpUJr7zak6iD3HtSI-CGK0nQ-rAoE-_Z2XFj9lA4iIEczCERGx4ozMIxVNAJ9cOWkqirfVACnM3BRU6lTqkqquNbx8g3bAdGpam6XNas9PEDhYBN3arxrVF9PRQ3jI0pbpBBPC-dDFKk4GiBMu&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQxKsJKAF6BAgNEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car+open+now&uds=ALYpb_ncDc7jTlmw6Mmq7NjuX5c-YZ68GFQ6dca1khMx8Eh0Lf3Bdc6VlxdpUJr7zak6iD3HtSI-CGK0nQ-rAoE-_Z2XFj9lA4iIEczCERGx4ozMIxVNAJ9cOWkqirfVACnM3BRU6lTqkqquNbx8g3bAdGpam6XNas9PEDhYBN3arxrVF9PRQ3jI0pbpBBPC-dDFKk4GiBMu"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "BMW i4 price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+i4+price&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+i4+price"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW i4 xDrive40",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+i4+xDrive40&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+i4+xDrive40"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW i4 hp",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+i4+hp&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+i4+hp"
+    },
+    {
+      "block_position": 1,
+      "query": "Used BMW i4 M50",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Used+BMW+i4+M50&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Used+BMW+i4+M50"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW i4 range",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+i4+range&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+i4+range"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW i4 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+i4+2025&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+i4+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW i4 edrive50",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+i4+edrive50&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+i4+edrive50"
+    },
+    {
+      "block_position": 1,
+      "query": "Used BMW i4 xDrive40",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Used+BMW+i4+xDrive40&sa=X&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Used+BMW+i4+xDrive40"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=10&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8NMDegQIKhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=10&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAE",
+      "3": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=20&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAG",
+      "4": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=30&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAI",
+      "5": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=40&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAK",
+      "6": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=50&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAM",
+      "7": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=60&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAO",
+      "8": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=70&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAQ",
+      "9": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=80&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAS",
+      "10": "https://www.google.com/search?q=Buy+BMW+i4+electric+car&sca_esv=5b6dfac1f9c325dc&ei=ztOMaf7UM9CzmtkPpOPGyQk&start=90&sa=N&sstk=Af77f_egPoDVpr5nLy2VQvezpfkXdmaI7GPEAz3fTRiTq4HUrOxaeVDEv3-nH3Xh8tV_CrDwArUwFOg0GZkY-4iPdvJpcJdi__f8Ag&ved=2ahUKEwj-87vXkdKSAxXQmSYFHaSxMZkQ8tMDegQIKhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+BMW+i4+electric+car&start=90"
+    }
+  }
+}

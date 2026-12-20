@@ -1,0 +1,620 @@
+{
+  "search_metadata": {
+    "id": "698cd53a70e9d066a1758525",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/My_pTKUO9YcdHjjA5Qj57Q/698cd53a70e9d066a1758525.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/My_pTKUO9YcdHjjA5Qj57Q/698cd53a70e9d066a1758525.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:06 UTC",
+    "processed_at": "2026-02-11 19:15:06 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+news+about+Meta+AI&oq=Latest+news+about+Meta+AI&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/My_pTKUO9YcdHjjA5Qj57Q/698cd53a70e9d066a1758525.html",
+    "total_time_taken": 8.74
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest news about Meta AI",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest news about Meta AI",
+    "total_results": 526000000,
+    "time_taken_displayed": 0.74,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "knowledge_graph": {
+    "see_results_about": [
+      {
+        "name": "Meta AI",
+        "extensions": [
+          "Artificial intelligence company"
+        ],
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+AI&si=AL3DRZFP2LMxQiZzQGAqe7Ovf50TMb16JUL-3KMKrGcfAuo9SoYMjJGwR6zF6TN0oIGUd25C58ZZqNldy9zuKl8Ja0ZsGZzh8SvOOwI7nR1sdjs5PX2QEEkqYxmbzC2DeseF-sSovauY87gZazzk2GNAlu9aZN4SWg%3D%3D&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q6RN6BAgfEAE",
+        "image": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/jebvDFDSBpgLq1lPvZhJiHNUJSgeRLZGDlnoYn--HRTp34ZkABXWDwBnPTpRoM3K.jpeg"
+      }
+    ]
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Shocking Leak Reveals AI Model 100x Leaner And 10x ...",
+      "link": "https://www.youtube.com/watch?v=Z4Q_7zM8dcM",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj1rbWGXTq4eJ7rqWa37iwUwZ7dv0wQewF91VeEwFB_uAJaQ9TQhdwNw&s",
+      "channel": "AI Revolution",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Meta's Most Powerful AI Model Just Leaked - (Meta Avocado)",
+      "link": "https://www.youtube.com/watch?v=pO7jA2a2MGo",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbi_ByMTBSwEq-8YrrPZlTyQJk58v0O_Dvz4GadBSj7UiR2cdt5ywAEg&s",
+      "channel": "TheAIGRID",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Meta Hit by EU Warning to Open WhatsApp to Rival AI Chatbots",
+      "link": "https://www.youtube.com/watch?v=TbZfDpCxHNc",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0lAdooO_ZNkYtESIM2VU_gQFNfo_c1Xx2pBVEaDeRMzuk&s",
+      "channel": "Bloomberg Television",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What's going on with Meta AI?",
+      "type": "featured_snippet",
+      "snippet": "Meta's infrastructure overhaul includes up to US$135 billion in capital expenditures by 2026, with much of it earmarked for AI. Expect product and campaign tools to change rapidly—especially those tied to Shops, Business Suite, and ads.",
+      "title": "Meta unveils plans for AI agents and commerce tools in 2026 - ContentGrip",
+      "date": "5 days ago",
+      "link": "https://www.contentgrip.com/meta-agentic-commerce-ai-rollout/#:~:text=Meta's%20infrastructure%20overhaul%20includes%20up,%2C%20Business%20Suite%2C%20and%20ads.",
+      "displayed_link": "https://www.contentgrip.com › meta-agentic-commerce-a...",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/s9ulrlq1ZJrRYzQaqo_TIeY6gdY0XLdbt4WZejzB9Dw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNEZDFTakV4YlUxaFNqUjNWMHB2TlVGbU9FMXdTbTlIUmtkM2NFTXhabVphVFZOVk5VTXhUekJpYjJWbVVEQXdlR3BqZWxCSWJXNWpXVkpGTldzM1pFVnRhek5LY1hCa01YcHdhSE52TTJSaVRFTnFiMGx0UkdsUFp4SVhVV1JYVFdGWlVHdFBiM3BpTVhOUlVEbHdjbWd0UVdjYUlrRktTMHhHYlVzelVVcGtVRmxYYkdKQk0zVnBlRXBCZDNCWk1VMWZPRWRCV1djIiwiZmN2IjoiMyIsImVpIjoiUWRXTWFZUGtPb3piMXNRUDlwcmgtQWciLCJxYyI6IkNobHNZWFJsYzNRZ2JtVjNjeUJoWW05MWRDQnRaWFJoSUdGcEVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IldoYXQncyBnb2luZyBvbiB3aXRoIE1ldGEgQUk/IiwibGsiOiJHaHQzYUdGMGN5Qm5iMmx1WnlCdmJpQjNhWFJvSUcxbGRHRWdZV2siLCJicyI6ImMxM052UTZDTUJTRzRiaDJjaE14eE9PRXJwM2NDSXVCd1JuV0NvVTJDQ2NwTllSNFhTN2VoZGZqWWh0LVFwelA4NzJIaE1STEJOTi1DeVhLcGdSc29KTmF3SlZyQm1FY09LLVVldTZ1TS1hZjFKWXdTVkp5akxDREhDR0drbXRRTWdjc3BvTGxGNWJ4RzJJVk9KOG5QYm0tR0xoYzhyRm1lVEZ5RWhGSVJBOFphM3h0NG8tV3oxWFc5RFVxSGpqZmdoN2NmVGN3MENacTJWUWJHVGtUSjI3bnNlTHNEcWpNbzhvVTNwSnUzWTFzNTlIeXZGNzlBQSIsImlkIjoiZmNfUWRXTWFZUGtPb3piMXNRUDlwcmgtQWdfNCJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNEZDFTakV4YlUxaFNqUjNWMHB2TlVGbU9FMXdTbTlIUmtkM2NFTXhabVphVFZOVk5VTXhUekJpYjJWbVVEQXdlR3BqZWxCSWJXNWpXVkpGTldzM1pFVnRhek5LY1hCa01YcHdhSE52TTJSaVRFTnFiMGx0UkdsUFp4SVhVV1JYVFdGWlVHdFBiM3BpTVhOUlVEbHdjbWd0UVdjYUlrRktTMHhHYlVzelVVcGtVRmxYYkdKQk0zVnBlRXBCZDNCWk1VMWZPRWRCV1djIiwiZmN2IjoiMyIsImVpIjoiUWRXTWFZUGtPb3piMXNRUDlwcmgtQWciLCJxYyI6IkNobHNZWFJsYzNRZ2JtVjNjeUJoWW05MWRDQnRaWFJoSUdGcEVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IldoYXQncyBnb2luZyBvbiB3aXRoIE1ldGEgQUk%2FIiwibGsiOiJHaHQzYUdGMGN5Qm5iMmx1WnlCdmJpQjNhWFJvSUcxbGRHRWdZV2siLCJicyI6ImMxM052UTZDTUJTRzRiaDJjaE14eE9PRXJwM2NDSXVCd1JuV0NvVTJDQ2NwTllSNFhTN2VoZGZqWWh0LVFwelA4NzJIaE1STEJOTi1DeVhLcGdSc29KTmF3SlZyQm1FY09LLVVldTZ1TS1hZjFKWXdTVkp5akxDREhDR0drbXRRTWdjc3BvTGxGNWJ4RzJJVk9KOG5QYm0tR0xoYzhyRm1lVEZ5RWhGSVJBOFphM3h0NG8tV3oxWFc5RFVxSGpqZmdoN2NmVGN3MENacTJWUWJHVGtUSjI3bnNlTHNEcWpNbzhvVTNwSnUzWTFzNTlIeXZGNzlBQSIsImlkIjoiZmNfUWRXTWFZUGtPb3piMXNRUDlwcmgtQWdfNCJ9"
+    },
+    {
+      "question": "How do I get rid of Meta AI on Facebook?",
+      "type": "featured_snippet",
+      "snippet": "And now you should see the bell icon. With a line slashed through it. And that's it that is all you have to do to mute Meta AI close out of the Facebook.",
+      "title": "How To Turn Off Meta AI On Facebook - Full Guide - YouTube",
+      "link": "https://www.youtube.com/watch?v=6Nq_A6WFbTo",
+      "displayed_link": "https://www.youtube.com · Think Tutorial",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/s9ulrlq1ZJrRYzQaqo_TITTDk8aQ2US27DNbLITdyek.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFc3dDQ293Q1FVMXVNeTE1VVhndE4xSjNaSFF6WHpKSlNrSm5SR0k1WDBNd2RtWjBla1p1VTI5aFFqUmlWMWxNTkRoUWVtZHBTMHh5Y0d4V1QxTTFTaTA0WWpCMU0wdFpieTFXZDBoZk9YQlNkRzh6TjJwQlZ6QTViMGM0VUZaTGN6bE1OVkI1UTB4d1VFVTJkR0ZmVmtsWFdtdElOamh4WW5Kc1VuUlBaRm8wUlVJM1JTMU9XV2xXWTFWUmVYVkZVRVV3ZEVSeVF6bEtaaTE0U2tWSVYyMVpXVXBxV0RObk1VdzFNV0ZuYmxGb2EwaG5lbXh0U0VJMGFrMUdkREJFVjB4VFVpMVNYMGRPYW5VdFJGWjJSR2wwVG5oclkyOXROV1pRYTFCTFZrWlJiMEZUVkZKTFlVZzBhV1J3TkVvMmRFRTRiR1JZV21rM05uSlhMVVE0Tm1OUFJGOHdZbm8zTW01SFRreGlhRXRVWXhJWFVXUlhUV0ZaVUd0UGIzcGlNWE5SVURsd2NtZ3RRV2NhSWtGS1MweEdiVXRqZVd0b1dYVm1Ua0l3TFdocWJFZDJSUzB6Wm1GVk9HWlhSRkUiLCJmY3YiOiIzIiwiZWkiOiJRZFdNYVlQa09vemIxc1FQOXByaC1BZyIsInFjIjoiQ2hsc1lYUmxjM1FnYm1WM2N5QmhZbTkxZENCdFpYUmhJR0ZwRUFCOWo0OHJQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IHJpZCBvZiBNZXRhIEFJIG9uIEZhY2Vib29rPyIsImxrIjoiR2lkb2IzY2daRzhnYVNCblpYUWdjbWxrSUc5bUlHMWxkR0VnWVdrZ2IyNGdabUZqWldKdmIycyIsImJzIjoiYzEzTnZRNkNNQlNHNGJoMmNoTXh4T09FcnAzY0NJdUJ3Um5XQ29VMkNDY3BOWVI0WFM3ZWhkZmpZaHQtUXB6UDg3MkhoTVJMQk5OLUN5WEtwZ1Jzb0pOYXdKVnJCbUVjT0stVWV1NnVNLWFmMUpZd1NWSnlqTENESENHR2ttdFFNZ2NzcG9MbEY1YnhHMklWT0o4blBibS1HTGhjOHJGbWVURnlFaEZJUkE4WmEzeHQ0by1XejFYVzlEVXFIampmZ2g3Y2ZUY3cwQ1pxMlZRYkdUa1RKMjduc2VMc0Rxak1vOG9VM3BKdTNZMXM1OUh5dkY3OUFBIiwiaWQiOiJmY19RZFdNYVlQa09vemIxc1FQOXByaC1BZ18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFc3dDQ293Q1FVMXVNeTE1VVhndE4xSjNaSFF6WHpKSlNrSm5SR0k1WDBNd2RtWjBla1p1VTI5aFFqUmlWMWxNTkRoUWVtZHBTMHh5Y0d4V1QxTTFTaTA0WWpCMU0wdFpieTFXZDBoZk9YQlNkRzh6TjJwQlZ6QTViMGM0VUZaTGN6bE1OVkI1UTB4d1VFVTJkR0ZmVmtsWFdtdElOamh4WW5Kc1VuUlBaRm8wUlVJM1JTMU9XV2xXWTFWUmVYVkZVRVV3ZEVSeVF6bEtaaTE0U2tWSVYyMVpXVXBxV0RObk1VdzFNV0ZuYmxGb2EwaG5lbXh0U0VJMGFrMUdkREJFVjB4VFVpMVNYMGRPYW5VdFJGWjJSR2wwVG5oclkyOXROV1pRYTFCTFZrWlJiMEZUVkZKTFlVZzBhV1J3TkVvMmRFRTRiR1JZV21rM05uSlhMVVE0Tm1OUFJGOHdZbm8zTW01SFRreGlhRXRVWXhJWFVXUlhUV0ZaVUd0UGIzcGlNWE5SVURsd2NtZ3RRV2NhSWtGS1MweEdiVXRqZVd0b1dYVm1Ua0l3TFdocWJFZDJSUzB6Wm1GVk9HWlhSRkUiLCJmY3YiOiIzIiwiZWkiOiJRZFdNYVlQa09vemIxc1FQOXByaC1BZyIsInFjIjoiQ2hsc1lYUmxjM1FnYm1WM2N5QmhZbTkxZENCdFpYUmhJR0ZwRUFCOWo0OHJQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IHJpZCBvZiBNZXRhIEFJIG9uIEZhY2Vib29rPyIsImxrIjoiR2lkb2IzY2daRzhnYVNCblpYUWdjbWxrSUc5bUlHMWxkR0VnWVdrZ2IyNGdabUZqWldKdmIycyIsImJzIjoiYzEzTnZRNkNNQlNHNGJoMmNoTXh4T09FcnAzY0NJdUJ3Um5XQ29VMkNDY3BOWVI0WFM3ZWhkZmpZaHQtUXB6UDg3MkhoTVJMQk5OLUN5WEtwZ1Jzb0pOYXdKVnJCbUVjT0stVWV1NnVNLWFmMUpZd1NWSnlqTENESENHR2ttdFFNZ2NzcG9MbEY1YnhHMklWT0o4blBibS1HTGhjOHJGbWVURnlFaEZJUkE4WmEzeHQ0by1XejFYVzlEVXFIampmZ2g3Y2ZUY3cwQ1pxMlZRYkdUa1RKMjduc2VMc0Rxak1vOG9VM3BKdTNZMXM1OUh5dkY3OUFBIiwiaWQiOiJmY19RZFdNYVlQa09vemIxc1FQOXByaC1BZ18yIn0%3D"
+    },
+    {
+      "question": "Why can't I use Meta AI anymore?",
+      "type": "featured_snippet",
+      "snippet": "The Meta AI and Vibes apps and websites are not yet available everywhere. If they are available for you, some features may not yet be available in your area. If you notice that something on the Meta AI app isn't working correctly, such as a broken feature or a technical problem, try updating the app.",
+      "title": "Report that something isn't working on the Meta AI app",
+      "link": "https://www.meta.com/en-gb/help/artificial-intelligence/3993444474317321/#:~:text=The%20Meta%20AI%20and%20Vibes,problem%2C%20try%20updating%20the%20app.",
+      "displayed_link": "https://www.meta.com › help › artificial-intelligence",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/s9ulrlq1ZJrRYzQaqo_TIePbDzvm3MIoOz3bHaVV6tU.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFc3dDQ293Q1FVMXVNeTE1VVhndE4xSjNaSFF6WHpKSlNrSm5SR0k1WDBNd2RtWjBla1p1VTI5aFFqUmlWMWxNTkRoUWVtZHBTMHh5Y0d4V1QxTTFTaTA0WWpCMU0wdFpieTFXZDBoZk9YQlNkRzh6TjJwQlZ6QTViMGM0VUZaTGN6bE1OVkI1UTB4d1VFVTJkR0ZmVmtsWFdtdElOamh4WW5Kc1VuUlBaRm8wUlVJM1JTMU9XV2xXWTFWUmVYVkZVRVV3ZEVSeVF6bEtaaTE0U2tWSVYyMVpXVXBxV0RObk1VdzFNV0ZuYmxGb2EwaG5lbXh0U0VJMGFrMUdkREJFVjB4VFVpMVNYMGRPYW5VdFJGWjJSR2wwVG5oclkyOXROV1pRYTFCTFZrWlJiMEZUVkZKTFlVZzBhV1J3TkVvMmRFRTRiR1JZV21rM05uSlhMVVE0Tm1OUFJGOHdZbm8zTW01SFRreGlhRXRVWXhJWFVXUlhUV0ZaVUd0UGIzcGlNWE5SVURsd2NtZ3RRV2NhSWtGS1MweEdiVXRqZVd0b1dYVm1Ua0l3TFdocWJFZDJSUzB6Wm1GVk9HWlhSRkUiLCJmY3YiOiIzIiwiZWkiOiJRZFdNYVlQa09vemIxc1FQOXByaC1BZyIsInFjIjoiQ2hsc1lYUmxjM1FnYm1WM2N5QmhZbTkxZENCdFpYUmhJR0ZwRUFCOWo0OHJQdyIsInF1ZXN0aW9uIjoiV2h5IGNhbid0IEkgdXNlIE1ldGEgQUkgYW55bW9yZT8iLCJsayI6IkdoOTNhSGtnWTJGdUlIUWdhU0IxYzJVZ2JXVjBZU0JoYVNCaGJubHRiM0psIiwiYnMiOiJjMTNOdlE2Q01CU0c0YmgyY2hNeHhPT0VycDNjQ0l1QndSbldDb1UyQ0NjcE5ZUjRYUzdlaGRmallodC1RcHpQODcySGhNUkxCTk4tQ3lYS3BnUnNvSk5hd0pWckJtRWNPSy1VZXU2dU0tYWYxSll3U1ZKeWpMQ0RIQ0dHa210UU1nY3Nwb0xsRjVieEcySVZPSjhuUGJtLUdMaGM4ckZtZVRGeUVoRklSQThaYTN4dDRvLVd6MVhXOURVcUhqamZnaDdjZlRjdzBDWnEyVlFiR1RrVEoyN25zZUxzRHFqTW84b1UzcEp1M1kxczU5SHl2Rjc5QUEiLCJpZCI6ImZjX1FkV01hWVBrT296YjFzUVA5cHJoLUFnXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFc3dDQ293Q1FVMXVNeTE1VVhndE4xSjNaSFF6WHpKSlNrSm5SR0k1WDBNd2RtWjBla1p1VTI5aFFqUmlWMWxNTkRoUWVtZHBTMHh5Y0d4V1QxTTFTaTA0WWpCMU0wdFpieTFXZDBoZk9YQlNkRzh6TjJwQlZ6QTViMGM0VUZaTGN6bE1OVkI1UTB4d1VFVTJkR0ZmVmtsWFdtdElOamh4WW5Kc1VuUlBaRm8wUlVJM1JTMU9XV2xXWTFWUmVYVkZVRVV3ZEVSeVF6bEtaaTE0U2tWSVYyMVpXVXBxV0RObk1VdzFNV0ZuYmxGb2EwaG5lbXh0U0VJMGFrMUdkREJFVjB4VFVpMVNYMGRPYW5VdFJGWjJSR2wwVG5oclkyOXROV1pRYTFCTFZrWlJiMEZUVkZKTFlVZzBhV1J3TkVvMmRFRTRiR1JZV21rM05uSlhMVVE0Tm1OUFJGOHdZbm8zTW01SFRreGlhRXRVWXhJWFVXUlhUV0ZaVUd0UGIzcGlNWE5SVURsd2NtZ3RRV2NhSWtGS1MweEdiVXRqZVd0b1dYVm1Ua0l3TFdocWJFZDJSUzB6Wm1GVk9HWlhSRkUiLCJmY3YiOiIzIiwiZWkiOiJRZFdNYVlQa09vemIxc1FQOXByaC1BZyIsInFjIjoiQ2hsc1lYUmxjM1FnYm1WM2N5QmhZbTkxZENCdFpYUmhJR0ZwRUFCOWo0OHJQdyIsInF1ZXN0aW9uIjoiV2h5IGNhbid0IEkgdXNlIE1ldGEgQUkgYW55bW9yZT8iLCJsayI6IkdoOTNhSGtnWTJGdUlIUWdhU0IxYzJVZ2JXVjBZU0JoYVNCaGJubHRiM0psIiwiYnMiOiJjMTNOdlE2Q01CU0c0YmgyY2hNeHhPT0VycDNjQ0l1QndSbldDb1UyQ0NjcE5ZUjRYUzdlaGRmallodC1RcHpQODcySGhNUkxCTk4tQ3lYS3BnUnNvSk5hd0pWckJtRWNPSy1VZXU2dU0tYWYxSll3U1ZKeWpMQ0RIQ0dHa210UU1nY3Nwb0xsRjVieEcySVZPSjhuUGJtLUdMaGM4ckZtZVRGeUVoRklSQThaYTN4dDRvLVd6MVhXOURVcUhqamZnaDdjZlRjdzBDWnEyVlFiR1RrVEoyN25zZUxzRHFqTW84b1UzcEp1M1kxczU5SHl2Rjc5QUEiLCJpZCI6ImZjX1FkV01hWVBrT296YjFzUVA5cHJoLUFnXzIifQ%3D%3D"
+    },
+    {
+      "question": "Is Meta AI real or fake?",
+      "type": "featured_snippet",
+      "snippet": "Remember that Meta AI isn't a human, even though it may chat and respond in ways that seem like a real person. Be mindful of how much time you spend chatting with Meta AI, and take a break when you need to. Meta may use your prompts, the messages you share, and feedback to improve AI quality.",
+      "title": "About Meta AI | WhatsApp Help Center",
+      "link": "https://faq.whatsapp.com/2257017191175152#:~:text=Remember%20that%20Meta%20AI%20isn,feedback%20to%20improve%20AI%20quality.",
+      "displayed_link": "https://faq.whatsapp.com › ...",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/s9ulrlq1ZJrRYzQaqo_TIfGGkGf8a_vfZtfrz1gOgPM.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFc3dDQ293Q1FVMXVNeTE1VVhndE4xSjNaSFF6WHpKSlNrSm5SR0k1WDBNd2RtWjBla1p1VTI5aFFqUmlWMWxNTkRoUWVtZHBTMHh5Y0d4V1QxTTFTaTA0WWpCMU0wdFpieTFXZDBoZk9YQlNkRzh6TjJwQlZ6QTViMGM0VUZaTGN6bE1OVkI1UTB4d1VFVTJkR0ZmVmtsWFdtdElOamh4WW5Kc1VuUlBaRm8wUlVJM1JTMU9XV2xXWTFWUmVYVkZVRVV3ZEVSeVF6bEtaaTE0U2tWSVYyMVpXVXBxV0RObk1VdzFNV0ZuYmxGb2EwaG5lbXh0U0VJMGFrMUdkREJFVjB4VFVpMVNYMGRPYW5VdFJGWjJSR2wwVG5oclkyOXROV1pRYTFCTFZrWlJiMEZUVkZKTFlVZzBhV1J3TkVvMmRFRTRiR1JZV21rM05uSlhMVVE0Tm1OUFJGOHdZbm8zTW01SFRreGlhRXRVWXhJWFVXUlhUV0ZaVUd0UGIzcGlNWE5SVURsd2NtZ3RRV2NhSWtGS1MweEdiVXRqZVd0b1dYVm1Ua0l3TFdocWJFZDJSUzB6Wm1GVk9HWlhSRkUiLCJmY3YiOiIzIiwiZWkiOiJRZFdNYVlQa09vemIxc1FQOXByaC1BZyIsInFjIjoiQ2hsc1lYUmxjM1FnYm1WM2N5QmhZbTkxZENCdFpYUmhJR0ZwRUFCOWo0OHJQdyIsInF1ZXN0aW9uIjoiSXMgTWV0YSBBSSByZWFsIG9yIGZha2U/IiwibGsiOiJHaGRwY3lCdFpYUmhJR0ZwSUhKbFlXd2diM0lnWm1GclpRIiwiYnMiOiJjMTNOdlE2Q01CU0c0YmgyY2hNeHhPT0VycDNjQ0l1QndSbldDb1UyQ0NjcE5ZUjRYUzdlaGRmallodC1RcHpQODcySGhNUkxCTk4tQ3lYS3BnUnNvSk5hd0pWckJtRWNPSy1VZXU2dU0tYWYxSll3U1ZKeWpMQ0RIQ0dHa210UU1nY3Nwb0xsRjVieEcySVZPSjhuUGJtLUdMaGM4ckZtZVRGeUVoRklSQThaYTN4dDRvLVd6MVhXOURVcUhqamZnaDdjZlRjdzBDWnEyVlFiR1RrVEoyN25zZUxzRHFqTW84b1UzcEp1M1kxczU5SHl2Rjc5QUEiLCJpZCI6ImZjX1FkV01hWVBrT296YjFzUVA5cHJoLUFnXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFc3dDQ293Q1FVMXVNeTE1VVhndE4xSjNaSFF6WHpKSlNrSm5SR0k1WDBNd2RtWjBla1p1VTI5aFFqUmlWMWxNTkRoUWVtZHBTMHh5Y0d4V1QxTTFTaTA0WWpCMU0wdFpieTFXZDBoZk9YQlNkRzh6TjJwQlZ6QTViMGM0VUZaTGN6bE1OVkI1UTB4d1VFVTJkR0ZmVmtsWFdtdElOamh4WW5Kc1VuUlBaRm8wUlVJM1JTMU9XV2xXWTFWUmVYVkZVRVV3ZEVSeVF6bEtaaTE0U2tWSVYyMVpXVXBxV0RObk1VdzFNV0ZuYmxGb2EwaG5lbXh0U0VJMGFrMUdkREJFVjB4VFVpMVNYMGRPYW5VdFJGWjJSR2wwVG5oclkyOXROV1pRYTFCTFZrWlJiMEZUVkZKTFlVZzBhV1J3TkVvMmRFRTRiR1JZV21rM05uSlhMVVE0Tm1OUFJGOHdZbm8zTW01SFRreGlhRXRVWXhJWFVXUlhUV0ZaVUd0UGIzcGlNWE5SVURsd2NtZ3RRV2NhSWtGS1MweEdiVXRqZVd0b1dYVm1Ua0l3TFdocWJFZDJSUzB6Wm1GVk9HWlhSRkUiLCJmY3YiOiIzIiwiZWkiOiJRZFdNYVlQa09vemIxc1FQOXByaC1BZyIsInFjIjoiQ2hsc1lYUmxjM1FnYm1WM2N5QmhZbTkxZENCdFpYUmhJR0ZwRUFCOWo0OHJQdyIsInF1ZXN0aW9uIjoiSXMgTWV0YSBBSSByZWFsIG9yIGZha2U%2FIiwibGsiOiJHaGRwY3lCdFpYUmhJR0ZwSUhKbFlXd2diM0lnWm1GclpRIiwiYnMiOiJjMTNOdlE2Q01CU0c0YmgyY2hNeHhPT0VycDNjQ0l1QndSbldDb1UyQ0NjcE5ZUjRYUzdlaGRmallodC1RcHpQODcySGhNUkxCTk4tQ3lYS3BnUnNvSk5hd0pWckJtRWNPSy1VZXU2dU0tYWYxSll3U1ZKeWpMQ0RIQ0dHa210UU1nY3Nwb0xsRjVieEcySVZPSjhuUGJtLUdMaGM4ckZtZVRGeUVoRklSQThaYTN4dDRvLVd6MVhXOURVcUhqamZnaDdjZlRjdzBDWnEyVlFiR1RrVEoyN25zZUxzRHFqTW84b1UzcEp1M1kxczU5SHl2Rjc5QUEiLCJpZCI6ImZjX1FkV01hWVBrT296YjFzUVA5cHJoLUFnXzIifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "AI at Meta Blog",
+      "link": "https://ai.meta.com/blog/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ai.meta.com/blog/&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECDQQAQ",
+      "displayed_link": "https://ai.meta.com › blog",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9Znd4EsQaNujLZ9-DXuHRvg.png",
+      "snippet": "We're introducing Meta Omnilingual Automatic Speech Recognition, a suite of models providing automatic speech recognition capabilities for over 1,600 languages.",
+      "snippet_highlighted_words": [
+        "Meta Omnilingual Automatic Speech Recognition"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We're introducing Meta Omnilingual Automatic Speech Recognition, a suite of models providing automatic speech recognition capabilities for over 1,600 languages.",
+          "source_info_link": "https://ai.meta.com/blog/",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9YHo0fZZKv8VDgvQ4_DTQagp_Q44CIcHT5vSo22uydBc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ai.meta.com/blog/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fai.meta.com%2Fblog%2F",
+      "source": "AI at Meta"
+    },
+    {
+      "position": 2,
+      "title": "Meta announces plans to build 1-gigawatt data center in ...",
+      "link": "https://finance.yahoo.com/news/meta-announces-plans-to-build-1-gigawatt-data-center-in-indiana-as-part-of-ai-build-out-180052467.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://finance.yahoo.com/news/meta-announces-plans-to-build-1-gigawatt-data-center-in-indiana-as-part-of-ai-build-out-180052467.html&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECF0QAQ",
+      "displayed_link": "https://finance.yahoo.com › news › meta-announces-pla...",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9UMTTzq1gMkCwWdSVIvZV7g.png",
+      "date": "1 hour ago",
+      "snippet": "Meta (META) on Wednesday said it is breaking ground on its latest data center as part of its massive AI infrastructure build-out.",
+      "snippet_highlighted_words": [
+        "Meta",
+        "META",
+        "breaking",
+        "latest",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Meta (META) on Wednesday said it is breaking ground on its latest data center as part of its massive AI infrastructure build-out.",
+          "source_info_link": "https://finance.yahoo.com/news/meta-announces-plans-to-build-1-gigawatt-data-center-in-indiana-as-part-of-ai-build-out-180052467.html",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9djlkN5rgp5Y53yp4DbAyOnHrX1MdDhQi9wM3cvnPywA.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://finance.yahoo.com/news/meta-announces-plans-to-build-1-gigawatt-data-center-in-indiana-as-part-of-ai-build-out-180052467.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffinance.yahoo.com%2Fnews%2Fmeta-announces-plans-to-build-1-gigawatt-data-center-in-indiana-as-part-of-ai-build-out-180052467.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "position": 3,
+      "title": "Latest Meta Company News | Meta Newsroom - Facebook",
+      "link": "https://about.fb.com/news/category/technologies/meta/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://about.fb.com/news/category/technologies/meta/&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECGEQAQ",
+      "displayed_link": "https://about.fb.com › Technologies",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9bg0zxRJ6dPbBgzQ2enjZPA.png",
+      "snippet": "Recent News · Helping People With Memory Loss Find Their Way With AI Glasses · 2026: AI Drives Performance · Meta Announces Up to $6 Billion Agreement With Corning ...",
+      "snippet_highlighted_words": [
+        "Helping People With Memory Loss Find Their Way With AI Glasses"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Recent News · Helping People With Memory Loss Find Their Way With AI Glasses · 2026: AI Drives Performance · Meta Announces Up to $6 Billion Agreement With Corning ...",
+          "source_info_link": "https://about.fb.com/news/category/technologies/meta/",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9aot2kXIVSjUHNPn98txHeYHjX90PgSmq1HYLyo73dY9.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://about.fb.com/news/category/technologies/meta/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fabout.fb.com%2Fnews%2Fcategory%2Ftechnologies%2Fmeta%2F",
+      "source": "Meta Store"
+    },
+    {
+      "position": 4,
+      "title": "Meta is testing different models from other providers ...",
+      "link": "https://x.com/testingcatalog/status/2020508339713515866",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/testingcatalog/status/2020508339713515866&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECDkQAQ",
+      "displayed_link": "870+ likes · 3 days ago",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9Z-JNKSEEo9dY3uI3qXEOoU.png",
+      "snippet": "BREAKING : META AI IS PREPARING TO GET NEW AVACADO MODELS, MANUS BROWSER AGENT AND INTEGRATION WITH OPENCLAW! What's new?",
+      "snippet_highlighted_words": [
+        "META AI IS PREPARING TO GET NEW AVACADO MODELS"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BREAKING : META AI IS PREPARING TO GET NEW AVACADO MODELS, MANUS BROWSER AGENT AND INTEGRATION WITH OPENCLAW! What's new?",
+          "source_info_link": "https://x.com/testingcatalog/status/2020508339713515866",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9Q8nrHr-gcVOF2-S44bdX6RfyI_dElkA-B5nvuOCPoMR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://x.com/testingcatalog/status/2020508339713515866&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fx.com%2Ftestingcatalog%2Fstatus%2F2020508339713515866",
+      "source": "X · testingcatalog"
+    },
+    {
+      "position": 5,
+      "title": "Meta Rolls Out AI-Animated Profile Pictures on Facebook",
+      "link": "https://www.eweek.com/news/meta-ai-animated-profile-pictures-facebook-update/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.eweek.com/news/meta-ai-animated-profile-pictures-facebook-update/&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECDcQAQ",
+      "displayed_link": "https://www.eweek.com › Latest News",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9RvEv_r8cUJfk8NArgxnIvA.png",
+      "date": "8 minutes ago",
+      "snippet": "Meta is rolling out AI tools on Facebook to animate profile photos, restyle Stories and Memories, and add animated backgrounds to text ...",
+      "snippet_highlighted_words": [
+        "Meta is rolling out AI tools on Facebook"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Meta is rolling out AI tools on Facebook to animate profile photos, restyle Stories and Memories, and add animated backgrounds to text ...",
+          "source_info_link": "https://www.eweek.com/news/meta-ai-animated-profile-pictures-facebook-update/",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9XfkBurk8VF4Hisms26wRMEN7pHsT0EOXGWv4o4AIv9z.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.eweek.com/news/meta-ai-animated-profile-pictures-facebook-update/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.eweek.com%2Fnews%2Fmeta-ai-animated-profile-pictures-facebook-update%2F",
+      "source": "eWeek"
+    },
+    {
+      "position": 6,
+      "title": "Commission notifies Meta of possible interim measures",
+      "link": "https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECDYQAQ",
+      "displayed_link": "https://digital-strategy.ec.europa.eu › news › commissio...",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9ReJX2CPQeUU3crWQN6DQ3U.png",
+      "date": "2 days ago",
+      "snippet": "On 15 October 2025, Meta announced an update of its WhatsApp Business Solution Terms, effectively banning third-party general-purpose AI ...",
+      "snippet_highlighted_words": [
+        "Meta",
+        "update",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "On 15 October 2025, Meta announced an update of its WhatsApp Business Solution Terms, effectively banning third-party general-purpose AI ...",
+          "source_info_link": "https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9ceKtcyEKOzryrtCft8drRZDwuGi3TNQX90MrjysYpaB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdigital-strategy.ec.europa.eu%2Fen%2Fnews%2Fcommission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants",
+      "source": "Shaping Europe’s digital future"
+    },
+    {
+      "position": 7,
+      "title": "EU threatens temporary measures to stop Meta blocking AI ...",
+      "link": "https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECDUQAQ",
+      "displayed_link": "https://www.reuters.com › world › eu-threatens-meta-wi...",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9V2GMZcddnqbjRU6MJrH-8c.png",
+      "date": "2 days ago",
+      "snippet": "EU competition regulators have threatened to stop Meta Platforms from blocking artificial intelligence rivals from its WhatsApp messaging ...",
+      "snippet_highlighted_words": [
+        "Meta",
+        "artificial intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "EU competition regulators have threatened to stop Meta Platforms from blocking artificial intelligence rivals from its WhatsApp messaging ...",
+          "source_info_link": "https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9ZQOxGlQD5eMnOqcXo3wr3gGOiPuwIwzG7ucmRI5H1rU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reuters.com%2Fworld%2Feu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09%2F",
+      "source": "Reuters"
+    },
+    {
+      "position": 8,
+      "title": "EU tells Meta to let rivals run AI chatbots on WhatsApp",
+      "link": "https://www.bbc.com/news/articles/cqxdj77welpo",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bbc.com/news/articles/cqxdj77welpo&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8QFnoECDgQAQ",
+      "displayed_link": "https://www.bbc.com › news › articles",
+      "favicon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9dYqohmP7nv3Uj9g36GQk7M.png",
+      "date": "2 days ago",
+      "snippet": "The EU has told Meta it has breached its rules by blocking other rival AI firms' chatbots from WhatsApp, and must make \"urgent\" changes. The ...",
+      "snippet_highlighted_words": [
+        "Meta",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The EU has told Meta it has breached its rules by blocking other rival AI firms' chatbots from WhatsApp, and must make \"urgent\" changes. The ...",
+          "source_info_link": "https://www.bbc.com/news/articles/cqxdj77welpo",
+          "icon": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/O30BboSV8Ah10avQnnbI9fuVKoJzSZWU_jQNPX-SqqyDrmRdR-aV61Pm4T6DE8UA.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bbc.com/news/articles/cqxdj77welpo&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bbc.com%2Fnews%2Farticles%2Fcqxdj77welpo",
+      "source": "BBC"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "testingcatalog",
+      "author_description": "AI & mobile app reporter",
+      "source": "X",
+      "extensions": [
+        "110+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYp4ZIM9eJE68qQ1LpEcphwX8bmtcNeuM1DDzM0tzhfT8AJB0cABThaI_N9A&usqp=CAI&s"
+      ],
+      "title": "Meta AI is testing model overrides on the mobile app too. Getting ready for Avocado, Sierra and OpenClaw agents.",
+      "link": "https://x.com/testingcatalog/status/2021550438823477678?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "8 hours ago"
+    },
+    {
+      "author": "TheAIGRID",
+      "author_description": "Artificial intelligence channel",
+      "source": "YouTube",
+      "duration": "12:35",
+      "extensions": [
+        "13.4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/pO7jA2a2MGo/hqdefault.jpg"
+      ],
+      "title": "Meta’s Most Powerful AI Model Just Leaked - (Meta Avocado)",
+      "link": "https://www.youtube.com/watch?v=pO7jA2a2MGo",
+      "date": "3 days ago"
+    },
+    {
+      "author": "theinformation",
+      "author_description": "Technology news publication",
+      "source": "X",
+      "extensions": [
+        "10+ likes "
+      ],
+      "title": "Mark Zuckerberg says Meta’s new AI models will show a rapid trajectory toward pushing the industry frontier this year. Full story:",
+      "link": "https://x.com/theinformation/status/2020962164484219313?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "1 day ago"
+    },
+    {
+      "author": "r/technology",
+      "source": "Reddit",
+      "extensions": [
+        "10+ comments "
+      ],
+      "title": "EU threatens Meta with interim measure for blocking AI rivals from WhatsApp",
+      "snippet": "Popular comment · But show balls and ban Meta already from the European market",
+      "link": "https://www.reddit.com/r/technology/comments/1qzzlaj/eu_threatens_meta_with_interim_measure_for/",
+      "date": "2 days ago"
+    },
+    {
+      "author": "Alex Cooper",
+      "author_description": "Performance creative agency founder",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm1FQZTvS24XZzF_Mks3UHkr-y54imPNRAp0eLpRIl1l5gCpySpQWyLe8Alg&usqp=CAI&s"
+      ],
+      "title": "This is the first time I've seen Meta's AI image generator make static variations that look good enough to launch. They're not all good ads, but they're significantly better than what we saw two months ago. This reinforces the idea of persona-based advertising for",
+      "link": "https://www.linkedin.com/posts/alexgoughcooper_this-is-the-first-time-ive-seen-metas-ai-activity-7426652351257579520-VA-G",
+      "date": "2 days ago"
+    },
+    {
+      "author": "DeItaone",
+      "source": "X",
+      "extensions": [
+        "130+ likes "
+      ],
+      "title": "META: ROLLING OUT NEW FEATURES ON FACEBOOK, POWERED BY META AI - BLOG",
+      "link": "https://x.com/DeItaone/status/2021268590465306825?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "1 day ago"
+    },
+    {
+      "author": "CodeByPoonam",
+      "author_description": "AI enthusiast",
+      "source": "X",
+      "extensions": [
+        "270+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2HeUbH_Nwtmd5Kr5b0y7QXsfBg2yODqX0tYJVeeINAGVsJD9sUAsmwE-MA&usqp=CAI&s"
+      ],
+      "title": "🚨 BREAKING: Meta AI is quietly evolving into an agent platform. Meta is working on: - Avacado & Avacado Thinking models - A new browser agent (Sierra) - Big Brain mode for multi-model answers - OpenClaw integration - Agent-style workflows similar to Manus Public release timelines are still unknown.",
+      "link": "https://x.com/CodeByPoonam/status/2020774466406814164?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "2 days ago"
+    },
+    {
+      "author": "r/singularity",
+      "source": "Reddit",
+      "extensions": [
+        "90+ comments "
+      ],
+      "title": "Meta’s Next-Generation LLM ‘Avocado’ Surpasses Top Open-Source Models in Pretraining Alone",
+      "snippet": "Popular comment · I remember the LLama 4 pre-release marketing hype.",
+      "link": "https://www.reddit.com/r/singularity/comments/1r04z53/metas_nextgeneration_llm_avocado_surpasses_top/",
+      "date": "2 days ago"
+    },
+    {
+      "author": "Julian Goldie SEO",
+      "author_description": "AI SEO strategist",
+      "source": "YouTube",
+      "duration": "8:23",
+      "extensions": [
+        "1.2K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/ygm5EuskIkk/hqdefault.jpg"
+      ],
+      "title": "NEW Meta Avocado is INSANE!",
+      "link": "https://www.youtube.com/watch?v=ygm5EuskIkk",
+      "date": "5 days ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQEqH5k68ymYFT6g0fbj-UbYBLGNWu9LFfa4Q"
+    },
+    {
+      "author": "Engadget",
+      "author_description": "Technology news & reviews",
+      "source": "Facebook",
+      "extensions": [
+        "5 reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtj-t8ciFxiRoQ-M5RQizomtUlUAlpQb4i9Ar89Bob29fDee4Z_2RK2xgEZQ&usqp=CAI&s"
+      ],
+      "title": "EU warns Meta over blocking rival AI chatbots on WhatsApp https://engt.co/4chsLnu",
+      "link": "https://www.facebook.com/Engadget/posts/eu-warns-meta-over-blocking-rival-ai-chatbots-on-whatsapp-httpsengtco4chslnu/1435752791552745/",
+      "date": "2 days ago"
+    },
+    {
+      "author": "mattnavarra",
+      "author_description": "Social media consultant & analyst",
+      "source": "Threads",
+      "extensions": [
+        "10+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQluhZrRJ0XpQ6QjYmxy2fou7bXx7fZq1dzYZJBsnM6UOjT0GqrigW0pmVn6g&usqp=CAI&s"
+      ],
+      "title": "Your Facebook Photo Can Now Wave at Friends — Literally — Thanks to Meta AI 👋 Meta is adding AI-powered tools that animate your Facebook profile picture You can pick presets like wave, confetti or party hat to match their mood Stories and Memories gain a new AI “Restyle” option, for style transformations via text prompts or presets. Feed text posts get new animated backgrounds for more eye-catching shares. about.fb.com/news/2026/02/animate-facebook-profile-picture-meta-ai/",
+      "link": "https://www.threads.com/@mattnavarra/post/DUlhIX0kZ2F/video-your-facebook-photo-can-now-wave-at-friends-literally-thanks-to-meta-ai-meta-is",
+      "date": "1 day ago"
+    },
+    {
+      "author": "WIONews",
+      "author_description": "Indian English-language news channel",
+      "source": "Facebook",
+      "extensions": [
+        "20+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq82HYrukTfHN-tRyMSD_ucLlpdzO3hv7cc3oqNfRY0fiEUF-fXOwoPGgP1g&usqp=CAI&s"
+      ],
+      "title": "EU warns Meta over blocking rival AI chatbots on WhatsApp In October last year, WhatsApp updated its business API policy to ban general-purpose AI chatbots from operating on its platform Eric Njoka has more",
+      "link": "https://www.facebook.com/WIONews/posts/eu-warns-meta-over-blocking-rival-ai-chatbots-on-whatsapp-in-october-last-year-w/1261425552763283/",
+      "date": "2 days ago"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Meta launches AI algorithm personalization feature for Threads",
+      "link": "https://www.cnbc.com/2026/02/11/meta-threads-dear-algo-ai-algorithm-personalization.html",
+      "source": "CNBC",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/gewq_QdsVqTB1Sly9Q5rv1sqjiVODycssaK_as9b1gs.png",
+      "date": "1 hour ago"
+    },
+    {
+      "title": "Meta’s New Data Center in Lebanon, Indiana Marks a Milestone AI Investment",
+      "link": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+      "source": "Meta Store",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/iMWDjki9mq5tNndVWql4Mx7RgUW_Bcb4Cx1aUv1VJoY.png",
+      "date": "1 hour ago"
+    },
+    {
+      "title": "EU Targets Meta Over WhatsApp AI Rules in New Antitrust Probe",
+      "link": "https://www.eweek.com/news/eu-meta-whatsapp-ai-antitrust-2026/",
+      "source": "eWeek",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/yIzrutVx6rvSR3WInolmK5IXbF1YgVtXi7FQymuM_uo.png",
+      "date": "1 day ago"
+    },
+    {
+      "title": "Facebook Adds AI-Powered Animated Profiles, Creative Backgrounds to Attract Young Users",
+      "link": "https://www.thehansindia.com/technology/tech-news/facebook-adds-ai-powered-animated-profiles-creative-backgrounds-to-attract-young-users-1047632",
+      "source": "The Hans India",
+      "source_logo": "https://serpapi.com/searches/698cd53a70e9d066a1758525/images/krDO2-hNunNbkGiJobpy8XAeNkuGMAnzslXwgGJIrFM.png",
+      "date": "7 hours ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+news+about+Meta+AI&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Qt8YBKAJ6BAgbEAU",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&tbm=nws",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest news about meta ai today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+news+about+meta+ai+today&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+meta+ai+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Facebook Meta News today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Facebook+Meta+News+today&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAhkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Facebook+Meta+News+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Facebook Meta News Today Live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Facebook+Meta+News+Today+Live&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAhjEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Facebook+Meta+News+Today+Live"
+    },
+    {
+      "block_position": 1,
+      "query": "AI blog news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+blog+news&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAhgEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+blog+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest Meta updates",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+Meta+updates&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Meta+updates"
+    },
+    {
+      "block_position": 1,
+      "query": "Facebook Meta update 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Facebook+Meta+update+2025&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAhcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Facebook+Meta+update+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "AI blogs website",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+blogs+website&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+blogs+website"
+    },
+    {
+      "block_position": 1,
+      "query": "Artificial intelligence blog topics",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Artificial+intelligence+blog+topics&sa=X&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q1QJ6BAhXEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Artificial+intelligence+blog+topics"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=10&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=10&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=20&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=30&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=40&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=50&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=60&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=70&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=80&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Latest+news+about+Meta+AI&sca_esv=5b6dfac1f9c325dc&ei=QdWMaYPkOozb1sQP9prh-Ag&start=90&sa=N&sstk=Af77f_dTzlBADy0IMi9I41VHV4MK5CFeKmmmcUX25sJ9NUJkpn-BKVnhIz7cCmMsDnrYpVN0ITwAq1ZDpwc5epNLMwXxidjpNl_fKg&ved=2ahUKEwjDiLeIk9KSAxWMrZUCHXZNGI8Q8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Meta+AI&start=90"
+    }
+  }
+}

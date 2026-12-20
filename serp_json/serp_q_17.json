@@ -1,0 +1,781 @@
+{
+  "search_metadata": {
+    "id": "698cd357e22fedb004fcb7e1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/dot6keXeXVOFsUDkpmNZ5A/698cd357e22fedb004fcb7e1.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/dot6keXeXVOFsUDkpmNZ5A/698cd357e22fedb004fcb7e1.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:03 UTC",
+    "processed_at": "2026-02-11 19:07:03 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+DHL&oq=official+website+of+DHL&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/dot6keXeXVOFsUDkpmNZ5A/698cd357e22fedb004fcb7e1.html",
+    "total_time_taken": 3.89
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of DHL",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of DHL",
+    "total_results": 35700000,
+    "time_taken_displayed": 0.49,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I know if DHL text is real?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "To know if a DHL text is real, check for a valid tracking number, an official dhl.com link (hover without clicking!), and a legitimate sender number/name; real texts won't pressure you for personal info or ask for payment via a random link, but instead, you should independently verify the tracking number on the official DHL website to spot a scam.",
+          "snippet_inline_code": [
+            "dhl.com"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Red Flags (Likely a Scam)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Urgency & Threats: Demands for immediate payment or threats to destroy your package.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "snippet": "Requests for Sensitive Info: Asking for credit card details, bank info, or passwords directly in the text.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            },
+            {
+              "snippet": "Suspicious Links: Shortened URLs (like bit.ly) or links that don't go to dhl.com (hover over them to check the real destination).",
+              "snippet_links": [
+                {
+                  "text": "bit.ly",
+                  "link": "https://bitly.com/"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "snippet": "Generic Sender: A number with an unusual country code (e.g., +235) or just a generic name like \"Delivery\" instead of a real number or \"DHL\".",
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "snippet": "Attachments: Messages asking you to open attachments for tracking.",
+              "reference_indexes": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Signs of a Legitimate Message"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Official Links: Links that clearly end in dhl.com or other official DHL domains (e.g., dpdhl.com).",
+              "reference_indexes": [
+                1,
+                4,
+                5
+              ]
+            },
+            {
+              "snippet": "Valid Tracking Number: Contains a correct tracking number you can verify on the DHL website.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "snippet": "Direct Communication: A genuine payment request will often include the specific airwaybill (AWB) number for your package, allowing you to check on the official site.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "What to Do If You're Unsure"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "DO NOT Click Links: Avoid clicking any links or opening attachments.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "snippet": "Verify Independently: Take the tracking number from the text and manually enter it on the official DHL Track & Trace page.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "snippet": "Contact DHL Directly: Use the official DHL website to find customer service numbers or contact methods.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "snippet": "Report It: Forward suspicious messages to phishing@dhl.com to help DHL investigate.",
+              "snippet_links": [
+                {
+                  "text": "phishing@dhl.com",
+                  "link": "https://www.dhl.com/us-en/home/footer/fraud-awareness.html"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsDrfFh5m_zfD0dkqMBTVqXp3VRFpGGIISOS5GThGxQ4alm0_9QQvw3KXr9jg8TrjAvVAkCct13if6XRH6gGx6qenCVcAZ6k9PGwDc3XZeCf0N&s&ec=121528429",
+      "references": [
+        {
+          "title": "Help! Received a text from DHL and I'm not sure if it's legit or some kind of elaborate credit card scam.",
+          "link": "https://www.reddit.com/r/dhl/comments/1gsbcic/help_received_a_text_from_dhl_and_im_not_sure_if/",
+          "snippet": "Nov 16, 2024",
+          "source": "RReddit · r/dhl",
+          "index": 0
+        },
+        {
+          "title": "Fraud Awareness - DHL - United States of America",
+          "link": "https://www.dhl.com/us-en/home/footer/fraud-awareness.html#:~:text=take%20appropriate%20actions.-,Fraudulent%20SMS,Hacked%20DHL%20Accounts",
+          "snippet": "Fraudulent SMS. SMS Scams often include a shortened URL e.g. starting with https://bit.ly/ to obfuscate the final destination of t...",
+          "source": "DHL",
+          "index": 1
+        },
+        {
+          "title": "Protect yourself against scams, phishing & smishing attacks - DHL",
+          "link": "https://www.dhl.com/discover/en-nz/logistics-advice/essential-guides/protect-yourself-against-scams#:~:text=If%20you%20receive%20an%20email,are%20on%20a%20legitimate%20website.",
+          "snippet": "Dec 8, 2024 — If you receive an email that ends differently, it may not be authentic. Hover over links: Hover over links (do not clic...",
+          "source": "DHL",
+          "index": 2
+        },
+        {
+          "title": "How to recognize fraudulent email or text Report phishing or fraud",
+          "link": "https://www.dhlexpress.nl/en/helpdesk/fraude#:~:text=What%20do%20our%20messages%20always,the%20suspicious%20email%20als%20attachment.",
+          "snippet": "What do our messages always comply with? A request from DHL Express for payment of VAT/duties always contains the airwaybill/AWB-n...",
+          "source": "Dhlexpress.nl",
+          "index": 3
+        },
+        {
+          "title": "About email and text message scams - DHL eCommerce",
+          "link": "https://www.dhlecommerce.nl/en/business/knowledge-platform/news/report-phishing",
+          "snippet": "Jan 1, 2024 — How do you know if a message is actually from DHL? * You will always receive DHL emails from an email address ending i...",
+          "source": "dhlecommerce.nl",
+          "index": 4
+        },
+        {
+          "title": "Fraud Awareness - DHL - Denmark",
+          "link": "https://www.dhl.com/dk-en/home/footer/fraud-awareness.html#:~:text=Every%20day%20DHL%20receives%20many,like%20via%20mail%20/%20text%20messages.",
+          "snippet": "Every day DHL receives many inquiries about fake email and text messages, and it is not possible for us, to describe every single ...",
+          "source": "DHL",
+          "index": 5
+        },
+        {
+          "title": "Important information - DHL",
+          "link": "https://www.dhl.de/en/toolbar/footer/sicherheitshinweise.html#:~:text=Fraudulent%20text%20messages%20often%20contain,code%20(e.g.%20+235).",
+          "snippet": "Fraudulent text messages often contain a shortened URL - for example they start with https://bit.ly/ in order to conceal the targe...",
+          "source": "DHL",
+          "index": 6
+        },
+        {
+          "title": "Beware the DHL delivery message email – it could be a package scam",
+          "link": "https://ithelp.harrisburgu.edu/support/discussions/topics/44001011936",
+          "source": "Harrisburg University of Science and Technology",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGtub3cgaWYgREhMIHRleHQgaXMgcmVhbD8iLCJsayI6IkdpRm9iM2NnWkc4Z2FTQnJibTkzSUdsbUlHUm9iQ0IwWlhoMElHbHpJSEpsWVd3IiwiYnMiOiJjNDJQc1dyRFFCQkVjWHVWUzZNbVk1dTRqWDBfSUFJSldKQXFKcVJlckJWMy1MZ1R1azBrZlhELUl5Y3BDR0l3dU52aXpkc1pWYWpOTWJRb0F3cGNmTHBzaFpmakc0UTdnWTFvbUZ5dXQ5bmFUSlNkcWRLNGY1UjZWZmcwQVNVNy04MU5SQldhVVdVOXhEQS1Ucy01WG1jUDdUVXppUDZZcjBqcVhlM21Sa0x1QWdtZzhRUHFGQWtlSklNM1hfMTAtakhiRHNVU2NoTk5lc1ZxWDhScFZfcHlOa3cxUjBGTF9SQ0p4dGFwZ1hEalNXenc1RnlmNjBQMmxKYU5LLV9NTEJlXyIsImlkIjoiZmNfV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTRfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGtub3cgaWYgREhMIHRleHQgaXMgcmVhbD8iLCJsayI6IkdpRm9iM2NnWkc4Z2FTQnJibTkzSUdsbUlHUm9iQ0IwWlhoMElHbHpJSEpsWVd3IiwiYnMiOiJjNDJQc1dyRFFCQkVjWHVWUzZNbVk1dTRqWDBfSUFJSldKQXFKcVJlckJWMy1MZ1R1azBrZlhELUl5Y3BDR0l3dU52aXpkc1pWYWpOTWJRb0F3cGNmTHBzaFpmakc0UTdnWTFvbUZ5dXQ5bmFUSlNkcWRLNGY1UjZWZmcwQVNVNy04MU5SQldhVVdVOXhEQS1Ucy01WG1jUDdUVXppUDZZcjBqcVhlM21Sa0x1QWdtZzhRUHFGQWtlSklNM1hfMTAtakhiRHNVU2NoTk5lc1ZxWDhScFZfcHlOa3cxUjBGTF9SQ0p4dGFwZ1hEalNXenc1RnlmNjBQMmxKYU5LLV9NTEJlXyIsImlkIjoiZmNfV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTRfMiJ9"
+    },
+    {
+      "question": "Who delivers for DHL in the USA?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "DHL delivers packages in the USA using its own network for express international shipments and partners with USPS (United States Postal Service) for many domestic and international \"last mile\" deliveries, especially for smaller e-commerce items, while also utilizing other carriers like UPS for specific services or handoffs. Your package's final delivery depends on the service used, but expect USPS for most standard/e-commerce to local delivery or DHL Express for fast international courier service.",
+          "snippet_highlighted_words": [
+            "DHL delivers packages in the USA using its own network for express international shipments and partners with USPS (United States Postal Service)"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Who Handles Your DHL Package:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "DHL Express:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+Express&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QxccNegUImAEQAQ",
+              "snippet": "For fast, door-to-door international courier services, DHL Express uses its own dedicated network of drivers and aircraft, but may hand off to USPS for the final local delivery in the U.S.",
+              "reference_indexes": [
+                0,
+                1,
+                5
+              ]
+            },
+            {
+              "title": "DHL eCommerce:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+eCommerce&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QxccNegUImQEQAQ",
+              "snippet": "This service focuses on international e-commerce and partners extensively with local postal providers, meaning your package will likely be delivered by the USPS once it arrives in the U.S.",
+              "reference_indexes": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "title": "Partnerships:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Partnerships&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QxccNegUImwEQAQ",
+              "snippet": "DHL has various partnerships, including with UPS for some services, allowing them to use other carriers for specific international and domestic tasks.",
+              "reference_indexes": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "How to Know Who's Delivering:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Check your tracking number:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Check+your+tracking+number&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QxccNegUIrwEQAw",
+              "snippet": "The tracking information on the DHL website or app will often specify the carrier responsible for the final delivery.",
+              "snippet_links": [
+                {
+                  "text": "DHL website",
+                  "link": "https://www.dhl.com/us-en/home/express.html"
+                }
+              ],
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Service Type:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Service+Type&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QxccNegUI4gEQAw",
+              "snippet": "If it's a fast international shipment, it's DHL Express; if it's a smaller e-commerce parcel, expect USPS.",
+              "reference_indexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYZDiZlZEuwCfFcZb12n1hlnsFNcvcUEHSS7nd5CU-UtLGAht0zaOl2EpgwB_8ly8AH0fkzosCfmzzr3KDsXtBWTNQVIfes7dzhsc7epgRZg4&s&ec=121528429",
+      "references": [
+        {
+          "title": "Who delivers for DHL in USA? : r/BABYMETAL",
+          "link": "https://www.reddit.com/r/BABYMETAL/comments/8l6bwo/who_delivers_for_dhl_in_usa/",
+          "snippet": "May 22, 2018",
+          "source": "RReddit · r/BABYMETAL",
+          "index": 0
+        },
+        {
+          "title": "DHL Express - Fast. Door-to-Door. Courier Delivered - United States of ...",
+          "link": "https://www.dhl.com/us-en/home/express.html#:~:text=DHL%20Express%20%2D%20Fast.,United%20States%20of%20America",
+          "snippet": "DHL Express - Fast. Door-to-Door. Courier Delivered - United States of America. You are in United States of America. Search. Unite...",
+          "source": "DHL",
+          "index": 1
+        },
+        {
+          "title": "Domestic Shipping Service - DHL eCommerce",
+          "link": "https://www.dhl.com/us-en/home/ecommerce/shipping-services/domestic-shipping-services.html#:~:text=Domestic%20Shipping%20Services&text=Through%20our%20expedited%20shipping%20process,balance%20speed%20and%20cost%2Deffectively.&text=Across%20the%20U.S.",
+          "snippet": "Domestic Shipping Services. Through our expedited shipping process and Workshare partnership with the United States Postal Service...",
+          "source": "DHL",
+          "index": 2
+        },
+        {
+          "title": "DHL eCommerce Tracking and Shipment Status FAQ",
+          "link": "https://www.dhl.com/us-en/home/customer-service/ecommerce-tracking-faq.html#:~:text=Who%20will%20deliver%20my%20DHL,deliver%20shipments%20on%20your%20behalf.",
+          "snippet": "Who will deliver my DHL eCommerce shipment? We partner with 220 postal providers around the world, which deliver shipments on your...",
+          "source": "DHL",
+          "index": 3
+        },
+        {
+          "title": "DHL vs. USPS for eCommerce Shipping - Easyship",
+          "link": "https://www.easyship.com/blog/dhl-vs-usps#:~:text=Does%20DHL%20transfer%20packages%20to,postal%20delivery%20varies%20by%20country.",
+          "snippet": "Does DHL transfer packages to USPS? Yes, DHL will transfer your package to the local postal service. In the US, that's the USPS. H...",
+          "source": "Easyship",
+          "index": 4
+        },
+        {
+          "title": "Journey of a shipment - How express delivery works with DHL - YouTube",
+          "link": "https://www.youtube.com/watch?t=4&v=xMa1vevj1kA",
+          "snippet": "Nov 20, 2015 — sending a shipment with DHL Express is easy. with our simpletouse shipping tools you can print out your own way bill.",
+          "source": "YouTube · DHL Express UK",
+          "index": 5
+        },
+        {
+          "title": "DHL Drop Off Locations & Services - Easyship",
+          "link": "https://www.easyship.com/blog/dhl-locations-services#:~:text=DHL%20Authorized%20Shipping%20Centers&text=(UPS%20has%20a%20partnership%20agreement,and%20accept%20DHL%20drop%2Doffs.",
+          "snippet": "DHL Authorized Shipping Centers (UPS has a partnership agreement with DHL to partially handle international shipments originating ...",
+          "source": "Easyship",
+          "index": 6
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IldobyBkZWxpdmVycyBmb3IgREhMIGluIHRoZSBVU0E/IiwibGsiOiJHaDkzYUc4Z1pHVnNhWFpsY25NZ1ptOXlJR1JvYkNCcGJpQjBhR1VnZFhOaCIsImJzIjoiYzQyUHNXckRRQkJFY1h1VlM2TW1ZNXU0algwX0lBSUpXSkFxSnFSZXJCVjMtTGdUdWswa2ZYRC1JeWNwQ0dJd3VOdml6ZHNaVmFqTk1iUW9Bd3BjZkxwc2haZmpHNFE3Z1kxb21GeXV0OW5hVEpTZHFkSzRmNVI2VmZnMEFTVTctODFOUkJXYVVXVTl4REEtVHMtNVhtY1A3VFV6aVA2WXIwanFYZTNtUmtMdUFnbWc4UVBxRkFrZUpJTTNYXzEwLWpIYkRzVVNjaE5OZXNWcVg4UnBWX3B5Tmt3MVIwRkxfUkNKeHRhcGdYRGpTV3p3NUZ5ZjYwUDJsSmFOSy1fTUxCZV8iLCJpZCI6ImZjX1d0T01hYkNyR0x2WDVOb1B5NmZPOEE0XzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IldobyBkZWxpdmVycyBmb3IgREhMIGluIHRoZSBVU0E%2FIiwibGsiOiJHaDkzYUc4Z1pHVnNhWFpsY25NZ1ptOXlJR1JvYkNCcGJpQjBhR1VnZFhOaCIsImJzIjoiYzQyUHNXckRRQkJFY1h1VlM2TW1ZNXU0algwX0lBSUpXSkFxSnFSZXJCVjMtTGdUdWswa2ZYRC1JeWNwQ0dJd3VOdml6ZHNaVmFqTk1iUW9Bd3BjZkxwc2haZmpHNFE3Z1kxb21GeXV0OW5hVEpTZHFkSzRmNVI2VmZnMEFTVTctODFOUkJXYVVXVTl4REEtVHMtNVhtY1A3VFV6aVA2WXIwanFYZTNtUmtMdUFnbWc4UVBxRkFrZUpJTTNYXzEwLWpIYkRzVVNjaE5OZXNWcVg4UnBWX3B5Tmt3MVIwRkxfUkNKeHRhcGdYRGpTV3p3NUZ5ZjYwUDJsSmFOSy1fTUxCZV8iLCJpZCI6ImZjX1d0T01hYkNyR0x2WDVOb1B5NmZPOEE0XzIifQ%3D%3D"
+    },
+    {
+      "question": "How do I talk to a real person at DHL?",
+      "type": "featured_snippet",
+      "snippet": "To track a package, get a rate quote, or answer frequently asked DHL shipping questions, save the DHL Express number in your phone: 1-480-418-5011.",
+      "title": "Contact DHL Express | Customer Service & Support",
+      "link": "https://www.dhl.com/discover/en-us/contact#:~:text=To%20track%20a%20package%2C%20get,%2D480%2D418%2D5011.",
+      "displayed_link": "https://www.dhl.com › discover › en-us › contact",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT64RSf28oeXRjpZDH0UizoeOUbirNDkPulVuHVyyBjN81Twh8IO4LUAGitcwXsVE76uTWUqhFoHWb5-m-x_9dZvXO7JjWh&s&ec=121528429",
+      "source_logo": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-NXBj5TlEsZ50h71qayCtRmYlue2L7fwxmGCcEUEz6Q.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIHRhbGsgdG8gYSByZWFsIHBlcnNvbiBhdCBESEw/IiwibGsiOiJjNU5TenNndlZ5akpWeWhKek1rRzBZa0tSYW1KT1FvRnFVWEYtWGtLaVNVS0tSazVBQSIsImJzIjoiYzQyUHNXckRRQkJFY1h1VlM2TW1ZNXU0algwX0lBSUpXSkFxSnFSZXJCVjMtTGdUdWswa2ZYRC1JeWNwQ0dJd3VOdml6ZHNaVmFqTk1iUW9Bd3BjZkxwc2haZmpHNFE3Z1kxb21GeXV0OW5hVEpTZHFkSzRmNVI2VmZnMEFTVTctODFOUkJXYVVXVTl4REEtVHMtNVhtY1A3VFV6aVA2WXIwanFYZTNtUmtMdUFnbWc4UVBxRkFrZUpJTTNYXzEwLWpIYkRzVVNjaE5OZXNWcVg4UnBWX3B5Tmt3MVIwRkxfUkNKeHRhcGdYRGpTV3p3NUZ5ZjYwUDJsSmFOSy1fTUxCZV8iLCJpZCI6ImZjX1d0T01hYkNyR0x2WDVOb1B5NmZPOEE0XzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIHRhbGsgdG8gYSByZWFsIHBlcnNvbiBhdCBESEw%2FIiwibGsiOiJjNU5TenNndlZ5akpWeWhKek1rRzBZa0tSYW1KT1FvRnFVWEYtWGtLaVNVS0tSazVBQSIsImJzIjoiYzQyUHNXckRRQkJFY1h1VlM2TW1ZNXU0algwX0lBSUpXSkFxSnFSZXJCVjMtTGdUdWswa2ZYRC1JeWNwQ0dJd3VOdml6ZHNaVmFqTk1iUW9Bd3BjZkxwc2haZmpHNFE3Z1kxb21GeXV0OW5hVEpTZHFkSzRmNVI2VmZnMEFTVTctODFOUkJXYVVXVTl4REEtVHMtNVhtY1A3VFV6aVA2WXIwanFYZTNtUmtMdUFnbWc4UVBxRkFrZUpJTTNYXzEwLWpIYkRzVVNjaE5OZXNWcVg4UnBWX3B5Tmt3MVIwRkxfUkNKeHRhcGdYRGpTV3p3NUZ5ZjYwUDJsSmFOSy1fTUxCZV8iLCJpZCI6ImZjX1d0T01hYkNyR0x2WDVOb1B5NmZPOEE0XzIifQ%3D%3D"
+    },
+    {
+      "question": "Is DHL the cheapest way to ship internationally?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "No, DHL is generally not the absolute cheapest for all international shipping, but it's often the best value for fast, reliable, small-to-medium international packages, especially to Europe/Asia; however, the USPS (Postal Service) is usually cheaper for lightweight items, while other couriers like FedEx/UPS can sometimes beat DHL on specific routes or discounts, making a price comparison essential. The cheapest option depends heavily on package size, weight, destination, and speed needed, with DHL often cheaper than FedEx/UPS for international, but more expensive than USPS for light parcels.",
+          "snippet_links": [
+            {
+              "text": "USPS (Postal Service)",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=USPS+(Postal+Service)&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QxccNegQIbBAB"
+            },
+            {
+              "text": "FedEx/UPS can sometimes beat DHL",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=FedEx/UPS+can+sometimes+beat+DHL&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QxccNegQIbBAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "No, DHL is generally not the absolute cheapest for all international shipping"
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "When DHL is a strong contender (often cheaper than FedEx/UPS):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Speed & Reliability: DHL Express offers fast, reliable 1-3 day delivery globally, with strong tracking and customs expertise, especially good for business needs."
+            },
+            {
+              "snippet": "Emerging Markets: DHL has a strong network in Europe, Asia, and developing nations."
+            },
+            {
+              "snippet": "Small/Medium Packages: It's frequently more competitive for these than UPS or FedEx for international."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "When DHL might NOT be cheapest:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Lightweight Items:",
+              "snippet": "USPS (Priority Mail International or First Class International) is almost always cheaper for small, light packages."
+            },
+            {
+              "title": "Specific Routes:",
+              "snippet": "FedEx or UPS might offer better rates or faster service for certain countries."
+            },
+            {
+              "title": "Heavier Shipments:",
+              "snippet": "Large, heavy items might find better deals with freight services or specific courier discounts."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "How to find the actual cheapest:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Use Comparison Tools:",
+              "snippet": "Websites like Easyship or ShipStation let you compare rates from DHL, USPS, FedEx, and UPS side-by-side.",
+              "snippet_links": [
+                {
+                  "text": "Easyship",
+                  "link": "https://www.easyship.com/blog/what-s-the-cheapest-way-to-ship-internationally"
+                },
+                {
+                  "text": "ShipStation",
+                  "link": "https://www.shipstation.com/carrier-services"
+                }
+              ]
+            },
+            {
+              "title": "Check USPS:",
+              "snippet": "Always get a quote from USPS for international, especially if your item is under a pound or two."
+            },
+            {
+              "title": "Consider Service Levels:",
+              "snippet": "Compare DHL Express (fast) with DHL Parcel (slower, cheaper) or USPS Priority vs. First Class."
+            }
+          ]
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IklzIERITCB0aGUgY2hlYXBlc3Qgd2F5IHRvIHNoaXAgaW50ZXJuYXRpb25hbGx5PyIsImxrIjoiR2k5cGN5QmthR3dnZEdobElHTm9aV0Z3WlhOMElIZGhlU0IwYnlCemFHbHdJR2x1ZEdWeWJtRjBhVzl1WVd4c2VRIiwiYnMiOiJjNDJQc1dyRFFCQkVjWHVWUzZNbVk1dTRqWDBfSUFJSldKQXFKcVJlckJWMy1MZ1R1azBrZlhELUl5Y3BDR0l3dU52aXpkc1pWYWpOTWJRb0F3cGNmTHBzaFpmakc0UTdnWTFvbUZ5dXQ5bmFUSlNkcWRLNGY1UjZWZmcwQVNVNy04MU5SQldhVVdVOXhEQS1Ucy01WG1jUDdUVXppUDZZcjBqcVhlM21Sa0x1QWdtZzhRUHFGQWtlSklNM1hfMTAtakhiRHNVU2NoTk5lc1ZxWDhScFZfcHlOa3cxUjBGTF9SQ0p4dGFwZ1hEalNXenc1RnlmNjBQMmxKYU5LLV9NTEJlXyIsImlkIjoiZmNfV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTRfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU09HWlpiRll6T0ZOek9FSXpZbTlwVHpWNE5sZEVaWGRZVVRkdVRVNHRjRTFmT1c5YWFrNXpiVGRrZGsxUmNEUlJSR1pZUVZwRU56SkxWRmh1VVhFemFVdDFaRkZQTWxoelFVNXBhamQwY1VwMFpWUnhSVkIwTTNOUVp4SVhWM1JQVFdGaVEzSkhUSFpZTlU1dlVIazJaazg0UVRRYUlrRktTMHhHYlVzM1VXZDVZVnB5WVdSNVVHdHpXbE5QV0dSSVdXcFFUbFJxTjFFIiwiZmN2IjoiMyIsImVpIjoiV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTQiLCJxYyI6IkNoZHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR1JvYkJBQWZleGZTejgiLCJxdWVzdGlvbiI6IklzIERITCB0aGUgY2hlYXBlc3Qgd2F5IHRvIHNoaXAgaW50ZXJuYXRpb25hbGx5PyIsImxrIjoiR2k5cGN5QmthR3dnZEdobElHTm9aV0Z3WlhOMElIZGhlU0IwYnlCemFHbHdJR2x1ZEdWeWJtRjBhVzl1WVd4c2VRIiwiYnMiOiJjNDJQc1dyRFFCQkVjWHVWUzZNbVk1dTRqWDBfSUFJSldKQXFKcVJlckJWMy1MZ1R1azBrZlhELUl5Y3BDR0l3dU52aXpkc1pWYWpOTWJRb0F3cGNmTHBzaFpmakc0UTdnWTFvbUZ5dXQ5bmFUSlNkcWRLNGY1UjZWZmcwQVNVNy04MU5SQldhVVdVOXhEQS1Ucy01WG1jUDdUVXppUDZZcjBqcVhlM21Sa0x1QWdtZzhRUHFGQWtlSklNM1hfMTAtakhiRHNVU2NoTk5lc1ZxWDhScFZfcHlOa3cxUjBGTF9SQ0p4dGFwZ1hEalNXenc1RnlmNjBQMmxKYU5LLV9NTEJlXyIsImlkIjoiZmNfV3RPTWFiQ3JHTHZYNU5vUHk2Zk84QTRfMiJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "UBloq3icxZXfkrI2FMCv-yDlZr8VcJFPd4bpBARERcX_7g2DASICooCiveu7tC_Vp2lAVHB1OzvTmR6HEHJOzklOfjn-8afnbNy_f_lrFcfb6J0kkySpoCBAnlWBgU8a0WkDSTvwohCufjsduDcCRhxFWA43i_uqsRRCuXuY13rB4MTa_TpgiGwKpy-NyFpjj8d1ROokbtxf35r4oxJVrE1FoYxx190ba7FeqVJ0o9InDR8bgP9cRPwoCm4kAQhlFY8fLWufiCZmU3ilOChcvF5ExgGyIJ2zq84jTwKOlM5zEUgGepX_Xbuo0L3tqBCKT83E9ir9UICm3Ns-XP3Zo_RY-TCmeNkQkw98DnRdkqjm3SD136yDazb6Z9_nqE0EXEUEeb5w20IqbPbFoQaeCC8CXgbWqHUUnplkIs2k8RRR2CVpIswMRS5D_KJJB65g1gmjFCVh3KACyW6GM7fjyK6puk44hZv5vubEB_241ki4xHZeYJiWqa906kcGLYyu1EZFav36q7xdnJjpPql0Kzx9RTY7_HJK8U7uYftKnp1T5qSNE3313krSdnuzYADvFPgU83w_QPaiz-WMLCieRhHqbNaoNNy8pyaPoYEFkPO-WjpdAeT-Mcj452pAzG-4XNikmmYPCdhSSkMhoJY8XCTzhBQN215WlXVqZzU6O8UXrceAYzrSxn7TO9_MNpotMBBAGX75tukIb1A5I_ttmfyLXgQXRu-QK6IqevG4zTIzxRsMd_IO1lnDcGqD-uggJzmagb_8RkWF_we8hXorCJ_h1b6CVxOFr-ptfjS3ejvMvjugoMxFy-G91dvkospXc4N3dIV39LDeluDlwRfw8s_gRZ_gFcvwKs_hFdUrvDj4ulRvs0uQLqkA77fr7fwb9TZj2Dq_ysV3v0ZPi3DrpyObACpbJEpvwoqdH6WfMrtoTejegyJs-_G7YXo_dMd856vt-GQSOy6wbQc6hveSWMvIia2XwH5ptrqE74UBRxmsW-1UT_auKjBBZ27R1qscLRzzOB5LixrF71mr3x3qm4_GZKKEw71bba0-2i20U_ryUNIkloXeZGgvPpIPbSGqrIr_Jcb7huTt5Vc7sLrMYDAe9BDS3MjvhKpkbhbOdOqAhUvrse6vZ7WEpxJjt92Ya6b9ISfZuiJO7Hi1bZs5LKca4RtmZHE04YeQwwlnEOhpYIYABICIoKFb0YGrLVnTNiBtN-BbtWZCwkfxacsxNBFtQo7-B-pNwj4",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=UBloq3icxZXfkrI2FMCv-yDlZr8VcJFPd4bpBARERcX_7g2DASICooCiveu7tC_Vp2lAVHB1OzvTmR6HEHJOzklOfjn-8afnbNy_f_lrFcfb6J0kkySpoCBAnlWBgU8a0WkDSTvwohCufjsduDcCRhxFWA43i_uqsRRCuXuY13rB4MTa_TpgiGwKpy-NyFpjj8d1ROokbtxf35r4oxJVrE1FoYxx190ba7FeqVJ0o9InDR8bgP9cRPwoCm4kAQhlFY8fLWufiCZmU3ilOChcvF5ExgGyIJ2zq84jTwKOlM5zEUgGepX_Xbuo0L3tqBCKT83E9ir9UICm3Ns-XP3Zo_RY-TCmeNkQkw98DnRdkqjm3SD136yDazb6Z9_nqE0EXEUEeb5w20IqbPbFoQaeCC8CXgbWqHUUnplkIs2k8RRR2CVpIswMRS5D_KJJB65g1gmjFCVh3KACyW6GM7fjyK6puk44hZv5vubEB_241ki4xHZeYJiWqa906kcGLYyu1EZFav36q7xdnJjpPql0Kzx9RTY7_HJK8U7uYftKnp1T5qSNE3313krSdnuzYADvFPgU83w_QPaiz-WMLCieRhHqbNaoNNy8pyaPoYEFkPO-WjpdAeT-Mcj452pAzG-4XNikmmYPCdhSSkMhoJY8XCTzhBQN215WlXVqZzU6O8UXrceAYzrSxn7TO9_MNpotMBBAGX75tukIb1A5I_ttmfyLXgQXRu-QK6IqevG4zTIzxRsMd_IO1lnDcGqD-uggJzmagb_8RkWF_we8hXorCJ_h1b6CVxOFr-ptfjS3ejvMvjugoMxFy-G91dvkospXc4N3dIV39LDeluDlwRfw8s_gRZ_gFcvwKs_hFdUrvDj4ulRvs0uQLqkA77fr7fwb9TZj2Dq_ysV3v0ZPi3DrpyObACpbJEpvwoqdH6WfMrtoTejegyJs-_G7YXo_dMd856vt-GQSOy6wbQc6hveSWMvIia2XwH5ptrqE74UBRxmsW-1UT_auKjBBZ27R1qscLRzzOB5LixrF71mr3x3qm4_GZKKEw71bba0-2i20U_ryUNIkloXeZGgvPpIPbSGqrIr_Jcb7huTt5Vc7sLrMYDAe9BDS3MjvhKpkbhbOdOqAhUvrse6vZ7WEpxJjt92Ya6b9ISfZuiJO7Hi1bZs5LKca4RtmZHE04YeQwwlnEOhpYIYABICIoKFb0YGrLVnTNiBtN-BbtWZCwkfxacsxNBFtQo7-B-pNwj4"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "DHL Home - Global Logistics and International Shipping ...",
+      "link": "https://www.dhl.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dhl.com/&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QFnoECA4QAQ",
+      "displayed_link": "https://www.dhl.com",
+      "favicon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIS-BeTe7AfODSmcsbHl4Gqg.png",
+      "snippet": "DHL is the global leader in the logistics industry. Specializing in international shipping, courier services and transportation.",
+      "snippet_highlighted_words": [
+        "DHL"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Tracking",
+            "link": "https://www.dhl.com/us-en/home/tracking.html",
+            "snippet": "International tracking of your DHL shipment: have your DHL ..."
+          },
+          {
+            "title": "Global",
+            "link": "https://www.dhl.com/global-en/home.html",
+            "snippet": "Customer Portal Logins · Digital Partners and Integrations ..."
+          },
+          {
+            "title": "Customer Service",
+            "link": "https://www.dhl.com/us-en/home/customer-service.html",
+            "snippet": "Find your contact here. Footer. Quick Links. Customer Service ..."
+          },
+          {
+            "title": "Get a Quote",
+            "link": "https://www.dhl.com/us-en/home/get-a-quote.html",
+            "snippet": "Customer Portal Logins · Strategic Partner Directory · Developer ..."
+          },
+          {
+            "title": "DHL Express",
+            "link": "https://www.dhl.com/us-en/home/express.html",
+            "snippet": "Go global with fast, reliable international express shipping ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "DHL is the global leader in the logistics industry. Specializing in international shipping, courier services and transportation.",
+          "source_info_link": "https://www.dhl.com/",
+          "icon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIUqeY0jv2-T7IS1VQke9e8I5f8njsfhHTDu1-j45En-l.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dhl.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dhl.com%2F",
+      "source": "DHL"
+    },
+    {
+      "position": 2,
+      "title": "United States of America - DHL Express",
+      "link": "https://mydhl.express.dhl/us/en/home.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mydhl.express.dhl/us/en/home.html&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QFnoECCoQAQ",
+      "displayed_link": "https://mydhl.express.dhl › ...",
+      "snippet": "Ship and track parcels with DHL Express. Get rate quotes, courier delivery services, create shipping labels, ship packages and track international shipments ...",
+      "snippet_highlighted_words": [
+        "DHL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Ship and track parcels with DHL Express. Get rate quotes, courier delivery services, create shipping labels, ship packages and track international shipments ...",
+          "source_info_link": "https://mydhl.express.dhl/us/en/home.html"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mydhl.express.dhl/us/en/home.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmydhl.express.dhl%2Fus%2Fen%2Fhome.html",
+      "source": "MyDHL.DHL.com"
+    },
+    {
+      "position": 3,
+      "title": "Welcome to MyDHL+! - DHL Express",
+      "link": "https://mydhl.express.dhl/index/en.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mydhl.express.dhl/index/en.html&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QFnoECDEQAQ",
+      "displayed_link": "https://mydhl.express.dhl › index",
+      "snippet": "MyDHL+ is your one-stop for international shipping, courier pickups and delivery by DHL Express. Ship online, get quotes, schedule pickups - visit MyDHL+.",
+      "snippet_highlighted_words": [
+        "MyDHL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "MyDHL+ is your one-stop for international shipping, courier pickups and delivery by DHL Express. Ship online, get quotes, schedule pickups - visit MyDHL+.",
+          "source_info_link": "https://mydhl.express.dhl/index/en.html"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mydhl.express.dhl/index/en.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmydhl.express.dhl%2Findex%2Fen.html",
+      "source": "MyDHL.DHL.com"
+    },
+    {
+      "position": 4,
+      "title": "DHL",
+      "link": "https://en.wikipedia.org/wiki/DHL",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/DHL&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QFnoECCwQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › DHL",
+      "favicon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIWcxRE6X6Hm3R0PAidyysqY.png",
+      "snippet": "DHL is a multinational logistics company, founded in the United States and headquartered in Bonn, Germany. It provides courier, package delivery, ...",
+      "snippet_highlighted_words": [
+        "DHL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "DHL is a multinational logistics company, founded in the United States and headquartered in Bonn, Germany. It provides courier, package delivery, ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/DHL",
+          "icon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIQzynpPd0vWJbyTDAkXNG0BARYWMBmsMU_F8565Y4Zg-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/DHL&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDHL",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 5,
+      "title": "Webtrack - Home - DHL eCommerce",
+      "link": "https://webtrack.dhlglobalmail.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://webtrack.dhlglobalmail.com/&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QFnoECC0QAQ",
+      "displayed_link": "https://webtrack.dhlglobalmail.com",
+      "favicon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIb_M-v4_O-bopKp4B1ryU6o.png",
+      "snippet": "Track a shipment, view shipment history, shipment details, or contact DHL eCommerce customer service.",
+      "snippet_highlighted_words": [
+        "DHL eCommerce"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Track a shipment, view shipment history, shipment details, or contact DHL eCommerce customer service.",
+          "source_info_link": "https://webtrack.dhlglobalmail.com/",
+          "icon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIfOdhwZKTC17t7c54qLmYMsdRuIBwu7yyvn8gzxfsU-t.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://webtrack.dhlglobalmail.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwebtrack.dhlglobalmail.com%2F",
+      "source": "DHL webtrack"
+    },
+    {
+      "position": 6,
+      "title": "DHL Express Mobile - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.dhl.exp.dhlmobile&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dcom.dhl.exp.dhlmobile%26hl%3Den_US&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QFnoECDUQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=com...",
+      "favicon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIWXPdKBQavC9y4aJHpY4aWk.png",
+      "date": "Jan 13, 2026",
+      "snippet": "The new DHL Express Mobile app lets you track your shipments and manage your deliveries all in one place. You can locate the nearest DHL ...",
+      "snippet_highlighted_words": [
+        "track your shipments and manage your deliveries"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The new DHL Express Mobile app lets you track your shipments and manage your deliveries all in one place. You can locate the nearest DHL ...",
+          "source_info_link": "https://play.google.com/store/apps/details?id=com.dhl.exp.dhlmobile&hl=en_US",
+          "icon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIVdwzWBfpphCTl7yAbiXqwQtGpIDuDsXT4CnaT2UzDta.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://play.google.com/store/apps/details?id=com.dhl.exp.dhlmobile&hl=en_US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.dhl.exp.dhlmobile%26hl%3Den_US",
+      "source": "Google Play"
+    },
+    {
+      "position": 7,
+      "title": "DHL Delivery Service - U.S. Embassy in Chile",
+      "link": "https://cl.usembassy.gov/dhl-delivery-service/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cl.usembassy.gov/dhl-delivery-service/&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4QFnoECCkQAQ",
+      "displayed_link": "https://cl.usembassy.gov › dhl-delivery-service",
+      "favicon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIUTgJq12gEo8AwjEeYfx-qA.png",
+      "snippet": "Passports and CRBAs can be delivered to you via DHL. You may request your DHL Airway Bill (AWB) by email or in person: By Email: Request your DHL Airway ...",
+      "snippet_highlighted_words": [
+        "Passports and CRBAs can be delivered to you via DHL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Passports and CRBAs can be delivered to you via DHL. You may request your DHL Airway Bill (AWB) by email or in person: By Email: Request your DHL Airway ...",
+          "source_info_link": "https://cl.usembassy.gov/dhl-delivery-service/",
+          "icon": "https://serpapi.com/searches/698cd357e22fedb004fcb7e1/images/-bocx9gFAsLc7DpqbfBXIUyC5XVQzzsV-JYfsKGk6VpGFE2fKx1MT3Zw9UOXUmUH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cl.usembassy.gov/dhl-delivery-service/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcl.usembassy.gov%2Fdhl-delivery-service%2F",
+      "source": "U.S. Embassy in Chile (.gov)"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Www DHL tracking",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Www+DHL+tracking&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAglEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Www+DHL+tracking"
+    },
+    {
+      "block_position": 1,
+      "query": "DHL tracking international",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+tracking+international&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DHL+tracking+international"
+    },
+    {
+      "block_position": 1,
+      "query": "DHL login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+login&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DHL+login"
+    },
+    {
+      "block_position": 1,
+      "query": "DHL tracking USA",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+tracking+USA&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DHL+tracking+USA"
+    },
+    {
+      "block_position": 1,
+      "query": "DHL Express USA",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+Express+USA&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DHL+Express+USA"
+    },
+    {
+      "block_position": 1,
+      "query": "DHL international tracking customer Service",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+international+tracking+customer+Service&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAgoEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DHL+international+tracking+customer+Service"
+    },
+    {
+      "block_position": 1,
+      "query": "DHL MyBill login us",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DHL+MyBill+login+us&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAgnEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DHL+MyBill+login+us"
+    },
+    {
+      "block_position": 1,
+      "query": "My DHL shipment",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=My+DHL+shipment&sa=X&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q1QJ6BAgmEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=My+DHL+shipment"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+DHL&sca_esv=5b6dfac1f9c325dc&ei=WtOMabCrGLvX5NoPy6fO8A4&start=10&sa=N&sstk=Af77f_fZqMdnCW7i28nJtCcDLl8IriScW2P81ZgtjNreKlWicuk7ZvPNoQ86qHtXI7QCcgieCHsEGAc4Yai3lr3EctR5iZgxq3cLDw&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q8NMDegQIHBAO",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+DHL&sca_esv=5b6dfac1f9c325dc&ei=WtOMabCrGLvX5NoPy6fO8A4&start=10&sa=N&sstk=Af77f_fZqMdnCW7i28nJtCcDLl8IriScW2P81ZgtjNreKlWicuk7ZvPNoQ86qHtXI7QCcgieCHsEGAc4Yai3lr3EctR5iZgxq3cLDw&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q8tMDegQIHBAE",
+      "3": "https://www.google.com/search?q=official+website+of+DHL&sca_esv=5b6dfac1f9c325dc&ei=WtOMabCrGLvX5NoPy6fO8A4&start=20&sa=N&sstk=Af77f_fZqMdnCW7i28nJtCcDLl8IriScW2P81ZgtjNreKlWicuk7ZvPNoQ86qHtXI7QCcgieCHsEGAc4Yai3lr3EctR5iZgxq3cLDw&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q8tMDegQIHBAG",
+      "4": "https://www.google.com/search?q=official+website+of+DHL&sca_esv=5b6dfac1f9c325dc&ei=WtOMabCrGLvX5NoPy6fO8A4&start=30&sa=N&sstk=Af77f_fZqMdnCW7i28nJtCcDLl8IriScW2P81ZgtjNreKlWicuk7ZvPNoQ86qHtXI7QCcgieCHsEGAc4Yai3lr3EctR5iZgxq3cLDw&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q8tMDegQIHBAI",
+      "5": "https://www.google.com/search?q=official+website+of+DHL&sca_esv=5b6dfac1f9c325dc&ei=WtOMabCrGLvX5NoPy6fO8A4&start=40&sa=N&sstk=Af77f_fZqMdnCW7i28nJtCcDLl8IriScW2P81ZgtjNreKlWicuk7ZvPNoQ86qHtXI7QCcgieCHsEGAc4Yai3lr3EctR5iZgxq3cLDw&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q8tMDegQIHBAK",
+      "6": "https://www.google.com/search?q=official+website+of+DHL&sca_esv=5b6dfac1f9c325dc&ei=WtOMabCrGLvX5NoPy6fO8A4&start=50&sa=N&sstk=Af77f_fZqMdnCW7i28nJtCcDLl8IriScW2P81ZgtjNreKlWicuk7ZvPNoQ86qHtXI7QCcgieCHsEGAc4Yai3lr3EctR5iZgxq3cLDw&ved=2ahUKEwiwwPifkdKSAxW7K1kFHcuTE-4Q8tMDegQIHBAM"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+DHL&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+DHL&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+DHL&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+DHL&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+DHL&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+DHL&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+DHL&start=50"
+    }
+  }
+}

@@ -1,0 +1,731 @@
+{
+  "search_metadata": {
+    "id": "698cd5233d40b6b422ed0939",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JO4bfHmcWkCYcgtIADP6zQ/698cd5233d40b6b422ed0939.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/JO4bfHmcWkCYcgtIADP6zQ/698cd5233d40b6b422ed0939.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:43 UTC",
+    "processed_at": "2026-02-11 19:14:43 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+automotive+industry+news&oq=Latest+automotive+industry+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/JO4bfHmcWkCYcgtIADP6zQ/698cd5233d40b6b422ed0939.html",
+    "total_time_taken": 10.72
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest automotive industry news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest automotive industry news",
+    "total_results": 370000000,
+    "time_taken_displayed": 0.45,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "middle",
+      "title": "The Official GM Website | Empowering Next-Gen Vehicles",
+      "link": "https://www.gm.com/",
+      "displayed_link": "https://www.gm.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi1ysr-ktKSAxWwtwMAHTCiARUYACICCAIQABoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMItcrK_pLSkgMVsLcDAB0wogEVEAMYASAAEgJ2VPD_BwE&cid=CAASuwHkaCe8wTvnPShaSAHSSoU4ebQKgs_qi_wKjJsByR--oWRneA1iPaRQMbUYnpJsUZROLfuTkfg7OGgwd6zpR4wOezax0uCHbdpr3siwspkaUoMSpkNhlonED6vejBOo6t-R9gY8b_uF4L5l8c_15Y4hx0fHPpfoSpjq2SXsGZVrB5gOeYTPs88tJaOnBB-zxnEICiicKdJEq6G9PUZnhEcj03D87IozySjuMe4cfW2RdehD5QLkm0-kAURP&cce=2&category=acrcp_v1_71&sig=AOD64_37DlqmNNo49_oZ6Yapyear3LJgDg&q&nis=4&adurl",
+      "description": "GM is creating vehicles for every person, purpose, and journey. From electrification to autonomous driving, we're leading the charge on innovation. Sustainability. Made to amaze. Time-tested strength.",
+      "source": "GM",
+      "sitelinks": [
+        {
+          "title": "GM Fast Charge",
+          "link": "https://gmenergy.gm.com/ev-charging/public-charging"
+        },
+        {
+          "title": "GM's Journey to Zero",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi1ysr-ktKSAxWwtwMAHTCiARUYACICCAIQBBoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMItcrK_pLSkgMVsLcDAB0wogEVEAMYASAEEgJ8a_D_BwE&cid=CAASuwHkaCe8wTvnPShaSAHSSoU4ebQKgs_qi_wKjJsByR--oWRneA1iPaRQMbUYnpJsUZROLfuTkfg7OGgwd6zpR4wOezax0uCHbdpr3siwspkaUoMSpkNhlonED6vejBOo6t-R9gY8b_uF4L5l8c_15Y4hx0fHPpfoSpjq2SXsGZVrB5gOeYTPs88tJaOnBB-zxnEICiicKdJEq6G9PUZnhEcj03D87IozySjuMe4cfW2RdehD5QLkm0-kAURP&cce=2&category=acrcp_v1_71&sig=AOD64_2ZRke1T1p1UStnS6dDK1gbDwiS0w&adurl=&q="
+        },
+        {
+          "title": "Path to Autonomous",
+          "link": "https://www.gm.com/innovation/path-to-autonomous"
+        },
+        {
+          "title": "The One for Every Drive",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi1ysr-ktKSAxWwtwMAHTCiARUYACICCAIQBRoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMItcrK_pLSkgMVsLcDAB0wogEVEAMYASAFEgLPiPD_BwE&cid=CAASuwHkaCe8wTvnPShaSAHSSoU4ebQKgs_qi_wKjJsByR--oWRneA1iPaRQMbUYnpJsUZROLfuTkfg7OGgwd6zpR4wOezax0uCHbdpr3siwspkaUoMSpkNhlonED6vejBOo6t-R9gY8b_uF4L5l8c_15Y4hx0fHPpfoSpjq2SXsGZVrB5gOeYTPs88tJaOnBB-zxnEICiicKdJEq6G9PUZnhEcj03D87IozySjuMe4cfW2RdehD5QLkm0-kAURP&cce=2&category=acrcp_v1_71&sig=AOD64_2exJd8ijE7j3qgtecUZ2JYC2C7hQ&adurl=&q="
+        },
+        {
+          "title": "GM News",
+          "link": "https://news.gm.com/home.html"
+        }
+      ]
+    }
+  ],
+  "knowledge_graph": {
+    "title": "Automotive News",
+    "type": "Newspaper",
+    "entity_type": "kp3_verticals",
+    "kgmid": "/m/05px6m2",
+    "knowledge_graph_search_link": "https://www.google.com/search?kgmid=/m/05px6m2&hl=en-US&q=Automotive+News",
+    "serpapi_knowledge_graph_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&hl=en-US&kgmid=%2Fm%2F05px6m2&num=10&q=Automotive+News",
+    "description": "Automotive News is a weekly newspaper established in 1925, written for the automotive industry, predominantly for individuals corresponding with automobile manufacturers and automotive suppliers. It is based in Detroit and owned by Crain Communications Inc. Globally, there are more than 55 editors and reporters.",
+    "source": {
+      "name": " Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Automotive_News"
+    },
+    "owner": "Crain Communications",
+    "owner_links": [
+      {
+        "text": "Crain Communications",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Crain+Communications&si=AL3DRZEaipurC9pse1xO2aCwuJWfKA_Njx1c7Qs8ap9rx81jmkT1U-kyExVFWF0CwBTFKwP7M4mIhPK3BBKSE01bCoKaFYO1Rbotavje8aIDbvrgWovc8wjE5HmQhmzMjK21jaGSpRN6t1-rYLeq6ptd9ziVi-LXXJPX-ReQV1aNLdJaUqS4EcE9qc_4jk2Bbvrof005w7ZpgUtCIWI6qP0eeyuv4Du7cA%3D%3D&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQmxN6BAgZEAI"
+      }
+    ],
+    "publisher": "Crain Communications",
+    "publisher_links": [
+      {
+        "text": "Crain Communications",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Crain+Communications&si=AL3DRZEaipurC9pse1xO2aCwuJWfKA_Njx1c7Qs8ap9rx81jmkT1U-kyExVFWF0CwBTFKwP7M4mIhPK3BBKSE01bCoKaFYO1Rbotavje8aIDbvrgWovc8wjE5HmQhmzMjK21jaGSpRN6t1-rYLeq6ptd9ziVi-LXXJPX-ReQV1aNLdJaUqS4EcE9qc_4jk2Bbvrof005w7ZpgUtCIWI6qP0eeyuv4Du7cA%3D%3D&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQmxN6BAgbEAI"
+      }
+    ],
+    "based_in": "Detroit, Michigan, U.S",
+    "based_in_links": [
+      {
+        "text": "Detroit, Michigan, U.S",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Detroit,+Michigan,+U.S&stick=H4sIAAAAAAAAAONgVuLQz9U3MEopSV_EKuaSWlKUn1mio-CbmZyRmZ6Yp6MQqhcMAJcDg5IlAAAA&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQmxN6BAgdEAI"
+      }
+    ],
+    "first_issue": "August 27, 1925; 100 years ago (as Automotive Daily News)",
+    "issn": "0005-1551"
+  },
+  "related_questions": [
+    {
+      "question": "What is happening with the car market right now?",
+      "type": "featured_snippet",
+      "snippet": "The average transaction price for new cars was more than 29% higher and 35% higher compared to 3-year-old used cars in April 2025 than in April 2020, according to Edmunds sales data. However, dealers appeared to be offering some discounts to try and get new cars off the lots.",
+      "title": "Are new cars becoming a luxury item in America? - Fox Business",
+      "date": "Jan 30, 2026",
+      "link": "https://www.foxbusiness.com/lifestyle/new-cars-becoming-luxury-item-america#:~:text=The%20average%20transaction%20price%20for%20new%20cars%20was%20more%20than,according%20to%20Edmunds%20sales%20data.&text=However%2C%20dealers%20appeared%20to%20be,new%20cars%20off%20the%20lots.",
+      "displayed_link": "https://www.foxbusiness.com › lifestyle › new-cars-beco...",
+      "source_logo": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/eo8jZ8P5eJMZ1jObMcPgjN54X3tN0keJGT8WVw0lll8.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBoYXBwZW5pbmcgd2l0aCB0aGUgY2FyIG1hcmtldCByaWdodCBub3c/IiwibGsiOiJHaTkzYUdGMElHbHpJR2hoY0hCbGJtbHVaeUIzYVhSb0lIUm9aU0JqWVhJZ2JXRnlhMlYwSUhKcFoyaDBJRzV2ZHciLCJicyI6ImM1MlFQUXJDUUJCR3NkM0tSZ2lwQm4td01iaEdEVmpsQURtQTlXclc3S0xaRFpPSnF6ZnhURlllU1NNSThhX1FjajdlNDhFd3hmaFNDUUpkZ2hKRklZMDJHVGhOQ2toSldBdUVYT0JXRXFET0ZJR3hMdlpPU1RqeHgtNDNqYVVzZXBScXhzZ0R3VXBudDZOMnRibXZvaUtiVzlKN2VWdlNxaVE4eHQ1NUZBNzl3YnZ3QVdiSTVzM0t1a0tVaHFBa1FSTHM1bnZrMGdramYtYi1jRm5DZXMzbWxBY1JEeFljc05wSjJGaXNfMUhHWWRfdnVpY01JZzZ2V0x0MUJRIiwiaWQiOiJmY19MZFdNYWJud0M2cW5xdHNQcmNmYm9BMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBoYXBwZW5pbmcgd2l0aCB0aGUgY2FyIG1hcmtldCByaWdodCBub3c%2FIiwibGsiOiJHaTkzYUdGMElHbHpJR2hoY0hCbGJtbHVaeUIzYVhSb0lIUm9aU0JqWVhJZ2JXRnlhMlYwSUhKcFoyaDBJRzV2ZHciLCJicyI6ImM1MlFQUXJDUUJCR3NkM0tSZ2lwQm4td01iaEdEVmpsQURtQTlXclc3S0xaRFpPSnF6ZnhURlllU1NNSThhX1FjajdlNDhFd3hmaFNDUUpkZ2hKRklZMDJHVGhOQ2toSldBdUVYT0JXRXFET0ZJR3hMdlpPU1RqeHgtNDNqYVVzZXBScXhzZ0R3VXBudDZOMnRibXZvaUtiVzlKN2VWdlNxaVE4eHQ1NUZBNzl3YnZ3QVdiSTVzM0t1a0tVaHFBa1FSTHM1bnZrMGdramYtYi1jRm5DZXMzbWxBY1JEeFljc05wSjJGaXNfMUhHWWRfdnVpY01JZzZ2V0x0MUJRIiwiaWQiOiJmY19MZFdNYWJud0M2cW5xdHNQcmNmYm9BMF8xIn0%3D"
+    },
+    {
+      "question": "What is the next big thing in the automotive industry?",
+      "type": "featured_snippet",
+      "snippet": "By 2030, the automotive industry is expected to be dominated by electric and autonomous vehicles. Experts forecast that autonomous driving technologies, particularly Levels 3 and 4, will become widespread, offering enhanced safety, comfort, and driving convenience.",
+      "title": "The Next Big Thing in Automotive: How the Industry is Accelerating ...",
+      "date": "Jan 8, 2026",
+      "link": "https://www.sunsethillssubaru.com/blogs/4580/the-next-big-thing-in-automotive-how-the-industry-is-accelerating-into-the-future/#:~:text=By%202030%2C%20the%20automotive%20industry,%2C%20comfort%2C%20and%20driving%20convenience.",
+      "displayed_link": "https://www.sunsethillssubaru.com › blogs › the-next-big...",
+      "source_logo": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/eo8jZ8P5eJMZ1jObMcPgjK_MZjWpW77YQxLkYmcq4dk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbmV4dCBiaWcgdGhpbmcgaW4gdGhlIGF1dG9tb3RpdmUgaW5kdXN0cnk/IiwibGsiOiJHaVZ1WlhoMElHSnBaeUIwYUdsdVp5QnBiaUJoZFhSdmJXOTBhWFpsSUdsdVpIVnpkSEo1IiwiYnMiOiJjNTJRUFFyQ1FCQkdzZDNLUmdpcEJuLXdNYmhHRFZqbEFEbUE5V3JXN0tMWkRaT0pxemZ4VEZZZVNTTUk4YV9RY2o3ZTQ4RXd4ZmhTQ1FKZGdoSkZJWTAyR1RoTkNraEpXQXVFWE9CV0VxRE9GSUd4THZaT1NUanh4LTQzamFVc2VwUnF4c2dEd1VwbnQ2TjJ0Ym12b2lLYlc5SjdlVnZTcWlROHh0NTVGQTc5d2J2d0FXYkk1czNLdWtLVWhxQWtRUkxzNW52azBna2pmLWItY0ZuQ2VzM21sQWNSRHhZY3NOcEoyRmlzXzFIR1lkX3Z1aWNNSWc2dldMdDFCUSIsImlkIjoiZmNfTGRXTWFibndDNnFucXRzUHJjZmJvQTBfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbmV4dCBiaWcgdGhpbmcgaW4gdGhlIGF1dG9tb3RpdmUgaW5kdXN0cnk%2FIiwibGsiOiJHaVZ1WlhoMElHSnBaeUIwYUdsdVp5QnBiaUJoZFhSdmJXOTBhWFpsSUdsdVpIVnpkSEo1IiwiYnMiOiJjNTJRUFFyQ1FCQkdzZDNLUmdpcEJuLXdNYmhHRFZqbEFEbUE5V3JXN0tMWkRaT0pxemZ4VEZZZVNTTUk4YV9RY2o3ZTQ4RXd4ZmhTQ1FKZGdoSkZJWTAyR1RoTkNraEpXQXVFWE9CV0VxRE9GSUd4THZaT1NUanh4LTQzamFVc2VwUnF4c2dEd1VwbnQ2TjJ0Ym12b2lLYlc5SjdlVnZTcWlROHh0NTVGQTc5d2J2d0FXYkk1czNLdWtLVWhxQWtRUkxzNW52azBna2pmLWItY0ZuQ2VzM21sQWNSRHhZY3NOcEoyRmlzXzFIR1lkX3Z1aWNNSWc2dldMdDFCUSIsImlkIjoiZmNfTGRXTWFibndDNnFucXRzUHJjZmJvQTBfMSJ9"
+    },
+    {
+      "question": "What is the current state of the automotive industry?",
+      "type": "featured_snippet",
+      "snippet": "Has the Automobile & Light Duty Motor Vehicle Manufacturing industry in the United States grown or declined over the past 5 years? The market size of the Automobile & Light Duty Motor Vehicle Manufacturing industry in the United States has been growing at a CAGR of 2.3 % between 2021 and 2026.",
+      "title": "Automobile & Light Duty Motor Vehicle Manufacturing in the US - IBISWorld",
+      "link": "https://www.ibisworld.com/united-states/industry/automobile-light-duty-motor-vehicle-manufacturing/815/#:~:text=Has%20the%20Automobile%20%26%20Light%20Duty,2.3%20%25%20between%202021%20and%202026.",
+      "displayed_link": "https://www.ibisworld.com › united-states › industry › au...",
+      "source_logo": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/eo8jZ8P5eJMZ1jObMcPgjJuYTQou4OUfZWPjE02jwM4.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgY3VycmVudCBzdGF0ZSBvZiB0aGUgYXV0b21vdGl2ZSBpbmR1c3RyeT8iLCJsayI6ImM1TXlLYzlJTEZISUxGWW95VWhWU0M0dEtrck5LMUVvTGtrc1NWWElUd01MSnBhVzVPZm1sMlNXcFNwazVxV1VGcGNVVlFJQSIsImJzIjoiYzUyUVBRckNRQkJHc2QzS1JnaXBCbi13TWJoR0RWamxBRG1BOVdyVzdLTFpEWk9KcXpmeFRGWWVTU01JOGFfUWNqN2U0OEV3eGZoU0NRSmRnaEpGSVkwMkdUaE5Da2hKV0F1RVhPQldFcURPRklHeEx2Wk9TVGp4eC00M2phVXNlcFJxeHNnRHdVcG50Nk4ydGJtdm9pS2JXOUo3ZVZ2U3FpUTh4dDU1RkE3OXdidndBV2JJNXMzS3VrS1VocUFrUVJMczVudmswZ2tqZi1iLWNGbkNlczNtbEFjUkR4WWNzTnBKMkZpc18xSEdZZF92dWljTUlnNnZXTHQxQlEiLCJpZCI6ImZjX0xkV01hYm53QzZxbnF0c1ByY2Zib0EwXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgY3VycmVudCBzdGF0ZSBvZiB0aGUgYXV0b21vdGl2ZSBpbmR1c3RyeT8iLCJsayI6ImM1TXlLYzlJTEZISUxGWW95VWhWU0M0dEtrck5LMUVvTGtrc1NWWElUd01MSnBhVzVPZm1sMlNXcFNwazVxV1VGcGNVVlFJQSIsImJzIjoiYzUyUVBRckNRQkJHc2QzS1JnaXBCbi13TWJoR0RWamxBRG1BOVdyVzdLTFpEWk9KcXpmeFRGWWVTU01JOGFfUWNqN2U0OEV3eGZoU0NRSmRnaEpGSVkwMkdUaE5Da2hKV0F1RVhPQldFcURPRklHeEx2Wk9TVGp4eC00M2phVXNlcFJxeHNnRHdVcG50Nk4ydGJtdm9pS2JXOUo3ZVZ2U3FpUTh4dDU1RkE3OXdidndBV2JJNXMzS3VrS1VocUFrUVJMczVudmswZ2tqZi1iLWNGbkNlczNtbEFjUkR4WWNzTnBKMkZpc18xSEdZZF92dWljTUlnNnZXTHQxQlEiLCJpZCI6ImZjX0xkV01hYm53QzZxbnF0c1ByY2Zib0EwXzEifQ%3D%3D"
+    },
+    {
+      "question": "What is the 30-60-90 rule for cars?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The 30-60-90 rule for cars is a guideline for major preventive maintenance milestones at 30,000, 60,000, and 90,000 miles, focusing on inspecting and replacing key parts like filters, fluids, belts, and spark plugs to prevent costly breakdowns, maintain performance, and extend the vehicle's life, though always check your owner's manual for specific needs.",
+          "snippet_highlighted_words": [
+            "a guideline for major preventive maintenance milestones at 30,000, 60,000, and 90,000 miles"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "At 30,000 Miles (Light Service)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Oil & Filter Change: Standard service."
+            },
+            {
+              "snippet": "Fluid Check/Flush: Coolant, brake fluid, transmission fluid, power steering."
+            },
+            {
+              "snippet": "Filter Replacement: Engine air filter, cabin air filter, fuel filter."
+            },
+            {
+              "snippet": "Brakes: Inspection."
+            },
+            {
+              "snippet": "Tires: Rotation, pressure check, tread wear."
+            },
+            {
+              "snippet": "Belts & Hoses: Inspection for wear.",
+              "reference_indexes": [
+                1,
+                2,
+                3,
+                4,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "At 60,000 Miles (Medium Service)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "All 30k services, plus:"
+            },
+            {
+              "snippet": "Spark Plugs: Inspection or replacement."
+            },
+            {
+              "snippet": "Transmission Fluid: Change."
+            },
+            {
+              "snippet": "Serpentine Belt: Inspection/replacement."
+            },
+            {
+              "snippet": "Suspension & Steering: Thorough inspection.",
+              "reference_indexes": [
+                1,
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "At 90,000 Miles (Heavy Service)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "All 30k & 60k services, plus:"
+            },
+            {
+              "snippet": "Timing Belt: Replacement (if applicable, critical to prevent engine failure).",
+              "snippet_links": [
+                {
+                  "text": "Timing Belt",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Timing+Belt&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQxccNegUIogEQAQ"
+                }
+              ]
+            },
+            {
+              "snippet": "Cooling System: Flush and refill."
+            },
+            {
+              "snippet": "Water Pump: Inspection."
+            },
+            {
+              "snippet": "Fuel System: Cleaning."
+            },
+            {
+              "snippet": "Battery: Check or replace.",
+              "reference_indexes": [
+                1,
+                5,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Why it Matters"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Prevents Breakdowns: Catches small issues before they become major repairs."
+            },
+            {
+              "snippet": "Protects Warranty: Keeps your warranty valid."
+            },
+            {
+              "snippet": "Extends Life: Keeps the car running efficiently and longer."
+            },
+            {
+              "snippet": "Boosts Resale Value: A full service history increases value.",
+              "reference_indexes": [
+                0,
+                2,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Important Note: The 30-60-90 rule is a general guide; your car's owner's manual provides the definitive maintenance schedule, which can vary by make, model, and driving conditions.",
+          "reference_indexes": [
+            6
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNge7QMOQkPGZnjQM7bqm86cLK-dDS2691DfS_2qsjTiQjaJ0M3dZjY7y9&s",
+      "references": [
+        {
+          "title": "What is the 30-60-90 Rule for Car Repair and Maintenance?",
+          "link": "https://blueroseauto.com/blog/30-60-90-car-maintenance-rule-guide/#:~:text=If%20you%20own%20a%20car,care%20instead%20of%20reactive%20repairs.",
+          "snippet": "If you own a car, you've probably heard about scheduled maintenance or service intervals. One of the most common and reliable syst...",
+          "source": "Blue Rose Auto",
+          "index": 0
+        },
+        {
+          "title": "What Is the 30/60/90 Rule? - Monkey Wrenches Inc.",
+          "link": "https://www.monkeyauto.com/blog/what-is-the-30-60-90-rule",
+          "snippet": "Feb 28, 2022",
+          "source": "Monkey Wrenches Inc.",
+          "index": 1
+        },
+        {
+          "title": "Prevent costly breakdowns before they happen Extend your vehicle's ...",
+          "link": "https://www.facebook.com/photo.php?fbid=1396836485784497&id=100063744752398&set=a.376703671131122#:~:text=Chuck's%20%2D%20What%20is%20the%2030,five%20times%20more%20later%20on.",
+          "snippet": "Oct 20, 2025 — Chuck's - What is the 30-60-90 rule for cars? The 30-60-90 rule for cars refers to a preventive maintenance schedule d...",
+          "source": "Facebook · Chuck's Garage",
+          "index": 2
+        },
+        {
+          "title": "What Is The 30-60-90 Rule For Cars? • Byrd Automotive Repair",
+          "link": "https://www.byrdautomotive.com/what-is-the-30-60-90-rule-for-cars/#:~:text=Can%20I%20Delay%20Maintenance%20If,90%20schedule%20avoids%20that%20risk.",
+          "snippet": "Oct 2, 2025 — Can I Delay Maintenance If My Car Seems Fine? Delaying often makes repairs more expensive later. For example, worn brak...",
+          "source": "Byrd Automotive",
+          "index": 3
+        },
+        {
+          "title": "What Is the 30/60/90 Rule For Cars - Honest Mechanix",
+          "link": "https://www.honestmechanix.net/post/what-is-the-30-60-90-rule-for-cars#:~:text=Oil%20and%20filter%20change,Suspension%20and%20steering%20checks",
+          "snippet": "Dec 19, 2025 — Oil and filter change. Tire rotation and pressure check. Replacement of air, cabin, or fuel filters. Spark plug inspec...",
+          "source": "Honest Mechanix Auto Repair",
+          "index": 4
+        },
+        {
+          "title": "Key Maintenance Tasks at 30, 60, 90, and 120 Thousand Miles",
+          "link": "https://www.morinbros.com/blog/key-maintenance-tasks-at-30-60-90-and-120-thousand-miles",
+          "snippet": "Sep 27, 2024",
+          "source": "Morin Brothers Automotive",
+          "index": 5
+        },
+        {
+          "title": "Does The 30-60-90 Rule For Car Maintenance Actually Make Sense?",
+          "link": "https://www.jalopnik.com/2031332/does-30-60-90-rule-for-car-maintenance-make-sense/#:~:text=Plus%2C%20synthetic%20oil%20lifespans%20and,roadmap%20rather%20than%20something%20mandatory.",
+          "snippet": "Nov 25, 2025 — Plus, synthetic oil lifespans and improved metallurgy have stretched service intervals far beyond what older mileage c...",
+          "source": "Jalopnik",
+          "index": 6
+        },
+        {
+          "title": "Car Maintenance Intervals: 30k, 60k, 90k Miles Guide",
+          "link": "https://brianstireandservice.com/car-maintenance-intervals-30k-60k-90k/#:~:text=The%2030%2D60%2D90%20maintenance,before%20serious%20wear%20sets%20in.",
+          "snippet": "Sep 19, 2025 — The 30-60-90 maintenance schedule refers to key services most vehicles need as they hit those mileage milestones. At 3...",
+          "source": "Brian’s Tire & Service",
+          "index": 7
+        },
+        {
+          "title": "Your Guide to Keeping Your Vehicle in Top Shape",
+          "link": "https://www.hondaofclevelandheights.com/blog/understanding-hondas-recommended-maintenance-schedule-your-guide-to-keeping-your-vehicle-in-top-shape/#:~:text=At%2015%2C000%20miles:%20Check%20and,inspection%2C%20and%20exhaust%20system%20check.",
+          "snippet": "Nov 26, 2025 — At 15,000 miles: Check and replace engine air filters, inspect tire condition and rotate tires, and assess brake compo...",
+          "source": "Honda of Cleveland Heights",
+          "index": 8
+        },
+        {
+          "title": "What to Expect at 30k, 60k, and 90k Mile Services - AAA",
+          "link": "https://www.acg.aaa.com/connect/blogs/5c/auto/what-to-expect-at-30k-60k-and-90k-mile-service#:~:text=Air%20filter%20inspection%20and%20change:%20A%20clean,by%20filtering%20dust%2C%20pollen%20and%20other%20particles.",
+          "snippet": "Jul 31, 2025 — Air filter inspection and change: A clean air filter ensures proper airflow to the engine, improving fuel efficiency ...",
+          "source": "AAA",
+          "index": 9
+        },
+        {
+          "title": "Importance of Factory Scheduled Maintenance - Tom’s Automotive",
+          "link": "https://tomsautomotive.com/2025/04/factory-scheduled-maintenance-matters/#:~:text=down%20the%20road.-,Why%20is%20Factory%20Scheduled%20Maintenance%20So%20Important?,can%20hit%20your%20wallet%20hard.",
+          "snippet": "Why is Factory Scheduled Maintenance So Important? People often dismiss factory scheduled maintenance the same way no one follows ...",
+          "source": "Tom's Automotive",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgMzAtNjAtOTAgcnVsZSBmb3IgY2Fycz8iLCJsayI6IkdpSjNhR0YwSUdseklIUm9aU0F6TUNBMk1DQTVNQ0J5ZFd4bElHWnZjaUJqWVhKeiIsImJzIjoiYzUyUVBRckNRQkJHc2QzS1JnaXBCbi13TWJoR0RWamxBRG1BOVdyVzdLTFpEWk9KcXpmeFRGWWVTU01JOGFfUWNqN2U0OEV3eGZoU0NRSmRnaEpGSVkwMkdUaE5Da2hKV0F1RVhPQldFcURPRklHeEx2Wk9TVGp4eC00M2phVXNlcFJxeHNnRHdVcG50Nk4ydGJtdm9pS2JXOUo3ZVZ2U3FpUTh4dDU1RkE3OXdidndBV2JJNXMzS3VrS1VocUFrUVJMczVudmswZ2tqZi1iLWNGbkNlczNtbEFjUkR4WWNzTnBKMkZpc18xSEdZZF92dWljTUlnNnZXTHQxQlEiLCJpZCI6ImZjX0xkV01hYm53QzZxbnF0c1ByY2Zib0EwXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1RVUnpSekZOYTFKMmRGUlpOMFozTTJWVE1sbGlhVWhOTmtsaVgxQnZUemx5V1ZSRmFtTnJielEwUVc1U2QzaHNWVTlZWkRGTFNVRk9kVmN4YjBsc2RtaHhiaTFQTWtJMlIwaFBWSFpJWDJsWWFrNXdiR3hrTUZkb1VSSVhUR1JYVFdGaWJuZERObkZ1Y1hSelVISmpabUp2UVRBYUlrRktTMHhHYlV0eFlXZ3pPVzUyUW05dlJuSm1jRVpXYm1Rek9FSnhiV3hSUm5jIiwiZmN2IjoiMyIsImVpIjoiTGRXTWFibndDNnFucXRzUHJjZmJvQTAiLCJxYyI6IkNoOXNZWFJsYzNRZ1lYVjBiMjF2ZEdsMlpTQnBibVIxYzNSeWVTQnVaWGR6RUFCOVdKQXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgMzAtNjAtOTAgcnVsZSBmb3IgY2Fycz8iLCJsayI6IkdpSjNhR0YwSUdseklIUm9aU0F6TUNBMk1DQTVNQ0J5ZFd4bElHWnZjaUJqWVhKeiIsImJzIjoiYzUyUVBRckNRQkJHc2QzS1JnaXBCbi13TWJoR0RWamxBRG1BOVdyVzdLTFpEWk9KcXpmeFRGWWVTU01JOGFfUWNqN2U0OEV3eGZoU0NRSmRnaEpGSVkwMkdUaE5Da2hKV0F1RVhPQldFcURPRklHeEx2Wk9TVGp4eC00M2phVXNlcFJxeHNnRHdVcG50Nk4ydGJtdm9pS2JXOUo3ZVZ2U3FpUTh4dDU1RkE3OXdidndBV2JJNXMzS3VrS1VocUFrUVJMczVudmswZ2tqZi1iLWNGbkNlczNtbEFjUkR4WWNzTnBKMkZpc18xSEdZZF92dWljTUlnNnZXTHQxQlEiLCJpZCI6ImZjX0xkV01hYm53QzZxbnF0c1ByY2Zib0EwXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "Ua8Cn3icxZTdkqo4EMev90HWmzkKKIw6VdSpgBHxYxR1dJwbii-DIqIERLw777LX-0D7NBsQFR2dU1O1VduWAZLOvzvJL_3rr9Vi7fzzx992EGzwC0VFUVRCnodWVsnwXErD8dqg5t4K-4b9M97xlYKBebpgLfiuOe1p-joSn7frbYAHvjHXPUAX0im8qmvYWhLF_RJTKkUa589Kg3yUcMlal2RaG3edUFvCWqlMM_VSn9Jc4gD-c4PkL8ukaYpAvB4SyF9J2wemwHSKIOc7xZPqySQSIA3SOUp17imJJFIyz0EgGqhl-6CchtCt7ygXSkjcYNtOPmSgyLe-d7M_KjbvD96NCU8LYrOOz4HOKcFe9uol-o0aOO9G_6h9jNpAwJEhyPaLtC3UMxp9OFTAAxMgECRgjVp78ZFLas1pczxBNJGkTESYoSndJw-GWhi2kb74OEFJHNdpDyrW_Fnvs_i9igPQb82cIjPl2v3N_g1Qhk78Vp5mWqZqq_SPFFoDn6nFeWrdWlHazGJ2Ekalbklgzsimh3-9pWQlt7B9ZY_OKRVpk40-q7eipN1cPFggLHJ8wmy_7yB7Gs_siCzIn0Ye6nTWKN-NGrfUZDEUMANS9t67Ol0RZPoEZPJzFACzGy7lFtlLdg-JxLOZhEKgd6VwslQJyQrxPWWVvnBZekdRctFeWbBPetpEN7nzjXShaYKeCK7hly6LxgRZ-Yjst-3tN-MQnBi9QS6PalNsVT7GtWb43nTEt5o-PFT3tQnXLdewkqHpufo3Kqrxf8Cbq7ei-Ble5St4FSh-VW-zo7nU22H63QG5wcyUDN5LvY1OQ1k2F3hHZ3hHd-vtFbwC-AJe4RG86BO88Bpe-TG8sHeGlwRfXtXb9BIkKeXg_Xa9ff9GvU0Zto6P6-IbLtHDItxqPYv-jhmKHbNVHQr9eDAYu0y56Ep99LkIz93gRTNXP9SF-SKU20FsFrZ8VwssHDxpYeC5XrDYWU-LtRniwI-f1laEC-7K93haYz_o4kiKcYgOtjHxGJq2iztlEyF_y8FoaYVdFc5FvGQlOJ28L5qHescOwXzhW6RTsL3BK1xtOZYGwqgHuFW9v3rl4o_NThn5nPqs2fuKFUktwFan-qRxGOpVGtiGEht6PEMz7A60D7upW9VwrlRV2bFMkCaGeUeNuzvoNCrxrOBqJrZ4puD6Bk92nkXgVQFTBAwACtjQVAvveE5_NueawczrRqXMmUbBRUG84VmmgNc-z_wLHrfG6g",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Ua8Cn3icxZTdkqo4EMev90HWmzkKKIw6VdSpgBHxYxR1dJwbii-DIqIERLw777LX-0D7NBsQFR2dU1O1VduWAZLOvzvJL_3rr9Vi7fzzx992EGzwC0VFUVRCnodWVsnwXErD8dqg5t4K-4b9M97xlYKBebpgLfiuOe1p-joSn7frbYAHvjHXPUAX0im8qmvYWhLF_RJTKkUa589Kg3yUcMlal2RaG3edUFvCWqlMM_VSn9Jc4gD-c4PkL8ukaYpAvB4SyF9J2wemwHSKIOc7xZPqySQSIA3SOUp17imJJFIyz0EgGqhl-6CchtCt7ygXSkjcYNtOPmSgyLe-d7M_KjbvD96NCU8LYrOOz4HOKcFe9uol-o0aOO9G_6h9jNpAwJEhyPaLtC3UMxp9OFTAAxMgECRgjVp78ZFLas1pczxBNJGkTESYoSndJw-GWhi2kb74OEFJHNdpDyrW_Fnvs_i9igPQb82cIjPl2v3N_g1Qhk78Vp5mWqZqq_SPFFoDn6nFeWrdWlHazGJ2Ekalbklgzsimh3-9pWQlt7B9ZY_OKRVpk40-q7eipN1cPFggLHJ8wmy_7yB7Gs_siCzIn0Ye6nTWKN-NGrfUZDEUMANS9t67Ol0RZPoEZPJzFACzGy7lFtlLdg-JxLOZhEKgd6VwslQJyQrxPWWVvnBZekdRctFeWbBPetpEN7nzjXShaYKeCK7hly6LxgRZ-Yjst-3tN-MQnBi9QS6PalNsVT7GtWb43nTEt5o-PFT3tQnXLdewkqHpufo3Kqrxf8Cbq7ei-Ble5St4FSh-VW-zo7nU22H63QG5wcyUDN5LvY1OQ1k2F3hHZ3hHd-vtFbwC-AJe4RG86BO88Bpe-TG8sHeGlwRfXtXb9BIkKeXg_Xa9ff9GvU0Zto6P6-IbLtHDItxqPYv-jhmKHbNVHQr9eDAYu0y56Ep99LkIz93gRTNXP9SF-SKU20FsFrZ8VwssHDxpYeC5XrDYWU-LtRniwI-f1laEC-7K93haYz_o4kiKcYgOtjHxGJq2iztlEyF_y8FoaYVdFc5FvGQlOJ28L5qHescOwXzhW6RTsL3BK1xtOZYGwqgHuFW9v3rl4o_NThn5nPqs2fuKFUktwFan-qRxGOpVGtiGEht6PEMz7A60D7upW9VwrlRV2bFMkCaGeUeNuzvoNCrxrOBqJrZ4puD6Bk92nkXgVQFTBAwACtjQVAvveE5_NueawczrRqXMmUbBRUG84VmmgNc-z_wLHrfG6g"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Automotive News | Car, EV & Dealership News - Automotive ...",
+      "link": "https://www.autonews.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.autonews.com/&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECBgQAQ",
+      "displayed_link": "https://www.autonews.com",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGBOqfS6WXIzMnhckbP4CRKs.png",
+      "snippet": "Latest News ; Toyota · Toyota recasts Highlander as an EV: Inside the brand's strategy ; EV · Canadian dealers and buyers are ready to embrace new Chinese EV ...",
+      "snippet_highlighted_words": [
+        "Toyota recasts Highlander as an EV"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Latest News ; Toyota · Toyota recasts Highlander as an EV: Inside the brand's strategy ; EV · Canadian dealers and buyers are ready to embrace new Chinese EV ...",
+          "source_info_link": "https://www.autonews.com/",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGCUH7Tl_TZ0zq12a5bmnUVO6CqZ1lSnWjiobYDkETlAh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.autonews.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.autonews.com%2F",
+      "source": "Automotive News"
+    },
+    {
+      "position": 2,
+      "title": "Car News - Latest Breaking Automotive News",
+      "link": "https://www.motortrend.com/news",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.motortrend.com/news&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECBcQAQ",
+      "displayed_link": "https://www.motortrend.com › news",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGLGCEWExqe8Q81HHC2lL_E0.jpeg",
+      "snippet": "At the MotorTrend Car News section, you'll read about the hottest rumors and car reveals, follow breaking auto industry news, learn about cutting-edge tech ...",
+      "snippet_highlighted_words": [
+        "breaking auto industry news"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At the MotorTrend Car News section, you'll read about the hottest rumors and car reveals, follow breaking auto industry news, learn about cutting-edge tech ...",
+          "source_info_link": "https://www.motortrend.com/news",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGGxEn4qbniGkgMYuxslSBBoT1xYA8GONDbTHHCdD2010.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.motortrend.com/news&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.motortrend.com%2Fnews",
+      "source": "MotorTrend"
+    },
+    {
+      "position": 3,
+      "title": "Automotive News: Latest Car & Auto Stories",
+      "link": "https://www.reuters.com/business/autos-transportation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reuters.com/business/autos-transportation/&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECBYQAQ",
+      "displayed_link": "https://www.reuters.com › business › autos-transportation",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGKoMm2E-nshiCscpWRftblU.png",
+      "snippet": "The inside story of Elon Musk's mass firings of Tesla Supercharger staff. Exclusive: In Tesla Autopilot probe, US prosecutors focus on securities, wire fraud.",
+      "about_this_result": {
+        "source": {
+          "description": "The inside story of Elon Musk's mass firings of Tesla Supercharger staff. Exclusive: In Tesla Autopilot probe, US prosecutors focus on securities, wire fraud.",
+          "source_info_link": "https://www.reuters.com/business/autos-transportation/",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGFrU2rJ6zLhXIWwnxkl58OuX6aeOylGy_AVJCQ1bXlce.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reuters.com/business/autos-transportation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reuters.com%2Fbusiness%2Fautos-transportation%2F",
+      "source": "Reuters"
+    },
+    {
+      "position": 4,
+      "title": "Automotive Industry News | WardsAuto",
+      "link": "https://www.wardsauto.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.wardsauto.com/&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECEoQAQ",
+      "displayed_link": "https://www.wardsauto.com",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGJ0fLAWBRl97UWtCd79wV9I.png",
+      "snippet": "Toyota names new global president and CEO · Automated driving is staging a comeback with the help of AI · Volkswagen recalls more than 44,000 EVs for battery fire ...",
+      "snippet_highlighted_words": [
+        "Toyota names new global president and CEO"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Toyota names new global president and CEO · Automated driving is staging a comeback with the help of AI · Volkswagen recalls more than 44,000 EVs for battery fire ...",
+          "source_info_link": "https://www.wardsauto.com/",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGByOs6j0CDgIxRe5SpYPIHCCSQ1ZxU_QZRGQqYz_PTD7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.wardsauto.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.wardsauto.com%2F",
+      "source": "WardsAuto"
+    },
+    {
+      "position": 5,
+      "title": "Automotive Industry and Car News",
+      "link": "https://www.wsj.com/business/autos?gaa_at=eafs&gaa_n=AWEtsqfhj3QWKuEkr24CwMKjHGzQLVD-TLzH0paN5TnMuZgaLcB5GM26aFwg&gaa_ts=698cd8b1&gaa_sig=fSfBNVrp-SaxJ-ZdmyBJaizclPh_cv5E-G9xwC-kYLIlyMONV1o60jN7LFOi63OK9ji7ADkgNVUZjvgjQhe5KA%3D%3D",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.wsj.com/business/autos%3Fgaa_at%3Deafs%26gaa_n%3DAWEtsqfhj3QWKuEkr24CwMKjHGzQLVD-TLzH0paN5TnMuZgaLcB5GM26aFwg%26gaa_ts%3D698cd8b1%26gaa_sig%3DfSfBNVrp-SaxJ-ZdmyBJaizclPh_cv5E-G9xwC-kYLIlyMONV1o60jN7LFOi63OK9ji7ADkgNVUZjvgjQhe5KA%253D%253D&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECFkQAQ",
+      "displayed_link": "https://www.wsj.com › business › autos",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGKi7Oi82b_Wd8a4Zy-7Dt7c.png",
+      "snippet": "Latest News · Hands-Free Driving Systems Confuse Drivers, but Carmakers Push for More · Auto & Transport Roundup: Market Talk · Ford Discloses Additional $900 ...",
+      "snippet_highlighted_words": [
+        "Hands-Free Driving Systems Confuse Drivers, but Carmakers Push for More"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Latest News · Hands-Free Driving Systems Confuse Drivers, but Carmakers Push for More · Auto & Transport Roundup: Market Talk · Ford Discloses Additional $900 ...",
+          "source_info_link": "https://www.wsj.com/business/autos?gaa_at=eafs&gaa_n=AWEtsqfhj3QWKuEkr24CwMKjHGzQLVD-TLzH0paN5TnMuZgaLcB5GM26aFwg&gaa_ts=698cd8b1&gaa_sig=fSfBNVrp-SaxJ-ZdmyBJaizclPh_cv5E-G9xwC-kYLIlyMONV1o60jN7LFOi63OK9ji7ADkgNVUZjvgjQhe5KA%3D%3D",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGC_s6qJTF_1Ycdsbha16zOK8mBtjD27BZWSOTkgHotaG.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.wsj.com/business/autos?gaa_at=eafs&gaa_n=AWEtsqfhj3QWKuEkr24CwMKjHGzQLVD-TLzH0paN5TnMuZgaLcB5GM26aFwg&gaa_ts=698cd8b1&gaa_sig=fSfBNVrp-SaxJ-ZdmyBJaizclPh_cv5E-G9xwC-kYLIlyMONV1o60jN7LFOi63OK9ji7ADkgNVUZjvgjQhe5KA%3D%3D&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.wsj.com%2Fbusiness%2Fautos%3Fgaa_at%3Deafs%26gaa_n%3DAWEtsqfhj3QWKuEkr24CwMKjHGzQLVD-TLzH0paN5TnMuZgaLcB5GM26aFwg%26gaa_ts%3D698cd8b1%26gaa_sig%3DfSfBNVrp-SaxJ-ZdmyBJaizclPh_cv5E-G9xwC-kYLIlyMONV1o60jN7LFOi63OK9ji7ADkgNVUZjvgjQhe5KA%253D%253D",
+      "source": "The Wall Street Journal"
+    },
+    {
+      "position": 6,
+      "title": "Car News, Automotive Trends, and New Model ...",
+      "link": "https://www.caranddriver.com/news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.caranddriver.com/news/&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECEcQAQ",
+      "displayed_link": "https://www.caranddriver.com › news",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGLRKmaxv4K77Dk8X5FUTwC0.png",
+      "snippet": "News · Ferrari Luce Among 5 New Models Debuting in 2026 · RENNtech's V12 Sledgehammer Is Restomod Excellence · We Compare the New Highlander with the Old One.",
+      "snippet_highlighted_words": [
+        "Ferrari Luce Among 5 New Models Debuting in 2026"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "News · Ferrari Luce Among 5 New Models Debuting in 2026 · RENNtech's V12 Sledgehammer Is Restomod Excellence · We Compare the New Highlander with the Old One.",
+          "source_info_link": "https://www.caranddriver.com/news/",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGMOlM9FkrgXdqQjrPxCfReer4tNJn03DX2_7tf7Qh0eF.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.caranddriver.com/news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.caranddriver.com%2Fnews%2F",
+      "source": "Car and Driver"
+    },
+    {
+      "position": 7,
+      "title": "CBT News | Automotive Industry | Dealership News",
+      "link": "https://www.cbtnews.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cbtnews.com/&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECEMQAQ",
+      "displayed_link": "https://www.cbtnews.com",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGE2mb1gZpVwZkzVqatdwRlI.png",
+      "snippet": "Your #1 source for auto industry news, content, and analysis. Read articles that help your car dealership thrive.",
+      "snippet_highlighted_words": [
+        "auto industry news, content, and analysis"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Your #1 source for auto industry news, content, and analysis. Read articles that help your car dealership thrive.",
+          "source_info_link": "https://www.cbtnews.com/",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGMXmoXW5WJOh84EuD2Ss-z89Z0nqy_XCEUEPbEaEgVWW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cbtnews.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cbtnews.com%2F",
+      "source": "CBT News"
+    },
+    {
+      "position": 8,
+      "title": "Auto industry news, car reviews",
+      "link": "https://www.freep.com/autos/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.freep.com/autos/&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECEgQAQ",
+      "displayed_link": "https://www.freep.com › autos",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGOxpQPggygjhKS-vJaSHhfU.png",
+      "snippet": "Breaking news and analysis of Detroit's Big Three: General Motors, Ford, Fiat Chrysler. Coverage of auto suppliers, foreign automakers, and new car reviews.",
+      "snippet_highlighted_words": [
+        "Breaking news and analysis of Detroit's Big Three: General Motors, Ford, Fiat Chrysler"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Breaking news and analysis of Detroit's Big Three: General Motors, Ford, Fiat Chrysler. Coverage of auto suppliers, foreign automakers, and new car reviews.",
+          "source_info_link": "https://www.freep.com/autos/",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGOgantTyst3kSF4kFB2b85jtnZEaOkVW1HkoZTrwwcg-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.freep.com/autos/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.freep.com%2Fautos%2F",
+      "source": "Detroit Free Press"
+    },
+    {
+      "position": 9,
+      "title": "Breaking Auto Industry News and Reports",
+      "link": "https://www.nbcnews.com/business/autos",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nbcnews.com/business/autos&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQFnoECEIQAQ",
+      "displayed_link": "https://www.nbcnews.com › business › autos",
+      "favicon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGImLo5o52w0tdIjoHHut310.png",
+      "snippet": "Tesla loses title as world's biggest EV maker as sales fall for second year in a row. Chinese rival BYD, which sold 2.26 million vehicles last year, is now the ...",
+      "snippet_highlighted_words": [
+        "Tesla loses title as world's biggest EV maker"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla loses title as world's biggest EV maker as sales fall for second year in a row. Chinese rival BYD, which sold 2.26 million vehicles last year, is now the ...",
+          "source_info_link": "https://www.nbcnews.com/business/autos",
+          "icon": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/qZ0iLl0qePFSdqOdvb-oGJuIFxR7PtASZVp03691NaiDw0ZN1bx9hjvQw5bhnJge.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nbcnews.com/business/autos&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nbcnews.com%2Fbusiness%2Fautos",
+      "source": "NBC News"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Honda car business posts loss amid EV impairments and US tariffs",
+      "link": "https://www.cbtnews.com/honda-ev-loss-us-tariffs/",
+      "source": "CBT News",
+      "source_logo": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/0M1AUcStQnWPOGFlQ2U1yGb7BwAsVBBH9pAQ2cXAy18.png",
+      "date": "7 hours ago"
+    },
+    {
+      "title": "What dealers heard from brand executives at NADA: Pushing for higher sales in softening market",
+      "link": "https://www.autonews.com/retail/an-nada-brands-2026-growth-0211/",
+      "source": "Automotive News",
+      "source_logo": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/YyArXv310CE6S_Vc6VLLlY7E7ovGgwEHDeD1CWeNbTA.png",
+      "date": "35 minutes ago"
+    },
+    {
+      "title": "Honda’s mounting EV losses force ‘fundamental review’ of automotive strategy as sales plunge",
+      "link": "https://www.autonews.com/honda/an-honda-ev-losses-strategy-review-3q-earnings-financial-results-0210/",
+      "source": "Automotive News",
+      "source_logo": "https://serpapi.com/searches/698cd5233d40b6b422ed0939/images/GbTGElvwh0zwhyupyhkAEareUR4fqhMSBZ_yC7C334c.png",
+      "date": "1 day ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+automotive+industry+news&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQt8YBKAJ6BAhXEAU",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&tbm=nws",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest automotive industry news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+automotive+industry+news+today&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Breaking auto news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Breaking+auto+news&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Breaking+auto+news"
+    },
+    {
+      "block_position": 1,
+      "query": "U.S. automotive industry news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=U.S.+automotive+industry+news&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=U.S.+automotive+industry+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Automotive news USA",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Automotive+news+USA&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Automotive+news+USA"
+    },
+    {
+      "block_position": 1,
+      "query": "Automotive News Stellantis",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Automotive+News+Stellantis&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Automotive+News+Stellantis"
+    },
+    {
+      "block_position": 1,
+      "query": "Automotive marketing news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Automotive+marketing+news&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Automotive+marketing+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Top auto news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Top+auto+news&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Top+auto+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Automotive News tariffs",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Automotive+News+tariffs&sa=X&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Automotive+News+tariffs"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=10&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=10&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=20&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=30&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=40&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=50&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=60&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=70&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=80&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Latest+automotive+industry+news&sca_esv=5b6dfac1f9c325dc&ei=LdWMabnwC6qnqtsPrcfboA0&start=90&sa=N&sstk=Af77f_cTXUhcrCSVM6HFXoO7JvpdU_yI67Vq1GRaRxUfA6LllLpb6JfhwZJHV5qN_A56f0alP7fo1Wu_kEQuTsk768ETAvqRcMpzYw&ved=2ahUKEwj5usP-ktKSAxWqk2oFHa3jFtQQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+automotive+industry+news&start=90"
+    }
+  }
+}

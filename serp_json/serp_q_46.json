@@ -1,0 +1,2237 @@
+{
+  "search_metadata": {
+    "id": "698cd4112088afefaa92db88",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/KcrUz7hvdoL5cmMA2E8pcA/698cd4112088afefaa92db88.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/KcrUz7hvdoL5cmMA2E8pcA/698cd4112088afefaa92db88.json_with_pixel_position",
+    "created_at": "2026-02-11 19:10:09 UTC",
+    "processed_at": "2026-02-11 19:10:09 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&oq=Buy+Samsung+QLED+TV&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/KcrUz7hvdoL5cmMA2E8pcA/698cd4112088afefaa92db88.html",
+    "total_time_taken": 7.71
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy Samsung QLED TV",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy Samsung QLED TV",
+    "total_results": 71300000,
+    "time_taken_displayed": 0.42,
+    "organic_results_state": "Results for exact spelling",
+    "results_for": "Santa Cruz County, CA"
+  },
+  "local_map": {
+    "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=E9SMaZ3TFYK1vr0PndOQiAw&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQtgN6BAhoEAM",
+    "image": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/6uqInVFutkGFrGhUtQZemg.gif"
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 4.0,
+        "reviews": 1800,
+        "reviews_original": "(1.8K)",
+        "price": "$$",
+        "lsig": "AB86z5XYfAvbZhkUlgyLpcMdIFOi",
+        "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepbt6VXlWJBx2sjC66aBn9MSExBDMt61RbacelVeuaM7HlE5ji0e0WUbrFuf5ryZex7wwo6o-YCZOfpf98Ej-UGG5jIkeJjUOg1K26aQUYzR2-6xzdPEg6018aJtWTn03mmNOM=w92-h92-n-k-no",
+        "place_id": "867535054966459203",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=867535054966459203&num=10&q=Buy+Samsung+QLED+TV",
+        "gps_coordinates": {
+          "latitude": 36.98538,
+          "longitude": -121.96317
+        },
+        "title": "Best Buy",
+        "type": "Electronics store",
+        "phone": "(831) 465-0956",
+        "address": "13.4 mi · Soquel, CA",
+        "hours": "Open · Closes 8 PM",
+        "extensions": [
+          "In stock: Samsung qled tvs · Updated today"
+        ]
+      },
+      {
+        "position": 2,
+        "rating": 4.6,
+        "reviews": 187,
+        "reviews_original": "(187)",
+        "description": "\"Great prices, and they sell lots of discrete components.\"",
+        "lsig": "AB86z5XbK91aRl3sNveppCrgiEUN",
+        "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer1CQ9kh5urlqWOl9NPHoY2mWG3pmoXcDKjtqNGEEl9WKpVrT9fAB_NGxHDYY7JiBWZftrnyrxyODWVWvL0NaWNVwu5jQC482Ch4q2ntkI2WVilJJU-WFrhkM0TOx_YW3fkGpOw=w92-h92-n-k-no",
+        "place_id": "6100998856778497070",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=6100998856778497070&num=10&q=Buy+Samsung+QLED+TV",
+        "gps_coordinates": {
+          "latitude": 36.979446,
+          "longitude": -122.01356
+        },
+        "title": "Santa Cruz Electronics",
+        "type": "Electronics store",
+        "phone": "(831) 479-5444",
+        "address": "10.6 mi · Santa Cruz, CA",
+        "hours": "Open · Closes 5:30 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=E9SMaZ3TFYK1vr0PndOQiAw&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQjGp6BAhrEAE"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Samsung TV Buyer's Guide 2025 | OLED & QLED Holiday ...",
+      "link": "https://www.youtube.com/watch?v=UkBS6gzxiRI&vl=en",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTalXRBQeypWCxLNBMmI4uhy8LNfIKKZOllElw7EUC76yipwKkhTS2MrA&s",
+      "channel": "Tech With KG",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Samsung QLED Q8F 4K Smart TV Review: Best 55-inch TV ...",
+      "link": "https://www.youtube.com/watch?v=Xyyt5dewdQs",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwZu56oT2C9U1K_3D0B8Jq6fwLZTLHXq5O9mc9-4FyTcmpZt1P7nrvw&s",
+      "channel": "Gadgets 360",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Real QLED: Looking for a Real QLED? | Samsung",
+      "link": "https://www.youtube.com/watch?v=9-F7SbMcoxY",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp4YGWeco9WRZ1Qwow0z2lgiRrCtlndvkjKu9piHhaq6yorO5M0g7P6g&s",
+      "channel": "Samsung",
+      "platform": "YouTube"
+    }
+  ],
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcrDeeJzwbwD4mkyeQeg1lps.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcjWozS_lXPtfcwkNnJdWUdROwMFo1NbeU0bxwVATvapB.png",
+      "source": "Best Buy",
+      "title": "Samsung Q7F 4K QLED Smart TV",
+      "rating": 4.6,
+      "reviews": 12000,
+      "price": "$347.99",
+      "extracted_price": 347.99,
+      "original_price": "$400",
+      "extracted_original_price": 400,
+      "location": "Also nearby",
+      "extensions": [
+        "13% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTU1MTE3MTY2Mzg3MjA4NDUwMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQwNzUzNzA5NzE2OTE1NDgzMDYiLCJpbWFnZURvY2lkIjoiMjIxMTA0OTU2NjgzMDc2MjQxMyIsInJkcyI6IlBDXzY4MDAxNjY0NDA4NDEyMDg3NXxQUk9EX1BDXzY4MDAxNjY0NDA4NDEyMDg3NSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiNjgwMDE2NjQ0MDg0MTIwODc1IiwibWlkIjoiNTc2NDYyODM0ODg1ODEwMjA1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTU1MTE3MTY2Mzg3MjA4NDUwMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQwNzUzNzA5NzE2OTE1NDgzMDYiLCJpbWFnZURvY2lkIjoiMjIxMTA0OTU2NjgzMDc2MjQxMyIsInJkcyI6IlBDXzY4MDAxNjY0NDA4NDEyMDg3NXxQUk9EX1BDXzY4MDAxNjY0NDA4NDEyMDg3NSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiNjgwMDE2NjQ0MDg0MTIwODc1IiwibWlkIjoiNTc2NDYyODM0ODg1ODEwMjA1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcmf2xgs_rZukt8FRNFgqg8k.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybct_MLjGVxkDoFQjQe0Q_9yU5rabe0e5xDUjGeBSZ2Ndx.png",
+      "source": "Samsung",
+      "title": "Samsung Q8F 4K QLED Vision AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3500,
+      "price": "$429.99",
+      "extracted_price": 429.99,
+      "original_price": "$550",
+      "extracted_original_price": 550,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "21% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTYxNDE0ODkzNDUxNTkwNzgxMDUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjIxODg5OTU1Njc1MTQ2NDI5MSIsImltYWdlRG9jaWQiOiIxMjk3NTgyNzI4NTIyNTMyODgzMiIsInJkcyI6IlBDXzI3ODI3MTYxMTgzODAyNDM2MTh8UFJPRF9QQ18yNzgyNzE2MTE4MzgwMjQzNjE4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyNzgyNzE2MTE4MzgwMjQzNjE4IiwibWlkIjoiNTc2NDYyODI4MDU0NjcwMjMwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTYxNDE0ODkzNDUxNTkwNzgxMDUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjIxODg5OTU1Njc1MTQ2NDI5MSIsImltYWdlRG9jaWQiOiIxMjk3NTgyNzI4NTIyNTMyODgzMiIsInJkcyI6IlBDXzI3ODI3MTYxMTgzODAyNDM2MTh8UFJPRF9QQ18yNzgyNzE2MTE4MzgwMjQzNjE4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyNzgyNzE2MTE4MzgwMjQzNjE4IiwibWlkIjoiNTc2NDYyODI4MDU0NjcwMjMwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcsNA3EmAr0x_42S90m0IoFU.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcpIbVKX_DTW6DvSoNETn3-chRAkB3QcnhPrPWDiwrtoY.png",
+      "source": "Samsung",
+      "title": "Samsung Q6EF1 75\" 4K HDR Smart QLED TV",
+      "rating": 4.4,
+      "reviews": 339,
+      "price": "$329.99",
+      "extracted_price": 329.99,
+      "original_price": "$500",
+      "extracted_original_price": 500,
+      "delivery": "Free delivery",
+      "extensions": [
+        "34% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNDg5MjY5MzkyMDEzODk3OTA2OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE3MDc2NDY4Mzg4ODEzMjgyNTE4IiwiaW1hZ2VEb2NpZCI6IjEyNzIwOTI1NDk2MzE4MTUxOTYzIiwicmRzIjoiUENfMTYxODk3Mjc2NTY0OTg1MTU3MXxQUk9EX1BDXzE2MTg5NzI3NjU2NDk4NTE1NzEiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE0NDAwNzQ5NDgzNTYwNTM4NDIiLCJtaWQiOiI1NzY0NjI4MjE3NDA1MDQzNTYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNDg5MjY5MzkyMDEzODk3OTA2OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE3MDc2NDY4Mzg4ODEzMjgyNTE4IiwiaW1hZ2VEb2NpZCI6IjEyNzIwOTI1NDk2MzE4MTUxOTYzIiwicmRzIjoiUENfMTYxODk3Mjc2NTY0OTg1MTU3MXxQUk9EX1BDXzE2MTg5NzI3NjU2NDk4NTE1NzEiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE0NDAwNzQ5NDgzNTYwNTM4NDIiLCJtaWQiOiI1NzY0NjI4MjE3NDA1MDQzNTYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcvN7VQJHkVfxrCRAbeibYKo.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcpeKJS-XAApPTGdkfsTS062mRUaITlQZcHP6QYAKaZWO.png",
+      "source": "Best Buy",
+      "title": "Samsung Q60D QLED 4K Smart TV",
+      "rating": 4.5,
+      "reviews": 11000,
+      "price": "$399.99",
+      "extracted_price": 399.99,
+      "original_price": "$600",
+      "extracted_original_price": 600,
+      "extensions": [
+        "33% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzc0ODAyOTQzMjYwMjc4NjkyIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTgxMTIxMTU1MDU4MzM1MzY3NCIsImltYWdlRG9jaWQiOiIxNDIxMjY1ODEwNzExNzc0NTY4OSIsInJkcyI6IlBDXzg1MDI1OTI0MTY4MjEwNDA1NDF8UFJPRF9QQ184NTAyNTkyNDE2ODIxMDQwNTQxIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI4NTAyNTkyNDE2ODIxMDQwNTQxIiwibWlkIjoiNTc2NDYyNzkwMzk0MjMzMzE5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzc0ODAyOTQzMjYwMjc4NjkyIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTgxMTIxMTU1MDU4MzM1MzY3NCIsImltYWdlRG9jaWQiOiIxNDIxMjY1ODEwNzExNzc0NTY4OSIsInJkcyI6IlBDXzg1MDI1OTI0MTY4MjEwNDA1NDF8UFJPRF9QQ184NTAyNTkyNDE2ODIxMDQwNTQxIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI4NTAyNTkyNDE2ODIxMDQwNTQxIiwibWlkIjoiNTc2NDYyNzkwMzk0MjMzMzE5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcoc0Qcgaa9PZifIguMXCbzY.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcutcJZy5xoRTXKWzeRIW9veGi8F7P8OBPLddjQSzKLqw.png",
+      "source": "Samsung",
+      "title": "Samsung Neo QN80F 4K QLED Smart TV",
+      "rating": 4.7,
+      "reviews": 2800,
+      "price": "$899.99",
+      "extracted_price": 899.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjIwMzI1MjcyMTg1MjIyNzk1MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQ3NzcyMjU3NDc0ODgxNzczNzciLCJpbWFnZURvY2lkIjoiNjU2Mjc4MzY0NTc4NDkyMDk5OCIsInJkcyI6IlBDXzQ4NTg3OTA1NDI3ODIwMTYwOTh8UFJPRF9QQ180ODU4NzkwNTQyNzgyMDE2MDk4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI0ODU4NzkwNTQyNzgyMDE2MDk4IiwibWlkIjoiNTc2NDYyODEzOTMwMjIyOTEzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjIwMzI1MjcyMTg1MjIyNzk1MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQ3NzcyMjU3NDc0ODgxNzczNzciLCJpbWFnZURvY2lkIjoiNjU2Mjc4MzY0NTc4NDkyMDk5OCIsInJkcyI6IlBDXzQ4NTg3OTA1NDI3ODIwMTYwOTh8UFJPRF9QQ180ODU4NzkwNTQyNzgyMDE2MDk4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI0ODU4NzkwNTQyNzgyMDE2MDk4IiwibWlkIjoiNTc2NDYyODEzOTMwMjIyOTEzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybckVIySYRm8Q6lEWpapiT8L4.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybckIbRCzoPVXVtUXNJO3omrqQnd0K1QkElrK2WD4_QGwZ.png",
+      "source": "Samsung",
+      "title": "Samsung The Frame QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 24000,
+      "price": "$799.99",
+      "extracted_price": 799.99,
+      "original_price": "$1,500",
+      "extracted_original_price": 1500,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "46% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjM1NjA4MjQ0MjIzODM5MTAxMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE4MjE4NDc5NDMyNDE0MTYwNDI1IiwiaW1hZ2VEb2NpZCI6IjQyMTk3NDMyNjQxMjg5NDIxMiIsInJkcyI6IlBDXzM4NDQ0NDg5OTYxNTQ4OTQ0NnxQUk9EX1BDXzM4NDQ0NDg5OTYxNTQ4OTQ0NiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMzg0NDQ0ODk5NjE1NDg5NDQ2IiwibWlkIjoiNTc2NDYyODYxODQxMjAwODQzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjM1NjA4MjQ0MjIzODM5MTAxMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE4MjE4NDc5NDMyNDE0MTYwNDI1IiwiaW1hZ2VEb2NpZCI6IjQyMTk3NDMyNjQxMjg5NDIxMiIsInJkcyI6IlBDXzM4NDQ0NDg5OTYxNTQ4OTQ0NnxQUk9EX1BDXzM4NDQ0NDg5OTYxNTQ4OTQ0NiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMzg0NDQ0ODk5NjE1NDg5NDQ2IiwibWlkIjoiNTc2NDYyODYxODQxMjAwODQzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybchTMZAjvDkMrY8v_qPvwB7w.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybctGplkITko7de2yFwWyw9bI_taC4Y6MLFN7-9pyzsq0b.png",
+      "source": "Samsung",
+      "title": "Samsung Neo QLED 4K QN90F Vision AI Smart TV",
+      "rating": 4.7,
+      "reviews": 4500,
+      "price": "$999.99",
+      "extracted_price": 999.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "23% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTIxMDI2NjA5NjI3NDU1OTc4ODQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0NTYxODk0NDM1NzkzOTIwNTg5IiwiaW1hZ2VEb2NpZCI6IjgwNjM2NDIwNDEwNjI2MzY0NjgiLCJyZHMiOiJQQ18xNjc1NjEwNzI4MDYxMzgzNzI5OXxQUk9EX1BDXzE2NzU2MTA3MjgwNjEzODM3Mjk5IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNjc1NjEwNzI4MDYxMzgzNzI5OSIsIm1pZCI6IjU3NjQ2MjgzMDIzNDc3NDEzMCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTIxMDI2NjA5NjI3NDU1OTc4ODQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0NTYxODk0NDM1NzkzOTIwNTg5IiwiaW1hZ2VEb2NpZCI6IjgwNjM2NDIwNDEwNjI2MzY0NjgiLCJyZHMiOiJQQ18xNjc1NjEwNzI4MDYxMzgzNzI5OXxQUk9EX1BDXzE2NzU2MTA3MjgwNjEzODM3Mjk5IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNjc1NjEwNzI4MDYxMzgzNzI5OSIsIm1pZCI6IjU3NjQ2MjgzMDIzNDc3NDEzMCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcgetgYuLFQrxDRiL10xTRbY.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcrU5yG7VGUITJSKerPwgF0OmLbCll_dxd1uksFJx_e7c.png",
+      "source": "Samsung",
+      "title": "Samsung QN70F Neo QLED 4K AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3200,
+      "price": "$699.99",
+      "extracted_price": 699.99,
+      "original_price": "$900",
+      "extracted_original_price": 900,
+      "delivery": "Free delivery",
+      "extensions": [
+        "22% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTMwMjgzOTY0NDM2NTAwMTQxNjciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDA5MzE3OTYxMzkxMjE0ODAzMCIsImltYWdlRG9jaWQiOiIxNzMwODA4MDc4NzE0NTg4NzI5IiwicmRzIjoiUENfNTAzNzcyNDkyMzg1MTIxODEwMnxQUk9EX1BDXzUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJtaWQiOiI1NzY0NjI4MjY3NzkzNDU0NTQiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTMwMjgzOTY0NDM2NTAwMTQxNjciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDA5MzE3OTYxMzkxMjE0ODAzMCIsImltYWdlRG9jaWQiOiIxNzMwODA4MDc4NzE0NTg4NzI5IiwicmRzIjoiUENfNTAzNzcyNDkyMzg1MTIxODEwMnxQUk9EX1BDXzUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJtaWQiOiI1NzY0NjI4MjY3NzkzNDU0NTQiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybckyv90vnputG6ODvLtAXGSg.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcqfv3JXIZPZWYbAPM7dIeaRdLdlGMAuwK7J6fd-ADpxy.png",
+      "source": "Samsung",
+      "title": "Samsung 32\" The Frame QLED HDR Smart TV",
+      "rating": 4.2,
+      "reviews": 1100,
+      "price": "$599.99",
+      "extracted_price": 599.99,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQzMzQyNTE1MjYxNTc1Mjk0NzAiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMzUxMTI2MTg4MjkyNDU0OTg4NSIsImltYWdlRG9jaWQiOiIxNTE4OTc2NDMwNjEyMzcyNDU3MSIsInJkcyI6IlBDXzE2MDgzNDM5MDE1MDAxMDYxMzEwfFBST0RfUENfMTYwODM0MzkwMTUwMDEwNjEzMTAiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE2MDgzNDM5MDE1MDAxMDYxMzEwIiwibWlkIjoiNTc2NDYyODcyMjU2MTU5MzU3IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQzMzQyNTE1MjYxNTc1Mjk0NzAiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMzUxMTI2MTg4MjkyNDU0OTg4NSIsImltYWdlRG9jaWQiOiIxNTE4OTc2NDMwNjEyMzcyNDU3MSIsInJkcyI6IlBDXzE2MDgzNDM5MDE1MDAxMDYxMzEwfFBST0RfUENfMTYwODM0MzkwMTUwMDEwNjEzMTAiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE2MDgzNDM5MDE1MDAxMDYxMzEwIiwibWlkIjoiNTc2NDYyODcyMjU2MTU5MzU3IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcv4028GrDdWNWCbVwjVECaM.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybchVN8iAW3fDXMT7fLzgeLb4VV_9Z49qwNLrSZPhNP0cm.png",
+      "source": "Samsung",
+      "title": "Samsung The Frame Pro Neo QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 2000,
+      "price": "$3,299.99",
+      "extracted_price": 3299.99,
+      "original_price": "$4,300",
+      "extracted_original_price": 4300,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "23% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA3OTIzOTk3OTc0MDQ2ODQ5MTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI2NjQ3MTMwNzcxNTYyMDg0ODIyIiwiaW1hZ2VEb2NpZCI6IjEzNzM2MTk1Mjk3MjMzODcyMTk3IiwicmRzIjoiUENfMjI5ODE2ODkyMTE2OTIwNTQzfFBST0RfUENfMjI5ODE2ODkyMTE2OTIwNTQzIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyMjk4MTY4OTIxMTY5MjA1NDMiLCJtaWQiOiI1NzY0NjI1MzYyOTk2MDExMTYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA3OTIzOTk3OTc0MDQ2ODQ5MTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI2NjQ3MTMwNzcxNTYyMDg0ODIyIiwiaW1hZ2VEb2NpZCI6IjEzNzM2MTk1Mjk3MjMzODcyMTk3IiwicmRzIjoiUENfMjI5ODE2ODkyMTE2OTIwNTQzfFBST0RfUENfMjI5ODE2ODkyMTE2OTIwNTQzIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyMjk4MTY4OTIxMTY5MjA1NDMiLCJtaWQiOiI1NzY0NjI1MzYyOTk2MDExMTYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcpzpN4ng25Oh3BGIByun36s.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybctQUy-K25HtemmBXo4Iev7zCsBOABADFhl11B-Mi9IS4.png",
+      "source": "Best Buy",
+      "title": "Samsung Q7F 4K QLED Smart TV",
+      "rating": 4.6,
+      "reviews": 12000,
+      "price": "$347.99",
+      "extracted_price": 347.99,
+      "original_price": "$400",
+      "extracted_original_price": 400,
+      "location": "Also nearby",
+      "extensions": [
+        "13% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTU1MTE3MTY2Mzg3MjA4NDUwMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQwNzUzNzA5NzE2OTE1NDgzMDYiLCJpbWFnZURvY2lkIjoiMjIxMTA0OTU2NjgzMDc2MjQxMyIsInJkcyI6IlBDXzY4MDAxNjY0NDA4NDEyMDg3NXxQUk9EX1BDXzY4MDAxNjY0NDA4NDEyMDg3NSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiNjgwMDE2NjQ0MDg0MTIwODc1IiwibWlkIjoiNTc2NDYyODM0ODg1ODEwMjA1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTU1MTE3MTY2Mzg3MjA4NDUwMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQwNzUzNzA5NzE2OTE1NDgzMDYiLCJpbWFnZURvY2lkIjoiMjIxMTA0OTU2NjgzMDc2MjQxMyIsInJkcyI6IlBDXzY4MDAxNjY0NDA4NDEyMDg3NXxQUk9EX1BDXzY4MDAxNjY0NDA4NDEyMDg3NSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiNjgwMDE2NjQ0MDg0MTIwODc1IiwibWlkIjoiNTc2NDYyODM0ODg1ODEwMjA1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcptXiMA5Plt4k6hfqdjbt_I.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcuBvtiB5duUBh66SfdcR-Xtz4MbibgFhLXe2nT_W1sEK.png",
+      "source": "Samsung",
+      "title": "Samsung Q8F 4K QLED Vision AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3500,
+      "price": "$429.99",
+      "extracted_price": 429.99,
+      "original_price": "$550",
+      "extracted_original_price": 550,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "21% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTYxNDE0ODkzNDUxNTkwNzgxMDUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjIxODg5OTU1Njc1MTQ2NDI5MSIsImltYWdlRG9jaWQiOiIxMjk3NTgyNzI4NTIyNTMyODgzMiIsInJkcyI6IlBDXzI3ODI3MTYxMTgzODAyNDM2MTh8UFJPRF9QQ18yNzgyNzE2MTE4MzgwMjQzNjE4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyNzgyNzE2MTE4MzgwMjQzNjE4IiwibWlkIjoiNTc2NDYyODI4MDU0NjcwMjMwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTYxNDE0ODkzNDUxNTkwNzgxMDUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjIxODg5OTU1Njc1MTQ2NDI5MSIsImltYWdlRG9jaWQiOiIxMjk3NTgyNzI4NTIyNTMyODgzMiIsInJkcyI6IlBDXzI3ODI3MTYxMTgzODAyNDM2MTh8UFJPRF9QQ18yNzgyNzE2MTE4MzgwMjQzNjE4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyNzgyNzE2MTE4MzgwMjQzNjE4IiwibWlkIjoiNTc2NDYyODI4MDU0NjcwMjMwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcjYCt39qZHK5xLhd61ugZsU.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcm7c1DLAbmjwYW1KzY5aoh7pJFj9FDPn2L3Qe2kjEXgn.png",
+      "source": "Best Buy",
+      "title": "Samsung Q60D QLED 4K Smart TV",
+      "rating": 4.5,
+      "reviews": 11000,
+      "price": "$399.99",
+      "extracted_price": 399.99,
+      "original_price": "$600",
+      "extracted_original_price": 600,
+      "extensions": [
+        "33% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzc0ODAyOTQzMjYwMjc4NjkyIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTgxMTIxMTU1MDU4MzM1MzY3NCIsImltYWdlRG9jaWQiOiIxNDIxMjY1ODEwNzExNzc0NTY4OSIsInJkcyI6IlBDXzg1MDI1OTI0MTY4MjEwNDA1NDF8UFJPRF9QQ184NTAyNTkyNDE2ODIxMDQwNTQxIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI4NTAyNTkyNDE2ODIxMDQwNTQxIiwibWlkIjoiNTc2NDYyNzkwMzk0MjMzMzE5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzc0ODAyOTQzMjYwMjc4NjkyIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTgxMTIxMTU1MDU4MzM1MzY3NCIsImltYWdlRG9jaWQiOiIxNDIxMjY1ODEwNzExNzc0NTY4OSIsInJkcyI6IlBDXzg1MDI1OTI0MTY4MjEwNDA1NDF8UFJPRF9QQ184NTAyNTkyNDE2ODIxMDQwNTQxIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI4NTAyNTkyNDE2ODIxMDQwNTQxIiwibWlkIjoiNTc2NDYyNzkwMzk0MjMzMzE5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcoVv9VYpgobWAKcsJ9Qta7M.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcqHJCuOxbAnhC41r3XhwwTPq7m9G5hbk98SWLbgU9YUQ.png",
+      "source": "Samsung",
+      "title": "Samsung Q6EF1 75\" 4K HDR Smart QLED TV",
+      "rating": 4.4,
+      "reviews": 339,
+      "price": "$349.99",
+      "extracted_price": 349.99,
+      "original_price": "$600",
+      "extracted_original_price": 600,
+      "delivery": "Free delivery",
+      "extensions": [
+        "41% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTE5ODAxNjI2OTA4MTQ3NzU2NDgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTMwMTA4OTg3OTcwMTgyOTM5MiIsImltYWdlRG9jaWQiOiIxMjcyMDkyNTQ5NjMxODE1MTk2MyIsInJkcyI6IlBDXzE2MTg5NzI3NjU2NDk4NTE1NzF8UFJPRF9QQ18xNjE4OTcyNzY1NjQ5ODUxNTcxIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNDQwMDc0OTQ4MzU2MDUzODQyIiwibWlkIjoiNTc2NDYyODIxNzQwNTA0MzU2IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTE5ODAxNjI2OTA4MTQ3NzU2NDgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTMwMTA4OTg3OTcwMTgyOTM5MiIsImltYWdlRG9jaWQiOiIxMjcyMDkyNTQ5NjMxODE1MTk2MyIsInJkcyI6IlBDXzE2MTg5NzI3NjU2NDk4NTE1NzF8UFJPRF9QQ18xNjE4OTcyNzY1NjQ5ODUxNTcxIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNDQwMDc0OTQ4MzU2MDUzODQyIiwibWlkIjoiNTc2NDYyODIxNzQwNTA0MzU2IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcq7yjVDlRjiX4hwSg3P5OWI.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybclEqkQHZkR3Vhy5t4t9UFAUwn2Yekc8ftfLEAXNfgreq.png",
+      "source": "Samsung",
+      "title": "Samsung Neo QN80F 4K QLED Smart TV",
+      "rating": 4.7,
+      "reviews": 2800,
+      "price": "$899.99",
+      "extracted_price": 899.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjIwMzI1MjcyMTg1MjIyNzk1MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQ3NzcyMjU3NDc0ODgxNzczNzciLCJpbWFnZURvY2lkIjoiNjU2Mjc4MzY0NTc4NDkyMDk5OCIsInJkcyI6IlBDXzQ4NTg3OTA1NDI3ODIwMTYwOTh8UFJPRF9QQ180ODU4NzkwNTQyNzgyMDE2MDk4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI0ODU4NzkwNTQyNzgyMDE2MDk4IiwibWlkIjoiNTc2NDYyODEzOTMwMjIyOTEzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjIwMzI1MjcyMTg1MjIyNzk1MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQ3NzcyMjU3NDc0ODgxNzczNzciLCJpbWFnZURvY2lkIjoiNjU2Mjc4MzY0NTc4NDkyMDk5OCIsInJkcyI6IlBDXzQ4NTg3OTA1NDI3ODIwMTYwOTh8UFJPRF9QQ180ODU4NzkwNTQyNzgyMDE2MDk4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI0ODU4NzkwNTQyNzgyMDE2MDk4IiwibWlkIjoiNTc2NDYyODEzOTMwMjIyOTEzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcpA7TYIUj_-pSDC4MD_2-rI.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybco8evzf1t0GqU-GP6scZNCDq1Zm4sgwR09N9rqOFyXVw.png",
+      "source": "Samsung",
+      "title": "Samsung The Frame QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 24000,
+      "price": "$799.99",
+      "extracted_price": 799.99,
+      "original_price": "$1,500",
+      "extracted_original_price": 1500,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "46% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjM1NjA4MjQ0MjIzODM5MTAxMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE4MjE4NDc5NDMyNDE0MTYwNDI1IiwiaW1hZ2VEb2NpZCI6IjQyMTk3NDMyNjQxMjg5NDIxMiIsInJkcyI6IlBDXzM4NDQ0NDg5OTYxNTQ4OTQ0NnxQUk9EX1BDXzM4NDQ0NDg5OTYxNTQ4OTQ0NiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMzg0NDQ0ODk5NjE1NDg5NDQ2IiwibWlkIjoiNTc2NDYyODYxODQxMjAwODQzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjM1NjA4MjQ0MjIzODM5MTAxMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE4MjE4NDc5NDMyNDE0MTYwNDI1IiwiaW1hZ2VEb2NpZCI6IjQyMTk3NDMyNjQxMjg5NDIxMiIsInJkcyI6IlBDXzM4NDQ0NDg5OTYxNTQ4OTQ0NnxQUk9EX1BDXzM4NDQ0NDg5OTYxNTQ4OTQ0NiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMzg0NDQ0ODk5NjE1NDg5NDQ2IiwibWlkIjoiNTc2NDYyODYxODQxMjAwODQzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybchfkQK6sWmUM2mG8BZJAgJY.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcvs13NX1QSniVigQSbXGFKFKC_UMdLT5FrLP43kL95NL.png",
+      "source": "Samsung",
+      "title": "Samsung Neo QLED 4K QN90F Vision AI Smart TV",
+      "rating": 4.7,
+      "reviews": 4500,
+      "price": "$999.99",
+      "extracted_price": 999.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "23% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTIxMDI2NjA5NjI3NDU1OTc4ODQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0NTYxODk0NDM1NzkzOTIwNTg5IiwiaW1hZ2VEb2NpZCI6IjgwNjM2NDIwNDEwNjI2MzY0NjgiLCJyZHMiOiJQQ18xNjc1NjEwNzI4MDYxMzgzNzI5OXxQUk9EX1BDXzE2NzU2MTA3MjgwNjEzODM3Mjk5IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNjc1NjEwNzI4MDYxMzgzNzI5OSIsIm1pZCI6IjU3NjQ2MjgzMDIzNDc3NDEzMCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTIxMDI2NjA5NjI3NDU1OTc4ODQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0NTYxODk0NDM1NzkzOTIwNTg5IiwiaW1hZ2VEb2NpZCI6IjgwNjM2NDIwNDEwNjI2MzY0NjgiLCJyZHMiOiJQQ18xNjc1NjEwNzI4MDYxMzgzNzI5OXxQUk9EX1BDXzE2NzU2MTA3MjgwNjEzODM3Mjk5IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNjc1NjEwNzI4MDYxMzgzNzI5OSIsIm1pZCI6IjU3NjQ2MjgzMDIzNDc3NDEzMCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcjMRd_z2A08jas0q33SHh6Y.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybctKYZcAQGPgXUKbz3v9MzJDXStwrrRb94aNTb3S1CRjV.png",
+      "source": "Samsung",
+      "title": "Samsung QN70F Neo QLED 4K AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3200,
+      "price": "$699.99",
+      "extracted_price": 699.99,
+      "original_price": "$900",
+      "extracted_original_price": 900,
+      "delivery": "Free delivery",
+      "extensions": [
+        "22% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTMwMjgzOTY0NDM2NTAwMTQxNjciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDA5MzE3OTYxMzkxMjE0ODAzMCIsImltYWdlRG9jaWQiOiIxNzMwODA4MDc4NzE0NTg4NzI5IiwicmRzIjoiUENfNTAzNzcyNDkyMzg1MTIxODEwMnxQUk9EX1BDXzUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJtaWQiOiI1NzY0NjI4MjY3NzkzNDU0NTQiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTMwMjgzOTY0NDM2NTAwMTQxNjciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDA5MzE3OTYxMzkxMjE0ODAzMCIsImltYWdlRG9jaWQiOiIxNzMwODA4MDc4NzE0NTg4NzI5IiwicmRzIjoiUENfNTAzNzcyNDkyMzg1MTIxODEwMnxQUk9EX1BDXzUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjUwMzc3MjQ5MjM4NTEyMTgxMDIiLCJtaWQiOiI1NzY0NjI4MjY3NzkzNDU0NTQiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybctM0eXTZeBJ4qW7w25PGfZg.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcgrnRBQ4RIj3Hnzb3K7jgsYr8LIvlieFQJcWGtRq_Wi_.png",
+      "source": "Samsung",
+      "title": "Samsung Class Neo QLED 4K QN1EF Vision AI Smart TV qn85qn70fafxza",
+      "rating": 4.6,
+      "reviews": 823,
+      "price": "$649.99",
+      "extracted_price": 649.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "delivery": "Free delivery",
+      "extensions": [
+        "50% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTEyOTYxNzEwNzcxNDMyNDUyMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5MzE0NTgzMDcxMzgwNDM3OTMiLCJpbWFnZURvY2lkIjoiNzI1NTkwNTcyMjc4MDQ1NzM2MSIsInJkcyI6IlBDXzE5NzQ2OTcxODQ1NTMyNzMzNzN8UFJPRF9QQ18xOTc0Njk3MTg0NTUzMjczMzczIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxOTc0Njk3MTg0NTUzMjczMzczIiwibWlkIjoiNTc2NDYyNTE2OTg4ODk3Mjg1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTEyOTYxNzEwNzcxNDMyNDUyMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5MzE0NTgzMDcxMzgwNDM3OTMiLCJpbWFnZURvY2lkIjoiNzI1NTkwNTcyMjc4MDQ1NzM2MSIsInJkcyI6IlBDXzE5NzQ2OTcxODQ1NTMyNzMzNzN8UFJPRF9QQ18xOTc0Njk3MTg0NTUzMjczMzczIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxOTc0Njk3MTg0NTUzMjczMzczIiwibWlkIjoiNTc2NDYyNTE2OTg4ODk3Mjg1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Deals on Samsung QLED TVs",
+      "thumbnail": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybchmNzn8rybKWadbhy_comdQ.webp",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/CX2nUETsHe3cdzrJp7ybcgndlcK-KoelUEc07-Cd8027K5jjMGp307wc_MF4-mvQ.png",
+      "source": "Samsung",
+      "title": "Samsung The Frame Pro Neo QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 2000,
+      "price": "$3,299.99",
+      "extracted_price": 3299.99,
+      "original_price": "$4,300",
+      "extracted_original_price": 4300,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "23% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA3OTIzOTk3OTc0MDQ2ODQ5MTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI2NjQ3MTMwNzcxNTYyMDg0ODIyIiwiaW1hZ2VEb2NpZCI6IjEzNzM2MTk1Mjk3MjMzODcyMTk3IiwicmRzIjoiUENfMjI5ODE2ODkyMTE2OTIwNTQzfFBST0RfUENfMjI5ODE2ODkyMTE2OTIwNTQzIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyMjk4MTY4OTIxMTY5MjA1NDMiLCJtaWQiOiI1NzY0NjI1MzYyOTk2MDExMTYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA3OTIzOTk3OTc0MDQ2ODQ5MTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI2NjQ3MTMwNzcxNTYyMDg0ODIyIiwiaW1hZ2VEb2NpZCI6IjEzNzM2MTk1Mjk3MjMzODcyMTk3IiwicmRzIjoiUENfMjI5ODE2ODkyMTE2OTIwNTQzfFBST0RfUENfMjI5ODE2ODkyMTE2OTIwNTQzIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIyMjk4MTY4OTIxMTY5MjA1NDMiLCJtaWQiOiI1NzY0NjI1MzYyOTk2MDExMTYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSdfXg100Obr_MqxRDeaPCpV3JC-UjHsKiz3_i3wHqcGufe1qIx9i-1SowlkQksm4rfDA9YCrkF2Ou-RokCS9K0AR7CB-NcbRzaEd6ENPU",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung Q7F 4K QLED Smart TV",
+      "rating": 4.6,
+      "reviews": 12000,
+      "price": "$349.99",
+      "extracted_price": 349.99,
+      "original_price": "$400",
+      "extracted_original_price": 400,
+      "location": "Nearby, 13 mi",
+      "delivery": "Free next-day delivery",
+      "extensions": [
+        "12% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI5NTUxMTcxNjYzODcyMDg0NTAwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTIzNjExMjY4MjI5MjM1ODU2OCIsImltYWdlRG9jaWQiOiIyMjExMDQ5NTY2ODMwNzYyNDEzIiwicmRzIjoiUENfNjgwMDE2NjQ0MDg0MTIwODc1fFBST0RfUENfNjgwMDE2NjQ0MDg0MTIwODc1IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI2ODAwMTY2NDQwODQxMjA4NzUiLCJtaWQiOiI1NzY0NjI4MzQ4ODU4MTAyMDUiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI5NTUxMTcxNjYzODcyMDg0NTAwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTIzNjExMjY4MjI5MjM1ODU2OCIsImltYWdlRG9jaWQiOiIyMjExMDQ5NTY2ODMwNzYyNDEzIiwicmRzIjoiUENfNjgwMDE2NjQ0MDg0MTIwODc1fFBST0RfUENfNjgwMDE2NjQ0MDg0MTIwODc1IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI2ODAwMTY2NDQwODQxMjA4NzUiLCJtaWQiOiI1NzY0NjI4MzQ4ODU4MTAyMDUiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQgf9MRi-ZYXlVSwAlnnOy2bQ34lSH_sZpGiDbS6xLGbwHgYWXaa9hK8BpGV7C7Nhv2571ey-1_yLVcBTTP4tIiy9NaEt70wxoISc2X_1yw",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung Q8F 4K QLED Vision AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3500,
+      "price": "$429.99",
+      "extracted_price": 429.99,
+      "original_price": "$550",
+      "extracted_original_price": 550,
+      "location": "Nearby, 13 mi",
+      "extensions": [
+        "21% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxNjE0MTQ4OTM0NTE1OTA3ODEwNSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU1NTE3ODU4NTg3NzY5MDgzMzciLCJpbWFnZURvY2lkIjoiMTUxOTIxMjY2NDQ3Mjk5NjkwMDkiLCJyZHMiOiJQQ18yNzgyNzE2MTE4MzgwMjQzNjE4fFBST0RfUENfMjc4MjcxNjExODM4MDI0MzYxOCIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMjc4MjcxNjExODM4MDI0MzYxOCIsIm1pZCI6IjU3NjQ2MjgyODA1NDY3MDIzMCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxNjE0MTQ4OTM0NTE1OTA3ODEwNSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU1NTE3ODU4NTg3NzY5MDgzMzciLCJpbWFnZURvY2lkIjoiMTUxOTIxMjY2NDQ3Mjk5NjkwMDkiLCJyZHMiOiJQQ18yNzgyNzE2MTE4MzgwMjQzNjE4fFBST0RfUENfMjc4MjcxNjExODM4MDI0MzYxOCIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMjc4MjcxNjExODM4MDI0MzYxOCIsIm1pZCI6IjU3NjQ2MjgyODA1NDY3MDIzMCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRKfd8X-uCnp9pZiLDpQ2Q_WevroRXNvfSa7GfvXB6tCIK3f-sFjHMHF-o_CPTRnDjmr0HsBVZt5ohZZXHueu6B3BhIHs2d8oKo__9DbvnW",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung The Frame QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 21000,
+      "price": "$699.99",
+      "extracted_price": 699.99,
+      "original_price": "$900",
+      "extracted_original_price": 900,
+      "location": "Nearby, 13 mi",
+      "extensions": [
+        "22% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIzMzQxNjI0NTI2MjM1MTcyNTE2IiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNDYyNTcxODI2MzE4OTM2MDM5MiIsImltYWdlRG9jaWQiOiI5ODY5OTk1ODg3NTU0Mjc3Mjc4IiwicmRzIjoiUENfMTU3MDg5ODM0NDE3OTMwNzM2ODF8UFJPRF9QQ18xNTcwODk4MzQ0MTc5MzA3MzY4MSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMTU3MDg5ODM0NDE3OTMwNzM2ODEiLCJtaWQiOm51bGwsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIzMzQxNjI0NTI2MjM1MTcyNTE2IiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNDYyNTcxODI2MzE4OTM2MDM5MiIsImltYWdlRG9jaWQiOiI5ODY5OTk1ODg3NTU0Mjc3Mjc4IiwicmRzIjoiUENfMTU3MDg5ODM0NDE3OTMwNzM2ODF8UFJPRF9QQ18xNTcwODk4MzQ0MTc5MzA3MzY4MSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMTU3MDg5ODM0NDE3OTMwNzM2ODEiLCJtaWQiOm51bGwsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPPJwKZS80Xs7vixn7hW3NCv0cUbNRB66QUV8VkB7WYZs6cDRMY1QOJKATOYEAGUxgkS2Y08iqtTQnzbzAuLKVqCBXmluyAwlDkMkKb6kD2LcTS8a3l70waQ",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung QN70F Neo QLED 4K AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3200,
+      "price": "$1,199.99",
+      "extracted_price": 1199.99,
+      "original_price": "$1,600",
+      "extracted_original_price": 1600,
+      "location": "Nearby, 13 mi",
+      "extensions": [
+        "25% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI2OTgxOTE4ODkwNDc0OTE4MTkxIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTc4ODQ4MDMyNTY3NzExNjUyNTciLCJpbWFnZURvY2lkIjoiNTEwNzc2NDM3NjIxNTYxMjg4NiIsInJkcyI6IlBDXzUwMzc3MjQ5MjM4NTEyMTgxMDJ8UFJPRF9QQ181MDM3NzI0OTIzODUxMjE4MTAyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI1MDM3NzI0OTIzODUxMjE4MTAyIiwibWlkIjoiNTc2NDYyODI2Nzc5MzQ1NDU0IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI2OTgxOTE4ODkwNDc0OTE4MTkxIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTc4ODQ4MDMyNTY3NzExNjUyNTciLCJpbWFnZURvY2lkIjoiNTEwNzc2NDM3NjIxNTYxMjg4NiIsInJkcyI6IlBDXzUwMzc3MjQ5MjM4NTEyMTgxMDJ8UFJPRF9QQ181MDM3NzI0OTIzODUxMjE4MTAyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI1MDM3NzI0OTIzODUxMjE4MTAyIiwibWlkIjoiNTc2NDYyODI2Nzc5MzQ1NDU0IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ9Xl6IoVf4IHoI5uPyN-6nzax5vcghB50vpJ_tudxLE6rJTgmTvKP3TLsk461MduA_kU94yMdL7aaG-0yLRDQ0FdCipWD6v-euJKeHfURM",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung The Frame Pro Neo QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 2000,
+      "price": "$1,899.99",
+      "extracted_price": 1899.99,
+      "original_price": "$2,200",
+      "extracted_original_price": 2200,
+      "location": "Nearby, 13 mi",
+      "extensions": [
+        "13% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI0MjEzNzE2NTk1NzA4MjgzNiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyNDU0MDAzODEzMDUwNDcyNzQ0IiwiaW1hZ2VEb2NpZCI6IjQ4ODI2ODU2OTAzNTQ0NTg5MjQiLCJyZHMiOiJQQ18yMjk4MTY4OTIxMTY5MjA1NDN8UFJPRF9QQ18yMjk4MTY4OTIxMTY5MjA1NDMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjIyOTgxNjg5MjExNjkyMDU0MyIsIm1pZCI6IjU3NjQ2MjUzNjI5OTYwMTExNiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI0MjEzNzE2NTk1NzA4MjgzNiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyNDU0MDAzODEzMDUwNDcyNzQ0IiwiaW1hZ2VEb2NpZCI6IjQ4ODI2ODU2OTAzNTQ0NTg5MjQiLCJyZHMiOiJQQ18yMjk4MTY4OTIxMTY5MjA1NDN8UFJPRF9QQ18yMjk4MTY4OTIxMTY5MjA1NDMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjIyOTgxNjg5MjExNjkyMDU0MyIsIm1pZCI6IjU3NjQ2MjUzNjI5OTYwMTExNiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTAmlNa-tTkF9WZG3Dj-T8qzF5cMmZZfmHB3NXzlv1tYKOATpoLu2tue2lmpu7ywF_NXn0xZWDztIZljEWkfEAEsJW0OTbV_p4oY7LcvYo7",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung Neo QN80F 4K QLED Smart TV",
+      "rating": 4.7,
+      "reviews": 2800,
+      "price": "$899.99",
+      "extracted_price": 899.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "location": "Nearby, 26 mi",
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIyMjAzMjUyNzIxODUyMjI3OTUwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMjM3OTcwODgwMjExMzY1MDM2MCIsImltYWdlRG9jaWQiOiIxNDM2MDEyMzI4NjA3NjAzODUxNCIsInJkcyI6IlBDXzQ4NTg3OTA1NDI3ODIwMTYwOTh8UFJPRF9QQ180ODU4NzkwNTQyNzgyMDE2MDk4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI0ODU4NzkwNTQyNzgyMDE2MDk4IiwibWlkIjoiNTc2NDYyODEzOTMwMjIyOTEzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIyMjAzMjUyNzIxODUyMjI3OTUwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMjM3OTcwODgwMjExMzY1MDM2MCIsImltYWdlRG9jaWQiOiIxNDM2MDEyMzI4NjA3NjAzODUxNCIsInJkcyI6IlBDXzQ4NTg3OTA1NDI3ODIwMTYwOTh8UFJPRF9QQ180ODU4NzkwNTQyNzgyMDE2MDk4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI0ODU4NzkwNTQyNzgyMDE2MDk4IiwibWlkIjoiNTc2NDYyODEzOTMwMjIyOTEzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSGCY2Jbr_MNLVGEraLYju9TSxT3F6mg8Np3ddXQuF80-X9EKPoBxYXVLSrT26-xfqv3yj0biI4KVtggNkTIE-7sPj-DnnBqXmn-aHshOQE",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung Neo QLED 4K QN90F Vision AI Smart TV",
+      "rating": 4.7,
+      "reviews": 4500,
+      "price": "$999.99",
+      "extracted_price": 999.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "location": "Nearby, 26 mi",
+      "delivery": "Free next-day delivery",
+      "extensions": [
+        "23% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxMjEwMjY2MDk2Mjc0NTU5Nzg4NCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE0MTMwMjAyOTA3ODE1MDg3MzY3IiwiaW1hZ2VEb2NpZCI6IjEzMzUyODcxNTMxNzQ2ODI4NTEzIiwicmRzIjoiUENfMTY3NTYxMDcyODA2MTM4MzcyOTl8UFJPRF9QQ18xNjc1NjEwNzI4MDYxMzgzNzI5OSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMTY3NTYxMDcyODA2MTM4MzcyOTkiLCJtaWQiOiI1NzY0NjI4MzAyMzQ3NzQxMzAiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxMjEwMjY2MDk2Mjc0NTU5Nzg4NCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE0MTMwMjAyOTA3ODE1MDg3MzY3IiwiaW1hZ2VEb2NpZCI6IjEzMzUyODcxNTMxNzQ2ODI4NTEzIiwicmRzIjoiUENfMTY3NTYxMDcyODA2MTM4MzcyOTl8UFJPRF9QQ18xNjc1NjEwNzI4MDYxMzgzNzI5OSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMTY3NTYxMDcyODA2MTM4MzcyOTkiLCJtaWQiOiI1NzY0NjI4MzAyMzQ3NzQxMzAiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTt_oeoX_LRcAcbcAGQpyi9bQnoT3Nf_nU5_ci5l5Q4SV5qbEUc7pSHpl6bGhqVGQ37BBH8uVAcXIGOOKNrmoiBU5reqGNEYBO303x36AE",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung QN90D Neo QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 7400,
+      "price": "$1,799.99",
+      "extracted_price": 1799.99,
+      "original_price": "$2,600",
+      "extracted_original_price": 2600,
+      "location": "Nearby, 26 mi",
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI5MjgwNjU3MTQxMjk3MTQ4ODI4IiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNTQyMDUwMTQ5NTIxODk0MTMwMyIsImltYWdlRG9jaWQiOiI2NTA1Nzc5NDA2MjEwMDYzMzc4IiwicmRzIjoiUENfMTAxMDMxODYzMDE1NDU2Mjk5ODh8UFJPRF9QQ18xMDEwMzE4NjMwMTU0NTYyOTk4OCIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMTAxMDMxODYzMDE1NDU2Mjk5ODgiLCJtaWQiOiI1NzY0NjI4NjYxNjYxMzc1MjMiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI5MjgwNjU3MTQxMjk3MTQ4ODI4IiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNTQyMDUwMTQ5NTIxODk0MTMwMyIsImltYWdlRG9jaWQiOiI2NTA1Nzc5NDA2MjEwMDYzMzc4IiwicmRzIjoiUENfMTAxMDMxODYzMDE1NDU2Mjk5ODh8UFJPRF9QQ18xMDEwMzE4NjMwMTU0NTYyOTk4OCIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiMTAxMDMxODYzMDE1NDU2Mjk5ODgiLCJtaWQiOiI1NzY0NjI4NjYxNjYxMzc1MjMiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQPzY3AaRf-0tMfn2_ukFdEOgedMq6E5aKSWbMv04DS4qJUFqZF8F6Jmt0XEqEIkoaD7FzJsQ9Z3y8ZNvNAiaVGgHus1c2qr017sF6sv6I",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSBiaf7KtBq2qKnvF-s1y0uin5oC3knjvFgrzeO2IzsJaosx0BBVsi3p_5wL0CxdR-fTPTBTYpT7qfY9BXKtNY4ISJjgMZHKiBLX7-hlcME",
+      "source": "Central Computers",
+      "title": "Samsung QLED 4K Smart TV",
+      "rating": 4.5,
+      "reviews": 5100,
+      "price": "$999.99",
+      "extracted_price": 999.99,
+      "location": "Nearby, 30 mi",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI2NTE2NzA2MDI4NjE5NDU2NjcwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTgyNzM1NDg3NzQ2OTc4Mjc1NDAiLCJpbWFnZURvY2lkIjoiOTkwODkwMDY0MTU3ODM0NDEwMCIsInJkcyI6IlBDXzYyMjQwNTc1MjU5MTQ3OTAzMjB8UFJPRF9QQ182MjI0MDU3NTI1OTE0NzkwMzIwIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI2MjI0MDU3NTI1OTE0NzkwMzIwIiwibWlkIjoiNTc2NDYyODYxNTUwMTYyMTE0IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiI2NTE2NzA2MDI4NjE5NDU2NjcwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTgyNzM1NDg3NzQ2OTc4Mjc1NDAiLCJpbWFnZURvY2lkIjoiOTkwODkwMDY0MTU3ODM0NDEwMCIsInJkcyI6IlBDXzYyMjQwNTc1MjU5MTQ3OTAzMjB8UFJPRF9QQ182MjI0MDU3NTI1OTE0NzkwMzIwIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI2MjI0MDU3NTI1OTE0NzkwMzIwIiwibWlkIjoiNTc2NDYyODYxNTUwMTYyMTE0IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQhbh7ZLQozMkFY1RhynYIFYRt7xS30a_2Hfqdbyvh0naN9oNRFNzryogCr5671i1k-ZTFz6Ww6IRJM2dIRnAudUlo9Ylh_7pbA3GZv3Hsx",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung 32\" The Frame QLED HDR Smart TV",
+      "rating": 4.2,
+      "reviews": 1100,
+      "price": "$599.99",
+      "extracted_price": 599.99,
+      "location": "Nearby, 28 mi",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxNDMzNDI1MTUyNjE1NzUyOTQ3MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc1NTc1NjM1NDIxOTkzMDA2OTYiLCJpbWFnZURvY2lkIjoiMTUwODYwNzQyODk2NDQ0NDMxODMiLCJyZHMiOiJQQ18xNjA4MzQzOTAxNTAwMTA2MTMxMHxQUk9EX1BDXzE2MDgzNDM5MDE1MDAxMDYxMzEwIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNjA4MzQzOTAxNTAwMTA2MTMxMCIsIm1pZCI6IjU3NjQ2Mjg3MjI1NjE1OTM1NyIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxNDMzNDI1MTUyNjE1NzUyOTQ3MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc1NTc1NjM1NDIxOTkzMDA2OTYiLCJpbWFnZURvY2lkIjoiMTUwODYwNzQyODk2NDQ0NDMxODMiLCJyZHMiOiJQQ18xNjA4MzQzOTAxNTAwMTA2MTMxMHxQUk9EX1BDXzE2MDgzNDM5MDE1MDAxMDYxMzEwIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNjA4MzQzOTAxNTAwMTA2MTMxMCIsIm1pZCI6IjU3NjQ2Mjg3MjI1NjE1OTM1NyIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "In stores nearby",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRb4WJ0ZOV2ENQuyDPaFyxsXEZM_jjjHDGY-yeWdolZfpLTNL-681P2Yfvp7vgSKrRn5GzBcVEXX6nb4HjwW803o_4YvAT4Pz0fvnHTl2w",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung The Terrace LST7D Outdoor TV QLED Partial Sun 4K Smart",
+      "rating": 4.4,
+      "reviews": 595,
+      "price": "$4,499.99",
+      "extracted_price": 4499.99,
+      "original_price": "$5,000",
+      "extracted_original_price": 5000,
+      "location": "Nearby, 29 mi",
+      "extensions": [
+        "10% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxMjY1ODM5NTMxODU0MzIyNTAwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNjgyMzk5NDY1NTM4NjkxNzM4OCIsImltYWdlRG9jaWQiOiIxMzk1Mzg2MjM1NDc0NDM1MjI1MiIsInJkcyI6IlBDXzE2NjMzMzExODQxMDk4Njc2OTN8UFJPRF9QQ18xNjYzMzMxMTg0MTA5ODY3NjkzIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNTQ3NDEyMjE1NTMyNzg1NjMwMiIsIm1pZCI6IjU3NjQ2Mjg2NTU2NzQxMjExMSIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjpudWxsLCJjYXRhbG9naWQiOiIxMjY1ODM5NTMxODU0MzIyNTAwIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNjgyMzk5NDY1NTM4NjkxNzM4OCIsImltYWdlRG9jaWQiOiIxMzk1Mzg2MjM1NDc0NDM1MjI1MiIsInJkcyI6IlBDXzE2NjMzMzExODQxMDk4Njc2OTN8UFJPRF9QQ18xNjYzMzMxMTg0MTA5ODY3NjkzIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNTQ3NDEyMjE1NTMyNzg1NjMwMiIsIm1pZCI6IjU3NjQ2Mjg2NTU2NzQxMjExMSIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQop1mNk6Zg-rCSJP_SdxpeZxBy3xTjHJF60xDkicL2MIui2X9TLJtLSlXALCPkZqwdkK8_dL2f5F9LbWlPYqsVu0Pv9h4QmUkKmYGbLZ3H7P8Ri-Aw2_vD7A",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQT0wFWP_Os4s9ndXitSUsMmEmNp2BhsKnX-8Jc0muXamMk8c2kmKcRzSecKyOFVQPl1BW5XxBJnuZ0aFivKr3Wvr-NRbRJu-w",
+      "source": "Samsung",
+      "title": "Samsung Class Neo QLED 4K QN1EF Vision AI Smart TV qn85qn70fafxza",
+      "rating": 4.6,
+      "reviews": 823,
+      "price": "$649.99",
+      "extracted_price": 649.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "delivery": "Free delivery",
+      "extensions": [
+        "50% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTEyOTYxNzEwNzcxNDMyNDUyMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5MzE0NTgzMDcxMzgwNDM3OTMiLCJpbWFnZURvY2lkIjoiNzI1NTkwNTcyMjc4MDQ1NzM2MSIsInJkcyI6IlBDXzE5NzQ2OTcxODQ1NTMyNzMzNzN8UFJPRF9QQ18xOTc0Njk3MTg0NTUzMjczMzczIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxOTc0Njk3MTg0NTUzMjczMzczIiwibWlkIjoiNTc2NDYyNTE2OTg4ODk3Mjg1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTEyOTYxNzEwNzcxNDMyNDUyMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5MzE0NTgzMDcxMzgwNDM3OTMiLCJpbWFnZURvY2lkIjoiNzI1NTkwNTcyMjc4MDQ1NzM2MSIsInJkcyI6IlBDXzE5NzQ2OTcxODQ1NTMyNzMzNzN8UFJPRF9QQ18xOTc0Njk3MTg0NTUzMjczMzczIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxOTc0Njk3MTg0NTUzMjczMzczIiwibWlkIjoiNTc2NDYyNTE2OTg4ODk3Mjg1IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTt_oeoX_LRcAcbcAGQpyi9bQnoT3Nf_nU5_ci5l5Q4SV5qbEUc7pSHpl6bGhqVGQ37BBH8uVAcXIGOOKNrmoiBU5reqGNEYBO303x36AE",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Samsung QN90D Neo QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 7400,
+      "price": "$1,799.99",
+      "extracted_price": 1799.99,
+      "original_price": "$2,600",
+      "extracted_original_price": 2600,
+      "location": "Nearby, 26 mi",
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTI4MDY1NzE0MTI5NzE0ODgyOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU0MjA1MDE0OTUyMTg5NDEzMDMiLCJpbWFnZURvY2lkIjoiNjUwNTc3OTQwNjIxMDA2MzM3OCIsInJkcyI6IlBDXzEwMTAzMTg2MzAxNTQ1NjI5OTg4fFBST0RfUENfMTAxMDMxODYzMDE1NDU2Mjk5ODgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjEwMTAzMTg2MzAxNTQ1NjI5OTg4IiwibWlkIjoiNTc2NDYyODY2MTY2MTM3NTIzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTI4MDY1NzE0MTI5NzE0ODgyOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU0MjA1MDE0OTUyMTg5NDEzMDMiLCJpbWFnZURvY2lkIjoiNjUwNTc3OTQwNjIxMDA2MzM3OCIsInJkcyI6IlBDXzEwMTAzMTg2MzAxNTQ1NjI5OTg4fFBST0RfUENfMTAxMDMxODYzMDE1NDU2Mjk5ODgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjEwMTAzMTg2MzAxNTQ1NjI5OTg4IiwibWlkIjoiNTc2NDYyODY2MTY2MTM3NTIzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSYQeeBbtFv816p7_CQwH_Tfo5Ue1sBHdLaibEwgHdIPgcNoBz1UiFIn0jiW-MSCgF1y_DReS16Zjtm8KFlqjM_QDO3xmav_hduvHMT7S6Xbbcwy1MUC4XChw",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQT0wFWP_Os4s9ndXitSUsMmEmNp2BhsKnX-8Jc0muXamMk8c2kmKcRzSecKyOFVQPl1BW5XxBJnuZ0aFivKr3Wvr-NRbRJu-w",
+      "source": "Samsung",
+      "title": "Samsung The Terrace LST7D Outdoor TV QLED Partial Sun 4K Smart",
+      "rating": 4.4,
+      "reviews": 595,
+      "price": "$4,499.99",
+      "extracted_price": 4499.99,
+      "original_price": "$5,000",
+      "extracted_original_price": 5000,
+      "location": "Also nearby",
+      "delivery": "Free delivery",
+      "extensions": [
+        "10% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI2NTgzOTUzMTg1NDMyMjUwMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijg0MDI4MzMyOTgyOTk0NjI3NSIsImltYWdlRG9jaWQiOiIzOTI2NTE4Mzk0MzczODMxMTM5IiwicmRzIjoiUENfMTY2MzMzMTE4NDEwOTg2NzY5M3xQUk9EX1BDXzE2NjMzMzExODQxMDk4Njc2OTMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE1NDc0MTIyMTU1MzI3ODU2MzAyIiwibWlkIjoiNTc2NDYyODY1NTY3NDEyMTExIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI2NTgzOTUzMTg1NDMyMjUwMCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijg0MDI4MzMyOTgyOTk0NjI3NSIsImltYWdlRG9jaWQiOiIzOTI2NTE4Mzk0MzczODMxMTM5IiwicmRzIjoiUENfMTY2MzMzMTE4NDEwOTg2NzY5M3xQUk9EX1BDXzE2NjMzMzExODQxMDk4Njc2OTMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE1NDc0MTIyMTU1MzI3ODU2MzAyIiwibWlkIjoiNTc2NDYyODY1NTY3NDEyMTExIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR6_NAMzhsu6ZYTE424LYKqrERnWqPJtwmrEVxL6CDRsO_Vedm0dY-dwLKVlUdbqSu2zZShCP5qpluVOaePfIP5b5xUflsjTtu56DLEBr0Y576QgtCHGtNk",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQT0wFWP_Os4s9ndXitSUsMmEmNp2BhsKnX-8Jc0muXamMk8c2kmKcRzSecKyOFVQPl1BW5XxBJnuZ0aFivKr3Wvr-NRbRJu-w",
+      "source": "Samsung",
+      "title": "Samsung QN990F Neo QLED 8K Vision AI Smart TV",
+      "rating": 4.8,
+      "reviews": 638,
+      "price": "$5,299.99",
+      "extracted_price": 5299.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNDk3NTI5Nzc2NDc1MDMzMDQ2NSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQwOTk4MTc1Mzg1MTg4MTUwMjgiLCJpbWFnZURvY2lkIjoiOTY1MjE1NzMzMjU0NjE3MzE1OCIsInJkcyI6IlBDXzE1Njc5NTc1ODg4NTg1MjAyMTQyfFBST0RfUENfMTU2Nzk1NzU4ODg1ODUyMDIxNDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE1Njc5NTc1ODg4NTg1MjAyMTQyIiwibWlkIjoiNTc2NDYyNzg4OTUyODQ3MjY5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNDk3NTI5Nzc2NDc1MDMzMDQ2NSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQwOTk4MTc1Mzg1MTg4MTUwMjgiLCJpbWFnZURvY2lkIjoiOTY1MjE1NzMzMjU0NjE3MzE1OCIsInJkcyI6IlBDXzE1Njc5NTc1ODg4NTg1MjAyMTQyfFBST0RfUENfMTU2Nzk1NzU4ODg1ODUyMDIxNDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjE1Njc5NTc1ODg4NTg1MjAyMTQyIiwibWlkIjoiNTc2NDYyNzg4OTUyODQ3MjY5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRVVQuhzcjrRi9nFWXX66YsAr9oG-6rL4PGZkfTuxu8YLjNQcKUTLiOhsKlARt3RU07a4B7enopJN-pHwQgpJPJDYhBQh3BRcXNKfnZYEh31iqGdnMS_MQqjA",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQESW27PvET218sh8Wps1BlczPLmMzOgZaLr7soHjIwob0--_zVqERLRjkPz_K3KnSn54SMwcxHngRkfrQAP2V3T6HL",
+      "source": "BJ's Wholesale Club",
+      "title": "Samsung Q6FD QLED 4K Smart TV with 5-Year Coverage",
+      "rating": 4.6,
+      "reviews": 189,
+      "price": "$347.99",
+      "extracted_price": 347.99,
+      "original_price": "$500",
+      "extracted_original_price": 500,
+      "delivery": "Free delivery",
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzI2MDI4NzA5ODA1MjI4NjAyMiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyMzA3MjMyNTY2Mzg4ODQ2MjgwIiwiaW1hZ2VEb2NpZCI6IjE2OTM5MzQ4MjI0ODI0MDQ4ODE5IiwicmRzIjoiUENfNTU0MDI1MzkyMzg4MzU3NTk1NHxQUk9EX1BDXzU1NDAyNTM5MjM4ODM1NzU5NTQiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjU1NDAyNTM5MjM4ODM1NzU5NTQiLCJtaWQiOiI1NzY0NjI1MzgwODMxMTMwMjUiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzI2MDI4NzA5ODA1MjI4NjAyMiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyMzA3MjMyNTY2Mzg4ODQ2MjgwIiwiaW1hZ2VEb2NpZCI6IjE2OTM5MzQ4MjI0ODI0MDQ4ODE5IiwicmRzIjoiUENfNTU0MDI1MzkyMzg4MzU3NTk1NHxQUk9EX1BDXzU1NDAyNTM5MjM4ODM1NzU5NTQiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjU1NDAyNTM5MjM4ODM1NzU5NTQiLCJtaWQiOiI1NzY0NjI1MzgwODMxMTMwMjUiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTOp--XOe5pKSsFtvKn0H1yA_bElKUv_u2h10YWJnecRmtetCKQrTUrJvhBO5zgU9LsRjPIbHeKQcHHMjcPED-Hs-hdXIN2joQRQcVPNz32KEC-iEaQ1fgR",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQT0wFWP_Os4s9ndXitSUsMmEmNp2BhsKnX-8Jc0muXamMk8c2kmKcRzSecKyOFVQPl1BW5XxBJnuZ0aFivKr3Wvr-NRbRJu-w",
+      "source": "Samsung",
+      "title": "Samsung Neo QLED 8K Smart TV",
+      "rating": 4.6,
+      "reviews": 953,
+      "price": "$5,299.99",
+      "extracted_price": 5299.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNDkwMzI3MTA2MTI5ODY3MzM0MiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkzMDU2MDE4NDkzNDU3OTE5MSIsImltYWdlRG9jaWQiOiIxMzY3ODY3MzU4NzMwOTg2ODg0OCIsInJkcyI6IlBDXzg0NTE2MjA4MjY4OTkwNzA4NDV8UFJPRF9QQ184NDUxNjIwODI2ODk5MDcwODQ1IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNzE2NjY3MTAyNDI4Njc2MjMwMiIsIm1pZCI6IjU3NjQ2MjgzNDMyNDE0MDI1NiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNDkwMzI3MTA2MTI5ODY3MzM0MiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkzMDU2MDE4NDkzNDU3OTE5MSIsImltYWdlRG9jaWQiOiIxMzY3ODY3MzU4NzMwOTg2ODg0OCIsInJkcyI6IlBDXzg0NTE2MjA4MjY4OTkwNzA4NDV8UFJPRF9QQ184NDUxNjIwODI2ODk5MDcwODQ1IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNzE2NjY3MTAyNDI4Njc2MjMwMiIsIm1pZCI6IjU3NjQ2MjgzNDMyNDE0MDI1NiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQZK8x5lh49oNA5qaKP8wEhpCt_LofoH7MXAVK4XCiSu_WNVeNvmFCVFMduqTatYp2ai1nOg0M4f7zT8CZSxv5-q2EYgVrX8mxdNKD33E55KBgpPaVLWMSSNA",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRl1DPKi-5douVpfDpdYOUUX60Mqh6C3huYKgal8-NbndbQoBhVdArbhCFOVt7ot27-3xHdkO4utp--EB3WC7AE",
+      "source": "Woot",
+      "title": "Samsung QLED 4K Q60D TV (2024) (Factory Reconditioned)",
+      "rating": 4.5,
+      "reviews": 11000,
+      "price": "$319.99",
+      "extracted_price": 319.99,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMTY4NjY4NDQ0Mzc2NzQwMDY3OCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE2ODY2ODQ0NDM3Njc0MDA2NzgiLCJpbWFnZURvY2lkIjoiMTAyMjIxMDE2ODUxNjI1MTk2MjIiLCJyZHMiOiJQQ184NTAyNTkyNDE2ODIxMDQwNTQxfFBST0RfUENfODUwMjU5MjQxNjgyMTA0MDU0MSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMTY4NjY4NDQ0Mzc2NzQwMDY3OCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE2ODY2ODQ0NDM3Njc0MDA2NzgiLCJpbWFnZURvY2lkIjoiMTAyMjIxMDE2ODUxNjI1MTk2MjIiLCJyZHMiOiJQQ184NTAyNTkyNDE2ODIxMDQwNTQxfFBST0RfUENfODUwMjU5MjQxNjgyMTA0MDU0MSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSsXlZe9z70stw8LTXr8P_UjOmxn7YS55YgV9Ev94peHDitXjo83cykJrmalD6ywOPJlKf1QritAuwe9EftAN5lR689P5hi0wlmwnEvK1Ml_GoHZSZtt-kH6Gg",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRl1DPKi-5douVpfDpdYOUUX60Mqh6C3huYKgal8-NbndbQoBhVdArbhCFOVt7ot27-3xHdkO4utp--EB3WC7AE",
+      "source": "Woot",
+      "title": "Samsung QLED QN90D Series TV (2024) (Factory Reconditioned)",
+      "rating": 4.6,
+      "reviews": 7400,
+      "price": "$619.99",
+      "extracted_price": 619.99,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMzU2OTIwMjE5NzA3NzE1MTAwMSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM1NjkyMDIxOTcwNzcxNTEwMDEiLCJpbWFnZURvY2lkIjoiODcwMjc1NTAyNDMzOTE2Mjk1NyIsInJkcyI6IlBDXzEwMTAzMTg2MzAxNTQ1NjI5OTg4fFBST0RfUENfMTAxMDMxODYzMDE1NDU2Mjk5ODgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMzU2OTIwMjE5NzA3NzE1MTAwMSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM1NjkyMDIxOTcwNzcxNTEwMDEiLCJpbWFnZURvY2lkIjoiODcwMjc1NTAyNDMzOTE2Mjk1NyIsInJkcyI6IlBDXzEwMTAzMTg2MzAxNTQ1NjI5OTg4fFBST0RfUENfMTAxMDMxODYzMDE1NDU2Mjk5ODgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSosf7LvW4wIKpTVzODVPNHbVbp67Xin86_PyPnbjNW9Vx_RcsCbqdb5yGlXfkkN9SqcSeVnLTVUpCsdDB_y3KO9_ovdp9724K5PkQnCIvQqrjERKTl9an9",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSBiaf7KtBq2qKnvF-s1y0uin5oC3knjvFgrzeO2IzsJaosx0BBVsi3p_5wL0CxdR-fTPTBTYpT7qfY9BXKtNY4ISJjgMZHKiBLX7-hlcME",
+      "source": "Central Computers",
+      "title": "Samsung QLED 4K Smart TV",
+      "rating": 4.5,
+      "reviews": 5100,
+      "price": "$999.99",
+      "extracted_price": 999.99,
+      "location": "Nearby, 30 mi",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjUxNjcwNjAyODYxOTQ1NjY3MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE4MjczNTQ4Nzc0Njk3ODI3NTQwIiwiaW1hZ2VEb2NpZCI6Ijk5MDg5MDA2NDE1NzgzNDQxMDAiLCJyZHMiOiJQQ182MjI0MDU3NTI1OTE0NzkwMzIwfFBST0RfUENfNjIyNDA1NzUyNTkxNDc5MDMyMCIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiNjIyNDA1NzUyNTkxNDc5MDMyMCIsIm1pZCI6IjU3NjQ2Mjg2MTU1MDE2MjExNCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjUxNjcwNjAyODYxOTQ1NjY3MCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE4MjczNTQ4Nzc0Njk3ODI3NTQwIiwiaW1hZ2VEb2NpZCI6Ijk5MDg5MDA2NDE1NzgzNDQxMDAiLCJyZHMiOiJQQ182MjI0MDU3NTI1OTE0NzkwMzIwfFBST0RfUENfNjIyNDA1NzUyNTkxNDc5MDMyMCIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiNjIyNDA1NzUyNTkxNDc5MDMyMCIsIm1pZCI6IjU3NjQ2Mjg2MTU1MDE2MjExNCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRi7FpzpcbzjixoPP93Rx_7RKoDMUu4--MRx-nBBos-_Zrx5XnNnUh0WryMsJACSrhvKdlabVhMzMONdWWI7CvR8wB_jje5DB8GbSL_gIN2",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Samsung Q80D QLED 4K Smart TV",
+      "rating": 4.6,
+      "reviews": 6200,
+      "price": "$1,347.95",
+      "extracted_price": 1347.95,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTIzMzUxNjE5MDI0MjU2NTY3NSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc3NDM4MDkwODI4NjcyMjUwNTQiLCJpbWFnZURvY2lkIjoiNTc3NzQzNDE0Njk5MTU1NDU2OSIsInJkcyI6IlBDXzk3MjE0MDA4Njc0MDgwMTA2NjJ8UFJPRF9QQ185NzIxNDAwODY3NDA4MDEwNjYyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI5NzIxNDAwODY3NDA4MDEwNjYyIiwibWlkIjoiNTc2NDYyNzk2ODQ5NDAwOTY4IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTIzMzUxNjE5MDI0MjU2NTY3NSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc3NDM4MDkwODI4NjcyMjUwNTQiLCJpbWFnZURvY2lkIjoiNTc3NzQzNDE0Njk5MTU1NDU2OSIsInJkcyI6IlBDXzk3MjE0MDA4Njc0MDgwMTA2NjJ8UFJPRF9QQ185NzIxNDAwODY3NDA4MDEwNjYyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiI5NzIxNDAwODY3NDA4MDEwNjYyIiwibWlkIjoiNTc2NDYyNzk2ODQ5NDAwOTY4IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSYQeeBbtFv816p7_CQwH_Tfo5Ue1sBHdLaibEwgHdIPgcNoBz1UiFIn0jiW-MSCgF1y_DReS16Zjtm8KFlqjM_QDO3xmav_hduvHMT7S6Xbbcwy1MUC4XChw",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQT0wFWP_Os4s9ndXitSUsMmEmNp2BhsKnX-8Jc0muXamMk8c2kmKcRzSecKyOFVQPl1BW5XxBJnuZ0aFivKr3Wvr-NRbRJu-w",
+      "source": "Samsung",
+      "title": "Samsung The Terrace 4K QLED Smart Outdoor TV",
+      "rating": 4.5,
+      "reviews": 24,
+      "price": "$7,499.99",
+      "extracted_price": 7499.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTM5NDA4ODAwODU0NTIxOTUwMzMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIyMTc0NjE4MjE3Mzk1NDA1MjI3IiwiaW1hZ2VEb2NpZCI6IjM5MjY1MTgzOTQzNzM4MzExMzkiLCJyZHMiOiJQQ18xMTY5NzcyNTgwNzAxOTM0MDQzNnxQUk9EX1BDXzExNjk3NzI1ODA3MDE5MzQwNDM2IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNTcyMDM4MzQ2MTI0NDAwMDM2MiIsIm1pZCI6IjU3NjQ2Mjg3MjgxNDAyOTMxNCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTM5NDA4ODAwODU0NTIxOTUwMzMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIyMTc0NjE4MjE3Mzk1NDA1MjI3IiwiaW1hZ2VEb2NpZCI6IjM5MjY1MTgzOTQzNzM4MzExMzkiLCJyZHMiOiJQQ18xMTY5NzcyNTgwNzAxOTM0MDQzNnxQUk9EX1BDXzExNjk3NzI1ODA3MDE5MzQwNDM2IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIxNTcyMDM4MzQ2MTI0NDAwMDM2MiIsIm1pZCI6IjU3NjQ2Mjg3MjgxNDAyOTMxNCIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSxvwf90H7hQIXg6EZuutsS7lCzLFQ0mXYzqjtpnBQiJfiNDlyYBE7uXwfCxAeu0sEQYQlQsIhIMLmuMK6-2se13yYLPD_ivWIR9VF5C8yr",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTMLaX4LjkPjsh5nfpOQbNNlw2LV-xkCwjh-_VLPStj8AEIkAalUZn4jNVKDU03ASX2x3qJrxIdddMV2bMTSK02",
+      "source": "hsn.com",
+      "title": "Samsung Class QLED Q7F 4K Samsung Vision AI Smart TV",
+      "rating": 4.6,
+      "reviews": 12000,
+      "price": "$399.99",
+      "extracted_price": 399.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNTYzNTAzMTE2NjQxNzA3NTc4NyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU2MzUwMzExNjY0MTcwNzU3ODciLCJpbWFnZURvY2lkIjoiMzY3OTQ1NDc4NTkzMDMyNzQ0OCIsInJkcyI6IlBDXzY4MDAxNjY0NDA4NDEyMDg3NXxQUk9EX1BDXzY4MDAxNjY0NDA4NDEyMDg3NSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNTYzNTAzMTE2NjQxNzA3NTc4NyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU2MzUwMzExNjY0MTcwNzU3ODciLCJpbWFnZURvY2lkIjoiMzY3OTQ1NDc4NTkzMDMyNzQ0OCIsInJkcyI6IlBDXzY4MDAxNjY0NDA4NDEyMDg3NXxQUk9EX1BDXzY4MDAxNjY0NDA4NDEyMDg3NSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrUUxFRCtUViIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRvrVsm-CkDXnnVbrnUp9lJSF4x_JwbNnmWN8RoTJfzxZ-e-gB8vhMG7QHAb9BtHrpOa-5lFJBTrDUKp6lB2eMtZCecTtKujlvyoXsA_aK9r8Xnw4IXVx03Mw",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQpaYQ_Ib4nqxhDbuycakV4YC16r1pDAbaobZWFCVV3ElTO11uxXTpyA5LLYHC84O5rFqWyFNzpQ-oiauZX_Ke_m5sPOR6XCYbMQEs",
+      "source": "Tech For Less",
+      "title": "Samsung 75\" Class Q70A QLED 4K Smart TV qn82q6dtafxza",
+      "rating": 4.7,
+      "reviews": 6500,
+      "price": "$461.49",
+      "extracted_price": 461.49,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU5NDQ1NDYzMjgyODk3Mjc1MzUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTc4NjI2Mzk3MDM0NzE0OTY2MSIsImltYWdlRG9jaWQiOiIxNTQ4MTg4MjIzMjE1MTQ2MDgxNCIsInJkcyI6IlBDXzEzODc4MjUwMzY4MTM2NTE4NTQyfFBST0RfUENfMTM4NzgyNTAzNjgxMzY1MTg1NDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjEzODc4MjUwMzY4MTM2NTE4NTQyIiwibWlkIjoiNTc2NDYyODIyMzYzNzkxMDk2IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU5NDQ1NDYzMjgyODk3Mjc1MzUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTc4NjI2Mzk3MDM0NzE0OTY2MSIsImltYWdlRG9jaWQiOiIxNTQ4MTg4MjIzMjE1MTQ2MDgxNCIsInJkcyI6IlBDXzEzODc4MjUwMzY4MTM2NTE4NTQyfFBST0RfUENfMTM4NzgyNTAzNjgxMzY1MTg1NDIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjEzODc4MjUwMzY4MTM2NTE4NTQyIiwibWlkIjoiNTc2NDYyODIyMzYzNzkxMDk2IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRFJZ0aPoOOWV7nexbe6JwZNFnyFLDqgeg91YejB0oKEYHei_ZWsgrRwetWaoM4dlEhmdiblht6Xsz5RHuINdCkVItwxMu9N_A9_pPFwKHMG-b3QEdYeZUO",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRIIFFE6SDc5oilxTo6iLDjMsHUrLMnm2ZqDWAmdzip0hy6GK331NUGJmJ-UaCPohryqSlETaORJXtTLfP19fDb7b70IbBvHCih7D0",
+      "source": "Connection",
+      "title": "Samsung 31.5\" Q8F 4K Ultra HD QLED AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3500,
+      "price": "$417.95",
+      "extracted_price": 417.95,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNTg3NDkzNzc1MTA0NTk3Mjc5MCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU4NzQ5Mzc3NTEwNDU5NzI3OTAiLCJpbWFnZURvY2lkIjoiMTIwODg1MTYwNTgxMDQ4NzgwNCIsInJkcyI6IlBDXzI3ODI3MTYxMTgzODAyNDM2MTh8UFJPRF9QQ18yNzgyNzE2MTE4MzgwMjQzNjE4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNTg3NDkzNzc1MTA0NTk3Mjc5MCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU4NzQ5Mzc3NTEwNDU5NzI3OTAiLCJpbWFnZURvY2lkIjoiMTIwODg1MTYwNTgxMDQ4NzgwNCIsInJkcyI6IlBDXzI3ODI3MTYxMTgzODAyNDM2MTh8UFJPRF9QQ18yNzgyNzE2MTE4MzgwMjQzNjE4IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytRTEVEK1RWIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSHgekL7zQO8Ve6L0RARSaLg9vjSiuRzs5rMODoCUwycfueHu6PLL1dtrJV5ol8-yTS8GqX9jKq0BY8WYutwwuuM9CV78c9ay7fuX7Lf5zm5BpWXfLaB5n2Pw",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRIIFFE6SDc5oilxTo6iLDjMsHUrLMnm2ZqDWAmdzip0hy6GK331NUGJmJ-UaCPohryqSlETaORJXtTLfP19fDb7b70IbBvHCih7D0",
+      "source": "Connection",
+      "title": "Samsung 49.5\" Q8F 4K Ultra HD QLED AI Smart TV",
+      "rating": 4.6,
+      "reviews": 3500,
+      "price": "$570.95",
+      "extracted_price": 570.95,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNDM5MDA1Mzg2NDMxMzczNjYzNiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQzOTAwNTM4NjQzMTM3MzY2MzYiLCJpbWFnZURvY2lkIjoiNjgxMTAwNzM3Mzk1ODcxODYzIiwicmRzIjoiUENfMjc4MjcxNjExODM4MDI0MzYxOHxQUk9EX1BDXzI3ODI3MTYxMTgzODAyNDM2MTgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNDM5MDA1Mzg2NDMxMzczNjYzNiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQzOTAwNTM4NjQzMTM3MzY2MzYiLCJpbWFnZURvY2lkIjoiNjgxMTAwNzM3Mzk1ODcxODYzIiwicmRzIjoiUENfMjc4MjcxNjExODM4MDI0MzYxOHxQUk9EX1BDXzI3ODI3MTYxMTgzODAyNDM2MTgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQYCW_FEcxgpHy_chbW7irFKvHIZkL-rbcxbLwtm-uiyDijGqXW8_uESvfdLINahwC_hkH2trXCRNzI63Y8Z4RfBH4T3FwtT18N_EypISE6v1nCmnt_M4ItGA",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRLeuQwOLbGQ97T1pxFgjqZxKZuohgbANPw4FjqCGtBP6kl-Jk3NvmGAUwwib3Gq_SykCgdgPTBwO2V3ZcwypU5Aecvli6I",
+      "source": "Afif Itani & Sons",
+      "title": "Samsung 65\" Class QLED 4K QE1D",
+      "rating": 4.3,
+      "reviews": 2900,
+      "price": "$790.00",
+      "extracted_price": 790.0,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI0ODY1NDk3NzY2NDA2MDk2MTYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDIxNDExMDYzMTQ2NTM2MSIsImltYWdlRG9jaWQiOiIyNTg3NTAyOTk0MzYwMDE5NTcyIiwicmRzIjoiUENfMjU4NjU1MjYyODA1MjM0OTIyMXxQUk9EX1BDXzI1ODY1NTI2MjgwNTIzNDkyMjEiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjI1ODY1NTI2MjgwNTIzNDkyMjEiLCJtaWQiOiI1NzY0NjI3NzUxNTMwMzU5NjMiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI0ODY1NDk3NzY2NDA2MDk2MTYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDIxNDExMDYzMTQ2NTM2MSIsImltYWdlRG9jaWQiOiIyNTg3NTAyOTk0MzYwMDE5NTcyIiwicmRzIjoiUENfMjU4NjU1MjYyODA1MjM0OTIyMXxQUk9EX1BDXzI1ODY1NTI2MjgwNTIzNDkyMjEiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IjI1ODY1NTI2MjgwNTIzNDkyMjEiLCJtaWQiOiI1NzY0NjI3NzUxNTMwMzU5NjMiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTIV6lxv9TjnxoWz4AslHrRJerwovjak8ZSHTifQOvBTIGX20XTNe-7xMnGV66QSnT844CzFGK3gmxyMG05Zzzk9w1XlJtOJu5s7qCABW9a",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRl1DPKi-5douVpfDpdYOUUX60Mqh6C3huYKgal8-NbndbQoBhVdArbhCFOVt7ot27-3xHdkO4utp--EB3WC7AE",
+      "source": "Woot",
+      "title": "Samsung QLED 4K Q80D / Q80DA Series TV (2024) (Factory Reconditioned)",
+      "rating": 4.6,
+      "reviews": 6200,
+      "price": "$749.99",
+      "extracted_price": 749.99,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMTgwMTg4NjE0NTY5NzM1NjE0OTMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxODAxODg2MTQ1Njk3MzU2MTQ5MyIsImltYWdlRG9jaWQiOiIyMzUyNTQ0ODIyMDExMDMzMzYxIiwicmRzIjoiUENfOTcyMTQwMDg2NzQwODAxMDY2MnxQUk9EX1BDXzk3MjE0MDA4Njc0MDgwMTA2NjIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMTgwMTg4NjE0NTY5NzM1NjE0OTMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxODAxODg2MTQ1Njk3MzU2MTQ5MyIsImltYWdlRG9jaWQiOiIyMzUyNTQ0ODIyMDExMDMzMzYxIiwicmRzIjoiUENfOTcyMTQwMDg2NzQwODAxMDY2MnxQUk9EX1BDXzk3MjE0MDA4Njc0MDgwMTA2NjIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTadeKhCw-CH99lv-bPAQJhx-5wvuvHIZszC_WdpCkEktRvEzwL2MqtwTjTDazWHQp98uclwDTJhnPZpcjBC03sN9JZbycCK_tQt5GkhDGzU2OvgKNpicCBYw",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcS868xUJm3Irx6YfCUDM5v4Tt4pr9cRs7NOYTsVsnm_7-asMqUOMdRPiSskhYgEDH1K2qHaTA3R2SYkotXCfJEw-sqr",
+      "source": "Installations Unlimited",
+      "title": "Samsung Class Q8F Series QLED 4K UHD SamsungVision AI Smart Tizen TV",
+      "rating": 4.6,
+      "reviews": 3500,
+      "price": "$499.95",
+      "extracted_price": 499.95,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMTU4MDgyNzI3NTE5MzgxOTM0NDUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTgwODI3Mjc1MTkzODE5MzQ0NSIsImltYWdlRG9jaWQiOiI3NTQ3NjA0NDY2MjI2MTk2MTQzIiwicmRzIjoiUENfMjc4MjcxNjExODM4MDI0MzYxOHxQUk9EX1BDXzI3ODI3MTYxMTgzODAyNDM2MTgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiMTU4MDgyNzI3NTE5MzgxOTM0NDUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTgwODI3Mjc1MTkzODE5MzQ0NSIsImltYWdlRG9jaWQiOiI3NTQ3NjA0NDY2MjI2MTk2MTQzIiwicmRzIjoiUENfMjc4MjcxNjExODM4MDI0MzYxOHxQUk9EX1BDXzI3ODI3MTYxMTgzODAyNDM2MTgiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ9YRUFhVHU-fQtadOMItlRhSXKiY6m_Cz2wZaCtM5NeVh_AFecSEE3Hhxq9rSQBeIOXJkQqhq59WKghR49JskZZhBL9n0ZQ6pP4sgppJW54YtPM3teo2Mo8w",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTePYSM897DIpRhrFEJzU1cRDd6OOg9aG8pnAw36x5Z1fLx7twTi_n-gNSf_Jgoz1Vv5Bk7FuYFeCNpOnCe2kCs3p5G3g_sng",
+      "source": "selfridges.com",
+      "title": "QLED Q7F 65in AI Smart TV",
+      "rating": 4.6,
+      "reviews": 12000,
+      "price": "$715.00",
+      "extracted_price": 715.0,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiOTAwMjQyNDI1MjU0MzcyNTAxMiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkwMDI0MjQyNTI1NDM3MjUwMTIiLCJpbWFnZURvY2lkIjoiMTQ5OTc1MzgyNTkxNjk5MDIxMjgiLCJyZHMiOiJQQ182ODAwMTY2NDQwODQxMjA4NzV8UFJPRF9QQ182ODAwMTY2NDQwODQxMjA4NzUiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiOTAwMjQyNDI1MjU0MzcyNTAxMiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkwMDI0MjQyNTI1NDM3MjUwMTIiLCJpbWFnZURvY2lkIjoiMTQ5OTc1MzgyNTkxNjk5MDIxMjgiLCJyZHMiOiJQQ182ODAwMTY2NDQwODQxMjA4NzV8UFJPRF9QQ182ODAwMTY2NDQwODQxMjA4NzUiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQeDSmDxIqrHXbsLEbTKJy3bT_Jt819f43TVoVMrthPCQiP9R6ZwZdc8OdTC20SPyaZ1b-uXXnqB5WMJY5YdSKuiul59XuhJUjlYrFOb-iVl6a659h28Le65w",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRIIFFE6SDc5oilxTo6iLDjMsHUrLMnm2ZqDWAmdzip0hy6GK331NUGJmJ-UaCPohryqSlETaORJXtTLfP19fDb7b70IbBvHCih7D0",
+      "source": "Connection",
+      "title": "Samsung 54.6\" QN70F Neo 4K Ultra HD QLED Vision AI Smart TV",
+      "rating": 4.7,
+      "reviews": 4500,
+      "price": "$667.95",
+      "extracted_price": 667.95,
+      "immersive_product_page_token": "eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNzkzODcyOTA0NzYwMDY0NTExNyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc5Mzg3MjkwNDc2MDA2NDUxMTciLCJpbWFnZURvY2lkIjoiODc4MzgyNjU2NzU1NjYzODAyNyIsInJkcyI6IlBDXzE2NzU2MTA3MjgwNjEzODM3Mjk5fFBST0RfUENfMTY3NTYxMDcyODA2MTM4MzcyOTkiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IkU5U01hWjNURllLMXZyMFBuZE9RaUF3IiwicHJvZHVjdGlkIjoiNzkzODcyOTA0NzYwMDY0NTExNyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc5Mzg3MjkwNDc2MDA2NDUxMTciLCJpbWFnZURvY2lkIjoiODc4MzgyNjU2NzU1NjYzODAyNyIsInJkcyI6IlBDXzE2NzU2MTA3MjgwNjEzODM3Mjk5fFBST0RfUENfMTY3NTYxMDcyODA2MTM4MzcyOTkiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK1FMRUQrVFYiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is Samsung QLED worth buying?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Samsung QLED TVs are generally worth it for bright rooms, vivid HDR, and longevity due to no burn-in risk, offering great brightness, color volume, and value in a broad price range, but premium models with Mini-LEDs significantly outperform cheaper ones, and while great for gaming, high-end OLEDs still offer superior contrast in dark rooms.",
+          "snippet_highlighted_words": [
+            "Yes, Samsung QLED TVs are generally worth it for bright rooms, vivid HDR, and longevity due to no burn-in risk"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a detailed look at the Samsung Q80D Neo QLED TV, explaining its key features and performance:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=NqgI-EGaI88&t=102",
+            "thumbnail": "https://i.ytimg.com/vi/NqgI-EGaI88/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3l12J8yESPUX6vNvoJGY-N4IQnnVw",
+            "source": "Walts TV",
+            "date": "Jun 6, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "When QLED is Worth It (Pros)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Bright Rooms:",
+              "snippet": "Excellent peak brightness cuts through glare, making them ideal for sunlit living rooms, say Silica For Your Home and Samsung US.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            },
+            {
+              "title": "Vivid Colors:",
+              "snippet": "Quantum dots create vibrant, eye-catching colors, especially in HDR content, according to Silica For Your Home.",
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "title": "No Burn-In:",
+              "snippet": "Unlike OLEDs, QLEDs use a backlight, eliminating the risk of permanent image burn-in, notes Silica For Your Home.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Longevity:",
+              "snippet": "QLED TVs are expected to last longer than OLEDs, with projected lifespans over a decade, say Silica For Your Home and MSN.",
+              "snippet_links": [
+                {
+                  "text": "MSN",
+                  "link": "https://www.msn.com/en-us/lifestyle/shopping/how-long-will-a-qled-tv-actually-last-here-s-what-experts-say/ar-AA1TeIkL"
+                }
+              ],
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Value:",
+              "snippet": "They offer competitive pricing, especially in larger sizes, and even mid-range models (like the Q80D) provide great upgrades over older TVs without OLED prices, according to Reddit users and RTINGS.com.",
+              "snippet_links": [
+                {
+                  "text": "Reddit users",
+                  "link": "https://www.reddit.com/r/4kTV/comments/1955vn5/is_4k_qled_worth_it_for_the_price_or_should_i/"
+                },
+                {
+                  "text": "RTINGS.com",
+                  "link": "https://www.rtings.com/tv/reviews/best/by-type/qled"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can watch this video for a review of the Samsung Q80F Neo QLED and a comparison with other models:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=d8GqHIa6gjU&t=490",
+            "thumbnail": "https://i.ytimg.com/vi/d8GqHIa6gjU/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nzZnKxXepWXhHjbDvsb9Uz2oNywg",
+            "source": "RTINGS Home Theater",
+            "date": "Aug 21, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Considerations (Cons/Trade-offs)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Performance Varies:",
+              "snippet": "Cheaper QLEDs lack features like Mini-LEDs, leading to less impressive contrast and blooming compared to premium models, note CNET and RTINGS.com.",
+              "snippet_links": [
+                {
+                  "text": "CNET",
+                  "link": "https://www.cnet.com/tech/home-entertainment/qled-vs-oled-whats-better/"
+                },
+                {
+                  "text": "RTINGS.com",
+                  "link": "https://www.rtings.com/"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                5
+              ]
+            },
+            {
+              "title": "Contrast:",
+              "snippet": "In very dark rooms, OLEDs still offer superior \"perfect\" blacks and contrast because individual pixels can turn off completely, notes Reddit users.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Viewing Angles:",
+              "snippet": "Off-center viewing can degrade image quality, although higher-end QLEDs improve on this, says RTINGS.com.",
+              "snippet_links": [
+                {
+                  "text": "RTINGS.com",
+                  "link": "https://www.rtings.com/"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Is 4k QLED worth it for the price? Or should I keep saving up for an OLED",
+          "link": "https://www.reddit.com/r/4kTV/comments/1955vn5/is_4k_qled_worth_it_for_the_price_or_should_i/#:~:text=OLED%20is%20the%20only%20technology,picture%20and%20contrast%20then%20QLED.",
+          "snippet": "Jan 12, 2024 — OLED is the only technology with \"perfect\" black, because each pixel has an independent light. For blacks, the pixel i...",
+          "source": "RReddit · r/4kTV",
+          "index": 0
+        },
+        {
+          "title": "SAMSUNG QLED Q80D STILL WORTH IT IN 2025?! | TV Review",
+          "link": "https://www.youtube.com/watch?v=NqgI-EGaI88",
+          "snippet": "Jun 6, 2025 — so if you want to check that out I definitely recommend looking at that i'll have that right here and also in the descr...",
+          "source": "YouTube · Walts TV",
+          "index": 1
+        },
+        {
+          "title": "The 5 Best QLED TVs of 2026 - RTINGS.com",
+          "link": "https://www.rtings.com/tv/reviews/best/by-type/qled#:~:text=It's%20also%20a%20great%20option,end%20TVs%20on%20the%20market.",
+          "snippet": "Nov 18, 2025 — It's also a great option for 4k Blu-ray collectors or those looking to get the most out of high-quality streaming serv...",
+          "source": "RTINGS.com",
+          "index": 2
+        },
+        {
+          "title": "LED vs. OLED vs. QLED TVs – What's the Difference? | Samsung US",
+          "link": "https://www.samsung.com/us/tvs/tv-buying-guide/led-vs-oled-vs-qled-vs-neo-qled/#:~:text=In%20terms%20of%20picture%20quality,budget%2C%20lifestyle%20and%20viewing%20expectations.",
+          "snippet": "In terms of picture quality, QLED takes the cake, but LED is still very much worth looking at. LED vs. Samsung Neo QLED: What's th...",
+          "source": "samsung.com",
+          "index": 3
+        },
+        {
+          "title": "OLED vs QLED TVs: Pros and Cons - Silica For Your Home",
+          "link": "https://www.shopsilica.com/blog/oled-vs-qled-pros-and-cons",
+          "snippet": "Oct 16, 2025 — Advantages of QLED * Superior Brightness: QLED's LED backlight systems can achieve extremely high peak brightness, ma...",
+          "source": "Silica For Your Home",
+          "index": 4
+        },
+        {
+          "title": "QLED vs. OLED: What's Better? - CNET",
+          "link": "https://www.cnet.com/tech/home-entertainment/qled-vs-oled-whats-better/#:~:text=QLED%20TV%20picture%20quality%20varies,picture%20quality%20in%20my%20tests.",
+          "snippet": "Sep 26, 2025 — QLED TV picture quality varies more than OLED Samsung and TCL each have multiple QLED series, and the most expensive o...",
+          "source": "CNET",
+          "index": 5
+        },
+        {
+          "title": "How long will a QLED TV actually last? Here's what experts say - MSN",
+          "link": "https://www.msn.com/en-us/lifestyle/shopping/how-long-will-a-qled-tv-actually-last-here-s-what-experts-say/ar-AA1TeIkL#:~:text=Samsung%20QLED%20TVs%2C%20for%20example,do%20not%20have%20that%20problem.",
+          "snippet": "Samsung QLED TVs, for example, are expected to last in the range of 70,000 and 100,000 hours, or more than a decade. By comparison...",
+          "source": "msn.com",
+          "index": 6
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJJcyBTYW1zdW5nIFFMRUQgd29ydGggYnV5aW5nPyIsImxrIjoiR2h4cGN5QnpZVzF6ZFc1bklIRnNaV1FnZDI5eWRHZ2dZblY1YVc1biIsImJzIjoiYzNYT3ZRNkNNQlNHNGJpZXlaRTBfaHpRSy1BR3VzaUFNUnFqa1JtazBpWktJejNZZUtPdTNvb2daU0RHNlF4OTh2VUZEdFBZNENHOW1ib3NjTC1KVm1oMVJSS3otcW5LZ29jek5sRUdqUVAzcThnSEFDTEFSS2FFRFNJcE1OZTJOQ29YcUNfZDJ2SEVRNV9ON1JfekhhUUhiR0VSZDYtREZsM2hycjJaSUJJVjk5NFFMbG5nZGdaUmpkVHQ3U1Nzd1Uta09zdi16MHdZNm9PUWRGdlB2VmNVQmd6dGozTlJ6bzFISHciLCJpZCI6ImZjX0U5U01hWjNURllLMXZyMFBuZE9RaUF3XzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJJcyBTYW1zdW5nIFFMRUQgd29ydGggYnV5aW5nPyIsImxrIjoiR2h4cGN5QnpZVzF6ZFc1bklIRnNaV1FnZDI5eWRHZ2dZblY1YVc1biIsImJzIjoiYzNYT3ZRNkNNQlNHNGJpZXlaRTBfaHpRSy1BR3VzaUFNUnFqa1JtazBpWktJejNZZUtPdTNvb2daU0RHNlF4OTh2VUZEdFBZNENHOW1ib3NjTC1KVm1oMVJSS3otcW5LZ29jek5sRUdqUVAzcThnSEFDTEFSS2FFRFNJcE1OZTJOQ29YcUNfZDJ2SEVRNV9ON1JfekhhUUhiR0VSZDYtREZsM2hycjJaSUJJVjk5NFFMbG5nZGdaUmpkVHQ3U1Nzd1Uta09zdi16MHdZNm9PUWRGdlB2VmNVQmd6dGozTlJ6bzFISHciLCJpZCI6ImZjX0U5U01hWjNURllLMXZyMFBuZE9RaUF3XzUifQ%3D%3D"
+    },
+    {
+      "question": "What is the downside of QLED TV?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "QLED disadvantages primarily stem from their reliance on LED backlighting, leading to less-than-perfect black levels and contrast (blooming/haloing), degraded color and brightness at wide viewing angles, and thicker designs compared to OLEDs, though high-end QLEDs mitigate these issues somewhat. QLEDs can also experience motion blur and may consume more power due to the backlight system.",
+          "snippet_links": [
+            {
+              "text": "QLEDs",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=QLEDs&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQxccNegUIwwEQAQ"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "less-than-perfect black levels and contrast (blooming/haloing), degraded color and brightness at wide viewing angles, and thicker designs compared to OLEDs"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Picture Quality & Contrast"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Black Levels/Contrast:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Black+Levels&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQxccNegUItwEQAQ",
+              "snippet": "The backlight can't fully turn off, preventing true black and causing grayer blacks and light bleed (blooming/haloing) around bright objects on dark backgrounds, unlike OLEDs which have perfect blacks.",
+              "reference_indexes": [
+                1,
+                2,
+                6,
+                7
+              ]
+            },
+            {
+              "title": "Viewing Angles:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Viewing+Angles&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQxccNegUIqAIQAw",
+              "snippet": "Color and contrast diminish significantly when viewed from the side, with blacks appearing grayish and colors washing out, though premium QLEDs are better.",
+              "reference_indexes": [
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Design & Performance"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Thickness: The need for a backlight makes QLED panels generally thicker than OLEDs.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "snippet": "Motion Blur: Some QLEDs can struggle with fast motion, leading to blurring.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Power Consumption: Backlighting systems can draw more power than OLEDs.",
+              "reference_indexes": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Other Considerations"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Software & Updates:",
+              "snippet": "Some users report inconsistent software updates or issues with the operating system on certain brands.",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            },
+            {
+              "title": "Durability Concerns:",
+              "snippet": "A small subset of users report premature hardware issues like screen discoloration or failure.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSgbNNquyRoNCWkFveEExEGd27T2AAOszK8Wd4czBdr3OI0DvVWiJNNwRJ&s",
+      "references": [
+        {
+          "title": "Is QLED really not worth it? I see a LOT of complaints and issues for ...",
+          "link": "https://www.reddit.com/r/OLED/comments/anymjd/is_qled_really_not_worth_it_i_see_a_lot_of/#:~:text=Samsung%20os%20and%20local%20dimming,os%20remote%20speakers%20and%20picture",
+          "snippet": "Feb 7, 2019 — Samsung os and local dimming sucks while qleds are the nicest leds it has very bright blacks because of its local dimmi...",
+          "source": "RReddit · r/OLED",
+          "index": 0
+        },
+        {
+          "title": "QLED vs OLED: The Differences That Actually Matter - Smart Home Sounds",
+          "link": "https://www.smarthomesounds.co.uk/blog/faqs/qled-vs-oled-everything-you-need-to-know#:~:text=Although%20QLED%20TVs%20boast%20stunning,because%20of%20the%20backlight%20technology.",
+          "snippet": "Although QLED TVs boast stunning colours, some downsides do exist. The use of a backlight can cause blooming (haloing), and the qu...",
+          "source": "Smart Home Sounds",
+          "index": 1
+        },
+        {
+          "title": "OLED vs QLED TVs: Pros and Cons",
+          "link": "https://www.shopsilica.com/blog/oled-vs-qled-pros-and-cons#:~:text=Black%20Levels%20&%20Contrast%20Limitations:%20Even,slim%20cabinetry%20is%20more%20challenging.",
+          "snippet": "Oct 16, 2025 — Black Levels & Contrast Limitations: Even advanced local dimming cannot match OLED's pixel-level control for perfect b...",
+          "source": "Silica For Your Home",
+          "index": 2
+        },
+        {
+          "title": "Thinking to purchase Samsung QLED 2024. What is downside for ...",
+          "link": "https://www.facebook.com/groups/samsungtvs/posts/26581968324785204/#:~:text=What%20is%20downside%20for%20this%20product?,-Hesminia%20Dos%20Anjos&text=Avoid%20this%20product%20Samsung%20I,to%20start%20finally%20STOP%20WORKING.",
+          "snippet": "Aug 28, 2024 — What is downside for this product? Avoid this product Samsung I bought QLED TV spent over £800 After warranty experi t...",
+          "source": "Facebook · Samsung TV Owners",
+          "index": 3
+        },
+        {
+          "title": "What are the pros and cons of buying a Samsung QLED TV? - Quora",
+          "link": "https://www.quora.com/What-are-the-pros-and-cons-of-buying-a-Samsung-QLED-TV#:~:text=*%20Cons%20actually%20the%20only%20con%20is,Phones%2C%20then%2C%20Performance%20is%20also%20an%20issue.",
+          "snippet": "Dec 9, 2022 — * Cons actually the only con is irregularities in software updates. They don't provide regular updates. * While, if yo...",
+          "source": "Quora",
+          "index": 4
+        },
+        {
+          "title": "QLED Vs. OLED: Which TV Display Type Is Better? - Business Insider",
+          "link": "https://www.businessinsider.com/guides/tech/qled-vs-oled#:~:text=OLED:%20Viewing%20angles&text=All%20OLED%20TVs%20offer%20better,the%20display%20type%20to%20choose.",
+          "snippet": "Dec 25, 2025 — OLED: Viewing angles. ... All OLED TVs offer better viewing angles than even the best QLED models. This means you can ...",
+          "source": "Business Insider",
+          "index": 5
+        },
+        {
+          "title": "QLED vs. OLED: What's Better? - CNET",
+          "link": "https://www.cnet.com/tech/home-entertainment/qled-vs-oled-whats-better/#:~:text=OLED%20has%20better%20contrast%20and,and%20blooming%20around%20bright%20sections.",
+          "snippet": "Sep 26, 2025 — OLED has better contrast and black level One of the most important image-quality factors is black level, and their emi...",
+          "source": "CNET",
+          "index": 6
+        },
+        {
+          "title": "QLED vs LED TV: What‘s the Difference? How to Choose? - Reolink",
+          "link": "https://reolink.com/blog/qled-vs-led/#:~:text=3.,%2C%20restricting%20ultra%2Dslim%20designs.",
+          "snippet": "3. What is the drawback of QLED? QLED displays rely on LED backlighting, which limits their ability to achieve true blacks, result...",
+          "source": "Reolink",
+          "index": 7
+        },
+        {
+          "title": "OLED vs QLED WARNING! Don't BUY Until You See This!",
+          "link": "https://www.youtube.com/watch?t=538&v=P0rAFvgOKco",
+          "snippet": "Nov 19, 2025 — let's talk about what happens when you're watching from the recliner off to the side viewing angles oled advantage let...",
+          "source": "YouTube · Frugal Picks",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkb3duc2lkZSBvZiBRTEVEIFRWPyIsImxrIjoiR2g5M2FHRjBJR2x6SUhSb1pTQmtiM2R1YzJsa1pTQnZaaUJ4YkdWa0lIUjIiLCJicyI6ImMzWE92UTZDTUJTRzRiaWV5WkUwX2h6UUstQUd1c2lBTVJxamtSbWswaVpLSXozWWVLT3Uzb29nWlNERzZReDk4dlVGRHRQWTRDRzltYm9zY0wtSlZtaDFSUkt6LXFuS2dvY3pObEVHalFQM3E4Z0hBQ0xBUkthRURTSXBNTmUyTkNvWHFDX2QydkhFUTVfTjdSX3pIYVFIYkdFUmQ2LURGbDNocnIyWklCSVY5OTRRTGxuZ2RnWlJqZFR0N1NTc3dVLWtPc3YtejB3WTZvT1FkRnZQdlZjVUJnenRqM05Sem8xSEh3IiwiaWQiOiJmY19FOVNNYVozVEZZSzF2cjBQbmRPUWlBd181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkb3duc2lkZSBvZiBRTEVEIFRWPyIsImxrIjoiR2g5M2FHRjBJR2x6SUhSb1pTQmtiM2R1YzJsa1pTQnZaaUJ4YkdWa0lIUjIiLCJicyI6ImMzWE92UTZDTUJTRzRiaWV5WkUwX2h6UUstQUd1c2lBTVJxamtSbWswaVpLSXozWWVLT3Uzb29nWlNERzZReDk4dlVGRHRQWTRDRzltYm9zY0wtSlZtaDFSUkt6LXFuS2dvY3pObEVHalFQM3E4Z0hBQ0xBUkthRURTSXBNTmUyTkNvWHFDX2QydkhFUTVfTjdSX3pIYVFIYkdFUmQ2LURGbDNocnIyWklCSVY5OTRRTGxuZ2RnWlJqZFR0N1NTc3dVLWtPc3YtejB3WTZvT1FkRnZQdlZjVUJnenRqM05Sem8xSEh3IiwiaWQiOiJmY19FOVNNYVozVEZZSzF2cjBQbmRPUWlBd181In0%3D"
+    },
+    {
+      "question": "Is the Samsung QLED or OLED better?",
+      "type": "featured_snippet",
+      "snippet": "Picture Quality: For us, OLED wins thanks to its perfect blacks and infinite contrast, making it the ideal choice for a truly cinematic experience. That being said, QLED does offer good colour reproduction and a higher peak brightness, making it a suitable option for well-lit spaces.",
+      "title": "QLED vs OLED: The Differences That Actually Matter - Smart Home Sounds",
+      "link": "https://www.smarthomesounds.co.uk/blog/faqs/qled-vs-oled-everything-you-need-to-know#:~:text=Picture%20Quality%3A,option%20for%20well%2Dlit%20spaces.",
+      "displayed_link": "https://www.smarthomesounds.co.uk › blog › faqs › qled...",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/z_PgUVf8hA9p-kOJmixibjG-ZEKE9t38tkpRBly1aMw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJJcyB0aGUgU2Ftc3VuZyBRTEVEIG9yIE9MRUQgYmV0dGVyPyIsImxrIjoiYzVOU3lpeFdLTWxJVlNoT3pDMHV6VXRYS014SlRWSElMMUxJQjlGSnFTVWxxVVVBIiwiYnMiOiJjM1hPdlE2Q01CU0c0YmlleVpFMF9oelFLLUFHdXNpQU1ScWprUm1rMGlaS0l6M1llS091M29vZ1pTREc2UXg5OHZVRkR0UFk0Q0c5bWJvc2NMLUpWbWgxUlJLei1xbktnb2N6TmxFR2pRUDNxOGdIQUNMQVJLYUVEU0lwTU5lMk5Db1hxQ19kMnZIRVE1X043Ul96SGFRSGJHRVJkNi1ERmwzaHJyMlpJQklWOTk0UUxsbmdkZ1pSamRUdDdTU3N3VS1rT3N2LXowd1k2b09RZEZ2UHZWY1VCZ3p0ajNOUnpvMUhIdyIsImlkIjoiZmNfRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXdfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJJcyB0aGUgU2Ftc3VuZyBRTEVEIG9yIE9MRUQgYmV0dGVyPyIsImxrIjoiYzVOU3lpeFdLTWxJVlNoT3pDMHV6VXRYS014SlRWSElMMUxJQjlGSnFTVWxxVVVBIiwiYnMiOiJjM1hPdlE2Q01CU0c0YmlleVpFMF9oelFLLUFHdXNpQU1ScWprUm1rMGlaS0l6M1llS091M29vZ1pTREc2UXg5OHZVRkR0UFk0Q0c5bWJvc2NMLUpWbWgxUlJLei1xbktnb2N6TmxFR2pRUDNxOGdIQUNMQVJLYUVEU0lwTU5lMk5Db1hxQ19kMnZIRVE1X043Ul96SGFRSGJHRVJkNi1ERmwzaHJyMlpJQklWOTk0UUxsbmdkZ1pSamRUdDdTU3N3VS1rT3N2LXowd1k2b09RZEZ2UHZWY1VCZ3p0ajNOUnpvMUhIdyIsImlkIjoiZmNfRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXdfNSJ9"
+    },
+    {
+      "question": "Which is the best QLED TV to buy?",
+      "type": "featured_snippet",
+      "title": "Top 3 QLED TVs in India 2026",
+      "date": "Jan 7, 2026",
+      "link": "https://www.reliancedigital.in/c/resource-center/bg/best-qled-tvs-in-india",
+      "list": [
+        "Samsung 125 cm (50 Inch) 4K QLED Smart LED TV, Black, 50Q8F.",
+        "TCL 190.5 cm (75 inch) QD-Mini LED Google TV 75C755.",
+        "AKAI 165 cm (65 Inch) Bezel-Less 4K UHD Smart QLED Google TV.",
+        "Conclusion."
+      ],
+      "displayed_link": "https://www.reliancedigital.in › resource-center › best-qle...",
+      "source_logo": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/z_PgUVf8hA9p-kOJmixibpDtI07_gtRxi_RcQhIhRTU.jpeg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJXaGljaCBpcyB0aGUgYmVzdCBRTEVEIFRWIHRvIGJ1eT8iLCJsayI6IkdpQjNhR2xqYUNCcGN5QjBhR1VnWW1WemRDQnhiR1ZrSUhSMklIUnZJR0oxZVEiLCJicyI6ImMzWE92UTZDTUJTRzRiaWV5WkUwX2h6UUstQUd1c2lBTVJxamtSbWswaVpLSXozWWVLT3Uzb29nWlNERzZReDk4dlVGRHRQWTRDRzltYm9zY0wtSlZtaDFSUkt6LXFuS2dvY3pObEVHalFQM3E4Z0hBQ0xBUkthRURTSXBNTmUyTkNvWHFDX2QydkhFUTVfTjdSX3pIYVFIYkdFUmQ2LURGbDNocnIyWklCSVY5OTRRTGxuZ2RnWlJqZFR0N1NTc3dVLWtPc3YtejB3WTZvT1FkRnZQdlZjVUJnenRqM05Sem8xSEh3IiwiaWQiOiJmY19FOVNNYVozVEZZSzF2cjBQbmRPUWlBd181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dUbGhWa2htYkY5Sk9YQm5jVFJ0TkVSQ1JVNTNjM2RSTUZnMFNGazJhVTF2ZFZOQ1EydFpUV1JNWldWTmVFRjZWbXhvVjFJMFQzTm5TVE5ZYUc1WGJGbEtXRlp6WDJwdmNESkxVaTFKVUhSYU1qUk9VRUV3V2tORFFSSVhSVGxUVFdGYU0xUkdXVXN4ZG5Jd1VHNWtUMUZwUVhjYUlrRktTMHhHYlV0bk5XSk9TRFphUkY5MFJtOWtNVzlDZEZwUFVYQklUemhzVVZFIiwiZmN2IjoiMyIsImVpIjoiRTlTTWFaM1RGWUsxdnIwUG5kT1FpQXciLCJxYyI6IkNoTmlkWGtnYzJGdGMzVnVaeUJ4YkdWa0lIUjJFQUI5OFo0M1B3IiwicXVlc3Rpb24iOiJXaGljaCBpcyB0aGUgYmVzdCBRTEVEIFRWIHRvIGJ1eT8iLCJsayI6IkdpQjNhR2xqYUNCcGN5QjBhR1VnWW1WemRDQnhiR1ZrSUhSMklIUnZJR0oxZVEiLCJicyI6ImMzWE92UTZDTUJTRzRiaWV5WkUwX2h6UUstQUd1c2lBTVJxamtSbWswaVpLSXozWWVLT3Uzb29nWlNERzZReDk4dlVGRHRQWTRDRzltYm9zY0wtSlZtaDFSUkt6LXFuS2dvY3pObEVHalFQM3E4Z0hBQ0xBUkthRURTSXBNTmUyTkNvWHFDX2QydkhFUTVfTjdSX3pIYVFIYkdFUmQ2LURGbDNocnIyWklCSVY5OTRRTGxuZ2RnWlJqZFR0N1NTc3dVLWtPc3YtejB3WTZvT1FkRnZQdlZjVUJnenRqM05Sem8xSEh3IiwiaWQiOiJmY19FOVNNYVozVEZZSzF2cjBQbmRPUWlBd181In0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "QLED 4K TVs: Vivid Colors & Smart Features",
+      "link": "https://www.samsung.com/us/televisions-home-theater/tvs/qled-4k-tvs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/televisions-home-theater/tvs/qled-4k-tvs/&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECFcQAQ",
+      "displayed_link": "https://www.samsung.com › televisions-home-theater",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZAxFIQ-ra3Y7f_xpwrbc6oA3SF1ao3PyMbLuZAQvYRGFrShUitiv&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUu5c3xxxYCNXbW_7jmNKDKKQ.png",
+      "snippet": "Discover vibrant color and 4K clarity with Samsung QLED 4K TVs and shop learn more about smart features, Quantum Dot tech, and cinematic design. Shop now!",
+      "snippet_highlighted_words": [
+        "Samsung QLED 4K TVs"
+      ],
+      "source": "samsung.com"
+    },
+    {
+      "position": 2,
+      "title": "Samsung QLED TVs",
+      "link": "https://www.bestbuy.com/site/samsung-tvs/samsung-qled-tvs/pcmcat1664568538522.c?id=pcmcat1664568538522",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bestbuy.com/site/samsung-tvs/samsung-qled-tvs/pcmcat1664568538522.c%3Fid%3Dpcmcat1664568538522&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECHwQAQ",
+      "displayed_link": "https://www.bestbuy.com › ... › Samsung TVs",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPsCS1DWNCWDiyWTLqDXqU1c2YMMqHxOzxcaNB24hGPn16dYwiCBpl&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUuxVxBakNLqhW-gFsQV_Y1Vg.png",
+      "snippet": "Shop Best Buy for Samsung QLED TVs. Experience picture quality that delivers deep blacks, brilliant whites and a billion shades of color.",
+      "snippet_highlighted_words": [
+        "Shop Best Buy for Samsung QLED TVs"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 600,
+            "price_to": 3398,
+            "currency": "$",
+            "rating": 4.6,
+            "reviews": 2300
+          },
+          "extensions": [
+            "4.6 store rating (2.3K)",
+            "$600 to $3,398",
+            "Store nearby (13.4 mi)",
+            "15-day returns"
+          ]
+        }
+      },
+      "source": "Best Buy"
+    },
+    {
+      "position": 3,
+      "title": "Samsung QLED TVs | P.C. Richard & Son",
+      "link": "https://www.pcrichard.com/samsung-qled-tvs/?srsltid=AfmBOoqwgk-5NzAxdGZ1zlyPqhCMVVFpdDVpZaYQajUR6V9QhygOcT7L",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.pcrichard.com/samsung-qled-tvs/%3Fsrsltid%3DAfmBOoqwgk-5NzAxdGZ1zlyPqhCMVVFpdDVpZaYQajUR6V9QhygOcT7L&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECDIQAQ",
+      "displayed_link": "https://www.pcrichard.com › ... › TVs by Type",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDs5X8fIYpLcS6Eh-rAal2h_3ji-HKxH5fwMobMaaVwf2WUhv9Ej3&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUuywL8Ah5GkRCGXNfl7gOGYk.png",
+      "snippet": "Explore the latest deals on Samsung QLED TVs at P.C. Richard & Son. Discover a wide range of discounted QLED TVs from Samsung today.",
+      "snippet_highlighted_words": [
+        "Explore the latest deals on Samsung QLED TVs at P.C. Richard & Son"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 348,
+            "price_to": 2198,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 8500
+          },
+          "extensions": [
+            "4.5 store rating (8.5K)",
+            "$348 to $2,198",
+            "5–9 day delivery",
+            "Free 30-day returns"
+          ]
+        }
+      },
+      "source": "PC Richard"
+    },
+    {
+      "position": 4,
+      "title": "Samsung QLED TVs",
+      "link": "https://www.costco.com/samsung-qled-tvs.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.costco.com/samsung-qled-tvs.html&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECDAQAQ",
+      "displayed_link": "https://www.costco.com › samsung-qled-tvs",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUu6VgiBvScCnNMTdSWOBzs2M.png",
+      "snippet": "Samsung TVs are designed to help you get the most out of your 4K entertainment. From blockbuster movies and live sports to the hottest games, we have a TV ...",
+      "snippet_highlighted_words": [
+        "Samsung TVs are designed to help you get the most out of your 4K entertainment"
+      ],
+      "source": "Costco"
+    },
+    {
+      "position": 5,
+      "title": "Samsung TVs | QLED, OLED, The Frame, UHD & More",
+      "link": "https://www.samsung.com/us/televisions-home-theater/tvs/all-tvs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/televisions-home-theater/tvs/all-tvs/&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECDEQAQ",
+      "displayed_link": "https://www.samsung.com › tvs › all-tvs",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDziJHLWwdCiqPhujBa_4k8JkCkXxaklf0aZT842tD-eDrHIVZNVDI&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUu6_ObB84JxMcYhOCHLNY1O4.png",
+      "snippet": "Explore Samsung's full TV lineup including 4K, 8K, Smart, OLED, and more to find the perfect screen for your viewing experience. Shop Samsung Smart TVs!",
+      "snippet_highlighted_words": [
+        "Explore Samsung's full TV lineup"
+      ],
+      "source": "samsung.com"
+    },
+    {
+      "position": 6,
+      "title": "Samsung 65-Inch Class QLED Q7F Series ...",
+      "link": "https://www.amazon.com/Samsung-65-Inch-Tracking-Processor-upscaling/dp/B0DXMT6CJP",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/Samsung-65-Inch-Tracking-Processor-upscaling/dp/B0DXMT6CJP&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECHsQAQ",
+      "displayed_link": "https://www.amazon.com › Samsung-65-Inch-Tracking...",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUu0M-n6h-BiFXdqN8zxX8SI4.png",
+      "snippet": "65-Inch Class QLED Q7F Series Samsung Vision AI Smart TV (2025 Model, 65Q7F) Quantum HDR, Object Tracking Sound Lite, Q4 AI Gen1 Processor, 4K upscaling, ...",
+      "snippet_highlighted_words": [
+        "65-Inch Class QLED Q7F Series Samsung Vision AI Smart TV"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "Amazon.com"
+    },
+    {
+      "position": 7,
+      "title": "Neo QLED TVs: Stunning 4K & 8K Resolution",
+      "link": "https://www.samsung.com/us/televisions-home-theater/tvs/neo-qled-tvs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/televisions-home-theater/tvs/neo-qled-tvs/&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECFgQAQ",
+      "displayed_link": "https://www.samsung.com › televisions-home-theater",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_I5fL7y1EfuET9Oj2Cyn07ULhd3na6XWKVY1hcFqhZ31sXeoV4CKN&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUu_Q5FGtv4CRgpGq9kY8HKNQ.png",
+      "snippet": "Shop Neo QLED Smart TVs with stunning Mini LED picture quality and bright colors. Compare 4K and 8K resolution models with up to 240Hz refresh rates!",
+      "snippet_highlighted_words": [
+        "Neo QLED Smart TVs"
+      ],
+      "source": "samsung.com"
+    },
+    {
+      "position": 8,
+      "title": "100 Inch Class Neo QLED QN80F",
+      "link": "https://www.samsung.com/us/tvs/neo-qled/100-class-neo-qled-4k-tv-qn80f-sku-qn100qn80ffxza/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/tvs/neo-qled/100-class-neo-qled-4k-tv-qn80f-sku-qn100qn80ffxza/&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQFnoECFsQAQ",
+      "displayed_link": "https://www.samsung.com › tvs › neo-qled › 100-class-...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7MZQUAeOBG28WOgJP9Vw8RReNLGsVQuxyOjOW77lXvb9BKlBO0_N8&usqp=CAE&s=0",
+      "favicon": "https://serpapi.com/searches/698cd4112088afefaa92db88/images/8YpJBQhip4YfCNYgA-KUu0gzzbh4rv3x9kKbnrVy750.png",
+      "date": "5 days ago",
+      "snippet": "The Samsung 100\" Class Neo QLED 4K TV (QN80F) features crisp resolution, clear motion and high contrast with instantly upscaled 4K picture.",
+      "snippet_highlighted_words": [
+        "instantly upscaled 4K picture"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 4499.99,
+            "price_to": 5999.99,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 127
+          },
+          "extensions": [
+            "$4,499.99 to $5,999.99",
+            "In stock",
+            "4.5(127)",
+            "Free delivery",
+            "Free 15-day returns"
+          ]
+        }
+      },
+      "source": "samsung.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Samsung OLED 4K HDR Quantum Dot Smart TV",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9_uZQ0RAcvoHgBvyC4pEGYnWALGpxiZC1a8TuU_EcdukK5LceFT8N&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+OLED+4K+HDR+Quantum+Dot+Smart+TV&stick=H4sIAAAAAAAAAAF6AIX_CDEiDS9nLzExdHhzZnczNG36AQCwBACiBShTYW1zdW5nIE9MRUQgNEsgSERSIFF1YW50dW0gRG90IFNtYXJ0IFRW2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAE9N3GjegAAAA&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQs9oBKAB6BAh2EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+OLED+4K+HDR+Quantum+Dot+Smart+TV&stick=H4sIAAAAAAAAAAF6AIX_CDEiDS9nLzExdHhzZnczNG36AQCwBACiBShTYW1zdW5nIE9MRUQgNEsgSERSIFF1YW50dW0gRG90IFNtYXJ0IFRW2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAE9N3GjegAAAA"
+        },
+        {
+          "name": "Pantalla samsung pulgadas oled",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZjbL0Tf43Lqmj3NOz92BllCVFNkCCbYqE-bi&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Pantalla+samsung+pulgadas+oled&stick=H4sIAAAAAAAAAAFwAI__CDEiDS9nLzExeG1ucDM2Znf6AQCwBACiBR5QYW50YWxsYSBzYW1zdW5nIHB1bGdhZGFzIG9sZWTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAbQEWXhwAAAA&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQs9oBKAB6BAh2EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Pantalla+samsung+pulgadas+oled&stick=H4sIAAAAAAAAAAFwAI__CDEiDS9nLzExeG1ucDM2Znf6AQCwBACiBR5QYW50YWxsYSBzYW1zdW5nIHB1bGdhZGFzIG9sZWTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAbQEWXhwAAAA"
+        },
+        {
+          "name": "Samsung Class Q8FD Series 4K QLED Smart TV",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZS8AnhaaDw7mKY-7vMXWzGHQI9VNlB5JcuxEDQ7aCAgafewnKRJW3&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+Class+Q8FD+Series+4K+QLED+Smart+TV&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKxIMzPLK6so_MXIsIGFYRGrVnBibnFpXrqCc05icbFCoIWbi0JwalFmarGCibdCoI8rkJubWFSiEBJ2i02SYanybf7WnpDFSjVdDBmMWY4fpTtPfpp_fO8iDrGA1PyCnFSFxJzifIXi1MSi5AyFtPyiFRyMAH6t4V58AAAA&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQs9oBKAB6BAh2EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+Class+Q8FD+Series+4K+QLED+Smart+TV&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKxIMzPLK6so_MXIsIGFYRGrVnBibnFpXrqCc05icbFCoIWbi0JwalFmarGCibdCoI8rkJubWFSiEBJ2i02SYanybf7WnpDFSjVdDBmMWY4fpTtPfpp_fO8iDrGA1PyCnFSFxJzifIXi1MSi5AyFtPyiFRyMAH6t4V58AAAA"
+        },
+        {
+          "name": "Samsung Q80C QLED 4K Smart TV",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyPkst5aRcVDVfi0Gys4XjI2N5Q-GwJxJmd8NU&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+Q80C+QLED+4K+Smart+TV&stick=H4sIAAAAAAAAAAFvAJD_CDEiDS9nLzExbHp4eDdrMTD6AQCwBACiBR1TYW1zdW5nIFE4MEMgUUxFRCA0SyBTbWFydCBUVtoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBIdeQcG8AAAA&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQs9oBKAB6BAh2EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+Q80C+QLED+4K+Smart+TV&stick=H4sIAAAAAAAAAAFvAJD_CDEiDS9nLzExbHp4eDdrMTD6AQCwBACiBR1TYW1zdW5nIFE4MEMgUUxFRCA0SyBTbWFydCBUVtoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBIdeQcG8AAAA"
+        },
+        {
+          "name": "Samsung Q60D QLED 4K Smart TV",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5HJMRIpzUAJhy4lW0BANwS1b77n38qI91JKq_&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+Q60D+QLED+4K+Smart+TV&stick=H4sIAAAAAAAAAAFvAJD_CDEiDS9nLzExd2IzdndqaDf6AQCwBACiBR1TYW1zdW5nIFE2MEQgUUxFRCA0SyBTbWFydCBUVtoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBpgd2nm8AAAA&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQs9oBKAB6BAh2EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+Q60D+QLED+4K+Smart+TV&stick=H4sIAAAAAAAAAAFvAJD_CDEiDS9nLzExd2IzdndqaDf6AQCwBACiBR1TYW1zdW5nIFE2MEQgUUxFRCA0SyBTbWFydCBUVtoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBpgd2nm8AAAA"
+        },
+        {
+          "name": "Samsung Class Qled Q7fb 4K Samsung Vision AI Smart TV 2025",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW-k1On__NB_PYelEzInxFQt5PfTHi18miZ4yZ&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+Class+Qled+Q7fb+4K+Samsung+Vision+AI+Smart+TV+2025&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKzIzS5JKjSo_MXIsIGFYRGrVXBibnFpXrqCc05icbFCYE5qikKgeVqSgom3AkwqLLM4Mz9PwdFTITg3sahEISRMwcjAyPQWmyTDUuXb_K09IYuVaroYMhizHD9Kd578NP_43kUcYgGp-QU5qQqJOcX5CsWpiUXJGQpp-UUrOBgBNRrtD4wAAAA&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQs9oBKAB6BAh2ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+Class+Qled+Q7fb+4K+Samsung+Vision+AI+Smart+TV+2025&stick=H4sIAAAAAAAAAOMwVOLVT9c3NKzIzS5JKjSo_MXIsIGFYRGrVXBibnFpXrqCc05icbFCYE5qikKgeVqSgom3AkwqLLM4Mz9PwdFTITg3sahEISRMwcjAyPQWmyTDUuXb_K09IYuVaroYMhizHD9Kd578NP_43kUcYgGp-QU5qQqJOcX5CsWpiUXJGQpp-UUrOBgBNRrtD4wAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED TV 65",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+TV+65&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiOARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+TV+65"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED TV 75",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+TV+75&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiSARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+TV+75"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED TV 55 inch price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+TV+55+inch+price&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiPARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+TV+55+inch+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED 55",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+55&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiMARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+55"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED TV 85 inch",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+TV+85+inch&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiRARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+TV+85+inch"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED 70",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+70&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiQARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+70"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED Q6F",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+Q6F&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiTARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+Q6F"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung QLED TV sizes",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Samsung+QLED+TV+sizes&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ1QJ6BQiNARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Samsung+QLED+TV+sizes"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "43 – 55 inches",
+      "link": "https://www.google.com/search?q=43+inches+to+55+inches+buy+samsung+qled+tv&shoprs=CAESGioYCLPaPRISCQAAAIAUTltAEQAAAGBmdmFAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyVAgBEhA0MyDigJMgNTUgaW5jaGVzIhoqGAiz2j0SEgkAAACAFE5bQBEAAABgZnZhQCoYChY0MyBpbmNoZXMgdG8gNTUgaW5jaGVzOggIs9o9EAAwBlj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAF6BQglEJAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=43+inches+to+55+inches+buy+samsung+qled+tv"
+    },
+    {
+      "query": "55 – 65 inches",
+      "link": "https://www.google.com/search?q=55+inches+to+65+inches+buy+samsung+qled+tv&shoprs=CAESGioYCLPaPRISCQAAAGBmdmFAEQAAAEAzo2RAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyVAgBEhA1NSDigJMgNjUgaW5jaGVzIhoqGAiz2j0SEgkAAABgZnZhQBEAAABAM6NkQCoYChY1NSBpbmNoZXMgdG8gNjUgaW5jaGVzOggIs9o9EAAwBlj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAJ6BQglEJEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=55+inches+to+65+inches+buy+samsung+qled+tv"
+    },
+    {
+      "query": "65 – 75 inches",
+      "link": "https://www.google.com/search?q=65+inches+to+75+inches+buy+samsung+qled+tv&shoprs=CAESGioYCLPaPRISCQAAAEAzo2RAEQAAAAAA0GdAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyVAgBEhA2NSDigJMgNzUgaW5jaGVzIhoqGAiz2j0SEgkAAABAM6NkQBEAAAAAANBnQCoYChY2NSBpbmNoZXMgdG8gNzUgaW5jaGVzOggIs9o9EAAwBlj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAN6BQglEJIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=65+inches+to+75+inches+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Over 75 inches",
+      "link": "https://www.google.com/search?q=over+75+inches+buy+samsung+qled+tv&shoprs=CAESESoPCLPaPRIJCQAAAAAA0GdAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyLwgBEg5PdmVyIDc1IGluY2hlcyIRKg8Is9o9EgkJAAAAAADQZ0A6CAiz2j0QADAGWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAR6BQglEJMB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+75+inches+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Under 43 inches",
+      "link": "https://www.google.com/search?q=under+43+inches+buy+samsung+qled+tv&shoprs=CAESESoPCLPaPRIJEQAAAIAUTltAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyMAgBEg9VbmRlciA0MyBpbmNoZXMiESoPCLPaPRIJEQAAAIAUTltAOggIs9o9EAAwBlj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAV6BQglEJQB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=under+43+inches+buy+samsung+qled+tv"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+sale&shoprs=CAESBEoCGAEYBioTYnV5IHNhbXN1bmcgcWxlZCB0djITCAYSB09uIHNhbGUYAiIESgIYAVj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAZ6BQglEJUB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+sale"
+    },
+    {
+      "query": "4K",
+      "link": "https://www.google.com/search?q=4k+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djISCAESAjRLOgoIyKQtEOCHNTAAWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAd6BQglEJYB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=4k+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Smart TV",
+      "link": "https://www.google.com/search?q=smart+tv+buy+samsung+qled&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIYCAESCFNtYXJ0IFRWOgoIm8EuEJzBLjADWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAh6BQglEJcB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=smart+tv+buy+samsung+qled"
+    },
+    {
+      "query": "Get it tomorrow",
+      "link": "https://www.google.com/search?q=buy+samsung+qled+tv&shoprs=CAESDZoBCgoIEAE4AUAESAEYFCoTYnV5IHNhbXN1bmcgcWxlZCB0djIoCBQSD0dldCBpdCB0b21vcnJvdyINmgEKCggQATgBQARIASoEEAEYAWAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAl6BQglEJgB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+samsung+qled+tv"
+    },
+    {
+      "query": "HDR",
+      "link": "https://www.google.com/search?q=hdr+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESA0hEUjoMCOaZ6wEQ6JnrATADWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAp6BQglEJkB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=hdr+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+buy+samsung+qled+tv&shoprs=CAEYEioTYnV5IHNhbXN1bmcgcWxlZCB0djIKCBISBk9ubGluZWAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAt6BQglEJoB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=online+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Flat",
+      "link": "https://www.google.com/search?q=flat+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIWCAESBEZsYXQ6DAjDtpcBEMS2lwEwAlj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKAx6BQglEJsB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=flat+buy+samsung+qled+tv"
+    },
+    {
+      "query": "8K",
+      "link": "https://www.google.com/search?q=8k+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djITCAESAjhLOgsIyKQtEKfy6gEwAFj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKA16BQglEJwB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=8k+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Under $500",
+      "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+under+$500&shoprs=CAESDRILEQAAAABlzb1BGAEYBSoTYnV5IHNhbXN1bmcgcWxlZCB0djIjCAUSClVuZGVyICQ1MDAYAiINEgsRAAAAAGXNvUEYASoCGAFY-KkgYAE&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKA56BQglEJ0B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+under+%24500"
+    },
+    {
+      "query": "High Definition",
+      "link": "https://www.google.com/search?q=high+definition+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIfCAESD0hpZ2ggRGVmaW5pdGlvbjoKCMWkLRDGpC0wA1j4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKA96BQglEJ4B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=high+definition+buy+samsung+qled+tv"
+    },
+    {
+      "query": "HDMI",
+      "link": "https://www.google.com/search?q=hdmi+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIWCAESBEhETUk6DAjYjPABEIy-8AEwAFj4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBB6BQglEJ8B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=hdmi+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Prime Video",
+      "link": "https://www.google.com/search?q=prime+video+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIdCAESC1ByaW1lIFZpZGVvOgwI0r3wARD25v8BMABY-KkgYAE&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBF6BQglEKAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=prime+video+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Wi-Fi",
+      "link": "https://www.google.com/search?q=wi-fi+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIXCAESBVdpLUZpOgwI2IzwARDajPABMABY-KkgYAE&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBJ6BQglEKEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=wi-fi+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Black",
+      "link": "https://www.google.com/search?q=black+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESBUJsYWNrOgoIsudWELPnVjAAWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBN6BQglEKIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Q6 Series",
+      "link": "https://www.google.com/search?q=q6+series+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIaCAESCVE2IFNlcmllczoLCK3nORDUgIMBMARY-KkgYAE&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBR6BQglEKMB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=q6+series+buy+samsung+qled+tv"
+    },
+    {
+      "query": "USB",
+      "link": "https://www.google.com/search?q=usb+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESA1VTQjoMCNiM8AEQi77wATAAWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBV6BQglEKQB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=usb+buy+samsung+qled+tv"
+    },
+    {
+      "query": "120 Hz",
+      "link": "https://www.google.com/search?q=120+hz+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIYCAESBjEyMCBIejoMCOyZ6wEQn-eIAjAAWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBZ6BQglEKUB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=120+hz+buy+samsung+qled+tv"
+    },
+    {
+      "query": "3840 x 2160",
+      "link": "https://www.google.com/search?q=3840+x+2160+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIbCAESCzM4NDAgeCAyMTYwOgoIieQsEJyLNTAAWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBd6BQglEKYB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=3840+x+2160+buy+samsung+qled+tv"
+    },
+    {
+      "query": "Bluetooth",
+      "link": "https://www.google.com/search?q=bluetooth+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIbCAESCUJsdWV0b290aDoMCNiM8AEQ2YzwATAAWPipIGAB&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBh6BQglEKcB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=bluetooth+buy+samsung+qled+tv"
+    },
+    {
+      "query": "New",
+      "link": "https://www.google.com/search?q=new+Buy+Samsung+QLED+TV&shoprs=CAEYCioTYnV5IHNhbXN1bmcgcWxlZCB0djIHCAoSA05ld1j4qSBgAQ&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBl6BQglEKgB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+Buy+Samsung+QLED+TV"
+    },
+    {
+      "query": "Used",
+      "link": "https://www.google.com/search?q=used+Buy+Samsung+QLED+TV&shoprs=CAEYCioTYnV5IHNhbXN1bmcgcWxlZCB0djIICAoSBFVzZWRY-KkgYAE&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQip4GKBp6BQglEKkB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=used+Buy+Samsung+QLED+TV"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Screen Size",
+      "options": [
+        {
+          "title": "Under 43 inches",
+          "link": "https://www.google.com/search?q=under+43+inches+buy+samsung+qled+tv&shoprs=CAESESoPCLPaPRIJEQAAAIAUTltAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyMAgBEg9VbmRlciA0MyBpbmNoZXMiESoPCLPaPRIJEQAAAIAUTltAOggIs9o9EAAwBlj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=under+43+inches+buy+samsung+qled+tv"
+        },
+        {
+          "title": "43 – 55 inches",
+          "link": "https://www.google.com/search?q=43+inches+to+55+inches+buy+samsung+qled+tv&shoprs=CAESGioYCLPaPRISCQAAAIAUTltAEQAAAGBmdmFAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyVAgBEhA0MyDigJMgNTUgaW5jaGVzIhoqGAiz2j0SEgkAAACAFE5bQBEAAABgZnZhQCoYChY0MyBpbmNoZXMgdG8gNTUgaW5jaGVzOggIs9o9EAAwBlj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEAg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=43+inches+to+55+inches+buy+samsung+qled+tv"
+        },
+        {
+          "title": "55 – 65 inches",
+          "link": "https://www.google.com/search?q=55+inches+to+65+inches+buy+samsung+qled+tv&shoprs=CAESGioYCLPaPRISCQAAAGBmdmFAEQAAAEAzo2RAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyVAgBEhA1NSDigJMgNjUgaW5jaGVzIhoqGAiz2j0SEgkAAABgZnZhQBEAAABAM6NkQCoYChY1NSBpbmNoZXMgdG8gNjUgaW5jaGVzOggIs9o9EAAwBlj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEAk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=55+inches+to+65+inches+buy+samsung+qled+tv"
+        },
+        {
+          "title": "65 – 75 inches",
+          "link": "https://www.google.com/search?q=65+inches+to+75+inches+buy+samsung+qled+tv&shoprs=CAESGioYCLPaPRISCQAAAEAzo2RAEQAAAAAA0GdAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyVAgBEhA2NSDigJMgNzUgaW5jaGVzIhoqGAiz2j0SEgkAAABAM6NkQBEAAAAAANBnQCoYChY2NSBpbmNoZXMgdG8gNzUgaW5jaGVzOggIs9o9EAAwBlj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=65+inches+to+75+inches+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Over 75 inches",
+          "link": "https://www.google.com/search?q=over+75+inches+buy+samsung+qled+tv&shoprs=CAESESoPCLPaPRIJCQAAAAAA0GdAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyLwgBEg5PdmVyIDc1IGluY2hlcyIRKg8Is9o9EgkJAAAAAADQZ0A6CAiz2j0QADAGWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAR6BAglEAs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+75+inches+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "HDTV Format",
+      "options": [
+        {
+          "title": "4K",
+          "link": "https://www.google.com/search?q=4k+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djISCAESAjRLOgoIyKQtEOCHNTAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=4k+buy+samsung+qled+tv"
+        },
+        {
+          "title": "8K",
+          "link": "https://www.google.com/search?q=8k+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djITCAESAjhLOgsIyKQtEKfy6gEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEBA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=8k+buy+samsung+qled+tv"
+        },
+        {
+          "title": "1080p",
+          "link": "https://www.google.com/search?q=1080p+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESBTEwODBwOgoIyKQtEMmkLTAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEBE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1080p+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Features",
+      "options": [
+        {
+          "title": "Smart TV",
+          "link": "https://www.google.com/search?q=smart+tv+buy+samsung+qled&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIYCAESCFNtYXJ0IFRWOgoIm8EuEJzBLjADWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEBU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=smart+tv+buy+samsung+qled"
+        },
+        {
+          "title": "HDR",
+          "link": "https://www.google.com/search?q=hdr+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESA0hEUjoMCOaZ6wEQ6JnrATADWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEBY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=hdr+buy+samsung+qled+tv"
+        },
+        {
+          "title": "High Definition",
+          "link": "https://www.google.com/search?q=high+definition+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIfCAESD0hpZ2ggRGVmaW5pdGlvbjoKCMWkLRDGpC0wA1j4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEBc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=high+definition+buy+samsung+qled+tv"
+        },
+        {
+          "title": "CEC Enabled",
+          "link": "https://www.google.com/search?q=cec+enabled+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIbCAESC0NFQyBFbmFibGVkOgoIyOosEMnqLDADWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEBg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=cec+enabled+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Screen Form",
+      "options": [
+        {
+          "title": "Flat",
+          "link": "https://www.google.com/search?q=flat+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIWCAESBEZsYXQ6DAjDtpcBEMS2lwEwAlj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=flat+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Curved",
+          "link": "https://www.google.com/search?q=curved+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIYCAESBkN1cnZlZDoMCMO2lwEQxbaXATACWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEB8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=curved+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Price",
+      "options": [
+        {
+          "title": "Under $500",
+          "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+under+$500&shoprs=CAESDRILEQAAAABlzb1BGAEYBSoTYnV5IHNhbXN1bmcgcWxlZCB0djIjCAUSClVuZGVyICQ1MDAYAiINEgsRAAAAAGXNvUEYASoCGAFY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+under+%24500"
+        },
+        {
+          "title": "$500 - $800",
+          "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+between+$500+and+$800&shoprs=CAESFhIUCQAAAABlzb1BEQAAAACE18dBGAEYBSoTYnV5IHNhbXN1bmcgcWxlZCB0djItCAUSCyQ1MDAgLSAkODAwGAIiFhIUCQAAAABlzb1BEQAAAACE18dBGAEqAhgBWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglECQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+between+%24500+and+%24800"
+        },
+        {
+          "title": "$800 - $1,500",
+          "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+between+$800+and+$1,500&shoprs=CAESFhIUCQAAAACE18dBEQAAAMALWtZBGAEYBSoTYnV5IHNhbXN1bmcgcWxlZCB0djIvCAUSDSQ4MDAgLSAkMSw1MDAYAiIWEhQJAAAAAITXx0ERAAAAwAta1kEYASoCGAFY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglECU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+between+%24800+and+%241%2C500"
+        },
+        {
+          "title": "$1,500 - $4,500",
+          "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+between+$1,500+and+$4,500&shoprs=CAESFhIUCQAAAMALWtZBEQAAAMCIw_BBGAEYBSoTYnV5IHNhbXN1bmcgcWxlZCB0djIxCAUSDyQxLDUwMCAtICQ0LDUwMBgCIhYSFAkAAADAC1rWQREAAADAiMPwQRgBKgIYAVj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglECY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+between+%241%2C500+and+%244%2C500"
+        },
+        {
+          "title": "Over $4,500",
+          "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+over+$4,500&shoprs=CAESDRILCQAAAMCIw_BBGAEYBSoTYnV5IHNhbXN1bmcgcWxlZCB0djIkCAUSC092ZXIgJDQsNTAwGAIiDRILCQAAAMCIw_BBGAEqAhgBWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAR6BAglECc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+over+%244%2C500"
+        }
+      ]
+    },
+    {
+      "type": "Sort by",
+      "options": [
+        {
+          "title": "Price: low to high",
+          "link": "https://www.google.com/search?q=buy+samsung+qled+tv&shoprs=CAEYFyoTYnV5IHNhbXN1bmcgcWxlZCB0djIcCBcSElByaWNlOiBsb3cgdG8gaGlnaCoEEAEYAWACiAEB&udm=3&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEC4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+samsung+qled+tv"
+        },
+        {
+          "title": "Price: high to low",
+          "link": "https://www.google.com/search?q=buy+samsung+qled+tv&shoprs=CAEYFyoTYnV5IHNhbXN1bmcgcWxlZCB0djIcCBcSElByaWNlOiBoaWdoIHRvIGxvdyoEEAEYAWACiAEC&udm=3&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEC8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Connectivity",
+      "options": [
+        {
+          "title": "HDMI",
+          "link": "https://www.google.com/search?q=hdmi+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIWCAESBEhETUk6DAjYjPABEIy-8AEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEDM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=hdmi+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Wi-Fi",
+          "link": "https://www.google.com/search?q=wi-fi+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIXCAESBVdpLUZpOgwI2IzwARDajPABMABY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEDQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=wi-fi+buy+samsung+qled+tv"
+        },
+        {
+          "title": "USB",
+          "link": "https://www.google.com/search?q=usb+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESA1VTQjoMCNiM8AEQi77wATAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEDU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=usb+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Bluetooth",
+          "link": "https://www.google.com/search?q=bluetooth+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIbCAESCUJsdWV0b290aDoMCNiM8AEQ2YzwATAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEDY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=bluetooth+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Supported Streaming Services",
+      "options": [
+        {
+          "title": "Prime Video",
+          "link": "https://www.google.com/search?q=prime+video+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIdCAESC1ByaW1lIFZpZGVvOgwI0r3wARD25v8BMABY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEDw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=prime+video+buy+samsung+qled+tv"
+        },
+        {
+          "title": "YouTube",
+          "link": "https://www.google.com/search?q=youtube+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIZCAESB1lvdVR1YmU6DAjSvfABEPjm_wEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglED0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=youtube+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Netflix",
+          "link": "https://www.google.com/search?q=netflix+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIZCAESB05ldGZsaXg6DAjSvfABEPXm_wEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglED4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=netflix+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Disney+",
+          "link": "https://www.google.com/search?q=disney%2B+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIZCAESB0Rpc25leSs6DAjSvfABEJHn_wEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglED8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=disney%2B+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&shoprs=CAESBWIDCJADGB4qE2J1eSBzYW1zdW5nIHFsZWQgdHYyFQgeEgg0IGFuZCB1cCIFYgMIkANABGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEEU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESBUJsYWNrOgoIsudWELPnVjAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEEo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Gray",
+          "link": "https://www.google.com/search?q=gray+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIVCAESBEdyYXk6Cwiy51YQ7aGOATAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEEs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=gray+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Silver",
+          "link": "https://www.google.com/search?q=silver+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIWCAESBlNpbHZlcjoKCLLnVhC251YwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEEw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=silver+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Brown",
+          "link": "https://www.google.com/search?q=brown+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIWCAESBUJyb3duOgsIsudWEPzTzAEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEE0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=brown+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Samsung Product Line",
+      "options": [
+        {
+          "title": "Q6 Series",
+          "link": "https://www.google.com/search?q=q6+series+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIaCAESCVE2IFNlcmllczoLCK3nORDUgIMBMARY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEFE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=q6+series+buy+samsung+qled+tv"
+        },
+        {
+          "title": "The Frame",
+          "link": "https://www.google.com/search?q=the+frame+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIaCAESCVRoZSBGcmFtZToLCK3nORDi2LYBMARY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEFI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=the+frame+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Q7 Series",
+          "link": "https://www.google.com/search?q=q7+series+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIaCAESCVE3IFNlcmllczoLCK3nORDTgIMBMARY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEFM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=q7+series+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Q8 Series",
+          "link": "https://www.google.com/search?q=q8+series+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIaCAESCVE4IFNlcmllczoLCK3nORDSgIMBMARY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEFQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=q8+series+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Refresh Rate",
+      "options": [
+        {
+          "title": "120 Hz",
+          "link": "https://www.google.com/search?q=120+hz+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIYCAESBjEyMCBIejoMCOyZ6wEQn-eIAjAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEFo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=120+hz+buy+samsung+qled+tv"
+        },
+        {
+          "title": "60 Hz",
+          "link": "https://www.google.com/search?q=60+hz+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIXCAESBTYwIEh6OgwI7JnrARCd54gCMABY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEFs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=60+hz+buy+samsung+qled+tv"
+        },
+        {
+          "title": "50 Hz",
+          "link": "https://www.google.com/search?q=50+hz+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIXCAESBTUwIEh6OgwI7JnrARCc54gCMABY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEFw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=50+hz+buy+samsung+qled+tv"
+        },
+        {
+          "title": "100 Hz",
+          "link": "https://www.google.com/search?q=100+hz+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIYCAESBjEwMCBIejoMCOyZ6wEQnueIAjAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEF0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=100+hz+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Resolution",
+      "options": [
+        {
+          "title": "3840 x 2160",
+          "link": "https://www.google.com/search?q=3840+x+2160+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIbCAESCzM4NDAgeCAyMTYwOgoIieQsEJyLNTAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEGE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=3840+x+2160+buy+samsung+qled+tv"
+        },
+        {
+          "title": "7680 x 4320",
+          "link": "https://www.google.com/search?q=7680+x+4320+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIcCAESCzc2ODAgeCA0MzIwOgsIieQsEJCZ6wEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEGI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=7680+x+4320+buy+samsung+qled+tv"
+        },
+        {
+          "title": "1920 x 1080",
+          "link": "https://www.google.com/search?q=1920+x+1080+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIbCAESCzE5MjAgeCAxMDgwOgoIieQsEIrkLDAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEGM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1920+x+1080+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Stores",
+      "options": [
+        {
+          "title": "Best Buy",
+          "link": "https://www.google.com/search?q=best+buy+samsung+qled+tv&shoprs=CAEYAioTYnV5IHNhbXN1bmcgcWxlZCB0djIMCAISCEJlc3QgQnV5WPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEGc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=best+buy+samsung+qled+tv"
+        },
+        {
+          "title": "BJ's Wholesale Club",
+          "link": "https://www.google.com/search?q=bj's+wholesale+club+buy+samsung+qled+tv&shoprs=CAEYAioTYnV5IHNhbXN1bmcgcWxlZCB0djIXCAISE0JKJ3MgV2hvbGVzYWxlIENsdWJY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEGg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=bj%27s+wholesale+club+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Crutchfield",
+          "link": "https://www.google.com/search?q=crutchfield+buy+samsung+qled+tv&shoprs=CAEYAioTYnV5IHNhbXN1bmcgcWxlZCB0djIPCAISC0NydXRjaGZpZWxkWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEGk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=crutchfield+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Target",
+          "link": "https://www.google.com/search?q=target+buy+samsung+qled+tv&shoprs=CAEYAioTYnV5IHNhbXN1bmcgcWxlZCB0djIKCAISBlRhcmdldFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEGo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=target+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Assistant Support",
+      "options": [
+        {
+          "title": "Amazon Alexa",
+          "link": "https://www.google.com/search?q=amazon+alexa+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIeCAESDEFtYXpvbiBBbGV4YToMCLu8ngEQvbyeATAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEHA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=amazon+alexa+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Google Assistant",
+          "link": "https://www.google.com/search?q=google+assistant+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIiCAESEEdvb2dsZSBBc3Npc3RhbnQ6DAi7vJ4BELy8ngEwAFj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEHE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=google+assistant+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Width",
+      "options": [
+        {
+          "title": "Under 38.1 in wide",
+          "link": "https://www.google.com/search?q=under+38.1+in+wide+buy+samsung+qled+tv&shoprs=CAESESoPCNH0PBIJEQAAAECJMVhAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyNwgBEhJVbmRlciAzOC4xIGluIHdpZGUiESoPCNH0PBIJEQAAAECJMVhAKgIYAToICNH0PBAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEHU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=under+38.1+in+wide+buy+samsung+qled+tv"
+        },
+        {
+          "title": "38.1 – 48.5 in wide",
+          "link": "https://www.google.com/search?q=38.1+in+wide+to+48.5+in+wide+buy+samsung+qled+tv&shoprs=CAESGioYCNH0PBISCQAAAECJMVhAEQAAAAApzF5AGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyYQgBEhUzOC4xIOKAkyA0OC41IGluIHdpZGUiGioYCNH0PBISCQAAAECJMVhAEQAAAAApzF5AKiAKHDM4LjEgaW4gd2lkZSB0byA0OC41IGluIHdpZGUYAToICNH0PBAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEHY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=38.1+in+wide+to+48.5+in+wide+buy+samsung+qled+tv"
+        },
+        {
+          "title": "48.5 – 57.1 in wide",
+          "link": "https://www.google.com/search?q=48.5+in+wide+to+57.1+in+wide+buy+samsung+qled+tv&shoprs=CAESGioYCNH0PBISCQAAAAApzF5AEQAAAIAWIWJAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyYQgBEhU0OC41IOKAkyA1Ny4xIGluIHdpZGUiGioYCNH0PBISCQAAAAApzF5AEQAAAIAWIWJAKiAKHDQ4LjUgaW4gd2lkZSB0byA1Ny4xIGluIHdpZGUYAToICNH0PBAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEHc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=48.5+in+wide+to+57.1+in+wide+buy+samsung+qled+tv"
+        },
+        {
+          "title": "57.1 – 65.7 in wide",
+          "link": "https://www.google.com/search?q=57.1+in+wide+to+65.7+in+wide+buy+samsung+qled+tv&shoprs=CAESGioYCNH0PBISCQAAAIAWIWJAEQAAAKAY3GRAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyYQgBEhU1Ny4xIOKAkyA2NS43IGluIHdpZGUiGioYCNH0PBISCQAAAIAWIWJAEQAAAKAY3GRAKiAKHDU3LjEgaW4gd2lkZSB0byA2NS43IGluIHdpZGUYAToICNH0PBAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BAglEHg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=57.1+in+wide+to+65.7+in+wide+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Over 65.7 in wide",
+          "link": "https://www.google.com/search?q=over+65.7+in+wide+buy+samsung+qled+tv&shoprs=CAESESoPCNH0PBIJCQAAAKAY3GRAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyNggBEhFPdmVyIDY1LjcgaW4gd2lkZSIRKg8I0fQ8EgkJAAAAoBjcZEAqAhgBOggI0fQ8EAAwBlj4qSBgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAR6BAglEHk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+65.7+in+wide+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Weight",
+      "options": [
+        {
+          "title": "Under 23.8 lb",
+          "link": "https://www.google.com/search?q=under+23.8+lb+buy+samsung+qled+tv&shoprs=CAESESoPCLbaPRIJEQAAAKBLlyVAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyMggBEg1VbmRlciAyMy44IGxiIhEqDwi22j0SCREAAACgS5clQCoCGAE6CAi22j0QADAGWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BAglEH0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=under+23.8+lb+buy+samsung+qled+tv"
+        },
+        {
+          "title": "23.8 – 36.6 lb",
+          "link": "https://www.google.com/search?q=23.8+lb+to+36.6+lb+buy+samsung+qled+tv&shoprs=CAESGioYCLbaPRISCQAAAKBLlyVAEQAAAKD6mTBAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyUggBEhAyMy44IOKAkyAzNi42IGxiIhoqGAi22j0SEgkAAACgS5clQBEAAACg-pkwQCoWChIyMy44IGxiIHRvIDM2LjYgbGIYAToICLbaPRAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BAglEH4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=23.8+lb+to+36.6+lb+buy+samsung+qled+tv"
+        },
+        {
+          "title": "36.6 – 55.8 lb",
+          "link": "https://www.google.com/search?q=36.6+lb+to+55.8+lb+buy+samsung+qled+tv&shoprs=CAESGioYCLbaPRISCQAAAKD6mTBAEQAAAOB5TzlAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyUggBEhAzNi42IOKAkyA1NS44IGxiIhoqGAi22j0SEgkAAACg-pkwQBEAAADgeU85QCoWChIzNi42IGxiIHRvIDU1LjggbGIYAToICLbaPRAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAJ6BAglEH8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=36.6+lb+to+55.8+lb+buy+samsung+qled+tv"
+        },
+        {
+          "title": "55.8 – 85.8 lb",
+          "link": "https://www.google.com/search?q=55.8+lb+to+85.8+lb+buy+samsung+qled+tv&shoprs=CAESGioYCLbaPRISCQAAAOB5TzlAEQAAAGCIdUNAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyUggBEhA1NS44IOKAkyA4NS44IGxiIhoqGAi22j0SEgkAAADgeU85QBEAAABgiHVDQCoWChI1NS44IGxiIHRvIDg1LjggbGIYAToICLbaPRAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAN6BQglEIAB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=55.8+lb+to+85.8+lb+buy+samsung+qled+tv"
+        },
+        {
+          "title": "Over 85.8 lb",
+          "link": "https://www.google.com/search?q=over+85.8+lb+buy+samsung+qled+tv&shoprs=CAESESoPCLbaPRIJCQAAAGCIdUNAGAEqE2J1eSBzYW1zdW5nIHFsZWQgdHYyMQgBEgxPdmVyIDg1LjggbGIiESoPCLbaPRIJCQAAAGCIdUNAKgIYAToICLbaPRAAMAZY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAR6BQglEIEB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+85.8+lb+buy+samsung+qled+tv"
+        }
+      ]
+    },
+    {
+      "type": "Free shipping",
+      "options": [
+        {
+          "title": "Free shipping",
+          "link": "https://www.google.com/search?q=Buy+Samsung+QLED+TV+free+shipping&shoprs=CAESBFICEAEYGSoTYnV5IHNhbXN1bmcgcWxlZCB0djIXCBkSDUZyZWUgc2hpcHBpbmciBFICEAFgAg&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BQglEIUB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV+free+shipping"
+        }
+      ]
+    },
+    {
+      "type": "Country of Manufacture",
+      "options": [
+        {
+          "title": "Mexico",
+          "link": "https://www.google.com/search?q=mexico+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIYCAESBk1leGljbzoMCMiJqAIQ0omoAjAAWPipIGAC&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAB6BQglEIkB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=mexico+buy+samsung+qled+tv"
+        },
+        {
+          "title": "China",
+          "link": "https://www.google.com/search?q=china+buy+samsung+qled+tv&shoprs=CAEYASoTYnV5IHNhbXN1bmcgcWxlZCB0djIXCAESBUNoaW5hOgwIyImoAhDLiagCMABY-KkgYAI&sa=X&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ268JKAF6BQglEIoB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=china+buy+samsung+qled+tv"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=10&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8NMDegQIBxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=10&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAE",
+      "3": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=20&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAG",
+      "4": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=30&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAI",
+      "5": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=40&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAK",
+      "6": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=50&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAM",
+      "7": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=60&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAO",
+      "8": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=70&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAQ",
+      "9": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=80&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAS",
+      "10": "https://www.google.com/search?q=Buy+Samsung+QLED+TV&sca_esv=5b6dfac1f9c325dc&ei=E9SMaZ3TFYK1vr0PndOQiAw&start=90&sa=N&sstk=Af77f_ceJHq_hjifx8D7K28aVE-n663tZwoTPuFdnIxgFBvj6pDxt6c91RhBiQQriAM91NRGQv_4jYH6P9YNj-E_YAhtp63ZoC3FVQ&ved=2ahUKEwjdqJH4kdKSAxWCmq8BHZ0pBMEQ8tMDegQIBxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Samsung+QLED+TV&start=90"
+    }
+  }
+}

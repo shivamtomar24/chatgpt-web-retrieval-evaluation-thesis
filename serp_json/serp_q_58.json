@@ -1,0 +1,513 @@
+{
+  "search_metadata": {
+    "id": "698cd461231ffe0a3be48571",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/4Z7Dwc3HUc27u56NyVMdcw/698cd461231ffe0a3be48571.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/4Z7Dwc3HUc27u56NyVMdcw/698cd461231ffe0a3be48571.json_with_pixel_position",
+    "created_at": "2026-02-11 19:11:29 UTC",
+    "processed_at": "2026-02-11 19:11:29 UTC",
+    "google_url": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&oq=Explain+JSON-LD+structured+data&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/4Z7Dwc3HUc27u56NyVMdcw/698cd461231ffe0a3be48571.html",
+    "total_time_taken": 5.8
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Explain JSON-LD structured data",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Explain JSON-LD structured data",
+    "total_results": 156000,
+    "time_taken_displayed": 0.71,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "JSON-LD Explained in Just 2 Minutes!",
+      "link": "https://www.youtube.com/watch?v=0YgJLXgZCj4",
+      "thumbnail": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/g5um8pIWfkEy1mZ3iRt8b23tJFBTij3K6wQXCmg5438.jpeg",
+      "channel": "Serpstat",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Intro to Structured Data (JSON)",
+      "link": "https://www.youtube.com/watch?v=nN9XTQQYSzw",
+      "thumbnail": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/jotFHNA1vo9AUH2d1shoqEd0p3d4TF_Lw_CHmSPBl4E.jpeg",
+      "channel": "MindStudio",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "How to add JSON LD schema for your blog post",
+      "link": "https://www.youtube.com/watch?v=I_KXKKRASK8",
+      "thumbnail": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/mPHB_prdShR0DChMnBLHkYYvQ816gzmcl3PlEVCQIXc.jpeg",
+      "channel": "ShortRuby",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is JSON/LD structured data?",
+      "type": "featured_snippet",
+      "snippet": "JSON-LD is a format for structured data that can be used by search engines and AI to help them understand the structure of the page beyond pure content. For example, you can use it to describe a person, an event, an organization, a movie, a book, a recipe, and many other types of entities.",
+      "title": "Guides: JSON-LD - Next.js",
+      "date": "Sep 30, 2025",
+      "link": "https://nextjs.org/docs/app/guides/json-ld#:~:text=JSON%2DLD%20is%20a%20format,many%20other%20types%20of%20entities.",
+      "displayed_link": "https://nextjs.org › docs › app › guides › json-ld",
+      "source_logo": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/GT_86nWOQtFMSAsUEb9fa2qP_Y31S80NSAS6zsE1PHQ.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBKU09OL0xEIHN0cnVjdHVyZWQgZGF0YT8iLCJsayI6IkdoOTNhR0YwSUdseklHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoIiwiYnMiOiJjLVB5NEZJSXowZ3NVY2dzVnZBSzl2ZlQ5M0ZSS0M0cEtrMHVLUzFLVFZGSVNTeEp0SmM0WFdXa0tDVmZEbFdXVlp5ZnA1Q1RncTZNeTRQTEFHWlNTVWFxUWtwbVdscHFVV3BlY3FwQ1VtcEplV3BxSHRnQ2hjUzhGREJEMThmRlh1S3poNUdnRkRfTXhES0k0VndSWEJiRW1vVGgxb21TUnBKUzRtakNjSk4xdUlROGkySFdLLVNscHFha3B0aExYS3cxRXBZU1JQSWFSRUtBRVFBIiwiaWQiOiJmY19adFNNYWE2OUh0YWVoYklQa01yRXFBVV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBKU09OL0xEIHN0cnVjdHVyZWQgZGF0YT8iLCJsayI6IkdoOTNhR0YwSUdseklHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoIiwiYnMiOiJjLVB5NEZJSXowZ3NVY2dzVnZBSzl2ZlQ5M0ZSS0M0cEtrMHVLUzFLVFZGSVNTeEp0SmM0WFdXa0tDVmZEbFdXVlp5ZnA1Q1RncTZNeTRQTEFHWlNTVWFxUWtwbVdscHFVV3BlY3FwQ1VtcEplV3BxSHRnQ2hjUzhGREJEMThmRlh1S3poNUdnRkRfTXhES0k0VndSWEJiRW1vVGgxb21TUnBKUzRtakNjSk4xdUlROGkySFdLLVNscHFha3B0aExYS3cxRXBZU1JQSWFSRUtBRVFBIiwiaWQiOiJmY19adFNNYWE2OUh0YWVoYklQa01yRXFBVV81In0%3D"
+    },
+    {
+      "question": "What is the difference between JSON and JSON-LD?",
+      "type": "featured_snippet",
+      "snippet": "JSON Schema is primarily used for describing large sets of self-contained data, used as a data descriptor it's similar to XML schema. JSON LD is a way to describe data use of the web, more similar to schema.org or meta descriptors. It's consumed for more than one type of object and can be used to discover schema.",
+      "title": "Coffee Chat #4: JSON LD vs JSON Schema - HR Open Standards",
+      "link": "https://www.hropenstandards.org/news/coffee-chat-4-json-ld-vs-json-schema#:~:text=JSON%20Schema%20is%20primarily%20used,be%20used%20to%20discover%20schema.",
+      "displayed_link": "https://www.hropenstandards.org › news › coffee-chat-4-...",
+      "source_logo": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/GT_86nWOQtFMSAsUEb9fay_YReXQwbi33nx3-jijOcM.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIEpTT04gYW5kIEpTT04tTEQ/IiwibGsiOiJjNVBpenlyT3oxUElTVkVvSzFZQU1RRSIsImJzIjoiYy1QeTRGSUl6MGdzVWNnc1Z2QUs5dmZUOTNGUktDNHBLazB1S1MxS1RWRklTU3hKdEpjNFhXV2tLQ1ZmRGxXV1ZaeWZwNUNUZ3E2TXk0UExBR1pTU1VhcVFrcG1XbHBxVVdwZWNxcENVbXBKZVdwcUh0Z0NoY1M4RkRCRDE4ZkZYdUt6aDVHZ0ZEX014REtJNFZ3UlhCYkVtb1RoMW9tU1JwSlM0bWpDY0pOMXVJUThpMkhXSy1TbHBxYWtwdGhMWEt3MUVwWVNSUElhUkVLQUVRQSIsImlkIjoiZmNfWnRTTWFhNjlIdGFlaGJJUGtNckVxQVVfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIEpTT04gYW5kIEpTT04tTEQ%2FIiwibGsiOiJjNVBpenlyT3oxUElTVkVvSzFZQU1RRSIsImJzIjoiYy1QeTRGSUl6MGdzVWNnc1Z2QUs5dmZUOTNGUktDNHBLazB1S1MxS1RWRklTU3hKdEpjNFhXV2tLQ1ZmRGxXV1ZaeWZwNUNUZ3E2TXk0UExBR1pTU1VhcVFrcG1XbHBxVVdwZWNxcENVbXBKZVdwcUh0Z0NoY1M4RkRCRDE4ZkZYdUt6aDVHZ0ZEX014REtJNFZ3UlhCYkVtb1RoMW9tU1JwSlM0bWpDY0pOMXVJUThpMkhXSy1TbHBxYWtwdGhMWEt3MUVwWVNSUElhUkVLQUVRQSIsImlkIjoiZmNfWnRTTWFhNjlIdGFlaGJJUGtNckVxQVVfNSJ9"
+    },
+    {
+      "question": "What is the difference between JSON and structured data?",
+      "type": "featured_snippet",
+      "snippet": "STRUCT: When you require strict schema enforcement, predictable query performance, and ease of use with nested data. JSON: When you need to accommodate flexible or evolving data structures and prioritize seamless data exchange.",
+      "title": "Struct vs. JSON - Choosing the Right Structure - DEV Community",
+      "date": "Aug 25, 2024",
+      "link": "https://dev.to/mesmacosta/bigquerys-new-json-functions-struct-vs-json-choosing-the-right-structure-2b23#:~:text=STRUCT%3A%20When%20you%20require%20strict,and%20prioritize%20seamless%20data%20exchange.",
+      "displayed_link": "https://dev.to › mesmacosta",
+      "source_logo": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/GT_86nWOQtFMSAsUEb9fa-Gd0TPef8aw0cM5dSCX3ik.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIEpTT04gYW5kIHN0cnVjdHVyZWQgZGF0YT8iLCJsayI6IkdoZHpkSEoxWTNSMWNtVmtJR1JoZEdFZ2RuTWdhbk52YmciLCJicyI6ImMtUHk0RklJejBnc1VjZ3NWdkFLOXZmVDkzRlJLQzRwS2swdUtTMUtUVkZJU1N4SnRKYzRYV1drS0NWZkRsV1dWWnlmcDVDVGdxNk15NFBMQUdaU1NVYXFRa3BtV2xwcVVXcGVjcXBDVW1wSmVXcHFIdGdDaGNTOEZEQkQxOGZGWHVLemg1R2dGRF9NeERLSTRWd1JYQmJFbW9UaDFvbVNScEpTNG1qQ2NKTjF1SVE4aTJIV0stU2xwcWFrcHRoTFhLdzFFcFlTUlBJYVJFS0FFUUEiLCJpZCI6ImZjX1p0U01hYTY5SHRhZWhiSVBrTXJFcUFVXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIEpTT04gYW5kIHN0cnVjdHVyZWQgZGF0YT8iLCJsayI6IkdoZHpkSEoxWTNSMWNtVmtJR1JoZEdFZ2RuTWdhbk52YmciLCJicyI6ImMtUHk0RklJejBnc1VjZ3NWdkFLOXZmVDkzRlJLQzRwS2swdUtTMUtUVkZJU1N4SnRKYzRYV1drS0NWZkRsV1dWWnlmcDVDVGdxNk15NFBMQUdaU1NVYXFRa3BtV2xwcVVXcGVjcXBDVW1wSmVXcHFIdGdDaGNTOEZEQkQxOGZGWHVLemg1R2dGRF9NeERLSTRWd1JYQmJFbW9UaDFvbVNScEpTNG1qQ2NKTjF1SVE4aTJIV0stU2xwcWFrcHRoTFhLdzFFcFlTUlBJYVJFS0FFUUEiLCJpZCI6ImZjX1p0U01hYTY5SHRhZWhiSVBrTXJFcUFVXzUifQ%3D%3D"
+    },
+    {
+      "question": "Is JSON-LD needed?",
+      "type": "featured_snippet",
+      "snippet": "RDFa is commonly used in both the <head> and <body> sections of the HTML page. In general, Google recommends using JSON-LD for structured data if your site's setup allows it, as it's the easiest solution for website owners to implement and maintain at scale (in other words, less prone to user errors).",
+      "title": "Intro to How Structured Data Markup Works | Google Search ...",
+      "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data#:~:text=RDFa%20is%20commonly%20used%20in,less%20prone%20to%20user%20errors).",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiSXMgSlNPTi1MRCBuZWVkZWQ/IiwibGsiOiJHaEZwY3lCcWMyOXVJR3hrSUc1bFpXUmxaQSIsImJzIjoiYy1QeTRGSUl6MGdzVWNnc1Z2QUs5dmZUOTNGUktDNHBLazB1S1MxS1RWRklTU3hKdEpjNFhXV2tLQ1ZmRGxXV1ZaeWZwNUNUZ3E2TXk0UExBR1pTU1VhcVFrcG1XbHBxVVdwZWNxcENVbXBKZVdwcUh0Z0NoY1M4RkRCRDE4ZkZYdUt6aDVHZ0ZEX014REtJNFZ3UlhCYkVtb1RoMW9tU1JwSlM0bWpDY0pOMXVJUThpMkhXSy1TbHBxYWtwdGhMWEt3MUVwWVNSUElhUkVLQUVRQSIsImlkIjoiZmNfWnRTTWFhNjlIdGFlaGJJUGtNckVxQVVfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVRscE5VV3R1YlU1V1Myc3daV0p0TjJGV1VsQXRlRXd0U3pRMFUxOXFUVnB0TWxKbVVtSnROVUkwUlhBMWJrZDFjMVZETVU1TldHZEVlVXRqZFVrM01Ea3hMWFJ4WDI5R2NuQnNOMngzVmxRdFdFOXBRbEpKVDNOcVVSSVhXblJUVFdGaE5qbElkR0ZsYUdKSlVHdE5ja1Z4UVZVYUlrRktTMHhHYlV0VmMzaHlOVFJ4U0c5MWFYUnRXVlZTYVVweVptdE5jMmc1VTBFIiwiZmN2IjoiMyIsImVpIjoiWnRTTWFhNjlIdGFlaGJJUGtNckVxQVUiLCJxYyI6IkNoOWxlSEJzWVdsdUlHcHpiMjRnYkdRZ2MzUnlkV04wZFhKbFpDQmtZWFJoRUFCOWNFRW1QdyIsInF1ZXN0aW9uIjoiSXMgSlNPTi1MRCBuZWVkZWQ%2FIiwibGsiOiJHaEZwY3lCcWMyOXVJR3hrSUc1bFpXUmxaQSIsImJzIjoiYy1QeTRGSUl6MGdzVWNnc1Z2QUs5dmZUOTNGUktDNHBLazB1S1MxS1RWRklTU3hKdEpjNFhXV2tLQ1ZmRGxXV1ZaeWZwNUNUZ3E2TXk0UExBR1pTU1VhcVFrcG1XbHBxVVdwZWNxcENVbXBKZVdwcUh0Z0NoY1M4RkRCRDE4ZkZYdUt6aDVHZ0ZEX014REtJNFZ3UlhCYkVtb1RoMW9tU1JwSlM0bWpDY0pOMXVJUThpMkhXSy1TbHBxYWtwdGhMWEt3MUVwWVNSUElhUkVLQUVRQSIsImlkIjoiZmNfWnRTTWFhNjlIdGFlaGJJUGtNckVxQVVfNSJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "pR1mCXicxZTdkqo4EICv90GWmzkK-DOjU0WdCr-ioiKjM3pjYcCggCiBUbw777LPsA-zT7MBUdEZ59RUbdU2RQjpTnc6-dK__vKWa_efP_52omiDn2l6t9uVURAgzy7DwKdNnKwhvQg8HELnJ_K4GFOOx9lrKnnnqhTEHEPZS24aGZppPjZbkWk7c3XgaqG0BSMqm87N5ia2V8T7foXpGU0a98-qSH7KuGyvyypjvnTd2FxJjXKFYZvlPm36xAD85yKRV1VJIwtAuFbx5NWz9o7oUjaFV4uDwsnrSRQSIAvSObrqfOZJIJHSeS4Cu8Gswh_0kwrpN7ZGIRSfKqW2k_6oQFfBrXy2epS18ufKgsVFpFNCtXzgY6DzkiQt7wapf7EBzrvRP_o-RhURcFUJ5PtF2hbSoNiXhrfpXlKRAK8A22jthXsmmciv8ssYMcQlbSHCDEPPQ_Jh6SV0YNYJcYqS8NJkAlnxeOC7yapqvBtqfJBn80F3HwaDrY9oOCd2XmBatjVzZsyPDFqIz9TiIrV-o6RsJkltHO_K3TLPnpHNDv96S0kmt7B9JffOKXPSJht99t7ape3mYlED_LLAp5Tv9yfInvS5HJEFxdMoQp3NMq6GxVtq8hg6mAAl72tXpyuA3D8BmTyuDqT8hiuFJLV095BALOU0FALalYeTZJ6QqhPb06qyTv2oRken5KL1auo-HWkTv-mdF7NEswUGAriGX7kkjUmC6hHZb8voN3oJnBi9Qa6IqrKxKhBiR65OHIkRd3VBW0zgcBppQ5CjGfjzb1RU-H_AW6i3gvARXv0reHVJ-Kre5kdzqbfD7L8DCspc9BzeS73dnVR5vb3Aa5zhNT6tt1fw8uALePl78KIP8ErX8Kr34ZW0M7wk-Oqq3maXIF1SAd5v19u3b9TbjGH7-LkuvvEK3S_CVVOxwXQxFhs9DF5aaFPbHw4rv7R_0j8W4YUfPZuW92O2tJ75SjtKLGrLSfuNZy7XD22j3yt1xQcchTGM4tC2HiwzMinfCwOOMeuiv1SfOu7IYOPGpJnIiRKMXMFoJuPtofTWHz45_bnTYxftuN0e86t9ydu-9hAvTyUsravuMK66rCBu1uxYZSIT77b7EvI3M_Xgj4OW9wiak3oydZfrbg0O27LwtlA7xmslGE6nYLGU39zq1JEHtcr7SnDmUbYqzNUP-lCJxhOFHVG-aWGbYyk_hBzZ9hoCPR28IgABoDA0ZzZ-5-rzR2thQnbRhNVK3YKUj6JkwzUovA459l885Ml1",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=pR1mCXicxZTdkqo4EICv90GWmzkK-DOjU0WdCr-ioiKjM3pjYcCggCiBUbw777LPsA-zT7MBUdEZ59RUbdU2RQjpTnc6-dK__vKWa_efP_52omiDn2l6t9uVURAgzy7DwKdNnKwhvQg8HELnJ_K4GFOOx9lrKnnnqhTEHEPZS24aGZppPjZbkWk7c3XgaqG0BSMqm87N5ia2V8T7foXpGU0a98-qSH7KuGyvyypjvnTd2FxJjXKFYZvlPm36xAD85yKRV1VJIwtAuFbx5NWz9o7oUjaFV4uDwsnrSRQSIAvSObrqfOZJIJHSeS4Cu8Gswh_0kwrpN7ZGIRSfKqW2k_6oQFfBrXy2epS18ufKgsVFpFNCtXzgY6DzkiQt7wapf7EBzrvRP_o-RhURcFUJ5PtF2hbSoNiXhrfpXlKRAK8A22jthXsmmciv8ssYMcQlbSHCDEPPQ_Jh6SV0YNYJcYqS8NJkAlnxeOC7yapqvBtqfJBn80F3HwaDrY9oOCd2XmBatjVzZsyPDFqIz9TiIrV-o6RsJkltHO_K3TLPnpHNDv96S0kmt7B9JffOKXPSJht99t7ape3mYlED_LLAp5Tv9yfInvS5HJEFxdMoQp3NMq6GxVtq8hg6mAAl72tXpyuA3D8BmTyuDqT8hiuFJLV095BALOU0FALalYeTZJ6QqhPb06qyTv2oRken5KL1auo-HWkTv-mdF7NEswUGAriGX7kkjUmC6hHZb8voN3oJnBi9Qa6IqrKxKhBiR65OHIkRd3VBW0zgcBppQ5CjGfjzb1RU-H_AW6i3gvARXv0reHVJ-Kre5kdzqbfD7L8DCspc9BzeS73dnVR5vb3Aa5zhNT6tt1fw8uALePl78KIP8ErX8Kr34ZW0M7wk-Oqq3maXIF1SAd5v19u3b9TbjGH7-LkuvvEK3S_CVVOxwXQxFhs9DF5aaFPbHw4rv7R_0j8W4YUfPZuW92O2tJ75SjtKLGrLSfuNZy7XD22j3yt1xQcchTGM4tC2HiwzMinfCwOOMeuiv1SfOu7IYOPGpJnIiRKMXMFoJuPtofTWHz45_bnTYxftuN0e86t9ydu-9hAvTyUsravuMK66rCBu1uxYZSIT77b7EvI3M_Xgj4OW9wiak3oydZfrbg0O27LwtlA7xmslGE6nYLGU39zq1JEHtcr7SnDmUbYqzNUP-lCJxhOFHVG-aWGbYyk_hBzZ9hoCPR28IgABoDA0ZzZ-5-rzR2thQnbRhNVK3YKUj6JkwzUovA459l885Ml1"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "JSON-LD - JSON for Linked Data",
+      "link": "https://json-ld.org/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://json-ld.org/&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECBwQAQ",
+      "displayed_link": "https://json-ld.org",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3REc2essI55KA4QPV0JhPYo.png",
+      "snippet": "JSON-LD is a lightweight Linked Data format. It is easy for humans to read and write. It is based on the already successful JSON format.",
+      "snippet_highlighted_words": [
+        "JSON-LD is a lightweight Linked Data format"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD is a lightweight Linked Data format. It is easy for humans to read and write. It is based on the already successful JSON format.",
+          "source_info_link": "https://json-ld.org/",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3b_c877-Tgzuld5NDUSv0xE_E3Ywn54wJHqjSI1vANwu.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://json-ld.org/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fjson-ld.org%2F",
+      "source": "JSON-LD"
+    },
+    {
+      "position": 2,
+      "title": "Introduction to structured data markup in Google Search",
+      "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECCAQAQ",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3VBCmSLgB2wU5rfguTSi24g.png",
+      "snippet": "In general, Google recommends using JSON-LD for structured data if your site's setup allows it, as it's the easiest solution for website owners to implement and ...",
+      "snippet_highlighted_words": [
+        "Google recommends using JSON-LD for structured data"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How structured data works in...",
+            "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data#how-structured-data-works-in-google-search"
+          },
+          {
+            "title": "Structured data vocabulary...",
+            "link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data#structured-data-vocabulary-and-format"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "In general, Google recommends using JSON-LD for structured data if your site's setup allows it, as it's the easiest solution for website owners to implement and ...",
+          "source_info_link": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3T5ZnLK9m-c1_B2QpR-TFgXpcNnJZjLefJs6SdhZLQXg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Fappearance%2Fstructured-data%2Fintro-structured-data",
+      "source": "Google for Developers"
+    },
+    {
+      "position": 3,
+      "title": "What is JSON-LD?",
+      "link": "https://medium.com/fluree/what-is-json-ld-e6ddaf1611f7",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://medium.com/fluree/what-is-json-ld-e6ddaf1611f7&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECCoQAQ",
+      "displayed_link": "90+ likes · 2 years ago",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3S243lFhoJVweLD0-wp9ECE.png",
+      "snippet": "JSON-LD is a powerful way to represent linked data using JSON. It combines the simplicity of JSON with the capabilities of linked data.",
+      "snippet_highlighted_words": [
+        "JSON-LD"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD is a powerful way to represent linked data using JSON. It combines the simplicity of JSON with the capabilities of linked data.",
+          "source_info_link": "https://medium.com/fluree/what-is-json-ld-e6ddaf1611f7",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3bnlqUWYv8mwgMAOXEDLD7yqxIlZ-jUAgpIxo8SSljnj.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://medium.com/fluree/what-is-json-ld-e6ddaf1611f7&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmedium.com%2Ffluree%2Fwhat-is-json-ld-e6ddaf1611f7",
+      "missing": [
+        "Explain"
+      ],
+      "must_include": {
+        "word": "Explain",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=%22Explain%22+JSON-LD+structured+data&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ5t4CegQIPRAB"
+      },
+      "source": "Medium · Kevin Doubleday"
+    },
+    {
+      "position": 4,
+      "title": "What is JSON-LD? Definition + Explanation - Seobility Wiki",
+      "link": "https://www.seobility.net/en/wiki/JSON-LD",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.seobility.net/en/wiki/JSON-LD&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECCUQAQ",
+      "displayed_link": "https://www.seobility.net › ... › Wiki › Web Development",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3ds9ALgDmoBZxhm4IsRUpvI.png",
+      "snippet": "JSON-LD is a form of structured data used by SEOs and web developers to help search engines understand the information and different elements on a page.",
+      "snippet_highlighted_words": [
+        "JSON-LD is a form of structured data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD is a form of structured data used by SEOs and web developers to help search engines understand the information and different elements on a page.",
+          "source_info_link": "https://www.seobility.net/en/wiki/JSON-LD",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3QD5BQnUWUEC_01M68bs9RGnbGgkwdJ-y7KRmGWZwQJ8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.seobility.net/en/wiki/JSON-LD&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.seobility.net%2Fen%2Fwiki%2FJSON-LD",
+      "missing": [
+        "Explain"
+      ],
+      "must_include": {
+        "word": "Explain",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=%22Explain%22+JSON-LD+structured+data&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ5t4CegQIORAB"
+      },
+      "source": "Seobility"
+    },
+    {
+      "position": 5,
+      "title": "Introduction To JSON-LD",
+      "link": "https://linkeddatatools.com/introduction-json-ld/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://linkeddatatools.com/introduction-json-ld/&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECCgQAQ",
+      "displayed_link": "https://linkeddatatools.com › introduction-json-ld",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3QvZiD_a0MGdY80P1l55igM.png",
+      "snippet": "JSON-LD stands for JavaScript Object Notation for Linked Data and has been a W3C Standard since 2010. Structured data expressed in JSON-LD uses the familiar ...",
+      "snippet_highlighted_words": [
+        "JSON-LD stands for JavaScript Object Notation for Linked Data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD stands for JavaScript Object Notation for Linked Data and has been a W3C Standard since 2010. Structured data expressed in JSON-LD uses the familiar ...",
+          "source_info_link": "https://linkeddatatools.com/introduction-json-ld/",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3QdonybbV9ppjFbnlNHXLLCkrdAOUeKb79g1Z-1M3IGG.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://linkeddatatools.com/introduction-json-ld/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Flinkeddatatools.com%2Fintroduction-json-ld%2F",
+      "missing": [
+        "Explain"
+      ],
+      "must_include": {
+        "word": "Explain",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=%22Explain%22+JSON-LD+structured+data&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ5t4CegQIQRAB"
+      },
+      "source": "Linked Data Tools"
+    },
+    {
+      "position": 6,
+      "title": "A beginners guide to JSON-LD Schema for SEOs",
+      "link": "https://salt.agency/blog/json-ld-structured-data-beginners-guide-for-seos/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://salt.agency/blog/json-ld-structured-data-beginners-guide-for-seos/&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECCQQAQ",
+      "displayed_link": "https://salt.agency › Blog",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3dH3_MKjhh-y6IKfL-vvEjE.png",
+      "date": "Nov 25, 2022",
+      "snippet": "JSON-LD stands for JavaScript Object Notation for Linked Data, and it is Google's preferred format for implementing structured data. It sits ...",
+      "snippet_highlighted_words": [
+        "JSON-LD stands for JavaScript Object Notation for Linked Data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD stands for JavaScript Object Notation for Linked Data, and it is Google's preferred format for implementing structured data. It sits ...",
+          "source_info_link": "https://salt.agency/blog/json-ld-structured-data-beginners-guide-for-seos/",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3ccrHbXuRaQcHVhYUjiB5nl33ILPvrY1vyyHlKBvnErm.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://salt.agency/blog/json-ld-structured-data-beginners-guide-for-seos/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsalt.agency%2Fblog%2Fjson-ld-structured-data-beginners-guide-for-seos%2F",
+      "source": "SALT.agency"
+    },
+    {
+      "position": 7,
+      "title": "Structuring data with JSON-LD",
+      "link": "https://developers.datablist.com/docs/concepts/json-ld",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developers.datablist.com/docs/concepts/json-ld&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECCwQAQ",
+      "displayed_link": "https://developers.datablist.com › docs › concepts › json-ld",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3aPYgjqidnGc3BXEfUAFlE0.png",
+      "snippet": "JSON-LD is a standard to self describe data resources. This means you can decipher an object data type and the structure of its properties directly from the ...",
+      "snippet_highlighted_words": [
+        "JSON-LD is a standard to self describe data resources"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Json-Ld Concepts",
+            "link": "https://developers.datablist.com/docs/concepts/json-ld#:~:text=.-,JSON%2DLD%20Concepts"
+          },
+          {
+            "title": "@context And @base",
+            "link": "https://developers.datablist.com/docs/concepts/json-ld#:~:text=.-,%40context%20and%20%40base"
+          },
+          {
+            "title": "Json-Ld At Datablist",
+            "link": "https://developers.datablist.com/docs/concepts/json-ld#:~:text=.-,JSON%2DLD%20at%20Datablist"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD is a standard to self describe data resources. This means you can decipher an object data type and the structure of its properties directly from the ...",
+          "source_info_link": "https://developers.datablist.com/docs/concepts/json-ld",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3RJlQAs-vewC52NNUVwg-4RLSyeG-n45l-lzJvKt1uhH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developers.datablist.com/docs/concepts/json-ld&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevelopers.datablist.com%2Fdocs%2Fconcepts%2Fjson-ld",
+      "source": "Datablist"
+    },
+    {
+      "position": 8,
+      "title": "JSON-LD Best Practices",
+      "link": "https://w3c.github.io/json-ld-bp/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://w3c.github.io/json-ld-bp/&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECDoQAQ",
+      "displayed_link": "https://w3c.github.io › json-ld-bp",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3XgkMlyfspFFejYi4Xob4R4.png",
+      "date": "Nov 24, 2025",
+      "snippet": "JSON-LD [ JSON-LD ] is a lightweight Linked Data format. It is easy for humans to read and write. It is based on the already successful JSON ...",
+      "snippet_highlighted_words": [
+        "JSON-LD"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "2. Introduction",
+            "link": "https://w3c.github.io/json-ld-bp/#:~:text=2.%20Introduction,-This%20section%20is%20non%2Dnormative."
+          },
+          {
+            "title": "5. Data Documents",
+            "link": "https://w3c.github.io/json-ld-bp/#:~:text=5.%20Data%20Documents,-This%20section%20is%20non%2Dnormative."
+          },
+          {
+            "title": "6. Contexts",
+            "link": "https://w3c.github.io/json-ld-bp/#:~:text=6.%20Contexts,-This%20section%20is%20non%2Dnormative."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD [ JSON-LD ] is a lightweight Linked Data format. It is easy for humans to read and write. It is based on the already successful JSON ...",
+          "source_info_link": "https://w3c.github.io/json-ld-bp/",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3av2_zPVuug25UwfmNgzszvs15Waep5IXu-Gumeq2ehN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://w3c.github.io/json-ld-bp/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fw3c.github.io%2Fjson-ld-bp%2F",
+      "missing": [
+        "Explain"
+      ],
+      "must_include": {
+        "word": "Explain",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=%22Explain%22+JSON-LD+structured+data&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ5t4CegQIRhAB"
+      },
+      "source": "W3C"
+    },
+    {
+      "position": 9,
+      "title": "Guides: JSON-LD",
+      "link": "https://nextjs.org/docs/app/guides/json-ld",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nextjs.org/docs/app/guides/json-ld&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQFnoECCkQAQ",
+      "displayed_link": "https://nextjs.org › docs › app › guides › json-ld",
+      "favicon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3eU1ihB8TdAHPrOg0mn9z1w.png",
+      "date": "Sep 30, 2025",
+      "snippet": "JSON-LD is a format for structured data that can be used by search engines and AI to help them understand the structure of the page beyond ...",
+      "snippet_highlighted_words": [
+        "JSON-LD is a format for structured data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JSON-LD is a format for structured data that can be used by search engines and AI to help them understand the structure of the page beyond ...",
+          "source_info_link": "https://nextjs.org/docs/app/guides/json-ld",
+          "icon": "https://serpapi.com/searches/698cd461231ffe0a3be48571/images/2Kf2Sv4W48mSLUpRDJqJ3UdqrSrJEPKmuDJCPyBCVgtX-_CG9B20Efm6PWqEfVIw.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://nextjs.org/docs/app/guides/json-ld&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnextjs.org%2Fdocs%2Fapp%2Fguides%2Fjson-ld",
+      "source": "Next.js"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "JSON-LD examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=JSON-LD+examples&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAgmEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=JSON-LD+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "What is unstructured data",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+unstructured+data&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+unstructured+data"
+    },
+    {
+      "block_position": 1,
+      "query": "JSON-LD Validator",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=JSON-LD+Validator&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=JSON-LD+Validator"
+    },
+    {
+      "block_position": 1,
+      "query": "JSON-LD types",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=JSON-LD+types&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=JSON-LD+types"
+    },
+    {
+      "block_position": 1,
+      "query": "JSON-LD Playground",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=JSON-LD+Playground&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=JSON-LD+Playground"
+    },
+    {
+      "block_position": 1,
+      "query": "JSON-LD Generator",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=JSON-LD+Generator&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=JSON-LD+Generator"
+    },
+    {
+      "block_position": 1,
+      "query": "JSON-LD nextjs",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=JSON-LD+nextjs&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=JSON-LD+nextjs"
+    },
+    {
+      "block_position": 1,
+      "query": "JSON-LD website",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=JSON-LD+website&sa=X&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=JSON-LD+website"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=10&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8NMDegQIDRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=10&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAE",
+      "3": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=20&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAG",
+      "4": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=30&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAI",
+      "5": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=40&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAK",
+      "6": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=50&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAM",
+      "7": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=60&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAO",
+      "8": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=70&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAQ",
+      "9": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=80&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAS",
+      "10": "https://www.google.com/search?q=Explain+JSON-LD+structured+data&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=ZtSMaa69HtaehbIPkMrEqAU&start=90&sa=N&sstk=Af77f_dZEOskBRoSndUvkyHacfTE1ArkRqn-0DMFI9GlrQPbEf3C7ytdUw8nHgMJh9SlvmzAI7UEvavg0-Okmf73D6myTMBgsuyG9w&ved=2ahUKEwiuiOSfktKSAxVWT0EAHRAlEVUQ8tMDegQIDRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Explain+JSON-LD+structured+data&start=90"
+    }
+  }
+}

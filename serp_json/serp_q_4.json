@@ -1,0 +1,304 @@
+{
+  "search_metadata": {
+    "id": "698cd2fa3f79e861e9f02144",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/0hU9uXJEBUJWMDXZ5pdn-Q/698cd2fa3f79e861e9f02144.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/0hU9uXJEBUJWMDXZ5pdn-Q/698cd2fa3f79e861e9f02144.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:30 UTC",
+    "processed_at": "2026-02-11 19:05:30 UTC",
+    "google_url": "https://www.google.com/search?q=headquarters+address+of+SAP&oq=headquarters+address+of+SAP&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/0hU9uXJEBUJWMDXZ5pdn-Q/698cd2fa3f79e861e9f02144.html",
+    "total_time_taken": 1.81
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "headquarters address of SAP",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "headquarters address of SAP",
+    "total_results": 24200000,
+    "time_taken_displayed": 0.47,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Where is the company SAP based?",
+      "type": "featured_snippet",
+      "snippet": "SAP SE (/ˌɛs.eɪˈpiː/; German pronunciation: [ɛsʔaːˈpeː]) is a German multinational software company based in Walldorf, Baden-Württemberg, Germany that is the world's largest vendor of enterprise software.",
+      "title": "Walldorf",
+      "link": "https://en.wikipedia.org/wiki/SAP#:~:text=SAP%20SE%20(%2F%CB%8C%C9%9Bs,largest%20vendor%20of%20enterprise%20software.",
+      "displayed_link": "https://en.wikipedia.org › wiki › SAP",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiV2hlcmUgaXMgdGhlIGNvbXBhbnkgU0FQIGJhc2VkPyIsImxrIjoiR2g1M2FHVnlaU0JwY3lCMGFHVWdZMjl0Y0dGdWVTQnpZWEFnWW1GelpXUSIsImJzIjoiYy1OeTQ1SVB6MGd0U2xYSUxGWW95VWhWU003UExVak1xMVFJZGd4UVNFb3NUazJ4bDNoWGI2UWdKVmVPVFZWeFlnRkVGVmNBbDRwbk1WaFhUbUpsWmw2NlFuNWFta0pxYmtGT2ZtVnFhckZDWnA2Q2tZR1JxYjNFWEQwalZTbGxvREVncmZpVWNybHdxYUM0TEMtMUhHeC1jbUp1UVdteFFrNS1jbUlKeUhuOUprYVNVdUlnNDBBcWtHVXo4X080OUxpa3dqUHlZV1k0dV9vRGJRTWJFeHJzYUNfeFdOT0lWNG9icExlME9GRWhPVFZmZ0JFQSIsImlkIjoiZmNfLTlLTWFiaXNGdU9tbXRrUHFfN0dnQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiV2hlcmUgaXMgdGhlIGNvbXBhbnkgU0FQIGJhc2VkPyIsImxrIjoiR2g1M2FHVnlaU0JwY3lCMGFHVWdZMjl0Y0dGdWVTQnpZWEFnWW1GelpXUSIsImJzIjoiYy1OeTQ1SVB6MGd0U2xYSUxGWW95VWhWU003UExVak1xMVFJZGd4UVNFb3NUazJ4bDNoWGI2UWdKVmVPVFZWeFlnRkVGVmNBbDRwbk1WaFhUbUpsWmw2NlFuNWFta0pxYmtGT2ZtVnFhckZDWnA2Q2tZR1JxYjNFWEQwalZTbGxvREVncmZpVWNybHdxYUM0TEMtMUhHeC1jbUp1UVdteFFrNS1jbUlKeUhuOUprYVNVdUlnNDBBcWtHVXo4X080OUxpa3dqUHlZV1k0dV9vRGJRTWJFeHJzYUNfeFdOT0lWNG9icExlME9GRWhPVFZmZ0JFQSIsImlkIjoiZmNfLTlLTWFiaXNGdU9tbXRrUHFfN0dnQThfMSJ9"
+    },
+    {
+      "question": "Is SAP laying off employees in 2025?",
+      "type": "featured_snippet",
+      "snippet": "The company did what it promised, said Greyhound Research chief analyst Sanchit Vir Gogia: It wrapped up its restructuring plan, affecting 10,000 employees, by early 2025, kept headcount steady, and delivered strong financial results.",
+      "title": "SAP employees' trust in leadership has diminished since the restructuring",
+      "date": "Dec 3, 2025",
+      "link": "https://www.cio.com/article/4100056/sap-employees-trust-in-leadership-has-diminished-since-the-restructuring.html#:~:text=The%20company%20did%20what%20it,and%20delivered%20strong%20financial%20results.",
+      "displayed_link": "https://www.cio.com › article › sap-employees-trust-in-le...",
+      "source_logo": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/Fn0BLZhJVHE3ZUx5n7MkDqBN7wLaGZcdrN8RlDj4lgo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiSXMgU0FQIGxheWluZyBvZmYgZW1wbG95ZWVzIGluIDIwMjU/IiwibGsiOiJHaU5wY3lCellYQWdiR0Y1YVc1bklHOW1aaUJsYlhCc2IzbGxaWE1nYVc0Z01qQXlOUSIsImJzIjoiYy1OeTQ1SVB6MGd0U2xYSUxGWW95VWhWU003UExVak1xMVFJZGd4UVNFb3NUazJ4bDNoWGI2UWdKVmVPVFZWeFlnRkVGVmNBbDRwbk1WaFhUbUpsWmw2NlFuNWFta0pxYmtGT2ZtVnFhckZDWnA2Q2tZR1JxYjNFWEQwalZTbGxvREVncmZpVWNybHdxYUM0TEMtMUhHeC1jbUp1UVdteFFrNS1jbUlKeUhuOUprYVNVdUlnNDBBcWtHVXo4X080OUxpa3dqUHlZV1k0dV9vRGJRTWJFeHJzYUNfeFdOT0lWNG9icExlME9GRWhPVFZmZ0JFQSIsImlkIjoiZmNfLTlLTWFiaXNGdU9tbXRrUHFfN0dnQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiSXMgU0FQIGxheWluZyBvZmYgZW1wbG95ZWVzIGluIDIwMjU%2FIiwibGsiOiJHaU5wY3lCellYQWdiR0Y1YVc1bklHOW1aaUJsYlhCc2IzbGxaWE1nYVc0Z01qQXlOUSIsImJzIjoiYy1OeTQ1SVB6MGd0U2xYSUxGWW95VWhWU003UExVak1xMVFJZGd4UVNFb3NUazJ4bDNoWGI2UWdKVmVPVFZWeFlnRkVGVmNBbDRwbk1WaFhUbUpsWmw2NlFuNWFta0pxYmtGT2ZtVnFhckZDWnA2Q2tZR1JxYjNFWEQwalZTbGxvREVncmZpVWNybHdxYUM0TEMtMUhHeC1jbUp1UVdteFFrNS1jbUlKeUhuOUprYVNVdUlnNDBBcWtHVXo4X080OUxpa3dqUHlZV1k0dV9vRGJRTWJFeHJzYUNfeFdOT0lWNG9icExlME9GRWhPVFZmZ0JFQSIsImlkIjoiZmNfLTlLTWFiaXNGdU9tbXRrUHFfN0dnQThfMSJ9"
+    },
+    {
+      "question": "Where is the new SAP campus located?",
+      "type": "featured_snippet",
+      "snippet": "SAP opened its new campus in Bengaluru on Tuesday, marking it as the company's second-largest R&D hub outside its headquarters in Germany. The India Innovation Park, as it is called, is located in Devanahalli, in the northern part of the city, close to Bengaluru's international airport.",
+      "title": "Devanahalli",
+      "date": "Aug 10, 2025",
+      "link": "https://indianexpress.com/article/technology/tech-news-technology/sap-new-campus-bengaluru-second-largest-hub-10171208/#:~:text=SAP%20opened%20its%20new%20campus,close%20to%20Bengaluru's%20international%20airport.",
+      "displayed_link": "https://indianexpress.com › article › tech-news-technology",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-_GEbAxEn3F-i5ONMzujMPo4uuTZzVGp9GPROB_vZcQ&s",
+      "source_logo": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/Fn0BLZhJVHE3ZUx5n7MkDjOWDw8_ZCwKQaZjSADoUXk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiV2hlcmUgaXMgdGhlIG5ldyBTQVAgY2FtcHVzIGxvY2F0ZWQ/IiwibGsiOiJHaGR6WVhBZ2JtVjNJR05oYlhCMWN5QnNiMk5oZEdsdmJnIiwiYnMiOiJjLU55NDVJUHowZ3RTbFhJTEZZb3lVaFZTTTdQTFVqTXExUUlkZ3hRU0Vvc1RrMnhsM2hYYjZRZ0pWZU9UVlZ4WWdGRUZWY0FsNHBuTVZoWFRtSmxabDY2UW41YW1rSnFia0ZPZm1WcWFyRkNacDZDa1lHUnFiM0VYRDBqVlNsbG9ERWdyZmlVY3Jsd3FhQzRMQy0xSEd4LWNtSnVRV214UWs1LWNtSUp5SG45SmthU1V1SWc0MEFxa0dVejhfTzQ5TGlrd2pQeVlXWTR1X29EYlFNYkV4cnNhQ194V05PSVY0b2JwTGUwT0ZFaE9UVmZnQkVBIiwiaWQiOiJmY18tOUtNYWJpc0Z1T21tdGtQcV83R2dBOF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiV2hlcmUgaXMgdGhlIG5ldyBTQVAgY2FtcHVzIGxvY2F0ZWQ%2FIiwibGsiOiJHaGR6WVhBZ2JtVjNJR05oYlhCMWN5QnNiMk5oZEdsdmJnIiwiYnMiOiJjLU55NDVJUHowZ3RTbFhJTEZZb3lVaFZTTTdQTFVqTXExUUlkZ3hRU0Vvc1RrMnhsM2hYYjZRZ0pWZU9UVlZ4WWdGRUZWY0FsNHBuTVZoWFRtSmxabDY2UW41YW1rSnFia0ZPZm1WcWFyRkNacDZDa1lHUnFiM0VYRDBqVlNsbG9ERWdyZmlVY3Jsd3FhQzRMQy0xSEd4LWNtSnVRV214UWs1LWNtSUp5SG45SmthU1V1SWc0MEFxa0dVejhfTzQ5TGlrd2pQeVlXWTR1X29EYlFNYkV4cnNhQ194V05PSVY0b2JwTGUwT0ZFaE9UVmZnQkVBIiwiaWQiOiJmY18tOUtNYWJpc0Z1T21tdGtQcV83R2dBOF8xIn0%3D"
+    },
+    {
+      "question": "Who is the CEO of SAP USA?",
+      "type": "featured_snippet",
+      "snippet": "Christian Klein is Chief Executive Officer and chairman of the Executive Board of SAP SE. In his role, Klein holds the overall responsibility for the corporate strategic direction, management, and performance of SAP.",
+      "title": "Christian Klein",
+      "link": "https://www.sap.com/about/company/leadership/christian-klein.html#:~:text=Christian%20Klein%20is%20Chief%20Executive,management%2C%20and%20performance%20of%20SAP.",
+      "displayed_link": "https://www.sap.com › about › company › leadership › c...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa57agwE05SSeJZCTkQMCW5XUgmTJdvLbIIHAeIfb2mA&s",
+      "source_logo": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/Fn0BLZhJVHE3ZUx5n7MkDku5s8x19NkEtxK9pi_cLNU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiV2hvIGlzIHRoZSBDRU8gb2YgU0FQIFVTQT8iLCJsayI6IkdndHpZWEFnZFhOaElHTmxidyIsImJzIjoiYy1OeTQ1SVB6MGd0U2xYSUxGWW95VWhWU003UExVak1xMVFJZGd4UVNFb3NUazJ4bDNoWGI2UWdKVmVPVFZWeFlnRkVGVmNBbDRwbk1WaFhUbUpsWmw2NlFuNWFta0pxYmtGT2ZtVnFhckZDWnA2Q2tZR1JxYjNFWEQwalZTbGxvREVncmZpVWNybHdxYUM0TEMtMUhHeC1jbUp1UVdteFFrNS1jbUlKeUhuOUprYVNVdUlnNDBBcWtHVXo4X080OUxpa3dqUHlZV1k0dV9vRGJRTWJFeHJzYUNfeFdOT0lWNG9icExlME9GRWhPVFZmZ0JFQSIsImlkIjoiZmNfLTlLTWFiaXNGdU9tbXRrUHFfN0dnQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2FWZHdNVk54WDE5R2MyOVlZakZ5ZFdKTVEyMUpjSGt4UzI1RVJrUm5iWGxuY1dkaU5sb3lOa2RqZFY5TFlWbGhiVGhKUTFwSU56WlhiMjV4YjBoMmMwbHZRbWgxYVRrMVdVODBWbk0yUjBGNE1IRXpWMTlYYnpaVlp4SVhMVGxMVFdGaWFYTkdkVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlVwaVRIWXhaVFIyTjNsRFdUSjZjMkkzTkV4eE5tZDRTMUl4TUVFIiwiZmN2IjoiMyIsImVpIjoiLTlLTWFiaXNGdU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNodG9aV0ZrY1hWaGNuUmxjbk1nWVdSa2NtVnpjeUJ2WmlCellYQVFBSDJXUVE4XyIsInF1ZXN0aW9uIjoiV2hvIGlzIHRoZSBDRU8gb2YgU0FQIFVTQT8iLCJsayI6IkdndHpZWEFnZFhOaElHTmxidyIsImJzIjoiYy1OeTQ1SVB6MGd0U2xYSUxGWW95VWhWU003UExVak1xMVFJZGd4UVNFb3NUazJ4bDNoWGI2UWdKVmVPVFZWeFlnRkVGVmNBbDRwbk1WaFhUbUpsWmw2NlFuNWFta0pxYmtGT2ZtVnFhckZDWnA2Q2tZR1JxYjNFWEQwalZTbGxvREVncmZpVWNybHdxYUM0TEMtMUhHeC1jbUp1UVdteFFrNS1jbUlKeUhuOUprYVNVdUlnNDBBcWtHVXo4X080OUxpa3dqUHlZV1k0dV9vRGJRTWJFeHJzYUNfeFdOT0lWNG9icExlME9GRWhPVFZmZ0JFQSIsImlkIjoiZmNfLTlLTWFiaXNGdU9tbXRrUHFfN0dnQThfMSJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "i8jhDXicxZTbjqpIFIav50GGm94KeOjWTsikQKBRUWlPrTeEQ1kgIEqp6L7b7zI380rzNFMgKtjak04mmWUsilqr_lWHj_XrT99deX__9pez3a7xK03HcVxGYYh8WLbCgDbwcWXRi9DHkeX8cdxzVcrCHENBlys1O6phulja9YNg6w02-ouMQINKp3C6aWC4JIqHJaZ1mjTe79UWeSnjMlyVFcYYdb2dsRQb5QrDNst92ghIAPjPTSR_RSGNJACh6OLJX0vbB6aJ6RReyQ8KZ9WzySRBmqRzkurcUxJIpmSeh0A80Cv8T-3sQrexw1wqPgkT207yogBNuY29u_qTonTfeTeneN5QLRv4nOgaq2adMNFvNcDlNPon7VPWFgKeIoLsvEj7hlSr1RffNfDAeBHwMoDDt4PwKCQ1aSqNJoghkrSNCDMMbUbkwdKu5VhpJ8IJSsKoyYQiHk_MUFv1B3C80rbHujPbjTys28-GRlsmifNDw4a27ujMjxRaC1-oxXlqg0ZJXs-OtckuLnfLPHtBNr384pGSndzC9pU9uqdUpE0O-qL-Fift-hpRA7yb41PMzvsOsmd_ZidkQf428lCns4aF4dYtNVkODcyAnPXVwu0KINMnIJOfpwEx-8Ll3CbV5PSQQCKlJBUCakHhbKkSUjQSe15V2qmf3OgkSj60Xg0ckpE20RXS1MlG0wWGAijCL183jckGlROy37bxv_hFcGb0Brk8qvLGdKcT1J3AWluLGlJv1Z1VfvqA7Y60DM0wML9RUa3_A95cvRWEz_BqX8GricJX9Ta7mmu9fU_fOyDnzEzL4L3W2_jsylZzhXd4gXd4t94W4OXBF_Dyj-BFn-AVi_Aqj-EV1Qu8JPmyUG_TjyBZUg7eb9fbj2_U25RheHoUi-9uiR4WYeljH7uWV-of63tfiNgpXpZ6JRg19yvwuQgvgu2rYfs_dNd-5Svt7dGmNpwDDXuzM6ItjPCTYdsRxPgpXDwNwYAK_CjkGKOm1CPdGRzHO28oTVaz6mA_GM6NijDeNL1utwvq72DZG89892M89OYmnsmd-qB0mPbl0dSUQvMgsg5k1QCuxz05lnsvh-V0Ir1V3j_acDtRVU9j57NBz9_PN_DN5T2vq7w4DR5XGTirLTGWGWjFynHCzGMfzEG6LsxVjM58ahr75xeVCgwbQ46lgsjiyKHXEOhpYIqABQCFLUOHeM_VzWd7YVjsomlVK3XbogK0Pa65GkvhVcSx_wCVWsTA",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=i8jhDXicxZTbjqpIFIav50GGm94KeOjWTsikQKBRUWlPrTeEQ1kgIEqp6L7b7zI380rzNFMgKtjak04mmWUsilqr_lWHj_XrT99deX__9pez3a7xK03HcVxGYYh8WLbCgDbwcWXRi9DHkeX8cdxzVcrCHENBlys1O6phulja9YNg6w02-ouMQINKp3C6aWC4JIqHJaZ1mjTe79UWeSnjMlyVFcYYdb2dsRQb5QrDNst92ghIAPjPTSR_RSGNJACh6OLJX0vbB6aJ6RReyQ8KZ9WzySRBmqRzkurcUxJIpmSeh0A80Cv8T-3sQrexw1wqPgkT207yogBNuY29u_qTonTfeTeneN5QLRv4nOgaq2adMNFvNcDlNPon7VPWFgKeIoLsvEj7hlSr1RffNfDAeBHwMoDDt4PwKCQ1aSqNJoghkrSNCDMMbUbkwdKu5VhpJ8IJSsKoyYQiHk_MUFv1B3C80rbHujPbjTys28-GRlsmifNDw4a27ujMjxRaC1-oxXlqg0ZJXs-OtckuLnfLPHtBNr384pGSndzC9pU9uqdUpE0O-qL-Fift-hpRA7yb41PMzvsOsmd_ZidkQf428lCns4aF4dYtNVkODcyAnPXVwu0KINMnIJOfpwEx-8Ll3CbV5PSQQCKlJBUCakHhbKkSUjQSe15V2qmf3OgkSj60Xg0ckpE20RXS1MlG0wWGAijCL183jckGlROy37bxv_hFcGb0Brk8qvLGdKcT1J3AWluLGlJv1Z1VfvqA7Y60DM0wML9RUa3_A95cvRWEz_BqX8GricJX9Ta7mmu9fU_fOyDnzEzL4L3W2_jsylZzhXd4gXd4t94W4OXBF_Dyj-BFn-AVi_Aqj-EV1Qu8JPmyUG_TjyBZUg7eb9fbj2_U25RheHoUi-9uiR4WYeljH7uWV-of63tfiNgpXpZ6JRg19yvwuQgvgu2rYfs_dNd-5Svt7dGmNpwDDXuzM6ItjPCTYdsRxPgpXDwNwYAK_CjkGKOm1CPdGRzHO28oTVaz6mA_GM6NijDeNL1utwvq72DZG89892M89OYmnsmd-qB0mPbl0dSUQvMgsg5k1QCuxz05lnsvh-V0Ir1V3j_acDtRVU9j57NBz9_PN_DN5T2vq7w4DR5XGTirLTGWGWjFynHCzGMfzEG6LsxVjM58ahr75xeVCgwbQ46lgsjiyKHXEOhpYIqABQCFLUOHeM_VzWd7YVjsomlVK3XbogK0Pa65GkvhVcSx_wCVWsTA"
+  },
+  "answer_box": {
+    "type": "organic_result",
+    "title": "SAP › Headquarters",
+    "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SAP&stick=H4sIAAAAAAAAAONgFuLUz9U3MCxIM8lRQjAfMZpwC7z8cU9YSnvSmpPXGFW5uIIz8std80oySyqFxLnYoCxeKW4uhC6eRazMwY4BAFQ0zGBVAAAA&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ_coHKAF6BAgqEAM",
+    "answer": "Walldorf, Germany",
+    "thumbnail": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/Jeq-3OJ2ksWS19hZWkxOwQlYK1DvLrny400kAuiQJXA.jpeg"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "United States | Worldwide Office Locations",
+      "link": "https://www.sap.com/about/company/office-locations/usa.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sap.com/about/company/office-locations/usa.html&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDAQAQ",
+      "displayed_link": "https://www.sap.com › ... › Worldwide Office Locations",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhbfTiDKRYdb1IPNdTYRI0eM.png",
+      "snippet": "SAP United States Headquarters SAP America, Inc. 3999 West Chester Pike Newtown Square, PA 19073 USA Phone: +1-610-661-1000 Web: United States",
+      "snippet_highlighted_words": [
+        "3999 West Chester Pike Newtown Square, PA 19073"
+      ],
+      "source": "SAP"
+    },
+    {
+      "position": 2,
+      "title": "SAP America Headquarters - Office Location & Address",
+      "link": "https://salestools.io/en/report/sap-america-headquarters",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://salestools.io/en/report/sap-america-headquarters&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDMQAQ",
+      "displayed_link": "https://salestools.io › report › sap-america-headquarters",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhfqinwrHvDtmdp6sUhiYWLo.png",
+      "snippet": "Located at 3999 West Chester Pike, Newtown Square, PA 19073, the headquarters is easily accessible via multiple transportation options including public transit, ...",
+      "snippet_highlighted_words": [
+        "3999 West Chester Pike, Newtown Square, PA 19073"
+      ],
+      "source": "SalesTools AI"
+    },
+    {
+      "position": 3,
+      "title": "Worldwide Office Locations",
+      "link": "https://www.sap.com/about/company/office-locations.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sap.com/about/company/office-locations.html&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDIQAQ",
+      "displayed_link": "https://www.sap.com › ... › Company Information",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhZPOmatvTbLDn3JhOwrGp20.png",
+      "snippet": "Find one of our office locations in more than 78 countries and on most continents. Worldwide Office Directory",
+      "snippet_highlighted_words": [
+        "office",
+        "Office"
+      ],
+      "source": "SAP"
+    },
+    {
+      "position": 4,
+      "title": "Where is SAP's Headquarters? Main Office Location and ...",
+      "link": "https://www.clay.com/dossier/sap-headquarters-office-locations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.clay.com/dossier/sap-headquarters-office-locations&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDcQAQ",
+      "displayed_link": "https://www.clay.com › dossier › sap-headquarters-offic...",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4Whe4Iu0vE8qR-jrvxPAqdrO8.png",
+      "date": "Nov 29, 2024",
+      "snippet": "The main headquarters of SAP is located at Dietmar-Hopp-Allee 16 in Walldorf, Germany. This facility serves as the primary administrative center ...",
+      "snippet_highlighted_words": [
+        "Dietmar-Hopp-Allee 16 in Walldorf, Germany"
+      ],
+      "source": "Clay"
+    },
+    {
+      "position": 5,
+      "title": "SAP Headquarters",
+      "link": "https://salestools.io/en/report/sap-headquarters",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://salestools.io/en/report/sap-headquarters&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDEQAQ",
+      "displayed_link": "https://salestools.io › report › sap-headquarters",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4Whd6uGzXLT-xQVFDqTDHg0mI.png",
+      "date": "Oct 4, 2025",
+      "snippet": "Located at 3999 West Chester Pike, Newtown Square, PA 19073, the headquarters is easily accessible via multiple transportation options including ...",
+      "snippet_highlighted_words": [
+        "3999 West Chester Pike, Newtown Square, PA 19073"
+      ],
+      "source": "SalesTools AI"
+    },
+    {
+      "position": 6,
+      "title": "SAP SE Locations - Headquarters & Offices - GlobalData",
+      "link": "https://www.globaldata.com/company-profile/sap-se/locations/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.globaldata.com/company-profile/sap-se/locations/&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECC8QAQ",
+      "displayed_link": "https://www.globaldata.com › All Companies",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhaRk1ky1RrvtDnDsw-wAyJs.png",
+      "snippet": "Head Office. SAP SE Country. Germany. Address. Dietmar-Hopp-Allee 16, Walldorf, Baden-Wurttemberg, 69190. Phone Number. 49 6227 747474. Website. www.sap.com ...",
+      "snippet_highlighted_words": [
+        "Dietmar-Hopp-Allee 16, Walldorf, Baden-Wurttemberg, 69190"
+      ],
+      "source": "globaldata.com"
+    },
+    {
+      "position": 7,
+      "title": "Company Information | About SAP SE",
+      "link": "https://www.sap.com/about/company.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sap.com/about/company.html&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECFUQAQ",
+      "displayed_link": "https://www.sap.com › about › company",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhWj8zXel8BxmF7Bl_qjX0-0.png",
+      "snippet": "+1-800-872-1727 · Call offline. SAP can call you to discuss any questions you have. · Chat Offline. Get live help and chat with an SAP representative. · Contact us.",
+      "snippet_highlighted_words": [
+        "1"
+      ],
+      "source": "SAP"
+    },
+    {
+      "position": 8,
+      "title": "SAP",
+      "link": "https://en.wikipedia.org/wiki/SAP",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/SAP&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDYQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › SAP",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhVyM5nQY_YjesQ2kN8-kSaE.png",
+      "snippet": "SAP SE is a German multinational software company based in Walldorf, Baden-Württemberg, Germany that is the world's largest vendor of enterprise software.",
+      "snippet_highlighted_words": [
+        "Walldorf, Baden-Württemberg, Germany"
+      ],
+      "source": "Wikipedia"
+    },
+    {
+      "position": 9,
+      "title": "Why is SAP North America headquartered in Newtown ...",
+      "link": "https://technical.ly/startups/sap-headquarters-newtown-square-philadelphia-delaware-county/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://technical.ly/startups/sap-headquarters-newtown-square-philadelphia-delaware-county/&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDQQAQ",
+      "displayed_link": "https://technical.ly › startups › sap-headquarters-newtow...",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhfElEBHnfIBKBDex_eMJ19U.png",
+      "date": "Mar 16, 2015",
+      "snippet": "SAP's North American headquarters in Newtown Square, Pa. The reason why the third ...",
+      "snippet_highlighted_words": [
+        "SAP's",
+        "headquarters"
+      ],
+      "source": "Technical.ly"
+    },
+    {
+      "position": 10,
+      "title": "SAP Americas Headquarters",
+      "link": "https://www.fxcollaborative.com/projects/6/sap-americas-headquarters",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.fxcollaborative.com/projects/6/sap-americas-headquarters&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQFnoECDUQAQ",
+      "displayed_link": "https://www.fxcollaborative.com › projects › sap-ameri...",
+      "favicon": "https://serpapi.com/searches/698cd2fa3f79e861e9f02144/images/8tYvCUtPheibNIApPZ4WhY_jzoZLUbVXazBLW3K05tk.png",
+      "snippet": "SAP Americas Headquarters ; Location: Newtown Square, PA ; Client: SAP Americas ; Completion: 2009 ; Area: 425,000 GSF / 40,000 GSM, 210,000 GSF (Phase 1) ...",
+      "snippet_highlighted_words": [
+        "SAP Americas Headquarters"
+      ],
+      "source": "FXCollaborative"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "SAP America headquarters address",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SAP+America+headquarters+address&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+America+headquarters+address"
+    },
+    {
+      "block_position": 1,
+      "query": "Headquarters address of sap usa",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Headquarters+address+of+sap+usa&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Headquarters+address+of+sap+usa"
+    },
+    {
+      "block_position": 1,
+      "query": "Headquarters address of sap near me",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Headquarters+address+of+sap+near+me&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Headquarters+address+of+sap+near+me"
+    },
+    {
+      "block_position": 1,
+      "query": "Headquarters address of sap california",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Headquarters+address+of+sap+california&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Headquarters+address+of+sap+california"
+    },
+    {
+      "block_position": 1,
+      "query": "Headquarters address of sap texas",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Headquarters+address+of+sap+texas&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Headquarters+address+of+sap+texas"
+    },
+    {
+      "block_position": 1,
+      "query": "SAP America address Newtown Square",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SAP+America+address+Newtown+Square&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+America+address+Newtown+Square"
+    },
+    {
+      "block_position": 1,
+      "query": "Headquarters address of sap georgia",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Headquarters+address+of+sap+georgia&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Headquarters+address+of+sap+georgia"
+    },
+    {
+      "block_position": 1,
+      "query": "SAP office locations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SAP+office+locations&sa=X&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+office+locations"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=10&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=10&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=20&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=30&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=40&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=50&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=60&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=70&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=80&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=headquarters+address+of+SAP&sca_esv=5b6dfac1f9c325dc&ei=-9KMabisFuOmmtkPq_7GgA8&start=90&sa=N&sstk=Af77f_dTjIzakSrvZT5iRQmN5Ua80G8ZBY3bmsIsvA_8Lbe9eNtFguu-Iz-ZEKL7N5JbcAHT1O6TLtKNCpDUGAQljl7j86ulTEwbvQ&ved=2ahUKEwj4ldDykNKSAxVjkyYFHSu_EfAQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=headquarters+address+of+SAP&start=90"
+    }
+  }
+}

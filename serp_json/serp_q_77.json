@@ -1,0 +1,322 @@
+{
+  "search_metadata": {
+    "id": "698cd18370e9d093c8cc22b2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/n5KN2UD2ByItmurLM-jpXA/698cd18370e9d093c8cc22b2.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/n5KN2UD2ByItmurLM-jpXA/698cd18370e9d093c8cc22b2.json_with_pixel_position",
+    "created_at": "2026-02-11 18:59:15 UTC",
+    "processed_at": "2026-02-11 18:59:15 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&oq=Recent+announcement+from+Microsoft+2025&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/n5KN2UD2ByItmurLM-jpXA/698cd18370e9d093c8cc22b2.html",
+    "total_time_taken": 1.0
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent announcement from Microsoft 2025",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent announcement from Microsoft 2025",
+    "total_results": 195000000,
+    "time_taken_displayed": 0.45,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Microsoft Ignite 2025: Announcements and New Ways of ...",
+      "link": "https://www.youtube.com/watch?v=R56YVCtyiaU",
+      "thumbnail": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/GcE-kLh4hAKh_aY92Pg7YG8Xx_yUbq1XDcOGiG8q2D8.jpeg",
+      "channel": "Lisa Crosbie",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Power Platform Community Conference 2025 | Keynote | Day ...",
+      "link": "https://www.youtube.com/watch?v=9Srv_n-aYD8",
+      "thumbnail": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/s9JxarOlMFrrf_i_SXNLkga65RHdqNzQgmMxCI3Z_YM.jpeg",
+      "channel": "Microsoft Power Platform",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Microsoft Ignite 2025: Azure Storage innovations with the next ...",
+      "link": "https://www.youtube.com/watch?v=mYYfnTZKKpE",
+      "thumbnail": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/uZ1_wcE2Q_OPSYq4JDqzz1u0HqVjTJ3h9i8owGHJ3ZM.jpeg",
+      "channel": "Microsoft Azure",
+      "platform": "YouTube"
+    },
+    {
+      "position": 4,
+      "title": "What's New & Cool in Microsoft 365 - December 2025",
+      "link": "https://www.youtube.com/watch?v=6MZYptDGx8w",
+      "thumbnail": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/eWQF7-fpXg7GXZtLh7PjlInfcKzNcRkKRMLsyz71vrs.jpeg",
+      "channel": "Andy Malone MVP",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is happening with Microsoft in 2025?",
+      "type": "featured_snippet",
+      "snippet": "Windows 10 has reached the end of support on October 14, 2025. At this point technical assistance, feature updates and security updates is no longer provided. If you have devices running Windows 10, we recommend upgrading them to Windows 11, a more modern, secure, and highly efficient computing experience.",
+      "title": "Windows 10 support has ended on October 14, 2025",
+      "link": "https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281#:~:text=Windows%2010%20has%20reached%20the,and%20highly%20efficient%20computing%20experience.",
+      "displayed_link": "https://support.microsoft.com › en-us › windows › wind...",
+      "source_logo": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/Flgem0M6JY_Fyy2IwfHPsT_ZaN7qRM4pRDphkQ6u10Q.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQgaXMgaGFwcGVuaW5nIHdpdGggTWljcm9zb2Z0IGluIDIwMjU/IiwibGsiOiJHaWgzYUdGMElHbHpJR2hoY0hCbGJtbHVaeUIzYVhSb0lHMXBZM0p2YzI5bWRDQnBiaUF5TURJMSIsImJzIjoiYy1PSzR0SU16MGdzVWNnc1ZzaElMQ2hJemN2TVMxY296eXpKVVBETlRDN0tMODVQQThybEtSZ1pHSm5hUzF4bE5kS1MwaWpIcmo0WFhUMVhCcGNCekd5NFllckZDa21aNmVtcHhTVUtSYW5KcVhrbENvbDVlZm1sZWNtcHVVQ092Y1Q3VUNOREtYMllGYm5FYWVNSzRsS0YyWlNYV2c1eUFNTDFfbWxwbWNtcFVCXzBaeHVwU2FtVW82cEZ1RHdmb1piTGowc1paS1k2RmlORFVoTnppNkVtUHJZelVwRlNLa2RSaVRDd0JLNVNnQkVBIiwiaWQiOiJmY19oTkdNYVpxV0R0U0o2ZGtQaU82MjZRa18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQgaXMgaGFwcGVuaW5nIHdpdGggTWljcm9zb2Z0IGluIDIwMjU%2FIiwibGsiOiJHaWgzYUdGMElHbHpJR2hoY0hCbGJtbHVaeUIzYVhSb0lHMXBZM0p2YzI5bWRDQnBiaUF5TURJMSIsImJzIjoiYy1PSzR0SU16MGdzVWNnc1ZzaElMQ2hJemN2TVMxY296eXpKVVBETlRDN0tMODVQQThybEtSZ1pHSm5hUzF4bE5kS1MwaWpIcmo0WFhUMVhCcGNCekd5NFllckZDa21aNmVtcHhTVUtSYW5KcVhrbENvbDVlZm1sZWNtcHVVQ092Y1Q3VUNOREtYMllGYm5FYWVNSzRsS0YyWlNYV2c1eUFNTDFfbWxwbWNtcFVCXzBaeHVwU2FtVW82cEZ1RHdmb1piTGowc1paS1k2RmlORFVoTnppNkVtUHJZelVwRlNLa2RSaVRDd0JLNVNnQkVBIiwiaWQiOiJmY19oTkdNYVpxV0R0U0o2ZGtQaU82MjZRa18xIn0%3D"
+    },
+    {
+      "question": "What is Microsoft's biggest recent announcement?",
+      "type": "featured_snippet",
+      "snippet": "Microsoft said Wednesday that top security leader Charlie Bell will take on a new role and that Hayete Gallot will return to the company to run security after a stint at Google . Bell joined Microsoft in 2021 after 23 years at Amazon , where he played a key management role inside Amazon Web Services.",
+      "title": "Microsoft brings back Hayete Gallot to run security, new role for Bell - CNBC",
+      "date": "Feb 4, 2026",
+      "link": "https://www.cnbc.com/2026/02/04/microsoft-brings-back-hayete-gallot-to-run-security-new-role-for-bell.html#:~:text=Microsoft%20said%20Wednesday%20that%20top,role%20inside%20Amazon%20Web%20Services.",
+      "displayed_link": "https://www.cnbc.com › 2026/02/04 › microsoft-brings-...",
+      "source_logo": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/Flgem0M6JY_Fyy2IwfHPserSlRF7K91Y6LVLge75VOA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQgaXMgTWljcm9zb2Z0J3MgYmlnZ2VzdCByZWNlbnQgYW5ub3VuY2VtZW50PyIsImxrIjoiR2k5M2FHRjBJR2x6SUcxcFkzSnZjMjltZENkeklHSnBaMmRsYzNRZ2NtVmpaVzUwSUdGdWJtOTFibU5sYldWdWRBIiwiYnMiOiJjLU9LNHRJTXowZ3NVY2dzVnNoSUxDaEl6Y3ZNUzFjb3p5ekpVUEROVEM3S0w4NVBBOHJsS1JnWkdKbmFTMXhsTmRLUzBpakhyajRYWFQxWEJwY0J6R3k0WWVyRkNrbVo2ZW1weFNVS1JhbkpxWGtsQ29sNWVmbWxlY21wdVVDT3ZjVDdVQ05ES1gyWUZibkVhZU1LNGxLRjJaU1hXZzV5QU1MMV9tbHBtY21wVUJfMFp4dXBTYW1VbzZwRnVEd2ZvWmJMajBzWlpLWTZGaU5EVWhOemk2RW1Qcll6VXBGU0trZFJpVEN3Qks1U2dCRUEiLCJpZCI6ImZjX2hOR01hWnFXRHRTSjZka1BpTzYyNlFrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQgaXMgTWljcm9zb2Z0J3MgYmlnZ2VzdCByZWNlbnQgYW5ub3VuY2VtZW50PyIsImxrIjoiR2k5M2FHRjBJR2x6SUcxcFkzSnZjMjltZENkeklHSnBaMmRsYzNRZ2NtVmpaVzUwSUdGdWJtOTFibU5sYldWdWRBIiwiYnMiOiJjLU9LNHRJTXowZ3NVY2dzVnNoSUxDaEl6Y3ZNUzFjb3p5ekpVUEROVEM3S0w4NVBBOHJsS1JnWkdKbmFTMXhsTmRLUzBpakhyajRYWFQxWEJwY0J6R3k0WWVyRkNrbVo2ZW1weFNVS1JhbkpxWGtsQ29sNWVmbWxlY21wdVVDT3ZjVDdVQ05ES1gyWUZibkVhZU1LNGxLRjJaU1hXZzV5QU1MMV9tbHBtY21wVUJfMFp4dXBTYW1VbzZwRnVEd2ZvWmJMajBzWlpLWTZGaU5EVWhOemk2RW1Qcll6VXBGU0trZFJpVEN3Qks1U2dCRUEiLCJpZCI6ImZjX2hOR01hWnFXRHRTSjZka1BpTzYyNlFrXzEifQ%3D%3D"
+    },
+    {
+      "question": "What is new in Microsoft Office 2025?",
+      "type": "featured_snippet",
+      "snippet": "At Microsoft Ignite 2025, we announced Copilot Chat will understand your inbox and calendar and include access to Agent Mode in chat and the Office apps, enabling you to work iteratively with Copilot to create high-quality documents, spreadsheets, and presentations.",
+      "title": "Advancing Microsoft 365: New capabilities and pricing update",
+      "date": "Dec 4, 2025",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update/#:~:text=At%20Microsoft%20Ignite%202025%2C%20we,documents%2C%20spreadsheets%2C%20and%20presentations.",
+      "displayed_link": "https://www.microsoft.com › en-us › blog › 2025/12/04",
+      "source_logo": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/Flgem0M6JY_Fyy2IwfHPsd3-vIw8_tRdNQq3uIjglIU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQgaXMgbmV3IGluIE1pY3Jvc29mdCBPZmZpY2UgMjAyNT8iLCJsayI6IkdpUjNhR0YwSUdseklHNWxkeUJwYmlCdGFXTnliM052Wm5RZ2IyWm1hV05sSURJd01qVSIsImJzIjoiYy1PSzR0SU16MGdzVWNnc1ZzaElMQ2hJemN2TVMxY296eXpKVVBETlRDN0tMODVQQThybEtSZ1pHSm5hUzF4bE5kS1MwaWpIcmo0WFhUMVhCcGNCekd5NFllckZDa21aNmVtcHhTVUtSYW5KcVhrbENvbDVlZm1sZWNtcHVVQ092Y1Q3VUNOREtYMllGYm5FYWVNSzRsS0YyWlNYV2c1eUFNTDFfbWxwbWNtcFVCXzBaeHVwU2FtVW82cEZ1RHdmb1piTGowc1paS1k2RmlORFVoTnppNkVtUHJZelVwRlNLa2RSaVRDd0JLNVNnQkVBIiwiaWQiOiJmY19oTkdNYVpxV0R0U0o2ZGtQaU82MjZRa18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQgaXMgbmV3IGluIE1pY3Jvc29mdCBPZmZpY2UgMjAyNT8iLCJsayI6IkdpUjNhR0YwSUdseklHNWxkeUJwYmlCdGFXTnliM052Wm5RZ2IyWm1hV05sSURJd01qVSIsImJzIjoiYy1PSzR0SU16MGdzVWNnc1ZzaElMQ2hJemN2TVMxY296eXpKVVBETlRDN0tMODVQQThybEtSZ1pHSm5hUzF4bE5kS1MwaWpIcmo0WFhUMVhCcGNCekd5NFllckZDa21aNmVtcHhTVUtSYW5KcVhrbENvbDVlZm1sZWNtcHVVQ092Y1Q3VUNOREtYMllGYm5FYWVNSzRsS0YyWlNYV2c1eUFNTDFfbWxwbWNtcFVCXzBaeHVwU2FtVW82cEZ1RHdmb1piTGowc1paS1k2RmlORFVoTnppNkVtUHJZelVwRlNLa2RSaVRDd0JLNVNnQkVBIiwiaWQiOiJmY19oTkdNYVpxV0R0U0o2ZGtQaU82MjZRa18xIn0%3D"
+    },
+    {
+      "question": "What's new in Microsoft Teams 2025?",
+      "type": "featured_snippet",
+      "snippet": "The 2025 updates for Microsoft Teams showcase Microsoft's dedication to transforming the modern workplace. Features like Co-pilot File Summary, Loop Workspaces, and Unified Chat streamline collaboration, while tools such as Microsoft Places and SMS reminders bring efficiency to hybrid and remote work environments.",
+      "title": "Microsoft Teams 2025: What's New? - Logically",
+      "link": "https://www.logically.com/all-resources/top-5-new-teams-features-to-boost-productivity-in-2025#:~:text=The%202025%20updates%20for%20Microsoft,hybrid%20and%20remote%20work%20environments.",
+      "displayed_link": "https://www.logically.com › all-resources › top-5-new-te...",
+      "source_logo": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/Flgem0M6JY_Fyy2IwfHPsecbc8v254NG4P9c0X7B2Ag.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQncyBuZXcgaW4gTWljcm9zb2Z0IFRlYW1zIDIwMjU/IiwibGsiOiJHaUozYUdGMEozTWdibVYzSUdsdUlHMXBZM0p2YzI5bWRDQjBaV0Z0Y3lBeU1ESTEiLCJicyI6ImMtT0s0dElNejBnc1VjZ3NWc2hJTENoSXpjdk1TMWNvenl6SlVQRE5UQzdLTDg1UEE4cmxLUmdaR0puYVMxeGxOZEtTMGlqSHJqNFhYVDFYQnBjQnpHeTRZZXJGQ2ttWjZlbXB4U1VLUmFuSnFYa2xDb2w1ZWZtbGVjbXB1VUNPdmNUN1VDTkRLWDJZRmJuRWFlTUs0bEtGMlpTWFdnNXlBTUwxX21scG1jbXBVQl8wWnh1cFNhbVVvNnBGdUR3Zm9aYkxqMHNaWktZNkZpTkRVaE56aTZFbVByWXpVcEZTS2tkUmlUQ3dCSzVTZ0JFQSIsImlkIjoiZmNfaE5HTWFacVdEdFNKNmRrUGlPNjI2UWtfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVU1HeExWMmgzVEdabVpUVk9ZalZTYjFaSFQyRm9XVk5CTkV4RlJ6VmlTMWhTY25jeFR5MHhOMlJHVUhKT2FuZEtVMGRsVEZkTGFuQkVXRzVaVjNkaVkyTlFZWEJ4WjJ4bVVEVnBWVUoyUTFWeFRUaG9kSEV0U3poSlFSSVhhRTVIVFdGYWNWZEVkRk5LTm1SclVHbFBOakkyVVdzYUlrRktTMHhHYlV4bFdqVXllWEJYYVVWRGNFcHlZMHBqZWxOdExUSTNWV0l0TUZFIiwiZmN2IjoiMyIsImVpIjoiaE5HTWFacVdEdFNKNmRrUGlPNjI2UWsiLCJxYyI6IkNpZHlaV05sYm5RZ1lXNXViM1Z1WTJWdFpXNTBJR1p5YjIwZ2JXbGpjbTl6YjJaMElESXdNalVRQUgxc3NVb18iLCJxdWVzdGlvbiI6IldoYXQncyBuZXcgaW4gTWljcm9zb2Z0IFRlYW1zIDIwMjU%2FIiwibGsiOiJHaUozYUdGMEozTWdibVYzSUdsdUlHMXBZM0p2YzI5bWRDQjBaV0Z0Y3lBeU1ESTEiLCJicyI6ImMtT0s0dElNejBnc1VjZ3NWc2hJTENoSXpjdk1TMWNvenl6SlVQRE5UQzdLTDg1UEE4cmxLUmdaR0puYVMxeGxOZEtTMGlqSHJqNFhYVDFYQnBjQnpHeTRZZXJGQ2ttWjZlbXB4U1VLUmFuSnFYa2xDb2w1ZWZtbGVjbXB1VUNPdmNUN1VDTkRLWDJZRmJuRWFlTUs0bEtGMlpTWFdnNXlBTUwxX21scG1jbXBVQl8wWnh1cFNhbVVvNnBGdUR3Zm9aYkxqMHNaWktZNkZpTkRVaE56aTZFbVByWXpVcEZTS2tkUmlUQ3dCSzVTZ0JFQSIsImlkIjoiZmNfaE5HTWFacVdEdFNKNmRrUGlPNjI2UWtfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "August 2025 announcements - Partner Center ...",
+      "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2025-august",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://learn.microsoft.com/en-us/partner-center/announcements/2025-august&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECBgQAQ",
+      "displayed_link": "https://learn.microsoft.com › en-us › 2025-august",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxs3d1A5zRzzEQU1oJFh1kFjE.png",
+      "snippet": "Starting September 1, 2025, Microsoft will enforce Partner of Record (POR) validation for all new Cloud Solution Provider (CSP) orders. To help partners prepare ...",
+      "snippet_highlighted_words": [
+        "2025",
+        "Microsoft",
+        "new"
+      ],
+      "source": "Microsoft Learn"
+    },
+    {
+      "position": 2,
+      "title": "Microsoft Ignite 2025",
+      "link": "https://news.microsoft.com/ignite-2025/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.microsoft.com/ignite-2025/&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECBYQAQ",
+      "displayed_link": "https://news.microsoft.com › ignite-2025",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxs51pQ6urLnropWMm-xyieO8.png",
+      "snippet": "Microsoft Ignite 2025: Copilot and agents built to power the Frontier Firm · Empowering organizations with integrated data security: What's new in Microsoft ...",
+      "snippet_highlighted_words": [
+        "Microsoft Ignite 2025"
+      ],
+      "source": "Microsoft Source"
+    },
+    {
+      "position": 3,
+      "title": "Recent News - Stories",
+      "link": "https://news.microsoft.com/recent-news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.microsoft.com/recent-news/&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECBoQAQ",
+      "displayed_link": "https://news.microsoft.com › recent-news",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxs5xgvWfo0B7JOCI9k1lMvLY.png",
+      "snippet": "Recent News: May 6, 2025 Microsoft and FFA help students use smart sensors and AI to learn about the future of farming and technology.",
+      "snippet_highlighted_words": [
+        "Microsoft and FFA help students use smart sensors and AI"
+      ],
+      "source": "Microsoft Source"
+    },
+    {
+      "position": 4,
+      "title": "The 10 Biggest Microsoft News Stories Of 2025 - CRN",
+      "link": "https://www.crn.com/news/ai/2025/the-10-biggest-microsoft-news-stories-of-2025",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.crn.com/news/ai/2025/the-10-biggest-microsoft-news-stories-of-2025&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECBkQAQ",
+      "displayed_link": "https://www.crn.com › news › the-10-biggest-microsoft...",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxs4X7FcQ2hZQ9uEp_qRp1eBI.png",
+      "date": "Dec 31, 2025",
+      "snippet": "Microsoft's biggest news stories of 2025 include breaking the $4 trillion market cap, Windows 10 end of support, AI agents and channel ...",
+      "snippet_highlighted_words": [
+        "Windows 10 end of support"
+      ],
+      "source": "crn.com"
+    },
+    {
+      "position": 5,
+      "title": "Advancing Microsoft 365: New capabilities and pricing ...",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microsoft.com/en-us/microsoft-365/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update/&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECBcQAQ",
+      "displayed_link": "https://www.microsoft.com › en-us › blog › 2025/12/04",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxs33BSFfBL-d-l3SVlI-mqzA.png",
+      "date": "Dec 4, 2025",
+      "snippet": "At Microsoft Ignite 2025, Microsoft announced that Security Copilot agents are built into the flow of work for security teams using Microsoft ...",
+      "snippet_highlighted_words": [
+        "Security Copilot agents are built into the flow of work for security teams"
+      ],
+      "source": "Microsoft"
+    },
+    {
+      "position": 6,
+      "title": "What's New in Microsoft 365 - December 2025",
+      "link": "https://www.shu.edu/technology/news/what-new-in-microsoft-365-december-2025.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.shu.edu/technology/news/what-new-in-microsoft-365-december-2025.html&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECDwQAQ",
+      "displayed_link": "https://www.shu.edu › technology › news › what-new-in...",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxs0_tCT9HcLNpXyInqI_nPDg.png",
+      "date": "Dec 3, 2025",
+      "snippet": "What's New in Microsoft 365 - December 2025 · OneNote: Update to Copilot Chat Pane · Microsoft Teams: Update to Email Notifications · Microsoft ...",
+      "snippet_highlighted_words": [
+        "New",
+        "Microsoft",
+        "2025",
+        "Microsoft",
+        "Microsoft"
+      ],
+      "source": "Seton Hall University"
+    },
+    {
+      "position": 7,
+      "title": "Microsoft AI Helps Reuse and Recycle Data Centre ...",
+      "link": "https://technologymagazine.com/news/microsofts-circular-economy-revolution-in-data-centres",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://technologymagazine.com/news/microsofts-circular-economy-revolution-in-data-centres&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECDkQAQ",
+      "displayed_link": "https://technologymagazine.com › news › microsofts-ci...",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxswnWJB-drp0ff9XtEARZwX8.png",
+      "date": "6 hours ago",
+      "snippet": "2025: Expansion announced for Circular Centers in Cardiff, Wales, New South Wales, Australia and San Antonio, Texas. A growing global network.",
+      "snippet_highlighted_words": [
+        "2025",
+        "announced",
+        "New"
+      ],
+      "source": "Technology Magazine"
+    },
+    {
+      "position": 8,
+      "title": "Microsoft Ignite 2025 Book of News",
+      "link": "https://news.microsoft.com/ignite-2025-book-of-news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.microsoft.com/ignite-2025-book-of-news/&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECD0QAQ",
+      "displayed_link": "https://news.microsoft.com › ignite-2025-book-of-news",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxsyA15mub95aWcEhFheMIAXo.png",
+      "date": "Nov 18, 2025",
+      "snippet": "This year's Microsoft Ignite will focus on exploring the complete lifecycle of AI, creating tools and solutions to drive the next generation of ...",
+      "snippet_highlighted_words": [
+        "exploring the complete lifecycle of AI"
+      ],
+      "source": "Microsoft Source"
+    },
+    {
+      "position": 9,
+      "title": "Microsoft Build 2025",
+      "link": "https://news.microsoft.com/build-2025/phase/before/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.microsoft.com/build-2025/phase/before/&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0QFnoECD4QAQ",
+      "displayed_link": "https://news.microsoft.com › build-2025 › phase › before",
+      "favicon": "https://serpapi.com/searches/698cd18370e9d093c8cc22b2/images/WFZLU_2EXkH9rqcmUupxs1sbQctGxv_-MjWpnGb67fc.png",
+      "date": "May 15, 2025",
+      "snippet": "Join us on Monday, May 19 at 8:45 a.m. PT to reveal the winner of this year's Imagine Cup, Microsoft's global student technology competition ...",
+      "snippet_highlighted_words": [
+        "Microsoft's"
+      ],
+      "source": "Microsoft Source"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent announcement from microsoft 2025 today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+announcement+from+microsoft+2025+today&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+microsoft+2025+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent announcement from microsoft 2025 azure",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+announcement+from+microsoft+2025+azure&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+microsoft+2025+azure"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft announcement today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+announcement+today&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+announcement+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Ignite 2026",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Ignite+2026&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Ignite+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Ignite announcements",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Ignite+announcements&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Ignite+announcements"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Ignite Book of News 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Ignite+Book+of+News+2025&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Ignite+Book+of+News+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Ignite 2025 news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Ignite+2025+news&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Ignite+2025+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft announcement today live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+announcement+today+live&sa=X&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+announcement+today+live"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=10&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8NMDegQIERAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=10&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAE",
+      "3": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=20&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAG",
+      "4": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=30&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAI",
+      "5": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=40&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAK",
+      "6": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=50&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAM",
+      "7": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=60&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAO",
+      "8": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=70&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAQ",
+      "9": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=80&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAS",
+      "10": "https://www.google.com/search?q=Recent+announcement+from+Microsoft+2025&sca_esv=5b6dfac1f9c325dc&ei=hNGMaZqWDtSJ6dkPiO626Qk&start=90&sa=N&sstk=Af77f_d-dQbvu5I5TqJ6hXFOrq0HV-6ukxoPDkNoPvYt6M9sAEQYZ2SejrMPQoUIM8nQr83s5k2TgJpVFaNlg7xBJFz8nYl2qN1HGQ&ved=2ahUKEwia6N-_j9KSAxXURDoFHQi3LZ0Q8tMDegQIERAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+announcement+from+Microsoft+2025&start=90"
+    }
+  }
+}

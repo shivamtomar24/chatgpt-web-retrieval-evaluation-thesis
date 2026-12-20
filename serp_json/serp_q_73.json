@@ -1,0 +1,819 @@
+{
+  "search_metadata": {
+    "id": "698cd4d85604338f64f9a67e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/SZRG6NRi9QVWWHnXF_aVVg/698cd4d85604338f64f9a67e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/SZRG6NRi9QVWWHnXF_aVVg/698cd4d85604338f64f9a67e.json_with_pixel_position",
+    "created_at": "2026-02-11 19:13:28 UTC",
+    "processed_at": "2026-02-11 19:13:28 UTC",
+    "google_url": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&oq=Explain+retrieval+augmented+generation&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/SZRG6NRi9QVWWHnXF_aVVg/698cd4d85604338f64f9a67e.html",
+    "total_time_taken": 11.23
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Explain retrieval augmented generation",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Explain retrieval augmented generation",
+    "total_results": 13300000,
+    "time_taken_displayed": 0.29,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "RAG Explained For Beginners",
+      "link": "https://www.youtube.com/watch?v=_HQ2H_0Ayy0",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRORn4BzT6z8unFGLmjl0Ns0mhSiI1Apz6dGXZOQOyDppVTfMuzc11Jag&s",
+      "channel": "KodeKloud",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Retrieval Augmented Generation (RAG) Explained in 8 Minutes!",
+      "link": "https://www.youtube.com/watch?v=HREbdmOSQ18",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKGbfSQscouyu79P5UvfAN_SfVLyp7lIW5IRlMvUJVVRnc9MXnLGkewQ&s",
+      "channel": "ritvikmath",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "AI Explained: What is RAG - Retrieval Augmented Generation?",
+      "link": "https://www.youtube.com/watch?v=tKPSmn-urB4",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8bImTROJRFt_WKP_wmUtsXDogNUPcbHgO8H35Fw6I_zap2YQK00sXQ&s",
+      "channel": "Morten Rand-Hendriksen",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is retrieval-augmented generation in simple terms?",
+      "type": "featured_snippet",
+      "snippet": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources before generating a response.",
+      "title": "What is RAG (Retrieval-Augmented Generation)? - AWS",
+      "link": "https://aws.amazon.com/what-is/retrieval-augmented-generation/#:~:text=Retrieval%2DAugmented%20Generation%20(RAG),sources%20before%20generating%20a%20response.",
+      "displayed_link": "https://aws.amazon.com › ... › Generative AI",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBpcyByZXRyaWV2YWwtYXVnbWVudGVkIGdlbmVyYXRpb24gaW4gc2ltcGxlIHRlcm1zPyIsImxrIjoiY3dYQndRMkFNQXdEd0QxNGVRcjJpVlNyV0dvQ1NnS3MzN3ZqX0M5cnFKRHNGRDlic0hjNm96a3dHVXhyM1FFRlN2NHNvcGxlR3ciLCJicyI6ImM0MlB2UXJDTUJESGNjMmlJa29KQ1BjQ0lnUV9xa3V3aTd1TDg0Rm5Ha2hhU1dJclBwTzdULVI3YUpXS2lLanI3LTdfeFFvMlhhY1lRSHR3Rkp5bUFzMEE5OHBTRm1nRGlqSnlHSFNlZ2M3QWE3c3pCSUdjOVRJNkpTTG1rX0pkRGYtbzJaajE3N25vYmlRbEdJR2hnb3lIZkF1cnhWSkc1MFMwZWZNVk8xUnN5SHAxWGF6LWdBNVl1VXJSNVoxbkZWUTFaMGMyZS1iNDNGSjllRGgtWFN5alN5cm1QQzVfNno5dWJqV3UiLCJpZCI6ImZjXzR0U01hYVBLS0plbHF0c1AyTGV3LVFjXzQifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBpcyByZXRyaWV2YWwtYXVnbWVudGVkIGdlbmVyYXRpb24gaW4gc2ltcGxlIHRlcm1zPyIsImxrIjoiY3dYQndRMkFNQXdEd0QxNGVRcjJpVlNyV0dvQ1NnS3MzN3ZqX0M5cnFKRHNGRDlic0hjNm96a3dHVXhyM1FFRlN2NHNvcGxlR3ciLCJicyI6ImM0MlB2UXJDTUJESGNjMmlJa29KQ1BjQ0lnUV9xa3V3aTd1TDg0Rm5Ha2hhU1dJclBwTzdULVI3YUpXS2lLanI3LTdfeFFvMlhhY1lRSHR3Rkp5bUFzMEE5OHBTRm1nRGlqSnlHSFNlZ2M3QWE3c3pCSUdjOVRJNkpTTG1rX0pkRGYtbzJaajE3N25vYmlRbEdJR2hnb3lIZkF1cnhWSkc1MFMwZWZNVk8xUnN5SHAxWGF6LWdBNVl1VXJSNVoxbkZWUTFaMGMyZS1iNDNGSjllRGgtWFN5alN5cm1QQzVfNno5dWJqV3UiLCJpZCI6ImZjXzR0U01hYVBLS0plbHF0c1AyTGV3LVFjXzQifQ%3D%3D"
+    },
+    {
+      "question": "What are the 4 levels of RAG?",
+      "type": "featured_snippet",
+      "snippet": "In this survey, we propose a RAG task categorization method, classifying user queries into four levels based on the type of external data required and the task's primary focus: explicit fact queries, implicit fact queries, interpretable rationale queries, and hidden rationale queries.",
+      "title": "Retrieval Augmented Generation (RAG) and Beyond - arXiv",
+      "date": "Sep 23, 2024",
+      "link": "https://arxiv.org/html/2409.14924v1#:~:text=In%20this%20survey%2C%20we%20propose,queries%2C%20and%20hidden%20rationale%20queries.",
+      "displayed_link": "https://arxiv.org › html",
+      "source_logo": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/sS0LJlWdv9Gv9CtoF-pFUyY32_359G84exPl9T7r7rs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDQgbGV2ZWxzIG9mIFJBRz8iLCJsayI6IkdnODBJR3hsZG1Wc2N5QnZaaUJ5WVdjIiwiYnMiOiJjNDJQdlFyQ01CREhjYzJpSWtvSkNQY0NJZ1FfcWt1d2k3dUw4NEZuR2toYVNXSXJQcE83VC1SN2FKV0tpS2pyNy03X3hRbzJYYWNZUUh0d0ZKeW1BczBBOThwU0ZtZ0Rpakp5R0hTZWdjN0FhN3N6QklHYzlUSTZKU0xta19KZERmLW8yWmoxNzdub2JpUWxHSUdoZ295SGZBdXJ4VkpHNTBTMGVmTVZPMVJzeUhwMVhhei1nQTVZdVVyUjVaMW5GVlExWjBjMmUtYjQzRko5ZURoLVhTeWpTeXJtUEM1XzZ6OXViald1IiwiaWQiOiJmY180dFNNYWFQS0tKZWxxdHNQMkxldy1RY180In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDQgbGV2ZWxzIG9mIFJBRz8iLCJsayI6IkdnODBJR3hsZG1Wc2N5QnZaaUJ5WVdjIiwiYnMiOiJjNDJQdlFyQ01CREhjYzJpSWtvSkNQY0NJZ1FfcWt1d2k3dUw4NEZuR2toYVNXSXJQcE83VC1SN2FKV0tpS2pyNy03X3hRbzJYYWNZUUh0d0ZKeW1BczBBOThwU0ZtZ0Rpakp5R0hTZWdjN0FhN3N6QklHYzlUSTZKU0xta19KZERmLW8yWmoxNzdub2JpUWxHSUdoZ295SGZBdXJ4VkpHNTBTMGVmTVZPMVJzeUhwMVhhei1nQTVZdVVyUjVaMW5GVlExWjBjMmUtYjQzRko5ZURoLVhTeWpTeXJtUEM1XzZ6OXViald1IiwiaWQiOiJmY180dFNNYWFQS0tKZWxxdHNQMkxldy1RY180In0%3D"
+    },
+    {
+      "question": "What is a RAG example?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "A great RAG (Retrieval-Augmented Generation) example is a customer service chatbot that uses your company's specific documentation (like product manuals or FAQs) to answer questions, instead of just generic internet knowledge, providing accurate, up-to-date, and detailed responses like \"How do I reset my device?\" by pulling info from the official support site.",
+          "snippet_highlighted_words": [
+            "a customer service chatbot that uses your company's specific documentation (like product manuals or FAQs) to answer questions, instead of just generic internet knowledge, providing accurate, up-to-date, and detailed responses like \"How do I reset my device?\"",
+            "by pulling info from the official support site"
+          ],
+          "reference_indexes": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How it works (The RAG process)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "User asks a question:",
+              "snippet": "\"What are the warranty terms for my laptop?\".",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Retrieval:",
+              "snippet": "The system searches your internal knowledge base (documents, PDFs) for relevant text snippets about warranties.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Augmentation:",
+              "snippet": "The original question (\"What are the warranty terms?\") is combined with the retrieved text snippets.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Generation:",
+              "snippet": "A Large Language Model (LLM) uses this combined prompt (question + relevant text) to generate a precise answer based only on your company's provided documents, ensuring accuracy and preventing hallucinations.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "More examples of RAG in action"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Healthcare:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Healthcare&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QxccNegUImQEQAw",
+              "snippet": "A doctor asks about the latest treatment for a rare disease, and the system pulls data from recent medical journals.",
+              "reference_indexes": [
+                2,
+                7
+              ]
+            },
+            {
+              "title": "Finance:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Finance&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QxccNegUIlwEQAw",
+              "snippet": "An analyst asks about Q3 earnings, and the RAG system pulls data from internal financial reports and market feeds.",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            },
+            {
+              "title": "Legal:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Legal&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QxccNegUIoAEQAw",
+              "snippet": "A lawyer asks about specific case law, and the system retrieves relevant precedents from massive legal databases.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Sports Chatbot:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Sports+Chatbot&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QxccNegUInwEQAw",
+              "snippet": "A user asks about last night's game, and the bot accesses real-time sports feeds to give scores and stats.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key takeaway"
+        },
+        {
+          "type": "paragraph",
+          "snippet": "RAG makes AI more useful by grounding its answers in specific, current, or proprietary data, making it more reliable for business and specialized tasks than a standalone LLM.",
+          "reference_indexes": [
+            2,
+            5
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTovNCKqDBGrHoOSk6zU99Xf_VpiaZ1oIIJkwxh5R1vbXL3ZIbF2PA_RRfr&s",
+      "references": [
+        {
+          "title": "10 RAG examples and use cases from real companies - Evidently AI",
+          "link": "https://www.evidentlyai.com/blog/rag-examples#:~:text=Asian%20super%2Dapp%20Grab%20uses,house%20platforms%20to%20achieve%20this:",
+          "snippet": "Feb 13, 2025 — Asian super-app Grab uses RAG-powered LLMs to automate routine analytical tasks like generating reports and performing...",
+          "source": "Evidently AI",
+          "index": 0
+        },
+        {
+          "title": "9 powerful examples of retrieval-augmented generation (RAG)",
+          "link": "https://www.merge.dev/blog/rag-examples",
+          "source": "Merge.dev",
+          "index": 1
+        },
+        {
+          "title": "What Is Retrieval-Augmented Generation aka RAG - NVIDIA Blog",
+          "link": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/#:~:text=How%20People%20Are%20Using%20RAG,and%20Pinecone%20are%20adopting%20RAG.",
+          "snippet": "Jan 31, 2025 — How People Are Using RAG. With retrieval-augmented generation, users can essentially have conversations with data repo...",
+          "source": "NVIDIA Blog",
+          "index": 2
+        },
+        {
+          "title": "Retrieval Augmented Generation (RAG) with Langchain: A Complete ...",
+          "link": "https://www.youtube.com/watch?t=119&v=YLPNA1j7kmQ",
+          "snippet": "Feb 13, 2025 — will have the answer give it the information it needs to give an informed answer and at the same time since you're pro...",
+          "source": "YouTube · Kody Simpson",
+          "index": 3
+        },
+        {
+          "title": "An introduction to RAG and simple/ complex RAG | by Chia Jeng Yang",
+          "link": "https://medium.com/enterprise-rag/an-introduction-to-rag-and-simple-complex-rag-9c3aa9bd017b#:~:text=An%20example%20of%20a%20large,sentiment%20and%20misspellings%2C%20among%20others.&text=RAG%20is%20a%20relevant%20solution,user%20preferences%20and%20historical%20data.",
+          "snippet": "Dec 5, 2023 — An example of a large production RAG implementation is probably Twitter/X's 'See Similar Post' function. Here, the RAG ...",
+          "source": "Medium",
+          "index": 4
+        },
+        {
+          "title": "RAG Tutorial: A Beginner's Guide to Retrieval Augmented Generation",
+          "link": "https://www.singlestore.com/blog/a-guide-to-retrieval-augmented-generation-rag/#:~:text=RAG%20real%2Dtime%20use%20case,knowledge%20and%20dynamic%2C%20current%20information.",
+          "snippet": "Jan 17, 2025 — RAG real-time use case example RAG has a range of potential applications, and one real-life use case is in the domain ...",
+          "source": "SingleStore",
+          "index": 5
+        },
+        {
+          "title": "Top 7 examples of retrieval-augmented generation",
+          "link": "https://www.glean.com/blog/rag-examples#:~:text=Practical%20applications%20of%20RAG%20span,workflows%20and%20productivity%20across%20organizations.",
+          "snippet": "Jan 27, 2026 — Practical applications of RAG span various sectors, including customer support chatbots, content generation, enterpris...",
+          "source": "Glean",
+          "index": 6
+        },
+        {
+          "title": "The Journey of Retrieval Augmented Generation (RAG): From Demos to Production",
+          "link": "https://www.fluid.ai/blog/the-journey-of-retrieval-augmented-generation-rag-from-demos-to-production",
+          "snippet": "Mar 19, 2024 — There are two main types of RAG systems: * **Simple (or naive) RAG systems** Handle straightforward queries that requi...",
+          "source": "Fluid AI",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhIFJBRyBleGFtcGxlPyIsImxrIjoiR2hOM2FHRjBJR2x6SUhKaFp5QmxlR0Z0Y0d4bCIsImJzIjoiYzQyUHZRckNNQkRIY2MyaUlrb0pDUGNDSWdRX3FrdXdpN3VMODRGbkdraGFTV0lyUHBPN1QtUjdhSldLaUtqcjctN194UW8yWGFjWVFIdHdGSnltQXMwQTk4cFNGbWdEaWpKeUdIU2VnYzdBYTdzekJJR2M5VEk2SlNMbWtfSmREZi1vMlpqMTc3bm9iaVFsR0lHaGdveUhmQXVyeFZKRzUwUzBlZk1WTzFSc3lIcDFYYXotZ0E1WXVVclI1WjFuRlZRMVowYzJlLWI0M0ZKOWVEaC1YU3lqU3lybVBDNV82ejl1YmpXdSIsImlkIjoiZmNfNHRTTWFhUEtLSmVscXRzUDJMZXctUWNfNCJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhIFJBRyBleGFtcGxlPyIsImxrIjoiR2hOM2FHRjBJR2x6SUhKaFp5QmxlR0Z0Y0d4bCIsImJzIjoiYzQyUHZRckNNQkRIY2MyaUlrb0pDUGNDSWdRX3FrdXdpN3VMODRGbkdraGFTV0lyUHBPN1QtUjdhSldLaUtqcjctN194UW8yWGFjWVFIdHdGSnltQXMwQTk4cFNGbWdEaWpKeUdIU2VnYzdBYTdzekJJR2M5VEk2SlNMbWtfSmREZi1vMlpqMTc3bm9iaVFsR0lHaGdveUhmQXVyeFZKRzUwUzBlZk1WTzFSc3lIcDFYYXotZ0E1WXVVclI1WjFuRlZRMVowYzJlLWI0M0ZKOWVEaC1YU3lqU3lybVBDNV82ejl1YmpXdSIsImlkIjoiZmNfNHRTTWFhUEtLSmVscXRzUDJMZXctUWNfNCJ9"
+    },
+    {
+      "question": "What are some examples of retrieval-augmented generation?",
+      "type": "featured_snippet",
+      "title": "Top 7 examples of retrieval-augmented generation",
+      "date": "Jan 27, 2026",
+      "link": "https://www.glean.com/blog/rag-examples",
+      "list": [
+        "Customer support chatbots.",
+        "Content generation and summarization.",
+        "Enterprise Q&A systems.",
+        "Healthcare and clinical decision support.",
+        "Financial services and compliance.",
+        "Legal research and contract review.",
+        "AI assistants in daily workflows."
+      ],
+      "displayed_link": "https://www.glean.com › blog › rag-examples",
+      "source_logo": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/sS0LJlWdv9Gv9CtoF-pFUyQU82dhJ867nUnotS_tPbw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgc29tZSBleGFtcGxlcyBvZiByZXRyaWV2YWwtYXVnbWVudGVkIGdlbmVyYXRpb24/IiwibGsiOiJjd1hCd1EyQU1Bd0R3RDE0ZVF6V3NZUXBsWm9FcFNrd1BuZmJfbDRzTUlVWkp1aWozVU1UY1NKVjJmVndnS3VadkhTZ3laV3NIdjREIiwiYnMiOiJjNDJQdlFyQ01CREhjYzJpSWtvSkNQY0NJZ1FfcWt1d2k3dUw4NEZuR2toYVNXSXJQcE83VC1SN2FKV0tpS2pyNy03X3hRbzJYYWNZUUh0d0ZKeW1BczBBOThwU0ZtZ0Rpakp5R0hTZWdjN0FhN3N6QklHYzlUSTZKU0xta19KZERmLW8yWmoxNzdub2JpUWxHSUdoZ295SGZBdXJ4VkpHNTBTMGVmTVZPMVJzeUhwMVhhei1nQTVZdVVyUjVaMW5GVlExWjBjMmUtYjQzRko5ZURoLVhTeWpTeXJtUEM1XzZ6OXViald1IiwiaWQiOiJmY180dFNNYWFQS0tKZWxxdHNQMkxldy1RY180In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVWTTBRVFZJVEcwMFFVNVpVazlaTmxGalEwSTNZV2hYV0RRMFVVSlJYMkk1TUhSSWNDMWliM0pNYmpWRGJGWmpSWFkzYmtzMVJWQlRYemhKYTNWR2FrNDRjMmt4YWtORllVSkJlVTVyVFhaTk9FbHpRWGcwY0hNNFp4SVhOSFJUVFdGaFVFdExTbVZzY1hSelVESk1aWGN0VVdNYUlrRktTMHhHYlV0cFFVTnVXRVU0VGxGT2QwaElVbkZzV0dadmVVdzJZVGRGY1VFIiwiZmN2IjoiMyIsImVpIjoiNHRTTWFhUEtLSmVscXRzUDJMZXctUWMiLCJxYyI6IkNpWmxlSEJzWVdsdUlISmxkSEpwWlhaaGJDQmhkV2R0Wlc1MFpXUWdaMlZ1WlhKaGRHbHZiaEFBZlk3X1BqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgc29tZSBleGFtcGxlcyBvZiByZXRyaWV2YWwtYXVnbWVudGVkIGdlbmVyYXRpb24%2FIiwibGsiOiJjd1hCd1EyQU1Bd0R3RDE0ZVF6V3NZUXBsWm9FcFNrd1BuZmJfbDRzTUlVWkp1aWozVU1UY1NKVjJmVndnS3VadkhTZ3laV3NIdjREIiwiYnMiOiJjNDJQdlFyQ01CREhjYzJpSWtvSkNQY0NJZ1FfcWt1d2k3dUw4NEZuR2toYVNXSXJQcE83VC1SN2FKV0tpS2pyNy03X3hRbzJYYWNZUUh0d0ZKeW1BczBBOThwU0ZtZ0Rpakp5R0hTZWdjN0FhN3N6QklHYzlUSTZKU0xta19KZERmLW8yWmoxNzdub2JpUWxHSUdoZ295SGZBdXJ4VkpHNTBTMGVmTVZPMVJzeUhwMVhhei1nQTVZdVVyUjVaMW5GVlExWjBjMmUtYjQzRko5ZURoLVhTeWpTeXJtUEM1XzZ6OXViald1IiwiaWQiOiJmY180dFNNYWFQS0tKZWxxdHNQMkxldy1RY180In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Retrieval-Augmented Generation (RAG) is an AI framework that improves Large Language Model (LLM) accuracy by retrieving data from external, trusted knowledge bases before generating a response. Instead of relying only on static training data, RAG fetches relevant, up-to-date information, reducing hallucinations and providing citations.",
+        "reference_indexes": [
+          4,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "This video explains the three steps of RAG: retrieval, augmentation, and generation:54sKodeKloudYouTube • Aug 13, 2025",
+        "snippet_links": [
+          {
+            "text": "KodeKloudYouTube • Aug 13, 2025",
+            "link": "https://www.youtube.com/watch?v=_HQ2H_0Ayy0&t=66"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "How RAG WorksRAG breaks down the process into three main steps:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Retrieval: The user's query is converted into a vector embedding and used to search an external knowledge base (e.g., vector database, document store) for relevant snippets."
+          },
+          {
+            "snippet": "Augmentation: The retrieved, relevant documents are combined with the user's original query into an enhanced prompt."
+          },
+          {
+            "snippet": "Generation: The LLM receives the augmented prompt and generates a, more precise, context-aware answer."
+          }
+        ],
+        "reference_indexes": [
+          3,
+          10,
+          11,
+          6,
+          8
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Benefits of RAG"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Accuracy: Reduces hallucinations by grounding the answer in verified, external data."
+          },
+          {
+            "snippet": "Up-to-Date Information: Allows models to access current data without needing to retrain."
+          },
+          {
+            "snippet": "Cost-Effective: Avoids expensive, frequent fine-tuning of models."
+          },
+          {
+            "snippet": "Data Security: Enables querying of proprietary or internal company documents securely."
+          }
+        ],
+        "reference_indexes": [
+          2,
+          1,
+          4,
+          0,
+          5,
+          9
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "RAG is widely used to build smarter, domain-specific chatbots and AI assistants that require specialized knowledge.",
+        "reference_indexes": [
+          0,
+          5
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "What is RAG (Retrieval Augmented Generation)? - IBM",
+        "link": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "snippet": "What is retrieval augmented generation (RAG)? Retrieval augmented generation, or RAG, is an architecture for optimizing the perfor...",
+        "source": "IBM",
+        "index": 0
+      },
+      {
+        "title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS",
+        "link": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "snippet": "What is Retrieval-Augmented Generation? Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large la...",
+        "source": "Amazon Web Services",
+        "index": 1
+      },
+      {
+        "title": "What is Retrieval-Augmented Generation (RAG)?",
+        "link": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+        "snippet": "Retrieval-Augmented Generation (RAG) is a framework that helps large language models be more accurate and up-to-date. RAG adds a c...",
+        "source": "YouTube",
+        "index": 2
+      },
+      {
+        "title": "Retrieval-augmented generation - Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "snippet": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new info...",
+        "source": "Wikipedia",
+        "index": 3
+      },
+      {
+        "title": "What is Retrieval Augmented Generation (RAG)? - Databricks",
+        "link": "https://www.databricks.com/glossary/retrieval-augmented-generation-rag",
+        "snippet": "Retrieval augmented generation (RAG) is a hybrid AI framework that bolsters large language models (LLMs) by combining them with ex...",
+        "source": "Databricks",
+        "index": 4
+      },
+      {
+        "title": "What is retrieval-augmented generation? - Red Hat",
+        "link": "https://www.redhat.com/en/topics/ai/what-is-retrieval-augmented-generation",
+        "snippet": "Retrieval-augmented generation (RAG) is a technique that improves the quality and relevance of answers from a generative AI applic...",
+        "source": "Red Hat",
+        "index": 5
+      },
+      {
+        "title": "Retrieval Augmented Generation (RAG) Explained in 8 Minutes!",
+        "link": "https://www.youtube.com/watch?v=HREbdmOSQ18",
+        "snippet": "Retrieval Augmented Generation (RAG) is a technique used in Large Language Models (LLMs) to provide them with additional informati...",
+        "source": "YouTube",
+        "index": 6
+      },
+      {
+        "title": "RAG Explained For Beginners",
+        "link": "https://www.youtube.com/watch?t=52&v=_HQ2H_0Ayy0",
+        "snippet": "Retrieval Augmented Generation (RAG) is a technique used to enable AI assistants to answer questions based on a large collection o...",
+        "source": "YouTube",
+        "index": 7
+      },
+      {
+        "title": "What Is Retrieval-Augmented Generation (RAG)? | Salesforce",
+        "link": "https://www.salesforce.com/agentforce/what-is-rag/",
+        "snippet": "What Is Retrieval-Augmented Generation (RAG)? Retrieval-augmented generation (RAG) is a natural language processing technique that...",
+        "source": "Salesforce",
+        "index": 8
+      },
+      {
+        "title": "What is retrieval-augmented generation (RAG)? - Box",
+        "link": "https://www.box.com/resources/what-is-retrieval-augmented-generation",
+        "snippet": "Retrieval-augmented generation (RAG) is a technique in natural language processing (NLP) that improves text generation by incorpor...",
+        "source": "Box",
+        "index": 9
+      },
+      {
+        "title": "What Is Retrieval-Augmented Generation (RAG)? An Overview",
+        "link": "https://www.paloaltonetworks.com/cyberpedia/what-is-retrieval-augmented-generation#:~:text=Retrieval%2Daugmented%20generation%20(RAG)%20is%20a%20method%20for,query%20depends%20on%20current%20or%20specialized%20knowledge.",
+        "snippet": "Retrieval-augmented generation (RAG) is a method for improving language model outputs by adding relevant information retrieved fro...",
+        "source": "Palo Alto Networks",
+        "index": 10
+      },
+      {
+        "title": "RAG Explained For Beginners",
+        "link": "https://www.youtube.com/watch?v=_HQ2H_0Ayy0&t=52",
+        "snippet": "Retrieval Augmented Generation (RAG) is a technique used to enable AI assistants to answer questions based on a large collection o...",
+        "source": "YouTube",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSk0mIUMIpuN3-6GAv7dWvnmhFZJTHsdG0MLwg8zwytJfjFR3_D",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 11
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What is RAG (Retrieval-Augmented Generation)?",
+      "link": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aws.amazon.com/what-is/retrieval-augmented-generation/&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECBoQAQ",
+      "displayed_link": "https://aws.amazon.com › ... › Generative AI",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv-HwxfMAaj0DemsH7iEJy_w.png",
+      "snippet": "RAG is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources ...",
+      "snippet_highlighted_words": [
+        "RAG is the process of optimizing the output of a large language model"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAG is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources ...",
+          "source_info_link": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qvynvSPuzkAElrct6kV37JUX_YabATAq7z3K69qwFVZRg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://aws.amazon.com/what-is/retrieval-augmented-generation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Faws.amazon.com%2Fwhat-is%2Fretrieval-augmented-generation%2F",
+      "source": "Amazon Web Services (AWS)"
+    },
+    {
+      "position": 2,
+      "title": "What is RAG (Retrieval Augmented Generation)?",
+      "link": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/retrieval-augmented-generation&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECB4QAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › retrieval-augme...",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qvwN3Je33L9nU7NsCU8opiz4.png",
+      "snippet": "RAG is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases.",
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is retrieval augmented...",
+            "link": "https://www.ibm.com/think/topics/retrieval-augmented-generation#What+is+retrieval+augmented+generation+%28RAG%29%3F"
+          },
+          {
+            "title": "What are the benefits of RAG?",
+            "link": "https://www.ibm.com/think/topics/retrieval-augmented-generation#What+are+the+benefits+of+RAG%3F"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "RAG is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases.",
+          "source_info_link": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv1gcaq-ReLqJLon32AOQPyeIcVtam5yEFDPQiauQ0fxZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/retrieval-augmented-generation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Fretrieval-augmented-generation",
+      "source": "IBM"
+    },
+    {
+      "position": 3,
+      "title": "What is Retrieval-Augmented Generation (RAG)?",
+      "link": "https://cloud.google.com/use-cases/retrieval-augmented-generation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cloud.google.com/use-cases/retrieval-augmented-generation&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECB8QAQ",
+      "displayed_link": "https://cloud.google.com › use-cases › retrieval-augment...",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qvz0fXWPc3MLmToRKGOQD1ME.png",
+      "snippet": "RAG (Retrieval-Augmented Generation) is an AI framework that combines the strengths of traditional information retrieval systems (such as search and databases)",
+      "snippet_highlighted_words": [
+        "an AI framework that combines the strengths of traditional information retrieval systems"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAG (Retrieval-Augmented Generation) is an AI framework that combines the strengths of traditional information retrieval systems (such as search and databases)",
+          "source_info_link": "https://cloud.google.com/use-cases/retrieval-augmented-generation",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qvyj56neMiI1__igN7ihYD784zWaN1uJQ1d0lCUBR_j0l.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cloud.google.com/use-cases/retrieval-augmented-generation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcloud.google.com%2Fuse-cases%2Fretrieval-augmented-generation",
+      "source": "Google Cloud"
+    },
+    {
+      "position": 4,
+      "title": "What Is Retrieval-Augmented Generation aka RAG",
+      "link": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECBkQAQ",
+      "displayed_link": "https://blogs.nvidia.com › blog › what-is-retrieval-augme...",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv0WewRXyvfPEiwlFakeOfyI.png",
+      "date": "Jan 31, 2025",
+      "snippet": "Retrieval-augmented generation is a technique for enhancing the accuracy and reliability of generative AI models with information fetched from specific and ...",
+      "snippet_highlighted_words": [
+        "Retrieval-augmented generation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Retrieval-augmented generation is a technique for enhancing the accuracy and reliability of generative AI models with information fetched from specific and ...",
+          "source_info_link": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qvxKPPiP8499UpxVybVES6592nN1gyUOZUnajcGkm_9kF.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fblogs.nvidia.com%2Fblog%2Fwhat-is-retrieval-augmented-generation%2F",
+      "source": "NVIDIA Blog"
+    },
+    {
+      "position": 5,
+      "title": "ELI5 What is a is Retrieval-Augmented Generation (RAG)",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/1p39v3g/eli5_what_is_a_is_retrievalaugmented_generation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/explainlikeimfive/comments/1p39v3g/eli5_what_is_a_is_retrievalaugmented_generation/&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECDAQAQ",
+      "displayed_link": "10+ comments · 2 months ago",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv5dq4UXJsWbOYHNbWA1yZ80.png",
+      "snippet": "RAG is when you have an AI chatbot answer questions by identifying information that supports the answer in some collection of text or database.",
+      "snippet_highlighted_words": [
+        "when you have an AI chatbot answer questions"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "RAG is when you have an AI chatbot answer questions by identifying information that supports the answer in some collection of text or database.",
+          "source_info_link": "https://www.reddit.com/r/explainlikeimfive/comments/1p39v3g/eli5_what_is_a_is_retrievalaugmented_generation/",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv01yfpP9fCEKqwyWV-IF23lMBSFUJoSjr4qOiAnPAGpv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/explainlikeimfive/comments/1p39v3g/eli5_what_is_a_is_retrievalaugmented_generation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fexplainlikeimfive%2Fcomments%2F1p39v3g%2Feli5_what_is_a_is_retrievalaugmented_generation%2F",
+      "source": "Reddit · r/explainlikeimfive"
+    },
+    {
+      "position": 6,
+      "title": "Retrieval-augmented generation",
+      "link": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Retrieval-augmented_generation&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECCoQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Retrieval-augmented_...",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv5p3BMwcto2M5iaKhPKE_Rw.png",
+      "snippet": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information.",
+      "snippet_highlighted_words": [
+        "a technique that enables large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information.",
+          "source_info_link": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qvxDIOevZIPzR7biG4SXWKvPKoyn-R5m3AYBoOsBOdrbV.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Retrieval-augmented_generation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FRetrieval-augmented_generation",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 7,
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "link": "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.pinecone.io/learn/retrieval-augmented-generation/&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECC0QAQ",
+      "displayed_link": "https://www.pinecone.io › learn › retrieval-augmented-g...",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv6AMRZ0binEsB1WRLNyWM38.png",
+      "date": "Jun 12, 2025",
+      "snippet": "Retrieval-augmented generation, or RAG, is a technique that uses authoritative, external data to improve the accuracy, relevancy, and usefulness ...",
+      "snippet_highlighted_words": [
+        "a technique that uses authoritative, external data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Retrieval-augmented generation, or RAG, is a technique that uses authoritative, external data to improve the accuracy, relevancy, and usefulness ...",
+          "source_info_link": "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv_59g1roXVCUhUH2-Nikv9BiAfc7DG_7XPeHa_azw-yx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.pinecone.io/learn/retrieval-augmented-generation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.pinecone.io%2Flearn%2Fretrieval-augmented-generation%2F",
+      "source": "Pinecone"
+    },
+    {
+      "position": 8,
+      "title": "What is Retrieval-Augmented Generation (RAG) ?",
+      "link": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8QFnoECCsQAQ",
+      "displayed_link": "https://www.geeksforgeeks.org › nlp › what-is-retrieval...",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv44XEiMxcgjYADg89ZU6bIM.png",
+      "date": "Oct 8, 2025",
+      "snippet": "Retrieval-Augmented Generation (RAG) is an advanced AI framework that combines information retrieval with text generation models like GPT to ...",
+      "snippet_highlighted_words": [
+        "Retrieval-Augmented Generation (RAG"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Retrieval-Augmented Generation (RAG) is an advanced AI framework that combines information retrieval with text generation models like GPT to ...",
+          "source_info_link": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv4pMQf66mXPDqqHMiXcvCgnb0zkhiXPZ-PETTUym0MqY.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.geeksforgeeks.org%2Fnlp%2Fwhat-is-retrieval-augmented-generation-rag%2F",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 9,
+      "title": "What is Retrieval-Augmented Generation (RAG)?",
+      "link": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+      "displayed_link": "1.7M+ views · 2 years ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYOkoYmwd1QdK3yNshgd0I7l7FhuQsZCpPHC3Bnf2P97xbzHpLf6ukUw&s",
+      "favicon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qv3_urfKGasbZpWFiya5UeJA.png",
+      "snippet": "This refers to large language models or llms that generate text in response to a user query referred to as a prompt.",
+      "duration": "6:36",
+      "about_this_result": {
+        "source": {
+          "description": "This refers to large language models or llms that generate text in response to a user query referred to as a prompt.",
+          "source_info_link": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+          "icon": "https://serpapi.com/searches/698cd4d85604338f64f9a67e/images/MtPWK-5vcXu-OceZSS-qvwHYB9ITJ6Dn9_TMVVbX9Q0YEg83LRCfyH1Jh6-Edr4j.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=T-D1OfcDW1M&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DT-D1OfcDW1M",
+      "source": "YouTube · IBM Technology"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Explain retrieval augmented generation in rag",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Explain+retrieval+augmented+generation+in+rag&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAgpEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation+in+rag"
+    },
+    {
+      "block_position": 1,
+      "query": "Retrieval Augmented generation example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Retrieval+Augmented+generation+example&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Retrieval+Augmented+generation+example"
+    },
+    {
+      "block_position": 1,
+      "query": "What is RAG in AI",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+RAG+in+AI&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+RAG+in+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "Types of retrieval-Augmented generation",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Types+of+retrieval-Augmented+generation&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Types+of+retrieval-Augmented+generation"
+    },
+    {
+      "block_position": 1,
+      "query": "How does retrieval augmented generation work",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+retrieval+augmented+generation+work&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+retrieval+augmented+generation+work"
+    },
+    {
+      "block_position": 1,
+      "query": "Retrieval-Augmented generation pronunciation",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Retrieval-Augmented+generation+pronunciation&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Retrieval-Augmented+generation+pronunciation"
+    },
+    {
+      "block_position": 1,
+      "query": "Rag meaning",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Rag+meaning&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Rag+meaning"
+    },
+    {
+      "block_position": 1,
+      "query": "What is RAG in LLM",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+RAG+in+LLM&sa=X&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+RAG+in+LLM"
+    }
+  ],
+  "scholarly_articles": {
+    "title": "Scholarly articles for Explain retrieval augmented generation",
+    "link": "https://scholar.google.com/scholar?q=Explain+retrieval+augmented+generation&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+    "serpapi_link": "https://serpapi.com/search.json?as_sdt=0&as_vis=1&engine=google_scholar&hl=en&num=10&q=Explain+retrieval+augmented+generation",
+    "articles": [
+      {
+        "title": "… retrieval-generation dynamics in retrieval-augmented …",
+        "link": "https://dl.acm.org/doi/pdf/10.1145/3746059.3747741",
+        "highlighted_words": [
+          "retrieval",
+          "generation",
+          "retrieval",
+          "augmented"
+        ],
+        "author": "‎Cheng"
+      },
+      {
+        "title": "Source attribution in retrieval-augmented generation",
+        "link": "https://arxiv.org/pdf/2507.04480",
+        "highlighted_words": [
+          "retrieval",
+          "augmented generation"
+        ],
+        "author": "‎Nematov"
+      },
+      {
+        "title": "… : Simple and fast retrieval-augmented generation",
+        "link": "https://arxiv.org/pdf/2410.05779?",
+        "highlighted_words": [
+          "retrieval",
+          "augmented generation"
+        ],
+        "author": "‎Guo"
+      }
+    ]
+  },
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=10&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8NMDegQIJhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=10&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAE",
+      "3": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=20&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAG",
+      "4": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=30&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAI",
+      "5": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=40&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAK",
+      "6": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=50&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAM",
+      "7": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=60&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAO",
+      "8": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=70&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAQ",
+      "9": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=80&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAS",
+      "10": "https://www.google.com/search?q=Explain+retrieval+augmented+generation&sca_esv=5b6dfac1f9c325dc&ei=4tSMaaPKKJelqtsP2Lew-Qc&start=90&sa=N&sstk=Af77f_fUT-yu89AJNGMq3c71KhvRec7cUA307WaUO4LCKx3dWnpMRTzERP4PtK3IbCGsL3A1SAJwB3xrQBa14pGWguliJKKWS1m96Q&ved=2ahUKEwijw_7aktKSAxWXkmoFHdgbLH8Q8tMDegQIJhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+retrieval+augmented+generation&start=90"
+    }
+  }
+}

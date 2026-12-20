@@ -1,0 +1,623 @@
+{
+  "search_metadata": {
+    "id": "698cd52fa973c4b71b8e03fe",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/RMDERdghrRCe03Ohy2KwSQ/698cd52fa973c4b71b8e03fe.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/RMDERdghrRCe03Ohy2KwSQ/698cd52fa973c4b71b8e03fe.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:55 UTC",
+    "processed_at": "2026-02-11 19:14:55 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+Amazon+news&oq=Recent+Amazon+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/RMDERdghrRCe03Ohy2KwSQ/698cd52fa973c4b71b8e03fe.html",
+    "total_time_taken": 1.25
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent Amazon news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent Amazon news",
+    "total_results": 1890000000,
+    "time_taken_displayed": 0.61,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "knowledge_graph": {
+    "see_results_about": [
+      {
+        "name": "Amazon",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=amazon.ca&si=AL3DRZEi9F7Lrl8dx-aWv6zkYPpHNmiA-Y6j0P0R6G1yslj_WkDUWpkSaul1VNjnvzOP1CwYgC31OLlHBOin9fp_azzhVnN1P8KxmexcrIhyR6mz0ccP71GkoUxwMsbYr8PHmMeQB-WkE6gVayFt-1-72Xk33xXZB5JcIV8UhO3iS3gl3-2FONI%3D&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ6RN6BAgaEAE",
+        "image": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/ghP-DL-OkAAscmaMxhYJ4E15j0Yawq4-3huWRD0JGLPlUbJikUuhXlju7cGeGOZo.jpeg"
+      },
+      {
+        "name": "Amazon.com",
+        "extensions": [
+          "E‑commerce company"
+        ],
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon&si=AL3DRZF_t2A9y80Q2_JS3YlYAKCvHevpgCOSewcEHUxk8EXsgAiYLWQ4odCrSLQhZMzswmQaOEMI2uCT7D4hZl9zNaKMLxvz3ahfibPOwLX-t1AJxNV30zq524YOWh_GPyVWPrdNaDevOjEEs0pdmneXycBfQaPU2Q%3D%3D&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ6RN6BAgZEAE",
+        "image": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/ghP-DL-OkAAscmaMxhYJ4E15j0Yawq4-3huWRD0JGLNSyDk2rmgnqrsMmfMYQgpn.png"
+      }
+    ]
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "BREAKING: Amazon Just Triggered a National Warning",
+      "link": "https://www.youtube.com/watch?v=N-hcfIKBHa4",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDUfs9w_ite_PGI-1GmukzRqZbnyWRQc2GDKS3M8NbTeihRt_SyxIyVg&s",
+      "channel": "Eurodollar University",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Amazon confirms it's slashing 16000 jobs as part of big AI push",
+      "link": "https://www.youtube.com/watch?v=yl1AdgEbqek",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGPHwj6j2i6A9f2EkRmtTES5ffxFmjQS4kJlMa77nGSMWeWLNAINBxqg&s",
+      "channel": "CBC News: The National",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Amazon cuts about 16000 corporate jobs in the latest round of ...",
+      "link": "https://www.youtube.com/watch?v=3Fec1Mfl3T8",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxlQpaOXlxIiJjWNbbUqLeouLVF13Xep_1-vPWd5LH4h7uAmzxGSAtjQ&s",
+      "channel": "KREM 2 News",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What's going on with Amazon right now?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "As of February 9, 2026, major widespread issues with the main Amazon website or AWS seem resolved, with Downdetector showing no significant current problems for Amazon or Amazon Web Services, though some users might experience isolated app glitches or login troubles that are usually fixed by restarting apps, checking credentials, or clearing cache. A recent large-scale AWS outage on February 8th in the US-EAST-1 region affecting DynamoDB and EC2 has largely recovered, according to the AWS Health Dashboard.",
+          "snippet_links": [
+            {
+              "text": "Downdetector",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Downdetector&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQxccNegQIbxAC"
+            },
+            {
+              "text": "AWS",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AWS&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQxccNegUIlQEQAQ"
+            },
+            {
+              "text": "AWS Health Dashboard",
+              "link": "https://health.aws.amazon.com/health/status?eventID=arn:aws:health:us-east-1::event/MULTIPLE_SERVICES/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_BA540_514A652BE1A"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "major widespread issues with the main Amazon website or AWS seem resolved"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "For General Amazon Shopping Issues:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Check Downdetector: See if other users are reporting problems with the main site or app.",
+              "snippet_links": [
+                {
+                  "text": "Downdetector",
+                  "link": "https://downdetector.com/status/amazon/"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Troubleshoot Apps: If an app is freezing, try force-stopping, clearing the cache, or updating it.",
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Login Problems: Double-check your email/phone and password, or try resetting your password.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "For AWS (Cloud Services) Issues:",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Check AWS Health Dashboard: health.aws.amazon.com provides real-time status updates for all AWS services and regions.",
+              "snippet_links": [
+                {
+                  "text": "health.aws.amazon.com",
+                  "link": "https://health.aws.amazon.com/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "For Prime Video/Music/Alexa Issues:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Use Downdetector or Downdetector: These sites show current reports for specific services.",
+              "snippet_links": [
+                {
+                  "text": "Downdetector",
+                  "link": "https://downdetector.com/status/amazon-prime-instant-video/"
+                },
+                {
+                  "text": "Downdetector",
+                  "link": "https://downdetector.com/status/amazon-alexa/"
+                }
+              ],
+              "reference_indexes": [
+                7,
+                8
+              ]
+            },
+            {
+              "snippet": "General Fixes: Restarting devices, checking your internet, or ensuring you're not streaming too much content simultaneously can often resolve issues.",
+              "reference_indexes": [
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Service health - Feb 08, 2026 | AWS Health Dashboard | Global",
+          "link": "https://health.aws.amazon.com/#:~:text=Service%20history,26",
+          "snippet": "Service history. List of services List of events. The following table is a running log of AWS service interruptions for the past 1...",
+          "source": "AWS Health Dashboard",
+          "index": 0
+        },
+        {
+          "title": "Service health - Feb 08, 2026 | AWS Health Dashboard | Global",
+          "link": "https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_BA540_514A652BE1A#:~:text=12:11%20AM%20PDT%20We,via%20Lambda%20Event%20Source%20Mappings.",
+          "snippet": "12:11 AM PDT We are investigating increased error rates and latencies for multiple AWS services in the US-EAST-1 Region. 12:51 AM ...",
+          "source": "AWS Health Dashboard",
+          "index": 1
+        },
+        {
+          "title": "Amazon down? Current status and problems - Downdetector",
+          "link": "https://downdetector.com/status/amazon/#:~:text=User%20reports%20indicate%20no%20current,no%20current%20problems%20at%20Amazon",
+          "snippet": "User reports indicate no current problems at Amazon. User reports indicate no current problems at Amazon. Amazon is an online stor...",
+          "source": "Downdetector",
+          "index": 2
+        },
+        {
+          "title": "Issues While Playing Prime Video Titles - Amazon.com",
+          "link": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G93JTA5QNSJT8WWP",
+          "snippet": "Issues While Playing Prime Video Titles * Close the Prime Video app on your device (or your web browser, if you're watching on yo...",
+          "source": "Amazon.com",
+          "index": 3
+        },
+        {
+          "title": "An Amazon Appstore App Has Errors or Is Unresponsive",
+          "link": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GAUJXF93B77T87AJ#:~:text=An%20Amazon%20Appstore%20app%20is,Clearing%20the%20app%20cache.",
+          "snippet": "An Amazon Appstore app is freezing, not opening, or displaying an error or exception number message. You can solve many errors by:",
+          "source": "Amazon.com",
+          "index": 4
+        },
+        {
+          "title": "Why can't I sign into my account? - Amazon.com",
+          "link": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GAM5QWMWMTFCHEQT#:~:text=If%20you%20can't%20log,need%20to%20reset%20your%20password.&text=If%20you're%20having%20trouble,is%20correct%2C%20including%20proper%20capitalization.",
+          "snippet": "If you can't log into Amazon, you may be entering incorrect account information or you may need to reset your password. If you're ...",
+          "source": "Amazon.com",
+          "index": 5
+        },
+        {
+          "title": "AWS live status. Problems and outages for Amazon Web Services",
+          "link": "https://downdetector.com/status/aws-amazon-web-services/#:~:text=User%20reports%20indicate%20no%20current%20problems%20at%20Amazon%20Web%20Services,-I%20have%20a",
+          "snippet": "User reports indicate no current problems at Amazon Web Services.",
+          "source": "Downdetector",
+          "index": 6
+        },
+        {
+          "title": "Amazon Alexa down? Current problems and outages - Downdetector",
+          "link": "https://downdetector.com/status/amazon-alexa/#:~:text=Most%20reported%20problems%20*%2069%25%20Connectivity.%20*%20App.%20*%20Voice%20Control.",
+          "snippet": "Most reported problems * 69% Connectivity. * App. * Voice Control.",
+          "source": "Downdetector",
+          "index": 7
+        },
+        {
+          "title": "Amazon Prime Video down? Current outages and problems",
+          "link": "https://downdetector.com/status/amazon-prime-instant-video/#:~:text=User%20reports%20indicate%20no%20current%20problems%20at%20Amazon%20Prime%20Video,-I%20have%20a",
+          "snippet": "User reports indicate no current problems at Amazon Prime Video.",
+          "source": "Downdetector",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2hhdCdzIGdvaW5nIG9uIHdpdGggQW1hem9uIHJpZ2h0IG5vdz8iLCJsayI6IkdpVjNhR0YwSjNNZ1oyOXBibWNnYjI0Z2QybDBhQ0JoYldGNmIyNGdjbWxuYUhRZ2JtOTMiLCJicyI6ImMzWE92UXJDTUJRRllGd3pPWmFxY0ZXMGUxYUg2Q291VHAwdnRqYUJOSkhtUXFodjR6UDVOazRtdEIzcXp4YklkODg1N015MnVVVEtIRlJXbVFxc0FhOUl3cUhHZTNnM3FwSUV4bnJCczNUamYwbjhrT3pFVmpFU2xBT1NKV2lrMHRFUTZDNW9DdFFpZWU3NE9sMzZiNGdqeVBac25zczJtajdoaWxySGZySUZ0aUo1SGZraW5mbEEtc01nUjZUYkU3NmJNdGEwY0d0c0xJb0FoMTBpZWNodXoxX1l4VThuYnciLCJpZCI6ImZjX01OV01hZXk4QWFPc3F0c1AxNWVQNFFrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2hhdCdzIGdvaW5nIG9uIHdpdGggQW1hem9uIHJpZ2h0IG5vdz8iLCJsayI6IkdpVjNhR0YwSjNNZ1oyOXBibWNnYjI0Z2QybDBhQ0JoYldGNmIyNGdjbWxuYUhRZ2JtOTMiLCJicyI6ImMzWE92UXJDTUJRRllGd3pPWmFxY0ZXMGUxYUg2Q291VHAwdnRqYUJOSkhtUXFodjR6UDVOazRtdEIzcXp4YklkODg1N015MnVVVEtIRlJXbVFxc0FhOUl3cUhHZTNnM3FwSUV4bnJCczNUamYwbjhrT3pFVmpFU2xBT1NKV2lrMHRFUTZDNW9DdFFpZWU3NE9sMzZiNGdqeVBac25zczJtajdoaWxySGZySUZ0aUo1SGZraW5mbEEtc01nUjZUYkU3NmJNdGEwY0d0c0xJb0FoMTBpZWNodXoxX1l4VThuYnciLCJpZCI6ImZjX01OV01hZXk4QWFPc3F0c1AxNWVQNFFrXzEifQ%3D%3D"
+    },
+    {
+      "question": "What is the latest Amazon scandal?",
+      "type": "featured_snippet",
+      "snippet": "The Federal Trade Commission has secured a historic order with Amazon.com, Inc., as well as Senior Vice President Neil Lindsay and Vice President Jamil Ghani, settling allegations that Amazon enrolled millions of consumers in Prime subscriptions without their consent, and knowingly made it difficult for consumers to ...",
+      "title": "FTC Secures Historic $2.5 Billion Settlement Against Amazon",
+      "date": "Sep 25, 2025",
+      "link": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon#:~:text=The%20Federal%20Trade%20Commission%20has,it%20difficult%20for%20consumers%20to",
+      "displayed_link": "https://www.ftc.gov › news › press-releases › 2025/09",
+      "source_logo": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VVUQRyNzCqvHljH2Ci9eyMND_FhAJN8AHKV9xsNkGoo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF0ZXN0IEFtYXpvbiBzY2FuZGFsPyIsImxrIjoiR2lGM2FHRjBJR2x6SUhSb1pTQnNZWFJsYzNRZ1lXMWhlbTl1SUhOallXNWtZV3ciLCJicyI6ImMzWE92UXJDTUJRRllGd3pPWmFxY0ZXMGUxYUg2Q291VHAwdnRqYUJOSkhtUXFodjR6UDVOazRtdEIzcXp4YklkODg1N015MnVVVEtIRlJXbVFxc0FhOUl3cUhHZTNnM3FwSUV4bnJCczNUamYwbjhrT3pFVmpFU2xBT1NKV2lrMHRFUTZDNW9DdFFpZWU3NE9sMzZiNGdqeVBac25zczJtajdoaWxySGZySUZ0aUo1SGZraW5mbEEtc01nUjZUYkU3NmJNdGEwY0d0c0xJb0FoMTBpZWNodXoxX1l4VThuYnciLCJpZCI6ImZjX01OV01hZXk4QWFPc3F0c1AxNWVQNFFrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF0ZXN0IEFtYXpvbiBzY2FuZGFsPyIsImxrIjoiR2lGM2FHRjBJR2x6SUhSb1pTQnNZWFJsYzNRZ1lXMWhlbTl1SUhOallXNWtZV3ciLCJicyI6ImMzWE92UXJDTUJRRllGd3pPWmFxY0ZXMGUxYUg2Q291VHAwdnRqYUJOSkhtUXFodjR6UDVOazRtdEIzcXp4YklkODg1N015MnVVVEtIRlJXbVFxc0FhOUl3cUhHZTNnM3FwSUV4bnJCczNUamYwbjhrT3pFVmpFU2xBT1NKV2lrMHRFUTZDNW9DdFFpZWU3NE9sMzZiNGdqeVBac25zczJtajdoaWxySGZySUZ0aUo1SGZraW5mbEEtc01nUjZUYkU3NmJNdGEwY0d0c0xJb0FoMTBpZWNodXoxX1l4VThuYnciLCJpZCI6ImZjX01OV01hZXk4QWFPc3F0c1AxNWVQNFFrXzEifQ%3D%3D"
+    },
+    {
+      "question": "Why is Amazon falling today?",
+      "type": "featured_snippet",
+      "snippet": "Amazon shares fall as it joins Big Tech AI spending spree. Amazon has announced plans to invest $200bn (£147.7bn) in artificial intelligence (AI) and infrastructure, becoming the latest US tech giant to set out a sharp rise in spending. It dwarfs the $125bn Amazon spent on AI last year, and appeared to rattle investors ...",
+      "title": "Amazon shares fall as it joins Big Tech AI spending spree - BBC",
+      "date": "5 days ago",
+      "link": "https://www.bbc.com/news/articles/c150e144we3o#:~:text=Amazon%20has%20announced%20plans%20to,and%20appeared%20to%20rattle%20investors",
+      "displayed_link": "https://www.bbc.com › news › articles",
+      "source_logo": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VVUQRyNzCqvHljH2Ci9eyEtr6slgAm6WTVjn_GGF4Cg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2h5IGlzIEFtYXpvbiBmYWxsaW5nIHRvZGF5PyIsImxrIjoiR2h0M2FIa2dZVzFoZW05dUlHbHpJR1poYkd4cGJtY2dkRzlrWVhrIiwiYnMiOiJjM1hPdlFyQ01CUUZZRnd6T1phcWNGVzBlMWFINkNvdVRwMHZ0amFCTkpIbVFxaHY0elA1Tms0bXRCM3F6eGJJZDg4NTdNeTJ1VVRLSEZSV21RcXNBYTlJd3FIR2UzZzNxcElFeG5yQnMzVGpmMG44a096RVZqRVNsQU9TSldpazB0RVE2QzVvQ3RRaWVlNzRPbDM2YjRnanlQWnNuc3MybWo3aGlsckhmcklGdGlKNUhma2luZmxBLXNNZ1I2VGJFNzZiTXRhMGNHdHNMSW9BaDEwaWVjaHV6MV9ZeFU4bmJ3IiwiaWQiOiJmY19NTldNYWV5OEFhT3NxdHNQMTVlUDRRa18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2h5IGlzIEFtYXpvbiBmYWxsaW5nIHRvZGF5PyIsImxrIjoiR2h0M2FIa2dZVzFoZW05dUlHbHpJR1poYkd4cGJtY2dkRzlrWVhrIiwiYnMiOiJjM1hPdlFyQ01CUUZZRnd6T1phcWNGVzBlMWFINkNvdVRwMHZ0amFCTkpIbVFxaHY0elA1Tms0bXRCM3F6eGJJZDg4NTdNeTJ1VVRLSEZSV21RcXNBYTlJd3FIR2UzZzNxcElFeG5yQnMzVGpmMG44a096RVZqRVNsQU9TSldpazB0RVE2QzVvQ3RRaWVlNzRPbDM2YjRnanlQWnNuc3MybWo3aGlsckhmcklGdGlKNUhma2luZmxBLXNNZ1I2VGJFNzZiTXRhMGNHdHNMSW9BaDEwaWVjaHV6MV9ZeFU4bmJ3IiwiaWQiOiJmY19NTldNYWV5OEFhT3NxdHNQMTVlUDRRa18xIn0%3D"
+    },
+    {
+      "question": "Why are they protesting at Amazon?",
+      "type": "featured_snippet",
+      "snippet": "From New Delhi to Montreal and beyond, thousands will take to the streets, picket lines, warehouses, offices, and data centers to Make Amazon Pay for labour abuses, environmental degradation and threats to democracy.",
+      "title": "Thousands of Amazon workers and allies strike and protest in dozens of ...",
+      "date": "Nov 26, 2025",
+      "link": "https://uniglobalunion.org/news/make-amazon-pay-day-2025/#:~:text=From%20New%20Delhi%20to%20Montreal,degradation%20and%20threats%20to%20democracy.",
+      "displayed_link": "https://uniglobalunion.org › make-amazon-pay-day-2025",
+      "source_logo": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VVUQRyNzCqvHljH2Ci9eyEQKOaiE0P0Um9i4ylkkFBE.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2h5IGFyZSB0aGV5IHByb3Rlc3RpbmcgYXQgQW1hem9uPyIsImxrIjoiR2lGM2FIa2dZWEpsSUhSb1pYa2djSEp2ZEdWemRHbHVaeUJoZENCaGJXRjZiMjQiLCJicyI6ImMzWE92UXJDTUJRRllGd3pPWmFxY0ZXMGUxYUg2Q291VHAwdnRqYUJOSkhtUXFodjR6UDVOazRtdEIzcXp4YklkODg1N015MnVVVEtIRlJXbVFxc0FhOUl3cUhHZTNnM3FwSUV4bnJCczNUamYwbjhrT3pFVmpFU2xBT1NKV2lrMHRFUTZDNW9DdFFpZWU3NE9sMzZiNGdqeVBac25zczJtajdoaWxySGZySUZ0aUo1SGZraW5mbEEtc01nUjZUYkU3NmJNdGEwY0d0c0xJb0FoMTBpZWNodXoxX1l4VThuYnciLCJpZCI6ImZjX01OV01hZXk4QWFPc3F0c1AxNWVQNFFrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGNrcFdRaTFITTIxSFdVb3hSbXBQZURKWlUxUTBiVEI2VDBSemNtOXRlREpOVDB4ek5EZEtUVlJRUWxSM05GOWhTMFIwVVhNemNHVjJMV2d6YVU1dWFFeGtYMlp0VlVST1MxcDNUakkwYW5sVVUyTk5XamN6TjFaemR4SVhUVTVYVFdGbGVUaEJZVTl6Y1hSelVERTFaVkEwVVdzYUlrRktTMHhHYlV3d1VWUlhSbVpaY1cxbWNpMVBkMVl5V1RGeVdYTmlVMDVDTFZFIiwiZmN2IjoiMyIsImVpIjoiTU5XTWFleThBYU9zcXRzUDE1ZVA0UWsiLCJxYyI6IkNoSnlaV05sYm5RZ1lXMWhlbTl1SUc1bGQzTVFBSDFRMmpRXyIsInF1ZXN0aW9uIjoiV2h5IGFyZSB0aGV5IHByb3Rlc3RpbmcgYXQgQW1hem9uPyIsImxrIjoiR2lGM2FIa2dZWEpsSUhSb1pYa2djSEp2ZEdWemRHbHVaeUJoZENCaGJXRjZiMjQiLCJicyI6ImMzWE92UXJDTUJRRllGd3pPWmFxY0ZXMGUxYUg2Q291VHAwdnRqYUJOSkhtUXFodjR6UDVOazRtdEIzcXp4YklkODg1N015MnVVVEtIRlJXbVFxc0FhOUl3cUhHZTNnM3FwSUV4bnJCczNUamYwbjhrT3pFVmpFU2xBT1NKV2lrMHRFUTZDNW9DdFFpZWU3NE9sMzZiNGdqeVBac25zczJtajdoaWxySGZySUZ0aUo1SGZraW5mbEEtc01nUjZUYkU3NmJNdGEwY0d0c0xJb0FoMTBpZWNodXoxX1l4VThuYnciLCJpZCI6ImZjX01OV01hZXk4QWFPc3F0c1AxNWVQNFFrXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "rI7e5HicxZTbkqJIEIav90GWmxlFFLu1I4iJ4mRji1oesL0yELA4CChFi_bdvMle7FPN00yBqGBrT3TERmwaFkVl1p91-Mif_66dwPv11z92HG_wE00nSVJFYYjWVtUIfVrHh8CgV-EaR4b947DjGpSBuRplOZzan6m6dWgBfYC3MR4yTWvIQo_KpnCLpY4tlyjuXUwvaNJ4fzdE8lLFVSuoKjV90vPedFdqVes1pl0d0LpPAsB_bhL5KwppZAEIZRdP_jBr7xiUsim8UhwUTqon65AEWZKXo9TLLSWBZErneQgkw0Wdf4cnF7qOHRdS8WmY1LXTFwVA5Tr25uqPivJt582c0mlDbD7wMdElVs07YaovtsD5NAZH7WNWEQFPkUB-XqR9RqohDqQRBHeMlwDfAdb4eS_cC8lMnskTDdWIJG0iwkyNXkbkwdCOYRtZJ8IpSsKkXQslPNWWIQwGQ2sawPjQtOdvEw8vzAcd0saSxK1D3bTMhb2ofc-gNfCZWlyk1m9VOpv5gdXekmqvyjNnZLPLLx8p2ck1bJ_ZvXvKRLrkoM_qz0nabi4RLOCdAp9Sft43kD35czsiC4q3UYQ6mzUuDYvX1OQ5IJiDTt5XS7crgFyfgEx-HgRS_oV3CptU09NDAomU01QIqCWFk2VKSIEk9rSqrNM8utFRlHxofRbs05Eu0RWy1OlGswWGAijD37lsGpMNKkdkv2zTP_glcGL0Crkiqp3t0plpqKdZbBdGLbkf9Ob19zVgehOYoxn6yy9UVOP_gLdQbwXhI7zwM3ihJHxWb_OrudTbUfb-AgrO3GAO76XeJidXvpoLvOMzvOOb9bYELw8-gZe_By_6AK9Uhle5D6-knuElyd1Svc0-gnRJBXi_XG9fv1BvM4at46NcfN9cdLcIy6-7xDG8yuDQ3K2FiJlht9KvWFF7F4CPRXjlx0-6uf6-cMwnvt6NDya15UaWYQXxN-Dr72HwLbASTPnrKORq-oMjTJaON5HtdmPjeCjRbHc80XR5Oar7ltOZCF5t7TF7k6k7SayJSlNshVDU9F7YitzhoIncaSNa9YHHuGIw7bLzmE-aXoV9GGpqHPtkKoCzYU932O2--354fq1A1dTbj06iPa58az_SjFfZ6wh2uLVhCLN1YU5E_HjUCx9J1aR83cQWx1B-ZHDkrFkE-hDMEDAAoLChLyy845rLB3OlG8yqbTTqTdOgfBQfNhzLUDiIOOY3xjPB9g",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=rI7e5HicxZTbkqJIEIav90GWmxlFFLu1I4iJ4mRji1oesL0yELA4CChFi_bdvMle7FPN00yBqGBrT3TERmwaFkVl1p91-Mif_66dwPv11z92HG_wE00nSVJFYYjWVtUIfVrHh8CgV-EaR4b947DjGpSBuRplOZzan6m6dWgBfYC3MR4yTWvIQo_KpnCLpY4tlyjuXUwvaNJ4fzdE8lLFVSuoKjV90vPedFdqVes1pl0d0LpPAsB_bhL5KwppZAEIZRdP_jBr7xiUsim8UhwUTqon65AEWZKXo9TLLSWBZErneQgkw0Wdf4cnF7qOHRdS8WmY1LXTFwVA5Tr25uqPivJt582c0mlDbD7wMdElVs07YaovtsD5NAZH7WNWEQFPkUB-XqR9RqohDqQRBHeMlwDfAdb4eS_cC8lMnskTDdWIJG0iwkyNXkbkwdCOYRtZJ8IpSsKkXQslPNWWIQwGQ2sawPjQtOdvEw8vzAcd0saSxK1D3bTMhb2ofc-gNfCZWlyk1m9VOpv5gdXekmqvyjNnZLPLLx8p2ck1bJ_ZvXvKRLrkoM_qz0nabi4RLOCdAp9Sft43kD35czsiC4q3UYQ6mzUuDYvX1OQ5IJiDTt5XS7crgFyfgEx-HgRS_oV3CptU09NDAomU01QIqCWFk2VKSIEk9rSqrNM8utFRlHxofRbs05Eu0RWy1OlGswWGAijD37lsGpMNKkdkv2zTP_glcGL0Crkiqp3t0plpqKdZbBdGLbkf9Ob19zVgehOYoxn6yy9UVOP_gLdQbwXhI7zwM3ihJHxWb_OrudTbUfb-AgrO3GAO76XeJidXvpoLvOMzvOOb9bYELw8-gZe_By_6AK9Uhle5D6-knuElyd1Svc0-gnRJBXi_XG9fv1BvM4at46NcfN9cdLcIy6-7xDG8yuDQ3K2FiJlht9KvWFF7F4CPRXjlx0-6uf6-cMwnvt6NDya15UaWYQXxN-Dr72HwLbASTPnrKORq-oMjTJaON5HtdmPjeCjRbHc80XR5Oar7ltOZCF5t7TF7k6k7SayJSlNshVDU9F7YitzhoIncaSNa9YHHuGIw7bLzmE-aXoV9GGpqHPtkKoCzYU932O2--354fq1A1dTbj06iPa58az_SjFfZ6wh2uLVhCLN1YU5E_HjUCx9J1aR83cQWx1B-ZHDkrFkE-hDMEDAAoLChLyy845rLB3OlG8yqbTTqTdOgfBQfNhzLUDiIOOY3xjPB9g"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Amazon News: Breaking news about Amazon and latest ...",
+      "link": "https://www.aboutamazon.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aboutamazon.com/&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECCQQAQ",
+      "displayed_link": "https://www.aboutamazon.com",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3FLZmWFa1WvF9Lnf_uoqmgY.png",
+      "snippet": "Amazon Pharmacy will expand Same-Day Delivery to nearly 4,500 cities in 2026 · Matt Garman, Keynote speaker and AWS CEO, gesturing on stage with futuristic ...",
+      "snippet_highlighted_words": [
+        "Amazon"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "News",
+            "link": "https://www.aboutamazon.com/news",
+            "snippet": "Amazon.comConditions of UseAmazon Privacy Policy ..."
+          },
+          {
+            "title": "Update on our organization",
+            "link": "https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026",
+            "snippet": "Amazon.comConditions of UseAmazon Privacy Policy ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Amazon Pharmacy will expand Same-Day Delivery to nearly 4,500 cities in 2026 · Matt Garman, Keynote speaker and AWS CEO, gesturing on stage with futuristic ...",
+          "source_info_link": "https://www.aboutamazon.com/",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3ILIi7ydLatPzj4Ino8JCcsaKxsxjhT1uIjfhKbXUr8n.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aboutamazon.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aboutamazon.com%2F",
+      "source": "About Amazon"
+    },
+    {
+      "position": 2,
+      "title": "Amazon news - Today's latest updates",
+      "link": "https://www.cbsnews.com/tag/amazon/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cbsnews.com/tag/amazon/&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECBsQAQ",
+      "displayed_link": "https://www.cbsnews.com › Amazon",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3Du5umPFluRPCU3AdnMgofI.png",
+      "snippet": "Amazon issuing Prime refunds after $2.5B settlement. Here's what to know. After FTC settlement, eligible Amazon Prime customers will automatically receive ...",
+      "snippet_highlighted_words": [
+        "Amazon issuing Prime refunds after $2.5B settlement"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Amazon issuing Prime refunds after $2.5B settlement. Here's what to know. After FTC settlement, eligible Amazon Prime customers will automatically receive ...",
+          "source_info_link": "https://www.cbsnews.com/tag/amazon/",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3JifP34b-eOyAAnpVwYnY3EySO7F12FTxxgsHAVq9vnZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cbsnews.com/tag/amazon/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cbsnews.com%2Ftag%2Famazon%2F",
+      "source": "CBS News"
+    },
+    {
+      "position": 3,
+      "title": "Amazon - BBC News",
+      "link": "https://www.bbc.com/news/topics/c50znx8v8y4t",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bbc.com/news/topics/c50znx8v8y4t&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECDkQAQ",
+      "displayed_link": "https://www.bbc.com › news › topics",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3CuW_HLoiGZtGaGU86baGrA.png",
+      "snippet": "Amazon shares fall as it joins Big Tech AI spending spree · Amazon closing centre catastrophic, says councillor · Amazon customers told to expect delays after ...",
+      "snippet_highlighted_words": [
+        "Amazon shares fall as it joins Big Tech AI spending spree"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Amazon shares fall as it joins Big Tech AI spending spree · Amazon closing centre catastrophic, says councillor · Amazon customers told to expect delays after ...",
+          "source_info_link": "https://www.bbc.com/news/topics/c50znx8v8y4t",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3A_G-wJ406YDtTGiWal4GakXJig0IYqub9AgrsgZYENb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bbc.com/news/topics/c50znx8v8y4t&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bbc.com%2Fnews%2Ftopics%2Fc50znx8v8y4t",
+      "source": "BBC"
+    },
+    {
+      "position": 4,
+      "title": "Amazon.com, Inc. (AMZN) Latest Stock News & Headlines",
+      "link": "https://finance.yahoo.com/quote/AMZN/news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://finance.yahoo.com/quote/AMZN/news/&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECDoQAQ",
+      "displayed_link": "https://finance.yahoo.com › quote › AMZN › news",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3PycNxsBOgq_07osGA70ib8.png",
+      "snippet": "Amazon faces significant challenges with a $200 billion capital expenditure forecast and disappointing operating income guidance.",
+      "snippet_highlighted_words": [
+        "Amazon"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Amazon faces significant challenges with a $200 billion capital expenditure forecast and disappointing operating income guidance.",
+          "source_info_link": "https://finance.yahoo.com/quote/AMZN/news/",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3Gg49EJ3-z3eWoql3z5i5OGXaow_rLpGyc3FHUGyi9fo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://finance.yahoo.com/quote/AMZN/news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffinance.yahoo.com%2Fquote%2FAMZN%2Fnews%2F",
+      "source": "Yahoo"
+    },
+    {
+      "position": 5,
+      "title": "What's New at AWS – Cloud Innovation & News",
+      "link": "https://aws.amazon.com/new/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aws.amazon.com/new/&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECEAQAQ",
+      "displayed_link": "https://aws.amazon.com › new",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3ON2tRPa0l0AMMfn5_NJlb0.png",
+      "snippet": "The AWS Cloud platform expands daily. Learn about announcements, launches, news, innovation and more from Amazon Web Services.",
+      "snippet_highlighted_words": [
+        "Learn about announcements, launches, news, innovation and more"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The AWS Cloud platform expands daily. Learn about announcements, launches, news, innovation and more from Amazon Web Services.",
+          "source_info_link": "https://aws.amazon.com/new/",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3D8AqwAR_JGSqZtLp1zsLmA1GR3lJreLMKXmUjIQHWnH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://aws.amazon.com/new/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Faws.amazon.com%2Fnew%2F",
+      "source": "Amazon.com"
+    },
+    {
+      "position": 6,
+      "title": "Amazon Inc.",
+      "link": "https://www.nytimes.com/topic/company/amazoncom-inc",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nytimes.com/topic/company/amazoncom-inc&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECD0QAQ",
+      "displayed_link": "https://www.nytimes.com › topic › company › amazonc...",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3JXuLBpYYYLKtG0u1eIBEik.png",
+      "snippet": "Amazon to Cut 16,000 Jobs in Latest Round of Layoffs. The e-commerce giant has been cutting costs while pouring resources into building data centers to compete ...",
+      "snippet_highlighted_words": [
+        "Amazon to Cut 16,000 Jobs in Latest Round of Layoffs"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Amazon to Cut 16,000 Jobs in Latest Round of Layoffs. The e-commerce giant has been cutting costs while pouring resources into building data centers to compete ...",
+          "source_info_link": "https://www.nytimes.com/topic/company/amazoncom-inc",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3NRCPXcZZFAaXbbydH8y3SNHe9JTNBlc116cmEQBZMVt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nytimes.com/topic/company/amazoncom-inc&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nytimes.com%2Ftopic%2Fcompany%2Famazoncom-inc",
+      "source": "The New York Times"
+    },
+    {
+      "position": 7,
+      "title": "AMZN: Amazon.com Inc - Stock Price, Quote and News",
+      "link": "https://www.cnbc.com/quotes/AMZN",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/quotes/AMZN&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECDsQAQ",
+      "displayed_link": "https://www.cnbc.com › quotes › AMZN",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3DSU-HeengmNkIQ-NLwMaWk.jpeg",
+      "snippet": "Amazon.com Inc AMZN:NASDAQ ; Last | 1:42 PM EST. 204.49 quote price arrow down -2.47 (-1.19%) ; Volume. 43,141,360 ; 52 week range. 161.38 - 258.60.",
+      "snippet_highlighted_words": [
+        "Amazon.com Inc AMZN:NASDAQ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Amazon.com Inc AMZN:NASDAQ ; Last | 1:42 PM EST. 204.49 quote price arrow down -2.47 (-1.19%) ; Volume. 43,141,360 ; 52 week range. 161.38 - 258.60.",
+          "source_info_link": "https://www.cnbc.com/quotes/AMZN",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3P4uO1IYoTrR6x0gHbUY1Pz2tvPLh1H3E3kp8xanqE3W.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/quotes/AMZN&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2Fquotes%2FAMZN",
+      "source": "CNBC"
+    },
+    {
+      "position": 8,
+      "title": "Amazon Hot New Releases",
+      "link": "https://www.amazon.com/gp/new-releases",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/gp/new-releases&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQFnoECDgQAQ",
+      "displayed_link": "https://www.amazon.com › new-releases",
+      "favicon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3GeszIvuhI_t7j8Jf0jnAEk.png",
+      "snippet": "#1. Amazon Fire TV Stick 4K Select (newest model), start streaming in 4K, AI-powered search, and free & live TV · #2. Amazon Echo Show 11 (newest model), Vibrant ...",
+      "snippet_highlighted_words": [
+        "Amazon",
+        "newest",
+        "Amazon",
+        "newest"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "#1. Amazon Fire TV Stick 4K Select (newest model), start streaming in 4K, AI-powered search, and free & live TV · #2. Amazon Echo Show 11 (newest model), Vibrant ...",
+          "source_info_link": "https://www.amazon.com/gp/new-releases",
+          "icon": "https://serpapi.com/searches/698cd52fa973c4b71b8e03fe/images/VvWIaPusoVEJ8Xyp_YiF3FDCwEGy_NXoa48JZpPcLrM5I9NvfuwAF0p5V0MmMaTW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.com/gp/new-releases&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.com%2Fgp%2Fnew-releases",
+      "source": "Amazon.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent amazon news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+amazon+news+today&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+amazon+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Amazon News Today live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon+News+Today+live&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Amazon+News+Today+live"
+    },
+    {
+      "block_position": 1,
+      "query": "Amazon news and rumors",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon+news+and+rumors&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Amazon+news+and+rumors"
+    },
+    {
+      "block_position": 1,
+      "query": "Amazon News for employees",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon+News+for+employees&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Amazon+News+for+employees"
+    },
+    {
+      "block_position": 1,
+      "query": "Amazon breaking news today USA",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon+breaking+news+today+USA&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Amazon+breaking+news+today+USA"
+    },
+    {
+      "block_position": 1,
+      "query": "Amazon News layoff",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon+News+layoff&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Amazon+News+layoff"
+    },
+    {
+      "block_position": 1,
+      "query": "Current situation of Amazon company",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Current+situation+of+Amazon+company&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Current+situation+of+Amazon+company"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest news about Amazon company",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+news+about+Amazon+company&sa=X&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Amazon+company"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=10&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8NMDegQIFBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=10&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAE",
+      "3": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=20&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAG",
+      "4": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=30&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAI",
+      "5": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=40&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAK",
+      "6": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=50&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAM",
+      "7": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=60&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAO",
+      "8": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=70&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAQ",
+      "9": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=80&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAS",
+      "10": "https://www.google.com/search?q=Recent+Amazon+news&sca_esv=5b6dfac1f9c325dc&ei=MNWMaey8AaOsqtsP15eP4Qk&start=90&sa=N&sstk=Af77f_fMw0vrxBxu42XIR8Kn_zzM4kcMrpgnfBKHpuHbzQZNZmLbJr_e5zfY-OyPbFifJXWFT1N9fMuxCcW42wLTMGxCJoWf6w3N3w&ved=2ahUKEwjslPD_ktKSAxUjlmoFHdfLI5wQ8tMDegQIFBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Amazon+news&start=90"
+    }
+  }
+}

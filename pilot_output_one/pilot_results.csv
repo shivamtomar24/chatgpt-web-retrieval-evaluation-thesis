@@ -1,0 +1,2 @@
+query_text,timestamp,model,model_browsing,gpt_position,gpt_url,gpt_title,gpt_why,http_status,final_url,domain,word_count,has_ld_json,has_faq_schema,contains_QA_headings,query_token_count
+Contact page for Siemens Germany,2026-02-11T23:03:39.326190,gpt-4o-mini,browsing=ON,1,https://new.siemens.com/global/en/company/contact.html,Contact Siemens,"This is the official contact page for Siemens, providing various contact options.",404,https://www.siemens.com/global/en/company/contact.html,siemens.com,80,False,False,False,0

@@ -1,0 +1,1474 @@
+{
+  "search_metadata": {
+    "id": "698cd3b5f0114ad82c92e19d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/EJm7jplvBqBpODmEZEJI1g/698cd3b5f0114ad82c92e19d.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/EJm7jplvBqBpODmEZEJI1g/698cd3b5f0114ad82c92e19d.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:37 UTC",
+    "processed_at": "2026-02-11 19:08:37 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+Microsoft+Office+365&oq=Buy+Microsoft+Office+365&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/EJm7jplvBqBpODmEZEJI1g/698cd3b5f0114ad82c92e19d.html",
+    "total_time_taken": 2.25
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy Microsoft Office 365",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy Microsoft Office 365",
+    "total_results": 427000000,
+    "time_taken_displayed": 0.37,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "How to Purchase, Apply, and install Microsoft 365 Office ...",
+      "link": "https://www.youtube.com/watch?v=WC1S9oQpcxY",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdcKRtbmoWpF4oh1mV_AsnqKbosLtg9BaQGFJ2qhvuu-yfiERBkdpnAg&s",
+      "channel": "Tech Pub",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Beginner Guide to Purchasing Microsoft 365 Services",
+      "link": "https://www.youtube.com/watch?v=U6_IJuCa2Z4",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMxHzgviOFt8cAtQkn_sjktqpooFai5aSJ16-frjqRlWzySn2sp2QeCQ&s",
+      "channel": "Tech Pub",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "The Truth About Buying Microsoft Office Online (What No One ...",
+      "link": "https://www.youtube.com/watch?v=icdFrkPcbh8",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI3-zsbRqJ2QLQ6AgdyAkq9Pby8ovdga2B2YzvUfsBacmzaClTIEbVnQ&s",
+      "channel": "Indigo Software LLC",
+      "platform": "YouTube"
+    }
+  ],
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71LmeVdYwk3zBY8kUPXbh1go.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71O8EgSsy70pk05bAa4nLQCYslG3gFxS2ksKP07wO3yFw.png",
+      "source": "Microsoft Store",
+      "title": "Microsoft 365 Basic",
+      "price": "$1.99",
+      "extracted_price": 1.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTIyMjUxMjQ1MjEyNDc5NDE2ODkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI2NTQ5ODc0Mjg5MDc2MTkxODgxIiwiaW1hZ2VEb2NpZCI6IjI5NzgxMjk5OTQ5NzcyODc1NjMiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStNaWNyb3NvZnQrT2ZmaWNlKzM2NSIsImdwY2lkIjoiNzg5MTM5NTY0NTI0MDI3Mzc2MSIsIm1pZCI6IjU3NjQ2Mjg3Njc2NDIzOTk4OSIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTIyMjUxMjQ1MjEyNDc5NDE2ODkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI2NTQ5ODc0Mjg5MDc2MTkxODgxIiwiaW1hZ2VEb2NpZCI6IjI5NzgxMjk5OTQ5NzcyODc1NjMiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStNaWNyb3NvZnQrT2ZmaWNlKzM2NSIsImdwY2lkIjoiNzg5MTM5NTY0NTI0MDI3Mzc2MSIsIm1pZCI6IjU3NjQ2Mjg3Njc2NDIzOTk4OSIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71NTqy8ZhCbGJIuc2XD0iv8g.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71AWERJKaQyw92SZD5WMxeFPiOSyrovueNE_Hi9lRsV4n.png",
+      "source": "Best Buy",
+      "title": "Microsoft 365 Personal",
+      "rating": 4.6,
+      "reviews": 33000,
+      "price": "$99.99",
+      "extracted_price": 99.99,
+      "delivery": "Free next-day delivery",
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTQwMDgxMTMzMjI1MzI1NTY4NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkzNTc2NzYxODE5NDU2NTEyMSIsImltYWdlRG9jaWQiOiIxNzg2OTI5MzIzMzk1Mzk2NzU5NiIsInJkcyI6IlBDXzc2MjY3NDUxODQzMzE3Nzg0NDh8UFJPRF9QQ183NjI2NzQ1MTg0MzMxNzc4NDQ4IiwicXVlcnkiOiJCdXkrTWljcm9zb2Z0K09mZmljZSszNjUiLCJncGNpZCI6Ijc2MjY3NDUxODQzMzE3Nzg0NDgiLCJtaWQiOiI1NzY0NjI3OTYwNTQwNzUwMzIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTQwMDgxMTMzMjI1MzI1NTY4NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjkzNTc2NzYxODE5NDU2NTEyMSIsImltYWdlRG9jaWQiOiIxNzg2OTI5MzIzMzk1Mzk2NzU5NiIsInJkcyI6IlBDXzc2MjY3NDUxODQzMzE3Nzg0NDh8UFJPRF9QQ183NjI2NzQ1MTg0MzMxNzc4NDQ4IiwicXVlcnkiOiJCdXkrTWljcm9zb2Z0K09mZmljZSszNjUiLCJncGNpZCI6Ijc2MjY3NDUxODQzMzE3Nzg0NDgiLCJtaWQiOiI1NzY0NjI3OTYwNTQwNzUwMzIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71MFVzZRSqGCbP6RFrZhHJyo.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71AIVVvbAHBcwfitWDfPRHHHINkzpljwEEu9mJDxnPrY9.png",
+      "source": "Mydigitallicenses",
+      "title": "Office 365 Personal Digital Account | Mydigitallicenses",
+      "rating": 4.6,
+      "reviews": 33000,
+      "price": "$12.99",
+      "extracted_price": 12.99,
+      "delivery": "Free delivery by Fri",
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMTIzNzE5NjkzNTE2MDM3MzY5MCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyMzcxOTY5MzUxNjAzNzM2OTAiLCJpbWFnZURvY2lkIjoiOTgxNDgwMjU3ODA4MDg2NjgxNiIsInJkcyI6IlBDXzc2MjY3NDUxODQzMzE3Nzg0NDh8UFJPRF9QQ183NjI2NzQ1MTg0MzMxNzc4NDQ4IiwicXVlcnkiOiJCdXkrTWljcm9zb2Z0K09mZmljZSszNjUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMTIzNzE5NjkzNTE2MDM3MzY5MCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyMzcxOTY5MzUxNjAzNzM2OTAiLCJpbWFnZURvY2lkIjoiOTgxNDgwMjU3ODA4MDg2NjgxNiIsInJkcyI6IlBDXzc2MjY3NDUxODQzMzE3Nzg0NDh8UFJPRF9QQ183NjI2NzQ1MTg0MzMxNzc4NDQ4IiwicXVlcnkiOiJCdXkrTWljcm9zb2Z0K09mZmljZSszNjUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71KMCK0tXODnXj8-cFh3vcX0.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71CJU9vm4ZEWP4ukpQ840yix5rizVQ5ZVJna1VHynZ657.png",
+      "source": "Nerdused",
+      "title": "Microsoft OFFICE 365 PRO PLUS | 1 Year Subscription Account | 100GB STORAGE | 5 DEVICES | PC/MAC/iOS/ANDROID Instant Download",
+      "rating": 4.4,
+      "reviews": 62,
+      "price": "$29.99",
+      "extracted_price": 29.99,
+      "delivery": "Free next-day delivery",
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMTIyMDI5MDY2NTY5ODMwMDc2MDYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjIwMjkwNjY1Njk4MzAwNzYwNiIsImltYWdlRG9jaWQiOiI4OTQ3NDA4MjU3NDM3ODE4Mzg1IiwicmRzIjoiUENfMTI1NDQ2Njc2ODA4MDA0MzI3NDN8UFJPRF9QQ18xMjU0NDY2NzY4MDgwMDQzMjc0MyIsInF1ZXJ5IjoiQnV5K01pY3Jvc29mdCtPZmZpY2UrMzY1IiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMTIyMDI5MDY2NTY5ODMwMDc2MDYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjIwMjkwNjY1Njk4MzAwNzYwNiIsImltYWdlRG9jaWQiOiI4OTQ3NDA4MjU3NDM3ODE4Mzg1IiwicmRzIjoiUENfMTI1NDQ2Njc2ODA4MDA0MzI3NDN8UFJPRF9QQ18xMjU0NDY2NzY4MDgwMDQzMjc0MyIsInF1ZXJ5IjoiQnV5K01pY3Jvc29mdCtPZmZpY2UrMzY1IiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71PypjDK_YHAdp_yco5g8FJw.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71PUqxmK3rHWNnYgsSAUe1yCO2qbUULTlaWyQs7YHqeVj.png",
+      "source": "Microsoft Store",
+      "title": "Microsoft 365 Premium",
+      "price": "$199.99",
+      "extracted_price": 199.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTExMjU5MDQ4MjM0NTc0Nzc0MjgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI1MTUxOTk0ODYyMTExMTMzMDMyIiwiaW1hZ2VEb2NpZCI6Ijg5NDUwMzQ0OTY1MTA4MTYwNjQiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStNaWNyb3NvZnQrT2ZmaWNlKzM2NSIsImdwY2lkIjoiMjMxNTQ0MjY2Mzc4ODI1Nzg5IiwibWlkIjoiNTc2NDYyNTIzNTE4NDg5NTE3IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTExMjU5MDQ4MjM0NTc0Nzc0MjgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI1MTUxOTk0ODYyMTExMTMzMDMyIiwiaW1hZ2VEb2NpZCI6Ijg5NDUwMzQ0OTY1MTA4MTYwNjQiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStNaWNyb3NvZnQrT2ZmaWNlKzM2NSIsImdwY2lkIjoiMjMxNTQ0MjY2Mzc4ODI1Nzg5IiwibWlkIjoiNTc2NDYyNTIzNTE4NDg5NTE3IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71P7LGT8pHjQSeZydFBCbT2A.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71BX_wUuQ0N_Nio1czIXxtp6OHFadMpJwk7x0FTNYQFbR.png",
+      "source": "CDW",
+      "title": "Microsoft Office 365 Pro Plus A - subscription license - 1 user",
+      "rating": 3.8,
+      "reviews": 546,
+      "price": "$12.99",
+      "extracted_price": 12.99,
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMzE2NTk2OTA4Njk2MjQ5NDYzMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjMxNjU5NjkwODY5NjI0OTQ2MzAiLCJpbWFnZURvY2lkIjoiOTY5MTI3Njc2NjQ0ODg0NDMxOCIsInJkcyI6IlBDXzE2NDAyNjI1MDI2NDYxMzEwNzYyfFBST0RfUENfMTY0MDI2MjUwMjY0NjEzMTA3NjIiLCJxdWVyeSI6IkJ1eStNaWNyb3NvZnQrT2ZmaWNlKzM2NSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMzE2NTk2OTA4Njk2MjQ5NDYzMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjMxNjU5NjkwODY5NjI0OTQ2MzAiLCJpbWFnZURvY2lkIjoiOTY5MTI3Njc2NjQ0ODg0NDMxOCIsInJkcyI6IlBDXzE2NDAyNjI1MDI2NDYxMzEwNzYyfFBST0RfUENfMTY0MDI2MjUwMjY0NjEzMTA3NjIiLCJxdWVyeSI6IkJ1eStNaWNyb3NvZnQrT2ZmaWNlKzM2NSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71OGMzA7GV2-qVKIos3kJJRo.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71ObV1rJ9C17grE8ur5JF2AG-jSXvqdQwJipueYQia-WL.png",
+      "source": "K4G.COM",
+      "title": "Microsoft 365 Family",
+      "rating": 4.8,
+      "reviews": 12000,
+      "price": "$10.93",
+      "extracted_price": 10.93,
+      "original_price": "$24",
+      "extracted_original_price": 24,
+      "extensions": [
+        "55% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiODc3NTk4Njg5ODA1MTg3NDk5OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE3OTExNTE2NTczODQyNTA2NTI2IiwiaW1hZ2VEb2NpZCI6IjUxMTg1MzYwNDEwNzk2NjU0MDAiLCJyZHMiOiJQQ18xNjk5NDI3OTE0MTE1MzI2OTc1NHxQUk9EX1BDXzE2OTk0Mjc5MTQxMTUzMjY5NzU0IiwicXVlcnkiOiJCdXkrTWljcm9zb2Z0K09mZmljZSszNjUiLCJncGNpZCI6IjE2OTk0Mjc5MTQxMTUzMjY5NzU0IiwibWlkIjoiNTc2NDYyNzc1ODE1NTAxMDgwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiODc3NTk4Njg5ODA1MTg3NDk5OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE3OTExNTE2NTczODQyNTA2NTI2IiwiaW1hZ2VEb2NpZCI6IjUxMTg1MzYwNDEwNzk2NjU0MDAiLCJyZHMiOiJQQ18xNjk5NDI3OTE0MTE1MzI2OTc1NHxQUk9EX1BDXzE2OTk0Mjc5MTQxMTUzMjY5NzU0IiwicXVlcnkiOiJCdXkrTWljcm9zb2Z0K09mZmljZSszNjUiLCJncGNpZCI6IjE2OTk0Mjc5MTQxMTUzMjY5NzU0IiwibWlkIjoiNTc2NDYyNzc1ODE1NTAxMDgwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71NrsVzho07qnKRYqLXtjsp4.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/OljPxeuFxuuVhv7QniS71H35hPMzwlOGqKtWFpvw5PEaGZv_IcRoDo3iVQMnsjUv.png",
+      "source": "CDW",
+      "title": "Microsoft Office 365 Pro Plus A - Subscription License - 1 User",
+      "rating": 3.8,
+      "reviews": 546,
+      "price": "$25.99",
+      "extracted_price": 25.99,
+      "immersive_product_page_token": "eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMTQ5MDA4ODg1NjE5MjU1NzYwMTgiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDkwMDg4ODU2MTkyNTU3NjAxOCIsImltYWdlRG9jaWQiOiIyMDc4ODIzNzUyOTg2NDg1ODMxIiwicmRzIjoiUENfMTY0MDI2MjUwMjY0NjEzMTA3NjJ8UFJPRF9QQ18xNjQwMjYyNTAyNjQ2MTMxMDc2MiIsInF1ZXJ5IjoiQnV5K01pY3Jvc29mdCtPZmZpY2UrMzY1IiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InR0T01hY3FKRTlmNTFlOFBrTVBHMFE4IiwicHJvZHVjdGlkIjoiMTQ5MDA4ODg1NjE5MjU1NzYwMTgiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDkwMDg4ODU2MTkyNTU3NjAxOCIsImltYWdlRG9jaWQiOiIyMDc4ODIzNzUyOTg2NDg1ODMxIiwicmRzIjoiUENfMTY0MDI2MjUwMjY0NjEzMTA3NjJ8UFJPRF9QQ18xNjQwMjYyNTAyNjQ2MTMxMDc2MiIsInF1ZXJ5IjoiQnV5K01pY3Jvc29mdCtPZmZpY2UrMzY1IiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Can I just buy Microsoft 365?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, you can buy Microsoft Office outright as a one-time purchase (like Office 2024), which gives you permanent ownership of classic apps for a single computer but without subscription features or future upgrades, unlike the subscription-based Microsoft 365 (M365) which always stays updated and includes cloud services. The choice depends on whether you prefer a single upfront cost for basic functionality or ongoing access to the latest features and cloud benefits.",
+          "snippet_links": [
+            {
+              "text": "Office 2024",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Office+2024&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIkQIQAg"
+            },
+            {
+              "text": "Microsoft 365",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+365&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIkQIQAw"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, you can buy Microsoft Office outright as a one-time purchase"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "One-Time Purchase Options (Office 2024)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What you get: Classic desktop versions of Word, Excel, PowerPoint, and sometimes Outlook/OneNote, installed on one PC or Mac."
+            },
+            {
+              "snippet": "Pros: Pay once and own it forever (for that version)."
+            },
+            {
+              "snippet": "Cons: No new features in the future; you'll need to buy the next version later.",
+              "reference_indexes": [
+                1,
+                3,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Subscription Option (Microsoft 365)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What you get: Always the latest apps, multi-device use (PC, Mac, tablet, phone), and cloud services like OneDrive storage.",
+              "reference_indexes": [
+                2,
+                5,
+                6
+              ]
+            },
+            {
+              "snippet": "Pros: Continuous updates, more features (including AI), and cloud integration.",
+              "reference_indexes": [
+                0,
+                2,
+                6
+              ]
+            },
+            {
+              "snippet": "Cons: Requires ongoing monthly or yearly payments.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How to choose"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Buy Outright (Office 2024):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+Outright+(Office+2024)&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUImwEQAw",
+              "snippet": "If you only need core apps, don't mind missing out on new features, and prefer a single payment.",
+              "reference_indexes": [
+                3,
+                6
+              ]
+            },
+            {
+              "title": "Subscribe (Microsoft 365):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Subscribe+(Microsoft+365)&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIvwEQAw",
+              "snippet": "If you need the latest tools, use multiple devices, and value cloud storage and collaboration.",
+              "reference_indexes": [
+                2,
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSboO59euiHrSAOE1lB3MbqGLYbOqkA4UYQAV-G5unjVoteeGZytHUc_obe&s",
+      "references": [
+        {
+          "title": "Can I still buy a stand alone Microsoft Office license (non subscription ...",
+          "link": "https://www.reddit.com/r/microsoft/comments/103ny8s/can_i_still_buy_a_stand_alone_microsoft_office/#:~:text=Yes%20you%20can%2C%20there%20are,%E2%80%A2%201y%20ago",
+          "snippet": "Jan 5, 2023 — Yes you can, there are still normal retail Office releases, Office 2019 or the latest 2021, for normal end consumers th...",
+          "source": "RReddit · r/microsoft",
+          "index": 0
+        },
+        {
+          "title": "Compare Microsoft 365 Plans & Pricing (Formerly Office 365)",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/buy/microsoft-365#:~:text=Office%20Home%20&%20Business%202024%20*%20One%2Dtime,and%20OneNote.%20*%20Access%20to%20support%20resources.",
+          "snippet": "Office Home & Business 2024 * One-time purchase for 1 PC or Mac. * Classic 2024 desktop versions of Word, Excel, PowerPoint, Outl...",
+          "source": "Microsoft",
+          "index": 1
+        },
+        {
+          "title": "What's the difference between Microsoft 365 and Office 2024?",
+          "link": "https://support.microsoft.com/en-us/office/what-s-the-difference-between-microsoft-365-and-office-2024-ed447ebf-6060-46f9-9e90-a239bd27eb96#:~:text=Microsoft%20365%20subscription,-(Example:%20Microsoft%20365&text=Pay%20a%20single%2C%20one%2Dtime,paying%20for%20a%20full%20year.",
+          "snippet": "Microsoft 365 subscription ... Pay a single, one-time cost. Pay a small monthly fee, or save by paying for a full year.",
+          "source": "Microsoft Support",
+          "index": 2
+        },
+        {
+          "title": "Try or buy Microsoft 365",
+          "link": "https://support.microsoft.com/en-us/office/try-or-buy-microsoft-365-3601d39f-0841-497d-90d0-2ad9242c5643#:~:text=How%20to%20buy%20Microsoft%20Office,have%20to%20buy%20it%20again.",
+          "snippet": "How to buy Microsoft Office without a subscription. Office 2024 is sold as a one-time purchase (without a subscription), which mea...",
+          "source": "Microsoft Support",
+          "index": 3
+        },
+        {
+          "title": "Buy Office Home 2024 for PC or Mac (formerly Home & Student) - Microsoft",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/p/office-home-2024/cfq7ttc0pqvj#:~:text=One%2Dtime%20purchase%20for%201,Works%20with%20Microsoft%20Teams",
+          "snippet": "One-time purchase for 1 PC or Mac. Classic 2024 desktop versions of Word, Excel, PowerPoint, and OneNote. Access to support resour...",
+          "source": "Microsoft",
+          "index": 4
+        },
+        {
+          "title": "Buying Microsoft Office 365: What you need to know",
+          "link": "https://www.youtube.com/watch?t=25&v=6vNw8LUyslE",
+          "snippet": "Apr 5, 2025 — so we'll explore how this is done uh how to download it. and how useful it is and also what applications are involved s...",
+          "source": "YouTube · ComputerTraining",
+          "index": 5
+        },
+        {
+          "title": "How many ways are there to buy Microsoft Office?",
+          "link": "https://www.youtube.com/watch?t=92&v=b1l8LuHNuaM",
+          "snippet": "Oct 3, 2023 — there are a few ways at the end of the video I'll talk about that that I didn't cover but for the for the most part thi...",
+          "source": "YouTube · Windows Champ",
+          "index": 6
+        },
+        {
+          "title": "Buy Office Home & Business 2024 (PC or Mac) - Download & Pricing",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/p/office-home-business-2024/cfq7ttc0pbm7#:~:text=Key%20benefits,use%20at%20home%20or%20work.",
+          "snippet": "Key benefits. The essentials to get it all done. Office Home and Business 2024 is for families and small businesses who want class...",
+          "source": "Microsoft",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJDYW4gSSBqdXN0IGJ1eSBNaWNyb3NvZnQgMzY1PyIsImxrIjoiR2h4allXNGdhU0JxZFhOMElHSjFlU0J0YVdOeWIzTnZablFnTXpZMSIsImJzIjoiYzRXUHpRcUNRQkNBNlRxbmpyRlVUSDh2VU9uVlE1Y0twRnVkdDJWc04xcFhkRVI4Nk40aFJVZ05vZk44M3pjekVNRHNJR004NFRQUEdPOTVpYUZScWN0Y3hManp2V0E3RjFOVkFhWUZiQmVBRU5aTklLSFV5cGhpZnBWRG5ZMVlOWjFmcnA4N3ctTG9DclM1MG1peWZnVFoxVVl3ZVYtM1M0RzZ3OWtCRGh4NE55MjVuck1tVkpwa1F0VVRoU3hyNUVIYzZWLWl5Q2hxYnZYRnZ2Z2p0Z3ZkVnh5UFBnIiwiaWQiOiJmY190dE9NYWNxSkU5ZjUxZThQa01QRzBROF81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJDYW4gSSBqdXN0IGJ1eSBNaWNyb3NvZnQgMzY1PyIsImxrIjoiR2h4allXNGdhU0JxZFhOMElHSjFlU0J0YVdOeWIzTnZablFnTXpZMSIsImJzIjoiYzRXUHpRcUNRQkNBNlRxbmpyRlVUSDh2VU9uVlE1Y0twRnVkdDJWc04xcFhkRVI4Nk40aFJVZ05vZk44M3pjekVNRHNJR004NFRQUEdPOTVpYUZScWN0Y3hManp2V0E3RjFOVkFhWUZiQmVBRU5aTklLSFV5cGhpZnBWRG5ZMVlOWjFmcnA4N3ctTG9DclM1MG1peWZnVFoxVVl3ZVYtM1M0RzZ3OWtCRGh4NE55MjVuck1tVkpwa1F0VVRoU3hyNUVIYzZWLWl5Q2hxYnZYRnZ2Z2p0Z3ZkVnh5UFBnIiwiaWQiOiJmY190dE9NYWNxSkU5ZjUxZThQa01QRzBROF81In0%3D"
+    },
+    {
+      "question": "Can I permanently buy Microsoft 365?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "No, you cannot buy a true \"lifetime\" subscription for Microsoft 365; it's a recurring subscription (monthly/annual) for continuous updates and services, but you can buy perpetual (one-time purchase) versions like Office 2021 or Office 2024 for a single payment, though these don't include future major version upgrades or M365's extra cloud benefits like 1TB OneDrive storage per user. Be wary of third-party sellers offering \"lifetime\" deals for M365, as these are often counterfeit, temporary, or tied to educational accounts that can be revoked.",
+          "snippet_links": [
+            {
+              "text": "Office 2021",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Office+2021&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIoQEQAQ"
+            },
+            {
+              "text": "Office 2024",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Office+2024&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIoQEQAg"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "No, you cannot buy a true \"lifetime\" subscription for Microsoft 365"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Microsoft 365 (Subscription Model)",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What it is: Access to the latest Office apps (Word, Excel, PowerPoint, etc.), cloud storage, and continuous updates as long as you pay."
+            },
+            {
+              "snippet": "Payment: Monthly or annual fee."
+            },
+            {
+              "snippet": "Best for: Users who want the latest features, security, and multi-device access (PCs, Macs, tablets, phones)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Office 2021 / Office 2024 (Perpetual License)",
+          "snippet_links": [
+            {
+              "text": "Office 2021",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Office+2021&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIhgIQAg"
+            },
+            {
+              "text": "Office 2024",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Office+2024&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIhgIQAw"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What it is: A one-time purchase for a single computer (PC or Mac) with a specific version of the Office apps.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "snippet": "Payment: Single upfront cost.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "snippet": "Trade-offs: No major version upgrades (you'll need to buy again for newer versions), no included OneDrive storage, and typically only for one device.",
+              "reference_indexes": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Beware of \"Lifetime\" Offers",
+          "reference_indexes": [
+            2,
+            5
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Third-party sites often sell cheap \"lifetime\" Microsoft 365 keys, but these can be risky."
+            },
+            {
+              "snippet": "They might use deactivated enterprise/education keys that Microsoft can revoke, meaning your software stops working."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Your Best Option:",
+          "reference_indexes": [
+            4,
+            6
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Choose Microsoft 365 for a subscription with ongoing features and cloud services, or"
+            },
+            {
+              "snippet": "Buy a Perpetual License (Office 2024) for a one-time fee if you prefer to own a specific version and don't need the subscription extras."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "HOW DO I GET LIFETIME OFFICE 365 - Microsoft Q&A",
+          "link": "https://learn.microsoft.com/en-us/answers/questions/5067017/how-do-i-get-lifetime-office-365#:~:text=I'm%20an%20independent%20advisor,also%20get%20Access%20and%20Publisher.",
+          "snippet": "Jul 21, 2020 — I'm an independent advisor, a fellow user and I'm here to help you. There is no lifetime license for Microsoft 365. Mi...",
+          "source": "Microsoft Learn",
+          "index": 0
+        },
+        {
+          "title": "Compare Microsoft 365 Plans & Pricing (Formerly Office 365)",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/buy/microsoft-365#:~:text=With%20a%20subscription%2C%20you'll,up%20to%20five%20more%20people.",
+          "snippet": "With a subscription, you'll always have the latest features, fixes, and security updates along with ongoing tech support at no ext...",
+          "source": "Microsoft",
+          "index": 1
+        },
+        {
+          "title": "I bought a very cheap \"lifetime\" Microsoft 365 university student account from a shady website. If you have bought something like it before, how long will it last and are there any risks?",
+          "link": "https://www.quora.com/I-bought-a-very-cheap-lifetime-Microsoft-365-university-student-account-from-a-shady-website-If-you-have-bought-something-like-it-before-how-long-will-it-last-and-are-there-any-risks",
+          "snippet": "Jun 27, 2024",
+          "source": "Quora",
+          "index": 2
+        },
+        {
+          "title": "how do i buy a lifetime subscription for office 2024 - Microsoft Learn",
+          "link": "https://learn.microsoft.com/en-us/answers/questions/5627214/how-do-i-buy-a-lifetime-subscription-for-office-20#:~:text=Currently%2C%20Microsoft%20does%20not%20offer,a%20monthly%20or%20annual%20basis.",
+          "snippet": "Nov 18, 2025 — Currently, Microsoft does not offer a lifetime subscription for Microsoft Office 365. Instead, Office 365 operates on ...",
+          "source": "Microsoft Learn",
+          "index": 3
+        },
+        {
+          "title": "Try or buy Microsoft 365",
+          "link": "https://support.microsoft.com/en-us/office/try-or-buy-microsoft-365-3601d39f-0841-497d-90d0-2ad9242c5643#:~:text=Office%202024%20is%20sold%20as,computer%20(PC%20or%20Mac).",
+          "snippet": "Office 2024 is sold as a one-time purchase (without a subscription), which means you pay a single, up-front cost to get Office app...",
+          "source": "Microsoft Support",
+          "index": 4
+        },
+        {
+          "title": "Is this office 365 lifetime product legitimate? - Microsoft Q&A",
+          "link": "https://learn.microsoft.com/en-us/answers/questions/5217573/is-this-office-365-lifetime-product-legitimate#:~:text=Will%20this%20license%20work?,I%20would%20say%20dubious.&text=It%20is%20not%20lifetime%20and,Office365%20eg%20E3%2C%20A3%20plans.",
+          "snippet": "Jun 21, 2023 — Will this license work? Maybe and even possibly Yes! Is this license legit or dubious? I would say dubious. ... It is ...",
+          "source": "Microsoft Learn",
+          "index": 5
+        },
+        {
+          "title": "Is a Microsoft 365 Subscription Worth It?",
+          "link": "https://www.youtube.com/watch?t=149&v=ioZ-r_N7BcE",
+          "snippet": "May 1, 2023 — and Honestly it's the same product it really is the same Microsoft Office that the subscription folks will be getting f...",
+          "source": "YouTube · Ask Leo!",
+          "index": 6
+        },
+        {
+          "title": "Microsoft lifetime licenses for PC or Mac are finally under $30",
+          "link": "https://www.popsci.com/sponsored-content/microsoft-lifetime-licenses-for-pc-or-mac-are-finally-under-30-bucks-sponsored-deal/#:~:text=Microsoft%20lifetime%20licenses%20for%20PC,ll%20get%20lifetime%20access%20to",
+          "snippet": "3 days ago — Microsoft lifetime licenses for PC or Mac are finally under $30. Popular Science. Sponsored Content. Microsoft lifetime ...",
+          "source": "Popular Science",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJDYW4gSSBwZXJtYW5lbnRseSBidXkgTWljcm9zb2Z0IDM2NT8iLCJsayI6IkdpTmpZVzRnYVNCd1pYSnRZVzVsYm5Sc2VTQmlkWGtnYldsamNtOXpiMlowSURNMk5RIiwiYnMiOiJjNFdQelFxQ1FCQ0E2VHFuanJGVVRIOHZVT25WUTVjS3BGdWR0MlZzTjFwWGRFUjg2TjRoUlVnTm9mTjgzemN6RU1Ec0lHTTg0VFBQR085NWlhRlJxY3RjeExqenZXQTdGMU5WQWFZRmJCZUFFTlpOSUtIVXlwaGlmcFZEblkxWU5aMWZycDg3dy1Mb0NyUzUwbWl5ZmdUWjFVWXdlVi0zUzRHNnc5a0JEaHg0TnkyNW5yTW1WSnBrUXRVVGhTeHI1RUhjNlYtaXlDaHFidlhGdnZnanRndmRWeHlQUGciLCJpZCI6ImZjX3R0T01hY3FKRTlmNTFlOFBrTVBHMFE4XzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJDYW4gSSBwZXJtYW5lbnRseSBidXkgTWljcm9zb2Z0IDM2NT8iLCJsayI6IkdpTmpZVzRnYVNCd1pYSnRZVzVsYm5Sc2VTQmlkWGtnYldsamNtOXpiMlowSURNMk5RIiwiYnMiOiJjNFdQelFxQ1FCQ0E2VHFuanJGVVRIOHZVT25WUTVjS3BGdWR0MlZzTjFwWGRFUjg2TjRoUlVnTm9mTjgzemN6RU1Ec0lHTTg0VFBQR085NWlhRlJxY3RjeExqenZXQTdGMU5WQWFZRmJCZUFFTlpOSUtIVXlwaGlmcFZEblkxWU5aMWZycDg3dy1Mb0NyUzUwbWl5ZmdUWjFVWXdlVi0zUzRHNnc5a0JEaHg0TnkyNW5yTW1WSnBrUXRVVGhTeHI1RUhjNlYtaXlDaHFidlhGdnZnanRndmRWeHlQUGciLCJpZCI6ImZjX3R0T01hY3FKRTlmNTFlOFBrTVBHMFE4XzUifQ%3D%3D"
+    },
+    {
+      "question": "How much is Microsoft 365 to buy?",
+      "type": "featured_snippet",
+      "snippet": "Microsoft 365 Personal | 1 Person | 1TB Cloud Storage | AI Office Apps | Renews for £84.99 + McAfee Total Protection | 5 Devices | Renews for... Microsoft 365 Family | 6 People | Up to 6TB Cloud Storage | AI Office Apps | Renews for £104.99 + McAfee Total Protection | 5 Devices | Renews for...",
+      "title": "Microsoft: Microsoft 365 & Office - Amazon.co.uk",
+      "link": "https://www.amazon.co.uk/stores/Microsoft/page/7704A5E3-F289-42D2-9DCF-F930773EDFB4#:~:text=Microsoft%20365%20Personal%20%7C%201%20Person,Devices%20%7C%20Renews%20for...&text=Microsoft%20365%20Family%20%7C%206%20People,Devices%20%7C%20Renews%20for...",
+      "displayed_link": "https://www.amazon.co.uk › stores › Microsoft › page",
+      "source_logo": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/xjStEbAWeUcx9KpfUHuzPmIr_6sskq2y1wCMdSnTocs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJIb3cgbXVjaCBpcyBNaWNyb3NvZnQgMzY1IHRvIGJ1eT8iLCJsayI6IkdpQm9iM2NnYlhWamFDQnBjeUJ0YVdOeWIzTnZablFnTXpZMUlIUnZJR0oxZVEiLCJicyI6ImM0V1B6UXFDUUJDQTZUcW5qckZVVEg4dlVPblZRNWNLcEZ1ZHQyVnNOMXBYZEVSODZONGhSVWdOb2ZOODN6Y3pFTURzSUdNODRUUFBHTzk1aWFGUnFjdGN4TGp6dldBN0YxTlZBYVlGYkJlQUVOWk5JS0hVeXBoaWZwVkRuWTFZTloxZnJwODd3LUxvQ3JTNTBtaXlmZ1RaMVVZd2VWLTNTNEc2dzlrQkRoeDROeTI1bnJNbVZKcGtRdFVUaFN4cjVFSGM2Vi1peUNocWJ2WEZ2dmdqdGd2ZFZ4eVBQZyIsImlkIjoiZmNfdHRPTWFjcUpFOWY1MWU4UGtNUEcwUThfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJIb3cgbXVjaCBpcyBNaWNyb3NvZnQgMzY1IHRvIGJ1eT8iLCJsayI6IkdpQm9iM2NnYlhWamFDQnBjeUJ0YVdOeWIzTnZablFnTXpZMUlIUnZJR0oxZVEiLCJicyI6ImM0V1B6UXFDUUJDQTZUcW5qckZVVEg4dlVPblZRNWNLcEZ1ZHQyVnNOMXBYZEVSODZONGhSVWdOb2ZOODN6Y3pFTURzSUdNODRUUFBHTzk1aWFGUnFjdGN4TGp6dldBN0YxTlZBYVlGYkJlQUVOWk5JS0hVeXBoaWZwVkRuWTFZTloxZnJwODd3LUxvQ3JTNTBtaXlmZ1RaMVVZd2VWLTNTNEc2dzlrQkRoeDROeTI1bnJNbVZKcGtRdFVUaFN4cjVFSGM2Vi1peUNocWJ2WEZ2dmdqdGd2ZFZ4eVBQZyIsImlkIjoiZmNfdHRPTWFjcUpFOWY1MWU4UGtNUEcwUThfNSJ9"
+    },
+    {
+      "question": "What is the cheapest way to get Microsoft Office 365?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The cheapest ways to get Microsoft 365 include using the free web versions, qualifying for free education access, joining a Family plan shared by someone else, looking for discounts through work (Workplace Discount Program) or retailers, or buying discounted keys from legitimate third-party sites, though caution is advised with keys from unknown sellers. For paid options, annual plans offer savings, and one-time Office Home & Student purchases (like Office 2021/2024) provide desktop apps without a subscription.",
+          "snippet_highlighted_words": [
+            "using the free web versions, qualifying for free education access, joining a Family plan shared by someone else, looking for discounts through work (Workplace Discount Program) or retailers, or buying discounted keys from legitimate third-party sites"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains how to get free web versions of Microsoft Office apps:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=qvKzfaQPHtA&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/qvKzfaQPHtA/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mJ-kFdpvnZscHLT2xiSwPlfzBzfA",
+            "source": "Matty McTech",
+            "date": "Oct 12, 2023"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Free Options"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Office on the Web: Use basic Word, Excel, and PowerPoint in your browser for free.",
+              "snippet_links": [
+                {
+                  "text": "Office on the Web",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Office+on+the+Web&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIqAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                7
+              ]
+            },
+            {
+              "snippet": "Education: Students and teachers with a valid school email can get the full Microsoft 365 suite for free.",
+              "snippet_links": [
+                {
+                  "text": "Education",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Education&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIxgEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                7,
+                8
+              ]
+            },
+            {
+              "snippet": "Family Plan Share: Ask a friend or family member with a Microsoft 365 Family plan (up to 6 users) to add you.",
+              "snippet_links": [
+                {
+                  "text": "Family Plan Share",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Family+Plan+Share&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUI4gEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "snippet": "Free Trials: Microsoft offers one-month free trials for paid plans.",
+              "snippet_links": [
+                {
+                  "text": "Free Trials",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Free+Trials&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUI-QEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this video for a guide on using a free Microsoft 365 family plan:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=EvDDRZFpAcM&t=170",
+            "thumbnail": "https://i.ytimg.com/vi/EvDDRZFpAcM/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nspLAVT_z2PMpuxMMsgcUEtZTqBw",
+            "source": "Brett In Tech",
+            "date": "Oct 3, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Discounted & Paid Options"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Workplace Discount Program:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Workplace+Discount+Program&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUI0gEQAQ",
+              "snippet": "Get 30% off or more if your employer uses Microsoft 365.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Retailers & Keys:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Retailers+%26+Keys&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUI7wEQAQ",
+              "snippet": "Check Amazon, Best Buy, or key sellers (like ProductKeys.com or cdkeysales.com for cheap Office keys, but be cautious with less reputable sites) for deals, especially around sales.",
+              "snippet_links": [
+                {
+                  "text": "ProductKeys.com",
+                  "link": "https://www.productkeys.com/"
+                },
+                {
+                  "text": "cdkeysales.com",
+                  "link": "https://www.cdkeysales.com/"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2,
+                5,
+                7
+              ]
+            },
+            {
+              "title": "Annual vs. Monthly:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Annual+vs.+Monthly&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIkgIQAQ",
+              "snippet": "Paying yearly for Microsoft 365 Personal or Family saves money compared to monthly billing.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            },
+            {
+              "title": "One-Time Purchase:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=One-Time+Purchase&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIngIQAQ",
+              "snippet": "Consider Office Home & Student 2024 (or 2021) for a single payment, offering apps without the ongoing subscription, though with less support than M365.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video shows you how to get a Microsoft 365 subscription for a lower price:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=p87l8L4pCwE&t=57",
+            "thumbnail": "https://i.ytimg.com/vi/p87l8L4pCwE/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nxzcCbqLIU5SIWFqenE2-Bwm9K5g",
+            "source": "GUMY Tutorials",
+            "date": "Mar 21, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Free Alternatives"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Google Docs/Sheets/Slides: Use Google Docs for free word processing, spreadsheets, and presentations.",
+              "snippet_links": [
+                {
+                  "text": "Google Docs/Sheets/Slides",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+Docs/Sheets/Slides&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUIiAIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "LibreOffice/OpenOffice: LibreOffice and OpenOffice offer free, open-source desktop suites similar to Microsoft Office.",
+              "snippet_links": [
+                {
+                  "text": "LibreOffice/OpenOffice",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=LibreOffice/OpenOffice&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQxccNegUInQIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "What's the cheapest way for one person to purchase Microsoft Word ...",
+          "link": "https://www.reddit.com/r/microsoft/comments/1d5z5gi/whats_the_cheapest_way_for_one_person_to_purchase/#:~:text=Use%20the%20Word%20and%20Excel,at%20the%20time%20of%20release.",
+          "snippet": "Jun 2, 2024 — Use the Word and Excel online for free with your Microsoft Account (web apps are light apps and don't have all of the D...",
+          "source": "RReddit · r/microsoft",
+          "index": 0
+        },
+        {
+          "title": "Is there a cheaper way to buy Microsoft 365 than the yearly ...",
+          "link": "https://www.facebook.com/groups/captainsoftech/posts/1448826109744989/#:~:text=I%20bought%20office%20I%20got,Liu",
+          "snippet": "Sep 1, 2025 — I bought office I got 2021 on game flip for $1.17 lifetime licence. 5mo. 1. Joe Nash. Gamers Outlet has great deals, I ...",
+          "source": "Facebook · Computers & IT Tech Support, Help and Questions!",
+          "index": 1
+        },
+        {
+          "title": "YouTube",
+          "link": "https://www.youtube.com/watch?v=NftkXygXh2k",
+          "snippet": "Apr 29, 2025 — hi there everyone if you are looking to purchase Microsoft Office 365 at a heavily discounted. rate. but from official...",
+          "source": "YouTube · Technoholic",
+          "index": 2
+        },
+        {
+          "title": "STOP Paying for Microsoft 365! These FREE Alternatives Are Insanely Good!",
+          "link": "https://www.youtube.com/watch?t=260&v=pQqk4fYz2lE",
+          "snippet": "Jan 22, 2026 — but again limited in size so moving on what else do we get well another uh solution um if I just open up Google here o...",
+          "source": "YouTube · Andy Malone MVP",
+          "index": 3
+        },
+        {
+          "title": "Here's How to Get Microsoft 365 for Free, but There's A Catch - CNET",
+          "link": "https://www.cnet.com/tech/services-and-software/how-to-get-microsoft-365-for-free/#:~:text=A%20paid%20Microsoft%20365%20membership,advantage%20of%20a%20free%20trial.",
+          "snippet": "Jul 22, 2025 — A paid Microsoft 365 membership starts at $2 a month or $20 a year for Microsoft 365 Basic or it can cost up to $130 a...",
+          "source": "CNET",
+          "index": 4
+        },
+        {
+          "title": "Compare Microsoft 365 Plans & Pricing (Formerly Office 365)",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+          "snippet": "Compare Microsoft 365 with Office * Microsoft 365 Personal. Subscription. $99.99/year. Buy now. Or buy at $9.99/month. Try free f...",
+          "source": "Microsoft",
+          "index": 5
+        },
+        {
+          "title": "Microsoft Workplace Discount Program (formerly Home Use Program)",
+          "link": "https://www.microsoft.com/en-us/workplace-discount-program#:~:text=Microsoft%20Workplace%20Discount%20Program%20(formerly%20Home%20Use%20Program)%20%2D%20Microsoft%20Store",
+          "snippet": "Microsoft Workplace Discount Program (formerly Home Use Program) - Microsoft Store.",
+          "source": "Microsoft",
+          "index": 6
+        },
+        {
+          "title": "How to Get MICROSOFT OFFICE for FREE (2026)",
+          "link": "https://www.youtube.com/watch?v=EvDDRZFpAcM",
+          "snippet": "Oct 3, 2025 — howdy folks Brett here if you need the Microsoft Office suite of apps built into Microsoft 365 for your business school...",
+          "source": "YouTube · Brett In Tech",
+          "index": 7
+        },
+        {
+          "title": "How to get and use Microsoft 365 for free",
+          "link": "https://www.microsoft.com/en-us/microsoft-365-life-hacks/stories/how-to-get-and-use-microsoft-365-for-free#:~:text=Free%20Microsoft%20365%20apps%2C%20storage,PowerPoint%2C%20OneNote%2C%20and%20Outlook.",
+          "snippet": "Mar 24, 2025 — Free Microsoft 365 apps, storage, and features for students and teachers. If you're a teacher or student with a valid ...",
+          "source": "Microsoft",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBjaGVhcGVzdCB3YXkgdG8gZ2V0IE1pY3Jvc29mdCBPZmZpY2UgMzY1PyIsImxrIjoiR2pSM2FHRjBJR2x6SUhSb1pTQmphR1ZoY0dWemRDQjNZWGtnZEc4Z1oyVjBJRzFwWTNKdmMyOW1kQ0J2Wm1acFkyVWdNelkxIiwiYnMiOiJjNFdQelFxQ1FCQ0E2VHFuanJGVVRIOHZVT25WUTVjS3BGdWR0MlZzTjFwWGRFUjg2TjRoUlVnTm9mTjgzemN6RU1Ec0lHTTg0VFBQR085NWlhRlJxY3RjeExqenZXQTdGMU5WQWFZRmJCZUFFTlpOSUtIVXlwaGlmcFZEblkxWU5aMWZycDg3dy1Mb0NyUzUwbWl5ZmdUWjFVWXdlVi0zUzRHNnc5a0JEaHg0TnkyNW5yTW1WSnBrUXRVVGhTeHI1RUhjNlYtaXlDaHFidlhGdnZnanRndmRWeHlQUGciLCJpZCI6ImZjX3R0T01hY3FKRTlmNTFlOFBrTVBHMFE4XzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxUaGZVMTlsWnprd01qQmllVTlUZDA1NVlVZFhabVExUjFkRFUwaDVOVVZaUmpsdFlXc3hlaTFMUlV0dVoxWnNOalJpU21OcmVHaHhaa1Z0Y1VjM1Vua3pWM3B5VFhCMFVUQk9XV3RSU2xRdFdrWmxlV3hyTXpsVWR4SVhkSFJQVFdGamNVcEZPV1kxTVdVNFVHdE5VRWN3VVRnYUlrRktTMHhHYlVsU2FrOVNaMVJaTmpreldHSkJaVTF5VXpoZldWZHFSVmhYZW5jIiwiZmN2IjoiMyIsImVpIjoidHRPTWFjcUpFOWY1MWU4UGtNUEcwUTgiLCJxYyI6IkNoaGlkWGtnYldsamNtOXpiMlowSUc5bVptbGpaU0F6TmpVUUFIMFFobE1fIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBjaGVhcGVzdCB3YXkgdG8gZ2V0IE1pY3Jvc29mdCBPZmZpY2UgMzY1PyIsImxrIjoiR2pSM2FHRjBJR2x6SUhSb1pTQmphR1ZoY0dWemRDQjNZWGtnZEc4Z1oyVjBJRzFwWTNKdmMyOW1kQ0J2Wm1acFkyVWdNelkxIiwiYnMiOiJjNFdQelFxQ1FCQ0E2VHFuanJGVVRIOHZVT25WUTVjS3BGdWR0MlZzTjFwWGRFUjg2TjRoUlVnTm9mTjgzemN6RU1Ec0lHTTg0VFBQR085NWlhRlJxY3RjeExqenZXQTdGMU5WQWFZRmJCZUFFTlpOSUtIVXlwaGlmcFZEblkxWU5aMWZycDg3dy1Mb0NyUzUwbWl5ZmdUWjFVWXdlVi0zUzRHNnc5a0JEaHg0TnkyNW5yTW1WSnBrUXRVVGhTeHI1RUhjNlYtaXlDaHFidlhGdnZnanRndmRWeHlQUGciLCJpZCI6ImZjX3R0T01hY3FKRTlmNTFlOFBrTVBHMFE4XzUifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Compare Microsoft 365 Plans & Pricing (Formerly Office 365)",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/buy/microsoft-365",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microsoft.com/en-us/microsoft-365/buy/microsoft-365&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQFnoECCQQAQ",
+      "displayed_link": "https://www.microsoft.com › en-us › microsoft-365 › buy",
+      "favicon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzpxzwU3WhhuX6xdp-3hWQV0.png",
+      "snippet": "Compare Microsoft 365 subscription plans and pricing (formerly Office 365). Choose from Personal, Family and Premium subscriptions with Copilot AI, Word, ...",
+      "snippet_highlighted_words": [
+        "Microsoft",
+        "pricing",
+        "Office 365"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Your productivity, supercharged",
+            "link": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+            "snippet": "Compare Microsoft 365 subscription plans and pricing ..."
+          },
+          {
+            "title": "Try or buy Microsoft 365",
+            "link": "https://support.microsoft.com/en-us/office/try-or-buy-microsoft-365-3601d39f-0841-497d-90d0-2ad9242c5643",
+            "snippet": "Office 2024 is sold as a one-time purchase (without a ..."
+          },
+          {
+            "title": "Buy Microsoft 365 for your ...",
+            "link": "https://support.microsoft.com/en-us/office/buy-microsoft-365-for-your-small-business-134ab628-5346-4004-aad0-6a54206a177c",
+            "snippet": "Go to the Microsoft 365 business plans page, and select the For ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Compare Microsoft 365 subscription plans and pricing (formerly Office 365). Choose from Personal, Family and Premium subscriptions with Copilot AI, Word, ...",
+          "source_info_link": "https://www.microsoft.com/en-us/microsoft-365/buy/microsoft-365",
+          "icon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7Fzhe-wjqYDxgafxDNib0yY52pVWUdEXwzsqN1k3Ulqqau.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.microsoft.com/en-us/microsoft-365/buy/microsoft-365&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fmicrosoft-365%2Fbuy%2Fmicrosoft-365",
+      "source": "Microsoft"
+    },
+    {
+      "position": 2,
+      "title": "Office is now Microsoft 365",
+      "link": "https://www.office.com/%5C",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.office.com/%255C&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQFnoECBgQAQ",
+      "displayed_link": "https://www.office.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzsVae7WwPfSAczW6aTOgIzM.png",
+      "snippet": "Free or premium: Microsoft 365 has you covered. Everyone gets cloud storage and essential Microsoft 365 apps on the web, free of charge. Tiles representing some ...",
+      "snippet_highlighted_words": [
+        "Free or premium"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Free or premium: Microsoft 365 has you covered. Everyone gets cloud storage and essential Microsoft 365 apps on the web, free of charge. Tiles representing some ...",
+          "source_info_link": "https://www.office.com/%5C",
+          "icon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7Fzt7sM0fUHXqXxQuSaHmvdg147C0m9TbKY-D65yai-kK3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.office.com/%5C&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.office.com%2F%255C",
+      "source": "Office.com"
+    },
+    {
+      "position": 3,
+      "title": "Buy Microsoft 365 Personal (formerly Office 365)",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-personal/cfq7ttc0k5bf",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-personal/cfq7ttc0k5bf&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQFnoECBkQAQ",
+      "displayed_link": "https://www.microsoft.com › en-us › microsoft-365-pers...",
+      "favicon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzifPD0RVh2SzqSyN6brhHkA.png",
+      "snippet": "Get Microsoft 365 Personal subscription with Copilot AI and powerful productivity apps like Word, Excel, Outlook, PowerPoint, and Designer.",
+      "snippet_highlighted_words": [
+        "Get Microsoft 365 Personal subscription"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Get Microsoft 365 Personal subscription with Copilot AI and powerful productivity apps like Word, Excel, Outlook, PowerPoint, and Designer.",
+          "source_info_link": "https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-personal/cfq7ttc0k5bf",
+          "icon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzhZGtxd2-j2DpNZ99WzM3mqM6AYc_gWOYbIPCFb5Pr7u.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-personal/cfq7ttc0k5bf&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fmicrosoft-365%2Fp%2Fmicrosoft-365-personal%2Fcfq7ttc0k5bf",
+      "source": "Microsoft"
+    },
+    {
+      "position": 4,
+      "title": "Microsoft 365 Business Plans and Pricing",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQFnoECBsQAQ",
+      "displayed_link": "https://www.microsoft.com › en-us › microsoft-365-plan...",
+      "favicon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzvkKzkTnW23BMFQrwr0Lx_4.png",
+      "snippet": "Compare plans ; Microsoft 365 Business Premium. $22.00 ; Microsoft 365 Business Standard. $12.50 ; Microsoft 365 Business Basic. $6.00.",
+      "snippet_highlighted_words": [
+        "Microsoft 365 Business Premium. $22.00"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Compare plans ; Microsoft 365 Business Premium. $22.00 ; Microsoft 365 Business Standard. $12.50 ; Microsoft 365 Business Basic. $6.00.",
+          "source_info_link": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing",
+          "icon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7Fzm-caSD2tZEhPPS3PT3JV0tPyD6Qmc-K6MfqovmYkAaH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fmicrosoft-365%2Fbusiness%2Fmicrosoft-365-plans-and-pricing",
+      "source": "Microsoft"
+    },
+    {
+      "position": 5,
+      "title": "Microsoft 365 & Office Software",
+      "link": "https://www.bestbuy.com/site/microsoft/microsoft-office/pcmcat748300531330.c?id=pcmcat748300531330",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bestbuy.com/site/microsoft/microsoft-office/pcmcat748300531330.c%3Fid%3Dpcmcat748300531330&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQFnoECCwQAQ",
+      "displayed_link": "https://www.bestbuy.com › Name Brands › Microsoft",
+      "favicon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FztBRXL4rCM_D9qp113WQUa0.png",
+      "snippet": "Meet Microsoft 365. Premium Office apps, 1TB of cloud storage, advanced security and more, all in one convenient subscription.",
+      "snippet_highlighted_words": [
+        "Premium Office apps, 1TB of cloud storage, advanced security and more"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Meet Microsoft 365. Premium Office apps, 1TB of cloud storage, advanced security and more, all in one convenient subscription.",
+          "source_info_link": "https://www.bestbuy.com/site/microsoft/microsoft-office/pcmcat748300531330.c?id=pcmcat748300531330",
+          "icon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzgfRxzOydcAc51mHy1GjugmH2PGCPo59yPWFkoIoY0FR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bestbuy.com/site/microsoft/microsoft-office/pcmcat748300531330.c?id=pcmcat748300531330&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bestbuy.com%2Fsite%2Fmicrosoft%2Fmicrosoft-office%2Fpcmcat748300531330.c%3Fid%3Dpcmcat748300531330",
+      "source": "Best Buy"
+    },
+    {
+      "position": 6,
+      "title": "Microsoft 365 Personal (One-Year Subscription)",
+      "link": "https://www.apple.com/shop/product/hpsp2ll/c/microsoft-365-personal-one-year-subscription",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apple.com/shop/product/hpsp2ll/c/microsoft-365-personal-one-year-subscription&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQFnoECCoQAQ",
+      "displayed_link": "https://www.apple.com › All Accessories › Software",
+      "favicon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzufAOeB5aNJexsKbvcr96ec.png",
+      "snippet": "Microsoft 365 Personal comes with premium Office apps, including Word, Excel, PowerPoint, and Outlook. Buy online now at apple.com.",
+      "snippet_highlighted_words": [
+        "Microsoft 365 Personal"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft 365 Personal comes with premium Office apps, including Word, Excel, PowerPoint, and Outlook. Buy online now at apple.com.",
+          "source_info_link": "https://www.apple.com/shop/product/hpsp2ll/c/microsoft-365-personal-one-year-subscription",
+          "icon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FziwMRBm32T-s1eJOfOPB4XPCCsPY9aAhguaR0PozSiD3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apple.com/shop/product/hpsp2ll/c/microsoft-365-personal-one-year-subscription&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apple.com%2Fshop%2Fproduct%2Fhpsp2ll%2Fc%2Fmicrosoft-365-personal-one-year-subscription",
+      "source": "Apple"
+    },
+    {
+      "position": 7,
+      "title": "Microsoft 365 Office",
+      "link": "https://www.amazon.com/Microsoft-365-Office/s?k=Microsoft+365+Office",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/Microsoft-365-Office/s%3Fk%3DMicrosoft%2B365%2BOffice&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQFnoECCsQAQ",
+      "displayed_link": "https://www.amazon.com › Microsoft-365-Office › k=...",
+      "favicon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7Fzi3kIKSGhmx5UWXyGDUqrUo.png",
+      "snippet": "Microsoft 365 Family | 12-Month Subscription | Up to 6 People | Premium Office Apps: Word, Excel, PowerPoint and more | 1TB Cloud Storage | Windows Laptop ...",
+      "snippet_highlighted_words": [
+        "Microsoft 365 Family"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft 365 Family | 12-Month Subscription | Up to 6 People | Premium Office Apps: Word, Excel, PowerPoint and more | 1TB Cloud Storage | Windows Laptop ...",
+          "source_info_link": "https://www.amazon.com/Microsoft-365-Office/s?k=Microsoft+365+Office",
+          "icon": "https://serpapi.com/searches/698cd3b5f0114ad82c92e19d/images/Agdsv60AHYhJEd90ZR7FzhkZ4xGqU8VZvl7a6z8TcFkpRUJW3ghiPXE7MCUfLO3T.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.com/Microsoft-365-Office/s?k=Microsoft+365+Office&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.com%2FMicrosoft-365-Office%2Fs%3Fk%3DMicrosoft%2B365%2BOffice",
+      "source": "Amazon.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Microsoft Office 2016 Home and Student Ukrainian (79G-04633)",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-TzeWKBA2NlUhgbHUB60osBvPorAbLW6oMV4P&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+Home+Student+2016&stick=H4sIAAAAAAAAAAF0AIv_CDEiDS9nLzExbHl3N3RfcGr6AQCwBACiBSJNaWNyb3NvZnQgT2ZmaWNlIEhvbWUgU3R1ZGVudCAyMDE22gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAHqOgzHdAAAAA&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQs9oBKAB6BAgtEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+Home+Student+2016&stick=H4sIAAAAAAAAAAF0AIv_CDEiDS9nLzExbHl3N3RfcGr6AQCwBACiBSJNaWNyb3NvZnQgT2ZmaWNlIEhvbWUgU3R1ZGVudCAyMDE22gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAHqOgzHdAAAAA"
+        },
+        {
+          "name": "Microsoft 365",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqSyJda9mqBkimFqNl-w3k-O0cYNtKUpJTefMP&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+365&stick=H4sIAAAAAAAAAAFcAKP_CDEiCi9tLzBkcnpwbGv6AQCwBACiBQ1NaWNyb3NvZnQgMzY12gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAGD2ev6XAAAAA&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQs9oBKAB6BAgtEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+365&stick=H4sIAAAAAAAAAAFcAKP_CDEiCi9tLzBkcnpwbGv6AQCwBACiBQ1NaWNyb3NvZnQgMzY12gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAGD2ev6XAAAAA"
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy89qk3v7XxindYT8jHQpHqprkGT2QTKJbDBql&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+365+Family&stick=H4sIAAAAAAAAAAFmAJn_CDEiDS9nLzExdnhrY2h5OHP6AQCwBACiBRRNaWNyb3NvZnQgMzY1IEZhbWlsedoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgB0qY7KGYAAAA&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQs9oBKAB6BAgtEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+365+Family&stick=H4sIAAAAAAAAAAFmAJn_CDEiDS9nLzExdnhrY2h5OHP6AQCwBACiBRRNaWNyb3NvZnQgMzY1IEZhbWlsedoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgB0qY7KGYAAAA"
+        },
+        {
+          "name": "MICROSOFT Office Mac Home Business 1PK 2016",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm6jxEJ7aHAj2G_zGTx5pKi9XdgVALRTzWVRpQzmDQgSfGTl-HdXqt&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MICROSOFT+Office+Mac+Home+Business+1PK+2016&stick=H4sIAAAAAAAAAAF9AIL_CDEiDS9nLzExd2o2X2o5cTD6AQCwBACiBStNSUNST1NPRlQgT2ZmaWNlIE1hYyBIb21lIEJ1c2luZXNzIDFQSyAyMDE22gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFb841zfQAAAA&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQs9oBKAB6BAgtEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=MICROSOFT+Office+Mac+Home+Business+1PK+2016&stick=H4sIAAAAAAAAAAF9AIL_CDEiDS9nLzExd2o2X2o5cTD6AQCwBACiBStNSUNST1NPRlQgT2ZmaWNlIE1hYyBIb21lIEJ1c2luZXNzIDFQSyAyMDE22gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFb841zfQAAAA"
+        },
+        {
+          "name": "Microsoft Office 2016",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnd6TBGlilcD8SCD2g_9Zsg_Cc4wP0vy2hF_Z74vj5CEQJzrbNjUFv&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+2016&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExYjZfa2JfXzb6AQCwBACiBRVNaWNyb3NvZnQgT2ZmaWNlIDIwMTbaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAWYeC-1nAAAA&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQs9oBKAB6BAgtEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+2016&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExYjZfa2JfXzb6AQCwBACiBRVNaWNyb3NvZnQgT2ZmaWNlIDIwMTbaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAWYeC-1nAAAA"
+        },
+        {
+          "name": "Microsoft Office 2016 Professiona Plus Licenza Digitale 1pc Windows Vista 7 8 10 11 Server 2008 R2 2012 Perpetua",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxsOXHD-TET-f4usUp8gjT6q4iQJ7mTAG80EIX&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+2016+Professional+Plus&stick=H4sIAAAAAAAAAAF5AIb_CDEiDS9nLzExdzRtbHNsdnj6AQCwBACiBSdNaWNyb3NvZnQgT2ZmaWNlIDIwMTYgUHJvZmVzc2lvbmFsIFBsdXPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAVvy-s95AAAA&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQs9oBKAB6BAgtECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+2016+Professional+Plus&stick=H4sIAAAAAAAAAAF5AIb_CDEiDS9nLzExdzRtbHNsdnj6AQCwBACiBSdNaWNyb3NvZnQgT2ZmaWNlIDIwMTYgUHJvZmVzc2lvbmFsIFBsdXPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAVvy-s95AAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Office 365 Personal lifetime subscription",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+365+Personal+lifetime+subscription&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhXEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+365+Personal+lifetime+subscription"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Office one-time purchase",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+one-time+purchase&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+one-time+purchase"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Office 365 Personal lifetime subscription free",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+365+Personal+lifetime+subscription+free&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+365+Personal+lifetime+subscription+free"
+    },
+    {
+      "block_position": 1,
+      "query": "Buy microsoft office 365 online",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+microsoft+office+365+online&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+microsoft+office+365+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Office one-time purchase 2024",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+one-time+purchase+2024&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+one-time+purchase+2024"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Office 365 one-time purchase",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+365+one-time+purchase&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+365+one-time+purchase"
+    },
+    {
+      "block_position": 1,
+      "query": "Buy Microsoft Office 2024",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+Microsoft+Office+2024&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+2024"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Office 365 Personal lifetime subscription price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Office+365+Personal+lifetime+subscription+price&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Office+365+Personal+lifetime+subscription+price"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365+sale&shoprs=EgRKAhgBGAYqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTITCAYSB09uIHNhbGUYAiIESgIYAVizsyBgAQ&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAF6BAgpEE4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365+sale"
+    },
+    {
+      "query": "Under $50",
+      "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365+under+$50&shoprs=Eg0SCxEAAAAAhNeHQRgBGAUqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIiCAUSCVVuZGVyICQ1MBgCIg0SCxEAAAAAhNeHQRgBKgIYAVizsyBgAQ&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAJ6BAgpEE8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365+under+%2450"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+buy+microsoft+office+365&shoprs=GBIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIKCBISBk9ubGluZWAB&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAN6BAgpEFA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=online+buy+microsoft+office+365"
+    },
+    {
+      "query": "Nearby",
+      "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365+nearby&shoprs=GAMqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIMCAMSBk5lYXJieRgCWLOzIGAB&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAR6BAgpEFE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365+nearby"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+buy+microsoft+office+365&shoprs=GBIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIJCBISBVByaWNlYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAV6BAgpEFI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=price+buy+microsoft+office+365"
+    },
+    {
+      "query": "Get it tomorrow",
+      "link": "https://www.google.com/search?q=buy+microsoft+office+365&shoprs=Eg2aAQoKCBABOAFABEgBGBQqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIoCBQSD0dldCBpdCB0b21vcnJvdyINmgEKCggQATgBQARIASoEEAEYAWAB&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAZ6BAgpEFM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+microsoft+office+365"
+    },
+    {
+      "query": "Free",
+      "link": "https://www.google.com/search?q=free+buy+microsoft+office+365&shoprs=GBIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIICBISBEZyZWVgAQ&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAd6BAgpEFQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=free+buy+microsoft+office+365"
+    },
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+buy+microsoft+office+365&shoprs=GBIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIHCBISA1VzYWAB&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAh6BAgpEFU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=usa+buy+microsoft+office+365"
+    },
+    {
+      "query": "Reviews",
+      "link": "https://www.google.com/search?q=reviews+buy+microsoft+office+365&shoprs=GBIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTILCBISB1Jldmlld3NgAQ&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAl6BAgpEFY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=reviews+buy+microsoft+office+365"
+    },
+    {
+      "query": "Store",
+      "link": "https://www.google.com/search?q=store+buy+microsoft+office+365&shoprs=GBIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIJCBISBVN0b3JlYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAp6BAgpEFc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=store+buy+microsoft+office+365"
+    },
+    {
+      "query": "Software",
+      "link": "https://www.google.com/search?q=software+buy+microsoft+office+365&shoprs=GAkqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIMCAkSCFNvZnR3YXJlYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAt6BAgpEFg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=software+buy+microsoft+office+365"
+    },
+    {
+      "query": "Antivirus & Security Software",
+      "link": "https://www.google.com/search?q=antivirus+%26+security+software+buy+microsoft+office+365&shoprs=GAkqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIhCAkSHUFudGl2aXJ1cyAmIFNlY3VyaXR5IFNvZnR3YXJlYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKAx6BAgpEFk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=antivirus+%26+security+software+buy+microsoft+office+365"
+    },
+    {
+      "query": "White",
+      "link": "https://www.google.com/search?q=white+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCAESBVdoaXRlOgwI2Iz1ARChi_UBMAtYs7MgYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKA16BAgpEFo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=white+buy+microsoft+office+365"
+    },
+    {
+      "query": "For Sale",
+      "link": "https://www.google.com/search?q=buy+microsoft+office+365+for+sale&shoprs=GBIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIMCBISCEZvciBTYWxlYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKA56BAgpEFs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+microsoft+office+365+for+sale"
+    },
+    {
+      "query": "Books",
+      "link": "https://www.google.com/search?q=books+buy+microsoft+office+365&shoprs=GAkqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIJCAkSBUJvb2tzYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKA96BAgpEFw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=books+buy+microsoft+office+365"
+    },
+    {
+      "query": "Software Suite",
+      "link": "https://www.google.com/search?q=software+suite+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIgCAESDlNvZnR3YXJlIFN1aXRlOgwIpOn2ARCm6fYBMANYs7MgYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBB6BAgpEF0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=software+suite+buy+microsoft+office+365"
+    },
+    {
+      "query": "Blue",
+      "link": "https://www.google.com/search?q=blue+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIWCAESBEJsdWU6DAjYjPUBEOaK9QEwC1izsyBgAQ&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBF6BAgpEF4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=blue+buy+microsoft+office+365"
+    },
+    {
+      "query": "Black",
+      "link": "https://www.google.com/search?q=black+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCAESBUJsYWNrOgwI2Iz1ARDlivUBMAtYs7MgYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBJ6BAgpEF8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+buy+microsoft+office+365"
+    },
+    {
+      "query": "Green",
+      "link": "https://www.google.com/search?q=green+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCAESBUdyZWVuOgwI2Iz1ARDoivUBMAtYs7MgYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBN6BAgpEGA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=green+buy+microsoft+office+365"
+    },
+    {
+      "query": "Orange",
+      "link": "https://www.google.com/search?q=orange+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIYCAESBk9yYW5nZToMCNiM9QEQ7or1ATALWLOzIGAB&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBR6BAgpEGE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=orange+buy+microsoft+office+365"
+    },
+    {
+      "query": "Windows",
+      "link": "https://www.google.com/search?q=windows+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIZCAESB1dpbmRvd3M6DAjr2_YBEPLb9gEwAFizsyBgAQ&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBV6BAgpEGI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=windows+buy+microsoft+office+365"
+    },
+    {
+      "query": "Mac OS",
+      "link": "https://www.google.com/search?q=mac+os+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIYCAESBk1hYyBPUzoMCOvb9gEQ9Nv2ATAAWLOzIGAB&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBZ6BAgpEGM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=mac+os+buy+microsoft+office+365"
+    },
+    {
+      "query": "Digital Download",
+      "link": "https://www.google.com/search?q=digital+download+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIiCAESEERpZ2l0YWwgRG93bmxvYWQ6DAjs2_YBEKnp9gEwAFizsyBgAQ&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBd6BAgpEGQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=digital+download+buy+microsoft+office+365"
+    },
+    {
+      "query": "Business",
+      "link": "https://www.google.com/search?q=business+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIaCAESCEJ1c2luZXNzOgwIsen2ARC06fYBMABYs7MgYAE&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQip4GKBh6BAgpEGU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=business+buy+microsoft+office+365"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Price",
+      "options": [
+        {
+          "title": "Under $50",
+          "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365+under+$50&shoprs=Eg0SCxEAAAAAhNeHQRgBGAUqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIiCAUSCVVuZGVyICQ1MBgCIg0SCxEAAAAAhNeHQRgBKgIYAVizsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365+under+%2450"
+        },
+        {
+          "title": "$50 - $100",
+          "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365+between+$50+and+$100&shoprs=EhYSFAkAAAAAhNeHQREAAAAAhNeXQRgBGAUqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIsCAUSCiQ1MCAtICQxMDAYAiIWEhQJAAAAAITXh0ERAAAAAITXl0EYASoCGAFYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpEAg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365+between+%2450+and+%24100"
+        },
+        {
+          "title": "Over $100",
+          "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365+over+$100&shoprs=Eg0SCwkAAAAAhNeXQRgBGAUqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIiCAUSCU92ZXIgJDEwMBgCIg0SCwkAAAAAhNeXQRgBKgIYAVizsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAJ6BAgpEAk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365+over+%24100"
+        }
+      ]
+    },
+    {
+      "type": "Sort by",
+      "options": [
+        {
+          "title": "Price: low to high",
+          "link": "https://www.google.com/search?q=buy+microsoft+office+365&shoprs=GBcqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIcCBcSElByaWNlOiBsb3cgdG8gaGlnaCoEEAEYAWACiAEB&udm=3&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEBA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+microsoft+office+365"
+        },
+        {
+          "title": "Price: high to low",
+          "link": "https://www.google.com/search?q=buy+microsoft+office+365&shoprs=GBcqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIcCBcSElByaWNlOiBoaWdoIHRvIGxvdyoEEAEYAWACiAEC&udm=3&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpEBE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "Stores",
+      "options": [
+        {
+          "title": "Best Buy",
+          "link": "https://www.google.com/search?q=best+buy+microsoft+office+365&shoprs=GAIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIMCAISCEJlc3QgQnV5WLOzIGAC&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEBU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=best+buy+microsoft+office+365"
+        },
+        {
+          "title": "eBay",
+          "link": "https://www.google.com/search?q=ebay+buy+microsoft+office+365&shoprs=GAIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIICAISBGVCYXlYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpEBY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=ebay+buy+microsoft+office+365"
+        },
+        {
+          "title": "CDW",
+          "link": "https://www.google.com/search?q=cdw+buy+microsoft+office+365&shoprs=GAIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIHCAISA0NEV1izsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAJ6BAgpEBc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=cdw+buy+microsoft+office+365"
+        },
+        {
+          "title": "My Choice Software",
+          "link": "https://www.google.com/search?q=my+choice+software+buy+microsoft+office+365&shoprs=GAIqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIWCAISEk15IENob2ljZSBTb2Z0d2FyZVizsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAN6BAgpEBg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=my+choice+software+buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365&shoprs=EgViAwiQAxgeKhhidXkgbWljcm9zb2Z0IG9mZmljZSAzNjUyFQgeEgg0IGFuZCB1cCIFYgMIkANABGAC&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365"
+        }
+      ]
+    },
+    {
+      "type": "Category",
+      "options": [
+        {
+          "title": "Software",
+          "link": "https://www.google.com/search?q=software+buy+microsoft+office+365&shoprs=GAkqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIMCAkSCFNvZnR3YXJlYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=software+buy+microsoft+office+365"
+        },
+        {
+          "title": "Antivirus & Security Software",
+          "link": "https://www.google.com/search?q=antivirus+%26+security+software+buy+microsoft+office+365&shoprs=GAkqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIhCAkSHUFudGl2aXJ1cyAmIFNlY3VyaXR5IFNvZnR3YXJlYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpECQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=antivirus+%26+security+software+buy+microsoft+office+365"
+        },
+        {
+          "title": "Books",
+          "link": "https://www.google.com/search?q=books+buy+microsoft+office+365&shoprs=GAkqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIJCAkSBUJvb2tzYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAJ6BAgpECU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=books+buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "White",
+          "link": "https://www.google.com/search?q=white+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCAESBVdoaXRlOgwI2Iz1ARChi_UBMAtYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpECk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=white+buy+microsoft+office+365"
+        },
+        {
+          "title": "Blue",
+          "link": "https://www.google.com/search?q=blue+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIWCAESBEJsdWU6DAjYjPUBEOaK9QEwC1izsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpECo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=blue+buy+microsoft+office+365"
+        },
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCAESBUJsYWNrOgwI2Iz1ARDlivUBMAtYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAJ6BAgpECs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+buy+microsoft+office+365"
+        },
+        {
+          "title": "Green",
+          "link": "https://www.google.com/search?q=green+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCAESBUdyZWVuOgwI2Iz1ARDoivUBMAtYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAN6BAgpECw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=green+buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "Platform",
+      "options": [
+        {
+          "title": "Windows",
+          "link": "https://www.google.com/search?q=windows+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIZCAESB1dpbmRvd3M6DAjr2_YBEPLb9gEwAFizsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEDI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=windows+buy+microsoft+office+365"
+        },
+        {
+          "title": "Mac OS",
+          "link": "https://www.google.com/search?q=mac+os+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIYCAESBk1hYyBPUzoMCOvb9gEQ9Nv2ATAAWLOzIGAC&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpEDM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=mac+os+buy+microsoft+office+365"
+        },
+        {
+          "title": "Linux",
+          "link": "https://www.google.com/search?q=linux+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCAESBUxpbnV4OgwI69v2ARDz2_YBMABYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAJ6BAgpEDQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=linux+buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "Format",
+      "options": [
+        {
+          "title": "Digital Download",
+          "link": "https://www.google.com/search?q=digital+download+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIiCAESEERpZ2l0YWwgRG93bmxvYWQ6DAjs2_YBEKnp9gEwAFizsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEDg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=digital+download+buy+microsoft+office+365"
+        },
+        {
+          "title": "Disc",
+          "link": "https://www.google.com/search?q=disc+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIWCAESBERpc2M6DAjs2_YBEPvb9gEwAFizsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpEDk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=disc+buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "License",
+      "options": [
+        {
+          "title": "Business",
+          "link": "https://www.google.com/search?q=business+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIaCAESCEJ1c2luZXNzOgwIsen2ARC06fYBMABYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpED0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=business+buy+microsoft+office+365"
+        },
+        {
+          "title": "Home",
+          "link": "https://www.google.com/search?q=home+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIWCAESBEhvbWU6DAix6fYBELPp9gEwAFizsyBgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpED4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=home+buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "Subscription",
+      "options": [
+        {
+          "title": "Annual",
+          "link": "https://www.google.com/search?q=annual+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIYCAESBkFubnVhbDoMCKvp9gEQr-n2ATAAWLOzIGAC&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEEI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=annual+buy+microsoft+office+365"
+        },
+        {
+          "title": "Lifetime",
+          "link": "https://www.google.com/search?q=lifetime+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIaCAESCExpZmV0aW1lOgwIq-n2ARCw6fYBMABYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAF6BAgpEEM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=lifetime+buy+microsoft+office+365"
+        },
+        {
+          "title": "Month-to-month",
+          "link": "https://www.google.com/search?q=month-to-month+buy+microsoft+office+365&shoprs=GAEqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIgCAESDk1vbnRoLXRvLW1vbnRoOgwIq-n2ARCu6fYBMABYs7MgYAI&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAJ6BAgpEEQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=month-to-month+buy+microsoft+office+365"
+        }
+      ]
+    },
+    {
+      "type": "Free shipping",
+      "options": [
+        {
+          "title": "Free shipping",
+          "link": "https://www.google.com/search?q=Buy+Microsoft+Office+365+free+shipping&shoprs=EgRSAhABGBkqGGJ1eSBtaWNyb3NvZnQgb2ZmaWNlIDM2NTIXCBkSDUZyZWUgc2hpcHBpbmciBFICEAFgAg&sa=X&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ268JKAB6BAgpEEg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365+free+shipping"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=10&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=10&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=20&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=30&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=40&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=50&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=60&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=70&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=80&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=Buy+Microsoft+Office+365&sca_esv=5b6dfac1f9c325dc&ei=ttOMacqJE9f51e8PkMPG0Q8&start=90&sa=N&sstk=Af77f_fQn1j1yhys47OQ6sAvI-sX6UB0wLyETeNOLNQ8knvUA4hDADE8Bged0qn4rmDC7HXWrklh3dJ2DvWanZmrSq6HlIq9ydwLKw&ved=2ahUKEwjKvOLLkdKSAxXXfPUHHZChMfoQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Microsoft+Office+365&start=90"
+    }
+  }
+}

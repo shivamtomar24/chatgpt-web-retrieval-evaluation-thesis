@@ -1,0 +1,818 @@
+{
+  "search_metadata": {
+    "id": "698cd42ef9aa73ac2f59f3f3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/pf697eZQfmc7_zgRpqXtcw/698cd42ef9aa73ac2f59f3f3.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/pf697eZQfmc7_zgRpqXtcw/698cd42ef9aa73ac2f59f3f3.json_with_pixel_position",
+    "created_at": "2026-02-11 19:10:38 UTC",
+    "processed_at": "2026-02-11 19:10:38 UTC",
+    "google_url": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&oq=Official+product+page+for+Nintendo+Switch&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/pf697eZQfmc7_zgRpqXtcw/698cd42ef9aa73ac2f59f3f3.html",
+    "total_time_taken": 2.8
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official product page for Nintendo Switch",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official product page for Nintendo Switch",
+    "total_results": 80100000,
+    "time_taken_displayed": 0.69,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is the official Nintendo store?",
+      "type": "featured_snippet",
+      "snippet": "My Nintendo Store – Nintendo Official Site.",
+      "title": "My Nintendo Store – Nintendo Official Site",
+      "link": "https://www.nintendo.com/us/store/#:~:text=My%20Nintendo%20Store%20%E2%80%93%20Nintendo%20Official%20Site",
+      "displayed_link": "https://www.nintendo.com › store",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG9mZmljaWFsIE5pbnRlbmRvIHN0b3JlPyIsImxrIjoiR2lOM2FHRjBJR2x6SUhSb1pTQnZabVpwWTJsaGJDQnVhVzUwWlc1a2J5QnpkRzl5WlEiLCJicyI6ImMzV1FzUTZDTUJDRzQ5ckprVlNIUzlRWW5VelJ5WUhCaWNXWU9KaTRZU2x5RWRxRUhoSmV5YWZ5VVFSRkRGSG4tN19fdXp1MlktTkRIQkNnQllvVm1DaENpVUVDVzlTa2RHakFrc21VNTl5dllzSkh4YS1vN2tUWmtjMDNnUVlmVG5rSkFld0xKQmxEaUptU2xKUVFaU1p0MnozbjVvc1puOG9Ld0NkZ2Y4WGZCblpocm04QnFWSmhra0JoTW9wckRQVzVVclU3TjA3VUlCWmk1WWtsRl9nZi0temZ3ZGlhRGZ6WHFVMmZDOUtrTldOeThzU1E4LVlUOW52Yzd6MEEiLCJpZCI6ImZjX0w5U01hZVNUR3REcDFlOFAzWm5Rb0FrXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG9mZmljaWFsIE5pbnRlbmRvIHN0b3JlPyIsImxrIjoiR2lOM2FHRjBJR2x6SUhSb1pTQnZabVpwWTJsaGJDQnVhVzUwWlc1a2J5QnpkRzl5WlEiLCJicyI6ImMzV1FzUTZDTUJDRzQ5ckprVlNIUzlRWW5VelJ5WUhCaWNXWU9KaTRZU2x5RWRxRUhoSmV5YWZ5VVFSRkRGSG4tN19fdXp1MlktTkRIQkNnQllvVm1DaENpVUVDVzlTa2RHakFrc21VNTl5dllzSkh4YS1vN2tUWmtjMDNnUVlmVG5rSkFld0xKQmxEaUptU2xKUVFaU1p0MnozbjVvc1puOG9Ld0NkZ2Y4WGZCblpocm04QnFWSmhra0JoTW9wckRQVzVVclU3TjA3VUlCWmk1WWtsRl9nZi0temZ3ZGlhRGZ6WHFVMmZDOUtrTldOeThzU1E4LVlUOW52Yzd6MEEiLCJpZCI6ImZjX0w5U01hZVNUR3REcDFlOFAzWm5Rb0FrXzIifQ%3D%3D"
+    },
+    {
+      "question": "Can I buy a Switch directly from Nintendo?",
+      "type": "featured_snippet",
+      "snippet": "Directly from Nintendo Purchase Nintendo Switch 2 and more online from the official My Nintendo Store.",
+      "title": "How To Buy Nintendo Switch 2",
+      "link": "https://www.nintendo.com/us/gaming-systems/switch-2/how-to-buy/#:~:text=Directly%20from%20Nintendo,the%20official%20My%20Nintendo%20Store.",
+      "displayed_link": "https://www.nintendo.com › gaming-systems › how-to-buy",
+      "source_logo": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/hjjkV8UIYnEP25gm4nLMUOEfk_p3XIJztXmb7nXiq24.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IkNhbiBJIGJ1eSBhIFN3aXRjaCBkaXJlY3RseSBmcm9tIE5pbnRlbmRvPyIsImxrIjoiR2lkallXNGdhU0JpZFhrZ2MzZHBkR05vSUdScGNtVmpkR3g1SUdaeWIyMGdibWx1ZEdWdVpHOCIsImJzIjoiYzNXUXNRNkNNQkNHNDlySmtWU0hTOVFZblV6UnlZSEJpY1dZT0ppNFlTbHlFZHFFSGhKZXlhZnlVUVJGREZIbi03X191enUyWS1OREhCQ2dCWW9WbUNoQ2lVRUNXOVNrZEdqQWtzbVU1OXl2WXNKSHhhLW83a1Raa2MwM2dRWWZUbmtKQWV3TEpCbERpSm1TbEpRUVpTWnQyejNuNW9zWm44b0t3Q2RnZjhYZkJuWmhybThCcVZKaGtrQmhNb3ByRFBXNVVyVTdOMDdVSUJaaTVZa2xGX2dmLS16ZndkaWFEZnpYcVUyZkM5S2tOV055OHNTUTgtWVQ5bnZjN3owQSIsImlkIjoiZmNfTDlTTWFlU1RHdERwMWU4UDNablFvQWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IkNhbiBJIGJ1eSBhIFN3aXRjaCBkaXJlY3RseSBmcm9tIE5pbnRlbmRvPyIsImxrIjoiR2lkallXNGdhU0JpZFhrZ2MzZHBkR05vSUdScGNtVmpkR3g1SUdaeWIyMGdibWx1ZEdWdVpHOCIsImJzIjoiYzNXUXNRNkNNQkNHNDlySmtWU0hTOVFZblV6UnlZSEJpY1dZT0ppNFlTbHlFZHFFSGhKZXlhZnlVUVJGREZIbi03X191enUyWS1OREhCQ2dCWW9WbUNoQ2lVRUNXOVNrZEdqQWtzbVU1OXl2WXNKSHhhLW83a1Raa2MwM2dRWWZUbmtKQWV3TEpCbERpSm1TbEpRUVpTWnQyejNuNW9zWm44b0t3Q2RnZjhYZkJuWmhybThCcVZKaGtrQmhNb3ByRFBXNVVyVTdOMDdVSUJaaTVZa2xGX2dmLS16ZndkaWFEZnpYcVUyZkM5S2tOV055OHNTUTgtWVQ5bnZjN3owQSIsImlkIjoiZmNfTDlTTWFlU1RHdERwMWU4UDNablFvQWtfMiJ9"
+    },
+    {
+      "question": "Is it still worth buying a Nintendo Switch in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the Nintendo Switch (original, Lite, or OLED) is still worth buying in 2025, especially for newcomers or budget-conscious buyers, due to its massive, affordable game library, unique portability, and strong family appeal, even with the Switch 2 released, as the original offers immense value, while the Switch 2 is better for those wanting the latest hardware and exclusives. The value proposition depends on prioritizing a huge existing library (Switch 1) versus new hardware and future-proofing (Switch 2).",
+          "snippet_highlighted_words": [
+            "Yes, the Nintendo Switch (original, Lite, or OLED) is still worth buying in 2025"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Why the original Switch is still worth it in 2025:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Vast Game Library:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Vast+Game+Library&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIhgEQAQ",
+              "snippet": "Hundreds of classic first-party Nintendo titles, indie gems, and well-performing third-party ports are available.",
+              "reference_indexes": [
+                1,
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Affordability:",
+              "snippet": "Used models (especially the Lite) offer significant savings compared to the potentially pricier Switch 2.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "title": "Hybrid Functionality:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Hybrid+Functionality&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIuQEQAQ",
+              "snippet": "The core concept of playing on TV or handheld remains a major draw, with the OLED model offering the best screen experience.",
+              "reference_indexes": [
+                1,
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Continued Support:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Continued+Support&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIuwEQAQ",
+              "snippet": "Nintendo continues to release games for the original Switch into 2025, with many top titles available on both systems.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Who should buy the Switch 2 instead:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Early Adopters:",
+              "snippet": "Those who want the latest hardware, better performance, improved graphics, and more storage.",
+              "reference_indexes": [
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "title": "Players of New Exclusives:",
+              "snippet": "For games like Mario Kart World or Donkey Kong Bonanza that aren't on the original.",
+              "snippet_links": [
+                {
+                  "text": "Mario Kart World",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Mario+Kart+World&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIzwEQAQ"
+                },
+                {
+                  "text": "Donkey Kong Bonanza",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Donkey+Kong+Bonanza&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIzwEQAg"
+                }
+              ],
+              "reference_indexes": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains the differences between the original Switch and the new Switch 2:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=vFW_1i9U2rw&t=169",
+            "thumbnail": "https://i.ytimg.com/vi/vFW_1i9U2rw/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3l6lSJjl93vuKw5M0-SzEC0AFujWQ",
+            "source": "Nintendo Life",
+            "date": "Dec 8, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key models to consider:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Switch Lite: Best budget handheld, great for kids or dedicated portable play.",
+              "snippet_links": [
+                {
+                  "text": "Switch Lite",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Switch+Lite&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIoQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                5
+              ]
+            },
+            {
+              "snippet": "Switch OLED: Best handheld display and form factor, excellent value if you find a deal.",
+              "snippet_links": [
+                {
+                  "text": "Switch OLED",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Switch+OLED&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIvAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                6
+              ]
+            },
+            {
+              "snippet": "Original Switch: Good for docked play or if you find a good deal on a used model (check battery health).",
+              "snippet_links": [
+                {
+                  "text": "Original Switch",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Original+Switch&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegUIwQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Buying a Switch for the first time in 2025 - Reddit",
+          "link": "https://www.reddit.com/r/Switch/comments/1lb7cow/buying_a_switch_for_the_first_time_in_2025/#:~:text=Affordability%20was%20the%20word%20that,I%20say%20go%20for%20it.",
+          "snippet": "Jun 14, 2025 — Affordability was the word that jumped out to me from your post and going for a Switch 1 right now is a very valid cho...",
+          "source": "RReddit · r/Switch",
+          "index": 0
+        },
+        {
+          "title": "Is the Switch 1 Still Worth It in 2025? - YouTube",
+          "link": "https://www.youtube.com/watch?t=0&v=seNIBVFrvKw",
+          "snippet": "Jul 16, 2025 — the Nintendo Switch One is still pretty great in 2025. and here's why the game library is stacked you've got years of ...",
+          "source": "YouTube · BBKDRAGOON",
+          "index": 1
+        },
+        {
+          "title": "Should You Buy a Switch in 2025?",
+          "link": "https://www.youtube.com/watch?v=-vPEH2JaQeE",
+          "snippet": "Feb 16, 2025 — should you buy a Switch in 2025. now that might sound like a weird question right before the Switch 2 comes out but th...",
+          "source": "YouTube · Austin Evans",
+          "index": 2
+        },
+        {
+          "title": "Nintendo Switch 1 in 2026 - still worth it?",
+          "link": "https://www.youtube.com/watch?v=ZwpXj9tURWs",
+          "snippet": "Dec 11, 2025 — yes the first Nintendo Switch is still worth buying. probably and in this video. I'm going to explain why hey how's it...",
+          "source": "YouTube · 91Tech",
+          "index": 3
+        },
+        {
+          "title": "Nintendo Switch 2 — 100 Days Later: Should You Buy It in 2025?",
+          "link": "https://www.youtube.com/watch?t=543&v=5tdb7MexV3o",
+          "snippet": "Sep 17, 2025 — offer. was maybe more important or or you couldn't afford it and so now you're building that money up but you've waite...",
+          "source": "YouTube · SwitchForce",
+          "index": 4
+        },
+        {
+          "title": "Is it worth it in 2025? : r/Switch - Reddit",
+          "link": "https://www.reddit.com/r/Switch/comments/1mz5mqa/is_it_worth_it_in_2025/#:~:text=The%20size%20is%20perfect%20and,would%20highly%20recommend%20getting%20one.&text=I%20use%20a%20Switch%20Lite,a%20very%20good%20handheld%20console.&text=Do%20you%20play%20the%20same%20games%20on%20both?&text=Sorry%20for%20the%20late%20answer,cool%2C%20I%20really%20love%20it.&text=Cool!,But%20I%20like%20your%20idea!&text=The%20Zelda%20one%20is%20great%2C%20got%20it%20last%20year!",
+          "snippet": "Aug 24, 2025 — The size is perfect and feels great in my hand. I can easily travel with it where ever I want and usually pop it out d...",
+          "source": "Reddit",
+          "index": 5
+        },
+        {
+          "title": "Nintendo Switch OLED In LATE 2025! (Still Worth Buying?)",
+          "link": "https://www.youtube.com/watch?v=B7IVVOljqPY",
+          "snippet": "Nov 11, 2025 — well everyone it's time for us to go and take a look at the Nintendo Switch OLED model and see how this particular Swi...",
+          "source": "YouTube · Simple Alpaca",
+          "index": 6
+        },
+        {
+          "title": "The Nintendo Switch Is Still Worth Buying, Even With the Switch 2 ...",
+          "link": "https://www.ign.com/articles/the-nintendo-switch-is-still-worth-buying-even-with-the-switch-2-release#:~:text=Is%20It%20Still%20Worth%20Buying,the%20screen%20matters%20to%20you.",
+          "snippet": "Jun 4, 2025 — Is It Still Worth Buying a Regular Switch in 2025? Now that I've gone ahead and publicly defended my decision not to bu...",
+          "source": "IGN",
+          "index": 7
+        },
+        {
+          "title": "Is the Nintendo Switch 2 the best console of 2025? - Quora",
+          "link": "https://www.quora.com/Is-the-Nintendo-Switch-2-the-best-console-of-2025#:~:text=Maybe.-,It%20depends%20on%20how%20important%20to%20you%20portability%20and%20Nintendo,one%20in%20the%20Switch%202.",
+          "snippet": "Jul 8, 2025 — It depends on how important to you portability and Nintendo exclusives are. If you really want to be able to play games...",
+          "source": "Quora",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IklzIGl0IHN0aWxsIHdvcnRoIGJ1eWluZyBhIE5pbnRlbmRvIFN3aXRjaCBpbiAyMDI1PyIsImxrIjoiR2pKcGN5QnBkQ0J6ZEdsc2JDQjNiM0owYUNCaWRYbHBibWNnWVNCdWFXNTBaVzVrYnlCemQybDBZMmdnYVc0Z01qQXlOUSIsImJzIjoiYzNXUXNRNkNNQkNHNDlySmtWU0hTOVFZblV6UnlZSEJpY1dZT0ppNFlTbHlFZHFFSGhKZXlhZnlVUVJGREZIbi03X191enUyWS1OREhCQ2dCWW9WbUNoQ2lVRUNXOVNrZEdqQWtzbVU1OXl2WXNKSHhhLW83a1Raa2MwM2dRWWZUbmtKQWV3TEpCbERpSm1TbEpRUVpTWnQyejNuNW9zWm44b0t3Q2RnZjhYZkJuWmhybThCcVZKaGtrQmhNb3ByRFBXNVVyVTdOMDdVSUJaaTVZa2xGX2dmLS16ZndkaWFEZnpYcVUyZkM5S2tOV055OHNTUTgtWVQ5bnZjN3owQSIsImlkIjoiZmNfTDlTTWFlU1RHdERwMWU4UDNablFvQWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IklzIGl0IHN0aWxsIHdvcnRoIGJ1eWluZyBhIE5pbnRlbmRvIFN3aXRjaCBpbiAyMDI1PyIsImxrIjoiR2pKcGN5QnBkQ0J6ZEdsc2JDQjNiM0owYUNCaWRYbHBibWNnWVNCdWFXNTBaVzVrYnlCemQybDBZMmdnYVc0Z01qQXlOUSIsImJzIjoiYzNXUXNRNkNNQkNHNDlySmtWU0hTOVFZblV6UnlZSEJpY1dZT0ppNFlTbHlFZHFFSGhKZXlhZnlVUVJGREZIbi03X191enUyWS1OREhCQ2dCWW9WbUNoQ2lVRUNXOVNrZEdqQWtzbVU1OXl2WXNKSHhhLW83a1Raa2MwM2dRWWZUbmtKQWV3TEpCbERpSm1TbEpRUVpTWnQyejNuNW9zWm44b0t3Q2RnZjhYZkJuWmhybThCcVZKaGtrQmhNb3ByRFBXNVVyVTdOMDdVSUJaaTVZa2xGX2dmLS16ZndkaWFEZnpYcVUyZkM5S2tOV055OHNTUTgtWVQ5bnZjN3owQSIsImlkIjoiZmNfTDlTTWFlU1RHdERwMWU4UDNablFvQWtfMiJ9"
+    },
+    {
+      "question": "Is the Switch 3 coming out?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "While there's no official announcement, it's highly likely Nintendo will release a successor to the Switch, potentially called the Switch 2, but many sources suggest Nintendo avoids the \"Switch 3\" naming, preferring a new generation with a significant redesign rather than incremental updates, with focus shifting from the original Switch and Switch 2 towards the next major leap in hardware and gameplay concepts, possibly featuring integrated screens in controllers or other novelties.",
+          "snippet_links": [
+            {
+              "text": "Switch 2",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Switch+2&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQxccNegQIbBAB"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "many sources suggest Nintendo avoids the \"Switch 3\" naming"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses the possibilities for the next Nintendo console:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=4-WDRJTunDU&t=72",
+            "thumbnail": "https://i.ytimg.com/vi/4-WDRJTunDU/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3n3fEgOsuHNngiGYt7eQl06mzdv5w",
+            "source": "Switch Stop",
+            "date": "Apr 1, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Points & Speculation:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Nintendo's Naming Strategy:",
+              "snippet": "Nintendo often skips naming conventions (like a \"Wii 2\") and jumps to new branding for significant hardware shifts (Wii U, Switch).",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            },
+            {
+              "title": "Shift from Switch 2:",
+              "snippet": "With the Switch 2 (or next-gen console) already out or imminent, industry observers anticipate Nintendo is already thinking beyond it, focusing on the next console after that, which some are dubbing the \"Switch 3\" (even if Nintendo doesn't use the name).",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            },
+            {
+              "title": "Rumors for the Next Leap:",
+              "snippet": "Predictions point towards a radical redesign, possibly integrating screens into the controllers or exploring new form factors, moving away from simple upgrades.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "title": "Intel Involvement:",
+              "snippet": "Rumors suggest Intel is involved in the GPU tech for this future device (the next-gen console after Switch 2), indicating a powerful, new generation is planned.",
+              "reference_indexes": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In short: Don't expect a \"Switch 3\" with just better specs; expect a fundamentally new Nintendo console that continues the hybrid concept but with major new features, likely called something other than \"Switch 3\".",
+          "reference_indexes": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a satirical take on the announcement of the Switch 3:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=5975D_ttGy8&t=5",
+            "thumbnail": "https://i.ytimg.com/vi/5975D_ttGy8/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kQGvbWK3hWI94Tv_yQ5BOuXLlCZA",
+            "source": "Eye Can Game",
+            "date": "May 24, 2025"
+          }
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGYBcAFdxPZYDI9SVNOqzMV8kIy9Ex9G7KXGpEFj-R0Y_nxWoit5tFRF_z&s",
+      "references": [
+        {
+          "title": "Do you think we will realistically get a switch 3 or will nintendo jump to ...",
+          "link": "https://www.reddit.com/r/NintendoSwitch3/comments/1okom3q/do_you_think_we_will_realistically_get_a_switch_3/#:~:text=Nah%2C%20they%20called%20it%20Switch,to%20the%20tech%20getting%20better.",
+          "snippet": "Oct 31, 2025 — Nah, they called it Switch 2 because it's an iteration and of the next device is just an upgraded Switch, it would pro...",
+          "source": "RReddit · r/NintendoSwitch3",
+          "index": 0
+        },
+        {
+          "title": "Everything We Know About The Nintendo Switch 3",
+          "link": "https://www.youtube.com/watch?t=3&v=4-WDRJTunDU",
+          "snippet": "Apr 1, 2024 — mind what is Nintendo going to do with the Nintendo Switch 3 of course the Nintendo Switch was a huge success selling w...",
+          "source": "YouTube · Switch Stop",
+          "index": 1
+        },
+        {
+          "title": "WAIT! The Switch 3 Might Actually Happen! 2 More Consoles For ...",
+          "link": "https://www.youtube.com/watch?v=qwgj8VusxPg",
+          "snippet": "Jan 12, 2026 — now I know this is way too early to be talking about but hey they say as a YouTuber you got to jump on them videos You...",
+          "source": "YouTube · Mossy Jake",
+          "index": 2
+        },
+        {
+          "title": "Switch 3 rumors are starting up, and I'm already tired - Polygon",
+          "link": "https://www.polygon.com/nintendo-switch-2/557405/switch-2-3-rumors-intel-18a-nintendo/#:~:text=Image:%20Nintendo/Polygon,Nintendo%20did%20not%20immediately%20respond.",
+          "snippet": "Apr 11, 2025 — Image: Nintendo/Polygon. Nintendo has spent the last few weeks providing us with a ton of information about the Switch...",
+          "source": "Polygon",
+          "index": 3
+        },
+        {
+          "title": "Nintendo will NOT be making a Switch 3 - GameFAQs",
+          "link": "https://gamefaqs.gamespot.com/boards/507478-nintendo-switch-2/81096929#:~:text=5,people%20start%20eating%20eggs?!",
+          "snippet": "Jan 14, 2026 — 5. 6. 7. 8. ... 28. 29. 30. 31. 32. 33. 34. 35 of 35. Nintendo Switch 2. Nintendo will NOT be making a Switch 3. Spieg...",
+          "source": "GameFAQs",
+          "index": 4
+        },
+        {
+          "title": "The Nintendo Switch is nearing the end of its lifecycle - GadgetMatch",
+          "link": "https://www.gadgetmatch.com/nintendo-switch-retiring-soon/#:~:text=Nintendo%20will%20focus%20more%20on%20the%20Switch%202%20going%20forward.&text=It's%20the%20beginning%20of%20the,on%20to%20the%20next%20generation.",
+          "snippet": "Nov 6, 2025 — Nintendo will focus more on the Switch 2 going forward. It's the beginning of the end for the Nintendo Switch. After al...",
+          "source": "GadgetMatch",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IklzIHRoZSBTd2l0Y2ggMyBjb21pbmcgb3V0PyIsImxrIjoiR2hwcGN5QjBhR1VnYzNkcGRHTm9JRE1nWTI5dGFXNW5JRzkxZEEiLCJicyI6ImMzV1FzUTZDTUJDRzQ5ckprVlNIUzlRWW5VelJ5WUhCaWNXWU9KaTRZU2x5RWRxRUhoSmV5YWZ5VVFSRkRGSG4tN19fdXp1MlktTkRIQkNnQllvVm1DaENpVUVDVzlTa2RHakFrc21VNTl5dllzSkh4YS1vN2tUWmtjMDNnUVlmVG5rSkFld0xKQmxEaUptU2xKUVFaU1p0MnozbjVvc1puOG9Ld0NkZ2Y4WGZCblpocm04QnFWSmhra0JoTW9wckRQVzVVclU3TjA3VUlCWmk1WWtsRl9nZi0temZ3ZGlhRGZ6WHFVMmZDOUtrTldOeThzU1E4LVlUOW52Yzd6MEEiLCJpZCI6ImZjX0w5U01hZVNUR3REcDFlOFAzWm5Rb0FrXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVuZE1NRVI2Y0VoUVNGTXROMnd5ZVMxTWFIRkRhM1I0TFhKNFdscHNhbHBEU1ZSWWR6TkVValJNVm5WUlRYZHNYekJIY25Sa056TkxPR2xWUm1KNGRtTjJlV05vUlZWa05HZ3dhRmRxYjBoVlVsTmFTbWxHWjJSVmR4SVhURGxUVFdGbFUxUkhkRVJ3TVdVNFVETmFibEZ2UVdzYUlrRktTMHhHYlV4SlZuTkdhWE5qUWtsa01uWnBWVkZvU1hwellVbHhWVEYwWW1jIiwiZmN2IjoiMyIsImVpIjoiTDlTTWFlU1RHdERwMWU4UDNablFvQWsiLCJxYyI6IkNpbHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHNXBiblJsYm1SdklITjNhWFJqYUJBQWZUZ2lTVDgiLCJxdWVzdGlvbiI6IklzIHRoZSBTd2l0Y2ggMyBjb21pbmcgb3V0PyIsImxrIjoiR2hwcGN5QjBhR1VnYzNkcGRHTm9JRE1nWTI5dGFXNW5JRzkxZEEiLCJicyI6ImMzV1FzUTZDTUJDRzQ5ckprVlNIUzlRWW5VelJ5WUhCaWNXWU9KaTRZU2x5RWRxRUhoSmV5YWZ5VVFSRkRGSG4tN19fdXp1MlktTkRIQkNnQllvVm1DaENpVUVDVzlTa2RHakFrc21VNTl5dllzSkh4YS1vN2tUWmtjMDNnUVlmVG5rSkFld0xKQmxEaUptU2xKUVFaU1p0MnozbjVvc1puOG9Ld0NkZ2Y4WGZCblpocm04QnFWSmhra0JoTW9wckRQVzVVclU3TjA3VUlCWmk1WWtsRl9nZi0temZ3ZGlhRGZ6WHFVMmZDOUtrTldOeThzU1E4LVlUOW52Yzd6MEEiLCJpZCI6ImZjX0w5U01hZVNUR3REcDFlOFAzWm5Rb0FrXzIifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Nintendo Switch™ Family - Nintendo - Official Site",
+      "link": "https://www.nintendo.com/us/gaming-systems/switch/?srsltid=AfmBOor9bsPbGL_MOgIchTZ_Ls-aginbPkg00jZq24ZpdsngX6ksfhOR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/gaming-systems/switch/%3Fsrsltid%3DAfmBOor9bsPbGL_MOgIchTZ_Ls-aginbPkg00jZq24ZpdsngX6ksfhOR&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECBcQAQ",
+      "displayed_link": "https://www.nintendo.com › gaming-systems › switch",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBiPSCCuX4fXdzlW2f2OhsuE.png",
+      "snippet": "Vivid 7” OLED touchscreen · Three play modes: TV, tabletop, and handheld · Local co-op, local wireless, and online multiplayer · Enhanced audio in handheld and ...",
+      "snippet_highlighted_words": [
+        "Vivid 7” OLED touchscreen"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Vivid 7” OLED touchscreen · Three play modes: TV, tabletop, and handheld · Local co-op, local wireless, and online multiplayer · Enhanced audio in handheld and ...",
+          "source_info_link": "https://www.nintendo.com/us/gaming-systems/switch/?srsltid=AfmBOor9bsPbGL_MOgIchTZ_Ls-aginbPkg00jZq24ZpdsngX6ksfhOR",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBtlJvwC66C8JgFEH3p3Ft-3P6kIrk7CdupYrbSUEPFhr.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/gaming-systems/switch/?srsltid=AfmBOor9bsPbGL_MOgIchTZ_Ls-aginbPkg00jZq24ZpdsngX6ksfhOR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2Fgaming-systems%2Fswitch%2F%3Fsrsltid%3DAfmBOor9bsPbGL_MOgIchTZ_Ls-aginbPkg00jZq24ZpdsngX6ksfhOR",
+      "source": "Nintendo"
+    },
+    {
+      "position": 2,
+      "title": "Nintendo Switch - Nintendo - Official Site",
+      "link": "https://www.nintendo.com/us/gaming-systems/switch/system/?srsltid=AfmBOoqgy1a3va14ohLwcrELoBQv0nYnFXJPy0TQwsb_JVyrTr3i96gD",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/gaming-systems/switch/system/%3Fsrsltid%3DAfmBOoqgy1a3va14ohLwcrELoBQv0nYnFXJPy0TQwsb_JVyrTr3i96gD&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECBsQAQ",
+      "displayed_link": "https://www.nintendo.com › ... › Nintendo Switch System",
+      "thumbnail": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBrFePOqLzXF-OhCzuONxYcE.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBj83j7oCtC7L91efJzA1xqE.png",
+      "snippet": "Learn about the original Nintendo Switch™ system. A gaming console you can play at home and on-the-go, so you get more time to play the games you love.",
+      "snippet_highlighted_words": [
+        "Nintendo Switch"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn about the original Nintendo Switch™ system. A gaming console you can play at home and on-the-go, so you get more time to play the games you love.",
+          "source_info_link": "https://www.nintendo.com/us/gaming-systems/switch/system/?srsltid=AfmBOoqgy1a3va14ohLwcrELoBQv0nYnFXJPy0TQwsb_JVyrTr3i96gD",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBq2V7luXlRW60P68QgNuPMdtWY2Umk33tXScxX6hkvFW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/gaming-systems/switch/system/?srsltid=AfmBOoqgy1a3va14ohLwcrELoBQv0nYnFXJPy0TQwsb_JVyrTr3i96gD&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2Fgaming-systems%2Fswitch%2Fsystem%2F%3Fsrsltid%3DAfmBOoqgy1a3va14ohLwcrELoBQv0nYnFXJPy0TQwsb_JVyrTr3i96gD",
+      "source": "Nintendo"
+    },
+    {
+      "position": 3,
+      "title": "Nintendo - Official Site: Consoles, Games, News, and More",
+      "link": "https://www.nintendo.com/us/?srsltid=AfmBOorLiqoRu1RsL3DF6zJeV9-vEcZ978jTUlPkulZLkn3s0b324vcj",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/%3Fsrsltid%3DAfmBOorLiqoRu1RsL3DF6zJeV9-vEcZ978jTUlPkulZLkn3s0b324vcj&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECBoQAQ",
+      "displayed_link": "https://www.nintendo.com › ...",
+      "thumbnail": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBqpiTp-_K2uykZ0arlEHVbs.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBvgGgH_lLOd_VBR_JA2pPbU.png",
+      "snippet": "Visit the official Nintendo site to shop for Nintendo Switch™ systems and video games, read the latest news, find fun gear and gifts with a Nintendo twist, ...",
+      "snippet_highlighted_words": [
+        "official",
+        "site",
+        "Nintendo Switch"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Visit the official Nintendo site to shop for Nintendo Switch™ systems and video games, read the latest news, find fun gear and gifts with a Nintendo twist, ...",
+          "source_info_link": "https://www.nintendo.com/us/?srsltid=AfmBOorLiqoRu1RsL3DF6zJeV9-vEcZ978jTUlPkulZLkn3s0b324vcj",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBoic8nuRNQaaFQmEOi0FHKtMOQFcGNvuGONRSlbfLnwI.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/?srsltid=AfmBOorLiqoRu1RsL3DF6zJeV9-vEcZ978jTUlPkulZLkn3s0b324vcj&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2F%3Fsrsltid%3DAfmBOorLiqoRu1RsL3DF6zJeV9-vEcZ978jTUlPkulZLkn3s0b324vcj",
+      "source": "Nintendo"
+    },
+    {
+      "position": 4,
+      "title": "My Nintendo Store – Nintendo Official Site",
+      "link": "https://www.nintendo.com/us/store/?srsltid=AfmBOopZiRSqKQdKsuKlLxNWZHlBKSOXP5umPa50NCb1F61P2hNULgpa",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/store/%3Fsrsltid%3DAfmBOopZiRSqKQdKsuKlLxNWZHlBKSOXP5umPa50NCb1F61P2hNULgpa&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECB0QAQ",
+      "displayed_link": "https://www.nintendo.com › store",
+      "thumbnail": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBoLOeBgIUpvwWSd2WdUIwmQ.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBi4uKdyDB9Et0fKm2p-F8kg.png",
+      "snippet": "Shop at the My Nintendo Store for exclusive Nintendo merchandise, video games in digital and physical formats, Nintendo Switch™ systems, and much more.",
+      "snippet_highlighted_words": [
+        "Nintendo Switch"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop at the My Nintendo Store for exclusive Nintendo merchandise, video games in digital and physical formats, Nintendo Switch™ systems, and much more.",
+          "source_info_link": "https://www.nintendo.com/us/store/?srsltid=AfmBOopZiRSqKQdKsuKlLxNWZHlBKSOXP5umPa50NCb1F61P2hNULgpa",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBiF6k6GBA5YDvnukQiKznE6zvgCZtsTfXtwGeP-DlBNN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/store/?srsltid=AfmBOopZiRSqKQdKsuKlLxNWZHlBKSOXP5umPa50NCb1F61P2hNULgpa&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2Fstore%2F%3Fsrsltid%3DAfmBOopZiRSqKQdKsuKlLxNWZHlBKSOXP5umPa50NCb1F61P2hNULgpa",
+      "source": "Nintendo"
+    },
+    {
+      "position": 5,
+      "title": "Nintendo Switch - Nintendo Official Site",
+      "link": "https://www.nintendo.com/us/store/products/nintendo-switch-117972-3/?srsltid=AfmBOooGLQyFZYt2GOKvQZqdjJT-qDPhj1UF8Z6GTxV_xEEJ2RYNXeWb",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/store/products/nintendo-switch-117972-3/%3Fsrsltid%3DAfmBOooGLQyFZYt2GOKvQZqdjJT-qDPhj1UF8Z6GTxV_xEEJ2RYNXeWb&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECBwQAQ",
+      "displayed_link": "https://www.nintendo.com › store › products › nintend...",
+      "thumbnail": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBgNyRY_wWnQfIGT3P0i5e4E.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBm5uUC8serUYn1sV42v0vn4.png",
+      "snippet": "Buy Nintendo Switch™ and shop other great Nintendo products online at the official My Nintendo Store.",
+      "snippet_highlighted_words": [
+        "Nintendo Switch"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Buy Nintendo Switch™ and shop other great Nintendo products online at the official My Nintendo Store.",
+          "source_info_link": "https://www.nintendo.com/us/store/products/nintendo-switch-117972-3/?srsltid=AfmBOooGLQyFZYt2GOKvQZqdjJT-qDPhj1UF8Z6GTxV_xEEJ2RYNXeWb",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBqZ61P4lEnWVDLnbYJsZdo5V-4Mfu9OuHPWjzonbcjbt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/store/products/nintendo-switch-117972-3/?srsltid=AfmBOooGLQyFZYt2GOKvQZqdjJT-qDPhj1UF8Z6GTxV_xEEJ2RYNXeWb&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2Fstore%2Fproducts%2Fnintendo-switch-117972-3%2F%3Fsrsltid%3DAfmBOooGLQyFZYt2GOKvQZqdjJT-qDPhj1UF8Z6GTxV_xEEJ2RYNXeWb",
+      "source": "Nintendo"
+    },
+    {
+      "position": 6,
+      "title": "Nintendo Switch 2: All Together, Anytime, Anywhere",
+      "link": "https://www.nintendo.com/us/gaming-systems/switch-2/?srsltid=AfmBOooTB8eH40TMAblbLYji9de_OGwEfVjnSP4CEuK7hFuzwPrvlCqX",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/gaming-systems/switch-2/%3Fsrsltid%3DAfmBOooTB8eH40TMAblbLYji9de_OGwEfVjnSP4CEuK7hFuzwPrvlCqX&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECCIQAQ",
+      "displayed_link": "https://www.nintendo.com › Gaming Systems",
+      "thumbnail": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBj7Mn7oDh5KAANoDDsaopLA.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBr9Glgs63OU-vDd9uHVb6Yk.png",
+      "snippet": "New to Nintendo Switch 2? Get the fun going with these tips on setting everything up, playing together with friends and family, chatting online, and more.",
+      "snippet_highlighted_words": [
+        "Nintendo Switch"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 449.99,
+            "currency": "$"
+          },
+          "extensions": [
+            "$449.99",
+            "Free delivery over $50",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "New to Nintendo Switch 2? Get the fun going with these tips on setting everything up, playing together with friends and family, chatting online, and more.",
+          "source_info_link": "https://www.nintendo.com/us/gaming-systems/switch-2/?srsltid=AfmBOooTB8eH40TMAblbLYji9de_OGwEfVjnSP4CEuK7hFuzwPrvlCqX",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBg0mu7FCLYa-0vLpo-kHqNB6Vcy3l8KSKw_eIYhTjoIo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/gaming-systems/switch-2/?srsltid=AfmBOooTB8eH40TMAblbLYji9de_OGwEfVjnSP4CEuK7hFuzwPrvlCqX&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2Fgaming-systems%2Fswitch-2%2F%3Fsrsltid%3DAfmBOooTB8eH40TMAblbLYji9de_OGwEfVjnSP4CEuK7hFuzwPrvlCqX",
+      "source": "Nintendo"
+    },
+    {
+      "position": 7,
+      "title": "Nintendo Switch 2",
+      "link": "https://www.nintendo.com/sg/switch2/index.html?srsltid=AfmBOood8modaZomsbGGKinrOGczS5hS7Fqr8neNdmPDKf5nO4O7QU56",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/sg/switch2/index.html%3Fsrsltid%3DAfmBOood8modaZomsbGGKinrOGczS5hS7Fqr8neNdmPDKf5nO4O7QU56&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECBYQAQ",
+      "displayed_link": "https://www.nintendo.com › switch2",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBomecv_jzuc_DyGOGahiMac.png",
+      "snippet": "This is the official website for the Nintendo Switch 2 ... 2026 features new and classic titles coming to Nintendo Switch 2 and Nintendo Switch.",
+      "snippet_highlighted_words": [
+        "Nintendo Switch 2"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This is the official website for the Nintendo Switch 2 ... 2026 features new and classic titles coming to Nintendo Switch 2 and Nintendo Switch.",
+          "source_info_link": "https://www.nintendo.com/sg/switch2/index.html?srsltid=AfmBOood8modaZomsbGGKinrOGczS5hS7Fqr8neNdmPDKf5nO4O7QU56",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBimlsHPSZImzXy4m8tvqGEDqniNrHnPU9C4ebwqy41EZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/sg/switch2/index.html?srsltid=AfmBOood8modaZomsbGGKinrOGczS5hS7Fqr8neNdmPDKf5nO4O7QU56&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fsg%2Fswitch2%2Findex.html%3Fsrsltid%3DAfmBOood8modaZomsbGGKinrOGczS5hS7Fqr8neNdmPDKf5nO4O7QU56",
+      "source": "Nintendo"
+    },
+    {
+      "position": 8,
+      "title": "Nintendo Switch Online overview - Nintendo Official Site",
+      "link": "https://www.nintendo.com/us/online/?srsltid=AfmBOoqg0C49Qoerj8rKDp4yBIK40Hf4mVQJmfZMomVWWqmnC3DX_zjL",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/online/%3Fsrsltid%3DAfmBOoqg0C49Qoerj8rKDp4yBIK40Hf4mVQJmfZMomVWWqmnC3DX_zjL&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECE0QAQ",
+      "displayed_link": "https://www.nintendo.com › online",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBkoX5z1uxfu0CZjHdrMeJq0.png",
+      "snippet": "Get all the benefits of Nintendo Switch Online, plus access to a selection of classic Nintendo GameCube™, Nintendo 64™, Game Boy™ Advance, and SEGA Genesis™ ...",
+      "snippet_highlighted_words": [
+        "Nintendo Switch Online"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Get all the benefits of Nintendo Switch Online, plus access to a selection of classic Nintendo GameCube™, Nintendo 64™, Game Boy™ Advance, and SEGA Genesis™ ...",
+          "source_info_link": "https://www.nintendo.com/us/online/?srsltid=AfmBOoqg0C49Qoerj8rKDp4yBIK40Hf4mVQJmfZMomVWWqmnC3DX_zjL",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBuC7g4qIuchBQ-X3TJxujmuYG7UiD9D36mVpOrH2kpfU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/online/?srsltid=AfmBOoqg0C49Qoerj8rKDp4yBIK40Hf4mVQJmfZMomVWWqmnC3DX_zjL&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2Fonline%2F%3Fsrsltid%3DAfmBOoqg0C49Qoerj8rKDp4yBIK40Hf4mVQJmfZMomVWWqmnC3DX_zjL",
+      "source": "Nintendo"
+    },
+    {
+      "position": 9,
+      "title": "I Designed a Nintendo Switch Landing Page, How Is It?",
+      "link": "https://www.reddit.com/r/NintendoSwitch/comments/9itaj4/i_designed_a_nintendo_switch_landing_page_how_is/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/NintendoSwitch/comments/9itaj4/i_designed_a_nintendo_switch_landing_page_how_is/&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECFIQAQ",
+      "displayed_link": "90+ comments · 7 years ago",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBmwK-dG4ZoQ6uEXUoblDOf8.png",
+      "snippet": "Also, you put the price on the top of the page on the get go, without even giving context on your product (the why, what and hows). Showcase ...",
+      "snippet_highlighted_words": [
+        "page",
+        "product"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Also, you put the price on the top of the page on the get go, without even giving context on your product (the why, what and hows). Showcase ...",
+          "source_info_link": "https://www.reddit.com/r/NintendoSwitch/comments/9itaj4/i_designed_a_nintendo_switch_landing_page_how_is/",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBidfhF6ctqWCy88v1ahhO2mw93m_7TSBLb_fYIZCvaDF.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/NintendoSwitch/comments/9itaj4/i_designed_a_nintendo_switch_landing_page_how_is/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FNintendoSwitch%2Fcomments%2F9itaj4%2Fi_designed_a_nintendo_switch_landing_page_how_is%2F",
+      "source": "Reddit · r/NintendoSwitch"
+    },
+    {
+      "position": 10,
+      "title": "Nintendo Switch Systems - My Nintendo Store",
+      "link": "https://www.nintendo.com/us/store/hardware/systems/?srsltid=AfmBOooMAawV42uJR0c2K5pjiAhbN_J0HwmC1m47oqplsnvdjPtKd_fG",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nintendo.com/us/store/hardware/systems/%3Fsrsltid%3DAfmBOooMAawV42uJR0c2K5pjiAhbN_J0HwmC1m47oqplsnvdjPtKd_fG&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQFnoECFUQAQ",
+      "displayed_link": "https://www.nintendo.com › store › hardware › systems",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0F3Dm0WS4f5FsQW2B9-raXHETnuoAaodJI4w7047oSVWAG5ZYxFTQ&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBm6f2tKbdaVVG1VQu-OYf4o.png",
+      "snippet": "Shop Nintendo Switch™, Nintendo Switch - OLED Model, and Nintendo Switch Lite systems in the My Nintendo Store. Now is the perfect time to join the fun!",
+      "snippet_highlighted_words": [
+        "Nintendo Switch"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 170,
+            "price_to": 500,
+            "currency": "$",
+            "rating": 4.7,
+            "reviews": 7500
+          },
+          "extensions": [
+            "4.7 store rating (7.5K)",
+            "$170 to $500",
+            "Free delivery over $50",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop Nintendo Switch™, Nintendo Switch - OLED Model, and Nintendo Switch Lite systems in the My Nintendo Store. Now is the perfect time to join the fun!",
+          "source_info_link": "https://www.nintendo.com/us/store/hardware/systems/?srsltid=AfmBOooMAawV42uJR0c2K5pjiAhbN_J0HwmC1m47oqplsnvdjPtKd_fG",
+          "icon": "https://serpapi.com/searches/698cd42ef9aa73ac2f59f3f3/images/C27HboNlobL5MoweeDpGBkbYak92ZpBHnUTt8xPeZGNVx8hr1dyzR3E9CMZ-Vfeu.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nintendo.com/us/store/hardware/systems/?srsltid=AfmBOooMAawV42uJR0c2K5pjiAhbN_J0HwmC1m47oqplsnvdjPtKd_fG&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nintendo.com%2Fus%2Fstore%2Fhardware%2Fsystems%2F%3Fsrsltid%3DAfmBOooMAawV42uJR0c2K5pjiAhbN_J0HwmC1m47oqplsnvdjPtKd_fG",
+      "source": "Nintendo"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official product page for nintendo switch oled",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+product+page+for+nintendo+switch+oled&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+nintendo+switch+oled"
+    },
+    {
+      "block_position": 1,
+      "query": "Nintendo Switch 4",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nintendo+Switch+4&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nintendo+Switch+4"
+    },
+    {
+      "block_position": 1,
+      "query": "Nintendo Switch Account",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nintendo+Switch+Account&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nintendo+Switch+Account"
+    },
+    {
+      "block_position": 1,
+      "query": "Nintendo Switch 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nintendo+Switch+10&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nintendo+Switch+10"
+    },
+    {
+      "block_position": 1,
+      "query": "Nintendo Switch 5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nintendo+Switch+5&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nintendo+Switch+5"
+    },
+    {
+      "block_position": 1,
+      "query": "Nintendo eShop login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nintendo+eShop+login&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nintendo+eShop+login"
+    },
+    {
+      "block_position": 1,
+      "query": "Nintendo eShop US",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nintendo+eShop+US&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nintendo+eShop+US"
+    },
+    {
+      "block_position": 1,
+      "query": "Nintendo Switch website",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nintendo+Switch+website&sa=X&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nintendo+Switch+website"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=10&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=10&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=20&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=30&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=40&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=50&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=60&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=70&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=80&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Official+product+page+for+Nintendo+Switch&sca_esv=5b6dfac1f9c325dc&ei=L9SMaeSTGtDp1e8P3ZnQoAk&start=90&sa=N&sstk=Af77f_c5Kfs9nrEsb5P8RPzZqTZ1nsLcktjeiftOMm8VaM-QWDwxy02Vkn40XMR_WKT-ESbEzFp1jedO7WyR1b-50cmitLRxWXUFjg&ved=2ahUKEwik58KFktKSAxXQdPUHHd0MFJQQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Nintendo+Switch&start=90"
+    }
+  }
+}

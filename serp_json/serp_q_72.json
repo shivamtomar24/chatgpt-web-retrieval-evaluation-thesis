@@ -1,0 +1,914 @@
+{
+  "search_metadata": {
+    "id": "698cd4d195e950786bc26167",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/zhuXPagN325MxDgIJi7PnA/698cd4d195e950786bc26167.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/zhuXPagN325MxDgIJi7PnA/698cd4d195e950786bc26167.json_with_pixel_position",
+    "created_at": "2026-02-11 19:13:21 UTC",
+    "processed_at": "2026-02-11 19:13:21 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+AI-based+search%3F&oq=What+is+AI-based+search%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/zhuXPagN325MxDgIJi7PnA/698cd4d195e950786bc26167.html",
+    "total_time_taken": 5.31
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is AI-based search?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is AI-based search?",
+    "total_results": 4630000000,
+    "time_taken_displayed": 0.47,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "What is AI Search? The Evolution from Keywords to Vector ...",
+      "link": "https://www.youtube.com/watch?v=iVUMuC7OzUI",
+      "thumbnail": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/eZ_TvkVyu-w9klrsxbMT5fBytA6FkRWOVRwfC4gSShY.jpeg",
+      "channel": "IBM Technology",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "How AI Search Engines Work | A Beginner's Guide",
+      "link": "https://www.youtube.com/watch?v=4nPVJ1_7i-8",
+      "thumbnail": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/5Wncj3RhOrh8QQLfJzYSR2QyfeCBukKD9uyG_wlZHeM.jpeg",
+      "channel": "Sam Bretzmann",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "What is AI Search Optimisation (and How To Do It)",
+      "link": "https://www.youtube.com/watch?v=h00zcHdKUME",
+      "thumbnail": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/0YvwkJTRkpo25WgXL6JvrCC4dBcGhGb2vCLJOLwJmR8.jpeg",
+      "channel": "Exposure Ninja",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is an example of search based AI?",
+      "type": "featured_snippet",
+      "snippet": "An even simpler example is Google's auto-complete answers when you type in the search bar. An AI algorithm gathers data on what people search most often and uses that to populate predictions you can use to navigate. Popular search engines include: Google.",
+      "title": "Everyday examples and applications of artificial intelligence (AI) - Tableau",
+      "link": "https://www.tableau.com/data-insights/ai/examples#:~:text=An%20even%20simpler%20example%20is,Google",
+      "displayed_link": "https://www.tableau.com › data-insights › examples",
+      "source_logo": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/D8hyOyoQkkV7CthwQnfgfTWMclINOmlMir1SiH93o1Q.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgYW4gZXhhbXBsZSBvZiBzZWFyY2ggYmFzZWQgQUk/IiwibGsiOiJHaGh6WldGeVkyZ2dZbUZ6WldRZ1lXa2daWGhoYlhCc1pYTSIsImJzIjoiYzRXUXNRNkNNQkNHdzlySkVabHVFbDBaSGF6R2dUQWJZeHdQZWtnVEtZYldvSXVqei1MZzBfa0V0aEpRSnRmZTkzXzNYMW5NSnJzQ0RVZ05xSUF1V0o2T0JGVU9tckRPQ2toUms0QlZ3djNIUGdvQ2ZfQ01za3RvTm1mamowaFVwQzNmNVV0Q3hmM1h6V1diZm02RFAzTzJaZE8xM1o2QU9kZktMcy1kUUNvb3J4QlgxY0VXYW1uU1BKb0ZZV1paLVdXdHJHVVBRNWJkUGNaZHAxQ0RLUWlFekhPcVNXVUVLWm1HU0FGMl9rM2JCcFZ3MzlEWDVfNFRvMld3YVA1WUJwczdTM19reUhzRCIsImlkIjoiZmNfMWRTTWFkckVMZU9tbXRrUHFfN0dnQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IldoYXQgaXMgYW4gZXhhbXBsZSBvZiBzZWFyY2ggYmFzZWQgQUk%2FIiwibGsiOiJHaGh6WldGeVkyZ2dZbUZ6WldRZ1lXa2daWGhoYlhCc1pYTSIsImJzIjoiYzRXUXNRNkNNQkNHdzlySkVabHVFbDBaSGF6R2dUQWJZeHdQZWtnVEtZYldvSXVqei1MZzBfa0V0aEpRSnRmZTkzXzNYMW5NSnJzQ0RVZ05xSUF1V0o2T0JGVU9tckRPQ2toUms0QlZ3djNIUGdvQ2ZfQ01za3RvTm1mamowaFVwQzNmNVV0Q3hmM1h6V1diZm02RFAzTzJaZE8xM1o2QU9kZktMcy1kUUNvb3J4QlgxY0VXYW1uU1BKb0ZZV1paLVdXdHJHVVBRNWJkUGNaZHAxQ0RLUWlFekhPcVNXVUVLWm1HU0FGMl9rM2JCcFZ3MzlEWDVfNFRvMld3YVA1WUJwczdTM19reUhzRCIsImlkIjoiZmNfMWRTTWFkckVMZU9tbXRrUHFfN0dnQThfMSJ9"
+    },
+    {
+      "question": "What does AI search mean?",
+      "type": "featured_snippet",
+      "snippet": "An AI search engine is a search tool powered by artificial intelligence technologies including natural language processing (NLP), machine learning (ML) and large language models (LLMs).",
+      "title": "What Is an AI Search Engine? - IBM",
+      "link": "https://www.ibm.com/think/topics/ai-search-engine#:~:text=An%20AI%20search%20engine%20is,large%20language%20models%20(LLMs).",
+      "displayed_link": "https://www.ibm.com › think › topics › ai-search-engine",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IldoYXQgZG9lcyBBSSBzZWFyY2ggbWVhbj8iLCJsayI6IkdoaDNhR0YwSUdSdlpYTWdZV2tnYzJWaGNtTm9JRzFsWVc0IiwiYnMiOiJjNFdRc1E2Q01CQ0d3OXJKRVpsdUVsMFpIYXpHZ1RBYll4d1Bla2dUS1liV29JdWp6LUxnMF9rRXRoSlFKdGZlOTNfM1gxbk1KcnNDRFVnTnFJQXVXSjZPQkZVT21yRE9Da2hSazRCVnd2M0hQZ29DZl9DTXNrdG9ObWZqajBoVXBDM2Y1VXRDeGYzWHpXV2JmbTZEUDNPMlpkTzEzWjZBT2RmS0xzLWRRQ29vcnhCWDFjRVdhbW5TUEpvRllXWlotV1d0ckdVUFE1YmRQY1pkcDFDREtRaUV6SE9xU1dVRUtabUdTQUYyX2szYkJwVnczOURYNV80VG8yV3dhUDVZQnBzN1MzX2t5SHNEIiwiaWQiOiJmY18xZFNNYWRyRUxlT21tdGtQcV83R2dBOF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IldoYXQgZG9lcyBBSSBzZWFyY2ggbWVhbj8iLCJsayI6IkdoaDNhR0YwSUdSdlpYTWdZV2tnYzJWaGNtTm9JRzFsWVc0IiwiYnMiOiJjNFdRc1E2Q01CQ0d3OXJKRVpsdUVsMFpIYXpHZ1RBYll4d1Bla2dUS1liV29JdWp6LUxnMF9rRXRoSlFKdGZlOTNfM1gxbk1KcnNDRFVnTnFJQXVXSjZPQkZVT21yRE9Da2hSazRCVnd2M0hQZ29DZl9DTXNrdG9ObWZqajBoVXBDM2Y1VXRDeGYzWHpXV2JmbTZEUDNPMlpkTzEzWjZBT2RmS0xzLWRRQ29vcnhCWDFjRVdhbW5TUEpvRllXWlotV1d0ckdVUFE1YmRQY1pkcDFDREtRaUV6SE9xU1dVRUtabUdTQUYyX2szYkJwVnczOURYNV80VG8yV3dhUDVZQnBzN1MzX2t5SHNEIiwiaWQiOiJmY18xZFNNYWRyRUxlT21tdGtQcV83R2dBOF8xIn0%3D"
+    },
+    {
+      "question": "Can I turn off AI in my Google searches?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "You can't fully disable Google's AI Overviews, but you can reduce them by using the \"Web\" filter, adding \"web\" to your search (e.g., \"weather web\"), using workarounds like adding &udm=4 to your URL (desktop) or specific site searches, or trying alternative search engines like DuckDuckGo or Bing. For the mobile app, you might be able to remove the AI Mode button, but it often reappears.",
+          "snippet_inline_code": [
+            "&udm=4"
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Workarounds to get classic results:"
+        },
+        {
+          "type": "heading",
+          "snippet": "On Desktop (Chrome):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Use the \"Web\" Filter:",
+              "snippet": "After a search, click the \"Web\" tab at the top of the results page to see only traditional links.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Create a Custom Search Engine:",
+              "list": [
+                {
+                  "snippet": "Go to Chrome Settings > Search Engine > Manage search engines and site search.",
+                  "reference_indexes": [
+                    0
+                  ]
+                },
+                {
+                  "snippet": "Click \"Add\" and set up a new site search with the URL: {https://www.google.com/search?q=%s&udm=4} (replace {} with { and } respectively).",
+                  "reference_indexes": [
+                    0,
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "snippet": "Make this new entry your default, which will add &udm=4 to your searches, showing only web results.",
+                  "reference_indexes": [
+                    1,
+                    3
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "On Mobile (App/Browser):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Use the \"Web\" Filter: Tap the \"Web\" tab at the top of search results to switch to classic results.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "snippet": "Add \"web\" to Query: Type \"web\" at the end of your search (e.g., \"pizza recipe web\").",
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Remove AI Mode Button (Android): Touch and hold the Gemini widget and drag it to \"Remove\" or check settings for a toggle, though it may return, notes Android Authority.",
+              "snippet_links": [
+                {
+                  "text": "Android Authority",
+                  "link": "https://www.androidauthority.com/how-to-turn-off-ai-overviews-google-3445771/"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Other Methods:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Alternative Search Engines: Use DuckDuckGo or Bing for AI-free results.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "snippet": "Feedback: Send feedback directly to Google via the \"Send feedback\" option at the bottom of search pages.",
+              "reference_indexes": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Is there a real way to shut off the Google AI overview for searches, or ...",
+          "link": "https://www.reddit.com/r/techsupport/comments/1h9jpqs/is_there_a_real_way_to_shut_off_the_google_ai/#:~:text=You%20can%20try%20using%20a,the%20form%20with%20the%20following:",
+          "snippet": "Dec 8, 2024 — You can try using a different search engine like DuckDuckGo or Bing, or a different browser like Firefox. You can also ...",
+          "source": "RReddit · r/techsupport",
+          "index": 0
+        },
+        {
+          "title": "How to TURN OFF AI Overview in Google Chrome Search Results",
+          "link": "https://www.youtube.com/watch?v=e6hX_dXHyaM",
+          "snippet": "Jan 31, 2026 — if you try to search for something in Google on Chrome these days before any of the actual web results first we get th...",
+          "source": "YouTube · BarTech TV",
+          "index": 1
+        },
+        {
+          "title": "Remove ai mode button from google search widget",
+          "link": "https://support.google.com/websearch/thread/353307060/remove-ai-mode-button-from-google-search-widget?hl=en#:~:text=Move%20the%20slider%20to%20the%20OFF%20position.&text=Tap%20and%20drag%20to%20remove,with%20a%20smaller%20%22G%22.&text=On%20your%20Android%20device%2C%20touch%20and%20hold%20the%20Gemini%20widget.&text=To%20remove%20the%20widget%20from,screen%2C%20drag%20it%20to%20Remove.",
+          "snippet": "Jun 26, 2025 — Move the slider to the OFF position. ... Tap and drag to remove Ai Mode app or shortcut on an Android or Pixel. Note,",
+          "source": "Google Help",
+          "index": 2
+        },
+        {
+          "title": "How to Turn Off Google AI Overview and Set \"Web\" as Default",
+          "link": "https://tenbluelinks.org/#:~:text=How%20it%20works,file%20to%20check%20for%20yourself.",
+          "snippet": "May 15, 2025 — How it works. For mobile browsers that don't allow to edit the list of custom search engines we use OpenSearch. It's a...",
+          "source": "TenBlueLinks",
+          "index": 3
+        },
+        {
+          "title": "How do I stop ai mode from being my default mode - Google Help",
+          "link": "https://support.google.com/websearch/thread/384924660/how-do-i-stop-ai-mode-from-being-my-default-mode?hl=en#:~:text=You%20cannot%20fully%20turn%20off,results%20without%20AI%2Dgenerated%20summaries.",
+          "snippet": "Nov 2, 2025 — You cannot fully turn off AI Overviews in Google Search at this time. Google does not offer a direct setting or switch ...",
+          "source": "Google Help",
+          "index": 4
+        },
+        {
+          "title": "My Easy AI Overviews Workaround to Get the Old Google Search Back",
+          "link": "https://www.cnet.com/tech/services-and-software/my-easy-ai-overviews-workaround-to-get-the-old-google-search-back/#:~:text=Google%20may%20not%20give%20us,you%20use%20Google%20Search%20online.",
+          "snippet": "Dec 12, 2025 — Google may not give us an obvious way to turn off AI Overviews in Google search, but there are some workarounds. The f...",
+          "source": "CNET",
+          "index": 5
+        },
+        {
+          "title": "How to I turn off the AI overview on Google?",
+          "link": "https://support.google.com/websearch/thread/365878074/how-to-i-turn-off-the-ai-overview-on-google?hl=en#:~:text=11:15%20PM-,%22AI%20Overviews%22%20is%20now%20a%20permanent%20feature%20of%20Google%20Search,AI%20Overviews%20aren't%20wanted.&text=about%20AI%20Overviews-,This%20is%20a%20user%20community.%20Comments%20here%20generally%20won't,Help%20&%20Feedback%20%3E%20Send%20Feedback.",
+          "snippet": "Aug 17, 2025 — \"AI Overviews\" is now a permanent feature of Google Search results and there's no longer any way to turn it off. It ca...",
+          "source": "Google Help",
+          "index": 6
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IkNhbiBJIHR1cm4gb2ZmIEFJIGluIG15IEdvb2dsZSBzZWFyY2hlcz8iLCJsayI6IkdpZGpZVzRnYVNCMGRYSnVJRzltWmlCaGFTQnBiaUJ0ZVNCbmIyOW5iR1VnYzJWaGNtTm9aWE0iLCJicyI6ImM0V1FzUTZDTUJDR3c5ckpFWmx1RWwwWkhhekdnVEFiWXh3UGVrZ1RLWWJXb0l1anotTGcwX2tFdGhKUUp0ZmU5M18zWDFuTUpyc0NEVWdOcUlBdVdKNk9CRlVPbXJET0NraFJrNEJWd3YzSFBnb0NmX0NNc2t0b05tZmpqMGhVcEMzZjVVdEN4ZjNYeldXYmZtNkRQM08yWmRPMTNaNkFPZGZLTHMtZFFDb29yeEJYMWNFV2FtblNQSm9GWVdaWi1XV3RyR1VQUTViZFBjWmRwMUNES1FpRXpIT3FTV1VFS1ptR1NBRjJfazNiQnBWdzM5RFg1XzRUbzJXd2FQNVlCcHM3UzNfa3lIc0QiLCJpZCI6ImZjXzFkU01hZHJFTGVPbW10a1BxXzdHZ0E4XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IkNhbiBJIHR1cm4gb2ZmIEFJIGluIG15IEdvb2dsZSBzZWFyY2hlcz8iLCJsayI6IkdpZGpZVzRnYVNCMGRYSnVJRzltWmlCaGFTQnBiaUJ0ZVNCbmIyOW5iR1VnYzJWaGNtTm9aWE0iLCJicyI6ImM0V1FzUTZDTUJDR3c5ckpFWmx1RWwwWkhhekdnVEFiWXh3UGVrZ1RLWWJXb0l1anotTGcwX2tFdGhKUUp0ZmU5M18zWDFuTUpyc0NEVWdOcUlBdVdKNk9CRlVPbXJET0NraFJrNEJWd3YzSFBnb0NmX0NNc2t0b05tZmpqMGhVcEMzZjVVdEN4ZjNYeldXYmZtNkRQM08yWmRPMTNaNkFPZGZLTHMtZFFDb29yeEJYMWNFV2FtblNQSm9GWVdaWi1XV3RyR1VQUTViZFBjWmRwMUNES1FpRXpIT3FTV1VFS1ptR1NBRjJfazNiQnBWdzM5RFg1XzRUbzJXd2FQNVlCcHM3UzNfa3lIc0QiLCJpZCI6ImZjXzFkU01hZHJFTGVPbW10a1BxXzdHZ0E4XzEifQ%3D%3D"
+    },
+    {
+      "question": "What's the difference between a Google Search and an AI search?",
+      "type": "featured_snippet",
+      "snippet": "Here's the simplest way to understand the difference in how your future prospects uses traditional search and AI search: Google gives options. AI gives recommendations. That insight alone may give you plenty of ideas for adapting your website and content strategy.",
+      "title": "Traditional Search vs. AI Search: The Side-by-Side Infographic - LinkedIn",
+      "date": "Sep 25, 2025",
+      "link": "https://www.linkedin.com/pulse/traditional-search-vs-ai-side-by-side-infographic-andy-crestodina-gayhc#:~:text=Here's%20the%20simplest%20way%20to%20understand%20the%20difference%20in%20how,your%20website%20and%20content%20strategy.",
+      "displayed_link": "https://www.linkedin.com › pulse › traditional-search-vs-...",
+      "source_logo": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/D8hyOyoQkkV7CthwQnfgfcNAtqbrpztwdEBKQnW1Yx0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IldoYXQncyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIGEgR29vZ2xlIFNlYXJjaCBhbmQgYW4gQUkgc2VhcmNoPyIsImxrIjoiYzVPeUs4OUlMRkV2VmlqSlNGVkl5VXhMU3kxS3pVdE9WVWhLTFNsUFRjMVRTRlJJejg5UHowbFZLRTVOTEVyT1VFak1Td0ZpaGNSTXFBQUEiLCJicyI6ImM0V1FzUTZDTUJDR3c5ckpFWmx1RWwwWkhhekdnVEFiWXh3UGVrZ1RLWWJXb0l1anotTGcwX2tFdGhKUUp0ZmU5M18zWDFuTUpyc0NEVWdOcUlBdVdKNk9CRlVPbXJET0NraFJrNEJWd3YzSFBnb0NmX0NNc2t0b05tZmpqMGhVcEMzZjVVdEN4ZjNYeldXYmZtNkRQM08yWmRPMTNaNkFPZGZLTHMtZFFDb29yeEJYMWNFV2FtblNQSm9GWVdaWi1XV3RyR1VQUTViZFBjWmRwMUNES1FpRXpIT3FTV1VFS1ptR1NBRjJfazNiQnBWdzM5RFg1XzRUbzJXd2FQNVlCcHM3UzNfa3lIc0QiLCJpZCI6ImZjXzFkU01hZHJFTGVPbW10a1BxXzdHZ0E4XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1dGWnhPVzVqVTI5bmFVbE9WRkpvVGpJeU1YTkxlSFJKWmpCbFIzWmlibkJ2YkZKSFUzcEhYMWxIZFZGT2MyMHRUMlZmUld0TlNUTjBPVWxZVDBGSGMwcHNaRzk1Y2s1a1RuUlplVmx6WTBnNFQwWnpSbGh4ZWpkUFp4SVhNV1JUVFdGa2NrVk1aVTl0YlhSclVIRmZOMGRuUVRnYUlrRktTMHhHYlV0WWRuQXplREZPY1RJdE1HZzNSV3B3UlVRd1ZERm9VRk5WYkZFIiwiZmN2IjoiMyIsImVpIjoiMWRTTWFkckVMZU9tbXRrUHFfN0dnQTgiLCJxYyI6IkNoZDNhR0YwSUdseklHRnBJR0poYzJWa0lITmxZWEpqYUJBQWZlb2lNVDgiLCJxdWVzdGlvbiI6IldoYXQncyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIGEgR29vZ2xlIFNlYXJjaCBhbmQgYW4gQUkgc2VhcmNoPyIsImxrIjoiYzVPeUs4OUlMRkV2VmlqSlNGVkl5VXhMU3kxS3pVdE9WVWhLTFNsUFRjMVRTRlJJejg5UHowbFZLRTVOTEVyT1VFak1Td0ZpaGNSTXFBQUEiLCJicyI6ImM0V1FzUTZDTUJDR3c5ckpFWmx1RWwwWkhhekdnVEFiWXh3UGVrZ1RLWWJXb0l1anotTGcwX2tFdGhKUUp0ZmU5M18zWDFuTUpyc0NEVWdOcUlBdVdKNk9CRlVPbXJET0NraFJrNEJWd3YzSFBnb0NmX0NNc2t0b05tZmpqMGhVcEMzZjVVdEN4ZjNYeldXYmZtNkRQM08yWmRPMTNaNkFPZGZLTHMtZFFDb29yeEJYMWNFV2FtblNQSm9GWVdaWi1XV3RyR1VQUTViZFBjWmRwMUNES1FpRXpIT3FTV1VFS1ptR1NBRjJfazNiQnBWdzM5RFg1XzRUbzJXd2FQNVlCcHM3UzNfa3lIc0QiLCJpZCI6ImZjXzFkU01hZHJFTGVPbW10a1BxXzdHZ0E4XzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "AI search uses artificial intelligence, especially Large Language Models (LLMs) and Natural Language Processing (NLP), to understand user intent and provide direct, synthesized answers instead of just lists of links, handling complex, conversational queries and summarizing information from multiple sources for a more intelligent, context-aware experience.",
+        "snippet_highlighted_words": [
+          "uses artificial intelligence, especially Large Language Models (LLMs) and Natural Language Processing (NLP), to understand user intent and provide direct, synthesized answers instead of just lists of links, handling complex, conversational queries and summarizing information from multiple sources for a more intelligent, context-aware experience"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "How it works"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "title": "Intent Understanding:",
+            "snippet": "Analyzes the meaning and context of your question (e.g., \"best plants for dry shade hit by footballs\") rather than just keywords.",
+            "reference_indexes": [
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "title": "Information Synthesis:",
+            "snippet": "Gathers relevant data from many sources, identifies key insights, and combines them into a single, coherent response.",
+            "reference_indexes": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "title": "Generative Answers:",
+            "snippet": "Creates original, easy-to-digest answers, often in conversational language or bullet points, with citations.",
+            "reference_indexes": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "title": "Conversational Dialogue:",
+            "snippet": "Allows for follow-up questions and refinements, acting like a research assistant.",
+            "reference_indexes": [
+              0,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key differences from traditional search"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Traditional: Keyword matching, returns a list of links."
+          },
+          {
+            "snippet": "AI Search: Understands intent, synthesizes information, provides direct answers.",
+            "reference_indexes": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Examples"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Google AI Overviews: Generates summaries at the top of results."
+          },
+          {
+            "snippet": "Perplexity AI: Offers cited answers and real-time information."
+          },
+          {
+            "snippet": "ChatGPT & Bing Chat: Conversational interfaces for searching.",
+            "snippet_links": [
+              {
+                "text": "ChatGPT",
+                "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=ChatGPT&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQxccNegUI7QEQAQ"
+              }
+            ],
+            "reference_indexes": [
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "thumbnail": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/5G_xmxPFp6VD_v2_pTUS_WIqvRcgPvi9svr_qk_QkaE.png",
+    "references": [
+      {
+        "title": "What is AI Search? - Moveworks",
+        "link": "https://www.moveworks.com/us/en/resources/ai-terms-glossary/ai-search#:~:text=AI%20search%20leverages%20advanced%20natural,Why%20is%20AI%20search%20important?",
+        "snippet": "Jul 5, 2024 — AI search leverages advanced natural language processing and machine learning models to allow users to find information...",
+        "source": "Moveworks",
+        "index": 0
+      },
+      {
+        "title": "What is AI Search? And Why Is It So Important?",
+        "link": "https://www.youtube.com/watch?t=381&v=0u95MZ2M42g",
+        "snippet": "Jun 27, 2025 — from great so I type in that question what I'm searching for i want a hot weather holiday location i want to go there ...",
+        "source": "YouTube · Exposure Ninja",
+        "index": 1
+      },
+      {
+        "title": "AI Search Guide 2025: How It Works & Why Businesses Need It",
+        "link": "https://keomarketing.com/what-is-ai-search-how-does-it-work/",
+        "snippet": "Jul 31, 2025 — What Exactly is AI Search? * AI search refers to artificial intelligence systems that provide direct answers to user ...",
+        "source": "KEO Marketing",
+        "index": 2
+      },
+      {
+        "title": "AI Search Explained - Campfire Digital",
+        "link": "https://campfiredigital.com/ai-search-explained/#:~:text=What%20is%20AI%20search?,rather%20than%20simply%20matching%20keywords.",
+        "snippet": "Nov 11, 2025 — What is AI search? AI search uses artificial intelligence, particularly large language models (LLMs), to answer questi...",
+        "source": "Campfire Digital",
+        "index": 3
+      },
+      {
+        "title": "Google Search vs AI Search - FTC-I",
+        "link": "https://www.ftc.net/blog/what-is-the-difference-between-a-traditional-google-search-and-an-ai-search/#:~:text=Enter%20AI%2Dpowered%20search.,already%20read%20all%20those%20books.",
+        "snippet": "Jan 12, 2026 — Enter AI-powered search. Instead of just matching keywords, AI search engines aim to understand the query, its underly...",
+        "source": "FTC-I",
+        "index": 4
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What Is an AI Search Engine?",
+      "link": "https://www.ibm.com/think/topics/ai-search-engine",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/ai-search-engine&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECC4QAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › ai-search-engine",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECvEhq6W24H8G-VbEadT737M.png",
+      "snippet": "An AI search engine is a search tool that uses artificial intelligence to analyze the context, intent and semantics of queries and deliver personalized, ...",
+      "snippet_highlighted_words": [
+        "uses artificial intelligence"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is an AI search engine?",
+            "link": "https://www.ibm.com/think/topics/ai-search-engine#What+is+an+AI+search+engine%3F"
+          },
+          {
+            "title": "Traditional search engines vs...",
+            "link": "https://www.ibm.com/think/topics/ai-search-engine#Traditional+search+engines+vs+AI+search+engines"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "An AI search engine is a search tool that uses artificial intelligence to analyze the context, intent and semantics of queries and deliver personalized, ...",
+          "source_info_link": "https://www.ibm.com/think/topics/ai-search-engine",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIEClWu7De3uWjZ2Yz30aTHA-hgmnK_HxNZS3-O32E5nBX_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/ai-search-engine&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Fai-search-engine",
+      "source": "IBM"
+    },
+    {
+      "position": 2,
+      "title": "What Is AI Search and How Is It Affecting SEO? - Nightwatch.io",
+      "link": "https://nightwatch.io/blog/ai-search/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nightwatch.io/blog/ai-search/&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECCsQAQ",
+      "displayed_link": "https://nightwatch.io › blog › ai-search",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECrwJMRKJXDDeZvg09vRXXOY.png",
+      "snippet": "AI search is a new search technology that uses artificial intelligence to deliver a faster, more personalized, and user-friendly search experience.",
+      "snippet_highlighted_words": [
+        "AI search"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI search is a new search technology that uses artificial intelligence to deliver a faster, more personalized, and user-friendly search experience.",
+          "source_info_link": "https://nightwatch.io/blog/ai-search/",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECmOLYnXcQpCtaCpdz0lpSjxLAGU29AE5xrMynhxkL6e_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://nightwatch.io/blog/ai-search/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnightwatch.io%2Fblog%2Fai-search%2F",
+      "source": "nightwatch.io"
+    },
+    {
+      "position": 3,
+      "title": "What is AI search?",
+      "link": "https://www.sitecore.com/solutions/topics/artificial-intelligence/what-is-ai-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sitecore.com/solutions/topics/artificial-intelligence/what-is-ai-search&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECEEQAQ",
+      "displayed_link": "https://www.sitecore.com › topics › artificial-intelligence",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECvyU63NnWKXXcBEs_8gxX5M.png",
+      "snippet": "It is a smarter way to connect people with what they need, using artificial intelligence to deliver highly relevant results faster and with greater precision.",
+      "about_this_result": {
+        "source": {
+          "description": "It is a smarter way to connect people with what they need, using artificial intelligence to deliver highly relevant results faster and with greater precision.",
+          "source_info_link": "https://www.sitecore.com/solutions/topics/artificial-intelligence/what-is-ai-search",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECuW_8QOXpb8KGO78Rmk7amVWevs3DKdgmlyIgMs1mY8O.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sitecore.com/solutions/topics/artificial-intelligence/what-is-ai-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sitecore.com%2Fsolutions%2Ftopics%2Fartificial-intelligence%2Fwhat-is-ai-search",
+      "source": "Sitecore"
+    },
+    {
+      "position": 4,
+      "title": "What is AI Search?",
+      "link": "https://www.moveworks.com/us/en/resources/ai-terms-glossary/ai-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.moveworks.com/us/en/resources/ai-terms-glossary/ai-search&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECEcQAQ",
+      "displayed_link": "https://www.moveworks.com › Resources › AI Glossary",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECuddHicHlfaSaFvRlYo_DKM.png",
+      "date": "Jul 5, 2024",
+      "snippet": "AI search allows users to find information using natural language queries instead of keyword-based searches.",
+      "snippet_highlighted_words": [
+        "AI search"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI search allows users to find information using natural language queries instead of keyword-based searches.",
+          "source_info_link": "https://www.moveworks.com/us/en/resources/ai-terms-glossary/ai-search",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECpStBIpFW3vEu7M-yxnbeuJ4SriH5bYPNUNH8IEDFSjh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.moveworks.com/us/en/resources/ai-terms-glossary/ai-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.moveworks.com%2Fus%2Fen%2Fresources%2Fai-terms-glossary%2Fai-search",
+      "source": "Moveworks"
+    },
+    {
+      "position": 5,
+      "title": "Is AI basically advanced search engines?",
+      "link": "https://www.reddit.com/r/ArtificialInteligence/comments/1eff9ue/is_ai_basically_advanced_search_engines/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/ArtificialInteligence/comments/1eff9ue/is_ai_basically_advanced_search_engines/&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECEQQAQ",
+      "displayed_link": "30+ comments · 1 year ago",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECsGM0hMymp5O84d_pf2e2dM.png",
+      "snippet": "It seems like AI functions basically the same as search engines, but it is much more in depth and produces original content from different sources.",
+      "snippet_highlighted_words": [
+        "AI functions basically the same as search engines"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "It seems like AI functions basically the same as search engines, but it is much more in depth and produces original content from different sources.",
+          "source_info_link": "https://www.reddit.com/r/ArtificialInteligence/comments/1eff9ue/is_ai_basically_advanced_search_engines/",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECrscgyvQ7EDF_AAgvr607lG7_QxFpOnOJtenf6P40bRw.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/ArtificialInteligence/comments/1eff9ue/is_ai_basically_advanced_search_engines/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FArtificialInteligence%2Fcomments%2F1eff9ue%2Fis_ai_basically_advanced_search_engines%2F",
+      "source": "Reddit · r/ArtificialInteligence"
+    },
+    {
+      "position": 6,
+      "title": "Introduction to Azure AI Search",
+      "link": "https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECFQQAQ",
+      "displayed_link": "https://learn.microsoft.com › ... › Azure AI Search",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECi_tcDEI3IzQVzCn_2LPBcs.png",
+      "date": "Dec 10, 2025",
+      "snippet": "Azure AI Search is an AI-powered information retrieval platform that helps developers build rich search experiences and generative AI apps ...",
+      "snippet_highlighted_words": [
+        "Azure AI Search"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Why use Azure AI Search?",
+            "link": "https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search#why-use-azure-ai-search"
+          },
+          {
+            "title": "What is classic search?",
+            "link": "https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search#what-is-classic-search"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Azure AI Search is an AI-powered information retrieval platform that helps developers build rich search experiences and generative AI apps ...",
+          "source_info_link": "https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECmFfdt5wY6OORsm-s4N3uMTfZO1nssGiCFcqLMZaZyuK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fazure%2Fsearch%2Fsearch-what-is-azure-search",
+      "source": "Microsoft Learn"
+    },
+    {
+      "position": 7,
+      "title": "The 4 best AI search engines",
+      "link": "https://zapier.com/blog/best-ai-search-engine/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zapier.com/blog/best-ai-search-engine/&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECEIQAQ",
+      "displayed_link": "https://zapier.com › App picks › Best apps",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECrIShGaz2YjWsDHmEr16CM8.png",
+      "date": "Sep 2, 2025",
+      "snippet": "We tested all the best AI search engines to see which ones really improved on the traditional search experience. Here are our picks.",
+      "snippet_highlighted_words": [
+        "AI search engines"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We tested all the best AI search engines to see which ones really improved on the traditional search experience. Here are our picks.",
+          "source_info_link": "https://zapier.com/blog/best-ai-search-engine/",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECqFqxZAKi2qYCwcKuUhSTq0HIk_XLO5pcTT2IN6MiD3W.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://zapier.com/blog/best-ai-search-engine/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzapier.com%2Fblog%2Fbest-ai-search-engine%2F",
+      "source": "Zapier"
+    },
+    {
+      "position": 8,
+      "title": "What is AI-powered site search?",
+      "link": "https://www.algolia.com/blog/ai/what-is-ai-powered-site-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.algolia.com/blog/ai/what-is-ai-powered-site-search&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQFnoECFMQAQ",
+      "displayed_link": "https://www.algolia.com › blog › what-is-ai-powered-site...",
+      "favicon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECkl1uVJoX0JyK7zON6tXlns.png",
+      "date": "Jul 25, 2024",
+      "snippet": "With AI-powered search, the platform learns from data on users to automatically generate the most accurate and relevant search experiences.",
+      "snippet_highlighted_words": [
+        "automatically generate the most accurate and relevant search experiences"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How Does Ai Search Work?",
+            "link": "https://www.algolia.com/blog/ai/what-is-ai-powered-site-search#:~:text=How%20does%20AI%20search%20work%3F"
+          },
+          {
+            "title": "The Need For Ai-Powered...",
+            "link": "https://www.algolia.com/blog/ai/what-is-ai-powered-site-search#:~:text=The%20need%20for%20AI%2Dpowered%20search%20is%20growing"
+          },
+          {
+            "title": "Voice And Visual Search",
+            "link": "https://www.algolia.com/blog/ai/what-is-ai-powered-site-search#:~:text=Voice%20and%20visual%20search"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "With AI-powered search, the platform learns from data on users to automatically generate the most accurate and relevant search experiences.",
+          "source_info_link": "https://www.algolia.com/blog/ai/what-is-ai-powered-site-search",
+          "icon": "https://serpapi.com/searches/698cd4d195e950786bc26167/images/TsuhfB7ysTXkAtxxPYIECjMhxtPxYl8Tv20bxXnRKmX8yUfFCN14Ws_cVjDADpB4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.algolia.com/blog/ai/what-is-ai-powered-site-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.algolia.com%2Fblog%2Fai%2Fwhat-is-ai-powered-site-search",
+      "source": "Algolia"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Ruben Circelli",
+      "author_description": "Consumer tech writer",
+      "source": "PCMag",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyl4dT_5qZfXq_bPJrWFEDTOe71Pmy1eytB1ErDAAtPdVGyWLg2UkcX0nGKA&usqp=CAI&s"
+      ],
+      "title": "The Best AI Search Engines We've Tested for 2026",
+      "link": "https://www.pcmag.com/picks/the-best-ai-search-engines",
+      "date": "1 month ago"
+    },
+    {
+      "author": "CNN",
+      "author_description": "Global news & information outlet",
+      "source": "YouTube",
+      "duration": "21:28",
+      "extensions": [
+        "14.3K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/4WgxWlcf1Xw/hqdefault.jpg"
+      ],
+      "title": "The best way to search for info online in the AI era | Terms of Service",
+      "link": "https://www.youtube.com/watch?v=4WgxWlcf1Xw",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Ida Silfverskiöld",
+      "author_description": "AI tech blogger",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSerGsbVc1iN6KRkTAR2H3k6Gzc-FM-MxHlvhxXP-xrqmqqq7CJ4osnAOSu1w&usqp=CAI&s"
+      ],
+      "title": "How Web Search Inside AI Chatbots Works | by Ida Silfverskiöld | Data Science Collective",
+      "link": "https://medium.com/data-science-collective/how-web-search-works-in-ai-chats-727ff4328980",
+      "date": "Dec 1, 2025"
+    },
+    {
+      "author": "Pallavi Sehgal",
+      "author_description": "Luxury goods & marketing professional",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-W3nRqxHTaArVpERXA5YvbWlkjVWoD8ELrZHNsZdTsuBqgTXrVuz9hxNKEQ&usqp=CAI&s"
+      ],
+      "title": "The AI Search Revolution",
+      "link": "https://www.linkedin.com/pulse/ai-search-revolution-pallavi-sehgal-ig1ic",
+      "date": "1 month ago"
+    },
+    {
+      "author": "businessinsider",
+      "author_description": "Financial & business news website",
+      "source": "Facebook",
+      "extensions": [
+        "10+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixxvKMM-9nveQPCrnZ_zSA7iH8o4KzWDOTpNtk62Qf0tZ4Cq5WESbSIls0g&usqp=CAI&s"
+      ],
+      "title": "AI is changing the way we search — and transforming the practice of search engine optimization.",
+      "link": "https://www.facebook.com/businessinsider/posts/ai-is-changing-the-way-we-search-and-transforming-the-practice-of-search-engine-/1221182463213369/",
+      "date": "Dec 1, 2025"
+    },
+    {
+      "author": "Reetesh Kumar",
+      "author_description": "Lead software engineer at JP Morgan",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1p6UHaMUgqFQPujDg6n5OiRNvvmdsGpH9StJa5ATBZ2Zg7z9SeNwhaTmW4g&usqp=CAI&s"
+      ],
+      "title": "Understanding Search Algorithms in AI: A Comprehensive Guide | by Reetesh Kumar | Jan, 2026",
+      "link": "https://medium.com/@reetesh043/understanding-search-algorithms-in-ai-a-comprehensive-guide-860c1d71e9c5",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Rank Math SEO",
+      "author_description": "WordPress SEO plugin",
+      "source": "YouTube",
+      "duration": "16:37",
+      "extensions": [
+        "6.8K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/wybcGzg2pE8/hqdefault.jpg"
+      ],
+      "title": "How to be Mentioned in AI Search (Before Your Competitors Figure It Out)",
+      "link": "https://www.youtube.com/watch?v=wybcGzg2pE8",
+      "date": "Dec 17, 2025"
+    },
+    {
+      "author": "Shankar Angadi",
+      "author_description": "AEM architect",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRQqrCwqAaWmqQ2Yd3MsZUsCg6ck5IlUksLCouWSV8p82kaxG1BAvjVax5kA&usqp=CAI&s"
+      ],
+      "title": "AI Search Algorithms: The Foundation of Intelligent Problem-Solving | by Shankar Angadi | Dec, 2025",
+      "link": "https://medium.com/@angadi.saa/ai-search-algorithms-the-foundation-of-intelligent-problem-solving-ab1fb1363049",
+      "date": "1 month ago"
+    },
+    {
+      "author": "DP6 Team",
+      "source": "Medium",
+      "extensions": [
+        "1 like "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFfbe7AFuMKS2yYGQzOJLU0JQ8-y_8oc20Z49qmlrTtVIpXo-5mkj8hvD1oA&usqp=CAI&s"
+      ],
+      "title": "The Revolution in AI Overview and Its Impact on Search Traffic",
+      "link": "https://medium.com/dp6-us-blog/the-revolution-in-ai-overview-and-its-impact-on-search-traffic-24043b845817",
+      "date": "Dec 11, 2025"
+    },
+    {
+      "author": "DigitalOcean",
+      "author_description": "Cloud infrastructure provider",
+      "source": "LinkedIn",
+      "extensions": [
+        "10+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmKD1DokprZsP0jlVIfMyqZRR9UMfHSBZxtjxp2kBtspcfJhatBZe_lvfG0g&usqp=CAI&s"
+      ],
+      "title": "6 Best AI Search Engines in 2025",
+      "link": "https://www.linkedin.com/pulse/6-best-ai-search-engines-2025-digitalocean-j7ihc",
+      "date": "Dec 12, 2025"
+    },
+    {
+      "author": "The Codeholic",
+      "source": "YouTube",
+      "duration": "1:20",
+      "extensions": [
+        "2.4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/2R32AdMWfgY/hqdefault.jpg"
+      ],
+      "title": "How AI Based Semantic Search works | Part 2",
+      "link": "https://www.youtube.com/shorts/2R32AdMWfgY",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQGyHKSEmE9J5JPJLyBWew9QAXvc6hiL5qpHg"
+    },
+    {
+      "author": "Vijay Kumar Gupta",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2hwm4hPdLgEzktTXjhUWk4XVmMtGeJAdOy5io09he3ggwZaFaSb3Pcl_c-Q&usqp=CAI&s"
+      ],
+      "title": "How Does an AI Search Engine Decide What to Show First?",
+      "link": "https://bevijaygupta.medium.com/how-does-an-ai-search-engine-decide-what-to-show-first-dcd7db649df9",
+      "date": "Nov 26, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What is ai based search examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+ai+based+search+examples&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+ai+based+search+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "What is ai based search used for",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+ai+based+search+used+for&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+ai+based+search+used+for"
+    },
+    {
+      "block_position": 1,
+      "query": "What is ai based search app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+ai+based+search+app&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+ai+based+search+app"
+    },
+    {
+      "block_position": 1,
+      "query": "Examples of AI search engines",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Examples+of+AI+search+engines&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Examples+of+AI+search+engines"
+    },
+    {
+      "block_position": 1,
+      "query": "What is AI search engine",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+AI+search+engine&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+search+engine"
+    },
+    {
+      "block_position": 1,
+      "query": "Free AI search engine",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Free+AI+search+engine&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Free+AI+search+engine"
+    },
+    {
+      "block_position": 1,
+      "query": "What is Azure AI Search",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+Azure+AI+Search&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+Azure+AI+Search"
+    },
+    {
+      "block_position": 1,
+      "query": "Azure AI Search pricing",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Azure+AI+Search+pricing&sa=X&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Azure+AI+Search+pricing"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=10&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8NMDegQIYhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=10&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAE",
+      "3": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=20&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAG",
+      "4": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=30&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAI",
+      "5": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=40&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAK",
+      "6": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=50&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAM",
+      "7": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=60&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAO",
+      "8": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=70&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAQ",
+      "9": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=80&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAS",
+      "10": "https://www.google.com/search?q=What+is+AI-based+search?&sca_esv=5b6dfac1f9c325dc&ei=1dSMadrELeOmmtkPq_7GgA8&start=90&sa=N&sstk=Af77f_cPEIy0nTmM-TjiAKLC7Ver2nSnYbeeeJ7J5UPpCvCorBzlqkqo-7I7KP1pOwVY1vkvAhqEHzAZz8mgI5S9cg6O4xNTh4ItPg&ved=2ahUKEwiag-rUktKSAxVjkyYFHSu_EfAQ8tMDegQIYhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI-based+search%3F&start=90"
+    }
+  }
+}

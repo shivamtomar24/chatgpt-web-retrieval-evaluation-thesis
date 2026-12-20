@@ -1,0 +1,912 @@
+{
+  "search_metadata": {
+    "id": "698cd3edb463f3401a15883e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/sYiuejeKUM8GGeg51LZuDQ/698cd3edb463f3401a15883e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/sYiuejeKUM8GGeg51LZuDQ/698cd3edb463f3401a15883e.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:33 UTC",
+    "processed_at": "2026-02-11 19:09:33 UTC",
+    "google_url": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&oq=Official+page+for+Canon+EOS+R6&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/sYiuejeKUM8GGeg51LZuDQ/698cd3edb463f3401a15883e.html",
+    "total_time_taken": 1.17
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official page for Canon EOS R6",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official page for Canon EOS R6",
+    "total_results": 4130000,
+    "time_taken_displayed": 0.42,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "bottom",
+      "title": "Canon Online Store | Canon EOS R6 Body | #1 Mirrorless Camera Brand",
+      "link": "https://www.usa.canon.com/shop/p/eos-r6-mark-ii",
+      "displayed_link": "https://usa.canon.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi-7a3mkdKSAxUIJ9QBHcl8C-cYACICCAIQABoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIvu2t5pHSkgMVCCfUAR3JfAvnEAMYASAAEgLmR_D_BwE&cid=CAASuwHkaLa8H-906yFduWDDA-AXu-qF07iaXIe-eA3OLdfWcefmA98LLMsAiyWL_84v79EHG-rdvXZMzCtJsE9J_gcVlr8b8uzKEPsLUQnx5F8eoiQvl59oFx9FBo7ErA6dScc59rvr2UNXZN2xWfr0T6INDWVX3yAOzXQ-mCXcZLy24qKF8hWDA5e22FM77Ey-fIvhRjlG4Sj80f0R5PKvYY5kGfkKu1io15GYqWV6Ofn-8abYbsmsAhkboymj&cce=2&category=acrcp_v1_71&sig=AOD64_2Ga9oglCPm2st99irgzJfAUQ1VzA&q&nis=4&adurl",
+      "rating": 4.6,
+      "extensions": [
+        "Rating for canon.com: 4.6 - 73 reviews"
+      ],
+      "reviews": 73,
+      "description": "Canon Online Store: High-Quality Products At Great Prices. Discover the Best Deals On All Your favourite Canon Cameras, Lenses & More. Top Rated Lenses. Deals On Shipping. Styles: EOS 5D Series, EOS 7D Series, EOS 6D Series, EOS-1D Series, EOS Rebel T7i Series.",
+      "source": "usa.canon.com",
+      "sitelinks": [
+        {
+          "title": "Shop For EOS R6",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi-7a3mkdKSAxUIJ9QBHcl8C-cYACICCAIQBBoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIvu2t5pHSkgMVCCfUAR3JfAvnEAMYASAEEgJQefD_BwE&cid=CAASuwHkaLa8H-906yFduWDDA-AXu-qF07iaXIe-eA3OLdfWcefmA98LLMsAiyWL_84v79EHG-rdvXZMzCtJsE9J_gcVlr8b8uzKEPsLUQnx5F8eoiQvl59oFx9FBo7ErA6dScc59rvr2UNXZN2xWfr0T6INDWVX3yAOzXQ-mCXcZLy24qKF8hWDA5e22FM77Ey-fIvhRjlG4Sj80f0R5PKvYY5kGfkKu1io15GYqWV6Ofn-8abYbsmsAhkboymj&cce=2&category=acrcp_v1_71&sig=AOD64_0II8cl0dqWHYYUuPTLYDbmixVHYQ&adurl=&q="
+        },
+        {
+          "title": "View Prices, Deals, And Offers",
+          "link": "https://www.usa.canon.com/shop/p/eos-r6-mark-ii?color=Black&type=New%7Bignore%7D&gclsrc=aw.ds&%7B_dsmrktparam%7D"
+        },
+        {
+          "title": "Lenses & Accessories",
+          "link": "https://www.usa.canon.com/shop/lenses"
+        },
+        {
+          "title": "#1 Mirrorless Camera",
+          "link": "https://www.usa.canon.com/shop/cameras/mirrorless-cameras"
+        }
+      ]
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Canon EOS R6 III Live Coverage",
+      "link": "https://www.youtube.com/watch?v=-QIemCSSqMM",
+      "thumbnail": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/HR7GSoH6cY10ihK-YsjwUosU0I_5bPNH-eHG-m4O18E.jpeg",
+      "channel": "Ordinary Filmmaker",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Canon EOS R6 Mark III - The Camera That Finally Exists",
+      "link": "https://www.youtube.com/watch?v=BvnjZJaHcaE",
+      "thumbnail": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/yL5rdjPue2d2Cs_Cg_1yzVR9zf6dDaIxv2tvOCNihHA.jpeg",
+      "channel": "David Ribeiro",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Canon EOS R6 Mark III User's Guide: How To Set Up Your ...",
+      "link": "https://www.youtube.com/watch?v=YOT_HFBkZVY",
+      "thumbnail": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/6OvaohO6ZScBs5GaxQm8ppfjt2oPE2RJR7Tq-MHh5Dw.jpeg",
+      "channel": "Jared Polin",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Did Canon discontinue R6?",
+      "type": "featured_snippet",
+      "snippet": "Updated: February 2024. According to Canon, the EOS R6 was one of its most popular cameras since its launch, prompting it to release the Mark II version in November 2022. The original EOS R6 has since been discontinued, with listings from Canon's official regional sites either removed or listed as out of stock.",
+      "title": "Canon EOS R6 review - TechRadar",
+      "link": "https://www.techradar.com/reviews/canon-eos-r6-review#:~:text=Updated%3A%20February%202024.,listed%20as%20out%20of%20stock.",
+      "displayed_link": "https://www.techradar.com › reviews › canon-eos-r6-revi...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnumMLaB9OnXm_T_bL_vYb_1ZfgCJLkCAy8YDO05q6xg&s",
+      "source_logo": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/BHJYw7hJuwWX6ff8O6l4FVrAFl6Z1ooGEMsYiFJ67sA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IkRpZCBDYW5vbiBkaXNjb250aW51ZSBSNj8iLCJsayI6IkdoaGthV1FnWTJGdWIyNGdaR2x6WTI5dWRHbHVkV1VnY2pZIiwiYnMiOiJjNFdPclE3Q01CUkdnNjNDRUViVk5STnNxSW9Kek1SQWdDRUJRUWpxaG5hc3lXaVh0b0RuVFhrVHVyLUVaQ1RvNzV4ekwxbVMyVXB5eUZCcEJWemFpMVpPcXJ1QWZaSUdyeTJqTk9CLXZ3eDJrNUFUaVRZV1hDRTZmYjA3ZUEwUUtxTnpZYTNVQ2t1djNvVEJsTVYwTGx1NmpRbHRmZVEzVFRJU0hndDAwQm1sOUVTRkNuVC1kYTktOFIyeUtaM1VPX1JBbV9mX25VbmNSTkNJeHZMdkkzLWdjbmdWZHBCaUN4bzlfLUo5ZkR6NkFBIiwiaWQiOiJmY183ZE9NYVpXck82M0twODRQb1o2bjJBa18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IkRpZCBDYW5vbiBkaXNjb250aW51ZSBSNj8iLCJsayI6IkdoaGthV1FnWTJGdWIyNGdaR2x6WTI5dWRHbHVkV1VnY2pZIiwiYnMiOiJjNFdPclE3Q01CUkdnNjNDRUViVk5STnNxSW9Kek1SQWdDRUJRUWpxaG5hc3lXaVh0b0RuVFhrVHVyLUVaQ1RvNzV4ekwxbVMyVXB5eUZCcEJWemFpMVpPcXJ1QWZaSUdyeTJqTk9CLXZ3eDJrNUFUaVRZV1hDRTZmYjA3ZUEwUUtxTnpZYTNVQ2t1djNvVEJsTVYwTGx1NmpRbHRmZVEzVFRJU0hndDAwQm1sOUVTRkNuVC1kYTktOFIyeUtaM1VPX1JBbV9mX25VbmNSTkNJeHZMdkkzLWdjbmdWZHBCaUN4bzlfLUo5ZkR6NkFBIiwiaWQiOiJmY183ZE9NYVpXck82M0twODRQb1o2bjJBa18xIn0%3D"
+    },
+    {
+      "question": "Is the Canon EOS R6 a professional camera?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the Canon R6 (and its successors like the R6 Mark II/III) is widely considered a professional camera, used by pros for weddings, sports, portraits, and video due to its excellent low-light performance, fast autofocus, great battery life (especially with a grip), dual card slots for reliability, and robust hybrid photo/video capabilities, even if some \"prosumer\" labels exist due to lower megapixels than top-tier models like the R5/R3.",
+          "snippet_highlighted_words": [
+            "Yes, the Canon R6 (and its successors like the R6 Mark II/III) is widely considered a professional camera"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a concise overview of why the Canon R6 remains a viable professional tool:",
+          "video": {
+            "link": "https://m.youtube.com/shorts/ziNuunzswA0",
+            "thumbnail": "https://i.ytimg.com/vi/ziNuunzswA0/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mipuKv3KsQbbbA9N_qttwSIX0iEA",
+            "source": "Graham Media",
+            "date": "May 5, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Why it's professional:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Performance:",
+              "snippet": "Excellent autofocus, fast burst rates, and great low-light ISO performance (even up to ISO 16000) make it reliable in challenging conditions.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Reliability:",
+              "snippet": "Dual card slots are crucial for preventing data loss in paid gigs, and battery life is excellent with a grip for all-day use, notes this YouTube video.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Versatility (Hybrid):",
+              "snippet": "Strong video features (like 4K/60p on newer models) and photo capabilities allow it to serve both photographers and videographers, enhancing team efficiency.",
+              "reference_indexes": [
+                5,
+                7
+              ]
+            },
+            {
+              "title": "Image Quality:",
+              "snippet": "While 20MP might seem low, it's sufficient for most professional work, producing great images with phenomenal dynamic range for recovery in highlights and shadows, says this YouTube video.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "title": "Ergonomics:",
+              "snippet": "Features like intuitive menus, tactile buttons, great EVFs, and articulating screens enhance usability in professional settings.",
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this review to see the capabilities of the newer Canon R6 Mark III:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=-LFlqW_ckjw&t=1294",
+            "thumbnail": "https://i.ytimg.com/vi/-LFlqW_ckjw/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3m3Tz5FGiMu8JaMqfjJjOVBs1Rm1w",
+            "source": "B&H Photo Video Pro Audio",
+            "date": "Nov 6, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "\"Prosumer\" vs. \"Pro\" considerations:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Some categorize it as \"prosumer\" (professional-consumer) because it sits below Canon's highest-end R3/R5 in megapixel count, but many professionals use it as their main camera that \"pays the bills\".",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            },
+            {
+              "snippet": "For high-end commercial or large-print work where maximum resolution (like the R5's 45MP) is critical, some might prefer the R5, but the R6 is perfect for weddings, sports, and events where file size and speed matter, says this YouTube video.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In short, the Canon R6 is a powerful, reliable tool that many professionals rely on daily, despite its \"prosumer\" positioning in Canon's lineup, according to Reddit users.",
+          "reference_indexes": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNj9FAC9CsMMEb-hLKMb2CRX4hO3t7gY_IUjRXnZJpfHPmXuIjS1cUk9sx&s",
+      "references": [
+        {
+          "title": "Why do people call R6ii “prosumer” - Canon Community",
+          "link": "https://community.usa.canon.com/t5/EOS-DSLR-Mirrorless-Cameras/Why-do-people-call-R6ii-prosumer/td-p/446992#:~:text=%E2%80%8E11%2D21%2D2023%2001,VIP",
+          "snippet": "Nov 21, 2023 — ‎11-21-2023 01:46 AM. This may be a pointless post as I know the R6ii is plenty of camera for my needs.. and I never i...",
+          "source": "Canon Community",
+          "index": 0
+        },
+        {
+          "title": "Why do people call R6ii “prosumer” : r/canon - Reddit",
+          "link": "https://www.reddit.com/r/canon/comments/17zwj3o/why_do_people_call_r6ii_prosumer/#:~:text=I%20am%20a%20professional%20photographer,It%20pays%20my%20bills%20:)",
+          "snippet": "Nov 20, 2023 — I am a professional photographer. And I use R6 and R6-II. I don't care what Canon calls it. It pays my bills :)",
+          "source": "Reddit",
+          "index": 1
+        },
+        {
+          "title": "Canon EOS R6 Review from a Wedding Photographer's Perspective - eringirouard.com",
+          "link": "https://eringirouard.com/canon-eos-r6-review-from-a-wedding-photographers-perspective/",
+          "source": "Elopements by Erin",
+          "index": 2
+        },
+        {
+          "title": "Is the Canon R6 Still a Viable Professional Camera?",
+          "link": "https://m.youtube.com/shorts/ziNuunzswA0",
+          "snippet": "May 5, 2025 — so is the Canon R six still a viable. professional camera and in short yes but there's a few reasons why reason number ...",
+          "source": "YouTube · Graham Media",
+          "index": 3
+        },
+        {
+          "title": "Canon R6 | Long Term Review - Jason Pischke",
+          "link": "https://www.jasonpischke.com/blog/2022/6/16/canon-r6-one-year-review#:~:text=For%20video%2C%20the%20image%20out,and%20actually%20using%20the%20camera.",
+          "snippet": "Feb 20, 2024 — For video, the image out of the R6 has an adequate amount of dynamic range, the colors are accurate and pleasing and o...",
+          "source": "Jason Pischke",
+          "index": 4
+        },
+        {
+          "title": "Canon R6 III: The Camera For Everyone?",
+          "link": "https://www.youtube.com/watch?v=-LFlqW_ckjw",
+          "snippet": "Nov 5, 2025 — are you ready to level up this is the brand new Canon EOS R six Mark III 32.5 megapixel 40 frames per second and 7.5 st...",
+          "source": "YouTube · B&H Photo Video Pro Audio",
+          "index": 5
+        },
+        {
+          "title": "Canon EOS R6 for Sports Photography in 2022",
+          "link": "https://www.freshiephotography.com/blog/canon-eos-r6-for-sports-photography-1-year-on#:~:text=The%20Canon%20R6%20is%20a,3)%20Electronic%20shutter.",
+          "snippet": "Jun 20, 2022 — The Canon R6 is a camera that sits in the sweet spot for many photographers looking to get into the mirrorless market ...",
+          "source": "Freshie Photography",
+          "index": 6
+        },
+        {
+          "title": "Canon EOS R6 Mark III Mirrorless Camera - B&H Photo",
+          "link": "https://www.bhphotovideo.com/c/product/1928858-REG/canon_eos_r6_mark_iii.html#:~:text=Built%20to%20be%20the%20high,a%20wide%20variety%20of%20scenarios.",
+          "snippet": "Built to be the high-performance all-arounder for creatives who work in both photo and video, the Canon EOS R6 Mark III deftly com...",
+          "source": "B&H Photo",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IklzIHRoZSBDYW5vbiBFT1MgUjYgYSBwcm9mZXNzaW9uYWwgY2FtZXJhPyIsImxrIjoiR2lscGN5QjBhR1VnWTJGdWIyNGdaVzl6SUhJMklHRWdjSEp2Wm1WemMybHZibUZzSUdOaGJXVnlZUSIsImJzIjoiYzRXT3JRN0NNQlJHZzYzQ0VFYlZOUk5zcUlvSnpNUkFnQ0VCUVFqcWhuYXN5V2lYdG9EblRYa1R1ci1FWkNUbzc1eHpMMW1TMlVweXlGQnBCVnphaTFaT3FydUFmWklHcnkyak5PQi12d3gyazVBVGlUWVdYQ0U2ZmIwN2VBMFFLcU56WWEzVUNrdXYzb1RCbE1WMExsdTZqUWx0ZmVRM1RUSVNIZ3QwMEJtbDlFU0ZDblQtZGE5LThSMnlLWjNVT19SQW1fZl9uVW5jUk5DSXh2THZJMy1nY25nVmRwQmlDeG85Xy1KOWZEejZBQSIsImlkIjoiZmNfN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWtfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IklzIHRoZSBDYW5vbiBFT1MgUjYgYSBwcm9mZXNzaW9uYWwgY2FtZXJhPyIsImxrIjoiR2lscGN5QjBhR1VnWTJGdWIyNGdaVzl6SUhJMklHRWdjSEp2Wm1WemMybHZibUZzSUdOaGJXVnlZUSIsImJzIjoiYzRXT3JRN0NNQlJHZzYzQ0VFYlZOUk5zcUlvSnpNUkFnQ0VCUVFqcWhuYXN5V2lYdG9EblRYa1R1ci1FWkNUbzc1eHpMMW1TMlVweXlGQnBCVnphaTFaT3FydUFmWklHcnkyak5PQi12d3gyazVBVGlUWVdYQ0U2ZmIwN2VBMFFLcU56WWEzVUNrdXYzb1RCbE1WMExsdTZqUWx0ZmVRM1RUSVNIZ3QwMEJtbDlFU0ZDblQtZGE5LThSMnlLWjNVT19SQW1fZl9uVW5jUk5DSXh2THZJMy1nY25nVmRwQmlDeG85Xy1KOWZEejZBQSIsImlkIjoiZmNfN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWtfMSJ9"
+    },
+    {
+      "question": "What is the lifespan of the Canon R6?",
+      "type": "featured_snippet",
+      "snippet": "Canon EOS R6 shutter rated lifespan is 300000 actuations.",
+      "title": "300000 actuations",
+      "link": "https://shuttercheck.app/data/canon/eos-r6/#:~:text=Canon%20EOS%20R6%20shutter%20rated%20lifespan%20is%20300000%20actuations.",
+      "displayed_link": "https://shuttercheck.app › data › canon › eos-r6",
+      "source_logo": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/BHJYw7hJuwWX6ff8O6l4FRqDJOEe1FLhfkjImfPuZ68.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxpZmVzcGFuIG9mIHRoZSBDYW5vbiBSNj8iLCJsayI6IkdoVnNhV1psSUhOd1lXNGdiMllnWTJGdWIyNGdjalkiLCJicyI6ImM0V09yUTdDTUJSR2c2M0NFRWJWTlJOc3FJb0p6TVJBZ0NFQlFRanFobmFzeVdpWHRvRG5UWGtUdXItRVpDVG83NXh6TDFtUzJVcHl5RkJwQlZ6YWkxWk9xcnVBZlpJR3J5MmpOT0Itdnd4Mms1QVRpVFlXWENFNmZiMDdlQTBRS3FOellhM1VDa3V2M29UQmxNVjBMbHU2alFsdGZlUTNUVElTSGd0MDBCbWw5RVNGQ25ULWRhOS04UjJ5S1ozVU9fUkFtX2ZfblVuY1JOQ0l4dkx2STMtZ2NuZ1ZkcEJpQ3hvOV8tSjlmRHo2QUEiLCJpZCI6ImZjXzdkT01hWldyTzYzS3A4NFBvWjZuMkFrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxpZmVzcGFuIG9mIHRoZSBDYW5vbiBSNj8iLCJsayI6IkdoVnNhV1psSUhOd1lXNGdiMllnWTJGdWIyNGdjalkiLCJicyI6ImM0V09yUTdDTUJSR2c2M0NFRWJWTlJOc3FJb0p6TVJBZ0NFQlFRanFobmFzeVdpWHRvRG5UWGtUdXItRVpDVG83NXh6TDFtUzJVcHl5RkJwQlZ6YWkxWk9xcnVBZlpJR3J5MmpOT0Itdnd4Mms1QVRpVFlXWENFNmZiMDdlQTBRS3FOellhM1VDa3V2M29UQmxNVjBMbHU2alFsdGZlUTNUVElTSGd0MDBCbWw5RVNGQ25ULWRhOS04UjJ5S1ozVU9fUkFtX2ZfblVuY1JOQ0l4dkx2STMtZ2NuZ1ZkcEJpQ3hvOV8tSjlmRHo2QUEiLCJpZCI6ImZjXzdkT01hWldyTzYzS3A4NFBvWjZuMkFrXzEifQ%3D%3D"
+    },
+    {
+      "question": "What are the disadvantages of the Canon R6?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The main disadvantages of the original Canon R6 often cited are its overheating issues in video, especially at higher frame rates like 4K/60p, leading to shutdowns; a micro HDMI port that's less robust than full-size HDMI; a 20MP sensor that some find low-resolution compared to competitors or its R5 sibling; and limited video specs, lacking features like 4K/120p or internal ProRes RAW found in newer models. Other drawbacks include higher cost for native RF lenses, significant weight/size for some, and potential battery life concerns for heavy use.",
+          "snippet_links": [
+            {
+              "text": "micro HDMI port",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=micro+HDMI+port&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQxccNegQIdhAB"
+            },
+            {
+              "text": "20MP sensor",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=20MP+sensor&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQxccNegQIexAB"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "overheating issues in video"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            5,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video highlights some of the major issues with the Canon R6:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=YpsnVzNjN1g&t=208",
+            "thumbnail": "https://i.ytimg.com/vi/YpsnVzNjN1g/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nb-q3KLWOk3IXS2qNz5-_27dIhZQ",
+            "source": "Bruno Pozo",
+            "date": "Sep 16, 2022"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Video & Overheating"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Overheating:",
+              "snippet": "The biggest complaint for video users is overheating during extended 4K recording, especially at 60fps, requiring cooldowns.",
+              "reference_indexes": [
+                0,
+                3,
+                8
+              ]
+            },
+            {
+              "title": "Micro HDMI:",
+              "snippet": "The fragile micro HDMI port can be a weak point for external monitor setups, with touch screen deactivation as a potential issue.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Limited Video Specs:",
+              "snippet": "Lacks 4K/120p and internal ProRes RAW, features found in newer cameras like the R5 or R6 Mark II.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Performance & Specs",
+          "reference_indexes": [
+            3,
+            5
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "20MP Sensor:",
+              "snippet": "Some users find the 20MP resolution low for a full-frame camera in its class, especially compared to competitors or the 45MP R5."
+            },
+            {
+              "title": "Buffer Limits:",
+              "snippet": "Can fill up quickly with continuous bursts, though firmware updates helped."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Ergonomics & Cost"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Cost:",
+              "snippet": "Native RF lenses, particularly \"L\" series, can be expensive, increasing overall system cost.",
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "title": "Size/Weight:",
+              "snippet": "It's a full-frame camera, so it's not as compact or light as some smaller mirrorless options.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "title": "Battery Life:",
+              "snippet": "Decent but not exceptional; heavy use may require extra batteries or a grip.",
+              "reference_indexes": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses the pros and cons of the Canon R6 Mark II:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=BgQuaeUg2t0&t=308",
+            "thumbnail": "https://i.ytimg.com/vi/BgQuaeUg2t0/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kHHX6bQLo3mp6orybQvuBBaOqaGw",
+            "source": "Alex Pizarro",
+            "date": "Mar 23, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Other Notes",
+          "snippet_links": [
+            {
+              "text": "Other Notes",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Other+Notes&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQxccNegQIbxAC"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Many issues (like overheating) were improved with firmware updates, but some core limitations remain.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "snippet": "The R6 Mark II (and newer models) addresses many of these concerns (e.g., better overheating, no 30-min limit, better specs) but comes at a higher price.",
+              "reference_indexes": [
+                3,
+                4,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDwnrcdFRxW1tJP5tWDXLVavXkZUghkSLUlnmEwWgyHNCyeZo7fteakrIK&s",
+      "references": [
+        {
+          "title": "r6ii cons and pros : r/canon - Reddit",
+          "link": "https://www.reddit.com/r/canon/comments/1g8l7m2/r6ii_cons_and_pros/#:~:text=1.,%E2%80%A2%201y%20ago",
+          "snippet": "Oct 21, 2024 — 1. only a micro HDMI which makes attaching an external monitor/recorder cumbersome and questionable in terms of reliab...",
+          "source": "RReddit · r/canon",
+          "index": 0
+        },
+        {
+          "title": "Is The Canon R6 Mark II A Good Travel Camera. Here's What I ...",
+          "link": "https://www.travelingphotographer.com/Canon-R6-Mark-II-a-good-travel-camera.html",
+          "snippet": "R6 M2 Travel Camera Disadvantages * COST. At the time of this post $2300. That's too much for a beginner photographer. * LENSES.",
+          "source": "The Traveling Photographer",
+          "index": 1
+        },
+        {
+          "title": "Problems with the R6? : r/canon - Reddit",
+          "link": "https://www.reddit.com/r/canon/comments/qhp7h2/problems_with_the_r6/#:~:text=I%20have%20no%20brand%20loyalty,Did%20firmware%20updates%20fix%20this?",
+          "snippet": "Oct 28, 2021 — I have no brand loyalty emotionally - it just seems like more effort to have to switch to a new brand (lenses etc). TL...",
+          "source": "Reddit",
+          "index": 2
+        },
+        {
+          "title": "Buying the Canon R6 in 2025",
+          "link": "https://www.youtube.com/watch?t=76&v=fKFK0N3gffo",
+          "snippet": "Sep 22, 2025 — and it's still absolutely gorgeous 4k 60 is clean it's cropped a bit it's not 8K but for YouTube client work or even s...",
+          "source": "YouTube · Lane L Gibson",
+          "index": 3
+        },
+        {
+          "title": "3 Reasons Why You SHOULDN'T Buy the Canon R6 Mark II!",
+          "link": "https://www.youtube.com/watch?t=158&v=0_twN4hFlgM",
+          "snippet": "Apr 23, 2023 — now so if you really can just press that subscribe button for me that would be absolutely much appreciated the second ...",
+          "source": "YouTube · Samuel Maynard",
+          "index": 4
+        },
+        {
+          "title": "5 Reasons to Avoid the Canon EOS R6 | Fstoppers",
+          "link": "https://fstoppers.com/gear/5-reasons-avoid-canon-eos-r6-498814#:~:text=The%20R6%20has%20limited%20video,out%20in%20the%20coming%20years.",
+          "snippet": "Jul 9, 2020 — The R6 has limited video recording options compared with the R5. It can shoot 4K UHD, but tops out at 60FPS instead of ...",
+          "source": "Fstoppers",
+          "index": 5
+        },
+        {
+          "title": "5 Things You Should Know Before Buying The Canon R6 Mark II",
+          "link": "https://www.youtube.com/watch?v=3g4v_DwHKxk#:~:text=Summary:%20The%20Canon%20R6%20Mark,adapters%20can%20enhance%20its%20performance.",
+          "snippet": "Dec 11, 2022 — Summary: The Canon R6 Mark II is a top hybrid camera but has five key weaknesses. These include overly sharp images, a...",
+          "source": "YouTube · Fulaan Creative",
+          "index": 6
+        },
+        {
+          "title": "Canon EOS R6 III in-depth review: no need for hype, just deliver",
+          "link": "https://www.dpreview.com/reviews/canon-eos-r6-iii-in-depth-review#:~:text=Battery,your%20smartphone%20or%20other%20devices.",
+          "snippet": "Dec 16, 2025 — Battery. The EOS R6 III uses 16Wh LP-E6P battery, to give battery life ratings of 270 shots per charge via the viewfin...",
+          "source": "DPReview",
+          "index": 7
+        },
+        {
+          "title": "Canon EOS R6 Review First Look with Footage – Serious Limitation, Doubtful Video Tool | CineD",
+          "link": "https://www.cined.com/canon-eos-r6-review-first-look-with-footage-serious-limitation-doubtful-video-tool/#:~:text=However%2C%20reviews%20also%20note%20some%20issues%2C%20including:,and%20outdoor%20filming%2C%20different%20temperatures%2C%20and%20more.",
+          "snippet": "Jul 24, 2020 — However, reviews also note some issues, including: * **Overheating** The camera can overheat, which can cause shutdown...",
+          "source": "CineD",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBkaXNhZHZhbnRhZ2VzIG9mIHRoZSBDYW5vbiBSNj8iLCJsayI6ImM1UFNLczlJTEZGSUxFcFZLTWxJVlVqSkxFNU1LVXZNSzBsTVR5MVd5RThEQ3lZbjV1WG5LUlNaQVFBIiwiYnMiOiJjNFdPclE3Q01CUkdnNjNDRUViVk5STnNxSW9Kek1SQWdDRUJRUWpxaG5hc3lXaVh0b0RuVFhrVHVyLUVaQ1RvNzV4ekwxbVMyVXB5eUZCcEJWemFpMVpPcXJ1QWZaSUdyeTJqTk9CLXZ3eDJrNUFUaVRZV1hDRTZmYjA3ZUEwUUtxTnpZYTNVQ2t1djNvVEJsTVYwTGx1NmpRbHRmZVEzVFRJU0hndDAwQm1sOUVTRkNuVC1kYTktOFIyeUtaM1VPX1JBbV9mX25VbmNSTkNJeHZMdkkzLWdjbmdWZHBCaUN4bzlfLUo5ZkR6NkFBIiwiaWQiOiJmY183ZE9NYVpXck82M0twODRQb1o2bjJBa18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldrTkpUMFJNWDFOcWQyRlpRemRPZWt4eU5WWjJkbWRLTkhCWllVbEtURGRMYWpGNE4yUkJOa1ZhY2xoR05WbDNjRVJwZUc1d2FFSXpibVJ1V2pKb1FrOW5VblZCTTI4eU5HcEpiSHB1WTNkak5tNTRVbGhLTjFCaGR4SVhOMlJQVFdGYVYzSlBOak5MY0RnMFVHOWFObTR5UVdzYUlrRktTMHhHYlVzMlpWcG5WRVYwVlZJeVJURjNZelp0V1RKcmVsZDNjVFJ5VjJjIiwiZmN2IjoiMyIsImVpIjoiN2RPTWFaV3JPNjNLcDg0UG9aNm4yQWsiLCJxYyI6IkNoNXZabVpwWTJsaGJDQndZV2RsSUdadmNpQmpZVzV2YmlCbGIzTWdjallRQUgxcXAwSV8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBkaXNhZHZhbnRhZ2VzIG9mIHRoZSBDYW5vbiBSNj8iLCJsayI6ImM1UFNLczlJTEZGSUxFcFZLTWxJVlVqSkxFNU1LVXZNSzBsTVR5MVd5RThEQ3lZbjV1WG5LUlNaQVFBIiwiYnMiOiJjNFdPclE3Q01CUkdnNjNDRUViVk5STnNxSW9Kek1SQWdDRUJRUWpxaG5hc3lXaVh0b0RuVFhrVHVyLUVaQ1RvNzV4ekwxbVMyVXB5eUZCcEJWemFpMVpPcXJ1QWZaSUdyeTJqTk9CLXZ3eDJrNUFUaVRZV1hDRTZmYjA3ZUEwUUtxTnpZYTNVQ2t1djNvVEJsTVYwTGx1NmpRbHRmZVEzVFRJU0hndDAwQm1sOUVTRkNuVC1kYTktOFIyeUtaM1VPX1JBbV9mX25VbmNSTkNJeHZMdkkzLWdjbmdWZHBCaUN4bzlfLUo5ZkR6NkFBIiwiaWQiOiJmY183ZE9NYVpXck82M0twODRQb1o2bjJBa18xIn0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "EOS R6 - Canon Support",
+      "link": "https://www.usa.canon.com/support/p/eos-r6?srsltid=AfmBOopXiHyfZ3BUJHURa4HBFnVH9oyS0lpyW8cz50_LUEhC54i2tTTB",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.usa.canon.com/support/p/eos-r6%3Fsrsltid%3DAfmBOopXiHyfZ3BUJHURa4HBFnVH9oyS0lpyW8cz50_LUEhC54i2tTTB&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECBcQAQ",
+      "displayed_link": "https://www.usa.canon.com › Canon Support",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q89Wsx1yshjf-7_6lB2x4UYI.png",
+      "snippet": "Find support for your Canon EOS R6. Browse the recommended drivers, downloads, and manuals to make sure your product contains the most ...",
+      "snippet_highlighted_words": [
+        "Canon EOS R6"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "2–5 day delivery",
+            "14-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Find support for your Canon EOS R6. Browse the recommended drivers, downloads, and manuals to make sure your product contains the most ...",
+          "source_info_link": "https://www.usa.canon.com/support/p/eos-r6?srsltid=AfmBOopXiHyfZ3BUJHURa4HBFnVH9oyS0lpyW8cz50_LUEhC54i2tTTB",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q8_6da4o5wIcENB1ogKBTMXRH1bvBvexQHs1KJw6TUx3U.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.usa.canon.com/support/p/eos-r6?srsltid=AfmBOopXiHyfZ3BUJHURa4HBFnVH9oyS0lpyW8cz50_LUEhC54i2tTTB&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.usa.canon.com%2Fsupport%2Fp%2Feos-r6%3Fsrsltid%3DAfmBOopXiHyfZ3BUJHURa4HBFnVH9oyS0lpyW8cz50_LUEhC54i2tTTB",
+      "source": "Canon USA"
+    },
+    {
+      "position": 2,
+      "title": "Canon EOS R6 Mark II Camera",
+      "link": "https://en.canon-cna.com/cameras/eos-r6-mark-ii/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.canon-cna.com/cameras/eos-r6-mark-ii/&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECBgQAQ",
+      "displayed_link": "https://en.canon-cna.com › Digital Cameras",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q83Fda8RV2QsqGgdzw6AiCO4.png",
+      "snippet": "Discover the Canon EOS R6 Mark II Camera, built for versatility & action. Perfect for capturing landscape, wildlife & sport photography. Find out more.",
+      "snippet_highlighted_words": [
+        "Canon EOS R6 Mark II Camera"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the Canon EOS R6 Mark II Camera, built for versatility & action. Perfect for capturing landscape, wildlife & sport photography. Find out more.",
+          "source_info_link": "https://en.canon-cna.com/cameras/eos-r6-mark-ii/",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q87vsnpP2a0N3S9HTNT5cfbDta2D3ONGFBduCptOIWgMp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.canon-cna.com/cameras/eos-r6-mark-ii/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.canon-cna.com%2Fcameras%2Feos-r6-mark-ii%2F",
+      "source": "Canon Central and North Africa"
+    },
+    {
+      "position": 3,
+      "title": "EOS R6 - Product Manual - Canon",
+      "link": "https://cam.start.canon/en/C004/manual/html/index.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cam.start.canon/en/C004/manual/html/index.html&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECCAQAQ",
+      "displayed_link": "https://cam.start.canon › manual › html",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q81JPZVYYE_mWCvpUXAc6ldM.png",
+      "snippet": "EOS R6 Advanced User Guide. These operating instructions assume you are using EOS R6 firmware version 1.9.0 or later.",
+      "snippet_highlighted_words": [
+        "EOS R6 Advanced User Guide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "EOS R6 Advanced User Guide. These operating instructions assume you are using EOS R6 firmware version 1.9.0 or later.",
+          "source_info_link": "https://cam.start.canon/en/C004/manual/html/index.html",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q80LGJSVpn0G24LOut5ljjCwHGDTn3keoxU75lfCQItZ2.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cam.start.canon/en/C004/manual/html/index.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcam.start.canon%2Fen%2FC004%2Fmanual%2Fhtml%2Findex.html",
+      "source": "start.canon"
+    },
+    {
+      "position": 4,
+      "title": "Canon Support for EOS R6 Mark III",
+      "link": "https://www.usa.canon.com/support/p/eos-r6-mark-iii?srsltid=AfmBOorBVvFWbi1WM8yANj67cBhyMB8osNoe_zWMH2bLuy6JgPvM9jpj",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.usa.canon.com/support/p/eos-r6-mark-iii%3Fsrsltid%3DAfmBOorBVvFWbi1WM8yANj67cBhyMB8osNoe_zWMH2bLuy6JgPvM9jpj&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECB0QAQ",
+      "displayed_link": "https://www.usa.canon.com › Canon Support",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q8w_fF09aPvjK0YKiE52OjgU.png",
+      "snippet": "Find support for your Canon EOS R6 Mark III. Browse the recommended drivers, downloads, and manuals to make sure your product contains the most up-to-date ...",
+      "snippet_highlighted_words": [
+        "Canon EOS R6 Mark III"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find support for your Canon EOS R6 Mark III. Browse the recommended drivers, downloads, and manuals to make sure your product contains the most up-to-date ...",
+          "source_info_link": "https://www.usa.canon.com/support/p/eos-r6-mark-iii?srsltid=AfmBOorBVvFWbi1WM8yANj67cBhyMB8osNoe_zWMH2bLuy6JgPvM9jpj",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q864AaBRV_U-hLR2_iO2Tp722Wa8G5dDzT6WS0CxAxny2.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.usa.canon.com/support/p/eos-r6-mark-iii?srsltid=AfmBOorBVvFWbi1WM8yANj67cBhyMB8osNoe_zWMH2bLuy6JgPvM9jpj&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.usa.canon.com%2Fsupport%2Fp%2Feos-r6-mark-iii%3Fsrsltid%3DAfmBOorBVvFWbi1WM8yANj67cBhyMB8osNoe_zWMH2bLuy6JgPvM9jpj",
+      "source": "Canon USA"
+    },
+    {
+      "position": 5,
+      "title": "Canon EOS R6 - Cameras",
+      "link": "https://www.canon-europe.com/cameras/eos-r6/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.canon-europe.com/cameras/eos-r6/&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECB4QAQ",
+      "displayed_link": "https://www.canon-europe.com › Digital Cameras",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q80ZebvjrBdCEupj-zdt3MkA.png",
+      "date": "Jun 18, 2020",
+      "snippet": "With 4K up to 60p video and 8 stop Image Stabilisation Canon EOS R6 offers a solution for every stage of your creative journey.",
+      "snippet_highlighted_words": [
+        "Canon EOS R6"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "With 4K up to 60p video and 8 stop Image Stabilisation Canon EOS R6 offers a solution for every stage of your creative journey.",
+          "source_info_link": "https://www.canon-europe.com/cameras/eos-r6/",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q81PwHQ9BZVxloHPW4X5uSERwht7qSmES0dpuYoz_Nb_E.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.canon-europe.com/cameras/eos-r6/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.canon-europe.com%2Fcameras%2Feos-r6%2F",
+      "source": "Canon Europe"
+    },
+    {
+      "position": 6,
+      "title": "EOS R6: Firmware Version 1.9.0",
+      "link": "https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R6-Firmware-Version-1-9-0?srsltid=AfmBOoroaB1qWm86VF243k3yISLv-0PNsYmm1h3dPLbREgLyCZtqcTfI",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R6-Firmware-Version-1-9-0%3Fsrsltid%3DAfmBOoroaB1qWm86VF243k3yISLv-0PNsYmm1h3dPLbREgLyCZtqcTfI&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECDsQAQ",
+      "displayed_link": "https://www.usa.canon.com › canon-product-advisories",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q81VGJ6TQ83Z3IMG5Ez1eAB0.png",
+      "snippet": "Firmware Version 1.9.0 incorporates the following fixes and enhancements: 1. Enables functions to be used without limitation in conjunction with the new ...",
+      "snippet_highlighted_words": [
+        "Firmware Version 1.9.0"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Firmware Version 1.9.0 incorporates the following fixes and enhancements: 1. Enables functions to be used without limitation in conjunction with the new ...",
+          "source_info_link": "https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R6-Firmware-Version-1-9-0?srsltid=AfmBOoroaB1qWm86VF243k3yISLv-0PNsYmm1h3dPLbREgLyCZtqcTfI",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q8wqYl9nwh9JDVnD9-2H6q5r_afEpHGQiQ0ZvbDvd9DLI.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R6-Firmware-Version-1-9-0?srsltid=AfmBOoroaB1qWm86VF243k3yISLv-0PNsYmm1h3dPLbREgLyCZtqcTfI&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.usa.canon.com%2Fsupport%2Fcanon-product-advisories%2FFirmware-Notice-EOS-R6-Firmware-Version-1-9-0%3Fsrsltid%3DAfmBOoroaB1qWm86VF243k3yISLv-0PNsYmm1h3dPLbREgLyCZtqcTfI",
+      "source": "Canon USA"
+    },
+    {
+      "position": 7,
+      "title": "EOS R6 Mark II - Canon Camera Museum",
+      "link": "https://global.canon/en/c-museum/product/dslr905.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://global.canon/en/c-museum/product/dslr905.html&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECDoQAQ",
+      "displayed_link": "https://global.canon › c-museum › product › dslr905",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q88hazpzJUfu4BKwn1ymMqXI.png",
+      "snippet": "The EOS R6 Mark II realizes superb subject detection and tracking. What's more, the camera features a new Automatic setting that detects and switches to the ...",
+      "snippet_highlighted_words": [
+        "The EOS R6 Mark II realizes superb subject detection and tracking"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The EOS R6 Mark II realizes superb subject detection and tracking. What's more, the camera features a new Automatic setting that detects and switches to the ...",
+          "source_info_link": "https://global.canon/en/c-museum/product/dslr905.html",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q8zcD1JbUY3FjnA8qGi3R0BdZRdFIWq_TKLwNV7mrhlBK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://global.canon/en/c-museum/product/dslr905.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fglobal.canon%2Fen%2Fc-museum%2Fproduct%2Fdslr905.html",
+      "source": "Canon Global"
+    },
+    {
+      "position": 8,
+      "title": "Will the R6 iii launch quickly discontinue R6 ii models?",
+      "link": "https://www.reddit.com/r/canon/comments/1jhubl6/will_the_r6_iii_launch_quickly_discontinue_r6_ii/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/canon/comments/1jhubl6/will_the_r6_iii_launch_quickly_discontinue_r6_ii/&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECD0QAQ",
+      "displayed_link": "20+ comments · 10 months ago",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q81krry2_J6jyLPHLK-LZfqY.png",
+      "snippet": "It's clear that, after the theoretical upcoming launch of the R6 iii, we will see Canon discontinuing sales of the mark 2.",
+      "snippet_highlighted_words": [
+        "R6",
+        "Canon"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "It's clear that, after the theoretical upcoming launch of the R6 iii, we will see Canon discontinuing sales of the mark 2.",
+          "source_info_link": "https://www.reddit.com/r/canon/comments/1jhubl6/will_the_r6_iii_launch_quickly_discontinue_r6_ii/",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q8yrVoiwQoQpDIjtn9VU2a7FC5VmiMIjZwfcKHvRgsBU0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/canon/comments/1jhubl6/will_the_r6_iii_launch_quickly_discontinue_r6_ii/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fcanon%2Fcomments%2F1jhubl6%2Fwill_the_r6_iii_launch_quickly_discontinue_r6_ii%2F",
+      "source": "Reddit · r/canon"
+    },
+    {
+      "position": 9,
+      "title": "Rumors - R6 III already? | Canon RF Shooters Forums",
+      "link": "https://rfshooters.com/threads/r6-iii-already.4519/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://rfshooters.com/threads/r6-iii-already.4519/&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQFnoECEEQAQ",
+      "displayed_link": "https://rfshooters.com › ... › News, Rumors & Deals",
+      "favicon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q8xpC6RnN65t5KdYNedlYYek.png",
+      "date": "Aug 2, 2024",
+      "snippet": "Canon EOS R6. 5.00 star(s). A nice camera specially if you want to save some money. I bought the Canon R6 in 2024 to replace my Canon R7. After ...",
+      "snippet_highlighted_words": [
+        "Canon EOS R6"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Canon EOS R6. 5.00 star(s). A nice camera specially if you want to save some money. I bought the Canon R6 in 2024 to replace my Canon R7. After ...",
+          "source_info_link": "https://rfshooters.com/threads/r6-iii-already.4519/",
+          "icon": "https://serpapi.com/searches/698cd3edb463f3401a15883e/images/Of78xUuH5At85CIHFc-Q80vgJF-L9irtR4v8nrUdy2ACH0SEtpy3zA7ot2MZzU7A.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://rfshooters.com/threads/r6-iii-already.4519/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frfshooters.com%2Fthreads%2Fr6-iii-already.4519%2F",
+      "source": "rfshooters.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Canon EOS R6 Mark II",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTmivE2RtnH9xkl-oewILcbga7ND8Dg67XaMXP&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+R6+Mark+II&stick=H4sIAAAAAAAAAAFmAJn_CDEiDS9nLzExazRscWRfM3T6AQCwBACiBRRDYW5vbiBFT1MgUjYgTWFyayBJSdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBum32F2YAAAA&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQs9oBKAB6BAg5EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+R6+Mark+II&stick=H4sIAAAAAAAAAAFmAJn_CDEiDS9nLzExazRscWRfM3T6AQCwBACiBRRDYW5vbiBFT1MgUjYgTWFyayBJSdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBum32F2YAAAA"
+        },
+        {
+          "name": "Canon EOS R6",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw8hwt_0V5VEqEuQuzhneyMjIVDTnSDzgXLDSH8anr0y9tXwinCHIU&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+R6&stick=H4sIAAAAAAAAAAFeAKH_CDEiDS9nLzExamdkczF5ZG76AQCwBACiBQxDYW5vbiBFT1MgUjbaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAa9k7hteAAAA&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQs9oBKAB6BAg5EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+R6&stick=H4sIAAAAAAAAAAFeAKH_CDEiDS9nLzExamdkczF5ZG76AQCwBACiBQxDYW5vbiBFT1MgUjbaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAa9k7hteAAAA"
+        },
+        {
+          "name": "Canon EOS R5 Mark II",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd4BqYVu5hbMGFnyum5QKPuwGLsv6GXHJBY0uLMMHboJUl73Zg1fu-&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+R5+Mark+II&stick=H4sIAAAAAAAAAAFmAJn_CDEiDS9nLzExdzJuNmNjMDX6AQCwBACiBRRDYW5vbiBFT1MgUjUgTWFyayBJSdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBjo5QP2YAAAA&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQs9oBKAB6BAg5EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+R5+Mark+II&stick=H4sIAAAAAAAAAAFmAJn_CDEiDS9nLzExdzJuNmNjMDX6AQCwBACiBRRDYW5vbiBFT1MgUjUgTWFyayBJSdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBjo5QP2YAAAA"
+        },
+        {
+          "name": "Canon EOS M50 Mark II",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqCOFsjHWU4yEoUDhSRvyaFwUp0NZnyyVKWON8&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+M50+Mark+II&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExcXpqeDlwcjf6AQCwBACiBRVDYW5vbiBFT1MgTTUwIE1hcmsgSUnaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAYbfIhBnAAAA&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQs9oBKAB6BAg5EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+M50+Mark+II&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExcXpqeDlwcjf6AQCwBACiBRVDYW5vbiBFT1MgTTUwIE1hcmsgSUnaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAYbfIhBnAAAA"
+        },
+        {
+          "name": "Canon EOS R8",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojHv7Nhnv8c9J_YDo-zBjQqD3rkzoPFepgGKa&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+R8&stick=H4sIAAAAAAAAAAFeAKH_CDEiDS9nLzExdHNnMzhmOG76AQCwBACiBQxDYW5vbiBFT1MgUjjaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZd88TteAAAA&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQs9oBKAB6BAg5EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+R8&stick=H4sIAAAAAAAAAAFeAKH_CDEiDS9nLzExdHNnMzhmOG76AQCwBACiBQxDYW5vbiBFT1MgUjjaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZd88TteAAAA"
+        },
+        {
+          "name": "Canon EOS 5D Mark III",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5yO4ZTDNuGuLh7oMHpujzRHrdmMJb2ZmTgiPf_DPOpo-UeYtLUDYi&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+5D+Mark+III&stick=H4sIAAAAAAAAAAFkAJv_CDEiCi9tLzBqM3pyMGf6AQCwBACiBRVDYW5vbiBFT1MgNUQgTWFyayBJSUnaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIARbCHCtkAAAA&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQs9oBKAB6BAg5ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+5D+Mark+III&stick=H4sIAAAAAAAAAAFkAJv_CDEiCi9tLzBqM3pyMGf6AQCwBACiBRVDYW5vbiBFT1MgNUQgTWFyayBJSUnaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIARbCHCtkAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Official page for canon eos r6 mark 6",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+page+for+canon+eos+r6+mark+6&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+canon+eos+r6+mark+6"
+    },
+    {
+      "block_position": 1,
+      "query": "Official page for canon eos r6 mark 2",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+page+for+canon+eos+r6+mark+2&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+canon+eos+r6+mark+2"
+    },
+    {
+      "block_position": 1,
+      "query": "Official page for canon eos r6 mark 3",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+page+for+canon+eos+r6+mark+3&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+canon+eos+r6+mark+3"
+    },
+    {
+      "block_position": 1,
+      "query": "Canon EOS R6 firmware",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+R6+firmware&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+R6+firmware"
+    },
+    {
+      "block_position": 1,
+      "query": "Canon R6 mark II firmware update latest version",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+R6+mark+II+firmware+update+latest+version&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+R6+mark+II+firmware+update+latest+version"
+    },
+    {
+      "block_position": 1,
+      "query": "Canon EOS R6 firmware update",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+R6+firmware+update&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+R6+firmware+update"
+    },
+    {
+      "block_position": 1,
+      "query": "Canon EOS R6 Mark 3",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+EOS+R6+Mark+3&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+EOS+R6+Mark+3"
+    },
+    {
+      "block_position": 1,
+      "query": "Canon R6 User manual PDF",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Canon+R6+User+manual+PDF&sa=X&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Canon+R6+User+manual+PDF"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=10&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8NMDegQIBRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=10&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAE",
+      "3": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=20&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAG",
+      "4": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=30&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAI",
+      "5": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=40&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAK",
+      "6": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=50&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAM",
+      "7": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=60&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAO",
+      "8": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=70&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAQ",
+      "9": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=80&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAS",
+      "10": "https://www.google.com/search?q=Official+page+for+Canon+EOS+R6&sca_esv=5b6dfac1f9c325dc&ei=7dOMaZWrO63Kp84PoZ6n2Ak&start=90&sa=N&sstk=Af77f_dnPMwDLt6pAJFoTCQo9XN6Bp6XFqnmENQ_4f5g7JWAyse67BSmCOjmGI6AczqEgYRM3aOFzrOwzzjyo_xdpNLULhSFz3o_5g&ved=2ahUKEwjV1afmkdKSAxUt5ckDHSHPCZsQ8tMDegQIBRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Canon+EOS+R6&start=90"
+    }
+  }
+}

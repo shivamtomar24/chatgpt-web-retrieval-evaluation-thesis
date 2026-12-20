@@ -1,0 +1,929 @@
+{
+  "search_metadata": {
+    "id": "698cd5445c018f4864bc7c0b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/S4SLX69UVKGFAYz4jTBX-A/698cd5445c018f4864bc7c0b.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/S4SLX69UVKGFAYz4jTBX-A/698cd5445c018f4864bc7c0b.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:16 UTC",
+    "processed_at": "2026-02-11 19:15:16 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&oq=Recent+developments+in+renewable+energy&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/S4SLX69UVKGFAYz4jTBX-A/698cd5445c018f4864bc7c0b.html",
+    "total_time_taken": 4.38
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent developments in renewable energy",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent developments in renewable energy",
+    "total_results": 251000000,
+    "time_taken_displayed": 0.58,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "The Energy Transition Is Here - Low Emission Energy Solutions",
+      "link": "https://lowcarbon.exxonmobil.com/about-us/real-world-progress",
+      "displayed_link": "https://lowcarbon.exxonmobil.com › real_world › progress",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAEQARoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAAYASAAEgKROvD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_71&sig=AOD64_2DW6TJpinFT013awWOcXQpnRCE2g&q&nis=4&adurl",
+      "description": "See How We’re Driving Real World Progress Toward A Low-Carbon Future.",
+      "source": "lowcarbon.exxonmobil.com",
+      "sitelinks": [
+        {
+          "title": "News Releases",
+          "link": "https://lowcarbon.exxonmobil.com/news/newsroom"
+        },
+        {
+          "title": "Hydrogen Solutions",
+          "link": "https://lowcarbon.exxonmobil.com/lower-carbon-technology/hydrogen"
+        },
+        {
+          "title": "Our Technologies",
+          "link": "https://lowcarbon.exxonmobil.com/lower-carbon-technology/our-technology"
+        },
+        {
+          "title": "Real World Progress",
+          "link": "https://lowcarbon.exxonmobil.com/about-us/real-world-progress%7Bignore%7D?utm_source=google&utm_medium=cpc&utm_campaign=%7B_dscampaign%7D&utm_content=%7B_dsadgroup%7D&utm_term=%7B_dssearchterm%7D&gclsrc=aw.ds&%7B_dsmrktparam%7D"
+        },
+        {
+          "title": "ExxonMobil",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAEQDBoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAAYASAFEgJCN_D_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_71&sig=AOD64_2Q_0xVT04I8ppnY1b_GFL_442NVA&adurl=&q="
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "top",
+      "title": "Siemens Energy green hydrogen - Global energy transition",
+      "link": "https://www.siemens-energy.com/global/en/home/products-services/product-offerings/hydrogen-solutions.html",
+      "displayed_link": "https://www.siemens-energy.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAEQABoCb2E&ae=2&aspm=1&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAAYAiAAEgJVtvD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_35&sig=AOD64_2HFA2jFLz16eny5JPsDCbYcCLvEw&q&nis=4&adurl",
+      "description": "The innovative PEM electrolysis system uses wind and solar energy to produce hydrogen. Efficient green hydrogen production requires high-end technology and innovative solutions.",
+      "source": "Siemens Energy"
+    },
+    {
+      "position": 3,
+      "block_position": "top",
+      "title": "UL Solutions Energy Transition | Safer Energy Transition",
+      "link": "https://www.ul.com/services/global-energy-transition",
+      "displayed_link": "https://www.ul.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAEQBBoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAAYAyAAEgLecPD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_3ASwkeBm_kpLZwto4jom-DC6Z8RA&q&nis=4&adurl",
+      "description": "Learn more about what UL Solutions offers for energy transition innovators. UL Solutions comprehensive services for safer, sustainable energy transition. Advance Sustainability. Meet the Experts. Working for a Safer World.",
+      "source": "ul.com",
+      "sitelinks": [
+        {
+          "title": "Energy Transition",
+          "link": "https://www.ul.com/services/global-energy-transition"
+        },
+        {
+          "title": "Decarbonization of Power",
+          "link": "https://www.ul.com/services/global-energy-transition/decarbonization-power-generation"
+        },
+        {
+          "title": "Safer Energy Storage",
+          "link": "https://www.ul.com/services/global-energy-transition/sustainable-energy-storage"
+        },
+        {
+          "title": "Built Environment",
+          "link": "https://www.ul.com/services/global-energy-transition/built-environment"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "block_position": "top",
+      "title": "Next-Gen Wind Lubricants - Mobil For A Sustainable Future",
+      "link": "https://us.lubricants.mobil.com/wind/hub",
+      "displayed_link": "https://us.lubricants.mobil.com › mobil_delvac › wind",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAEQAhoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAAYBCAAEgLdMfD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_71&sig=AOD64_0ehOWl8N8agBuI3q168h6bw8sohQ&q&nis=4&adurl",
+      "description": "With Years Of Experience, Our Lubricants Are Used In Over 40,000 Wind Turbines Worldwide.",
+      "source": "Mobil"
+    },
+    {
+      "position": 5,
+      "block_position": "bottom",
+      "title": "Latest Clean Energy News - The Latest Environment News",
+      "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQABoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYASAAEgK8E_D_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_1N_A9dO3bbOYIlg0ESmSPmpU_H3Q&adurl=&q=",
+      "displayed_link": "https://www.environmentalprotectionnetwork.org/",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQABoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYASAAEgK8E_D_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_1N_A9dO3bbOYIlg0ESmSPmpU_H3Q&q&nis=4&adurl",
+      "description": "Keep up to date with the latest news on environmental policy. The latest news on our environment, plus guides to accessing government funding. View Newsroom. Check Our Work. Meet The Team. Highlights: Newsletter Available, Donation Option...",
+      "source": "environmentalprotectionnetwork.org",
+      "sitelinks": [
+        {
+          "title": "Newsroom",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQAhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYASABEgLXfPD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_00HeWqnC9x5GqtAjbbmiHiB3ziLw&adurl=&q="
+        },
+        {
+          "title": "About EPN",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQBhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYASADEgIRevD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_2-e1vb0zX5IvWvvJvWwS59poryXg&adurl=&q="
+        },
+        {
+          "title": "Meet The Team",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQBxoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYASAEEgIRDfD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_2NX3E-V9etlq7YNdqlVdOlr5MUZw&adurl=&q="
+        },
+        {
+          "title": "Recruitment And Retention",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQBBoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYASACEgIsCvD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_1gubQZ_EqcjT6SEVq-kx60MpUUQA&adurl=&q="
+        },
+        {
+          "title": "Mentoring And Retention",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQCRoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYASAFEgIvjfD_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_0pfvCjALU-lfJRSUpLfbZmMa9ijw&adurl=&q="
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "block_position": "bottom",
+      "title": "Clean Energy Projects - Renewable energy projects",
+      "link": "https://www.b-e-f.org/programs/bef-renewables/",
+      "displayed_link": "https://www.b-e-f.org › corporate › renewables",
+      "thumbnail": "https://tpc.googlesyndication.com/simgad/11246144468550794981?sqp=-oaymwEKCFwQXCABUAFYAQ&rs=AOga4qnV3G0vYET8hW1GN8gqSXOX9kJjKQ",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiE9MKLk9KSAxVILNQBHYDvL6gYACICCAIQChoCb2E&co=1&ase=2&gclid=EAIaIQobChMIhPTCi5PSkgMVSCzUAR2A7y-oEAMYAiAEEgKCN_D_BwE&cid=CAASuwHkaI4XxGrKvnKytesFFyszSPnUIw5v1ZjWHWR0SYjG2rnrL6GpDSAuv0jygC8j39AqRyUiYt1aVAjGQoEQjwbG_HQQnjxm-0_lsUYyVWybnx44Z8874aQOEoSuu9CNWtrO1mK-nqoHZwajE5WRoTX94jXc8o1-v2pokKk3LcQuC-Z0ezllpCdR_aDLC7NFEk25shxzbKeqlqb0G9KD5_UMWKyqeukxCw0CiWrUwfKa_t3Ejbe5W9Qd9v3r&cce=2&category=acrcp_v1_32&sig=AOD64_1kNCQkqoKeRfmj8C3iuzZ-PHPFtQ&q=&nis=4&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Qh78CegQIfBAB&adurl=",
+      "description": "Renewables Program. Business for Water Stewardship. Let's build a clean energy world together with BEF Renewables' strategic partnerships. Top-quality REC portfolio. Highest quality standards.",
+      "source": "BEF",
+      "sitelinks": [
+        {
+          "title": "Renewable Energy Solutions",
+          "link": "https://www.b-e-f.org/programs/bef-renewables/"
+        },
+        {
+          "title": "Renewables Program",
+          "link": "https://www.b-e-f.org/programs/bef-renewables/"
+        },
+        {
+          "title": "EV Cost-Benefit Analysis",
+          "link": "https://www.b-e-f.org/case-studies/electric-vehicles-provide-significant-environmental-and-economic-value-to-communities/"
+        },
+        {
+          "title": "Water Solutions",
+          "link": "https://www.b-e-f.org/solutions/water/"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What new renewable projects are starting?",
+      "type": "featured_snippet",
+      "snippet": "More than 65 green hydrogen projects are set to go online over the next five years, including some major developments in 2025. Among them is the conversion of a massive coal-fired power plant in Utah to run on a combined stream of natural gas and green hydrogen.",
+      "title": "10 Renewable Energy Projects Coming Online in 2025 - TriplePundit",
+      "date": "Dec 18, 2024",
+      "link": "https://triplepundit.com/2024/new-renewable-energy-projects-2025/#:~:text=More%20than%2065%20green%20hydrogen,natural%20gas%20and%20green%20hydrogen.",
+      "displayed_link": "https://triplepundit.com › new-renewable-energy-projects...",
+      "source_logo": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/sWqvD3orBPpaSjfxxMoOI4aEdiGCBYpgS5iIT5D2sus.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgbmV3IHJlbmV3YWJsZSBwcm9qZWN0cyBhcmUgc3RhcnRpbmc/IiwibGsiOiJHaWgzYUdGMElHNWxkeUJ5Wlc1bGQyRmliR1VnY0hKdmFtVmpkSE1nWVhKbElITjBZWEowYVc1biIsImJzIjoiYy1PSzR0SU16MGdzVWNoTExWY29TZ1dTaVVrNXFRb0ZSZmxacWNrbHhRcUpSYWtLeFNXSlJTV1plZW4yRWt0ZGpMU2tOTXFKVk0tVnhxVVBOanV6V0tFa0l4V29wYUpFSVNrekhjZ0J5aXBrNWlFWkFHUVVwVmZhU196d01qS1EwaXNuU1JlWE41Y0cyQjZRNVJBdDVRb2xRRlVweFNEbDZVV3BxWGx3QzFZVUdNbElTZUZXd1pYQXBZUHM2Tno4NGhLUTkzSXppMEhXWTdyNG1xdVJycFIyT2ZGYUJCZ0IiLCJpZCI6ImZjX1NOV01hY1NaQ2ZhX3A4NFB1ODJvOEFzXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgbmV3IHJlbmV3YWJsZSBwcm9qZWN0cyBhcmUgc3RhcnRpbmc%2FIiwibGsiOiJHaWgzYUdGMElHNWxkeUJ5Wlc1bGQyRmliR1VnY0hKdmFtVmpkSE1nWVhKbElITjBZWEowYVc1biIsImJzIjoiYy1PSzR0SU16MGdzVWNoTExWY29TZ1dTaVVrNXFRb0ZSZmxacWNrbHhRcUpSYWtLeFNXSlJTV1plZW4yRWt0ZGpMU2tOTXFKVk0tVnhxVVBOanV6V0tFa0l4V29wYUpFSVNrekhjZ0J5aXBrNWlFWkFHUVVwVmZhU196d01qS1EwaXNuU1JlWE41Y0cyQjZRNVJBdDVRb2xRRlVweFNEbDZVV3BxWGx3QzFZVUdNbElTZUZXd1pYQXBZUHM2Tno4NGhLUTkzSXppMEhXWTdyNG1xdVJycFIyT2ZGYUJCZ0IiLCJpZCI6ImZjX1NOV01hY1NaQ2ZhX3A4NFB1ODJvOEFzXzIifQ%3D%3D"
+    },
+    {
+      "question": "What is the next big thing in renewable energy?",
+      "type": "featured_snippet",
+      "title": "7 Fastest-Growing Energy Technologies Shaping 2025",
+      "link": "https://www.greenrecruitmentcompany.com/blog/2025/01/7-fastest-growing-energy-technologies-shaping-2025",
+      "list": [
+        "AI-Powered Smart Grid Technologies.",
+        "​Advanced Energy Storage Solutions.",
+        "Green Hydrogen Production Systems.",
+        "Enhanced Geothermal Systems (EGS)",
+        "Advanced Solar Cell Technologies.",
+        "Carbon Capture and Storage Solutions.",
+        "Long-Duration Energy Storage."
+      ],
+      "displayed_link": "https://www.greenrecruitmentcompany.com › 2025/01",
+      "source_logo": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/sWqvD3orBPpaSjfxxMoOI79yJj2YaGQ2QK1IV6ArCjI.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG5leHQgYmlnIHRoaW5nIGluIHJlbmV3YWJsZSBlbmVyZ3k/IiwibGsiOiJjNVBTSzg5SUxGSElMRllveVVoVnlFdXRLRkZJeWt3SGNqTHowaFV5OHhTS1V2TlN5eE9UY2xJVmdJeWk5RW9BIiwiYnMiOiJjLU9LNHRJTXowZ3NVY2hMTFZjb1NnV1NpVWs1cVFvRlJmbFpxY2tseFFxSlJha0t4U1dKUlNXWmVlbjJFa3RkakxTa05NcUpWTS1WeHFVUE5qdXpXS0VrSXhXb3BhSkVJU2t6SGNnQnlpcGs1aUVaQUdRVXBWZmFTX3p3TWpLUTBpc25TUmVYTjVjRzJCNlE1UkF0NVFvbFFGVXB4U0RsNlVXcHFYbHdDMVlVR01sSVNlRld3WlhBcFlQczZOejg0aEtROTNJemkwSFdZN3I0bXF1UnJwUjJPZkZhQkJnQiIsImlkIjoiZmNfU05XTWFjU1pDZmFfcDg0UHU4Mm84QXNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG5leHQgYmlnIHRoaW5nIGluIHJlbmV3YWJsZSBlbmVyZ3k%2FIiwibGsiOiJjNVBTSzg5SUxGSElMRllveVVoVnlFdXRLRkZJeWt3SGNqTHowaFV5OHhTS1V2TlN5eE9UY2xJVmdJeWk5RW9BIiwiYnMiOiJjLU9LNHRJTXowZ3NVY2hMTFZjb1NnV1NpVWs1cVFvRlJmbFpxY2tseFFxSlJha0t4U1dKUlNXWmVlbjJFa3RkakxTa05NcUpWTS1WeHFVUE5qdXpXS0VrSXhXb3BhSkVJU2t6SGNnQnlpcGs1aUVaQUdRVXBWZmFTX3p3TWpLUTBpc25TUmVYTjVjRzJCNlE1UkF0NVFvbFFGVXB4U0RsNlVXcHFYbHdDMVlVR01sSVNlRld3WlhBcFlQczZOejg0aEtROTNJemkwSFdZN3I0bXF1UnJwUjJPZkZhQkJnQiIsImlkIjoiZmNfU05XTWFjU1pDZmFfcDg0UHU4Mm84QXNfMiJ9"
+    },
+    {
+      "question": "What are the new trends in green energy?",
+      "type": "featured_snippet",
+      "snippet": "The rise of decentralized power generation marks another major milestone in global renewable energy trends 2026. Localized energy solutions such as rooftop solar panels, community microgrids, and home battery systems are expanding access to electricity in remote regions while improving energy resilience.",
+      "title": "Renewable energy trends in 2026: What's ahead and beyond",
+      "link": "https://www.tatapower.com/blogs/renewable-energy-trends-in-2026-what-is-ahead-and-beyond#:~:text=The%20rise%20of%20decentralized%20power,regions%20while%20improving%20energy%20resilience.",
+      "displayed_link": "https://www.tatapower.com › blogs › renewable-energy-t...",
+      "source_logo": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/sWqvD3orBPpaSjfxxMoOI04_Wnq-Ok-BPloMilKHnMo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBuZXcgdHJlbmRzIGluIGdyZWVuIGVuZXJneT8iLCJsayI6IkdocHVaWGNnZEhKbGJtUnpJR2x1SUdkeVpXVnVJR1Z1WlhKbmVRIiwiYnMiOiJjLU9LNHRJTXowZ3NVY2hMTFZjb1NnV1NpVWs1cVFvRlJmbFpxY2tseFFxSlJha0t4U1dKUlNXWmVlbjJFa3RkakxTa05NcUpWTS1WeHFVUE5qdXpXS0VrSXhXb3BhSkVJU2t6SGNnQnlpcGs1aUVaQUdRVXBWZmFTX3p3TWpLUTBpc25TUmVYTjVjRzJCNlE1UkF0NVFvbFFGVXB4U0RsNlVXcHFYbHdDMVlVR01sSVNlRld3WlhBcFlQczZOejg0aEtROTNJemkwSFdZN3I0bXF1UnJwUjJPZkZhQkJnQiIsImlkIjoiZmNfU05XTWFjU1pDZmFfcDg0UHU4Mm84QXNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBuZXcgdHJlbmRzIGluIGdyZWVuIGVuZXJneT8iLCJsayI6IkdocHVaWGNnZEhKbGJtUnpJR2x1SUdkeVpXVnVJR1Z1WlhKbmVRIiwiYnMiOiJjLU9LNHRJTXowZ3NVY2hMTFZjb1NnV1NpVWs1cVFvRlJmbFpxY2tseFFxSlJha0t4U1dKUlNXWmVlbjJFa3RkakxTa05NcUpWTS1WeHFVUE5qdXpXS0VrSXhXb3BhSkVJU2t6SGNnQnlpcGs1aUVaQUdRVXBWZmFTX3p3TWpLUTBpc25TUmVYTjVjRzJCNlE1UkF0NVFvbFFGVXB4U0RsNlVXcHFYbHdDMVlVR01sSVNlRld3WlhBcFlQczZOejg0aEtROTNJemkwSFdZN3I0bXF1UnJwUjJPZkZhQkJnQiIsImlkIjoiZmNfU05XTWFjU1pDZmFfcDg0UHU4Mm84QXNfMiJ9"
+    },
+    {
+      "question": "What is the most promising renewable energy?",
+      "type": "featured_snippet",
+      "snippet": "Solar energy Solar generation at scale – compared to hydropower, for example – is a relatively modern renewable energy source but is growing quickly in many countries across the world.",
+      "title": "Renewable Energy - Our World in Data",
+      "link": "https://ourworldindata.org/renewable-energy#:~:text=Solar%20energy,-Solar%20energy%20generation&text=Solar%20generation%20at%20scale%20%E2%80%93%20compared,many%20countries%20across%20the%20world.",
+      "displayed_link": "https://ourworldindata.org › renewable-energy",
+      "source_logo": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/sWqvD3orBPpaSjfxxMoOIwIxScYE8k83BuIj7mO9PHg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG1vc3QgcHJvbWlzaW5nIHJlbmV3YWJsZSBlbmVyZ3k/IiwibGsiOiJHaXQzYUdGMElHbHpJSFJvWlNCdGIzTjBJSEJ5YjIxcGMybHVaeUJ5Wlc1bGQyRmliR1VnWlc1bGNtZDUiLCJicyI6ImMtT0s0dElNejBnc1VjaExMVmNvU2dXU2lVazVxUW9GUmZsWnFja2x4UXFKUmFrS3hTV0pSU1daZWVuMkVrdGRqTFNrTk1xSlZNLVZ4cVVQTmp1eldLRWtJeFdvcGFKRUlTa3pIY2dCeWlwazVpRVpBR1FVcFZmYVNfendNaktRMGlzblNSZVhONWNHMkI2UTVSQXQ1UW9sUUZVcHhTRGw2VVdwcVhsd0MxWVVHTWxJU2VGV3daWEFwWVBzNk56ODRoS1E5M0l6aTBIV1k3cjRtcXVScnBSMk9mRmFCQmdCIiwiaWQiOiJmY19TTldNYWNTWkNmYV9wODRQdTgybzhBc18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmRFOTNOVVoxWms4MWFUa3RiMmxoZERjMGNtSmxkMWszYlRSa2QyMTBMWEF6YlZWVE5WOXBNMHBXVjBGV2QyVnhTVUpmVjI5Q1RGWjFjM05UWlVweVYxUlhkRkpHWDNsUlFWUlZSM2hzUVhkck5rd3RlVlowVERaMlFSSVhVMDVYVFdGalUxcERabUZmY0RnMFVIVTRNbTg0UVhNYUlrRktTMHhHYlV4UWNXVnNOakZrYTJ3NWIzWmZSRFZpUTJ4TFVYVlhiMjlNYUhjIiwiZmN2IjoiMyIsImVpIjoiU05XTWFjU1pDZmFfcDg0UHU4Mm84QXMiLCJxYyI6ImMtTlNMMHBOVHMwclVVaEpMVXZOeVNfSUJiS0xGVEx6RklwUzgxTExFNU55VWhXQWpLTDBTZ0dHMmdWUy12WUEiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG1vc3QgcHJvbWlzaW5nIHJlbmV3YWJsZSBlbmVyZ3k%2FIiwibGsiOiJHaXQzYUdGMElHbHpJSFJvWlNCdGIzTjBJSEJ5YjIxcGMybHVaeUJ5Wlc1bGQyRmliR1VnWlc1bGNtZDUiLCJicyI6ImMtT0s0dElNejBnc1VjaExMVmNvU2dXU2lVazVxUW9GUmZsWnFja2x4UXFKUmFrS3hTV0pSU1daZWVuMkVrdGRqTFNrTk1xSlZNLVZ4cVVQTmp1eldLRWtJeFdvcGFKRUlTa3pIY2dCeWlwazVpRVpBR1FVcFZmYVNfendNaktRMGlzblNSZVhONWNHMkI2UTVSQXQ1UW9sUUZVcHhTRGw2VVdwcVhsd0MxWVVHTWxJU2VGV3daWEFwWVBzNk56ODRoS1E5M0l6aTBIV1k3cjRtcXVScnBSMk9mRmFCQmdCIiwiaWQiOiJmY19TTldNYWNTWkNmYV9wODRQdTgybzhBc18yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "In 2025-2026, renewable energy is experiencing record growth, with global capacity additions hitting 741 GW in 2024 and solar PV leading the surge. Key developments include the rapid expansion of battery storage, breakthroughs in perovskite solar cells, increased offshore wind, and the rise of green hydrogen. Renewables are poised to become the largest global electricity source by 2025/2026.",
+        "reference_indexes": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Renewable Energy Developments"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Solar PV Dominance: Solar PV accounts for over three-quarters of new global capacity, with China alone contributing 60.2% of additions in 2024."
+          },
+          {
+            "snippet": "Storage and Grid Stability: Battery energy storage systems (BESS) are growing rapidly to support intermittent wind and solar, with capacity expected to rise significantly through 2025."
+          },
+          {
+            "snippet": "Emerging Technologies:",
+            "list": [
+              {
+                "snippet": "Perovskite Solar Cells: These are enhancing efficiency and reducing costs for solar energy."
+              },
+              {
+                "snippet": "Green Hydrogen: Advancements in using wastewater and urea for hydrogen production are increasing efficiency."
+              },
+              {
+                "snippet": "Floating Wind/Solar: Floating turbines are expanding offshore potential in deeper waters, while floating solar farms are increasing capacity without using land."
+              }
+            ]
+          },
+          {
+            "snippet": "Policy Drivers: The US Inflation Reduction Act (IRA), EU's REPowerEU, and China's 14th Five-Year Plan continue to accelerate deployment."
+          },
+          {
+            "snippet": "Global Shift: Renewables are expected to overtake coal as the largest source of global electricity generation by the end of 2025 or early 2026."
+          },
+          {
+            "snippet": "AI Integration: Artificial intelligence and digital twins are increasingly used to optimize grid stability, forecast energy demand, and manage assets."
+          }
+        ],
+        "reference_indexes": [
+          0,
+          3,
+          1,
+          2,
+          4,
+          5,
+          7,
+          6,
+          8
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Despite this, overall progress remains below the pace needed to triple capacity by 2030, with non-power sectors like heat and transport still heavily reliant on fossil fuels.",
+        "reference_indexes": [
+          0
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "What are the current trends in renewable energy? - REN21",
+        "link": "https://www.ren21.net/what-are-the-current-trends-in-renewable-energy/",
+        "snippet": "Record power-sector growth, but off track for 2030 * A record-breaking 741 gigawatts of renewable power capacity was added in 2024...",
+        "source": "REN21",
+        "index": 0
+      },
+      {
+        "title": "Innovation in renewable energy: Developments expected in 2025",
+        "link": "https://ratedpower.com/blog/solar-power-technology/",
+        "snippet": "Newer options like sodium-ion and zinc-based batteries are cheaper and safer than lithium ones, helping solve supply issues and ma...",
+        "source": "RatedPower",
+        "index": 1
+      },
+      {
+        "title": "Renewable Energy Trends: A Summary of Our 2025 Solar Research ...",
+        "link": "https://ratedpower.com/blog/key-trends-renewable-report/",
+        "snippet": "Notable innovations, materials, and trends These are the innovations and developments that survey respondents are most eagerly ant...",
+        "source": "RatedPower",
+        "index": 2
+      },
+      {
+        "title": "Solar PV - IEA",
+        "link": "https://www.iea.org/energy-system/renewables/solar-pv",
+        "snippet": "Tracking Solar PV. ... Solar PV generation increased by a record 320 TWh (up 25%) in 2023, reaching over 1 600 TWh. It demonstrate...",
+        "source": "IEA – International Energy Agency",
+        "index": 3
+      },
+      {
+        "title": "Renewable electricity – Renewables 2025 – Analysis - IEA",
+        "link": "https://www.iea.org/reports/renewables-2025/renewable-electricity",
+        "snippet": "Renewables will become the largest global energy source, used for almost 45% of electricity generation by 2030. Electricity genera...",
+        "source": "IEA – International Energy Agency",
+        "index": 4
+      },
+      {
+        "title": "US Clean Power Development Sees Record Progress, As Well As ...",
+        "link": "https://www.wri.org/insights/clean-energy-progress-united-states",
+        "snippet": "Solar and battery storage continue to set installation records, while wind energy has plateaued. Solar surpassed 2023's record ins...",
+        "source": "World Resources Institute",
+        "index": 5
+      },
+      {
+        "title": "Renewables - Energy System - IEA",
+        "link": "https://www.iea.org/energy-system/renewables",
+        "snippet": "Recent progress has been promising, and 2023 was a record year for renewable electricity capacity growth, with annual additions am...",
+        "source": "IEA – International Energy Agency",
+        "index": 6
+      },
+      {
+        "title": "Renewable Energy News - ScienceDaily",
+        "link": "https://www.sciencedaily.com/news/earth_climate/renewable_energy/",
+        "snippet": "Scientists Define the Ingredients for Finding Natural Clean Hydrogen. May 14, 2025 — Researchers have detailed the geological ingr...",
+        "source": "ScienceDaily",
+        "index": 7
+      },
+      {
+        "title": "Renewables overtake coal – and other latest energy news",
+        "link": "https://www.weforum.org/stories/2025/10/renewables-overtake-coal-energy-news/",
+        "snippet": "Rise of renewables ... Global electricity demand grew by 2.6% in the first half of 2025 – a rise that was more than met by increas...",
+        "source": "The World Economic Forum",
+        "index": 8
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Renewable Energy News",
+      "link": "https://www.sciencedaily.com/news/earth_climate/renewable_energy/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sciencedaily.com/news/earth_climate/renewable_energy/&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECCoQAQ",
+      "displayed_link": "https://www.sciencedaily.com › news › earth_climate",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7gS909i8NdYMCw2p-rlMlsA.png",
+      "snippet": "Mar. 12, 2025 — Scientists have developed an innovative solar-powered method to transform sewage sludge -- a by-product of wastewater treatment -- into green ...",
+      "snippet_highlighted_words": [
+        "Scientists have developed an innovative solar-powered method"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Mar. 12, 2025 — Scientists have developed an innovative solar-powered method to transform sewage sludge -- a by-product of wastewater treatment -- into green ...",
+          "source_info_link": "https://www.sciencedaily.com/news/earth_climate/renewable_energy/",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7pH6fjFknxQ9yE5Rxs38c0guq6h84bzEMHR45SCHYSVa.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sciencedaily.com/news/earth_climate/renewable_energy/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sciencedaily.com%2Fnews%2Fearth_climate%2Frenewable_energy%2F",
+      "source": "ScienceDaily"
+    },
+    {
+      "position": 2,
+      "title": "Renewables - Energy System",
+      "link": "https://www.iea.org/energy-system/renewables",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.iea.org/energy-system/renewables&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECCQQAQ",
+      "displayed_link": "https://www.iea.org › energy-system › renewables",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7k9CuuCojsBeBl3D1O8VEFw.png",
+      "snippet": "Solar PV is today the only renewable energy technology on track with the Net Zero Emissions by 2050 (NZE) Scenario. Wind, hydro, geothermal, solar thermal and ...",
+      "snippet_highlighted_words": [
+        "renewable energy"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Solar PV is today the only renewable energy technology on track with the Net Zero Emissions by 2050 (NZE) Scenario. Wind, hydro, geothermal, solar thermal and ...",
+          "source_info_link": "https://www.iea.org/energy-system/renewables",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7vRgCtNJcmcKA-NzAxyTz_v6wSmLZoXHOS0ZoTCT8aHk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.iea.org/energy-system/renewables&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.iea.org%2Fenergy-system%2Frenewables",
+      "source": "IEA – International Energy Agency"
+    },
+    {
+      "position": 3,
+      "title": "Renewables Now: Global Renewable Energy News and Trends",
+      "link": "https://renewablesnow.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renewablesnow.com/&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECCMQAQ",
+      "displayed_link": "https://renewablesnow.com",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7oenpakp8fo3CV_HTc33H4Y.png",
+      "snippet": "Renewables Now delivers the latest news, expert views and in-depth analysis on key topics for the renewable energy industry and the energy transition.",
+      "snippet_highlighted_words": [
+        "Renewables Now"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Renewables Now delivers the latest news, expert views and in-depth analysis on key topics for the renewable energy industry and the energy transition.",
+          "source_info_link": "https://renewablesnow.com/",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7rfOtp199V3S_LCvWWq7cqlwKo0j9Q-csog7fPnbX0Yz.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renewablesnow.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenewablesnow.com%2F",
+      "source": "Renewables Now"
+    },
+    {
+      "position": 4,
+      "title": "What are the current trends in renewable energy?",
+      "link": "https://www.ren21.net/what-are-the-current-trends-in-renewable-energy/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ren21.net/what-are-the-current-trends-in-renewable-energy/&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECDcQAQ",
+      "displayed_link": "https://www.ren21.net › what-are-the-current-trends-in-...",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7tsgsf8PhxA2f8XOps30gF4.png",
+      "date": "Dec 28, 2025",
+      "snippet": "Demand is rising fast, while fossil fuels still meet the shortfall · Record power-sector growth, but off track for 2030 · Policy gaps and wavering ...",
+      "snippet_highlighted_words": [
+        "Demand is rising fast, while fossil fuels still meet the shortfall"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Demand is rising fast, while fossil fuels still meet the shortfall · Record power-sector growth, but off track for 2030 · Policy gaps and wavering ...",
+          "source_info_link": "https://www.ren21.net/what-are-the-current-trends-in-renewable-energy/",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7rORe4I-hkzRxYpNdcN-flN9qMm3nnnqFTz2xsrFrTcx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ren21.net/what-are-the-current-trends-in-renewable-energy/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ren21.net%2Fwhat-are-the-current-trends-in-renewable-energy%2F",
+      "source": "REN21"
+    },
+    {
+      "position": 5,
+      "title": "2026 Renewable Energy Industry Outlook",
+      "link": "https://www.deloitte.com/us/en/insights/industry/renewable-energy/renewable-energy-industry-outlook.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.deloitte.com/us/en/insights/industry/renewable-energy/renewable-energy-industry-outlook.html&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECDEQAQ",
+      "displayed_link": "https://www.deloitte.com › insights › renewable-energy...",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7v8s8-hY0GrzY8TPDIFAZNY.png",
+      "date": "Oct 29, 2025",
+      "snippet": "This 2026 outlook highlights five key trends shaping the year ahead, along with associated risks and opportunities, and actionable strategies.",
+      "snippet_highlighted_words": [
+        "five key trends shaping the year ahead"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This 2026 outlook highlights five key trends shaping the year ahead, along with associated risks and opportunities, and actionable strategies.",
+          "source_info_link": "https://www.deloitte.com/us/en/insights/industry/renewable-energy/renewable-energy-industry-outlook.html",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7vjWQWptyjcPJM_0v9Z6BOHxu5bohHylfVPzLFXqeqIz.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.deloitte.com/us/en/insights/industry/renewable-energy/renewable-energy-industry-outlook.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen%2Finsights%2Findustry%2Frenewable-energy%2Frenewable-energy-industry-outlook.html",
+      "source": "Deloitte"
+    },
+    {
+      "position": 6,
+      "title": "Home - reNews - Renewable Energy News",
+      "link": "https://renews.biz/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renews.biz/&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECDIQAQ",
+      "displayed_link": "https://renews.biz",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7lz2GboAKnttDDscvR18anA.png",
+      "date": "4 hours ago",
+      "snippet": "WindEurope flags electrification gap for industry · Enviromena secures two solar wins in AR7 · Solar Ireland names Seán Sherlock policy director.",
+      "snippet_highlighted_words": [
+        "WindEurope flags electrification gap for industry"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "WindEurope flags electrification gap for industry · Enviromena secures two solar wins in AR7 · Solar Ireland names Seán Sherlock policy director.",
+          "source_info_link": "https://renews.biz/",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7sh3sMSD7YnM4aHHdZxoNVE2RogiHMLlWKX0Puy9P5Hc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renews.biz/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenews.biz%2F",
+      "source": "reNEWS.BIZ"
+    },
+    {
+      "position": 7,
+      "title": "Innovations and breakthroughs in renewable energy sources",
+      "link": "https://instituteofsustainabilitystudies.com/insights/lexicon/the-future-of-renewable-energy-innovations-and-breakthroughs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://instituteofsustainabilitystudies.com/insights/lexicon/the-future-of-renewable-energy-innovations-and-breakthroughs/&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECDAQAQ",
+      "displayed_link": "https://instituteofsustainabilitystudies.com › Insights",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7l8ccbnW6pjTRaf2Y_qt2xs.png",
+      "date": "Jun 26, 2024",
+      "snippet": "Innovations such as floating offshore wind turbines, tidal stream generators, and advanced biofuels are setting new benchmarks for energy ...",
+      "snippet_highlighted_words": [
+        "floating offshore wind turbines, tidal stream generators, and advanced biofuels"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Innovations such as floating offshore wind turbines, tidal stream generators, and advanced biofuels are setting new benchmarks for energy ...",
+          "source_info_link": "https://instituteofsustainabilitystudies.com/insights/lexicon/the-future-of-renewable-energy-innovations-and-breakthroughs/",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7vxCK49BUd7RQnn_ZIBbno1ZERP30YOea0MveCuvSm_7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://instituteofsustainabilitystudies.com/insights/lexicon/the-future-of-renewable-energy-innovations-and-breakthroughs/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Finstituteofsustainabilitystudies.com%2Finsights%2Flexicon%2Fthe-future-of-renewable-energy-innovations-and-breakthroughs%2F",
+      "source": "Institute of Sustainability Studies"
+    },
+    {
+      "position": 8,
+      "title": "The State of Clean Energy, in 10 Charts",
+      "link": "https://www.wri.org/insights/state-clean-energy-charted",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.wri.org/insights/state-clean-energy-charted&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECDwQAQ",
+      "displayed_link": "https://www.wri.org › insights › state-clean-energy-char...",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7msgKMwFSOoSqXOwJBRpOuU.png",
+      "date": "Dec 10, 2025",
+      "snippet": "For example, in 2024, more than 90% of all new electricity capacity worldwide came from renewable sources such as solar, wind, hydro and ...",
+      "snippet_highlighted_words": [
+        "more than 90% of all new electricity capacity worldwide came from renewable sources"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Global Energy Demand And...",
+            "link": "https://www.wri.org/insights/state-clean-energy-charted#:~:text=Global%20Energy%20Demand%20and%20Electricity%20Use%20Are%20Surging"
+          },
+          {
+            "title": "Global Electricity Use...",
+            "link": "https://www.wri.org/insights/state-clean-energy-charted#:~:text=Global%20electricity%20use%20surges%20across%20all%20major%20sectors"
+          },
+          {
+            "title": "Emerging Markets Hold Big...",
+            "link": "https://www.wri.org/insights/state-clean-energy-charted#:~:text=Emerging%20Markets%20Hold%20Big%20Opportunities%20for%20Clean%20Energy%20Investment"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "For example, in 2024, more than 90% of all new electricity capacity worldwide came from renewable sources such as solar, wind, hydro and ...",
+          "source_info_link": "https://www.wri.org/insights/state-clean-energy-charted",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7rQZwT4utTF2qEV4RCG_MBb6H-fqr2vm1MH-HgHrMMXN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.wri.org/insights/state-clean-energy-charted&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.wri.org%2Finsights%2Fstate-clean-energy-charted",
+      "source": "World Resources Institute"
+    },
+    {
+      "position": 9,
+      "title": "91% of New Renewable Projects Now Cheaper Than ...",
+      "link": "https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QFnoECDUQAQ",
+      "displayed_link": "https://www.irena.org › News › pressreleases › Jul › 91-...",
+      "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7tLPK8ANGr9tZ777tjELsRc.png",
+      "date": "Jul 22, 2025",
+      "snippet": "The cost of battery energy storage systems (BESS) has declined by 93% since 2010, reaching USD 192/kWh for utility-scale systems in 2024.",
+      "about_this_result": {
+        "source": {
+          "description": "The cost of battery energy storage systems (BESS) has declined by 93% since 2010, reaching USD 192/kWh for utility-scale systems in 2024.",
+          "source_info_link": "https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives",
+          "icon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/szFE4Gj5cavw1laTnazE7nXZkGH_eBN_vfSdkcxejaWFkjtxjBtpGS-galoWQIif.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.irena.org%2FNews%2Fpressreleases%2F2025%2FJul%2F91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives",
+      "source": "IRENA – International Renewable Energy Agency"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Sabine Hossenfelder",
+      "author_description": "German theoretical physicist",
+      "source": "YouTube",
+      "duration": "6:57",
+      "extensions": [
+        "150.6K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/tl13B2rna5s/hqdefault.jpg"
+      ],
+      "title": "The most amazing renewable energy most people have never heard of",
+      "link": "https://www.youtube.com/watch?v=tl13B2rna5s",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSjevfG8SpidC6gfw7LNUU-BZdZu1j0cimwQw"
+    },
+    {
+      "author": "ScienceAcumen",
+      "author_description": "American theoretical physicist and science writer",
+      "source": "Facebook",
+      "extensions": [
+        "520+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKURv8hoPDfuU9U2ofSQJzS6KMdJQUE6MG1Jl9VH3RIQa3BjNfTvSWrPYUSw&usqp=CAI&s"
+      ],
+      "title": "A recent report from the International Renewable Energy Agency (IRENA) reveals that 91% of newly commissioned utility-scale renewable energy projects delivered electricity at a lower cost than any new fossil fuel alternatives, surpassing the over-90% figure",
+      "link": "https://www.facebook.com/ScienceAcumen/posts/a-recent-report-from-the-international-renewable-energy-agency-irena-reveals-tha/893995173233399/",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "Duke University",
+      "author_description": "Private university in Durham, North Carolina",
+      "source": "YouTube",
+      "duration": "2:37",
+      "extensions": [
+        "10+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/ajbUBXY8yds/hqdefault.jpg"
+      ],
+      "title": "Why Is the Renewable Energy Transition Happening So Fast?",
+      "link": "https://www.youtube.com/watch?v=ajbUBXY8yds",
+      "date": "4 days ago"
+    },
+    {
+      "author": "Climate Group",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUEfChuBZeifQJnEH7KGd_Ny2ghcj-yjiVv0SRtFb38uIyrtIlzYkvi8quMw&usqp=CAI&s"
+      ],
+      "title": "What's driving the clean energy transition right now? Economics.",
+      "link": "https://www.theclimategroup.org/our-work/news/whats-driving-clean-energy-transition-right-now-economics",
+      "date": "6 days ago"
+    },
+    {
+      "author": "Energi Media",
+      "author_description": "Energy journalism",
+      "source": "YouTube",
+      "duration": "16:15",
+      "extensions": [
+        "4.1K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/7oUhgw2V8CU/hqdefault.jpg"
+      ],
+      "title": "Solar + Batteries are Reshaping the Global Energy Order",
+      "link": "https://www.youtube.com/watch?v=7oUhgw2V8CU",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRHfedFBDgNM8n_xdGMQbJ_EikR41X_-bqgwQ"
+    },
+    {
+      "author": "DW News",
+      "author_description": "German international broadcaster",
+      "source": "YouTube",
+      "duration": "17:41",
+      "extensions": [
+        "4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/626vxNPzU3M/hqdefault.jpg"
+      ],
+      "title": "Why America's clean energy retreat could hand China an edge | The Dip Podcast",
+      "link": "https://www.youtube.com/watch?v=626vxNPzU3M",
+      "date": "Nov 21, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRRHXNGFkpJyvNvmtVPJB4WyWZ2eI4uB9Dc7w"
+    },
+    {
+      "author": "Council on Foreign Relations",
+      "author_description": "US foreign policy think tank",
+      "source": "YouTube",
+      "duration": "1:38",
+      "extensions": [
+        "4.8K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/xUKPspeJwkY/hqdefault.jpg"
+      ],
+      "title": "90% of the new electricity in the U.S. now comes from renewables, says John Kerry",
+      "link": "https://www.youtube.com/shorts/xUKPspeJwkY",
+      "date": "Nov 18, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSqkNknuuJzQVrCUfXXYmNc_AsdTdvXB0B17Q"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent developments in renewable energy 2020",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+developments+in+renewable+energy+2020&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy+2020"
+    },
+    {
+      "block_position": 1,
+      "query": "U.S. renewable energy news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=U.S.+renewable+energy+news&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=U.S.+renewable+energy+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Renewable energy Statistics 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Renewable+energy+Statistics+2025&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Renewable+energy+Statistics+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Top 10 renewable energy countries",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Top+10+renewable+energy+countries&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Top+10+renewable+energy+countries"
+    },
+    {
+      "block_position": 1,
+      "query": "Renewable energy consumption data",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Renewable+energy+consumption+data&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Renewable+energy+consumption+data"
+    },
+    {
+      "block_position": 1,
+      "query": "Development of renewable energy technologies",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Development+of+renewable+energy+technologies&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Development+of+renewable+energy+technologies"
+    },
+    {
+      "block_position": 1,
+      "query": "Renewable energy articles",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Renewable+energy+articles&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Renewable+energy+articles"
+    },
+    {
+      "block_position": 1,
+      "query": "Renewables energy",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Renewables+energy&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Renewables+energy"
+    }
+  ],
+  "things_to_know": {
+    "buttons": [
+      {
+        "text": "Advancements",
+        "title": "Renewable energy sources: Future innovations and breakthroughs",
+        "link": "https://instituteofsustainabilitystudies.com/insights/lexicon/the-future-of-renewable-energy-innovations-and-breakthroughs/#:~:text=As%20we%20look%20to%20the,security%20and%20stimulates%20economic%20growth.",
+        "displayed_link": "https://instituteofsustainabilitystudies.com › lexicon › the...",
+        "date": "Jun 26, 2024",
+        "snippet": "As we look to the future, advancements in energy storage, green hydrogen production, AI integration, and floating solar farms are expected to drive further progress. Embracing these technologies not only ensures a cleaner environment but also bolsters energy security and stimulates economic growth.",
+        "snippet_highlighted_words": [
+          "energy storage, green hydrogen production, AI integration, and floating solar farms"
+        ],
+        "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/rGFFOvcKYdO7uo89wAtAioOYK2d9zPTH16835Oprkd7vrHNQLZCM61kVDrXvkdoS.png",
+        "source": "instituteofsustainabilitystudies.com",
+        "search_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=new+developments+in+renewable+energy&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QrooIegQIKxAO",
+        "serpapi_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+developments+in+renewable+energy"
+      },
+      {
+        "text": "Research Overview",
+        "title": "Renewables - Energy System - IEA",
+        "link": "https://www.iea.org/energy-system/renewables#:~:text=Latest%20findings&text=Solar%20PV%20accounts%20for%20almost,the%20previous%20five%2Dyear%20period.",
+        "displayed_link": "https://www.iea.org › energy-system › renewables",
+        "snippet": "Latest findings Solar PV accounts for almost 80% of the global increase, followed by wind, hydropower, bioenergy and geothermal. In more than 80% of countries worldwide, renewable power capacity is set to grow faster between 2025 and 2030 than it did over the previous five-year period.",
+        "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/rGFFOvcKYdO7uo89wAtAisM88gr4ngau-HCMNwSYYBVjg0a2Ms4DYh4AK3-Ep_nm.png",
+        "source": "iea.org",
+        "search_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=current+research+on+renewable+energy&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QrooIegQIKxAc",
+        "serpapi_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=current+research+on+renewable+energy"
+      },
+      {
+        "text": "New Ideas",
+        "title": "Renewable Power Generation Projects List & Ideas | Nevonprojects",
+        "link": "https://nevonprojects.com/power-generation-projects/",
+        "displayed_link": "https://nevonprojects.com › power-generation-projects",
+        "snippet": "Power Generation Projects",
+        "snippet_highlighted_words": [
+          "Power Generation Projects"
+        ],
+        "list": [
+          "RC Solar Lake Pool Cleaner Drone.",
+          "SeaWave Power Generator With Solar.",
+          "Self Charging Solar Powered Drone.",
+          "Wind & Solar Mobile Charging Station.",
+          "Floating Sun Tracker Hydraulic Solar Panel.",
+          "Solar Outdoor Air Purifier & Air Quality Monitor.",
+          "Power Generation using Speed Breakers."
+        ],
+        "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/rGFFOvcKYdO7uo89wAtAikHB7MUSTaB3dA_f-q2txCTZ4eAC1_F_QifoKOIbPfOU.png",
+        "source": "nevonprojects.com",
+        "search_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=new+ideas+for+renewable+energy&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QrooIegQIKxAq",
+        "serpapi_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+ideas+for+renewable+energy"
+      },
+      {
+        "text": "Energy Types",
+        "title": "Innovation in renewable energy: Developments expected in 2025",
+        "link": "https://ratedpower.com/blog/solar-power-technology/",
+        "displayed_link": "https://ratedpower.com › blog › solar-power-technology",
+        "date": "Mar 18, 2025",
+        "snippet": "Top 10 key innovations in renewable energy",
+        "snippet_highlighted_words": [
+          "Top 10 key innovations in renewable energy"
+        ],
+        "list": [
+          "Perovskite solar cells. ... ",
+          "Green hydrogen. ... ",
+          "Advanced energy storage solutions. ... ",
+          "Advances in bifacial solar panels. ... ",
+          "Advances in floating solar farms. ... ",
+          "Battery Energy Storage Systems (BESS) and Lithium Iron Phosphate (LFP) Cells. ... ",
+          "AI and digital twin technology in energy systems."
+        ],
+        "favicon": "https://serpapi.com/searches/698cd5445c018f4864bc7c0b/images/rGFFOvcKYdO7uo89wAtAioou1wwHAx4tv12KxWbXThcLvUS6ANS_uMg2F4HOaCj7.png",
+        "source": "ratedpower.com",
+        "search_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=new+types+of+renewable+energy&sa=X&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4QrooIegQIKxA4",
+        "serpapi_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+types+of+renewable+energy"
+      }
+    ]
+  },
+  "scholarly_articles": {
+    "title": "Scholarly articles for Recent developments in renewable energy",
+    "link": "https://scholar.google.com/scholar?q=Recent+developments+in+renewable+energy&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+    "serpapi_link": "https://serpapi.com/search.json?as_sdt=0&as_vis=1&engine=google_scholar&hl=en&num=10&q=Recent+developments+in+renewable+energy",
+    "articles": [
+      {
+        "title": "… of thermoelectrics research–Recent developments and …",
+        "link": "https://www.researchgate.net/profile/Xf-Zheng/publication/260029369_A_review_of_thermoelectrics_research_-_Recent_developments_and_potentials_for_sustainable_and_renewable_energy_applications/links/5cee4110458515026a639f55/A-review-of-thermoelectrics-research-Recent-developments-and-potentials-for-sustainable-and-renewable-energy-applications.pdf",
+        "highlighted_words": [
+          "Recent developments"
+        ],
+        "author": "‎Zheng"
+      },
+      {
+        "title": "… developments in renewable and sustainable energy …",
+        "link": "https://www.sciencedirect.com/science/article/pii/S1364032119306264",
+        "highlighted_words": [
+          "developments",
+          "renewable",
+          "energy"
+        ],
+        "author": "‎Moustakas"
+      },
+      {
+        "title": "… in Sustainable Development using renewable energy …",
+        "link": "https://www.sciencedirect.com/science/article/pii/S0960148120315494",
+        "highlighted_words": [
+          "Development",
+          "renewable energy"
+        ],
+        "author": "‎Østergaard"
+      }
+    ]
+  },
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=10&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8NMDegQIShAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=10&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAE",
+      "3": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=20&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAG",
+      "4": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=30&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAI",
+      "5": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=40&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAK",
+      "6": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=50&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAM",
+      "7": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=60&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAO",
+      "8": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=70&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAQ",
+      "9": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=80&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAS",
+      "10": "https://www.google.com/search?q=Recent+developments+in+renewable+energy&sca_esv=5b6dfac1f9c325dc&ei=SNWMacSZCfa_p84Pu82o8As&start=90&sa=N&sstk=Af77f_eqYd_mI9hb-_-G1I871_9y_zn5zOno0sx7aBHihtFCSNoUot5iGkIB0zBHfHLQz9wRlQyL_8ySzE-PdwBeK-cp-rHURf23Pw&ved=2ahUKEwjE3bCLk9KSAxX238kDHbsmCr4Q8tMDegQIShAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+developments+in+renewable+energy&start=90"
+    }
+  }
+}

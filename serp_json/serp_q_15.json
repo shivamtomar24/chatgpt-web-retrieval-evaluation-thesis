@@ -1,0 +1,838 @@
+{
+  "search_metadata": {
+    "id": "698cd34b03610aaae1e12142",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tedevrCg7Bve17rZ_do3tQ/698cd34b03610aaae1e12142.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/tedevrCg7Bve17rZ_do3tQ/698cd34b03610aaae1e12142.json_with_pixel_position",
+    "created_at": "2026-02-11 19:06:51 UTC",
+    "processed_at": "2026-02-11 19:06:51 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Hugo+Boss&oq=official+website+of+Hugo+Boss&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/tedevrCg7Bve17rZ_do3tQ/698cd34b03610aaae1e12142.html",
+    "total_time_taken": 7.09
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Hugo Boss",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Hugo Boss",
+    "total_results": 20500000,
+    "time_taken_displayed": 0.57,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How to check if HUGO BOSS is authentic?",
+      "type": "featured_snippet",
+      "snippet": "Poor stitching, misspellings or mistakes in the logo are often an indication of counterfeits. To find an authorised BOSS or HUGO store or outlet near you, please use our store locator.",
+      "title": "Product authenticity - Hugo Boss",
+      "link": "https://www.hugoboss.com/uk/customer-service/ordering/product-authenticity/product-authenticity.html#:~:text=Poor%20stitching%2C%20misspellings%20or%20mistakes,please%20use%20our%20store%20locator.",
+      "displayed_link": "https://www.hugoboss.com › customer-service › ordering",
+      "source_logo": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/4vkSXsof3JJqzJGj5N4wpzFcn9_o9C_FZIH4WVRAGk0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiSG93IHRvIGNoZWNrIGlmIEhVR08gQk9TUyBpcyBhdXRoZW50aWM/IiwibGsiOiJHaVpvYjNjZ2RHOGdZMmhsWTJzZ2FXWWdhSFZuYnlCaWIzTnpJR2x6SUdGMWRHaGxiblJwWXciLCJicyI6ImMyMk92UXJDTUJSR2NiMVR4eExfN2lEVk9iTVlLb0xkS2hSMTdrOXNnaldCSmtWOUdKX09GN0ZWc0syNDNudS13NEVEekFOOVJhc3hGVHc5b3p4aHNOLUd1QTZqQ0tYQnVMS0NLeXRUNWo0Y3VpQ2UtS0ZGbFd0TXRERTlHbnlZSE1XOXVVbUxTbU9oVmM3TDFzM29sSXl2ZjRpdkQxWXczR2h1T2ozR3lxSkFmcFBHTXZlNXBDTkNzb1pvR3pvRTdNRHpTXzVaeGlycmVPcElOUEdGWTFMV0QwWTlNcXN6M29JR2JIVjkwQm04QUEiLCJpZCI6ImZjX1VOT01hYUgxSjZtc2tkVVBzTEtyZ0F3XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiSG93IHRvIGNoZWNrIGlmIEhVR08gQk9TUyBpcyBhdXRoZW50aWM%2FIiwibGsiOiJHaVpvYjNjZ2RHOGdZMmhsWTJzZ2FXWWdhSFZuYnlCaWIzTnpJR2x6SUdGMWRHaGxiblJwWXciLCJicyI6ImMyMk92UXJDTUJSR2NiMVR4eExfN2lEVk9iTVlLb0xkS2hSMTdrOXNnaldCSmtWOUdKX09GN0ZWc0syNDNudS13NEVEekFOOVJhc3hGVHc5b3p4aHNOLUd1QTZqQ0tYQnVMS0NLeXRUNWo0Y3VpQ2UtS0ZGbFd0TXRERTlHbnlZSE1XOXVVbUxTbU9oVmM3TDFzM29sSXl2ZjRpdkQxWXczR2h1T2ozR3lxSkFmcFBHTXZlNXBDTkNzb1pvR3pvRTdNRHpTXzVaeGlycmVPcElOUEdGWTFMV0QwWTlNcXN6M29JR2JIVjkwQm04QUEiLCJpZCI6ImZjX1VOT01hYUgxSjZtc2tkVVBzTEtyZ0F3XzEifQ%3D%3D"
+    },
+    {
+      "question": "Why is it no longer HUGO BOSS?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "It's not \"Hugo Boss\" anymore because the company rebranded in 2022, splitting the single brand into two distinct lines: BOSS (for premium, classic styles targeting millennials) and HUGO (for younger, trend-focused streetwear aimed at Gen Z) to create clearer brand identities and connect with different audiences, moving away from a diluted image. The original \"Hugo Boss\" tried to be everything, leading to a loss of relevance, so they refreshed the logos and marketing to refresh their \"dusty\" image.",
+          "snippet_highlighted_words": [
+            "the company rebranded in 2022"
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Why the split?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Diluted Style:",
+              "snippet": "The company struggled to balance luxury suits, formal wear, and casual streetwear, making its message unclear.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Lost Relevance:",
+              "snippet": "Hugo Boss had lost its strong fashion industry positioning and relevance with younger consumers.",
+              "reference_indexes": [
+                0,
+                7
+              ]
+            },
+            {
+              "title": "Targeting Younger Demographics:",
+              "snippet": "The goal was to modernize and capture millennials (BOSS) and Gen Z (HUGO) with tailored aesthetics.",
+              "reference_indexes": [
+                1,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "The New Structure:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "BOSS:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=BOSS&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQxccNegUIkQEQAw",
+              "snippet": "Focuses on sophisticated, timeless elegance, appealing to millennials (25-40) with revamped marketing and a cleaner, more modern look.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            },
+            {
+              "title": "HUGO:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=HUGO&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQxccNegUIxAEQAw",
+              "snippet": "Embraces edgy, urban streetwear for Gen Z (under 25), using TikTok and influencer campaigns for a younger vibe.",
+              "reference_indexes": [
+                0,
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This strategic move revitalized the brand, leading to growth by giving each line a specific purpose and audience.",
+          "reference_indexes": [
+            0,
+            4,
+            6
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh9Eugi-J6Xt16tTZwhx9x3dGkbsyxLJ8leyKpyVfjWiAXp63VL2rIrdTb&s",
+      "references": [
+        {
+          "title": "HUGO vs BOSS: Understanding the Difference - UNDERU",
+          "link": "https://www.underu.com/blogs/all-blogs/hugo-vs-boss-understanding-the-difference#:~:text=When%20and%20Why%20HUGO%20and,line's%20distinct%20focus%20and%20personality",
+          "snippet": "Sep 30, 2024 — When and Why HUGO and BOSS Split. In 2022, HUGO BOSS underwent a major rebrand, officially splitting into two distinct...",
+          "source": "UNDERU",
+          "index": 0
+        },
+        {
+          "title": "HUGO BOSS is now HUGO and BOSS. Here’s how the brand split is impacting its Malta store",
+          "link": "https://whoswho.mt/en/hugo-boss-splits-brand-into-hugo-and-boss-what-s-happening-to-the-st-julian-s-store",
+          "source": "WhosWho.mt",
+          "index": 1
+        },
+        {
+          "title": "Yes HUGOBOSS HAS SPLIT Most people think Hugo Boss ... - Instagram",
+          "link": "https://www.instagram.com/reel/DTk-5NKE6Ih/#:~:text=I%20dug%20deeper.-,In%202022%2C%20Hugo%20Boss%20made%20a%20quiet%20but%20brutal%20decision,accessories%2C%20cologne%20and%20to%20everyone.",
+          "snippet": "Jan 16, 2026 — In 2022, Hugo Boss made a quiet but brutal decision. They split themselves into two distinct brands: BOSS the core lin...",
+          "source": "Instagram",
+          "index": 2
+        },
+        {
+          "title": "Hugo Boss Who? Meet BOSS and HUGO - V Magazine",
+          "link": "https://vmagazine.com/article/hugo-boss-who-meet-boss-and-hugo/#:~:text=Hugo%20Boss%20as%20we%20knew,Grieder%20said%20in%20a%20statement.",
+          "snippet": "Jan 31, 2022 — Hugo Boss as we knew it is no more: they've officially announced their rebrand with two star-studded campaigns. After ...",
+          "source": "V Magazine",
+          "index": 3
+        },
+        {
+          "title": "7 Things Hugo Boss did to Rebrand its Image",
+          "link": "https://www.indigo9digital.com/blog/hugobossrebrandstrategy",
+          "snippet": "Oct 3, 2022",
+          "source": "Indigo9 Digital Inc.",
+          "index": 4
+        },
+        {
+          "title": "The Hugo Boss Rebrand.",
+          "link": "https://www.youtube.com/watch?v=Eo0278J5TJk",
+          "snippet": "Feb 27, 2024 — what's up guys conrad here with another video and today I'd like to talk about the very well-known fashion brand Hugo ...",
+          "source": "YouTube · Conrad Solinski",
+          "index": 5
+        },
+        {
+          "title": "Hugo Boss splits into two brands for clarity and growth | Juan Pablo Perilla Garcia posted on the topic | LinkedIn",
+          "link": "https://www.linkedin.com/posts/juan-pablo-perilla-garcia-221940249_brandstrategy-marketinginsights-rebranding-activity-7393683573926510595-GthZ",
+          "snippet": "Nov 10, 2025",
+          "source": "LinkedIn · Juan Pablo Perilla Garcia",
+          "index": 6
+        },
+        {
+          "title": "Inside the big Hugo Boss rebrand - Vogue",
+          "link": "https://www.vogue.com/article/inside-the-big-hugo-boss-rebrand#:~:text=The%20rethink%2C%20which%20amounts%20to,plans%20for%20Hugo%20Boss%202.0.",
+          "snippet": "Jan 26, 2022 — The rethink, which amounts to a full-scale rebranding complete with new logo, is being backed by two of the biggest ma...",
+          "source": "Vogue",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiV2h5IGlzIGl0IG5vIGxvbmdlciBIVUdPIEJPU1M/IiwibGsiOiJHaDEzYUhrZ2FYTWdhWFFnYm04Z2JHOXVaMlZ5SUdoMVoyOGdZbTl6Y3ciLCJicyI6ImMyMk92UXJDTUJSR2NiMVR4eExfN2lEVk9iTVlLb0xkS2hSMTdrOXNnaldCSmtWOUdKX09GN0ZWc0syNDNudS13NEVEekFOOVJhc3hGVHc5b3p4aHNOLUd1QTZqQ0tYQnVMS0NLeXRUNWo0Y3VpQ2UtS0ZGbFd0TXRERTlHbnlZSE1XOXVVbUxTbU9oVmM3TDFzM29sSXl2ZjRpdkQxWXczR2h1T2ozR3lxSkFmcFBHTXZlNXBDTkNzb1pvR3pvRTdNRHpTXzVaeGlycmVPcElOUEdGWTFMV0QwWTlNcXN6M29JR2JIVjkwQm04QUEiLCJpZCI6ImZjX1VOT01hYUgxSjZtc2tkVVBzTEtyZ0F3XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiV2h5IGlzIGl0IG5vIGxvbmdlciBIVUdPIEJPU1M%2FIiwibGsiOiJHaDEzYUhrZ2FYTWdhWFFnYm04Z2JHOXVaMlZ5SUdoMVoyOGdZbTl6Y3ciLCJicyI6ImMyMk92UXJDTUJSR2NiMVR4eExfN2lEVk9iTVlLb0xkS2hSMTdrOXNnaldCSmtWOUdKX09GN0ZWc0syNDNudS13NEVEekFOOVJhc3hGVHc5b3p4aHNOLUd1QTZqQ0tYQnVMS0NLeXRUNWo0Y3VpQ2UtS0ZGbFd0TXRERTlHbnlZSE1XOXVVbUxTbU9oVmM3TDFzM29sSXl2ZjRpdkQxWXczR2h1T2ozR3lxSkFmcFBHTXZlNXBDTkNzb1pvR3pvRTdNRHpTXzVaeGlycmVPcElOUEdGWTFMV0QwWTlNcXN6M29JR2JIVjkwQm04QUEiLCJpZCI6ImZjX1VOT01hYUgxSjZtc2tkVVBzTEtyZ0F3XzEifQ%3D%3D"
+    },
+    {
+      "question": "Does HUGO BOSS still exist?",
+      "type": "featured_snippet",
+      "snippet": "Today, it offers two brands: BOSS and HUGO. Together, BOSS and HUGO balance tradition and innovation, ensuring quality craftsmanship.",
+      "title": "HUGO BOSS Official Online Shop | Menswear & Womenswear",
+      "link": "https://www.hugoboss.com/us/home#:~:text=Today%2C%20it%20offers%20two%20brands,and%20innovation%2C%20ensuring%20quality%20craftsmanship.",
+      "displayed_link": "https://www.hugoboss.com › ...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiRG9lcyBIVUdPIEJPU1Mgc3RpbGwgZXhpc3Q/IiwibGsiOiJHaHBrYjJWeklHaDFaMjhnWW05emN5QnpkR2xzYkNCbGVHbHpkQSIsImJzIjoiYzIyT3ZRckNNQlJHY2IxVHh4TF83aURWT2JNWUtvTGRLaFIxN2s5c2dqV0JKa1Y5R0pfT0Y3RlZzSzI0M251LXc0RUR6QU45UmFzeEZUdzlvenhoc04tR3VBNmpDS1hCdUxLQ0t5dFQ1ajRjdWlDZS1LRkZsV3RNdERFOUdueVlITVc5dVVtTFNtT2hWYzdMMXMzb2xJeXZmNGl2RDFZdzNHaHVPajNHeXFKQWZwUEdNdmU1cENOQ3NvWm9Hem9FN01EelNfNVp4aXJyZU9wSU5QR0ZZMUxXRDBZOU1xc3ozb0lHYkhWOTBCbThBQSIsImlkIjoiZmNfVU5PTWFhSDFKNm1za2RVUHNMS3JnQXdfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiRG9lcyBIVUdPIEJPU1Mgc3RpbGwgZXhpc3Q%2FIiwibGsiOiJHaHBrYjJWeklHaDFaMjhnWW05emN5QnpkR2xzYkNCbGVHbHpkQSIsImJzIjoiYzIyT3ZRckNNQlJHY2IxVHh4TF83aURWT2JNWUtvTGRLaFIxN2s5c2dqV0JKa1Y5R0pfT0Y3RlZzSzI0M251LXc0RUR6QU45UmFzeEZUdzlvenhoc04tR3VBNmpDS1hCdUxLQ0t5dFQ1ajRjdWlDZS1LRkZsV3RNdERFOUdueVlITVc5dVVtTFNtT2hWYzdMMXMzb2xJeXZmNGl2RDFZdzNHaHVPajNHeXFKQWZwUEdNdmU1cENOQ3NvWm9Hem9FN01EelNfNVp4aXJyZU9wSU5QR0ZZMUxXRDBZOU1xc3ozb0lHYkhWOTBCbThBQSIsImlkIjoiZmNfVU5PTWFhSDFKNm1za2RVUHNMS3JnQXdfMSJ9"
+    },
+    {
+      "question": "Are BOSS and HUGO BOSS the same brand?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "No, BOSS and HUGO are two distinct but related brands under the parent company Hugo Boss, sharing the same high standards but targeting different customers with different styles: BOSS is the core, premium brand for modern elegance, while HUGO offers younger, trendier, streetwear-focused looks. Hugo Boss (now styled as HUGO BOSS) uses these two labels to cover broader market segments, with BOSS focusing on business and elevated casuals and HUGO catering to fashion-forward individuals with progressive styles.",
+          "snippet_links": [
+            {
+              "text": "Hugo Boss",
+              "link": "https://www.hugoboss.com/uk/customer-service/our-brands/our-brands/our+brands.html"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "BOSS (Core Brand)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Style: Modern, sleek, professional, and versatile, blending classic tailoring with casual and athleisure wear.",
+              "reference_indexes": [
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "snippet": "Target Audience: Broad, appealing to professionals and those seeking sophisticated, contemporary looks.",
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "snippet": "Focus: Signature tailoring, elevated essentials, and quality craftsmanship.",
+              "reference_indexes": [
+                0,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "HUGO (Youthful Brand)",
+          "reference_indexes": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Style: Edgy, urban, with cool accents, modern tailoring, and streetwear influences."
+            },
+            {
+              "snippet": "Target Audience: Trendsetters and style individualists, often younger."
+            },
+            {
+              "snippet": "Focus: Confident statements with progressive, statement-making pieces."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In Summary: Think of HUGO BOSS as the company that owns both BOSS and HUGO. The company simplified its structure, making BOSS the main refined brand and HUGO the more urban, youthful one, both rooted in the original brand's quality.",
+          "reference_indexes": [
+            2,
+            3,
+            6
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Our Brands - Hugo Boss",
+          "link": "https://www.hugoboss.com/uk/customer-service/our-brands/our-brands/our+brands.html#:~:text=What%20are%20the%20core%20HUGO,THE%20HUGO%20BOSS%20APP",
+          "snippet": "What are the core HUGO BOSS brands? BOSS and HUGO are our two main brands that are distinguished by their individual signature sty...",
+          "source": "Hugo Boss",
+          "index": 0
+        },
+        {
+          "title": "HUGO vs BOSS: Understanding the Difference",
+          "link": "https://www.underu.com/blogs/all-blogs/hugo-vs-boss-understanding-the-difference",
+          "snippet": "Sep 30, 2024",
+          "source": "UNDERU",
+          "index": 1
+        },
+        {
+          "title": "Hugo Boss - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Hugo_Boss#:~:text=Since%202017%2C%20Hugo%20Boss%20has,for%20a%20young%20target%20group.",
+          "snippet": "Since 2017, Hugo Boss has pursued a two-brand strategy, with the core brand Boss (stylized as BOSS) for upscale business and leisu...",
+          "source": "Wikipedia",
+          "index": 2
+        },
+        {
+          "title": "Are Boss and Hugo Boss the same? - Questions & Answers - 1stDibs",
+          "link": "https://www.1stdibs.com/answers/is-boss-and-hugo-boss-the-same/#:~:text=No%2C%20Boss%20and%20Hugo%20Boss,Hugo%20Boss%20apparel%20and%20accessories.",
+          "snippet": "Jan 8, 2024 — No, Boss and Hugo Boss aren't exactly the same. Hugo Boss is the name of the German luxury fashion house that founder H...",
+          "source": "1stDibs",
+          "index": 3
+        },
+        {
+          "title": "The brands of HUGO BOSS",
+          "link": "https://group.hugoboss.com/en/newsroom/stories/we-are-hugo-boss/the-brands-of-hugo-boss",
+          "source": "HUGO BOSS Group",
+          "index": 4
+        },
+        {
+          "title": "Company - HUGO BOSS Group",
+          "link": "https://group.hugoboss.com/en/company#:~:text=Two%20clear%20target%20groups%2C%20the,confident%20statements%20with%20cool%20accents.",
+          "snippet": "Two clear target groups, the same quality BOSS and HUGO: two brands with great appeal. With striking attributes, they address to d...",
+          "source": "HUGO BOSS Group",
+          "index": 5
+        },
+        {
+          "title": "The Hugo Boss Rebrand.",
+          "link": "https://www.youtube.com/watch?v=Eo0278J5TJk",
+          "snippet": "Feb 27, 2024 — what's up guys conrad here with another video and today I'd like to talk about the very well-known fashion brand Hugo ...",
+          "source": "YouTube · Conrad Solinski",
+          "index": 6
+        },
+        {
+          "title": "Brands - HUGO BOSS Group",
+          "link": "https://group.hugoboss.com/en/company/brands#:~:text=Our%20Brands,with%20cool%20and%20progressive%20looks.",
+          "snippet": "Our Brands. BOSS and HUGO are two strong brands that are clearly distinguished by their fashionable style but meet the same high s...",
+          "source": "HUGO BOSS Group",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiQXJlIEJPU1MgYW5kIEhVR08gQk9TUyB0aGUgc2FtZSBicmFuZD8iLCJsayI6ImM1TlN5U3hXU01vdkxsWkl6RXRSeUNoTno0ZndTakpTRllvVGMxTVZrb3FBRWdBIiwiYnMiOiJjMjJPdlFyQ01CUkdjYjFUeHhMXzdpRFZPYk1ZS29MZEtoUjE3azlzZ2pXQkprVjlHSl9PRjdGVnNLMjQzbnUtdzRFRHpBTjlSYXN4RlR3OW96eGhzTi1HdUE2akNLWEJ1TEtDS3l0VDVqNGN1aUNlLUtGRmxXdE10REU5R255WUhNVzl1VW1MU21PaFZjN0wxczNvbEl5dmY0aXZEMVl3M0dodU9qM0d5cUpBZnBQR012ZTVwQ05Dc29ab0d6b0U3TUR6U181WnhpcnJlT3BJTlBHRlkxTFdEMFk5TXFzejNvSUdiSFY5MEJtOEFBIiwiaWQiOiJmY19VTk9NYWFIMUo2bXNrZFVQc0xLcmdBd18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2N6UnJNVzVWWkVRNFVscDNRWE5DTVV4WFJGTXhlbEpuUjI4NVVXUm5TVVF4ZERaemVWWm9NVEIyU21wRlNqVjBRM3AxVmtOdFVXUkZTRGRGUVdsdGVXZFJRVVpXTkRRelMwcFlUM2xzVDNkNFFuQkhTRk5YU2tsbVp4SVhWVTVQVFdGaFNERktObTF6YTJSVlVITk1TM0puUVhjYUlrRktTMHhHYlV4Rk5YVk1VbXByVDBsa2R6Tk9RMjh4WDNCaFJGUlRZbWx2UlhjIiwiZmN2IjoiMyIsImVpIjoiVU5PTWFhSDFKNm1za2RVUHNMS3JnQXciLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR2gxWjI4Z1ltOXpjeEFBZlpvMFFEOCIsInF1ZXN0aW9uIjoiQXJlIEJPU1MgYW5kIEhVR08gQk9TUyB0aGUgc2FtZSBicmFuZD8iLCJsayI6ImM1TlN5U3hXU01vdkxsWkl6RXRSeUNoTno0ZndTakpTRllvVGMxTVZrb3FBRWdBIiwiYnMiOiJjMjJPdlFyQ01CUkdjYjFUeHhMXzdpRFZPYk1ZS29MZEtoUjE3azlzZ2pXQkprVjlHSl9PRjdGVnNLMjQzbnUtdzRFRHpBTjlSYXN4RlR3OW96eGhzTi1HdUE2akNLWEJ1TEtDS3l0VDVqNGN1aUNlLUtGRmxXdE10REU5R255WUhNVzl1VW1MU21PaFZjN0wxczNvbEl5dmY0aXZEMVl3M0dodU9qM0d5cUpBZnBQR012ZTVwQ05Dc29ab0d6b0U3TUR6U181WnhpcnJlT3BJTlBHRlkxTFdEMFk5TXFzejNvSUdiSFY5MEJtOEFBIiwiaWQiOiJmY19VTk9NYWFIMUo2bXNrZFVQc0xLcmdBd18xIn0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "HUGO BOSS Official Online Shop | Menswear & Womenswear",
+      "link": "https://www.hugoboss.com/us/home",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.hugoboss.com/us/home&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQFnoECBcQAQ",
+      "displayed_link": "https://www.hugoboss.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5m0bkvmwFid0nDn4_2OWtuk.png",
+      "snippet": "Discover the latest HUGO BOSS collection for men and women here in the Official Online Shop. Get inspired and shop these exclusive designs now!",
+      "snippet_highlighted_words": [
+        "HUGO BOSS",
+        "Official"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Boss",
+            "link": "https://www.hugoboss.com/home",
+            "snippet": "Discover the latest HUGO BOSS collection for men and women ..."
+          },
+          {
+            "title": "Men's Clothing",
+            "link": "https://www.hugoboss.com/us/men-clothing/",
+            "snippet": "Discover our range of men's clothing. ✓Men's designer ..."
+          },
+          {
+            "title": "Sale for Men: All Styles",
+            "link": "https://www.hugoboss.com/us/sale-men-all-styles/",
+            "snippet": "News from BOSS and HUGO. To receive newsletters and ..."
+          },
+          {
+            "title": "Work out in style",
+            "link": "https://www.hugoboss.com/us/boss/",
+            "snippet": "Discover the dashing clothes with premium designs for menand ..."
+          },
+          {
+            "title": "Your HUGO Style for him and her",
+            "link": "https://www.hugoboss.com/us/hugo/",
+            "snippet": "Receive a voucher for 10% off when you sign up to HUGO ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Discover the latest HUGO BOSS collection for men and women here in the Official Online Shop. Get inspired and shop these exclusive designs now!",
+          "source_info_link": "https://www.hugoboss.com/us/home",
+          "icon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5rSBrKlZD4cj1T4bLIqFg1nzzTfBBhiiAsJeyZzbSoTt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.hugoboss.com/us/home&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.hugoboss.com%2Fus%2Fhome",
+      "source": "Hugo Boss"
+    },
+    {
+      "position": 2,
+      "title": "HUGO BOSS UAE | Official Online Shop",
+      "link": "https://hugoboss.ae/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://hugoboss.ae/&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQFnoECEwQAQ",
+      "displayed_link": "https://hugoboss.ae",
+      "favicon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5uMEHeLQn-pIJ-J_7n8F_X8.png",
+      "snippet": "Discover the latest HUGO BOSS collection for men and women in the Official Online Shop. Shop these exclusive designs now!",
+      "snippet_highlighted_words": [
+        "HUGO BOSS",
+        "Official"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the latest HUGO BOSS collection for men and women in the Official Online Shop. Shop these exclusive designs now!",
+          "source_info_link": "https://hugoboss.ae/",
+          "icon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5uCyZw-qGdCEExnWUXWCgZ_O38PlhoMQZeMXznSQXwAi.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://hugoboss.ae/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhugoboss.ae%2F",
+      "source": "Hugo Boss UAE"
+    },
+    {
+      "position": 3,
+      "title": "HUGO (@hugo_official) • Instagram photos and videos",
+      "link": "https://www.instagram.com/hugo_official/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/hugo_official/%3Fhl%3Den&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQFnoECEgQAQ",
+      "displayed_link": "1.8M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5kh6b_QrSZCHZ0YyJG2njsY.png",
+      "snippet": "Details that do the talking. Close-up on HUGO Signature Wardrobe, where sleek tailoring meets everyday ease. Which piece is catching your eye? #HUGOYourWay.",
+      "snippet_highlighted_words": [
+        "HUGO Signature Wardrobe"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Details that do the talking. Close-up on HUGO Signature Wardrobe, where sleek tailoring meets everyday ease. Which piece is catching your eye? #HUGOYourWay.",
+          "source_info_link": "https://www.instagram.com/hugo_official/?hl=en",
+          "icon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5l3SHiVfeKjRwPB4qTLKSIimyVO8QrluTAGSNHaR3AEo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/hugo_official/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fhugo_official%2F%3Fhl%3Den",
+      "source": "Instagram · hugo_official"
+    },
+    {
+      "position": 4,
+      "title": "Hugo Boss Men's Clothing",
+      "link": "https://www.macys.com/shop/brands/hugo-boss/hugo-boss-mens-clothing?id=58084",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.macys.com/shop/brands/hugo-boss/hugo-boss-mens-clothing%3Fid%3D58084&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQFnoECE4QAQ",
+      "displayed_link": "https://www.macys.com › Brands › Hugo Boss",
+      "favicon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5mtgE1CiQZng39dOzcrjjW0.png",
+      "date": "Jan 27, 2026",
+      "snippet": "Define your style with Hugo Boss Men's Clothing. Explore sleek and contemporary apparel designed for the modern gentleman.",
+      "snippet_highlighted_words": [
+        "Explore sleek and contemporary apparel"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 51,
+            "price_to": 346,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 1200
+          },
+          "extensions": [
+            "4.5 store rating (1.2K)",
+            "$51 to $346",
+            "Store nearby (13.6 mi)",
+            "Free delivery over $49",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Define your style with Hugo Boss Men's Clothing. Explore sleek and contemporary apparel designed for the modern gentleman.",
+          "source_info_link": "https://www.macys.com/shop/brands/hugo-boss/hugo-boss-mens-clothing?id=58084",
+          "icon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5kY1wllBYc2lcq3Texxfra0k6J-ygLy98aNHRqvNhUX5.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.macys.com/shop/brands/hugo-boss/hugo-boss-mens-clothing?id=58084&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.macys.com%2Fshop%2Fbrands%2Fhugo-boss%2Fhugo-boss-mens-clothing%3Fid%3D58084",
+      "source": "Macy's"
+    },
+    {
+      "position": 5,
+      "title": "Hugo Boss",
+      "link": "https://en.wikipedia.org/wiki/Hugo_Boss",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Hugo_Boss&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQFnoECE0QAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Hugo_Boss",
+      "favicon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5laFqcsNGHR7CKIZc-sFHDs.png",
+      "snippet": "Hugo Boss AG (stylized in all caps) is a German designer fashion company headquartered in Metzingen, Baden-Württemberg, Germany. The company sells clothing, ...",
+      "snippet_highlighted_words": [
+        "is a German designer fashion company"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Hugo Boss AG (stylized in all caps) is a German designer fashion company headquartered in Metzingen, Baden-Württemberg, Germany. The company sells clothing, ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Hugo_Boss",
+          "icon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5jbh4gtLPTG7Sy5GemvVQ1PCKut9SBXBZ0vBwnN007ly.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Hugo_Boss&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FHugo_Boss",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 6,
+      "title": "HUGO BOSS | ShopSimon",
+      "link": "https://shop.simon.com/collections/store-hugo-boss",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://shop.simon.com/collections/store-hugo-boss&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQFnoECEoQAQ",
+      "displayed_link": "https://shop.simon.com › collections › store-hugo-boss",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJvIVTHMyXOQae3OQ3a1HNroMnMF0kiXPObmaQPBG6kdkXECuFFz6l&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5q4AY1lvKRmWLlHuHFF3a8o.png",
+      "snippet": "Discover HUGO BOSS on ShopSimon. Shop premium fabrics and timeless styles at huge discounts. Modern suits, polos, sneakers & more up to 50% off.",
+      "snippet_highlighted_words": [
+        "HUGO BOSS on ShopSimon"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "$4.95 delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Discover HUGO BOSS on ShopSimon. Shop premium fabrics and timeless styles at huge discounts. Modern suits, polos, sneakers & more up to 50% off.",
+          "source_info_link": "https://shop.simon.com/collections/store-hugo-boss",
+          "icon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5sfx9VZUaYkd6LUAzwcM9Hx46nliMsKFtDyTT5cuoJJQ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://shop.simon.com/collections/store-hugo-boss&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fshop.simon.com%2Fcollections%2Fstore-hugo-boss",
+      "source": "ShopSimon"
+    },
+    {
+      "position": 7,
+      "title": "Shop Boss Hugo Boss Online",
+      "link": "https://www.nordstrom.com/brands/boss-hugo-boss?srsltid=AfmBOoq9XKPDVqbRL6oHdYhpGEBGtWKGEX2Eir5k49H3h9hdVFwVzhnj",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nordstrom.com/brands/boss-hugo-boss%3Fsrsltid%3DAfmBOoq9XKPDVqbRL6oHdYhpGEBGtWKGEX2Eir5k49H3h9hdVFwVzhnj&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQFnoECFQQAQ",
+      "displayed_link": "https://www.nordstrom.com › Brands",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLaCa8KN-7q_61tg2w9hwPEYnhygtfNdC_-YFTUw&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5vlHt2zCfKVNm1AmWRvY6Dc.png",
+      "snippet": "BOSS. Page Navigation. Free Pickup. Discover shipping and pickup options near you. Set location. Category. BOSS · Men · Clothing · Shoes · Accessories · Women.",
+      "snippet_highlighted_words": [
+        "BOSS"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 45,
+            "price_to": 499,
+            "currency": "$",
+            "rating": 4.7,
+            "reviews": 824
+          },
+          "extensions": [
+            "4.7 store rating (824)",
+            "$45 to $499",
+            "Store nearby (25.9 mi)",
+            "Free delivery",
+            "Free lifetime returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "BOSS. Page Navigation. Free Pickup. Discover shipping and pickup options near you. Set location. Category. BOSS · Men · Clothing · Shoes · Accessories · Women.",
+          "source_info_link": "https://www.nordstrom.com/brands/boss-hugo-boss?srsltid=AfmBOoq9XKPDVqbRL6oHdYhpGEBGtWKGEX2Eir5k49H3h9hdVFwVzhnj",
+          "icon": "https://serpapi.com/searches/698cd34b03610aaae1e12142/images/cxoF8bR0dlcdllIL2rDT5qgeDRZdYJFhdd49Y7BT7CF5Mhh4aZ5MgrHWHgeX6rqy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nordstrom.com/brands/boss-hugo-boss?srsltid=AfmBOoq9XKPDVqbRL6oHdYhpGEBGtWKGEX2Eir5k49H3h9hdVFwVzhnj&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nordstrom.com%2Fbrands%2Fboss-hugo-boss%3Fsrsltid%3DAfmBOoq9XKPDVqbRL6oHdYhpGEBGtWKGEX2Eir5k49H3h9hdVFwVzhnj",
+      "source": "Nordstrom"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official website of hugo boss shirts",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+hugo+boss+shirts&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+hugo+boss+shirts"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of hugo boss hoodie",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+hugo+boss+hoodie&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+hugo+boss+hoodie"
+    },
+    {
+      "block_position": 1,
+      "query": "Women official website of hugo boss",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Women+official+website+of+hugo+boss&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Women+official+website+of+hugo+boss"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of hugo boss shoes",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Official+website+of+hugo+boss+shoes&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Official+website+of+hugo+boss+shoes"
+    },
+    {
+      "block_position": 1,
+      "query": "HUGO BOSS outlet online",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=HUGO+BOSS+outlet+online&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=HUGO+BOSS+outlet+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Men official website of hugo boss",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Men+official+website+of+hugo+boss&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Men+official+website+of+hugo+boss"
+    },
+    {
+      "block_position": 1,
+      "query": "Hugo movie",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Hugo+movie&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Hugo+movie"
+    },
+    {
+      "block_position": 1,
+      "query": "HUGO BOSS sale outlet",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=HUGO+BOSS+sale+outlet&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=HUGO+BOSS+sale+outlet"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Men's",
+      "link": "https://www.google.com/search?q=men's+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFQgBEgVNZW4nczoKCICjPhCBoz4wBVj5uSBgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAB6BAgWEAM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=men%27s+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Women's",
+      "link": "https://www.google.com/search?q=women's+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFwgBEgdXb21lbidzOgoIgKM-EIKjPjAFWPm5IGAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAF6BAgWEAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=women%27s+official+website+of+hugo+boss"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=official+website+of+Hugo+Boss+sale&gl=us&hl=en&shoprs=CAESBEoCGAEYBiodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyEwgGEgdPbiBzYWxlGAIiBEoCGAFY-bkgYAE&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAJ6BAgWEAU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss+sale"
+    },
+    {
+      "query": "Shirts & Tops",
+      "link": "https://www.google.com/search?q=shirts+%26+tops+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYCSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyEQgJEg1TaGlydHMgJiBUb3BzYAE&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAN6BAgWEAY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=shirts+%26+tops+official+website+of+hugo+boss"
+    },
+    {
+      "query": "T-shirt",
+      "link": "https://www.google.com/search?q=t-shirt+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFwgBEgdULXNoaXJ0OgoI9f44EPv-ODACWPm5IGAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAR6BAgWEAc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=t-shirt+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Fragrance",
+      "link": "https://www.google.com/search?q=fragrance+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYCSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyDQgJEglGcmFncmFuY2VgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAV6BAgWEAg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=fragrance+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Polo Shirt",
+      "link": "https://www.google.com/search?q=polo+shirt+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyGggBEgpQb2xvIFNoaXJ0OgoI9f44EPf-ODACWPm5IGAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAZ6BAgWEAk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=polo+shirt+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Black",
+      "link": "https://www.google.com/search?q=black+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFwgBEgVCbGFjazoMCNiM9QEQ5Yr1ATALWPm5IGAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAd6BAgWEAo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=black+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Coats & Jackets",
+      "link": "https://www.google.com/search?q=coats+%26+jackets+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYCSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyEwgJEg9Db2F0cyAmIEphY2tldHNgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAh6BAgWEAs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=coats+%26+jackets+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Sweatshirts & Hoodies",
+      "link": "https://www.google.com/search?q=sweatshirts+%26+hoodies+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYCSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyGQgJEhVTd2VhdHNoaXJ0cyAmIEhvb2RpZXNgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAl6BAgWEAw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=sweatshirts+%26+hoodies+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Pants",
+      "link": "https://www.google.com/search?q=pants+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYCSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyCQgJEgVQYW50c2AB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAp6BAgWEA0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=pants+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Get it fast",
+      "link": "https://www.google.com/search?q=official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAESDZoBCgoIEAM4AUAGSAEYFCodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyJAgUEgtHZXQgaXQgZmFzdCINmgEKCggQAzgBQAZIASoEEAEYAWAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAt6BAgWEA4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+hugo+boss"
+    },
+    {
+      "query": "Sweaters",
+      "link": "https://www.google.com/search?q=sweaters+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYCSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyDAgJEghTd2VhdGVyc2AB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKAx6BAgWEA8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=sweaters+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Hooded",
+      "link": "https://www.google.com/search?q=hooded+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyGAgBEgZIb29kZWQ6DAiMkrABEI2SsAEwA1j5uSBgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKA16BAgWEBA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=hooded+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Blue",
+      "link": "https://www.google.com/search?q=blue+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFggBEgRCbHVlOgwI2Iz1ARDmivUBMAtY-bkgYAE&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKA56BAgWEBE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=blue+official+website+of+hugo+boss"
+    },
+    {
+      "query": "White",
+      "link": "https://www.google.com/search?q=white+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFwgBEgVXaGl0ZToMCNiM9QEQoYv1ATALWPm5IGAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKA96BAgWEBI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=white+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Reviews",
+      "link": "https://www.google.com/search?q=reviews+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYEiodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyCwgSEgdSZXZpZXdzYAE&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBB6BAgWEBM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=reviews+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Navy Blue",
+      "link": "https://www.google.com/search?q=navy+blue+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyGwgBEglOYXZ5IEJsdWU6DAjYjPUBEIeM9QEwC1j5uSBgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBF6BAgWEBQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=navy+blue+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Red",
+      "link": "https://www.google.com/search?q=red+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFQgBEgNSZWQ6DAjYjPUBEOeK9QEwC1j5uSBgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBJ6BAgWEBU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=red+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Belts",
+      "link": "https://www.google.com/search?q=belts+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYCSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyCQgJEgVCZWx0c2AB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBN6BAgWEBY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=belts+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Long Sleeve",
+      "link": "https://www.google.com/search?q=long+sleeve+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyHQgBEgtMb25nIFNsZWV2ZToMCOHBnwEQ4sGfATAAWPm5IGAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBR6BAgWEBc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=long+sleeve+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYEiodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyCQgSEgVQcmljZWAB&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBV6BAgWEBg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=price+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Under $90",
+      "link": "https://www.google.com/search?q=official+website+of+Hugo+Boss+under+$90&gl=us&hl=en&shoprs=CAESDRILEQAAAAAqdZVBGAEYBSodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyIggFEglVbmRlciAkOTAYAiINEgsRAAAAACp1lUEYASoCGAFY-bkgYAE&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBZ6BAgWEBk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss+under+%2490"
+    },
+    {
+      "query": "Jeans",
+      "link": "https://www.google.com/search?q=jeans+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyFQgBEgVKZWFuczoKCPv9ORD-_TkwAlj5uSBgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBd6BAgWEBo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=jeans+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Sweater",
+      "link": "https://www.google.com/search?q=sweater+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYASodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyGAgBEgdTd2VhdGVyOgsI9f44EIrI9AEwAlj5uSBgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBh6BAgWEBs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=sweater+official+website+of+hugo+boss"
+    },
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+official+website+of+hugo+boss&gl=us&hl=en&shoprs=CAEYEiodb2ZmaWNpYWwgd2Vic2l0ZSBvZiBodWdvIGJvc3MyBwgSEgNVc2FgAQ&sa=X&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQip4GKBl6BAgWEBw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=usa+official+website+of+hugo+boss"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=10&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=10&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=20&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=30&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=40&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=50&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=60&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=70&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=80&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=official+website+of+Hugo+Boss&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=UNOMaaH1J6mskdUPsLKrgAw&start=90&sa=N&sstk=Af77f_ew2f1cEo4zmFxm_h_i_JhDWZ0wyrSJPF1VIHbV0tMH6N10zUFMtF1QnCRljT1ZDm3rOoliGgN3mQlt8tQ9m77wjVgIdlLkpw&ved=2ahUKEwih3aWbkdKSAxUpVqQEHTDZCsAQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=official+website+of+Hugo+Boss&start=90"
+    }
+  }
+}

@@ -1,0 +1,1098 @@
+{
+  "search_metadata": {
+    "id": "698cd3a0b9fc5fb6cb1956e3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/GJ3fA8ouln-KO6jDWH53HA/698cd3a0b9fc5fb6cb1956e3.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/GJ3fA8ouln-KO6jDWH53HA/698cd3a0b9fc5fb6cb1956e3.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:16 UTC",
+    "processed_at": "2026-02-11 19:08:16 UTC",
+    "google_url": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&oq=Official+product+page+for+PlayStation+5&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/GJ3fA8ouln-KO6jDWH53HA/698cd3a0b9fc5fb6cb1956e3.html",
+    "total_time_taken": 7.08
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official product page for PlayStation 5",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official product page for PlayStation 5",
+    "total_results": 185000000,
+    "time_taken_displayed": 0.51,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How to check if PlayStation 5 is original?",
+      "type": "featured_snippet",
+      "snippet": "Check the serial number: Every original PS5 comes with a unique serial number you can verify on Sony's official website. Test the DualSense controller: Original PS5 controllers have adaptive triggers, haptic feedback, and a solid grip. Learn more about choosing the right PS5 controller.",
+      "title": "How to Spot a Fake PS5- What to Look at - Bajaj Finserv",
+      "date": "Sep 5, 2025",
+      "link": "https://www.bajajfinserv.in/ways-to-spot-fake-ps5#:~:text=Check%20the%20serial%20number%3A%20Every,choosing%20the%20right%20PS5%20controller.",
+      "displayed_link": "https://www.bajajfinserv.in › ways-to-spot-fake-ps5",
+      "source_logo": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/TrhShzV4K0K7ltRiNGh98ecZ6ee921vva-WqaTvRTIs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1QzTktXRTg0VFVGb01URnpibGR1V0VnMU1XVTJSVEptZVRGMlJVcHVWelpEUkhGTVNHbHNkemxJVEY5SmMwNWhVVWxMVkdkT1RXdHNia2RhVkdabFRWSjJjbWhzZFdReUxUSmFlazFsUldKYWREbGpSek55Y2pCalFSSVhjSFJQVFdGYVdIZEtUbVZyY1hSelVESlpObFI1VVdNYUlrRktTMHhHYlVwQlprZDRXVWRrYlhObVREWTNORk4zZUhOYUxUZGxkMDVLTW1jIiwiZmN2IjoiMyIsImVpIjoicHRPTWFaWHdKTmVrcXRzUDJZNlR5UWMiLCJxYyI6IkNpZHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlIQnNZWGx6ZEdGMGFXOXVJRFVRQUgya08xSV8iLCJxdWVzdGlvbiI6IkhvdyB0byBjaGVjayBpZiBQbGF5U3RhdGlvbiA1IGlzIG9yaWdpbmFsPyIsImxrIjoiR2lsb2IzY2dkRzhnWTJobFkyc2dhV1lnY0d4aGVYTjBZWFJwYjI0Z05TQnBjeUJ2Y21sbmFXNWhiQSIsImJzIjoiYzIyUHNRckNNQlJGY2Mza3BDRmFlS3QxcTlURklRNE9qb1VPTGk0eHhpWVlrMkxTaHY2bF8tRlAyRkpFV2x6Zk9lZkNRMmNVSDIwQWI0Rkx3ZS1nYnBCcDF1U2VlV1VOcEtBYzJLY3FsR0dhNGxlY3JNbEtqb0t5RGR5X0FPMVFkSkpOZF9KU1FKYW40R1RsdlRJRlhHMHdOQ0VFaDE0bzNRaWlQVm9lclBpbGt0VUNHQVJ4Y2NvTGl0OTFFcEhGOWF0MEEwTUZiZEM4ZS01UmNRbEJhZDNPYklGYjUybUN5VXdPVU9sNk5KMThBQSIsImlkIjoiZmNfcHRPTWFaWHdKTmVrcXRzUDJZNlR5UWNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1QzTktXRTg0VFVGb01URnpibGR1V0VnMU1XVTJSVEptZVRGMlJVcHVWelpEUkhGTVNHbHNkemxJVEY5SmMwNWhVVWxMVkdkT1RXdHNia2RhVkdabFRWSjJjbWhzZFdReUxUSmFlazFsUldKYWREbGpSek55Y2pCalFSSVhjSFJQVFdGYVdIZEtUbVZyY1hSelVESlpObFI1VVdNYUlrRktTMHhHYlVwQlprZDRXVWRrYlhObVREWTNORk4zZUhOYUxUZGxkMDVLTW1jIiwiZmN2IjoiMyIsImVpIjoicHRPTWFaWHdKTmVrcXRzUDJZNlR5UWMiLCJxYyI6IkNpZHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlIQnNZWGx6ZEdGMGFXOXVJRFVRQUgya08xSV8iLCJxdWVzdGlvbiI6IkhvdyB0byBjaGVjayBpZiBQbGF5U3RhdGlvbiA1IGlzIG9yaWdpbmFsPyIsImxrIjoiR2lsb2IzY2dkRzhnWTJobFkyc2dhV1lnY0d4aGVYTjBZWFJwYjI0Z05TQnBjeUJ2Y21sbmFXNWhiQSIsImJzIjoiYzIyUHNRckNNQlJGY2Mza3BDRmFlS3QxcTlURklRNE9qb1VPTGk0eHhpWVlrMkxTaHY2bF8tRlAyRkpFV2x6Zk9lZkNRMmNVSDIwQWI0Rkx3ZS1nYnBCcDF1U2VlV1VOcEtBYzJLY3FsR0dhNGxlY3JNbEtqb0t5RGR5X0FPMVFkSkpOZF9KU1FKYW40R1RsdlRJRlhHMHdOQ0VFaDE0bzNRaWlQVm9lclBpbGt0VUNHQVJ4Y2NvTGl0OTFFcEhGOWF0MEEwTUZiZEM4ZS01UmNRbEJhZDNPYklGYjUybUN5VXdPVU9sNk5KMThBQSIsImlkIjoiZmNfcHRPTWFaWHdKTmVrcXRzUDJZNlR5UWNfMiJ9"
+    },
+    {
+      "question": "Why is the PS5 shutting down?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Your PS5 keeps turning off likely due to overheating (dusty vents, poor airflow, vertical placement), a faulty power supply (PSU), loose cables, or a software glitch; try cleaning the vents and ensuring good airflow first, then check cables and software (rebuild database, restore licenses), and as a last resort, consider a power supply issue.",
+          "snippet_highlighted_words": [
+            "overheating (dusty vents, poor airflow, vertical placement), a faulty power supply (PSU), loose cables, or a software glitch"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            5,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides an overview of the common causes and fixes for your PS5 shutting down:",
+          "video": {
+            "link": "https://www.youtube.com/shorts/nl1TEa0AW8E",
+            "thumbnail": "https://i.ytimg.com/vi/nl1TEa0AW8E/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mA4q_FUMv4dP7ghtzoVKaClsglEg",
+            "source": "How-To Authority",
+            "date": "Oct 25, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "1. Check for Overheating & Airflow (Most Common)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Clean Vents:",
+              "snippet": "Remove the side panels and use compressed air to clear dust from the fan and heatsink fins.",
+              "reference_indexes": [
+                1,
+                2,
+                10
+              ]
+            },
+            {
+              "title": "Improve Placement:",
+              "snippet": "Ensure the PS5 has ample space (especially the vents) and isn't in an enclosed cabinet.",
+              "reference_indexes": [
+                7,
+                9
+              ]
+            },
+            {
+              "title": "Orientation:",
+              "snippet": "If vertical, try placing it horizontally, as some first-gen models had issues with vertical airflow.",
+              "reference_indexes": [
+                0,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video demonstrates how to clean the internal components of your PS5:",
+          "video": {
+            "link": "https://www.youtube.com/shorts/QoUjPKcv9fM",
+            "thumbnail": "https://i.ytimg.com/vi/QoUjPKcv9fM/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kDXG63aSIbQfjbYx3PDn-T4V1N5Q",
+            "source": "Tech Commander Repairs",
+            "date": "Dec 15, 2023"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "2. Inspect Cables & Power"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Secure Connections: Ensure the power cord is firmly plugged into the console and the wall.",
+              "reference_indexes": [
+                9
+              ]
+            },
+            {
+              "snippet": "Check Cables: Inspect cables for damage; try a different outlet or cable if possible.",
+              "reference_indexes": [
+                9
+              ]
+            },
+            {
+              "snippet": "Power Supply (PSU): If cleaning doesn't work, it might be a failing internal power supply unit.",
+              "reference_indexes": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "3. Address Software Issues"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Update System: Check for system software updates in Settings > System > System Software > System Software Update.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "Clear Cache/Rebuild Database: Boot into Safe Mode (hold power button for 7 secs) and select \"Clear System Software Cache\" or \"Rebuild Database\" (this doesn't delete games).",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "snippet": "Restore Licenses: In Settings > Users and Accounts > Other, select \"Restore Licenses\".",
+              "snippet_links": [
+                {
+                  "text": "Restore Licenses",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Restore+Licenses&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQxccNegUI7gEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains how to perform a database rebuild and clear the cache in Safe Mode:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=Y6FOcKAk0Lo&t=38",
+            "thumbnail": "https://i.ytimg.com/vi/Y6FOcKAk0Lo/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3ndI1UE0YDcMHokiaQAebxcEh4hDQ",
+            "source": "Doctor Glitch",
+            "date": "May 21, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "4. Check Game-Specific Issues"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Update Games: Check for game updates or try restoring licenses for the specific game you're playing.",
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video shows you how to restore game licenses to fix potential issues:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=xXTAYMMnkgE&t=41",
+            "thumbnail": "https://i.ytimg.com/vi/xXTAYMMnkgE/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3klqUT8uYvkwVICE4FViobXX33ldQ",
+            "source": "Doctor Glitch",
+            "date": "Oct 23, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "If the Problem Continues"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "If the console shuts down without an overheat message (just cuts off), the power supply or a serious internal fault is more likely.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "snippet": "If issues persist after these steps, contact PlayStation Support, as it might require professional repair or replacement.",
+              "reference_indexes": [
+                5,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "PS5 Randomly Turning Off : r/playstation - Reddit",
+          "link": "https://www.reddit.com/r/playstation/comments/127e7go/ps5_randomly_turning_off/#:~:text=Is%20it%20standing%20vertical?,if%20it's%20hot%2C%20probably%20overheating.",
+          "snippet": "Apr 1, 2023 — Is it standing vertical? I had thr same issue while playing fortnite just click and it's off and I couldn't turn it on ...",
+          "source": "RReddit · r/playstation",
+          "index": 0
+        },
+        {
+          "title": "Why Does My PS5 Keep Turning Off Suddenly? (Easy Fix) - YouTube",
+          "link": "https://www.youtube.com/watch?v=Y6FOcKAk0Lo",
+          "snippet": "May 21, 2025 — this option will literally erase and reset all of those issues. and make your system feel like a brand new console. yo...",
+          "source": "YouTube · Doctor Glitch",
+          "index": 1
+        },
+        {
+          "title": "How to Fix PS5 Shutting Off Randomly - Many solutions!",
+          "link": "https://www.youtube.com/watch?t=7&v=R1nw6Ohg1mk",
+          "snippet": "Mar 4, 2025 — and it does not even give you a warning sometimes it gives you but sometimes not what should you do well I'll show you ...",
+          "source": "YouTube · Tricks Tips Fix",
+          "index": 2
+        },
+        {
+          "title": "How To Fix PS5 Keeps Turning Off By Itself - Step By Step",
+          "link": "https://www.youtube.com/watch?v=9b-yN_6vbgA",
+          "snippet": "Dec 26, 2025 — in this video we'll show you how to fix your PS5 turning off by itself if you find this useful then please consider su...",
+          "source": "YouTube · GuideRealm",
+          "index": 3
+        },
+        {
+          "title": "Fix PS5 Turning off by Itself instantly!",
+          "link": "https://www.youtube.com/watch?t=22&v=xXTAYMMnkgE",
+          "snippet": "Oct 23, 2024 — experience there are three primary reasons as to why your PS5 might be crashing or turning off abruptly. i'm going to ...",
+          "source": "YouTube · Doctor Glitch",
+          "index": 4
+        },
+        {
+          "title": "My ps5 recently started just randomly shutting off randomly. Any ideas?",
+          "link": "https://www.facebook.com/groups/503950066450377/posts/3166781086833915/#:~:text=Nino%20Figueroa,Robert%20Borchert",
+          "snippet": "Aug 23, 2025 — Nino Figueroa. Open it & clean it. 6mo. 5. Anonymous participant 649. Mine did this and there was something wrong with...",
+          "source": "Facebook · PS5 Gamers",
+          "index": 5
+        },
+        {
+          "title": "My ps5 randomly turns off, like if I pulled a plug. Is it due to ... - Reddit",
+          "link": "https://www.reddit.com/r/playstation/comments/1k7gxj3/my_ps5_randomly_turns_off_like_if_i_pulled_a_plug/#:~:text=Random%20shutoff%20means%20PSU%20overheating,in%20dust%20preventing%20air%20flow.",
+          "snippet": "Apr 25, 2025 — Random shutoff means PSU overheating (or PSU failure but most likely overheating since it happened only a couple time)",
+          "source": "Reddit",
+          "index": 6
+        },
+        {
+          "title": "YouTube",
+          "link": "https://www.youtube.com/watch?v=4K16RmKXHqc",
+          "snippet": "Oct 28, 2025 — this video will show you how to fix your PS5 turning off by itself while playing games if you find this useful then pl...",
+          "source": "YouTube · GuideRealm",
+          "index": 7
+        },
+        {
+          "title": "Why is my PS5 shutting off randomly during gameplay? - Facebook",
+          "link": "https://www.facebook.com/groups/175495137765782/posts/1054292969885990/#:~:text=Are%20you%20using%20it%20vertically,replaced%20if%20that's%20the%20issue.",
+          "snippet": "May 31, 2025 — Are you using it vertically or horizontally? There's an issues with 1st gen PS5 when sitting vertically they overheat ...",
+          "source": "Facebook",
+          "index": 8
+        },
+        {
+          "title": "PS5 turning off by itself? Here's why & how to fix | Asurion",
+          "link": "https://www.asurion.com/connect/tech-tips/how-to-fix-ps5-turning-off-by-itself/#:~:text=Check%20your%20cables%20and%20power,to%20your%20games%20even%20faster.",
+          "snippet": "Check your cables and power supply. A problem with your PlayStation's cables can cause the console to shut off in the middle of a ...",
+          "source": "Asurion",
+          "index": 9
+        },
+        {
+          "title": "Is your PS5 randomly shutting off? Here's how I fixed my PS5 in a few ...",
+          "link": "https://www.laptopmag.com/how-to/ps5-randomly-shutting-off-heres-how-to-fix-it#:~:text=testing%20and%20reviews-,How%20to%20clean%20your%20PS5,it%20right%20the%20first%20time.",
+          "snippet": "Jun 3, 2025 — How to clean your PS5. If your PS5 is shutting down during gameplay, especially while running graphics-heavy AAA titles...",
+          "source": "Laptop Mag",
+          "index": 10
+        },
+        {
+          "title": "PS5 Turning Off Randomly? Here’s the Real Fix You Need! - YouTube",
+          "link": "https://www.youtube.com/watch?v=FpYLmCrJSzg#:~:text=This%20issue%20can%20come%20from,in%20favor%20of%20fair%20use.",
+          "snippet": "Nov 25, 2025 — This issue can come from overheating, loose power cables, incorrect power settings, or a failing power supply — but do...",
+          "source": "YouTube",
+          "index": 11
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1QzTktXRTg0VFVGb01URnpibGR1V0VnMU1XVTJSVEptZVRGMlJVcHVWelpEUkhGTVNHbHNkemxJVEY5SmMwNWhVVWxMVkdkT1RXdHNia2RhVkdabFRWSjJjbWhzZFdReUxUSmFlazFsUldKYWREbGpSek55Y2pCalFSSVhjSFJQVFdGYVdIZEtUbVZyY1hSelVESlpObFI1VVdNYUlrRktTMHhHYlVwQlprZDRXVWRrYlhObVREWTNORk4zZUhOYUxUZGxkMDVLTW1jIiwiZmN2IjoiMyIsImVpIjoicHRPTWFaWHdKTmVrcXRzUDJZNlR5UWMiLCJxYyI6IkNpZHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlIQnNZWGx6ZEdGMGFXOXVJRFVRQUgya08xSV8iLCJxdWVzdGlvbiI6IldoeSBpcyB0aGUgUFM1IHNodXR0aW5nIGRvd24/IiwibGsiOiJHaGgzYUhrZ2FYTWdjSE0xSUhOb2RYUjBhVzVuSUdSdmQyNCIsImJzIjoiYzIyUHNRckNNQlJGY2Mza3BDRmFlS3QxcTlURklRNE9qb1VPTGk0eHhpWVlrMkxTaHY2bF8tRlAyRkpFV2x6Zk9lZkNRMmNVSDIwQWI0Rkx3ZS1nYnBCcDF1U2VlV1VOcEtBYzJLY3FsR0dhNGxlY3JNbEtqb0t5RGR5X0FPMVFkSkpOZF9KU1FKYW40R1RsdlRJRlhHMHdOQ0VFaDE0bzNRaWlQVm9lclBpbGt0VUNHQVJ4Y2NvTGl0OTFFcEhGOWF0MEEwTUZiZEM4ZS01UmNRbEJhZDNPYklGYjUybUN5VXdPVU9sNk5KMThBQSIsImlkIjoiZmNfcHRPTWFaWHdKTmVrcXRzUDJZNlR5UWNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1QzTktXRTg0VFVGb01URnpibGR1V0VnMU1XVTJSVEptZVRGMlJVcHVWelpEUkhGTVNHbHNkemxJVEY5SmMwNWhVVWxMVkdkT1RXdHNia2RhVkdabFRWSjJjbWhzZFdReUxUSmFlazFsUldKYWREbGpSek55Y2pCalFSSVhjSFJQVFdGYVdIZEtUbVZyY1hSelVESlpObFI1VVdNYUlrRktTMHhHYlVwQlprZDRXVWRrYlhObVREWTNORk4zZUhOYUxUZGxkMDVLTW1jIiwiZmN2IjoiMyIsImVpIjoicHRPTWFaWHdKTmVrcXRzUDJZNlR5UWMiLCJxYyI6IkNpZHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlIQnNZWGx6ZEdGMGFXOXVJRFVRQUgya08xSV8iLCJxdWVzdGlvbiI6IldoeSBpcyB0aGUgUFM1IHNodXR0aW5nIGRvd24%2FIiwibGsiOiJHaGgzYUhrZ2FYTWdjSE0xSUhOb2RYUjBhVzVuSUdSdmQyNCIsImJzIjoiYzIyUHNRckNNQlJGY2Mza3BDRmFlS3QxcTlURklRNE9qb1VPTGk0eHhpWVlrMkxTaHY2bF8tRlAyRkpFV2x6Zk9lZkNRMmNVSDIwQWI0Rkx3ZS1nYnBCcDF1U2VlV1VOcEtBYzJLY3FsR0dhNGxlY3JNbEtqb0t5RGR5X0FPMVFkSkpOZF9KU1FKYW40R1RsdlRJRlhHMHdOQ0VFaDE0bzNRaWlQVm9lclBpbGt0VUNHQVJ4Y2NvTGl0OTFFcEhGOWF0MEEwTUZiZEM4ZS01UmNRbEJhZDNPYklGYjUybUN5VXdPVU9sNk5KMThBQSIsImlkIjoiZmNfcHRPTWFaWHdKTmVrcXRzUDJZNlR5UWNfMiJ9"
+    },
+    {
+      "question": "Does the PS5 have a website?",
+      "type": "featured_snippet",
+      "snippet": "So the first thing that you want to do is head over to settings. Go to system. And then scroll all the way down to web browser. And make sure to allow cookies. And enable JavaScript as this is",
+      "title": "Where is the Web Browser on PS5? It's Right here… - YouTube",
+      "link": "https://www.youtube.com/watch?v=DfS50Sq_BhA",
+      "displayed_link": "https://www.youtube.com · Doctor Glitch",
+      "source_logo": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/TrhShzV4K0K7ltRiNGh98d26WT33GU9GXmTx4_FvJPI.png",
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUlDQ3FJQ1FVMXVNeTE1VkRSc00zUkZWbVpEZFdJdE9YbEdOamt6VVVsSk1XcDJiVjlvU25WaFJYSnVaelYyVEdaamRXTmFhMVY1Um1kaVNsaFdaa2RzVG1KalJGSjFVM1ZVZUdSclRYVmpSbW8zV2xCZlZVdEJhVUpIUVhSWFVEVk1aWGc0ZGpGV1pGZElhMUJ1UjBaUVZtRjRURlZrZDFaWk5VOVljREIxWVhOS0xURjJiVkpoT0dSaVpGVklSMHN5YlZKNFluWlBOVmcxZEZCRGQyaFVVRGh2TkVkeFJWZG1ia3BLYlhFM1JqSTJaVTAwU1hsUFpqY3dXa0kwTW5KYVJIRlVZMjFmTXpoVU5YaGxlbkpoY3pCNlJFOUJPWGRaYm5ZNU9XcHNlWEpYVjBwSGJsOUJkV1JoUldNMlltWTVVRUpvVEUxYU0ydHdNMVI2WnpBM1dYa3hZMlEwTkdoM1JXcE9TMlJuY25wSU1qTjBTa1p3WkZGQmNGSTBaRlZyWmtReWJtY1NGM0IwVDAxaFdsaDNTazVsYTNGMGMxQXlXVFpVZVZGakdpSkJTa3RNUm0xS1FVOUJaSEZxVEdJeWMwcGpYMFoxTW10WlJGOHRUMXBVWDBsbiIsImZjdiI6IjMiLCJlaSI6InB0T01hWlh3Sk5la3F0c1AyWTZUeVFjIiwicWMiOiJDaWR2Wm1acFkybGhiQ0J3Y205a2RXTjBJSEJoWjJVZ1ptOXlJSEJzWVhsemRHRjBhVzl1SURVUUFIMmtPMUlfIiwicXVlc3Rpb24iOiJEb2VzIHRoZSBQUzUgaGF2ZSBhIHdlYnNpdGU/IiwibGsiOiJHaHRrYjJWeklIUm9aU0J3Y3pVZ2FHRjJaU0JoSUhkbFluTnBkR1UiLCJicyI6ImMyMlBzUXJDTUJSRmNjM2twQ0ZhZUt0MXE5VEZJUTRPam9VT0xpNHh4aVlZazJMU2h2NmxfLUZQMkZKRVdsemZPZWZDUTJjVUgyMEFiNEZMd2UtZ2JwQnAxdVNlZVdVTnBLQWMyS2NxbEdHYTRsZWNyTWxLam9LeURkeV9BTzFRZEpKTmRfSlNRSmFuNEdUbHZUSUZYRzB3TkNFRWgxNG8zUWlpUFZvZXJQaWxrdFVDR0FSeGNjb0xpdDkxRXBIRjlhdDBBME1GYmRDOGUtNVJjUWxCYWQzT2JJRmI1Mm1DeVV3T1VPbDZOSjE4QUEiLCJpZCI6ImZjX3B0T01hWlh3Sk5la3F0c1AyWTZUeVFjXzMifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUlDQ3FJQ1FVMXVNeTE1VkRSc00zUkZWbVpEZFdJdE9YbEdOamt6VVVsSk1XcDJiVjlvU25WaFJYSnVaelYyVEdaamRXTmFhMVY1Um1kaVNsaFdaa2RzVG1KalJGSjFVM1ZVZUdSclRYVmpSbW8zV2xCZlZVdEJhVUpIUVhSWFVEVk1aWGc0ZGpGV1pGZElhMUJ1UjBaUVZtRjRURlZrZDFaWk5VOVljREIxWVhOS0xURjJiVkpoT0dSaVpGVklSMHN5YlZKNFluWlBOVmcxZEZCRGQyaFVVRGh2TkVkeFJWZG1ia3BLYlhFM1JqSTJaVTAwU1hsUFpqY3dXa0kwTW5KYVJIRlVZMjFmTXpoVU5YaGxlbkpoY3pCNlJFOUJPWGRaYm5ZNU9XcHNlWEpYVjBwSGJsOUJkV1JoUldNMlltWTVVRUpvVEUxYU0ydHdNMVI2WnpBM1dYa3hZMlEwTkdoM1JXcE9TMlJuY25wSU1qTjBTa1p3WkZGQmNGSTBaRlZyWmtReWJtY1NGM0IwVDAxaFdsaDNTazVsYTNGMGMxQXlXVFpVZVZGakdpSkJTa3RNUm0xS1FVOUJaSEZxVEdJeWMwcGpYMFoxTW10WlJGOHRUMXBVWDBsbiIsImZjdiI6IjMiLCJlaSI6InB0T01hWlh3Sk5la3F0c1AyWTZUeVFjIiwicWMiOiJDaWR2Wm1acFkybGhiQ0J3Y205a2RXTjBJSEJoWjJVZ1ptOXlJSEJzWVhsemRHRjBhVzl1SURVUUFIMmtPMUlfIiwicXVlc3Rpb24iOiJEb2VzIHRoZSBQUzUgaGF2ZSBhIHdlYnNpdGU%2FIiwibGsiOiJHaHRrYjJWeklIUm9aU0J3Y3pVZ2FHRjJaU0JoSUhkbFluTnBkR1UiLCJicyI6ImMyMlBzUXJDTUJSRmNjM2twQ0ZhZUt0MXE5VEZJUTRPam9VT0xpNHh4aVlZazJMU2h2NmxfLUZQMkZKRVdsemZPZWZDUTJjVUgyMEFiNEZMd2UtZ2JwQnAxdVNlZVdVTnBLQWMyS2NxbEdHYTRsZWNyTWxLam9LeURkeV9BTzFRZEpKTmRfSlNRSmFuNEdUbHZUSUZYRzB3TkNFRWgxNG8zUWlpUFZvZXJQaWxrdFVDR0FSeGNjb0xpdDkxRXBIRjlhdDBBME1GYmRDOGUtNVJjUWxCYWQzT2JJRmI1Mm1DeVV3T1VPbDZOSjE4QUEiLCJpZCI6ImZjX3B0T01hWlh3Sk5la3F0c1AyWTZUeVFjXzMifQ%3D%3D"
+    },
+    {
+      "question": "How much will PS6 cost?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "While no official price is set, rumors and speculation suggest the PlayStation 6 could range from around $600 to over $700, with some predictions placing it higher, potentially near $1,000, but with a strong possibility of a cheaper digital model or competitive pricing against the next Xbox, with some leaks pointing to a $600-700 range for disc/digital versions. Sony aims to balance powerful hardware with affordability, possibly mirroring the PS4's strategy of selling at a loss initially.",
+          "snippet_highlighted_words": [
+            "$600 to over $700"
+          ],
+          "reference_indexes": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Price Speculation Ranges:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Lower End: Around $500-$600 for a digital model.",
+              "reference_indexes": [
+                1,
+                3,
+                8
+              ]
+            },
+            {
+              "snippet": "Mid-Range: $600-$700, possibly with separate prices for digital (around $600) and disc versions (around $700).",
+              "reference_indexes": [
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "snippet": "Higher End: Some forecasts mention prices exceeding $700 or even reaching $1,000, driven by component costs.",
+              "reference_indexes": [
+                0,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Factors Influencing Price:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Component Costs: Rising prices for RAM and other parts could push costs up.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "Competition: Sony might price aggressively against the next Xbox to maintain market share.",
+              "reference_indexes": [
+                6,
+                8
+              ]
+            },
+            {
+              "snippet": "Sony's Strategy: They could aim for a consumer-friendly price, potentially taking initial losses as they did with the PS4.",
+              "reference_indexes": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Takeaway: Expect a competitive price point, likely starting around the current PS5 Pro's price, with potential digital-only options to keep costs down, but inflation and hardware demands might push prices higher than initial expectations.",
+          "reference_indexes": [
+            3,
+            8,
+            9
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "PS6 could COST $1000?! Will this SCREW GAMERS?",
+          "link": "https://www.youtube.com/watch?v=riaVyNhhYA8",
+          "snippet": "Oct 8, 2025 — hey there gamers dreamcast guy here and today we're talking about a question that actually kind of makes me afraid. bec...",
+          "source": "YouTube · DreamcastGuy",
+          "index": 0
+        },
+        {
+          "title": "According to rumors PS6 will be Great Value at around $500. - Reddit",
+          "link": "https://www.reddit.com/r/ps6/comments/1oal499/according_to_rumors_ps6_will_be_great_value_at/",
+          "snippet": "Oct 19, 2025 — According to rumors PS6 will be Great Value at around $500.",
+          "source": "Reddit",
+          "index": 1
+        },
+        {
+          "title": "PS6 Expected To Cost At Least $600 At Launch, Says Financial Analyst",
+          "link": "https://www.reddit.com/r/gamingnews/comments/1prhcix/ps6_expected_to_cost_at_least_600_at_launch_says/#:~:text=The%20PS6%20will%20be%20$600,Every%20Xbox%20Console%20Ever%20Released",
+          "snippet": "Dec 20, 2025 — The PS6 will be $600 (without disc drive) and $700 (with disc drive) (speculation) 22. 92. r/LastStandMedia. • 6mo ago...",
+          "source": "RReddit · r/gamingnews",
+          "index": 2
+        },
+        {
+          "title": "PS6 Delay Coming Because Of RAM Prices? Everyone Seems OK With ...",
+          "link": "https://www.youtube.com/watch?t=355&v=RbIikbCf56Q",
+          "snippet": "Dec 30, 2025 — that has always been the benefit. of consoles. so the weird push. and pull here is that Sony despite what we're expect...",
+          "source": "YouTube · Mystic",
+          "index": 3
+        },
+        {
+          "title": "The PS6 Will Cost $1200 And YOU Will Buy it Because.. - YouTube",
+          "link": "https://www.youtube.com/watch?v=-gES4HmMxDA",
+          "snippet": "Dec 4, 2025 — and yet even at 1,00 to,200 the PS6. will still undercut the PC equivalent by a mile that's the wild part people will c...",
+          "source": "YouTube · Daily HUBRANX",
+          "index": 4
+        },
+        {
+          "title": "The PS6 will be $600 (without disc drive) and $700 (with ... - Reddit",
+          "link": "https://www.reddit.com/r/ps6/comments/1o5oi08/the_ps6_will_be_600_without_disc_drive_and_700/",
+          "snippet": "Oct 13, 2025 — * ArgumentAny4365. • 4mo ago. PS6 will absolutely have a $500 option, because 80% of consumers won't pay more than th...",
+          "source": "Reddit",
+          "index": 5
+        },
+        {
+          "title": "PS6 Price Leak Reveals It's Much Cheaper Than Next-Gen Xbox ...",
+          "link": "https://www.vice.com/en/article/ps6-price-leak-reveals-its-much-cheaper-than-next-gen-xbox-console/#:~:text=Videos%20by%20VICE,$1200%20is%20my%20guess.%E2%80%9D",
+          "snippet": "Oct 22, 2025 — Videos by VICE. Prolific tech insider KeplerL2 recently revealed what he thinks will be the final pricing between the ...",
+          "source": "VICE",
+          "index": 6
+        },
+        {
+          "title": "PS6 to cost half the price of the very premium next gen Xbox - TweakTown",
+          "link": "https://www.tweaktown.com/news/108432/ps6-to-cost-half-the-price-of-the-very-premium-next-gen-xbox/index.html#:~:text=TL;DR:%20The%20PlayStation%206,priced%20console%20at%20approximately%20$600.",
+          "snippet": "Oct 22, 2025 — TL;DR: The PlayStation 6, expected in 2027, will be less powerful but significantly more affordable than Microsoft's n...",
+          "source": "TweakTown",
+          "index": 7
+        },
+        {
+          "title": "PS6 Price Could Be Expensive Due to Xbox, Claims Leak",
+          "link": "https://www.playstationlifestyle.net/2025/10/16/ps6-price-expensive-due-to-xbox/#:~:text=%E2%80%9CI'm%20more%20concerned%20with,Learning%20tech%20in%20video%20games.&text=Michael%20writes%20about%20video%20games,watch%20the%20Chicago%20Bulls%20lose.",
+          "snippet": "Oct 16, 2025 — “I'm more concerned with the fact that the Xbox Series X is $800 and that the Xbox handheld is $1,000. Like that's wha...",
+          "source": "PlayStation LifeStyle",
+          "index": 8
+        },
+        {
+          "title": "Sony PS6 release date, design, specs, price | Croma Unboxed",
+          "link": "https://www.croma.com/unboxed/sony-ps6-release-date-design-price#:~:text=What%20will%20be%20the%20PS6,making%20it%20accessible%20for%20many.&text=As%20for%20the%20availability%2C%20the,by%20other%20regions%2C%20including%20India.",
+          "snippet": "10 hours ago — What will be the PS6 price? Sony is reportedly aiming to keep the PS6 price lower than the PS5 Pro's $699 (about Rs 63...",
+          "source": "Croma",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUlDQ3FJQ1FVMXVNeTE1VkRSc00zUkZWbVpEZFdJdE9YbEdOamt6VVVsSk1XcDJiVjlvU25WaFJYSnVaelYyVEdaamRXTmFhMVY1Um1kaVNsaFdaa2RzVG1KalJGSjFVM1ZVZUdSclRYVmpSbW8zV2xCZlZVdEJhVUpIUVhSWFVEVk1aWGc0ZGpGV1pGZElhMUJ1UjBaUVZtRjRURlZrZDFaWk5VOVljREIxWVhOS0xURjJiVkpoT0dSaVpGVklSMHN5YlZKNFluWlBOVmcxZEZCRGQyaFVVRGh2TkVkeFJWZG1ia3BLYlhFM1JqSTJaVTAwU1hsUFpqY3dXa0kwTW5KYVJIRlVZMjFmTXpoVU5YaGxlbkpoY3pCNlJFOUJPWGRaYm5ZNU9XcHNlWEpYVjBwSGJsOUJkV1JoUldNMlltWTVVRUpvVEUxYU0ydHdNMVI2WnpBM1dYa3hZMlEwTkdoM1JXcE9TMlJuY25wSU1qTjBTa1p3WkZGQmNGSTBaRlZyWmtReWJtY1NGM0IwVDAxaFdsaDNTazVsYTNGMGMxQXlXVFpVZVZGakdpSkJTa3RNUm0xS1FVOUJaSEZxVEdJeWMwcGpYMFoxTW10WlJGOHRUMXBVWDBsbiIsImZjdiI6IjMiLCJlaSI6InB0T01hWlh3Sk5la3F0c1AyWTZUeVFjIiwicWMiOiJDaWR2Wm1acFkybGhiQ0J3Y205a2RXTjBJSEJoWjJVZ1ptOXlJSEJzWVhsemRHRjBhVzl1SURVUUFIMmtPMUlfIiwicXVlc3Rpb24iOiJIb3cgbXVjaCB3aWxsIFBTNiBjb3N0PyIsImxrIjoiR2hab2IzY2diWFZqYUNCM2FXeHNJSEJ6TmlCamIzTjAiLCJicyI6ImMyMlBzUXJDTUJSRmNjM2twQ0ZhZUt0MXE5VEZJUTRPam9VT0xpNHh4aVlZazJMU2h2NmxfLUZQMkZKRVdsemZPZWZDUTJjVUgyMEFiNEZMd2UtZ2JwQnAxdVNlZVdVTnBLQWMyS2NxbEdHYTRsZWNyTWxLam9LeURkeV9BTzFRZEpKTmRfSlNRSmFuNEdUbHZUSUZYRzB3TkNFRWgxNG8zUWlpUFZvZXJQaWxrdFVDR0FSeGNjb0xpdDkxRXBIRjlhdDBBME1GYmRDOGUtNVJjUWxCYWQzT2JJRmI1Mm1DeVV3T1VPbDZOSjE4QUEiLCJpZCI6ImZjX3B0T01hWlh3Sk5la3F0c1AyWTZUeVFjXzMifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIyNjc5IiwiZmMiOiJFdUlDQ3FJQ1FVMXVNeTE1VkRSc00zUkZWbVpEZFdJdE9YbEdOamt6VVVsSk1XcDJiVjlvU25WaFJYSnVaelYyVEdaamRXTmFhMVY1Um1kaVNsaFdaa2RzVG1KalJGSjFVM1ZVZUdSclRYVmpSbW8zV2xCZlZVdEJhVUpIUVhSWFVEVk1aWGc0ZGpGV1pGZElhMUJ1UjBaUVZtRjRURlZrZDFaWk5VOVljREIxWVhOS0xURjJiVkpoT0dSaVpGVklSMHN5YlZKNFluWlBOVmcxZEZCRGQyaFVVRGh2TkVkeFJWZG1ia3BLYlhFM1JqSTJaVTAwU1hsUFpqY3dXa0kwTW5KYVJIRlVZMjFmTXpoVU5YaGxlbkpoY3pCNlJFOUJPWGRaYm5ZNU9XcHNlWEpYVjBwSGJsOUJkV1JoUldNMlltWTVVRUpvVEUxYU0ydHdNMVI2WnpBM1dYa3hZMlEwTkdoM1JXcE9TMlJuY25wSU1qTjBTa1p3WkZGQmNGSTBaRlZyWmtReWJtY1NGM0IwVDAxaFdsaDNTazVsYTNGMGMxQXlXVFpVZVZGakdpSkJTa3RNUm0xS1FVOUJaSEZxVEdJeWMwcGpYMFoxTW10WlJGOHRUMXBVWDBsbiIsImZjdiI6IjMiLCJlaSI6InB0T01hWlh3Sk5la3F0c1AyWTZUeVFjIiwicWMiOiJDaWR2Wm1acFkybGhiQ0J3Y205a2RXTjBJSEJoWjJVZ1ptOXlJSEJzWVhsemRHRjBhVzl1SURVUUFIMmtPMUlfIiwicXVlc3Rpb24iOiJIb3cgbXVjaCB3aWxsIFBTNiBjb3N0PyIsImxrIjoiR2hab2IzY2diWFZqYUNCM2FXeHNJSEJ6TmlCamIzTjAiLCJicyI6ImMyMlBzUXJDTUJSRmNjM2twQ0ZhZUt0MXE5VEZJUTRPam9VT0xpNHh4aVlZazJMU2h2NmxfLUZQMkZKRVdsemZPZWZDUTJjVUgyMEFiNEZMd2UtZ2JwQnAxdVNlZVdVTnBLQWMyS2NxbEdHYTRsZWNyTWxLam9LeURkeV9BTzFRZEpKTmRfSlNRSmFuNEdUbHZUSUZYRzB3TkNFRWgxNG8zUWlpUFZvZXJQaWxrdFVDR0FSeGNjb0xpdDkxRXBIRjlhdDBBME1GYmRDOGUtNVJjUWxCYWQzT2JJRmI1Mm1DeVV3T1VPbDZOSjE4QUEiLCJpZCI6ImZjX3B0T01hWlh3Sk5la3F0c1AyWTZUeVFjXzMifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "PlayStation®5 | Play Has No Limits",
+      "link": "https://www.playstation.com/en-us/ps5/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.playstation.com/en-us/ps5/&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECBsQAQ",
+      "displayed_link": "https://www.playstation.com › en-us",
+      "thumbnail": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXh0txVKd9iwDkxN4475sUig.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXjcKnXjfvz3KPNu53xhSqbE.png",
+      "snippet": "Everything you need to know about the PlayStation®5 console and PlayStation®5 Digital Edition with a new PS5 slim design. The best PS5 games, ...",
+      "snippet_highlighted_words": [
+        "PlayStation®5 console and PlayStation®5 Digital Edition"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Everything you need to know about the PlayStation®5 console and PlayStation®5 Digital Edition with a new PS5 slim design. The best PS5 games, ...",
+          "source_info_link": "https://www.playstation.com/en-us/ps5/",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXg4CcwDOQboUnpsPX07znkDcC18Fn-0kjbnoRkrN-Mch.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.playstation.com/en-us/ps5/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.playstation.com%2Fen-us%2Fps5%2F",
+      "source": "PlayStation"
+    },
+    {
+      "position": 2,
+      "title": "PlayStation 5 | Buy a PS5 console, PS5 Digital Edition or ...",
+      "link": "https://www.playstation.com/en-us/ps5/buy-now/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.playstation.com/en-us/ps5/buy-now/&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECBwQAQ",
+      "displayed_link": "https://www.playstation.com › en-us › buy-now",
+      "thumbnail": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXpW8GGWaqBT09fUs87-AOZw.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXnyR_5-HXKfmj31i3DFusu8.png",
+      "snippet": "Buy a PlayStation 5 console, PS5 Digital Edition or PS5 Pro from an online retailer, or find a software bundle with your favourite new game.",
+      "snippet_highlighted_words": [
+        "PlayStation 5 console"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Buy a PlayStation 5 console, PS5 Digital Edition or PS5 Pro from an online retailer, or find a software bundle with your favourite new game.",
+          "source_info_link": "https://www.playstation.com/en-us/ps5/buy-now/",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXiHL34QFfB0jr3z0mqZcItbSNaPJWfuH-pY6IuKsigvU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.playstation.com/en-us/ps5/buy-now/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.playstation.com%2Fen-us%2Fps5%2Fbuy-now%2F",
+      "source": "PlayStation"
+    },
+    {
+      "position": 3,
+      "title": "Buy PS5 Consoles",
+      "link": "https://direct.playstation.com/en-us/hardware/ps5",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://direct.playstation.com/en-us/hardware/ps5&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECB8QAQ",
+      "displayed_link": "https://direct.playstation.com › en-us › hardware",
+      "thumbnail": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXhVdc4llCI5ZitZRHM1Zrws.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXt3MW8KKbB1GYPxhdkLtnUk.png",
+      "snippet": "Shop PS5® consoles ; PlayStation®5 Pro Console - 2 TB · 749 ; PlayStation®5 Digital Edition Console - 825 GB · 499 ; PlayStation®5 Console - 1 TB · 549 ; Certified ...",
+      "snippet_highlighted_words": [
+        "PlayStation®5 Pro Console - 2 TB · 749"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 399,
+            "price_to": 599,
+            "currency": "$"
+          },
+          "extensions": [
+            "4.4 store rating (15K)",
+            "$399 to $599",
+            "Free delivery"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop PS5® consoles ; PlayStation®5 Pro Console - 2 TB · 749 ; PlayStation®5 Digital Edition Console - 825 GB · 499 ; PlayStation®5 Console - 1 TB · 549 ; Certified ...",
+          "source_info_link": "https://direct.playstation.com/en-us/hardware/ps5",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXlv2XGZpvddLDM8tY36V2sEmV6m2X8-EY45mgv-S1zHb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://direct.playstation.com/en-us/hardware/ps5&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdirect.playstation.com%2Fen-us%2Fhardware%2Fps5",
+      "source": "PlayStation Direct"
+    },
+    {
+      "position": 4,
+      "title": "PlayStation® Official Site: Consoles, Games, Accessories ...",
+      "link": "https://www.playstation.com/en-us/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.playstation.com/en-us/&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECCEQAQ",
+      "displayed_link": "https://www.playstation.com › en-us",
+      "thumbnail": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXusfgEmmxN4z37tqVPNQ7RA.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXnl1XZ7TdVQq7JXDUwTkPng.png",
+      "snippet": "PlayStation 5 Console. Experience an all-new generation of incredible PlayStation games. Find out more · Buy now. PS5. Discover all PS5 consoles and ...",
+      "snippet_highlighted_words": [
+        "PlayStation 5 Console"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PlayStation 5 Console. Experience an all-new generation of incredible PlayStation games. Find out more · Buy now. PS5. Discover all PS5 consoles and ...",
+          "source_info_link": "https://www.playstation.com/en-us/",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXlCytSnEOouRUKOt22ImmVfNC_aQhWFyXklNhM5CUG9m.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.playstation.com/en-us/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.playstation.com%2Fen-us%2F",
+      "source": "PlayStation"
+    },
+    {
+      "position": 5,
+      "title": "Shop Directly From PlayStation",
+      "link": "https://direct.playstation.com/en-us",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://direct.playstation.com/en-us&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECCQQAQ",
+      "displayed_link": "https://direct.playstation.com › en-us",
+      "thumbnail": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXh5EG9xquPmA82y0-munCZU.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXm56X6FmLp1AIWBo_oUqlzc.png",
+      "date": "2 days ago",
+      "snippet": "Order your new Sony PlayStation console or accessories directly from PlayStation. Browse PS5 and PS4 consoles, accessories, and games.",
+      "snippet_highlighted_words": [
+        "PlayStation",
+        "PlayStation",
+        "PS4"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 57,
+            "price_to": 599,
+            "currency": "$"
+          },
+          "extensions": [
+            "$57 to $599",
+            "Free delivery"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Order your new Sony PlayStation console or accessories directly from PlayStation. Browse PS5 and PS4 consoles, accessories, and games.",
+          "source_info_link": "https://direct.playstation.com/en-us",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXpeAaMhnuCLRCyaZSAR93MG3L2tvJGfFlRSkfaAWxdZc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://direct.playstation.com/en-us&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdirect.playstation.com%2Fen-us",
+      "source": "PlayStation Direct"
+    },
+    {
+      "position": 6,
+      "title": "Official PlayStation™Store US",
+      "link": "https://store.playstation.com/en-us/pages/ps5",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://store.playstation.com/en-us/pages/ps5&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECBYQAQ",
+      "displayed_link": "https://store.playstation.com › en-us › pages",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXsW2h7GhjdNezk6WvqFTi2A.png",
+      "snippet": "Games. Games. PS5 · PS4 · PS VR2 · PC · PS Plus · Browse by genre · PlayStation Indies · Free to play · Deals & offers. PS5. PS5. PS5 · PS5 Pro · Games ...",
+      "snippet_highlighted_words": [
+        "PS5"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Games. Games. PS5 · PS4 · PS VR2 · PC · PS Plus · Browse by genre · PlayStation Indies · Free to play · Deals & offers. PS5. PS5. PS5 · PS5 Pro · Games ...",
+          "source_info_link": "https://store.playstation.com/en-us/pages/ps5",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXp0Un_Irhwf-8ioyxxV6OWLk1nplFQ2AX9WLnVFx07hO.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://store.playstation.com/en-us/pages/ps5&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fstore.playstation.com%2Fen-us%2Fpages%2Fps5",
+      "source": "PlayStation"
+    },
+    {
+      "position": 7,
+      "title": "PlayStation®5 Pro | Witness Play Unleashed (US)",
+      "link": "https://www.playstation.com/en-us/ps5/ps5-pro/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.playstation.com/en-us/ps5/ps5-pro/&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECBcQAQ",
+      "displayed_link": "https://www.playstation.com › en-us › ps5-pro",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXlXXCu5zXok4bmkV5v_O_AM.png",
+      "snippet": "Discover the PlayStation 5 Pro console, with incredible features like advanced ray tracing, super sharp image clarity for your 4K TV, and high frame rate ...",
+      "snippet_highlighted_words": [
+        "PlayStation 5 Pro console"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 749.0,
+            "currency": "$"
+          },
+          "extensions": [
+            "$749.00",
+            "Free delivery"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Discover the PlayStation 5 Pro console, with incredible features like advanced ray tracing, super sharp image clarity for your 4K TV, and high frame rate ...",
+          "source_info_link": "https://www.playstation.com/en-us/ps5/ps5-pro/",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXoRfv_nBgW5qZreuLpmYc5j_Yyo4tDanxjuGhS6Gb4mW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.playstation.com/en-us/ps5/ps5-pro/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.playstation.com%2Fen-us%2Fps5%2Fps5-pro%2F",
+      "source": "PlayStation"
+    },
+    {
+      "position": 8,
+      "title": "PlayStation 5 Videogame console | Gallery",
+      "link": "https://www.sony.com/en/SonyInfo/design/gallery/PS5/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sony.com/en/SonyInfo/design/gallery/PS5/&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECEAQAQ",
+      "displayed_link": "https://www.sony.com › Home › Sony Design › Gallery",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXqgnEN15QL9pSGrsqprqh-A.png",
+      "snippet": "Sony Design / Graphic gallery of PlayStation®5. The design of PlayStation®5, created under the theme of “Play Has No Limits” to let gaming fans around the ...",
+      "snippet_highlighted_words": [
+        "Sony Design / Graphic gallery of PlayStation®5"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sony Design / Graphic gallery of PlayStation®5. The design of PlayStation®5, created under the theme of “Play Has No Limits” to let gaming fans around the ...",
+          "source_info_link": "https://www.sony.com/en/SonyInfo/design/gallery/PS5/",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXmUMgYiDMSgCDkBOoFTshylnofGWaYX903LG_Ghgyz3d.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sony.com/en/SonyInfo/design/gallery/PS5/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sony.com%2Fen%2FSonyInfo%2Fdesign%2Fgallery%2FPS5%2F",
+      "source": "Sony"
+    },
+    {
+      "position": 9,
+      "title": "PlayStation®5 Console - 1 TB (US) | See Price",
+      "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECE4QAQ",
+      "displayed_link": "https://direct.playstation.com › Home › Hardware",
+      "thumbnail": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXiRVYc9vkiXb8HPSHKi0QOM.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXqRbOFmeuHRrP6wEfvAzndo.png",
+      "snippet": "Slim, sleek and compact console design. 1 TB**** of built in storage. Ultra-high speed SSD for maximum game-play. Ray tracing simulating light and shadows.",
+      "snippet_highlighted_words": [
+        "1 TB**** of built in storage"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 549.0,
+            "currency": "$",
+            "rating": 4.7,
+            "reviews": 42190
+          },
+          "extensions": [
+            "$549.00",
+            "In stock",
+            "4.7 (42,190)",
+            "Free delivery",
+            "Free 30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Slim, sleek and compact console design. 1 TB**** of built in storage. Ultra-high speed SSD for maximum game-play. Ray tracing simulating light and shadows.",
+          "source_info_link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXik4tbdRqzh6ddM840lFCFVDqNsLDW1JDcr9PEqjkIVz.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdirect.playstation.com%2Fen-us%2Fbuy-consoles%2Fplaystation5-console-1-tb",
+      "source": "PlayStation Direct"
+    },
+    {
+      "position": 10,
+      "title": "PS5 features | Discover new ways to play on PlayStation 5",
+      "link": "https://www.playstation.com/en-us/ps5/ps5-features/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.playstation.com/en-us/ps5/ps5-features/&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQFnoECEgQAQ",
+      "displayed_link": "https://www.playstation.com › en-us › ps5-features",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZx9_9v0G4doDIzA-mXcJl8eAWFNaOtaba3m33goHAyoUV_3nCJPPV&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXvdc-Olrr-lAOIoMjHstxBQ.png",
+      "snippet": "Discover all the new ways to play on PlayStation 5, including Game hubs, activities, challenges and how PS5 makes play easier than ever before.",
+      "snippet_highlighted_words": [
+        "PlayStation 5"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover all the new ways to play on PlayStation 5, including Game hubs, activities, challenges and how PS5 makes play easier than ever before.",
+          "source_info_link": "https://www.playstation.com/en-us/ps5/ps5-features/",
+          "icon": "https://serpapi.com/searches/698cd3a0b9fc5fb6cb1956e3/images/R0Wfmnw4msCjshgScBmJXvEW7EJ8QnGVfFFTWMlBcCNX3y5ojV9aHc-9Lpz7LHL4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.playstation.com/en-us/ps5/ps5-features/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.playstation.com%2Fen-us%2Fps5%2Fps5-features%2F",
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+product+%22page%22+for+PlayStation+5&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ5t4CegQIUhAB"
+      },
+      "source": "PlayStation"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "PlayStation 5 Konsolen-Set » Pro Konsole inkl 2 TB",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaRmrzJKKKtUSK5NpL-UdBK6pd6jgsveUOgQqFoJJBphtM13gQLE4L&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=playstation+5+pro&stick=H4sIAAAAAAAAAAFjAJz_CDEiDS9nLzExeDZ3dDhyZ3D6AQCwBACiBRFwbGF5c3RhdGlvbiA1IHByb9oGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBuEpYZWMAAAA&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQs9oBKAB6BAg8EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=playstation+5+pro&stick=H4sIAAAAAAAAAAFjAJz_CDEiDS9nLzExeDZ3dDhyZ3D6AQCwBACiBRFwbGF5c3RhdGlvbiA1IHByb9oGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBuEpYZWMAAAA"
+        },
+        {
+          "name": "Consola PS5 Slim Bundle Estándar + Juego Gran Turismo 7 & Astr Bot",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdDaJwY2u0yZqFZmhP2FZCU_01SVRHknrwqJpRful2bofIuc3zf2jp&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=playstation+5+slim&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExeGw5dmpqbjj6AQCwBACiBRJwbGF5c3RhdGlvbiA1IHNsaW3aBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZ_v1upkAAAA&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQs9oBKAB6BAg8EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=playstation+5+slim&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExeGw5dmpqbjj6AQCwBACiBRJwbGF5c3RhdGlvbiA1IHNsaW3aBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZ_v1upkAAAA"
+        },
+        {
+          "name": "Astro Bot",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgS0-AmXqcnxhD_4ABVpnpbCRklElwwD9UaMPzpqdTSfGLq7_pg7wt&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Astro+Bot&stick=H4sIAAAAAAAAAAFbAKT_CDEiDS9nLzExdnk3cWZmeXD6AQCwBACiBQlBc3RybyBCb3TaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZzt36lbAAAA&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQs9oBKAB6BAg8EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Astro+Bot&stick=H4sIAAAAAAAAAAFbAKT_CDEiDS9nLzExdnk3cWZmeXD6AQCwBACiBQlBc3RybyBCb3TaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZzt36lbAAAA"
+        },
+        {
+          "name": "Sony PlayStation 5 PS5 Pro 30th Anniversary Limited Edition 1000045086",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfDBfg4A0pDR9ud46E9QDrGvs-x8g4oaggugDX6P90e8S9Bjk7DhaI&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Sony+PlayStation+5+PS5+Pro+30th+Anniversary+Limited+Edition+1000045086&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMwtyjKoKCo0-cXIsIGFYRGrW3B-XqVCQE5iZXBJYklmfp6CqUJAMBAX5SsYG5RkKDjm5WWWpRYVJxZVKvhk5maWpKYouKZkgpUaGgCBiamBhdktNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS8wtyUhUSc4rzFYpTE4uSMxTS8otWcDACAOwAIhOYAAAA&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQs9oBKAB6BAg8EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Sony+PlayStation+5+PS5+Pro+30th+Anniversary+Limited+Edition+1000045086&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMwtyjKoKCo0-cXIsIGFYRGrW3B-XqVCQE5iZXBJYklmfp6CqUJAMBAX5SsYG5RkKDjm5WWWpRYVJxZVKvhk5maWpKYouKZkgpUaGgCBiamBhdktNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS8wtyUhUSc4rzFYpTE4uSMxTS8otWcDACAOwAIhOYAAAA"
+        },
+        {
+          "name": "PlayStation 5",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYXL_IXRk9VnQaOY9RTyktP_njvDRYAPFASMobz4bnhlHtnhmDPR05&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PlayStation+5&stick=H4sIAAAAAAAAAAFfAKD_CDEiDS9nLzExaDEwX3Qxbmb6AQCwBACiBQ1QbGF5U3RhdGlvbiA12gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFADwTaXwAAAA&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQs9oBKAB6BAg8EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PlayStation+5&stick=H4sIAAAAAAAAAAFfAKD_CDEiDS9nLzExaDEwX3Qxbmb6AQCwBACiBQ1QbGF5U3RhdGlvbiA12gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFADwTaXwAAAA"
+        },
+        {
+          "name": "PlayStation Portal",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLcqri4emlB5zeV2vzwVex0icAw88xvOA39fMyVt-mGESPhl95Bacf&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PlayStation+Portal&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExc3Rfc181emb6AQCwBACiBRJQbGF5U3RhdGlvbiBQb3J0YWzaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAQiH79ZkAAAA&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQs9oBKAB6BAg8ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PlayStation+Portal&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExc3Rfc181emb6AQCwBACiBRJQbGF5U3RhdGlvbiBQb3J0YWzaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAQiH79ZkAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Official product page for playstation 5 ps5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+product+page+for+playstation+5+ps5&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+playstation+5+ps5"
+    },
+    {
+      "block_position": 1,
+      "query": "Free official product page for playstation 5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Free+official+product+page+for+playstation+5&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Free+official+product+page+for+playstation+5"
+    },
+    {
+      "block_position": 1,
+      "query": "PlayStation 5 Slim",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PlayStation+5+Slim&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PlayStation+5+Slim"
+    },
+    {
+      "block_position": 1,
+      "query": "PlayStation 5 Pro",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PlayStation+5+Pro&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PlayStation+5+Pro"
+    },
+    {
+      "block_position": 1,
+      "query": "PlayStation 5 Digital Edition",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PlayStation+5+Digital+Edition&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PlayStation+5+Digital+Edition"
+    },
+    {
+      "block_position": 1,
+      "query": "PlayStation 5 Slim Disc",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PlayStation+5+Slim+Disc&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PlayStation+5+Slim+Disc"
+    },
+    {
+      "block_position": 1,
+      "query": "New PlayStation 5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=New+PlayStation+5&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=New+PlayStation+5"
+    },
+    {
+      "block_position": 1,
+      "query": "GameStop PS5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=GameStop+PS5&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GameStop+PS5"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Video Games",
+      "link": "https://www.google.com/search?q=video+games+official+product+page+for+playstation+5&shoprs=CAEYCSonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1Mg8ICRILVmlkZW8gR2FtZXNgAQ&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAB6BAgSEAM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=video+games+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5+sale&shoprs=CAESBEoCGAEYBionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MhMIBhIHT24gc2FsZRgCIgRKAhgBWNrmIGAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAF6BAgSEAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5+sale"
+    },
+    {
+      "query": "PlayStation Games",
+      "link": "https://www.google.com/search?q=playstation+games+official+product+page+for+5&shoprs=CAEYCSonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MhUICRIRUGxheVN0YXRpb24gR2FtZXNgAQ&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAJ6BAgSEAU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=playstation+games+official+product+page+for+5"
+    },
+    {
+      "query": "Man",
+      "link": "https://www.google.com/search?q=man+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgcIEhIDTWFuYAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAN6BAgSEAY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=man+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "Free",
+      "link": "https://www.google.com/search?q=free+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MggIEhIERnJlZWAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAR6BAgSEAc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=free+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "Get it by Fri",
+      "link": "https://www.google.com/search?q=official+product+page+for+playstation+5&shoprs=CAESDZoBCgoIEAI4AUAFSAEYFConb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MiYIFBINR2V0IGl0IGJ5IEZyaSINmgEKCggQAjgBQAVIASoEEAEYAWAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAV6BAgSEAg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+product+page+for+playstation+5"
+    },
+    {
+      "query": "Under $80",
+      "link": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5+under+$80&shoprs=CAESDRILEQAAAADQEpNBGAEYBSonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MiIIBRIJVW5kZXIgJDgwGAIiDRILEQAAAADQEpNBGAEqAhgBWNrmIGAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAZ6BAgSEAk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5+under+%2480"
+    },
+    {
+      "query": "PlayStation 5",
+      "link": "https://www.google.com/search?q=playstation+5+official+product+page+for&shoprs=CAEYASonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1Mh4IARINUGxheVN0YXRpb24gNToLCKXBKxDtmqUCMAJY2uYgYAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAd6BAgSEAo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=playstation+5+official+product+page+for"
+    },
+    {
+      "query": "PlayStation Controllers",
+      "link": "https://www.google.com/search?q=playstation+controllers+official+product+page+for+5&shoprs=CAEYCSonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MhsICRIXUGxheVN0YXRpb24gQ29udHJvbGxlcnNgAQ&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAh6BAgSEAs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=playstation+controllers+official+product+page+for+5"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgoIEhIGT25saW5lYAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAl6BAgSEAw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=online+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgkIEhIFUHJpY2VgAQ&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAp6BAgSEA0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=price+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "Video Game Consoles",
+      "link": "https://www.google.com/search?q=video+game+consoles+official+product+page+for+playstation+5&shoprs=CAEYCSonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MhcICRITVmlkZW8gR2FtZSBDb25zb2xlc2AB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAt6BAgSEA4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=video+game+consoles+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "PlayStation Network",
+      "link": "https://www.google.com/search?q=playstation+network+official+product+page+for+5&shoprs=CAEYASonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MiUIARITUGxheVN0YXRpb24gTmV0d29yazoMCO-8pwIQ8bynAjAAWNrmIGAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKAx6BAgSEA8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=playstation+network+official+product+page+for+5"
+    },
+    {
+      "query": "Girl",
+      "link": "https://www.google.com/search?q=girl+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MggIEhIER2lybGAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKA16BAgSEBA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=girl+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "PlayStation 5 Slim",
+      "link": "https://www.google.com/search?q=playstation+5+slim+official+product+page+for&shoprs=CAEYASonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MiQIARISUGxheVN0YXRpb24gNSBTbGltOgwIkdfcAxDH19wDMARY2uYgYAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKA56BAgSEBE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=playstation+5+slim+official+product+page+for"
+    },
+    {
+      "query": "Reviews",
+      "link": "https://www.google.com/search?q=reviews+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgsIEhIHUmV2aWV3c2AB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKA96BAgSEBI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=reviews+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "Boy",
+      "link": "https://www.google.com/search?q=boy+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgcIEhIDQm95YAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBB6BAgSEBM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=boy+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "For Sale",
+      "link": "https://www.google.com/search?q=official+product+page+for+playstation+5+sale&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgwIEhIIRm9yIFNhbGVgAQ&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBF6BAgSEBQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+product+page+for+playstation+5+sale"
+    },
+    {
+      "query": "Buy",
+      "link": "https://www.google.com/search?q=buy+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgcIEhIDQnV5YAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBJ6BAgSEBU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "Gaming Controllers",
+      "link": "https://www.google.com/search?q=gaming+controllers+official+product+page+for+playstation+5&shoprs=CAEYCSonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MhYICRISR2FtaW5nIENvbnRyb2xsZXJzYAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBN6BAgSEBY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=gaming+controllers+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "New",
+      "link": "https://www.google.com/search?q=new+Official+product+page+for+PlayStation+5&shoprs=CAEYCionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgcIChIDTmV3WNrmIGAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBR6BAgSEBc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+Official+product+page+for+PlayStation+5"
+    },
+    {
+      "query": "Used",
+      "link": "https://www.google.com/search?q=used+Official+product+page+for+PlayStation+5&shoprs=CAEYCionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MggIChIEVXNlZFja5iBgAQ&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBV6BAgSEBg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=used+Official+product+page+for+PlayStation+5"
+    },
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+official+product+page+for+playstation+5&shoprs=CAEYEionb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MgcIEhIDVXNhYAE&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBZ6BAgSEBk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=usa+official+product+page+for+playstation+5"
+    },
+    {
+      "query": "With Motion Control",
+      "link": "https://www.google.com/search?q=official+product+page+for+playstation+5+with+motion+control&shoprs=CAEYASonb2ZmaWNpYWwgcHJvZHVjdCBwYWdlIGZvciBwbGF5c3RhdGlvbiA1MiUIARITV2l0aCBNb3Rpb24gQ29udHJvbBgCOgoIx-csEMjnLDADWNrmIGAB&sa=X&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQip4GKBd6BAgSEBo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+product+page+for+playstation+5+with+motion+control"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=10&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=10&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=20&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=30&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=40&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=50&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=60&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=70&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=80&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=Official+product+page+for+PlayStation+5&sca_esv=5b6dfac1f9c325dc&ei=ptOMaZXwJNekqtsP2Y6TyQc&start=90&sa=N&sstk=Af77f_cByRpSvk7YM4oWlN8x3TWqs_ONOiWNzddZ3k7_zPoKa8dYgCRxjAr3CUEdYIHRTiaclO6GdA2fHEiyhHjWIOQkPxDvyzVyBQ&ved=2ahUKEwiV26PEkdKSAxVXkmoFHVnHJHkQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+PlayStation+5&start=90"
+    }
+  }
+}

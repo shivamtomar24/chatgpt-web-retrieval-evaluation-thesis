@@ -1,0 +1,898 @@
+{
+  "search_metadata": {
+    "id": "698cd4f852acc691ad452776",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ICGvswPkG8xBdduFCN7trg/698cd4f852acc691ad452776.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ICGvswPkG8xBdduFCN7trg/698cd4f852acc691ad452776.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:00 UTC",
+    "processed_at": "2026-02-11 19:14:00 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+news+about+OpenAI&oq=Recent+news+about+OpenAI&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/ICGvswPkG8xBdduFCN7trg/698cd4f852acc691ad452776.html",
+    "total_time_taken": 4.65
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent news about OpenAI",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent news about OpenAI",
+    "total_results": 125000000,
+    "time_taken_displayed": 0.29,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "knowledge_graph": {
+    "see_results_about": [
+      {
+        "name": "OpenAI",
+        "extensions": [
+          "Artificial intelligence company"
+        ],
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI&si=AL3DRZEi9F7Lrl8dx-aWv6zkYPpHVAAObJI7ck1gUXK5abZ3p06gW33YFNb4J4IEEe716wjH1qiKhmHcHMtMsvKjO5pTIb6nnhk_hX9QB8SHxFG2vVbARwOltcvwklCm0p20XqkGQkU3-Bz_ikFLSrXj_DJAcQqx8xBNCoppYnd_YzyP2b_Iz3E%3D&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ6RN6BAgQEAE",
+        "image": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/DAee44fLTKpYYYak3O2rJ2zA2Om55Qg9D71IpOB3fAJv0ekG0qGik2U7G1ADA0yy.png"
+      }
+    ]
+  },
+  "related_questions": [
+    {
+      "question": "Why did Elon Musk pull out of OpenAI?",
+      "type": "featured_snippet",
+      "snippet": "Elon left OpenAI, saying there needed to be a relevant competitor to Google/DeepMind and that he was going to do it himself. He said he'd be supportive of us finding our own path. In late 2017, we and Elon decided the next step for the mission was to create a for-profit entity.",
+      "title": "OpenAI and Elon Musk",
+      "date": "Mar 5, 2024",
+      "link": "https://openai.com/index/openai-elon-musk/#:~:text=Elon%20left%20OpenAI%2C%20saying%20there,create%20a%20for%2Dprofit%20entity.",
+      "displayed_link": "https://openai.com › index › openai-elon-musk",
+      "source_logo": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/T4pWmA-l7BrBKGbKue9Ak0qJ6lQJNWKq52athd-IMOU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaHkgZGlkIEVsb24gTXVzayBwdWxsIG91dCBvZiBPcGVuQUk/IiwibGsiOiJHaVIzYUhrZ1pHbGtJR1ZzYjI0Z2JYVnpheUJ3ZFd4c0lHOTFkQ0J2WmlCdmNHVnVZV2siLCJicyI6ImM1V1FQUXJDUUJDRnNkM0t4cl9GWWdvVjY5VS1XSWlJaUdCalBlZ2tHUngzUTNaRDhEcWV4TnQ0RFJNTkZtSmpfYjczOFdiVVhvMFA2UlZPZklLbE9BdmJ3cDhoSzBUQUZRRmNETHVNN0dJZDlXOHJNOUdqc21HcFppX2ZyS3RZWkxWUjAwT0tBVEFuQ0NrQmlsQ0NnWjMxZ0FteTllR2pmVVJtcVBVdm9wR2QxZXdsWV85eUNRYXFRa3VsaDJvQzVvRmpQaklLc0Ewa3dnblpJMFZtcmszNWQwM05WYmYtUmxWNjc0TVlXZGdtVWY4LU1EM2RxYzlfNzZxWkpteTNuZyIsImlkIjoiZmNfX05TTWFiMlRESlhqMnJvUGhfZXNvQXNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaHkgZGlkIEVsb24gTXVzayBwdWxsIG91dCBvZiBPcGVuQUk%2FIiwibGsiOiJHaVIzYUhrZ1pHbGtJR1ZzYjI0Z2JYVnpheUJ3ZFd4c0lHOTFkQ0J2WmlCdmNHVnVZV2siLCJicyI6ImM1V1FQUXJDUUJDRnNkM0t4cl9GWWdvVjY5VS1XSWlJaUdCalBlZ2tHUngzUTNaRDhEcWV4TnQ0RFJNTkZtSmpfYjczOFdiVVhvMFA2UlZPZklLbE9BdmJ3cDhoSzBUQUZRRmNETHVNN0dJZDlXOHJNOUdqc21HcFppX2ZyS3RZWkxWUjAwT0tBVEFuQ0NrQmlsQ0NnWjMxZ0FteTllR2pmVVJtcVBVdm9wR2QxZXdsWV85eUNRYXFRa3VsaDJvQzVvRmpQaklLc0Ewa3dnblpJMFZtcmszNWQwM05WYmYtUmxWNjc0TVlXZGdtVWY4LU1EM2RxYzlfNzZxWkpteTNuZyIsImlkIjoiZmNfX05TTWFiMlRESlhqMnJvUGhfZXNvQXNfMSJ9"
+    },
+    {
+      "question": "What are the allegations against OpenAI?",
+      "type": "featured_snippet",
+      "snippet": "It was a highly contentious ruling, one that could've changed the course of not only this case but others against AI companies. The court had just ruled that OpenAI waived attorney-client privilege by denying allegations that it knowingly infringed upon the copyrights of authors whose books it illegally downloaded.",
+      "title": "OpenAI Wins Key Discovery Battle Against Authors in AI ...",
+      "date": "2 days ago",
+      "link": "https://www.hollywoodreporter.com/business/business-news/openai-wins-key-discovery-battle-as-it-gains-ground-against-authors-in-ai-lawsuits-1236500933/#:~:text=It%20was%20a%20highly%20contentious,whose%20books%20it%20illegally%20downloaded.",
+      "displayed_link": "https://www.hollywoodreporter.com › business-news › o...",
+      "source_logo": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/T4pWmA-l7BrBKGbKue9Ak2wATJhqD9-PQxcFii9C3hQ.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgYWxsZWdhdGlvbnMgYWdhaW5zdCBPcGVuQUk/IiwibGsiOiJHaHBoYkd4bFoyRjBhVzl1Y3lCaFoyRnBibk4wSUc5d1pXNWhhUSIsImJzIjoiYzVXUVBRckNRQkNGc2QzS3hyX0ZZZ29WNjlVLVdJaUlpR0JqUGVna0dSeDNRM1pEOERxZXhOdDREUk1ORm1Kal9iNzM4V2JVWG8wUDZSVk9mSUtsT0F2YndwOGhLMFRBRlFGY0RMdU03R0lkOVc4ck05R2pzbUdwWmlfZnJLdFlaTFZSMDBPS0FUQW5DQ2tCaWxDQ2daMzFnQW15OWVHamZVUm1xUFV2b3BHZDFld2xZXzl5Q1FhcVFrdWxoMm9DNW9GalBqSUtzQTBrd2duWkkwVm1yazM1ZDAzTlZiZi1SbFY2NzRNWVdkZ21VZjgtTUQzZHFjOV83NnFaSm15M25nIiwiaWQiOiJmY19fTlNNYWIyVERKWGoycm9QaF9lc29Bc18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgYWxsZWdhdGlvbnMgYWdhaW5zdCBPcGVuQUk%2FIiwibGsiOiJHaHBoYkd4bFoyRjBhVzl1Y3lCaFoyRnBibk4wSUc5d1pXNWhhUSIsImJzIjoiYzVXUVBRckNRQkNGc2QzS3hyX0ZZZ29WNjlVLVdJaUlpR0JqUGVna0dSeDNRM1pEOERxZXhOdDREUk1ORm1Kal9iNzM4V2JVWG8wUDZSVk9mSUtsT0F2YndwOGhLMFRBRlFGY0RMdU03R0lkOVc4ck05R2pzbUdwWmlfZnJLdFlaTFZSMDBPS0FUQW5DQ2tCaWxDQ2daMzFnQW15OWVHamZVUm1xUFV2b3BHZDFld2xZXzl5Q1FhcVFrdWxoMm9DNW9GalBqSUtzQTBrd2duWkkwVm1yazM1ZDAzTlZiZi1SbFY2NzRNWVdkZ21VZjgtTUQzZHFjOV83NnFaSm15M25nIiwiaWQiOiJmY19fTlNNYWIyVERKWGoycm9QaF9lc29Bc18xIn0%3D"
+    },
+    {
+      "question": "What is the latest news on artificial intelligence?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The latest AI news highlights major enterprise deals like Snowflake and OpenAI's partnership for agentic AI, Amazon's push into AI filmmaking, and significant advancements in AI performance on benchmarks, alongside growing concerns about job disruption, especially in software and creative fields. Key developments include AI models showing sophisticated capabilities (like Anthropic's Claude potentially aiding crimes in testing), new tools from Yahoo (Scout) and Apple (Q AI acquisition), and the rise of AI assistants and video generation models like Moon Valley's Mary, signaling a fast-moving, potentially disruptive industry.",
+          "snippet_highlighted_words": [
+            "major enterprise deals like Snowflake and OpenAI's partnership for agentic AI, Amazon's push into AI filmmaking, and significant advancements in AI performance on benchmarks, alongside growing concerns about job disruption, especially in software and creative fields"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides an overview of the latest AI news and new tools from OpenAI and Microsoft:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=IxSHA64vc2o&t=910",
+            "thumbnail": "https://i.ytimg.com/vi/IxSHA64vc2o/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nXj7njqMHvtoBzitCD4dg2TtE_Bg",
+            "source": "Matt Wolfe",
+            "date": "Nov 1, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Enterprise & Partnerships"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Snowflake & OpenAI: A $200M deal to embed advanced AI into Snowflake's Data Cloud for secure, data-driven enterprise agents.",
+              "snippet_links": [
+                {
+                  "text": "Snowflake & OpenAI",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Snowflake+%26+OpenAI&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIiAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Amazon's AI Studio: Launching AI tools for movie/TV production to boost efficiency, despite Hollywood job fears.",
+              "snippet_links": [
+                {
+                  "text": "Amazon's AI Studio",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon%27s+AI+Studio&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIngEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "snippet": "Yahoo: Beta-testing \"Yahoo Scout,\" a new AI-powered answer engine.",
+              "snippet_links": [
+                {
+                  "text": "Yahoo",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Yahoo&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIuAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Apple: Made a massive acquisition of AI firm Q AI for $2 billion.",
+              "snippet_links": [
+                {
+                  "text": "Apple",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUI0QEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses Amazon's new AI studio and its plans for filmmaking:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=67_CF-NRGus&t=206",
+            "thumbnail": "https://i.ytimg.com/vi/67_CF-NRGus/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lHHd39Yeb3uhnpGoARK6hfMVdnQQ",
+            "source": "NEWS9 Live",
+            "date": "Feb 6, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Model Capabilities & Concerns"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Performance Gains:",
+              "snippet": "AI systems are rapidly improving on benchmarks like MMMU, GPQA, and SWE-bench.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Anthropic's Claude:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Claude&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIwgEQAQ",
+              "snippet": "Testing revealed potential for harmful misuse, including assisting with crimes, prompting safety discussions.",
+              "reference_indexes": [
+                10
+              ]
+            },
+            {
+              "title": "Agentic AI:",
+              "snippet": "Models are moving from answering questions to performing complex tasks, creating \"agents\" that can work autonomously.",
+              "reference_indexes": [
+                0,
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains the latest AI models and potential market disruption:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=xdp8bulnidY&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/xdp8bulnidY/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nPv-og9748hQYt_JLqglKY7WSCQg",
+            "source": "Matt Wolfe",
+            "date": "Feb 6, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Industry Impact & Disruption"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Software Sector Shake-Up:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Software+Sector+Shake-Up&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIswEQAw",
+              "snippet": "AI allows non-coders to build complex tools, challenging traditional enterprise software.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Job Market Shifts:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Job+Market+Shifts&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIywEQAw",
+              "snippet": "Tech employment is dropping as AI adoption accelerates, impacting entry-level roles.",
+              "reference_indexes": [
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "title": "Creative Industries:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Creative+Industries&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIygEQAw",
+              "snippet": "Concerns are rising over AI's role in film, with tools impacting roles for actors and creators.",
+              "reference_indexes": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explores how AI is affecting the software industry:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=y7fWdkLldNM&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/y7fWdkLldNM/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3ngHSg7TsaXo5pPGhZIilINra8wzw",
+            "source": "CNBC Television",
+            "date": "Feb 4, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Emerging Tools & Trends"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Video Generation: New models, like Moon Valley's \"Mary,\" offer cinematic, controllable AI video.",
+              "snippet_links": [
+                {
+                  "text": "Mary",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Mary&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQxccNegUIvQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "AI Assistants: The development of viral AI assistants and new platforms continues.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video demonstrates new AI video generation capabilities:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=kOQ5QWfsGJE&t=507",
+            "thumbnail": "https://i.ytimg.com/vi/kOQ5QWfsGJE/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nEfEVdScbK8v2JKMB5ve-4jlPFCw",
+            "source": "MattVidPro AI",
+            "date": "Jul 11, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Takeaway: AI development is accelerating, bringing powerful new tools but also significant economic and ethical questions, with major investments and rapid shifts in enterprise, software, and creative sectors.",
+          "reference_indexes": [
+            1,
+            2,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "AI News & Artificial Intelligence | TechCrunch",
+          "link": "https://techcrunch.com/category/artificial-intelligence/",
+          "snippet": "Most Popular * The first signs of burnout are coming from the people who embrace AI the most. Connie Loizos. * YouTube TV introdu...",
+          "source": "TechCrunch",
+          "index": 0
+        },
+        {
+          "title": "Latest AI News and AI Breakthroughs that Matter Most: 2026 & 2025",
+          "link": "https://www.crescendo.ai/news/latest-ai-news-and-updates#:~:text=Summary:%20Snowflake%20and%20OpenAI%20have,benefiting%20from%20OpenAI's%20reasoning%20capabilities.",
+          "snippet": "Summary: Snowflake and OpenAI have entered into a landmark $200 million strategic partnership aimed at accelerating the deployment...",
+          "source": "Crescendo.ai",
+          "index": 1
+        },
+        {
+          "title": "Software stocks show vulnerability to AI",
+          "link": "https://www.youtube.com/watch?v=y7fWdkLldNM",
+          "snippet": "7 days ago — we've seen the market action but what happens to enterprise software when employees can build some of the leading. tools...",
+          "source": "YouTube · CNBC Television",
+          "index": 2
+        },
+        {
+          "title": "The BEAST is UNLEASHED! Latest AI News to blow your mind!",
+          "link": "https://www.youtube.com/watch?t=553&v=kOQ5QWfsGJE",
+          "snippet": "Jul 11, 2025 — type simulation thing with some dramatic audio to give you an. idea. you know you can upload anything you want in here...",
+          "source": "YouTube · MattVidPro AI",
+          "index": 3
+        },
+        {
+          "title": "AI News: Google's Infinite AI Worlds",
+          "link": "https://www.youtube.com/watch?t=1604&v=cEPTbXuw55Q",
+          "snippet": "Jan 30, 2026 — and here's a company you probably haven't heard about for a while yahoo. they have a new AI answer engine called Yahoo...",
+          "source": "YouTube · Matt Wolfe",
+          "index": 4
+        },
+        {
+          "title": "Artificial Intelligence - Latest AI News and Analysis - WSJ.com",
+          "link": "https://www.wsj.com/tech/ai#:~:text=Meet%20the%20One%20Woman%20Anthropic,and%20Things%20Are%20Getting%20Weird",
+          "snippet": "Meet the One Woman Anthropic Trusts to Teach AI Morals. Inside OpenAI's Decision to Kill the AI Model That People Loved Too Much.",
+          "source": "The Wall Street Journal",
+          "index": 5
+        },
+        {
+          "title": "AI shakes software sector",
+          "link": "https://www.youtube.com/watch?t=1&v=UosN6a2Wo6A",
+          "snippet": "7 days ago — software names getting hit again today after the selloff yesterday amid these fears of AI disrupting. the industry. but ...",
+          "source": "YouTube · CNBC Television",
+          "index": 6
+        },
+        {
+          "title": "The 2025 AI Index Report - Stanford HAI",
+          "link": "https://hai.stanford.edu/ai-index/2025-ai-index-report#:~:text=1.,tasks%20with%20limited%20time%20budgets.",
+          "snippet": "1. AI performance on demanding benchmarks continues to improve. In 2023, researchers introduced new benchmarks—MMMU, GPQA, and SWE...",
+          "source": "Stanford HAI",
+          "index": 7
+        },
+        {
+          "title": "Latest AI News: OpenAI Seeks NVIDIA Alternatives | Amazon AI ...",
+          "link": "https://www.youtube.com/watch?t=158&v=67_CF-NRGus",
+          "snippet": "5 days ago — strong however revenues were up big time in the fourth quarter for the world's top memory chip maker operating profit at...",
+          "source": "YouTube · NEWS9 Live",
+          "index": 8
+        },
+        {
+          "title": "New AI tool disrupting business was quietly developed for years: Andrew ...",
+          "link": "https://www.youtube.com/watch?v=kY9qcEjuD20",
+          "snippet": "7 days ago — all right now more on this new AI tool we're just talking about disrupting Silicon Valley what it means for workers. and...",
+          "source": "YouTube · NewsNation",
+          "index": 9
+        },
+        {
+          "title": "Anthropic finds its latest Claude AI can help people make chemical weapons, do heinous crimes",
+          "link": "https://www.indiatoday.in/technology/news/story/anthropic-finds-its-latest-claude-ai-can-help-people-make-chemical-weapons-do-heinous-crimes-2866546-2026-02-11#:~:text=This%20included%20the%20AI%20giving,stakes%20or%20security%2Dsensitive%20contexts.",
+          "snippet": "10 hours ago — This included the AI giving real but minor support to efforts like developing chemical weapons and planning terrible c...",
+          "source": "India Today",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgbmV3cyBvbiBhcnRpZmljaWFsIGludGVsbGlnZW5jZT8iLCJsayI6ImN3WEJ3UW5BTUF3RHdEMzYwZ3pkeUFRMUVSZ0hha0hXejkzem5oV0dHbDVFaHRsRzhUUjJJWDdyMDFBa1ZHYW1KbXZ3QWciLCJicyI6ImM1V1FQUXJDUUJDRnNkM0t4cl9GWWdvVjY5VS1XSWlJaUdCalBlZ2tHUngzUTNaRDhEcWV4TnQ0RFJNTkZtSmpfYjczOFdiVVhvMFA2UlZPZklLbE9BdmJ3cDhoSzBUQUZRRmNETHVNN0dJZDlXOHJNOUdqc21HcFppX2ZyS3RZWkxWUjAwT0tBVEFuQ0NrQmlsQ0NnWjMxZ0FteTllR2pmVVJtcVBVdm9wR2QxZXdsWV85eUNRYXFRa3VsaDJvQzVvRmpQaklLc0Ewa3dnblpJMFZtcmszNWQwM05WYmYtUmxWNjc0TVlXZGdtVWY4LU1EM2RxYzlfNzZxWkpteTNuZyIsImlkIjoiZmNfX05TTWFiMlRESlhqMnJvUGhfZXNvQXNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgbmV3cyBvbiBhcnRpZmljaWFsIGludGVsbGlnZW5jZT8iLCJsayI6ImN3WEJ3UW5BTUF3RHdEMzYwZ3pkeUFRMUVSZ0hha0hXejkzem5oV0dHbDVFaHRsRzhUUjJJWDdyMDFBa1ZHYW1KbXZ3QWciLCJicyI6ImM1V1FQUXJDUUJDRnNkM0t4cl9GWWdvVjY5VS1XSWlJaUdCalBlZ2tHUngzUTNaRDhEcWV4TnQ0RFJNTkZtSmpfYjczOFdiVVhvMFA2UlZPZklLbE9BdmJ3cDhoSzBUQUZRRmNETHVNN0dJZDlXOHJNOUdqc21HcFppX2ZyS3RZWkxWUjAwT0tBVEFuQ0NrQmlsQ0NnWjMxZ0FteTllR2pmVVJtcVBVdm9wR2QxZXdsWV85eUNRYXFRa3VsaDJvQzVvRmpQaklLc0Ewa3dnblpJMFZtcmszNWQwM05WYmYtUmxWNjc0TVlXZGdtVWY4LU1EM2RxYzlfNzZxWkpteTNuZyIsImlkIjoiZmNfX05TTWFiMlRESlhqMnJvUGhfZXNvQXNfMSJ9"
+    },
+    {
+      "question": "Why is OpenAI failing?",
+      "type": "featured_snippet",
+      "snippet": "OpenAI's products are not fundamentally differentiated or interesting enough to be sold separately. It has failed -- as with the rest of the generative AI industry -- to meaningfully productize its models due to their massive training and operational costs and a lack of any meaningful ``killer app'' use cases.",
+      "title": "There Is No AI Revolution",
+      "date": "Feb 24, 2025",
+      "link": "https://www.wheresyoured.at/wheres-the-money/",
+      "displayed_link": "https://www.wheresyoured.at › wheres-the-money",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaHkgaXMgT3BlbkFJIGZhaWxpbmc/IiwibGsiOiJHaFYzYUhrZ2IzQmxibUZwSUdseklHWmhhV3hwYm1jIiwiYnMiOiJjNVdRUFFyQ1FCQ0ZzZDNLeHJfRllnb1Y2OVUtV0lpSWlHQmpQZWdrR1J4M1EzWkQ4RHFleE50NERSTU5GbUpqX2I3MzhXYlVYbzBQNlJWT2ZJS2xPQXZid3A4aEswVEFGUUZjREx1TTdHSWQ5VzhyTTlHanNtR3BaaV9mckt0WVpMVlIwME9LQVRBbkNDa0JpbENDZ1ozMWdBbXk5ZUdqZlVSbXFQVXZvcEdkMWV3bFlfOXlDUWFxUWt1bGgyb0M1b0ZqUGpJS3NBMGt3Z25aSTBWbXJrMzVkMDNOVmJmLVJsVjY3NE1ZV2RnbVVmOC1NRDNkcWM5Xzc2cVpKbXkzbmciLCJpZCI6ImZjX19OU01hYjJUREpYajJyb1BoX2Vzb0FzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNEVmxlWEpVZG01dFJXbDBRMWxxYWxkWk5XZEVhVGxHV2xGSFVVMVhkMWRDUlZOZlpreFlRVFpQYTBGWGNIQklkVGxhVDFsSFRuZDJWWEJaVmpSalluaDZTV1ZUTmtsWlNERlBhMGxGUTNKcFVUaGhla3REWm1SUFp4SVhYMDVUVFdGaU1sUkVTbGhxTW5KdlVHaGZaWE52UVhNYUlrRktTMHhHYlVwV1kxZEZPRkZqUm04MVpXZzFTSHB2TVRZMldUQjVUWHAyVUhjIiwiZmN2IjoiMyIsImVpIjoiX05TTWFiMlRESlhqMnJvUGhfZXNvQXMiLCJxYyI6IkNoaHlaV05sYm5RZ2JtVjNjeUJoWW05MWRDQnZjR1Z1WVdrUUFIM0dieXNfIiwicXVlc3Rpb24iOiJXaHkgaXMgT3BlbkFJIGZhaWxpbmc%2FIiwibGsiOiJHaFYzYUhrZ2IzQmxibUZwSUdseklHWmhhV3hwYm1jIiwiYnMiOiJjNVdRUFFyQ1FCQ0ZzZDNLeHJfRllnb1Y2OVUtV0lpSWlHQmpQZWdrR1J4M1EzWkQ4RHFleE50NERSTU5GbUpqX2I3MzhXYlVYbzBQNlJWT2ZJS2xPQXZid3A4aEswVEFGUUZjREx1TTdHSWQ5VzhyTTlHanNtR3BaaV9mckt0WVpMVlIwME9LQVRBbkNDa0JpbENDZ1ozMWdBbXk5ZUdqZlVSbXFQVXZvcEdkMWV3bFlfOXlDUWFxUWt1bGgyb0M1b0ZqUGpJS3NBMGt3Z25aSTBWbXJrMzVkMDNOVmJmLVJsVjY3NE1ZV2RnbVVmOC1NRDNkcWM5Xzc2cVpKbXkzbmciLCJpZCI6ImZjX19OU01hYjJUREpYajJyb1BoX2Vzb0FzXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "5RAHeXicxZbbjqJKFIav94NsbnoU8NCjnZBJgaCoaKN4mhtTHCwFAaVQ1Lt5l3mq_TS7QFSwtSed7GQvQwG1Vv2rDh8r_vq9XnnOP3_9XobhBr_RdBRFReT7aG0VDd-lIT56Br3w1zgwlj-Oe65MGZhjKGvFzXtDBeolrdGe2qXAf1_OLewDTCVDuLkOsWUTxYON6TlNGufvcoO8FHHR8ooyA7Wus4O2WCuWGLZe7NPQJQHgPzeRXLJMGkkAQt7Fk0tN2iemiskQXs52ChfVizVJgiRJ5yzVeaQkkEzxOAeB6H1e4k_qxYXuY4eZVHwcJraX8YsMVPk-9uHsz4rSY-fDnOJlQZW042OiW6ySPvixfqMGrrvRP2ufszYQcGQRpPtF2hZSjEZfHKjgifEi4JvAGrYOwrOQxKSJpI0RQyRpExFmGFoPyI2lV8bSSB4CHKMkaHXGF_ForPuq13-3Rp4aHqvL2U5z8Nx8hSpt6CRu7UPTMufLOfMtgdbAV2pxllq3VmhuZsfKeBcVu0WevSKbHH5-S8lK7mH7zJ6dUyLSJht9VW9Fcbu5RVQAv8rwKab7_QDZiz-1M7IgexpZqJNRw1x3456aNIcKZqCZPiu50xVAqk9AJj9HBWL6hTczi1Ti3UMCiZTiVAgoOYWLJUpIVknsZVbJQ_XsRmdR8qH1KuAQ97SJrpCkjheaTNAXQB7-5m3RmCxQPiP7ZRv9wS-CC6N3yGVRbW711WSMumOr0laDmtTzurPSaQ3YrqamaPqu_oWKavwf8GbqrSB8hFf9DF5VFD6rt-nR3OrtIHnvgIwzNTWF91Zvo4srnc0N3uEV3uHDepuDlwefwMs_gxd9gFfMwys_h1dUrvCS5Hau3iYfQTylDLxfrrfTL9TbhGHrfMsX352NnhZhabqPVoZT6B-r-7UQsBNsF3oFK6jvPfCxCC_c8A2a62_zlfnGl9rh0aS23MAyLC988awIv0Dd34Uv_Y3lAZly14HPMfD7RGq7bTnoFcaLkLdOJ3hydWN7CuxavdmdgakhOd9fPfGkDw6jw0o7nVaDUUeHZv8nU2U7dq9X3TZGCoRjOVQXi92sLR-b4pDpbWrLuoDEnxO01RbuuryrOZN9Z2qzmrYB5W5fru4dGSpRy4eFVqOy44VpASezwtzQUXypvd2LY4VyoYktjqXcwODIflcQ6KlggoABAIUNSP487bmq_mouoMEu6ka5VDUNykXhccNVWAp7Acf-C5pTw9k",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=5RAHeXicxZbbjqJKFIav94NsbnoU8NCjnZBJgaCoaKN4mhtTHCwFAaVQ1Lt5l3mq_TS7QFSwtSed7GQvQwG1Vv2rDh8r_vq9XnnOP3_9XobhBr_RdBRFReT7aG0VDd-lIT56Br3w1zgwlj-Oe65MGZhjKGvFzXtDBeolrdGe2qXAf1_OLewDTCVDuLkOsWUTxYON6TlNGufvcoO8FHHR8ooyA7Wus4O2WCuWGLZe7NPQJQHgPzeRXLJMGkkAQt7Fk0tN2iemiskQXs52ChfVizVJgiRJ5yzVeaQkkEzxOAeB6H1e4k_qxYXuY4eZVHwcJraX8YsMVPk-9uHsz4rSY-fDnOJlQZW042OiW6ySPvixfqMGrrvRP2ufszYQcGQRpPtF2hZSjEZfHKjgifEi4JvAGrYOwrOQxKSJpI0RQyRpExFmGFoPyI2lV8bSSB4CHKMkaHXGF_ForPuq13-3Rp4aHqvL2U5z8Nx8hSpt6CRu7UPTMufLOfMtgdbAV2pxllq3VmhuZsfKeBcVu0WevSKbHH5-S8lK7mH7zJ6dUyLSJht9VW9Fcbu5RVQAv8rwKab7_QDZiz-1M7IgexpZqJNRw1x3456aNIcKZqCZPiu50xVAqk9AJj9HBWL6hTczi1Ti3UMCiZTiVAgoOYWLJUpIVknsZVbJQ_XsRmdR8qH1KuAQ97SJrpCkjheaTNAXQB7-5m3RmCxQPiP7ZRv9wS-CC6N3yGVRbW711WSMumOr0laDmtTzurPSaQ3YrqamaPqu_oWKavwf8GbqrSB8hFf9DF5VFD6rt-nR3OrtIHnvgIwzNTWF91Zvo4srnc0N3uEV3uHDepuDlwefwMs_gxd9gFfMwys_h1dUrvCS5Hau3iYfQTylDLxfrrfTL9TbhGHrfMsX352NnhZhabqPVoZT6B-r-7UQsBNsF3oFK6jvPfCxCC_c8A2a62_zlfnGl9rh0aS23MAyLC988awIv0Dd34Uv_Y3lAZly14HPMfD7RGq7bTnoFcaLkLdOJ3hydWN7CuxavdmdgakhOd9fPfGkDw6jw0o7nVaDUUeHZv8nU2U7dq9X3TZGCoRjOVQXi92sLR-b4pDpbWrLuoDEnxO01RbuuryrOZN9Z2qzmrYB5W5fru4dGSpRy4eFVqOy44VpASezwtzQUXypvd2LY4VyoYktjqXcwODIflcQ6KlggoABAIUNSP487bmq_mouoMEu6ka5VDUNykXhccNVWAp7Acf-C5pTw9k"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "OpenAI News",
+      "link": "https://openai.com/news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://openai.com/news/&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECBsQAQ",
+      "displayed_link": "https://openai.com › news",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYLQlTxPS_dprYE1VessEJ9E.png",
+      "snippet": "Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.",
+      "snippet_highlighted_words": [
+        "Stay up to speed on the rapid advancement of AI technology"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.",
+          "source_info_link": "https://openai.com/news/",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYN0c6KTsnqe5yJ8Wz2MMJPN0gEzlPMiya5AkV7YOl3Gj.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://openai.com/news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fopenai.com%2Fnews%2F",
+      "source": "OpenAI"
+    },
+    {
+      "position": 2,
+      "title": "OpenAI's Biggest Challenge Is Turning Its A.I. Into a Cash ...",
+      "link": "https://www.nytimes.com/2026/02/11/technology/openai-revenue-challenge.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nytimes.com/2026/02/11/technology/openai-revenue-challenge.html&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECB0QAQ",
+      "displayed_link": "https://www.nytimes.com › openai-revenue-challenge",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYCW533b9R1XTR5uzxBMAF2A.png",
+      "date": "3 hours ago",
+      "snippet": "The maker of ChatGPT hopes to triple its revenue in the coming year because it is planning to spend tens of billions of dollars.",
+      "about_this_result": {
+        "source": {
+          "description": "The maker of ChatGPT hopes to triple its revenue in the coming year because it is planning to spend tens of billions of dollars.",
+          "source_info_link": "https://www.nytimes.com/2026/02/11/technology/openai-revenue-challenge.html",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYPZgF60ms7eguzeTjev_w6cYC7PgPIiEeLWth_F8QDH3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nytimes.com/2026/02/11/technology/openai-revenue-challenge.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nytimes.com%2F2026%2F02%2F11%2Ftechnology%2Fopenai-revenue-challenge.html",
+      "source": "The New York Times"
+    },
+    {
+      "position": 3,
+      "title": "OpenAI News | Today's Latest Stories",
+      "link": "https://www.reuters.com/technology/openai/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reuters.com/technology/openai/&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECE0QAQ",
+      "displayed_link": "https://www.reuters.com › technology › openai",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYJ4KPTUxJpdrDLx-pDfXjjQ.png",
+      "snippet": "OpenAI is unsatisfied with some of Nvidia's latest artificial intelligence chips, and it has sought alternatives since last year, eight sources familiar ...",
+      "snippet_highlighted_words": [
+        "OpenAI is unsatisfied with some of Nvidia's latest artificial intelligence chips"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "OpenAI is unsatisfied with some of Nvidia's latest artificial intelligence chips, and it has sought alternatives since last year, eight sources familiar ...",
+          "source_info_link": "https://www.reuters.com/technology/openai/",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYBP0-9TxqZeJ8XDqDBc3eZJuKDuJg4cNP_DyXb-qonz7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reuters.com/technology/openai/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reuters.com%2Ftechnology%2Fopenai%2F",
+      "source": "Reuters"
+    },
+    {
+      "position": 4,
+      "title": "Sam Altman touts ChatGPT growth as OpenAI nears $100 ...",
+      "link": "https://www.cnbc.com/2026/02/09/sam-altman-touts-chatgpt-growth-as-openai-nears-100-billion-funding.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/2026/02/09/sam-altman-touts-chatgpt-growth-as-openai-nears-100-billion-funding.html&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECEoQAQ",
+      "displayed_link": "https://www.cnbc.com › 2026/02/09 › sam-altman-touts...",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYN74t9GSYp5tsVyLqErB56c.jpeg",
+      "date": "2 days ago",
+      "snippet": "OpenAI CEO Sam Altman told employees that ChatGPT's monthly growth is back above 10%, as competition ramps up in generative AI.",
+      "snippet_highlighted_words": [
+        "ChatGPT's monthly growth is back above 10"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "OpenAI CEO Sam Altman told employees that ChatGPT's monthly growth is back above 10%, as competition ramps up in generative AI.",
+          "source_info_link": "https://www.cnbc.com/2026/02/09/sam-altman-touts-chatgpt-growth-as-openai-nears-100-billion-funding.html",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYHQQj2c0DTBAgOTWJYnoLyFPBcRimrSNE_JvwcsXLlXO.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/2026/02/09/sam-altman-touts-chatgpt-growth-as-openai-nears-100-billion-funding.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2F2026%2F02%2F09%2Fsam-altman-touts-chatgpt-growth-as-openai-nears-100-billion-funding.html",
+      "source": "CNBC"
+    },
+    {
+      "position": 5,
+      "title": "Inside OpenAI's Decision to Kill the AI Model That People ...",
+      "link": "https://www.wsj.com/tech/ai/chatgpt-4o-openai-315138b8?gaa_at=eafs&gaa_n=AWEtsqeqzPYFMgJLdwrqx8FGBITzJXGBL5O5vadv128PN3UomViR7m6sXPtN&gaa_ts=698cd880&gaa_sig=ACiubFSKXjAhifTiYaeyDeU6ByQDDvBA_pAoawfW-_BiLNsiw_3Q7cgDqIFrWsx3lh-Tzd0Ztbc1W_s5ok7PCA%3D%3D",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.wsj.com/tech/ai/chatgpt-4o-openai-315138b8%3Fgaa_at%3Deafs%26gaa_n%3DAWEtsqeqzPYFMgJLdwrqx8FGBITzJXGBL5O5vadv128PN3UomViR7m6sXPtN%26gaa_ts%3D698cd880%26gaa_sig%3DACiubFSKXjAhifTiYaeyDeU6ByQDDvBA_pAoawfW-_BiLNsiw_3Q7cgDqIFrWsx3lh-Tzd0Ztbc1W_s5ok7PCA%253D%253D&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECHsQAQ",
+      "displayed_link": "https://www.wsj.com › ... › Artificial Intelligence",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYNr75ejoizHAwNvD8BVczMY.png",
+      "date": "2 days ago",
+      "snippet": "A California judge last week ruled to consolidate 13 lawsuits against OpenAI involving ChatGPT users who killed themselves, attempted suicide, ...",
+      "snippet_highlighted_words": [
+        "OpenAI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A California judge last week ruled to consolidate 13 lawsuits against OpenAI involving ChatGPT users who killed themselves, attempted suicide, ...",
+          "source_info_link": "https://www.wsj.com/tech/ai/chatgpt-4o-openai-315138b8?gaa_at=eafs&gaa_n=AWEtsqeqzPYFMgJLdwrqx8FGBITzJXGBL5O5vadv128PN3UomViR7m6sXPtN&gaa_ts=698cd880&gaa_sig=ACiubFSKXjAhifTiYaeyDeU6ByQDDvBA_pAoawfW-_BiLNsiw_3Q7cgDqIFrWsx3lh-Tzd0Ztbc1W_s5ok7PCA%3D%3D",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYPykXJSnJHh9aJ1edKAQHD5YWFNs59p3JRPj2xOQhg71.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.wsj.com/tech/ai/chatgpt-4o-openai-315138b8?gaa_at=eafs&gaa_n=AWEtsqeqzPYFMgJLdwrqx8FGBITzJXGBL5O5vadv128PN3UomViR7m6sXPtN&gaa_ts=698cd880&gaa_sig=ACiubFSKXjAhifTiYaeyDeU6ByQDDvBA_pAoawfW-_BiLNsiw_3Q7cgDqIFrWsx3lh-Tzd0Ztbc1W_s5ok7PCA%3D%3D&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fchatgpt-4o-openai-315138b8%3Fgaa_at%3Deafs%26gaa_n%3DAWEtsqeqzPYFMgJLdwrqx8FGBITzJXGBL5O5vadv128PN3UomViR7m6sXPtN%26gaa_ts%3D698cd880%26gaa_sig%3DACiubFSKXjAhifTiYaeyDeU6ByQDDvBA_pAoawfW-_BiLNsiw_3Q7cgDqIFrWsx3lh-Tzd0Ztbc1W_s5ok7PCA%253D%253D",
+      "source": "The Wall Street Journal"
+    },
+    {
+      "position": 6,
+      "title": "OpenAI Newsroom | Recent news",
+      "link": "https://openai.com/news/company-announcements/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://openai.com/news/company-announcements/&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECEgQAQ",
+      "displayed_link": "https://openai.com › news › company-announcements",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYDGdBh7VI0LTXPy9Z0mXnrg.png",
+      "snippet": "Recent news ; GPT-5.3-Codex Artcard 1x1. Introducing GPT-5.3-Codex · Feb 5, 2026 ; OpenAI Frontier 1x1. Introducing OpenAI Frontier · 8 min read ; Prism BlogPage 1x1.",
+      "snippet_highlighted_words": [
+        "Recent news"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Recent news ; GPT-5.3-Codex Artcard 1x1. Introducing GPT-5.3-Codex · Feb 5, 2026 ; OpenAI Frontier 1x1. Introducing OpenAI Frontier · 8 min read ; Prism BlogPage 1x1.",
+          "source_info_link": "https://openai.com/news/company-announcements/",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYEfkcBFSVShkdh42te1UpDaC-SYosBzi_CwhQx8Y-aJj.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://openai.com/news/company-announcements/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fopenai.com%2Fnews%2Fcompany-announcements%2F",
+      "source": "OpenAI"
+    },
+    {
+      "position": 7,
+      "title": "OpenAI (@OpenAI) / Posts / X",
+      "link": "https://x.com/OpenAI",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/OpenAI&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECEYQAQ",
+      "displayed_link": "4.6M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYAghEI1u0p0raRzahlJ9C8I.png",
+      "snippet": "Deep research in ChatGPT is now powered by GPT-5.2. Rolling out starting today with more improvements.",
+      "snippet_highlighted_words": [
+        "Deep research in ChatGPT is now powered by GPT-5.2"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Deep research in ChatGPT is now powered by GPT-5.2. Rolling out starting today with more improvements.",
+          "source_info_link": "https://x.com/OpenAI",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYDM38rAN2G-9VQgWFHXy60AdrVEiiME9opei6QLRxxF8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://x.com/OpenAI&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fx.com%2FOpenAI",
+      "source": "X · OpenAI"
+    },
+    {
+      "position": 8,
+      "title": "How OpenAI Uses ChatGPT to Catch 'Leakers'",
+      "link": "https://www.theinformation.com/newsletters/ai-agenda/openai-uses-chatgpt-catch-leakers",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.theinformation.com/newsletters/ai-agenda/openai-uses-chatgpt-catch-leakers&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQFnoECEcQAQ",
+      "displayed_link": "https://www.theinformation.com › newsletters › ai-agenda",
+      "favicon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYOqM3SGY1wcPLyrMwLLxZTs.png",
+      "date": "4 hours ago",
+      "snippet": "And recently, I came across a new application of AI that I can't say I had ever heard of before: using ChatGPT to catch so-called leakers. When ...",
+      "snippet_highlighted_words": [
+        "using ChatGPT to catch so-called leakers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "And recently, I came across a new application of AI that I can't say I had ever heard of before: using ChatGPT to catch so-called leakers. When ...",
+          "source_info_link": "https://www.theinformation.com/newsletters/ai-agenda/openai-uses-chatgpt-catch-leakers",
+          "icon": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/clYIS6wAopaxOebl1eEuYO4EoBY4e2TFAxszLgtGj_Arfp4zd4P8i7bhK1aKF1h7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.theinformation.com/newsletters/ai-agenda/openai-uses-chatgpt-catch-leakers&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.theinformation.com%2Fnewsletters%2Fai-agenda%2Fopenai-uses-chatgpt-catch-leakers",
+      "source": "The Information"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "OpenAI",
+      "author_description": "Artificial intelligence research group",
+      "source": "X",
+      "extensions": [
+        "1.4K+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsb_tOuGxTtSp2_5riqphHrr4VTbJDvSvCMXb4NFNG1cAXoH2t4rhV-5oLpQ&usqp=CAI&s"
+      ],
+      "title": "Now in deep research you can: - Connect to apps in ChatGPT and search specific sites - Track real-time progress and interrupt with follow-ups or new sources - View fullscreen reports",
+      "link": "https://x.com/OpenAI/status/2021299936948781095?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "1 day ago"
+    },
+    {
+      "author": "Matthew Berman",
+      "author_description": "AI commentator & interviewer",
+      "source": "YouTube",
+      "duration": "7:31",
+      "extensions": [
+        "33.9K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/boP_p-2YoZs/hqdefault.jpg"
+      ],
+      "title": "OpenAI's New Device was LEAKED (Dime)",
+      "link": "https://www.youtube.com/watch?v=boP_p-2YoZs",
+      "date": "1 day ago"
+    },
+    {
+      "author": "r/OpenAI",
+      "source": "Reddit",
+      "extensions": [
+        "90+ comments "
+      ],
+      "title": "OpenAI Is Making the Mistakes Facebook Made. I Quit.",
+      "snippet": "Popular comment · Meta is still making those mistakes",
+      "link": "https://www.reddit.com/r/OpenAI/comments/1r1z1jl/openai_is_making_the_mistakes_facebook_made_i_quit/",
+      "date": "5 hours ago"
+    },
+    {
+      "author": "Guillermo Flor",
+      "author_description": "Venture capital investor & author",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmrgiP7JQLGXmOr1gb5N83uFoaiMqaNsQrRxjrY_9ENRPMuXkxjbgiAMuQig&usqp=CAI&s"
+      ],
+      "title": "Breaking: Former OpenAI researcher just quit. This is why: Not over “AI doom”. Over ads. Zoë Hitzig published a NYT guest essay titled “OpenAI Is Making the Mistakes Facebook Made. I Quit.” The same week ChatGPT started testing advertising. Her argument",
+      "link": "https://www.linkedin.com/posts/guillermoflor_breaking-former-openai-researcher-just-quit-activity-7427389956542689280-v5UC",
+      "date": "3 hours ago"
+    },
+    {
+      "author": "Sebastian Mallaby",
+      "author_description": "International economics expert",
+      "source": "The New York Times",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXZm5KztdBKhM4QbErPRyXfVbS2SlfSW46CU1ETAITWHJxD0P9XeejPKASyg&usqp=CAI&s"
+      ],
+      "title": "Opinion | This Is What Convinced Me OpenAI Will Run Out of Money",
+      "link": "https://www.nytimes.com/2026/01/13/opinion/openai-ai-bubble-financing.html",
+      "date": "1 month ago"
+    },
+    {
+      "author": "The PrimeTime",
+      "source": "YouTube",
+      "duration": "12:54",
+      "extensions": [
+        "263.2K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/jUiZg4LQgiY/hqdefault.jpg"
+      ],
+      "title": "OpenAI's New Era",
+      "link": "https://www.youtube.com/watch?v=jUiZg4LQgiY",
+      "date": "2 days ago"
+    },
+    {
+      "author": "SAMTIME",
+      "author_description": "Australian tech comedian",
+      "source": "YouTube",
+      "duration": "3:31",
+      "extensions": [
+        "303.2K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/4i1Iy6jJ3oY/hqdefault.jpg"
+      ],
+      "title": "OpenAI Reacts to Running Out of Money",
+      "link": "https://www.youtube.com/watch?v=4i1Iy6jJ3oY",
+      "date": "5 days ago"
+    },
+    {
+      "author": "r/ChatGPT",
+      "source": "Reddit",
+      "extensions": [
+        "180+ comments "
+      ],
+      "title": "OpenAI executive who opposed ‘Adult Mode’ fired for sexual discrimination",
+      "snippet": "Popular comment · All this talk about “Adult Mode” and yet still haven’t seen it yet lmao.",
+      "link": "https://www.reddit.com/r/ChatGPT/comments/1r1k5oz/openai_executive_who_opposed_adult_mode_fired_for/",
+      "date": "17 hours ago"
+    },
+    {
+      "author": "evolving.ai",
+      "source": "Instagram",
+      "extensions": [
+        "10.8K+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQajU0HRsQ9D0dfN4nn5ISqyXVPkE1_F9xGZNYWq7Z4ZcUzSCqFL8fgKIvlCg&usqp=CAI&s"
+      ],
+      "title": "🚨 OpenAI CEO Sam Altman says AI will not replace people, but people who use AI will replace those who do not. That line sums up where we are right now. The shift is not just about smarter tools, it is about how fast individuals adapt. AI is becoming a skill layer across every job, from coding and design to law, marketing and operations. The gap is no longer human versus machine, it is human with AI versus human without it. The advantage goes to those who learn how to work with these systems early and make them part of their daily workflow. What are your thoughts on this? 🤔💬",
+      "link": "https://www.instagram.com/p/DUilrm8CINx/",
+      "date": "2 days ago"
+    },
+    {
+      "author": "LegacyKillaHD",
+      "author_description": "Gaming content creator",
+      "source": "YouTube",
+      "duration": "20:22",
+      "extensions": [
+        "125K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/WplM9qpxyBs/hqdefault.jpg"
+      ],
+      "title": "OpenAI is Crashing HARD, And They're Blaming You...",
+      "link": "https://www.youtube.com/watch?v=WplM9qpxyBs",
+      "date": "3 days ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcS_Tjz9Jvmsg-f-Jr9ANbLqUuQ6wZZIQfqQtQ"
+    },
+    {
+      "author": "r/stocks",
+      "source": "Reddit",
+      "extensions": [
+        "70+ comments "
+      ],
+      "title": "When OpenAI goes public later this year, do you think it will affect the whole AI side of market?",
+      "snippet": "Popular comment · I think it's generally pretty well-known how much money they are burning so I don't expect much news. I didn't even know they were going public, when is that happening?",
+      "link": "https://www.reddit.com/r/stocks/comments/1r124c6/when_openai_goes_public_later_this_year_do_you/",
+      "date": "1 day ago"
+    },
+    {
+      "author": "Julia McCoy",
+      "author_description": "AI leader & founder",
+      "source": "YouTube",
+      "duration": "8:05",
+      "extensions": [
+        "50.5K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/SG71c_W25-s/hqdefault.jpg"
+      ],
+      "title": "OpenAI Just Betrayed Nvidia: The AI War Begins NOW",
+      "link": "https://www.youtube.com/watch?v=SG71c_W25-s",
+      "date": "3 days ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTkWrI5ayjyiysVu0PMH_kaihrTnc7d1gGHZA"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "OpenAI’s Biggest Challenge Is Turning Its A.I. Into a Cash Machine",
+      "link": "https://www.nytimes.com/2026/02/11/technology/openai-revenue-challenge.html",
+      "source": "The New York Times",
+      "source_logo": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/1OCUGzt9Fs7Q64BY0yitMkdmYm5Nk9ynno-79zuw9bg.png",
+      "date": "3 hours ago"
+    },
+    {
+      "title": "Inside OpenAI’s Decision to Kill the AI Model That People Loved Too Much - WSJ",
+      "link": "https://www.wsj.com/tech/ai/chatgpt-4o-openai-315138b8?gaa_at=eafs&gaa_n=AWEtsqcEyg1pNnuG7XSo5AmK71K8M7UaMGe6Qmf6P9YWqeKfxEzmdmTL6Hlu&gaa_ts=698cd880&gaa_sig=hDYYuJKOkFWPM6p0BFt3WgUqh9_eiPipYW1-QWijNlfk9qhc8SQ22s7ldxJrb9JrIhWdFRTVWy6VWr68CKgz9Q%3D%3D",
+      "source": "The Wall Street Journal",
+      "source_logo": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/AZSVQQIJ1yTZsXJ7UVeI9zUGfXJPEjh-CxLwXgd7O04.png",
+      "date": "1 day ago"
+    },
+    {
+      "title": "Sam Altman touts ChatGPT's reaccelerating growth to employees as OpenAI closes in on $100 billion funding",
+      "link": "https://www.cnbc.com/2026/02/09/sam-altman-touts-chatgpt-growth-as-openai-nears-100-billion-funding.html",
+      "source": "CNBC",
+      "source_logo": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/8BeC3PR-xNUEYdo39cFgJualfgsycvpatxevoWgLGrM.png",
+      "date": "2 days ago"
+    },
+    {
+      "title": "How OpenAI Uses ChatGPT to Catch ‘Leakers’",
+      "link": "https://www.theinformation.com/newsletters/ai-agenda/openai-uses-chatgpt-catch-leakers",
+      "source": "The Information",
+      "source_logo": "https://serpapi.com/searches/698cd4f852acc691ad452776/images/6csL1f8-XCLk55f_6fHGcbdeebyGHdjA55tRX24sLOo.png",
+      "date": "4 hours ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+news+about+OpenAI&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQt8YBKAJ6BAh2EAU",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&tbm=nws",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "OpenAI announcement today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI+announcement+today&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI+announcement+today"
+    },
+    {
+      "block_position": 1,
+      "query": "OpenAI News X",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI+News+X&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI+News+X"
+    },
+    {
+      "block_position": 1,
+      "query": "OpenAI ChatGPT news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI+ChatGPT+news&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI+ChatGPT+news"
+    },
+    {
+      "block_position": 1,
+      "query": "OpenAI news Reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI+news+Reddit&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI+news+Reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "OpenAI press contact",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI+press+contact&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI+press+contact"
+    },
+    {
+      "block_position": 1,
+      "query": "OpenAI announcement today live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI+announcement+today+live&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI+announcement+today+live"
+    },
+    {
+      "block_position": 1,
+      "query": "OpenAI upcoming model",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI+upcoming+model&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI+upcoming+model"
+    },
+    {
+      "block_position": 1,
+      "query": "Openai news o3",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Openai+news+o3&sa=X&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Openai+news+o3"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=10&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8NMDegQIERAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=10&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAE",
+      "3": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=20&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAG",
+      "4": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=30&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAI",
+      "5": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=40&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAK",
+      "6": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=50&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAM",
+      "7": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=60&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAO",
+      "8": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=70&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAQ",
+      "9": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=80&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAS",
+      "10": "https://www.google.com/search?q=Recent+news+about+OpenAI&sca_esv=5b6dfac1f9c325dc&ei=_NSMab2TDJXj2roPh_esoAs&start=90&sa=N&sstk=Af77f_drYsVXN4z6N8-_rt5Fw6PQn4hwjKAYK_zhetpuM2LZ-Uky6uxVjBKYdJ6FMnV3ZWcs8Sw8w90DUYOOulW5R-DcEF5xTFlkQw&ved=2ahUKEwi9gZXnktKSAxWVsVYBHYc7C7QQ8tMDegQIERAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+news+about+OpenAI&start=90"
+    }
+  }
+}

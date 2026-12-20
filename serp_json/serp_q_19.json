@@ -1,0 +1,300 @@
+{
+  "search_metadata": {
+    "id": "698cd360d0a88f56eb306e0a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-tTe7nalRq373Kp40-r-PA/698cd360d0a88f56eb306e0a.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/-tTe7nalRq373Kp40-r-PA/698cd360d0a88f56eb306e0a.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:12 UTC",
+    "processed_at": "2026-02-11 19:07:12 UTC",
+    "google_url": "https://www.google.com/search?q=corporate+website+of+BASF&oq=corporate+website+of+BASF&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/-tTe7nalRq373Kp40-r-PA/698cd360d0a88f56eb306e0a.html",
+    "total_time_taken": 10.33
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "corporate website of BASF",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "corporate website of BASF",
+    "total_results": 13700000,
+    "time_taken_displayed": 0.58,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Where is BASF headquartered in the US?",
+      "type": "featured_snippet",
+      "snippet": "BASF Corporation, headquartered in Florham Park, New Jersey, is the North American affiliate of BASF SE, Ludwigshafen, Germany.",
+      "title": "Florham Park, New Jersey",
+      "link": "https://www.basf.com/us/en/who-we-are#:~:text=BASF%20Corporation%2C%20headquartered%20in%20Florham,BASF%20SE%2C%20Ludwigshafen%2C%20Germany.",
+      "displayed_link": "https://www.basf.com › who-we-are",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJXaGVyZSBpcyBCQVNGIGhlYWRxdWFydGVyZWQgaW4gdGhlIFVTPyIsImxrIjoiR2lWM2FHVnlaU0JwY3lCaVlYTm1JR2hsWVdSeGRXRnlkR1Z5WldRZ2FXNGdkR2hsSUhWeiIsImJzIjoiYzIyTndRcUNRQlJGYVR1cklBb1pDQjZGdFhmVExxbEY1TnJFOWFRak00anpiQndUZjZKTl9XRV9rcHBHUWR0M3p6bVBuTWdxRkZ4emtBWHNkXzRCQkdmeHBXVGFOTWNZcEFJak9BUy1hejBqWjAzdGFvRFByRWotdzJWQk5tUjJ4QXBpQkE4aVZJWkZwcXU3MXMxeUtMVTZlUmlrU2xCbnpFaFVaRXNXb2NDMjM1Wnlwcmt5RFpqbFROV0FTUi01Qjg2VVRycklMMEk4TWctRmpNVEhNWWdwNEpYclhuMWtqazJYbmRvLVlTbFg3X2xjUV9WdGprY3YiLCJpZCI6ImZjX2FkT01hYnloTHZ1aTVOb1BscGZaS1FfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJXaGVyZSBpcyBCQVNGIGhlYWRxdWFydGVyZWQgaW4gdGhlIFVTPyIsImxrIjoiR2lWM2FHVnlaU0JwY3lCaVlYTm1JR2hsWVdSeGRXRnlkR1Z5WldRZ2FXNGdkR2hsSUhWeiIsImJzIjoiYzIyTndRcUNRQlJGYVR1cklBb1pDQjZGdFhmVExxbEY1TnJFOWFRak00anpiQndUZjZKTl9XRV9rcHBHUWR0M3p6bVBuTWdxRkZ4emtBWHNkXzRCQkdmeHBXVGFOTWNZcEFJak9BUy1hejBqWjAzdGFvRFByRWotdzJWQk5tUjJ4QXBpQkE4aVZJWkZwcXU3MXMxeUtMVTZlUmlrU2xCbnpFaFVaRXNXb2NDMjM1Wnlwcmt5RFpqbFROV0FTUi01Qjg2VVRycklMMEk4TWctRmpNVEhNWWdwNEpYclhuMWtqazJYbmRvLVlTbFg3X2xjUV9WdGprY3YiLCJpZCI6ImZjX2FkT01hYnloTHZ1aTVOb1BscGZaS1FfMSJ9"
+    },
+    {
+      "question": "How do I contact BASF?",
+      "type": "featured_snippet",
+      "snippet": "You can find out more about BASF at www.BASFRefinish.com or about BASF's privacy practices by viewing its Privacy Policy on the BASF website. You may contact the Service Provider at: 26701 Telegraph Road, Southfield, MI 48033 Telephone: 1-800-825-3000, Email: support@basfrefinish.com.",
+      "title": "Contact Us - Login | - BASF",
+      "link": "https://www2.refinish.basf.us/contact/#:~:text=You%20can%20find%20out%20more,%3A%20support%40basfrefinish.com.",
+      "displayed_link": "https://www2.refinish.basf.us › contact",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb250YWN0IEJBU0Y/IiwibGsiOiJHaGhpWVhObUlHTnZiblJoWTNRZ2FXNW1iM0p0WVhScGIyNCIsImJzIjoiYzIyTndRcUNRQlJGYVR1cklBb1pDQjZGdFhmVExxbEY1TnJFOWFRak00anpiQndUZjZKTl9XRV9rcHBHUWR0M3p6bVBuTWdxRkZ4emtBWHNkXzRCQkdmeHBXVGFOTWNZcEFJak9BUy1hejBqWjAzdGFvRFByRWotdzJWQk5tUjJ4QXBpQkE4aVZJWkZwcXU3MXMxeUtMVTZlUmlrU2xCbnpFaFVaRXNXb2NDMjM1Wnlwcmt5RFpqbFROV0FTUi01Qjg2VVRycklMMEk4TWctRmpNVEhNWWdwNEpYclhuMWtqazJYbmRvLVlTbFg3X2xjUV9WdGprY3YiLCJpZCI6ImZjX2FkT01hYnloTHZ1aTVOb1BscGZaS1FfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb250YWN0IEJBU0Y%2FIiwibGsiOiJHaGhpWVhObUlHTnZiblJoWTNRZ2FXNW1iM0p0WVhScGIyNCIsImJzIjoiYzIyTndRcUNRQlJGYVR1cklBb1pDQjZGdFhmVExxbEY1TnJFOWFRak00anpiQndUZjZKTl9XRV9rcHBHUWR0M3p6bVBuTWdxRkZ4emtBWHNkXzRCQkdmeHBXVGFOTWNZcEFJak9BUy1hejBqWjAzdGFvRFByRWotdzJWQk5tUjJ4QXBpQkE4aVZJWkZwcXU3MXMxeUtMVTZlUmlrU2xCbnpFaFVaRXNXb2NDMjM1Wnlwcmt5RFpqbFROV0FTUi01Qjg2VVRycklMMEk4TWctRmpNVEhNWWdwNEpYclhuMWtqazJYbmRvLVlTbFg3X2xjUV9WdGprY3YiLCJpZCI6ImZjX2FkT01hYnloTHZ1aTVOb1BscGZaS1FfMSJ9"
+    },
+    {
+      "question": "Who is the parent company of BASF?",
+      "type": "featured_snippet",
+      "snippet": "As the publicly listed parent company of the BASF Group, BASF SE takes a central position: Directly or indirectly, it holds the shares in the companies belonging to the BASF Group, and is also one of the largest operating companies.",
+      "title": "BASF SE",
+      "link": "https://www.basf.com/cn/en/media/GC-report/GC-report-2022/the-basf-group#:~:text=As%20the%20publicly%20listed%20parent,of%20the%20largest%20operating%20companies.",
+      "displayed_link": "https://www.basf.com › GC-report › GC-report-2022 › t...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnBLWZ4Jzqm0qBggRyVZr6tdVaWinUCrbS9giYskzW&s",
+      "source_logo": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/hMJgDtZLDX8ETS27lge4YOfllo8Rd3l-eLOzzMG38HM.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJXaG8gaXMgdGhlIHBhcmVudCBjb21wYW55IG9mIEJBU0Y/IiwibGsiOiJHaE5pWVhObUlIQmhjbVZ1ZENCamIyMXdZVzU1IiwiYnMiOiJjMjJOd1FxQ1FCUkZhVHVySUFvWkNCNkZ0WGZUTHFsRjVOckU5YVFqTTRqemJCd1RmNkpOX1dFX2twcEdRZHQzenptUG5NZ3FGRnh6a0FYc2RfNEJCR2Z4cFdUYU5NY1lwQUlqT0FTLWF6MGpaMDN0YW9EUHJFai13MlZCTm1SMnhBcGlCQThpVklaRnBxdTcxczF5S0xVNmVSaWtTbEJuekVoVVpFc1dvY0MyMzVaeXBya3lEWmpsVE5XQVNSLTVCODZVVHJySUwwSThNZy1Gak1USE1ZZ3A0SlhyWG4xa2prMlhuZG8tWVNsWDdfbGNRX1Z0amtjdiIsImlkIjoiZmNfYWRPTWFieWhMdnVpNU5vUGxwZlpLUV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJXaG8gaXMgdGhlIHBhcmVudCBjb21wYW55IG9mIEJBU0Y%2FIiwibGsiOiJHaE5pWVhObUlIQmhjbVZ1ZENCamIyMXdZVzU1IiwiYnMiOiJjMjJOd1FxQ1FCUkZhVHVySUFvWkNCNkZ0WGZUTHFsRjVOckU5YVFqTTRqemJCd1RmNkpOX1dFX2twcEdRZHQzenptUG5NZ3FGRnh6a0FYc2RfNEJCR2Z4cFdUYU5NY1lwQUlqT0FTLWF6MGpaMDN0YW9EUHJFai13MlZCTm1SMnhBcGlCQThpVklaRnBxdTcxczF5S0xVNmVSaWtTbEJuekVoVVpFc1dvY0MyMzVaeXBya3lEWmpsVE5XQVNSLTVCODZVVHJySUwwSThNZy1Gak1USE1ZZ3A0SlhyWG4xa2prMlhuZG8tWVNsWDdfbGNRX1Z0amtjdiIsImlkIjoiZmNfYWRPTWFieWhMdnVpNU5vUGxwZlpLUV8xIn0%3D"
+    },
+    {
+      "question": "Which company took over BASF?",
+      "type": "featured_snippet",
+      "snippet": "BASF's European coatings business was taken over by AkzoNobel in 1999.",
+      "title": "BASF - Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/BASF#:~:text=BASF's%20European%20coatings%20business%20was%20taken%20over%20by%20AkzoNobel%20in%201999.",
+      "displayed_link": "https://en.wikipedia.org › wiki › BASF",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2im6YJurvC-aYwsQhWfIreuTESVYqwYdYIo_LlBnkHA&s",
+      "source_logo": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/hMJgDtZLDX8ETS27lge4YKshwi576lr2_j9AFAuK1ic.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJXaGljaCBjb21wYW55IHRvb2sgb3ZlciBCQVNGPyIsImxrIjoiR2lOaVlYTm1JR2x6SUhSaGEyVnVJRzkyWlhJZ1lua2dkMmhwWTJnZ1kyOXRjR0Z1ZVEiLCJicyI6ImMyMk53UXFDUUJSRmFUdXJJQW9aQ0I2RnRYZlRMcWxGNU5yRTlhUWpNNGp6YkJ3VGY2Sk5fV0Vfa3BwR1FkdDN6em1Qbk1ncUZGeHprQVhzZF80QkJHZnhwV1RhTk1jWXBBSWpPQVMtYXowalowM3Rhb0RQckVqLXcyVkJObVIyeEFwaUJBOGlWSVpGcHF1NzFzMXlLTFU2ZVJpa1NsQm56RWhVWkVzV29jQzIzNVp5cHJreURaamxUTldBU1ItNUI4NlVUcnJJTDBJOE1nLUZqTVRITVlncDRKWHJYbjFramsyWG5kby1ZU2xYN19sY1FfVnRqa2N2IiwiaWQiOiJmY19hZE9NYWJ5aEx2dWk1Tm9QbHBmWktRXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsU1pWaHNRalpOZDB4M1pGcDRhMmM0UmtvelIxQlpPWE55ZVc1UGEzSmlaakZTT1VKVGNuRXROR2wxZUZJdGMzZGtUemRCY2xwNGNFSkpTMVkzWVRJNVRtRmxNSEJSYm10aGVUbHhYMWxVY2pSa00wSlRRbEl6YldSb1FSSVdZV1JQVFdGaWVXaE1kblZwTlU1dlVHeHdabHBMVVJvaVFVcExURVp0U1V0Q1NsTTFTVW90TnkwNGRHOVNWRTlLVm1ocVoxcFhXbmxSVVEiLCJmY3YiOiIzIiwiZWkiOiJhZE9NYWJ5aEx2dWk1Tm9QbHBmWktRIiwicWMiOiJDaGxqYjNKd2IzSmhkR1VnZDJWaWMybDBaU0J2WmlCaVlYTm1FQUI5Sm9CUVB3IiwicXVlc3Rpb24iOiJXaGljaCBjb21wYW55IHRvb2sgb3ZlciBCQVNGPyIsImxrIjoiR2lOaVlYTm1JR2x6SUhSaGEyVnVJRzkyWlhJZ1lua2dkMmhwWTJnZ1kyOXRjR0Z1ZVEiLCJicyI6ImMyMk53UXFDUUJSRmFUdXJJQW9aQ0I2RnRYZlRMcWxGNU5yRTlhUWpNNGp6YkJ3VGY2Sk5fV0Vfa3BwR1FkdDN6em1Qbk1ncUZGeHprQVhzZF80QkJHZnhwV1RhTk1jWXBBSWpPQVMtYXowalowM3Rhb0RQckVqLXcyVkJObVIyeEFwaUJBOGlWSVpGcHF1NzFzMXlLTFU2ZVJpa1NsQm56RWhVWkVzV29jQzIzNVp5cHJreURaamxUTldBU1ItNUI4NlVUcnJJTDBJOE1nLUZqTVRITVlncDRKWHJYbjFramsyWG5kby1ZU2xYN19sY1FfVnRqa2N2IiwiaWQiOiJmY19hZE9NYWJ5aEx2dWk1Tm9QbHBmWktRXzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "BASF – Global Home",
+      "link": "https://www.basf.com/global/en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf.com/global/en&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECBwQAQ",
+      "displayed_link": "https://www.basf.com › global",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM5a2Mdfjv4-uIkQX31kN8HE.png",
+      "snippet": "We invest in young, fast-growing companies worldwide. BASF Group's corporate venture capital company. People at BASF. A man in a greenhouse. Our Change Makers.",
+      "snippet_highlighted_words": [
+        "BASF Group's corporate venture capital company"
+      ],
+      "source": "BASF"
+    },
+    {
+      "position": 2,
+      "title": "BASF – United States",
+      "link": "https://www.basf.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf.com/&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECBkQAQ",
+      "displayed_link": "https://www.basf.com",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM9sOqbNnqNV0xBDZ4JFw-YY.png",
+      "snippet": "At BASF, we create chemistry for a sustainable future. We combine economic success with environmental protection and social responsibility.",
+      "snippet_highlighted_words": [
+        "BASF"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Careers",
+            "link": "https://www.basf.com/us/en/careers"
+          },
+          {
+            "title": "Who we are",
+            "link": "https://www.basf.com/us/en/who-we-are"
+          },
+          {
+            "title": "Products",
+            "link": "https://www.basf.com/us/en/products"
+          },
+          {
+            "title": "Investors",
+            "link": "https://www.basf.com/us/en/investors"
+          }
+        ]
+      },
+      "source": "BASF"
+    },
+    {
+      "position": 3,
+      "title": "Organization",
+      "link": "https://www.basf.com/us/en/who-we-are/organization",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf.com/us/en/who-we-are/organization&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECB0QAQ",
+      "displayed_link": "https://www.basf.com › Home › Who we are",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM_ehh2cBIaQeV-wU3VqNepQ.png",
+      "snippet": "The operating divisions, the service units, research and development and the corporate center are the cornerstones of the BASF organization.",
+      "snippet_highlighted_words": [
+        "corporate",
+        "BASF"
+      ],
+      "source": "BASF"
+    },
+    {
+      "position": 4,
+      "title": "Who we are",
+      "link": "https://www.basf.com/us/en/who-we-are",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf.com/us/en/who-we-are&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECBsQAQ",
+      "displayed_link": "https://www.basf.com › who-we-are",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM-H5CqDJ7-_2T4LhbOtThvY.png",
+      "snippet": "At BASF, we create chemistry for a sustainable future. Our ambition: We want to be the preferred chemical company to enable our customers' green transformation.",
+      "snippet_highlighted_words": [
+        "BASF"
+      ],
+      "source": "BASF"
+    },
+    {
+      "position": 5,
+      "title": "Careers",
+      "link": "https://www.basf.com/us/en/careers",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf.com/us/en/careers&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECE4QAQ",
+      "displayed_link": "https://www.basf.com › careers",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM5-QqZ8Zv07-t745q4Ndv6k.png",
+      "snippet": "At BASF, we pride ourselves in providing a work environment that allows you to thrive and grow throughout your career. More.",
+      "snippet_highlighted_words": [
+        "ASF"
+      ],
+      "source": "BASF"
+    },
+    {
+      "position": 6,
+      "title": "Products",
+      "link": "https://www.basf.com/global/en/products",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf.com/global/en/products&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECE0QAQ",
+      "displayed_link": "https://www.basf.com › global › products",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM2ofPf1sa2WBB6fOeIbWCTM.png",
+      "snippet": "Our portfolio ranges from chemicals and materials to industrial solutions, surface technologies, nutrition & care and agricultural solutions.",
+      "source": "BASF"
+    },
+    {
+      "position": 7,
+      "title": "BASF Pest Control",
+      "link": "https://pestcontrol.basf.us/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pestcontrol.basf.us/&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECEwQAQ",
+      "displayed_link": "https://pestcontrol.basf.us",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM257byboThMJEoT1O3lwpSI.png",
+      "snippet": "BASF offers a comprehensive portfolio of modern pest control solutions for the most demanding pest management professionals. Whether your specific area is ...",
+      "snippet_highlighted_words": [
+        "BASF offers a comprehensive portfolio of modern pest control solutions"
+      ],
+      "source": "BASF Pest Control"
+    },
+    {
+      "position": 8,
+      "title": "History",
+      "link": "https://www.basf.com/global/en/who-we-are/history",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf.com/global/en/who-we-are/history&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECEgQAQ",
+      "displayed_link": "https://www.basf.com › Home › Who we are",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM25mu97mcVYUBTqgmwy_-9g.png",
+      "snippet": "Discover a company history which shows how chemistry enables new ideas and solutions. For more than 150 years – from 1865 until the recent past.",
+      "snippet_highlighted_words": [
+        "company"
+      ],
+      "source": "BASF"
+    },
+    {
+      "position": 9,
+      "title": "jobs at BASF - At BASF, we offer a range of exciting job ...",
+      "link": "https://basf.jobs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://basf.jobs/&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECEsQAQ",
+      "displayed_link": "https://basf.jobs",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM1N_sOaFFgePtuvJLkClgGE.png",
+      "snippet": "Discover your job matches with us! Upload CV / Resumé Job Agent We will inform you when new suitable positions become available.",
+      "source": "BASF Career Website"
+    },
+    {
+      "position": 10,
+      "title": "Global",
+      "link": "https://www.basf-coatings.com/global/en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basf-coatings.com/global/en&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQFnoECEcQAQ",
+      "displayed_link": "https://www.basf-coatings.com › global",
+      "favicon": "https://serpapi.com/searches/698cd360d0a88f56eb306e0a/images/yz3UlGMpsfsnMZl2xqJwM0udfOnkYLSgdnfds9GPR5g.png",
+      "snippet": "Get to know one of the leading suppliers of global surface solutions. At BASF Coatings, we are driven by passion and science to always go beyond the surface ...",
+      "snippet_highlighted_words": [
+        "Get to know one of the leading suppliers of global surface solutions"
+      ],
+      "source": "BASF Coatings"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Corporate website of basf wikipedia",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Corporate+website+of+basf+wikipedia&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Corporate+website+of+basf+wikipedia"
+    },
+    {
+      "block_position": 1,
+      "query": "Corporate website of basf careers",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Corporate+website+of+basf+careers&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Corporate+website+of+basf+careers"
+    },
+    {
+      "block_position": 1,
+      "query": "BASF chemical products List",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BASF+chemical+products+List&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BASF+chemical+products+List"
+    },
+    {
+      "block_position": 1,
+      "query": "BASF Germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BASF+Germany&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BASF+Germany"
+    },
+    {
+      "block_position": 1,
+      "query": "BASF locations in USA",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BASF+locations+in+USA&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BASF+locations+in+USA"
+    },
+    {
+      "block_position": 1,
+      "query": "Corporate website of basf india",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Corporate+website+of+basf+india&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Corporate+website+of+basf+india"
+    },
+    {
+      "block_position": 1,
+      "query": "BASF company name",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BASF+company+name&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BASF+company+name"
+    },
+    {
+      "block_position": 1,
+      "query": "D BASF company",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=D+BASF+company&sa=X&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=D+BASF+company"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=10&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=10&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=20&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=30&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=40&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=50&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=60&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=70&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=80&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=corporate+website+of+BASF&sca_esv=5b6dfac1f9c325dc&ei=adOMabyhLvui5NoPlpfZKQ&start=90&sa=N&sstk=Af77f_e88Z6vn3cJ8ZYnkix-pqA84GCoZ0yZhMHkJYHvAzmjwFiDwGQZtAXCHxdYISIK0nnzg520vJMl04rbaoxTWrCqhff5jD32PQ&ved=2ahUKEwj8-aGnkdKSAxV7EVkFHZZLNgUQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+BASF&start=90"
+    }
+  }
+}

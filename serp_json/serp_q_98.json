@@ -1,0 +1,568 @@
+{
+  "search_metadata": {
+    "id": "698cd579ccb1e99024c5bc95",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/qAlHE-aj7e-edLWO2tW8uQ/698cd579ccb1e99024c5bc95.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/qAlHE-aj7e-edLWO2tW8uQ/698cd579ccb1e99024c5bc95.json_with_pixel_position",
+    "created_at": "2026-02-11 19:16:09 UTC",
+    "processed_at": "2026-02-11 19:16:09 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+Tesla+earnings+report&oq=Latest+Tesla+earnings+report&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/qAlHE-aj7e-edLWO2tW8uQ/698cd579ccb1e99024c5bc95.html",
+    "total_time_taken": 2.64
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest Tesla earnings report",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest Tesla earnings report",
+    "total_results": 22200000,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Tesla Q4 and full year 2025 Financial Results and Q&A Webcast",
+      "link": "https://www.youtube.com/watch?v=oK0UZEE9GPo",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgZQMnsw_0VADEdLjiJ51kAf5s8C2z9HgSaVAtxKaMbWkeYyfKFknIuw&s",
+      "channel": "Tesla",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Live: Tesla Q4 Earnings Report Coverage & Analysis (Q4-25)",
+      "link": "https://www.youtube.com/watch?v=04wA5HdHneI",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvtWT38gn8W42dcno3XfOHFBf5wqVNB92wj3d7mffBMTnMf0Mezv0mOg&s",
+      "channel": "Tesla Daily",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Live: Tesla Q4 Earnings Call 2025 (TSLA)",
+      "link": "https://www.youtube.com/watch?v=NIbmWsZLMHw",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_j36B69_A46wX0-XKauoHo_fLZOMdgVyBnAFqhPBy6dI4FsIB3GlDyg&s",
+      "channel": "Tesla Daily",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is Tesla's latest earnings report?",
+      "type": "featured_snippet",
+      "snippet": "Tesla (TSLA) Latest Earnings Tesla (TSLA) reported its most recent earnings on Jan 28, 2026 for Q4 2025, posting earnings per share (EPS) of $0.50. This exceeded analysts' expectations of $0.40 by 25.00%, marking a Beat. For comparison, Tesla reported EPS of $0.73 in the same quarter last year.",
+      "title": "Tesla (TSLA) Earnings: Latest Report ... - Public Investing",
+      "link": "https://public.com/stocks/tsla/earnings#:~:text=Tesla%20(TSLA)%20Latest%20Earnings&text=Tesla%20(TSLA)%20reported%20its%20most,the%20same%20quarter%20last%20year.",
+      "displayed_link": "https://public.com › Stocks › Tesla",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIFRlc2xhJ3MgbGF0ZXN0IGVhcm5pbmdzIHJlcG9ydD8iLCJsayI6IkdoeDBaWE5zWVNCc1lYUmxjM1FnWldGeWJtbHVaM01nY21Wd2IzSjAiLCJicyI6ImMzM1BNUXZDTUJDR1lWeHYwYkVFS1lkV3V3ZWNPNHJvSkVKZG96MXNJTFlsT2F6dTRoX3pqNm0xTFNycWZBOHY5OEVDd2poVmpOcmhpcHhSb1VPam1Cd2pLWnZwYk9mUVVwRmJqcnh6Vl9xaXp3XzF3OEFTUmxXTjlaNncxTVk4b19XNTVaRjNYY3V4Q01wM3k5OHN6R0U0cTU5RE9oYTBaVXFRYzl5UWVpbktRQXp1R19nX2d5bGduSjR3VlFkcWtzMkV4T1pGUVVua1hTWVNoVjlXckMxLXFGN25CZyIsImlkIjoiZmNfZTlXTWFaSC1MY2pDcDg0UDNhN0V1QThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIFRlc2xhJ3MgbGF0ZXN0IGVhcm5pbmdzIHJlcG9ydD8iLCJsayI6IkdoeDBaWE5zWVNCc1lYUmxjM1FnWldGeWJtbHVaM01nY21Wd2IzSjAiLCJicyI6ImMzM1BNUXZDTUJDR1lWeHYwYkVFS1lkV3V3ZWNPNHJvSkVKZG96MXNJTFlsT2F6dTRoX3pqNm0xTFNycWZBOHY5OEVDd2poVmpOcmhpcHhSb1VPam1Cd2pLWnZwYk9mUVVwRmJqcnh6Vl9xaXp3XzF3OEFTUmxXTjlaNncxTVk4b19XNTVaRjNYY3V4Q01wM3k5OHN6R0U0cTU5RE9oYTBaVXFRYzl5UWVpbktRQXp1R19nX2d5bGduSjR3VlFkcWtzMkV4T1pGUVVua1hTWVNoVjlXckMxLXFGN25CZyIsImlkIjoiZmNfZTlXTWFaSC1MY2pDcDg0UDNhN0V1QThfMSJ9"
+    },
+    {
+      "question": "What time will Tesla report earnings?",
+      "type": "featured_snippet",
+      "snippet": "Tesla's quarterly earnings report typically lands a few minutes after 4 p.m. Eastern time.",
+      "title": "What Time Will Tesla Report Earnings Today? - Barron's",
+      "date": "Jan 29, 2026",
+      "link": "https://www.barrons.com/livecoverage/tesla-earnings-stock-price-elon-musk-ai-robotaxis/card/what-time-will-tesla-report-earnings-today--xYSk3elgqjS2iyKCzMoA#:~:text=Tesla's%20quarterly%20earnings%20report%20typically,after%204%20p.m.%20Eastern%20time.",
+      "displayed_link": "https://www.barrons.com › livecoverage › card › what-ti...",
+      "source_logo": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/k38TheVUY4HaawU_NJ_xtjA3NsUMfOCViR25GY-5tBE.jpeg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJXaGF0IHRpbWUgd2lsbCBUZXNsYSByZXBvcnQgZWFybmluZ3M/IiwibGsiOiJHaVIzYUdGMElIUnBiV1VnZDJsc2JDQjBaWE5zWVNCeVpYQnZjblFnWldGeWJtbHVaM00iLCJicyI6ImMzM1BNUXZDTUJDR1lWeHYwYkVFS1lkV3V3ZWNPNHJvSkVKZG96MXNJTFlsT2F6dTRoX3pqNm0xTFNycWZBOHY5OEVDd2poVmpOcmhpcHhSb1VPam1Cd2pLWnZwYk9mUVVwRmJqcnh6Vl9xaXp3XzF3OEFTUmxXTjlaNncxTVk4b19XNTVaRjNYY3V4Q01wM3k5OHN6R0U0cTU5RE9oYTBaVXFRYzl5UWVpbktRQXp1R19nX2d5bGduSjR3VlFkcWtzMkV4T1pGUVVua1hTWVNoVjlXckMxLXFGN25CZyIsImlkIjoiZmNfZTlXTWFaSC1MY2pDcDg0UDNhN0V1QThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJXaGF0IHRpbWUgd2lsbCBUZXNsYSByZXBvcnQgZWFybmluZ3M%2FIiwibGsiOiJHaVIzYUdGMElIUnBiV1VnZDJsc2JDQjBaWE5zWVNCeVpYQnZjblFnWldGeWJtbHVaM00iLCJicyI6ImMzM1BNUXZDTUJDR1lWeHYwYkVFS1lkV3V3ZWNPNHJvSkVKZG96MXNJTFlsT2F6dTRoX3pqNm0xTFNycWZBOHY5OEVDd2poVmpOcmhpcHhSb1VPam1Cd2pLWnZwYk9mUVVwRmJqcnh6Vl9xaXp3XzF3OEFTUmxXTjlaNncxTVk4b19XNTVaRjNYY3V4Q01wM3k5OHN6R0U0cTU5RE9oYTBaVXFRYzl5UWVpbktRQXp1R19nX2d5bGduSjR3VlFkcWtzMkV4T1pGUVVua1hTWVNoVjlXckMxLXFGN25CZyIsImlkIjoiZmNfZTlXTWFaSC1MY2pDcDg0UDNhN0V1QThfMSJ9"
+    },
+    {
+      "question": "Is Tesla expected to beat earnings?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Tesla did beat its Q4 2025 earnings expectations, reporting $0.50 EPS (vs. $0.45 expected) and $24.9 billion in revenue (slightly below estimates but with stronger gross margins and profit from its Energy segment) on January 28, 2026, though the stock reacted mixed due to other factors like lower delivery guidance and increased R&D spending, with analysts debating future valuation despite the recent beat.",
+          "reference_indexes": [
+            1,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Takeaways from the Q4 2025 Earnings:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Earnings Beat:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Earnings+Beat&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQxccNegQIaRAB",
+              "snippet": "Tesla exceeded analyst expectations for adjusted earnings per share.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Revenue Miss (Slight):",
+              "snippet": "Revenue came in slightly below Wall Street's forecast, but profit margins improved.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "title": "Energy Segment Strength:",
+              "snippet": "A significant boost came from higher-than-expected profits in the Energy Generation and Storage division.",
+              "reference_indexes": [
+                0,
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Stock Reaction:",
+              "snippet": "Despite the beat, the stock saw mixed results, falling initially, with some analysts maintaining sell ratings due to long-term concerns.",
+              "reference_indexes": [
+                5,
+                7
+              ]
+            },
+            {
+              "title": "Future Focus:",
+              "snippet": "The earnings call highlighted upcoming production for Tesla Semi, Cybercab, and Optimus robots, as well as increased R&D for AI and FSD.",
+              "reference_indexes": [
+                1,
+                3,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Looking Ahead (Q1 2026 & Beyond):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Analysts are focused on 2026 delivery guidance, the growth of the energy business, and progress on AI/Robotaxi.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "Some projections anticipate lower deliveries in 2026 due to tax credit expirations and competition, potentially impacting future earnings.",
+              "reference_indexes": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Tesla to Report Q4 Earnings: Will Robust Energy Unit Deliver Growth?",
+          "link": "https://finance.yahoo.com/news/tesla-report-q4-earnings-robust-161600852.html#:~:text=Tesla's%20revenues%20from%20the%20Energy,to%2Dbe%2Dreported%20quarter.",
+          "snippet": "Jan 23, 2026 — Tesla's revenues from the Energy Generation and Storage business are on a robust growth trajectory on the back of the ...",
+          "source": "Yahoo Finance",
+          "index": 0
+        },
+        {
+          "title": "Tesla stock climbs on Q4 earnings beat, Optimus robots on track for ...",
+          "link": "https://finance.yahoo.com/news/tesla-stock-climbs-on-q4-earnings-beat-optimus-robots-on-track-for-end-of-year-production-211804761.html#:~:text=BTC%2DUSD-,Tesla%20stock%20climbs%20on%20Q4%20earnings%20beat%2C%20Optimus%20robots%20on,lines%20across%20all%20its%20products.",
+          "snippet": "Jan 29, 2026 — Tesla stock climbs on Q4 earnings beat, Optimus robots on track for end-of-year production. The company also said it w...",
+          "source": "Yahoo Finance",
+          "index": 1
+        },
+        {
+          "title": "Tesla posts earnings beat, but revenue falls short - Yahoo Finance",
+          "link": "https://finance.yahoo.com/video/tesla-posts-earnings-beat-but-revenue-falls-short-211706682.html#:~:text=Tesla%20posts%20earnings%20beat%2C%20but%20revenue%20falls%20short",
+          "snippet": "Jan 28, 2026 — Tesla posts earnings beat, but revenue falls short.",
+          "source": "Yahoo Finance",
+          "index": 2
+        },
+        {
+          "title": "Will Tesla Stock Get A Q4 Earnings Boost? What Wall Street And ...",
+          "link": "https://stocktwits.com/news-articles/markets/equity/will-tesla-stock-get-a-q4-earnings-boost-what-wall-street-retail-investors-expect/cmyXUrLR4i8#:~:text=Q4%20Earnings%20Boost?-,What%20Wall%20Street%20And%20Retail%20Investors%20Expect,beat%20profit%20and%20revenue%20expectations.&text=Tesla%20stock%20has%20fallen%20over,to%20data%20from%20Fiscal%20AI.",
+          "snippet": "Jan 28, 2026 — What Wall Street And Retail Investors Expect. According to a poll on Stocktwits that has garnered 6,700 votes, 37% of ...",
+          "source": "Stocktwits",
+          "index": 3
+        },
+        {
+          "title": "Tesla (TSLA) releases Q4 2025 financial results - Electrek",
+          "link": "https://electrek.co/2026/01/28/tesla-tsla-releases-q4-2025-financial-results-slight-beat-on-earnings/#:~:text=Tesla%20Q4%202025%20Financial%20Results,than%2Dexpected%20profits%20on%20energy.",
+          "snippet": "Jan 28, 2026 — Tesla Q4 2025 Financial Results After the market closed today, Tesla released its financial results for the quarter an...",
+          "source": "Electrek",
+          "index": 4
+        },
+        {
+          "title": "Tesla (TSLA) Earnings Date & Report - Investing.com",
+          "link": "https://www.investing.com/equities/tesla-motors-earnings#:~:text=Tesla%20Inc%20Earnings%20Call%20Summary,%25%20post%2Dearnings%20to%20$416.56.",
+          "snippet": "Tesla Inc Earnings Call Summary for Q4/2025 Tesla's Q4 2025 EPS of $0.50 exceeded forecasts by 11.11%, with revenue reaching $24.9...",
+          "source": "Investing.com",
+          "index": 5
+        },
+        {
+          "title": "After Earnings, Is Tesla Stock a Buy, a Sell, or Fairly Valued?",
+          "link": "https://global.morningstar.com/en-nd/stocks/after-earnings-is-tesla-stock-buy-sell-or-fairly-valued-2#:~:text=With%20its%203%2Dstar%20rating,roughly%2030%2C000%20deliveries%20per%20year.",
+          "snippet": "5 days ago — With its 3-star rating, we believe Tesla's stock is fairly valued compared with our long-term fair value estimate of $40...",
+          "source": "Morningstar Canada",
+          "index": 6
+        },
+        {
+          "title": "Tesla: The Valuation Makes No Sense (NASDAQ:TSLA) | Seeking Alpha",
+          "link": "https://seekingalpha.com/article/4864772-tesla-the-valuation-makes-no-sense#:~:text=Tesla%20(TSLA)%20beat%20analyst%20consensus,%2Dexpected%20Q4'25%20earnings.",
+          "snippet": "Feb 1, 2026 — Tesla (TSLA) beat analyst consensus estimates on Thursday, on both the top and bottom line, despite lower revenue from ...",
+          "source": "Seeking Alpha",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJJcyBUZXNsYSBleHBlY3RlZCB0byBiZWF0IGVhcm5pbmdzPyIsImxrIjoiR2lKcGN5QjBaWE5zWVNCbGVIQmxZM1JsWkNCMGJ5QmlaV0YwSUdWaGNtNXBibWR6IiwiYnMiOiJjMzNQTVF2Q01CQ0dZVnh2MGJFRUtZZFd1d2VjTzRyb0pFSmRvejFzSUxZbE9henU0aF96ajZtMUxTcnFmQTh2OThFQ3dqaFZqTnJoaXB4Um9VT2ptQndqS1p2cGJPZlFVcEZianJ4elZfcWl6d18xdzhBU1JsV045WjZ3MU1ZOG9fVzU1WkYzWGN1eENNcDN5OThzekdFNHE1OURPaGEwWlVxUWM5eVFlaW5LUUF6dUdfZ19neWxnbko0d1ZRZHFrczJFeE9aRlFVbmtYU1lTaFY5V3JDMS1xRjduQmciLCJpZCI6ImZjX2U5V01hWkgtTGNqQ3A4NFAzYTdFdUE4XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJJcyBUZXNsYSBleHBlY3RlZCB0byBiZWF0IGVhcm5pbmdzPyIsImxrIjoiR2lKcGN5QjBaWE5zWVNCbGVIQmxZM1JsWkNCMGJ5QmlaV0YwSUdWaGNtNXBibWR6IiwiYnMiOiJjMzNQTVF2Q01CQ0dZVnh2MGJFRUtZZFd1d2VjTzRyb0pFSmRvejFzSUxZbE9henU0aF96ajZtMUxTcnFmQTh2OThFQ3dqaFZqTnJoaXB4Um9VT2ptQndqS1p2cGJPZlFVcEZianJ4elZfcWl6d18xdzhBU1JsV045WjZ3MU1ZOG9fVzU1WkYzWGN1eENNcDN5OThzekdFNHE1OURPaGEwWlVxUWM5eVFlaW5LUUF6dUdfZ19neWxnbko0d1ZRZHFrczJFeE9aRlFVbmtYU1lTaFY5V3JDMS1xRjduQmciLCJpZCI6ImZjX2U5V01hWkgtTGNqQ3A4NFAzYTdFdUE4XzEifQ%3D%3D"
+    },
+    {
+      "question": "Why have Tesla earnings dropped?",
+      "type": "featured_snippet",
+      "snippet": "NEW YORK -- Tesla's annual profit plunged to its lowest level since the pandemic five years ago as it lost the title of the world's biggest electric vehicle maker to a Chinese rival and boycotts hammered sales. The EV company run by Elon Musk reported Wednesday that net income last year dropped 46% to $3.8 billion.",
+      "title": "Tesla annual profit plunges to lowest level since pandemic. - ABC News",
+      "date": "Jan 28, 2026",
+      "link": "https://abcnews.go.com/US/wireStory/tesla-annual-profit-plunges-lowest-level-pandemic-129651624#:~:text=NEW%20YORK%20%2D%2D%20Tesla's%20annual,dropped%2046%25%20to%20%243.8%20billion.",
+      "displayed_link": "https://abcnews.go.com › wireStory › tesla-annual-profit-...",
+      "source_logo": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/k38TheVUY4HaawU_NJ_xtk3hVMDmj8RUvuZkTCSmih0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJXaHkgaGF2ZSBUZXNsYSBlYXJuaW5ncyBkcm9wcGVkPyIsImxrIjoiR2g1M2FIa2dhR0Z6SUhSbGMyeGhJR1ZoY201cGJtZHpJR1J5YjNCd1pXUSIsImJzIjoiYzMzUE1RdkNNQkNHWVZ4djBiRUVLWWRXdXdlY080cm9KRUpkb3oxc0lMWWxPYXp1NGhfemo2bTFMU3JxZkE4djk4RUN3amhWak5yaGlweFJvVU9qbUJ3aktadnBiT2ZRVXBGYmpyeHpWX3FpendfMXc4QVNSbFdOOVo2dzFNWThvX1c1NVpGM1hjdXhDTXAzeTk4c3pHRTRxNTlET2hhMFpVcVFjOXlRZWluS1FBenVHX2dfZ3lsZ25KNHdWUWRxa3MyRXhPWkZRVW5rWFNZU2hWOVdyQzEtcUY3bkJnIiwiaWQiOiJmY19lOVdNYVpILUxjakNwODRQM2E3RXVBOF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVFUTTVaME53UVRGT1ZsaHlWMlpsTlZaVVNrMUVVRkE1ZURoM2VFTkdRMVJRTld3elNVVnliMlpKVUZacWJDMTNhMWRPVFRGVU5HVkViMjEyYm1KcE5HTmlMVzUwTTFsZmJVMTBWek0yVkY5dlFVTkRSMkY0VjFaM1p4SVhaVGxYVFdGYVNDMU1ZMnBEY0RnMFVETmhOMFYxUVRnYUlrRktTMHhHYlVseFptMVJORE5vTkZOTGJXTjBja3B5TVhSeGVtdHRhMmx0Y1VFIiwiZmN2IjoiMyIsImVpIjoiZTlXTWFaSC1MY2pDcDg0UDNhN0V1QTgiLCJxYyI6IkNoeHNZWFJsYzNRZ2RHVnpiR0VnWldGeWJtbHVaM01nY21Wd2IzSjBFQUI5ajQ4clB3IiwicXVlc3Rpb24iOiJXaHkgaGF2ZSBUZXNsYSBlYXJuaW5ncyBkcm9wcGVkPyIsImxrIjoiR2g1M2FIa2dhR0Z6SUhSbGMyeGhJR1ZoY201cGJtZHpJR1J5YjNCd1pXUSIsImJzIjoiYzMzUE1RdkNNQkNHWVZ4djBiRUVLWWRXdXdlY080cm9KRUpkb3oxc0lMWWxPYXp1NGhfemo2bTFMU3JxZkE4djk4RUN3amhWak5yaGlweFJvVU9qbUJ3aktadnBiT2ZRVXBGYmpyeHpWX3FpendfMXc4QVNSbFdOOVo2dzFNWThvX1c1NVpGM1hjdXhDTXAzeTk4c3pHRTRxNTlET2hhMFpVcVFjOXlRZWluS1FBenVHX2dfZ3lsZ25KNHdWUWRxa3MyRXhPWkZRVW5rWFNZU2hWOVdyQzEtcUY3bkJnIiwiaWQiOiJmY19lOVdNYVpILUxjakNwODRQM2E3RXVBOF8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "QRL8uHicxZTtcrI4FMc_74WsX_pU8KWKnWF2QoyKghq1tn2-MAgYQAFLQGq_PXexF7BXtVezAfEFq93pzM7sYQghOfxPcvLj_Ppr7firv3_7046iDX3kuCRJyiQIyNoqG4HH6XTnG9wyWNPQsP_YbcVayaAiX7Ic0Wo9q_rP3r1iuHAj1Mc1vYliIJSyT0RtoVPLZYrvLuU0jjWr32tt9lKmZcsvy7w-U1ax7iKhXOUrrfKI0z3mAP5zQ-yWZdZ0IIDFKYndOGtvGEbZJ5J8PggPqgfrsgBZkMFeanBNCbJI6XcrApKxVpU-8GGKXPpOz0JJqRvq2-mLDLB86Xt19XvFzvXJqzHRYUP1fOBzoJOvmneCVL8tgGM2RnvtfdQ2ASsZgTxfrO0R1WiP0ASDGyYhIHWBNe29w1sumXWeO7M54ZkkZxLGDM8tQvaocI5hG1knpClKcNbiA0Sf5osA-6Ox9eTjaPdgv8azFdXMho45Y8H81oFuWqZma_yPDFqDHqml59R6wn1387qrz-OkrJSlyhHZ7PCLKWU7uYTtK7t1TplInyX6qN5L0nZz8qgDyTnjE-X5voLsYT63PbIgP409Z8XoMCfxMNy-pCaPgcEr6OZ9tXC6EOT6DGR2rTBA-R_ePdukmmaPQObZSUMRoJ4rHAWzDpEx8z2sKus87KfJXpT9aMM6fk9H-kwXZqHTjWYLDCAowt89bZqyDcp7ZL9tT_8yj8CB0QvkCqi6ios3_ZrnKvECUBLD6dj3WxMeKUmOZuAtvlFRjf8D3rN6C-FnePFX8GIEv6q3-dGc6u0kex9cgRfn8J7qbXKYyldzgnd6hHd6td4W4JXAF_BKt-Aln-BFRXjl2_Ai9QgvC-4W6m32E6RLOoP32_X25Rv1NmPY2j-KxTd2ye0ivMUT-DL2omC9bfKDSKWBWQf9WFHt5HMRXnrRo26uf2iO-ShV-9HOLL2Jih5ZNLqbWXSt31l66Ds-oXehtQnCqOStw0Dk9eYQb9tht_kxH32s651OS0Mrapv-QIkFF_10Xzr8EjdGrjVyiFfXet3QoRA6H7a7nPGajO4nTw9y0lftltB-WTSFXZyME19r2ENNc9WV1q0JjbbgNpW55TQXbyPyHL29D6ru0FKXZsMKRlVnU4HZaqi4c7bBHBHPn72WvNAQWY7rBAwxeCbAAKBEDV2z6FZ8WDTMpW5Uli2jVn0wjZJHot1GbPEl6odi5R-dTsBS",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=QRL8uHicxZTtcrI4FMc_74WsX_pU8KWKnWF2QoyKghq1tn2-MAgYQAFLQGq_PXexF7BXtVezAfEFq93pzM7sYQghOfxPcvLj_Ppr7firv3_7046iDX3kuCRJyiQIyNoqG4HH6XTnG9wyWNPQsP_YbcVayaAiX7Ic0Wo9q_rP3r1iuHAj1Mc1vYliIJSyT0RtoVPLZYrvLuU0jjWr32tt9lKmZcsvy7w-U1ax7iKhXOUrrfKI0z3mAP5zQ-yWZdZ0IIDFKYndOGtvGEbZJ5J8PggPqgfrsgBZkMFeanBNCbJI6XcrApKxVpU-8GGKXPpOz0JJqRvq2-mLDLB86Xt19XvFzvXJqzHRYUP1fOBzoJOvmneCVL8tgGM2RnvtfdQ2ASsZgTxfrO0R1WiP0ASDGyYhIHWBNe29w1sumXWeO7M54ZkkZxLGDM8tQvaocI5hG1knpClKcNbiA0Sf5osA-6Ox9eTjaPdgv8azFdXMho45Y8H81oFuWqZma_yPDFqDHqml59R6wn1387qrz-OkrJSlyhHZ7PCLKWU7uYTtK7t1TplInyX6qN5L0nZz8qgDyTnjE-X5voLsYT63PbIgP409Z8XoMCfxMNy-pCaPgcEr6OZ9tXC6EOT6DGR2rTBA-R_ePdukmmaPQObZSUMRoJ4rHAWzDpEx8z2sKus87KfJXpT9aMM6fk9H-kwXZqHTjWYLDCAowt89bZqyDcp7ZL9tT_8yj8CB0QvkCqi6ios3_ZrnKvECUBLD6dj3WxMeKUmOZuAtvlFRjf8D3rN6C-FnePFX8GIEv6q3-dGc6u0kex9cgRfn8J7qbXKYyldzgnd6hHd6td4W4JXAF_BKt-Aln-BFRXjl2_Ai9QgvC-4W6m32E6RLOoP32_X25Rv1NmPY2j-KxTd2ye0ivMUT-DL2omC9bfKDSKWBWQf9WFHt5HMRXnrRo26uf2iO-ShV-9HOLL2Jih5ZNLqbWXSt31l66Ds-oXehtQnCqOStw0Dk9eYQb9tht_kxH32s651OS0Mrapv-QIkFF_10Xzr8EjdGrjVyiFfXet3QoRA6H7a7nPGajO4nTw9y0lftltB-WTSFXZyME19r2ENNc9WV1q0JjbbgNpW55TQXbyPyHL29D6ru0FKXZsMKRlVnU4HZaqi4c7bBHBHPn72WvNAQWY7rBAwxeCbAAKBEDV2z6FZ8WDTMpW5Uli2jVn0wjZJHot1GbPEl6odi5R-dTsBS"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Tesla Investor Relations",
+      "link": "https://ir.tesla.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ir.tesla.com/&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECBkQAQ",
+      "displayed_link": "https://ir.tesla.com",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobLxwEw72gzEvbGGy0169PFk.png",
+      "snippet": "Documents and Events ; 2025. 2025. Q4. Jan 28, 2026 · Press Release ; 2025 · 2025. Q3. Oct 22, 2025 · Press Release.",
+      "snippet_highlighted_words": [
+        "Release",
+        "Release"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Press Releases",
+            "link": "https://ir.tesla.com/press",
+            "snippet": "AUSTIN, Texas, January 28, 2026 – Tesla has released its ..."
+          },
+          {
+            "title": "2025 Q4 Quarterly Update Deck",
+            "link": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+            "snippet": "latest hand design. The Gen 3 is our first design meant for mass ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Documents and Events ; 2025. 2025. Q4. Jan 28, 2026 · Press Release ; 2025 · 2025. Q3. Oct 22, 2025 · Press Release.",
+          "source_info_link": "https://ir.tesla.com/",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobNIb1jt80TnbsAzIcwXD-IHnsUfbpu2xuRmTXJJX73O-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ir.tesla.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fir.tesla.com%2F",
+      "source": "Tesla Investor Relations"
+    },
+    {
+      "position": 2,
+      "title": "Tesla, Inc. (TSLA) Earnings Report Date",
+      "link": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nasdaq.com/market-activity/stocks/tsla/earnings&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECEkQAQ",
+      "displayed_link": "https://www.nasdaq.com › ... › Stocks › TSLA",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobFgSE5IXoau1aR1rie_4M6E.png",
+      "snippet": "Find annual and quearterly earnings data for Tesla, Inc. Common Stock (TSLA) including earnings per share, earnings forecasts at Nasdaq.com.",
+      "snippet_highlighted_words": [
+        "earnings",
+        "Tesla",
+        "TSLA",
+        "earnings",
+        "earnings"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find annual and quearterly earnings data for Tesla, Inc. Common Stock (TSLA) including earnings per share, earnings forecasts at Nasdaq.com.",
+          "source_info_link": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobAhfeHUrLpz3gElXnyKQwHUKH-NBcGHr0-3OXPuhtxOu.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nasdaq.com/market-activity/stocks/tsla/earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nasdaq.com%2Fmarket-activity%2Fstocks%2Ftsla%2Fearnings",
+      "source": "Nasdaq"
+    },
+    {
+      "position": 3,
+      "title": "Tesla (TSLA) Q4 2025 earnings",
+      "link": "https://www.cnbc.com/2026/01/28/tesla-tsla-2025-q4-earnings.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/2026/01/28/tesla-tsla-2025-q4-earnings.html&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECEoQAQ",
+      "displayed_link": "https://www.cnbc.com › 2026/01/28 › tesla-tsla-2025-q...",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobP3VqtIVJHOVjJBORADxg3Q.jpeg",
+      "date": "Jan 28, 2026",
+      "snippet": "Full-year revenue fell to $94.8 billion from $97.7 billion in 2024, the company said in an earnings release. The decline was caused, in part, by ...",
+      "snippet_highlighted_words": [
+        "Full-year revenue fell to $94.8 billion"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Full-year revenue fell to $94.8 billion from $97.7 billion in 2024, the company said in an earnings release. The decline was caused, in part, by ...",
+          "source_info_link": "https://www.cnbc.com/2026/01/28/tesla-tsla-2025-q4-earnings.html",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobIns2JW6xQuByzCADQu17bT14sNnfby02awg1pX3erwH.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/2026/01/28/tesla-tsla-2025-q4-earnings.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2F2026%2F01%2F28%2Ftesla-tsla-2025-q4-earnings.html",
+      "source": "CNBC"
+    },
+    {
+      "position": 4,
+      "title": "Tesla (TSLA) Earnings Date & Report",
+      "link": "https://www.investing.com/equities/tesla-motors-earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.investing.com/equities/tesla-motors-earnings&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECEYQAQ",
+      "displayed_link": "https://www.investing.com › equities › tesla-motors-ear...",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobElFsw4zdrAPAEszRwfM6js.png",
+      "snippet": "Tesla's Q4 2025 EPS of $0.50 exceeded forecasts by 11.11%, with revenue reaching $24.9 billion, yet stock declined 3.33% post-earnings to $416.56.",
+      "snippet_highlighted_words": [
+        "Tesla's Q4 2025 EPS of $0.50 exceeded forecasts by 11.11"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla's Q4 2025 EPS of $0.50 exceeded forecasts by 11.11%, with revenue reaching $24.9 billion, yet stock declined 3.33% post-earnings to $416.56.",
+          "source_info_link": "https://www.investing.com/equities/tesla-motors-earnings",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobOVqIMCjJdI2VgA0evaA_3ONfVoHSQDaaJ87FjTuzXse.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.investing.com/equities/tesla-motors-earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.investing.com%2Fequities%2Ftesla-motors-earnings",
+      "source": "Investing.com"
+    },
+    {
+      "position": 5,
+      "title": "Tesla (TSLA) Earnings: Latest Report ... - Public Investing",
+      "link": "https://public.com/stocks/tsla/earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://public.com/stocks/tsla/earnings&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECEMQAQ",
+      "displayed_link": "https://public.com › Stocks › Tesla",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobLoD7vRSKdji-xs3zqYEo_g.png",
+      "snippet": "Tesla (TSLA) last reported earnings on Jan 28, 2026 for Q4 2025, posting an EPS of $0.50, which Beat the estimate of $0.40 by 25.00%.",
+      "snippet_highlighted_words": [
+        "Tesla (TSLA) last reported earnings on Jan 28, 2026 for Q4 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla (TSLA) last reported earnings on Jan 28, 2026 for Q4 2025, posting an EPS of $0.50, which Beat the estimate of $0.40 by 25.00%.",
+          "source_info_link": "https://public.com/stocks/tsla/earnings",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobK7TrGR9bKMI2LgsczHgPUVPVwZ59y0Hp9E_JU_jOZ8P.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://public.com/stocks/tsla/earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpublic.com%2Fstocks%2Ftsla%2Fearnings",
+      "source": "public.com"
+    },
+    {
+      "position": 6,
+      "title": "Tesla Q4 and Full Year 2025 Financial Results and Q&A ...",
+      "link": "https://livestream.tesla.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://livestream.tesla.com/&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECEgQAQ",
+      "displayed_link": "https://livestream.tesla.com",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobHy3lMEgyrq3gFgpe1MJVdM.png",
+      "snippet": "Join us on Wednesday, Jan 28th for Q4 and Full Year 2025 Financial Results and Q&A Webcast | Tesla.",
+      "snippet_highlighted_words": [
+        "Q4 and Full Year 2025 Financial Results"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Join us on Wednesday, Jan 28th for Q4 and Full Year 2025 Financial Results and Q&A Webcast | Tesla.",
+          "source_info_link": "https://livestream.tesla.com/",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobD9nJ1hBCusuvYi_hE4rnJK7diIxz_nC56854m6fQj0u.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://livestream.tesla.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Flivestream.tesla.com%2F",
+      "source": "Tesla"
+    },
+    {
+      "position": 7,
+      "title": "Tesla, Inc. (TSLA) Stock Price, News, Quote & History",
+      "link": "https://finance.yahoo.com/quote/TSLA/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://finance.yahoo.com/quote/TSLA/&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECEcQAQ",
+      "displayed_link": "https://finance.yahoo.com › quote › TSLA",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobKYL2a2IY8Z2jEH76aurb6A.png",
+      "snippet": "Find the latest Tesla, Inc. (TSLA) stock quote, history, news and other vital information to help you with your stock trading and investing.",
+      "snippet_highlighted_words": [
+        "Tesla, Inc. (TSLA) stock quote, history, news and other vital information"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find the latest Tesla, Inc. (TSLA) stock quote, history, news and other vital information to help you with your stock trading and investing.",
+          "source_info_link": "https://finance.yahoo.com/quote/TSLA/",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobEWksSxcMk_kHf2SrUjVWmZKJ_ICcmCB78w01OQLcRU6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://finance.yahoo.com/quote/TSLA/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffinance.yahoo.com%2Fquote%2FTSLA%2F",
+      "source": "Yahoo Finance"
+    },
+    {
+      "position": 8,
+      "title": "Tesla Earnings Calls",
+      "link": "https://www.youtube.com/playlist?list=PLEox0nUMFPF4TOgwz6PYqoV_lhyENbWr6",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/playlist%3Flist%3DPLEox0nUMFPF4TOgwz6PYqoV_lhyENbWr6&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQFnoECEQQAQ",
+      "displayed_link": "2.9M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobOnR4AoV9eoZhKfIxiX5j1c.png",
+      "snippet": "Tesla Q1 2023 Financial Results and Q&A Webcast · Tesla Q4 and full year 2022 Financial Results and Q&A Webcast · Tesla Q3 2022 Financial Results and Q&A Webcast.",
+      "snippet_highlighted_words": [
+        "Tesla Q1 2023 Financial Results and Q&A Webcast"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla Q1 2023 Financial Results and Q&A Webcast · Tesla Q4 and full year 2022 Financial Results and Q&A Webcast · Tesla Q3 2022 Financial Results and Q&A Webcast.",
+          "source_info_link": "https://www.youtube.com/playlist?list=PLEox0nUMFPF4TOgwz6PYqoV_lhyENbWr6",
+          "icon": "https://serpapi.com/searches/698cd579ccb1e99024c5bc95/images/CfJuNKCRN3ND5ItDeXpobMhHyWbDqMB7zJiC70i-M6F2m30uvlUkJZSx4MLvVTYR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/playlist?list=PLEox0nUMFPF4TOgwz6PYqoV_lhyENbWr6&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fplaylist%3Flist%3DPLEox0nUMFPF4TOgwz6PYqoV_lhyENbWr6",
+      "source": "YouTube · Tesla"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest tesla earnings report today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+tesla+earnings+report+today&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tesla+earnings+report+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest tesla earnings report 2023",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+tesla+earnings+report+2023&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+tesla+earnings+report+2023"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla earnings date 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+earnings+date+2025&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+earnings+date+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla earnings expectations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+earnings+expectations&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+earnings+expectations"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Q3 earnings 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Q3+earnings+2025&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q3+earnings+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla earnings date 2026",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+earnings+date+2026&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+earnings+date+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla earnings 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+earnings+2025&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+earnings+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Investor Relations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Investor+Relations&sa=X&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Investor+Relations"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=10&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=10&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=20&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=30&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=40&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=50&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=60&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=70&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=80&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=Latest+Tesla+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=e9WMaZH-LcjCp84P3a7EuA8&start=90&sa=N&sstk=Af77f_cLr0AjM9Dp9KMEh7qgpcDzCeEJ6SOVrHi5riWhOeLReVpcsKBINH88_r3h5IQLv_1dUTjdN5k8kD1RTi0wtJ-RaR08Lca7lA&ved=2ahUKEwjRp_6jk9KSAxVI4ckDHV0XEfcQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+Tesla+earnings+report&start=90"
+    }
+  }
+}

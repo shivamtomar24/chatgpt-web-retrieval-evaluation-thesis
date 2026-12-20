@@ -1,0 +1,1421 @@
+{
+  "search_metadata": {
+    "id": "698cd39888de927f20165f43",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/MkW-foyTTCaFztEXEs7cgg/698cd39888de927f20165f43.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/MkW-foyTTCaFztEXEs7cgg/698cd39888de927f20165f43.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:08 UTC",
+    "processed_at": "2026-02-11 19:08:08 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&oq=Buy+Samsung+Galaxy+S24+online&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/MkW-foyTTCaFztEXEs7cgg/698cd39888de927f20165f43.html",
+    "total_time_taken": 6.02
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy Samsung Galaxy S24 online",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy Samsung Galaxy S24 online",
+    "total_results": 60600000,
+    "time_taken_displayed": 0.45,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7bYwsAFLfVkwM0-WSIua_pU.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7RqaSC16Tgr468K6qN1DdFZCx7EYZdI0eHbOCUkogcai.png",
+      "source": "Verizon",
+      "title": "Samsung Galaxy S24",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$19.44/mo",
+      "extracted_price": 19.44,
+      "original_price": "x 36",
+      "extracted_original_price": 36,
+      "location": "Nearby, 9 mi",
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTEwMDQ0MjcxNDEyMDA3MzU2MzQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI1MTAxMDE1ODk1MDA3NjQwMjE1IiwiaW1hZ2VEb2NpZCI6IjE4MjU2MjA0OTA5Mjg3ODQyNDM4IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIyMDk5NjQ5NzkyNjU0NTk0MzUyIiwibWlkIjoiNTc2NDYyNTE3MzE4NDIyMTkyIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTEwMDQ0MjcxNDEyMDA3MzU2MzQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI1MTAxMDE1ODk1MDA3NjQwMjE1IiwiaW1hZ2VEb2NpZCI6IjE4MjU2MjA0OTA5Mjg3ODQyNDM4IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIyMDk5NjQ5NzkyNjU0NTk0MzUyIiwibWlkIjoiNTc2NDYyNTE3MzE4NDIyMTkyIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7abANHBi9t4GNq-FTLBDcdI.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7X9CcwEAD9te5BobyWJi-M1ImO0hMtZIUOhPl8eZWzrX.jpeg",
+      "source": "ElectronicsForce.com",
+      "title": "Samsung Galaxy S24 FE 128gb",
+      "rating": 4.6,
+      "reviews": 74000,
+      "price": "$382.64",
+      "extracted_price": 382.64,
+      "original_price": "$390",
+      "extracted_original_price": 390,
+      "location": "Also nearby",
+      "extensions": [
+        "$7 OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzI1MDI5OTIwNjg2NTkzODE4NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjUxMDg5ODIwNDg5NjQ2MDQwNDUiLCJpbWFnZURvY2lkIjoiMTE5NDAyMjA2MTU0NDI4MjM4MjciLCJyZHMiOiJQQ184ODg4Mjk3OTAwOTgwNDIyOTE1fFBST0RfUENfODg4ODI5NzkwMDk4MDQyMjkxNSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6Ijg4ODgyOTc5MDA5ODA0MjI5MTUiLCJtaWQiOiI1NzY0NjI3OTYxNTg3Mzg3MjgiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzI1MDI5OTIwNjg2NTkzODE4NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjUxMDg5ODIwNDg5NjQ2MDQwNDUiLCJpbWFnZURvY2lkIjoiMTE5NDAyMjA2MTU0NDI4MjM4MjciLCJyZHMiOiJQQ184ODg4Mjk3OTAwOTgwNDIyOTE1fFBST0RfUENfODg4ODI5NzkwMDk4MDQyMjkxNSIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6Ijg4ODgyOTc5MDA5ODA0MjI5MTUiLCJtaWQiOiI1NzY0NjI3OTYxNTg3Mzg3MjgiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7V_ozyUhOBxtY0E8E8uUmkI.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7dbRuoNuFtC1dIEjRdlSm6cGO-6LMYSVB0j3c0AUZPom.png",
+      "source": "Cellification.com",
+      "title": "Samsung Galaxy S24+",
+      "rating": 4.6,
+      "reviews": 47000,
+      "price": "$419.26",
+      "extracted_price": 419.26,
+      "original_price": "$441",
+      "extracted_original_price": 441,
+      "extensions": [
+        "5% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMzMwMTIwOTI3MTQyNDE0MDY1OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEwMDk5MjEzMTgwMTE4NTU3MzM0IiwiaW1hZ2VEb2NpZCI6IjEwNTg0MzM3MzQ1ODM0NzQ2MjU2IiwicmRzIjoiUENfOTEzNTUyMjM4Mjc5OTgxNjg0M3xQUk9EX1BDXzkxMzU1MjIzODI3OTk4MTY4NDMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiI5MTM1NTIyMzgyNzk5ODE2ODQzIiwibWlkIjoiNTc2NDYyODUyNjY3NjU2OTU0IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMzMwMTIwOTI3MTQyNDE0MDY1OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEwMDk5MjEzMTgwMTE4NTU3MzM0IiwiaW1hZ2VEb2NpZCI6IjEwNTg0MzM3MzQ1ODM0NzQ2MjU2IiwicmRzIjoiUENfOTEzNTUyMjM4Mjc5OTgxNjg0M3xQUk9EX1BDXzkxMzU1MjIzODI3OTk4MTY4NDMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiI5MTM1NTIyMzgyNzk5ODE2ODQzIiwibWlkIjoiNTc2NDYyODUyNjY3NjU2OTU0IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7ULNnDuS6JItl2Jm1Cgy6W4.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7Tb-VfNBiJMJ6PMR4MwKWhAFZbtn8F89hSIh6rmanIot.png",
+      "source": "Back Market",
+      "title": "Galaxy S24 128GB - Yellow - Unlocked",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$355.00",
+      "extracted_price": 355.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTgyNzYzNzE5ODI2OTgxMDAzOTQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxODI3NjM3MTk4MjY5ODEwMDM5NCIsImltYWdlRG9jaWQiOiIzODI0MTcyMDk0OTI3NzA0MTI2IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTgyNzYzNzE5ODI2OTgxMDAzOTQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxODI3NjM3MTk4MjY5ODEwMDM5NCIsImltYWdlRG9jaWQiOiIzODI0MTcyMDk0OTI3NzA0MTI2IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7d9DaorRX8z0K6Dht9nBIBE.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7Y8EEVHNP2mKU0U--_NUDO2XmRJ3rwp7CFleqrByw81T.png",
+      "source": "Gazelle Store",
+      "title": "Galaxy S24 128GB (Verizon) in Onyx Black",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$307.99",
+      "extracted_price": 307.99,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNDcwNDA3MjcwMTAxMzI1NzUzNSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQ3MDQwNzI3MDEwMTMyNTc1MzUiLCJpbWFnZURvY2lkIjoiMTI0NDQxMzYxMDMyOTcwMjk1NzUiLCJyZHMiOiJQQ18yMDk5NjQ5NzkyNjU0NTk0MzUyfFBST0RfUENfMjA5OTY0OTc5MjY1NDU5NDM1MiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNDcwNDA3MjcwMTAxMzI1NzUzNSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjQ3MDQwNzI3MDEwMTMyNTc1MzUiLCJpbWFnZURvY2lkIjoiMTI0NDQxMzYxMDMyOTcwMjk1NzUiLCJyZHMiOiJQQ18yMDk5NjQ5NzkyNjU0NTk0MzUyfFBST0RfUENfMjA5OTY0OTc5MjY1NDU5NDM1MiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7TXTdQJ5bp8eqcrt9xaMIzY.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7ZFRwptn83zpmKo8yPcXYV5kRXYQivMEgbdfFuba0cxS.png",
+      "source": "i4al.com",
+      "title": "Samsung Galaxy S24 Deal of the Year – From $399 or Just $1 Down!",
+      "price": "$260.00",
+      "extracted_price": 260.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTU4ODA1MTQ1MzI3ODUwNTY3NTAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTg4MDUxNDUzMjc4NTA1Njc1MCIsImltYWdlRG9jaWQiOiIyODM4MjcyODE3NTYyMzE0NTEwIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTU4ODA1MTQ1MzI3ODUwNTY3NTAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTg4MDUxNDUzMjc4NTA1Njc1MCIsImltYWdlRG9jaWQiOiIyODM4MjcyODE3NTYyMzE0NTEwIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7U0sttxv4ay46wQ1DmEGetQ.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7a4h3x78lSV-1yTa0cpZE28qBG4ztUIfZkCTEqGS06_5.png",
+      "source": "Reebelo USA",
+      "title": "Samsung Galaxy S24 Ultra 5G",
+      "rating": 4.6,
+      "reviews": 157000,
+      "price": "$549.98",
+      "extracted_price": 549.98,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU4NzAwNzM5NzYyNDAwNDA5ODYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0ODc3ODY4NTM2Njk3MjczOTg5IiwiaW1hZ2VEb2NpZCI6Ijk3Mzk4MzA4MTI4MzM2NjYwNTkiLCJyZHMiOiJQQ180MDEwMTQzOTI3MzA3Nzc3MzkzfFBST0RfUENfNDAxMDE0MzkyNzMwNzc3NzM5MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IjQwMTAxNDM5MjczMDc3NzczOTMiLCJtaWQiOiI1NzY0NjI3NzA4NjkxODA0MDQiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU4NzAwNzM5NzYyNDAwNDA5ODYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0ODc3ODY4NTM2Njk3MjczOTg5IiwiaW1hZ2VEb2NpZCI6Ijk3Mzk4MzA4MTI4MzM2NjYwNTkiLCJyZHMiOiJQQ180MDEwMTQzOTI3MzA3Nzc3MzkzfFBST0RfUENfNDAxMDE0MzkyNzMwNzc3NzM5MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IjQwMTAxNDM5MjczMDc3NzczOTMiLCJtaWQiOiI1NzY0NjI3NzA4NjkxODA0MDQiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7dIzk4t_8qftVS0iaxebry0.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7QtamTKb-NaoAgF0tzZJ-yoYRZfJqG1Ouil6971-n_aS.png",
+      "source": "Sheenarude",
+      "title": "Samsung Galaxy S24 - 128 GB - Jade Green (Unlocked)",
+      "price": "$400.00",
+      "extracted_price": 400.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiOTc4NDI1ODIzODM1ODIyMzgzMiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijk3ODQyNTgyMzgzNTgyMjM4MzIiLCJpbWFnZURvY2lkIjoiMTE5NTE4NTIwNTExNjU5MjY4MzIiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiOTc4NDI1ODIzODM1ODIyMzgzMiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijk3ODQyNTgyMzgzNTgyMjM4MzIiLCJpbWFnZURvY2lkIjoiMTE5NTE4NTIwNTExNjU5MjY4MzIiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7SRpTp3juR58Rm14H8JT9rg.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7VpbPIPG8jCgomzvTPCw4je7-u7GUbSJt8v6bULw8IP2.png",
+      "source": "Back Market",
+      "title": "Galaxy S24 FE 128GB - Green - Unlocked",
+      "rating": 4.6,
+      "reviews": 74000,
+      "price": "$319.99",
+      "extracted_price": 319.99,
+      "extensions": [
+        "50% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTIyNTg1MDcyNTU5NjgxMTU1MDUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjI1ODUwNzI1NTk2ODExNTUwNSIsImltYWdlRG9jaWQiOiIxNTEzNDY4ODAzNTc1MjQzODg5MSIsInJkcyI6IlBDXzg4ODgyOTc5MDA5ODA0MjI5MTV8UFJPRF9QQ184ODg4Mjk3OTAwOTgwNDIyOTE1IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTIyNTg1MDcyNTU5NjgxMTU1MDUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjI1ODUwNzI1NTk2ODExNTUwNSIsImltYWdlRG9jaWQiOiIxNTEzNDY4ODAzNTc1MjQzODg5MSIsInJkcyI6IlBDXzg4ODgyOTc5MDA5ODA0MjI5MTV8UFJPRF9QQ184ODg4Mjk3OTAwOTgwNDIyOTE1IiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7fnRwHQSUUMJLlOZ-qWOWrw.webp",
+      "source_logo": "https://serpapi.com/searches/698cd39888de927f20165f43/images/WkhN3KZd865lHdOdT5ij7ULGN_3gptnzCIIMEBMeHy46NR0ajqqmKb0dSAeGZJ40.png",
+      "source": "i4al.com",
+      "title": "Galaxy S24",
+      "price": "$370.00",
+      "extracted_price": 370.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTEzMjU4MTk3MDY2MzU4ODU3NzAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTMyNTgxOTcwNjYzNTg4NTc3MCIsImltYWdlRG9jaWQiOiIyNDA2MzE0NTkyMjE0NTEwODQwIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTEzMjU4MTk3MDY2MzU4ODU3NzAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTMyNTgxOTcwNjYzNTg4NTc3MCIsImltYWdlRG9jaWQiOiIyNDA2MzE0NTkyMjE0NTEwODQwIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR2td6f1_yt6Y_a1fDpvs8lfH_NywPhRXMDNoyVMdZcC7DV48W_Hi5tWYlBYbtIytuNVel_ZzfX8STs4U8zhniWSdDp_onm7LSUjmpEoOKV2pomMwb6flgQ",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSN1XmQeJU_yT0zcxhHYWuffZKmEBeCLcmLdkaZM422mZbdDohDeZ1F0htTlz68NMC5ys71nX8kDNtoHo_3z5uYipJX7A",
+      "source": "eBay",
+      "title": "Samsung Galaxy S24 - 256 Gb - Onyx Black (unlocked)",
+      "price": "$350.00",
+      "extracted_price": 350.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTUzNjc3MzE1NjE4ODM5MTYyODUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTM2NzczMTU2MTg4MzkxNjI4NSIsImltYWdlRG9jaWQiOiIxNjk1MTA4MzE4MTE4MDg2Nzk2MyIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTUzNjc3MzE1NjE4ODM5MTYyODUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTM2NzczMTU2MTg4MzkxNjI4NSIsImltYWdlRG9jaWQiOiIxNjk1MTA4MzE4MTE4MDg2Nzk2MyIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRi1DVqskXQeI5gJvp5pAWyTp-pPU0u72INy18pIAexq_6ATFEYrhbHP6sQ4GmAx4MTuouCgGkmj6cvpSPWN0p5EDo9jLQlIAyt01Ae_xExWLwugNXJ_WZsiA",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRR0_zHnaJ3qErUF0QmVnyDMkZsagL2saaoEuixfD9kcC3BfifYr-i6Mb1745RdfmGPuusArl4AC2obvdP1BwJRoInAlVM",
+      "source": "eBay - fonelogics",
+      "title": "Samsung Galaxy S24 5G (SM-S921U) 128GB Gray Unlocked | 6.2 in | 50 MP | NFC | Marble Gray | Android | 8 GB | Octa Core | 4K Video Recording",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$379.99",
+      "extracted_price": 379.99,
+      "extensions": [
+        "50% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTI2ODc0NTQ4NzgyNDk4OTMxMjUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjY4NzQ1NDg3ODI0OTg5MzEyNSIsImltYWdlRG9jaWQiOiIyNzI2NTA5MzEyOTYxOTQwODQyIiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTI2ODc0NTQ4NzgyNDk4OTMxMjUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjY4NzQ1NDg3ODI0OTg5MzEyNSIsImltYWdlRG9jaWQiOiIyNzI2NTA5MzEyOTYxOTQwODQyIiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSkgH8Ic6URaIafFzyBZ3bl6e9oXm1Rdqau4B4BKZTZlxZa0R2JLsg6dXVYvDwvHYmzTeTJRo2yG-h1N_WQDqpS_JyuyqYcu6rlvl5RyeACpIN9EJZbkUyD",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSN1XmQeJU_yT0zcxhHYWuffZKmEBeCLcmLdkaZM422mZbdDohDeZ1F0htTlz68NMC5ys71nX8kDNtoHo_3z5uYipJX7A",
+      "source": "eBay",
+      "title": "Sealed Samsung Galaxy S24+ Plus 5g 256gb/512gb Sm-s926u Smartphone",
+      "rating": 4.6,
+      "reviews": 47000,
+      "price": "$536.19",
+      "extracted_price": 536.19,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTE5MjExMzQyNjQxOTE4NDQwMDIiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTkyMTEzNDI2NDE5MTg0NDAwMiIsImltYWdlRG9jaWQiOiI4MzkxMzQ4MDc2MDA0MDc5NDQ0IiwicmRzIjoiUENfOTEzNTUyMjM4Mjc5OTgxNjg0M3xQUk9EX1BDXzkxMzU1MjIzODI3OTk4MTY4NDMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTE5MjExMzQyNjQxOTE4NDQwMDIiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTkyMTEzNDI2NDE5MTg0NDAwMiIsImltYWdlRG9jaWQiOiI4MzkxMzQ4MDc2MDA0MDc5NDQ0IiwicmRzIjoiUENfOTEzNTUyMjM4Mjc5OTgxNjg0M3xQUk9EX1BDXzkxMzU1MjIzODI3OTk4MTY4NDMiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTdWsqNWZ7E0wHvy-pWyJvW3hJXY_J8D020VgXNH9aOpXYbG-mSj4H4EDXomsgFCPhstXxsqz0ReX0hE-A8c29DXmGjMz30Qzv59NVgNKClPObWBEQaYmn7oA",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSN1XmQeJU_yT0zcxhHYWuffZKmEBeCLcmLdkaZM422mZbdDohDeZ1F0htTlz68NMC5ys71nX8kDNtoHo_3z5uYipJX7A",
+      "source": "eBay",
+      "title": "Samsung Galaxy S24 Sm-s921b Sm-s921u 128gb/256gb Unlocked Global",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$585.20",
+      "extracted_price": 585.2,
+      "original_price": "$616",
+      "extracted_original_price": 616,
+      "extensions": [
+        "5% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTUwNjMxMjY4OTI2MTY0OTU5MjgiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTA2MzEyNjg5MjYxNjQ5NTkyOCIsImltYWdlRG9jaWQiOiI2MDI0NTI3MDY3NTM2Mzc2Nzc2IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTUwNjMxMjY4OTI2MTY0OTU5MjgiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTA2MzEyNjg5MjYxNjQ5NTkyOCIsImltYWdlRG9jaWQiOiI2MDI0NTI3MDY3NTM2Mzc2Nzc2IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRnSo9Zmh2Sxg0nw3Kp1kBQn_znqUysqjqW_kyPH2E-Etk6dHEvzQc0jrO2yIyfh0WYaw1v4MY3jzw3mTumA99SxuhrVH1-qh_G17wboSfCzKpRflO-1mR_",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSN1XmQeJU_yT0zcxhHYWuffZKmEBeCLcmLdkaZM422mZbdDohDeZ1F0htTlz68NMC5ys71nX8kDNtoHo_3z5uYipJX7A",
+      "source": "eBay",
+      "title": "Samsung Galaxy S24+ Plus (5G) 12GB+256GB Factory Unlocked Smartphone",
+      "price": "$539.96",
+      "extracted_price": 539.96,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTEwMzAzNzQ5NDUwNzAyMzg4NCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjExMDMwMzc0OTQ1MDcwMjM4ODQiLCJpbWFnZURvY2lkIjoiNDIyOTQyMzEzOTE5MzQ2MDkyNCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTEwMzAzNzQ5NDUwNzAyMzg4NCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjExMDMwMzc0OTQ1MDcwMjM4ODQiLCJpbWFnZURvY2lkIjoiNDIyOTQyMzEzOTE5MzQ2MDkyNCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQHJGGiK7CIePau4Nigbk6TbghBsebWhqup2ioYtNJdBVQxZ_fki1V59pBYPkUK5eJj6t2NgQpfsES0FfL_ecMwoMImOMKC2OZG5wRCaanSS2hlUHxWtAkL",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRR0_zHnaJ3qErUF0QmVnyDMkZsagL2saaoEuixfD9kcC3BfifYr-i6Mb1745RdfmGPuusArl4AC2obvdP1BwJRoInAlVM",
+      "source": "eBay - purpletechnado",
+      "title": "Samsung Galaxy S24 S921b/ds 128gb | Onyx Black | Gsm Unlocked",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$516.97",
+      "extracted_price": 516.97,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTcwNTc4NjY3OTg3NDMyNTgwNzUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzA1Nzg2Njc5ODc0MzI1ODA3NSIsImltYWdlRG9jaWQiOiIxNTg4OTY0NDMzNDg0OTI0MTQzNiIsInJkcyI6IlBDXzIwOTk2NDk3OTI2NTQ1OTQzNTJ8UFJPRF9QQ18yMDk5NjQ5NzkyNjU0NTk0MzUyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTcwNTc4NjY3OTg3NDMyNTgwNzUiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzA1Nzg2Njc5ODc0MzI1ODA3NSIsImltYWdlRG9jaWQiOiIxNTg4OTY0NDMzNDg0OTI0MTQzNiIsInJkcyI6IlBDXzIwOTk2NDk3OTI2NTQ1OTQzNTJ8UFJPRF9QQ18yMDk5NjQ5NzkyNjU0NTk0MzUyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSavjF2J-dr0mSmadKFH-bQUiiQK-i95_V6avyAvTxqnOMZyIgqmtcAw__4XtMAV5CXzzm_cTrOWe8Wi4M2H9Jpu8TxwwHL7A",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcREmkRUzA4FrIry6NT9CScnNLP4bLJsYLSTWQijG-3PVRNeJgLWpXHZu0i26gt8vFMtLipU1EfEcwMsTka71NLErg",
+      "source": "i4al.com",
+      "title": "Galaxy S24 5G Fully Unlocked",
+      "price": "$450.00",
+      "extracted_price": 450.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNTU2Njk2MTg4MjMzMTc5NTQyMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU1NjY5NjE4ODIzMzE3OTU0MjAiLCJpbWFnZURvY2lkIjoiODA4MTI1NDU3NzgyODAzNDA2NCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNTU2Njk2MTg4MjMzMTc5NTQyMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU1NjY5NjE4ODIzMzE3OTU0MjAiLCJpbWFnZURvY2lkIjoiODA4MTI1NDU3NzgyODAzNDA2NCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSPa1ia4MJDshUUXVj8T2_NmdOjwuJfAhB5xFEOYQnKE0hM2-qDqW9TcvZwZ0qbuqdyowMafvORQYap8iSRFKIMTtu5YSOWdV2u8dP3Gi5HxkriIM4peE9Y",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQCSoeiwwKkumV2aNvhjSlaa0ZcuAjm4JjDQLWyS_eDqznJjKil6DM7NxnTU4M5jkB0dGlwhR2voLnxXgQ6vVdpDpU-flw",
+      "source": "eBay - best_deal_today",
+      "title": "Samsung SM-S921U Galaxy S24 5G 128GB Verizon GSM Unlocked AT&T Smartphone Phone | 6 in | 8 GB | Android | NFC Connectivity | 16.0 MP | Single SIM",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$459.95",
+      "extracted_price": 459.95,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTAyNjExMDU5NDEzNDI1MDAyODQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDI2MTEwNTk0MTM0MjUwMDI4NCIsImltYWdlRG9jaWQiOiI2MDE5NTQ3OTI3MDM3NDgzNzA5IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTAyNjExMDU5NDEzNDI1MDAyODQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDI2MTEwNTk0MTM0MjUwMDI4NCIsImltYWdlRG9jaWQiOiI2MDE5NTQ3OTI3MDM3NDgzNzA5IiwicmRzIjoiUENfMjA5OTY0OTc5MjY1NDU5NDM1MnxQUk9EX1BDXzIwOTk2NDk3OTI2NTQ1OTQzNTIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQUTC6iYW4qD6zn1NQ3kE8qyJxNd3nyellsNf_9o2rIG9BCF4et_qaJCZUBY9HPGgeo-QgDX4hNKCJ9QU905s8Mnbux25yUAc70SpgjQlBIQ3SwDbmlgHr2",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSN1XmQeJU_yT0zcxhHYWuffZKmEBeCLcmLdkaZM422mZbdDohDeZ1F0htTlz68NMC5ys71nX8kDNtoHo_3z5uYipJX7A",
+      "source": "eBay",
+      "title": "Samsung Galaxy S24 128gb/ 8 Gb Factory Unlocked- Onyx Black-",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$599.00",
+      "extracted_price": 599.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNTYxMTk1MzY0NTkyMzkwODM1OSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU2MTE5NTM2NDU5MjM5MDgzNTkiLCJpbWFnZURvY2lkIjoiMTA4NTI4NjA3MjQ3Mzc4MDY2NSIsInJkcyI6IlBDXzIwOTk2NDk3OTI2NTQ1OTQzNTJ8UFJPRF9QQ18yMDk5NjQ5NzkyNjU0NTk0MzUyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNTYxMTk1MzY0NTkyMzkwODM1OSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU2MTE5NTM2NDU5MjM5MDgzNTkiLCJpbWFnZURvY2lkIjoiMTA4NTI4NjA3MjQ3Mzc4MDY2NSIsInJkcyI6IlBDXzIwOTk2NDk3OTI2NTQ1OTQzNTJ8UFJPRF9QQ18yMDk5NjQ5NzkyNjU0NTk0MzUyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSntDuWvr4NkuEp26iYqC7X4jf_tWk8hmKjgX-_dKtWVDvSMojWdSb6kkOYzoyBYJfG1kO6gpMZYE-jSJtfAfsmGECn8vt381ebXb2FAB3sahlHjAEhkmDu",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcREmkRUzA4FrIry6NT9CScnNLP4bLJsYLSTWQijG-3PVRNeJgLWpXHZu0i26gt8vFMtLipU1EfEcwMsTka71NLErg",
+      "source": "i4al.com",
+      "title": "Samsung S24 (Factory Unlocked)",
+      "price": "$495.00",
+      "extracted_price": 495.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTQ2NTI4ODkxNjc3OTI1MTIxOTgiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDY1Mjg4OTE2Nzc5MjUxMjE5OCIsImltYWdlRG9jaWQiOiIxNzcxMzkzOTI3MTY4OTY4ODg1MSIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTQ2NTI4ODkxNjc3OTI1MTIxOTgiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNDY1Mjg4OTE2Nzc5MjUxMjE5OCIsImltYWdlRG9jaWQiOiIxNzcxMzkzOTI3MTY4OTY4ODg1MSIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ01VqmKq7Q-eK0vg_fURaHgZ2KQxiEgcly9iISTyaxd5KigXV2OURm7tN5ZbOKlxvznhf55LGcdq2kFgbSTEotf_QLznCWYGm-VhhlZWWBUVd4y9ko1HMl",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcScmnQoL47D-fDt8OsRqY1zdHXk4JTU_dQ2xsTKNc8SglPqOADKVQXHdJU_3fYZTpsup66QY53ANwbjXbjwCrIuOq8FKKbDFA",
+      "source": "Viaero Wireless",
+      "title": "Samsung Galaxy S24 Ultra",
+      "rating": 4.6,
+      "reviews": 157000,
+      "price": "$34.11 now",
+      "extracted_price": 34.11,
+      "original_price": "$34.11/mo x 36",
+      "extracted_original_price": 34.11,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMzQzNTUwNDI5NDAxNjk0Njk0MCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM0MzU1MDQyOTQwMTY5NDY5NDAiLCJpbWFnZURvY2lkIjoiMTA4NDY5MzQ4NDQ2MzM0MzcyNTgiLCJyZHMiOiJQQ180MDEwMTQzOTI3MzA3Nzc3MzkzfFBST0RfUENfNDAxMDE0MzkyNzMwNzc3NzM5MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMzQzNTUwNDI5NDAxNjk0Njk0MCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM0MzU1MDQyOTQwMTY5NDY5NDAiLCJpbWFnZURvY2lkIjoiMTA4NDY5MzQ4NDQ2MzM0MzcyNTgiLCJyZHMiOiJQQ180MDEwMTQzOTI3MzA3Nzc3MzkzfFBST0RfUENfNDAxMDE0MzkyNzMwNzc3NzM5MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTDUq4eiurRgAPRJN5UMEDgKbdt0KiHXkmx90mtnDvG_isycu3HgfmzYqWECf0kp5jiQ2uWkEBVx0qeKAVqzL0pHCC-3LFqn1ei872ml57UUWBRrlkQvPSI",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSN1XmQeJU_yT0zcxhHYWuffZKmEBeCLcmLdkaZM422mZbdDohDeZ1F0htTlz68NMC5ys71nX8kDNtoHo_3z5uYipJX7A",
+      "source": "eBay",
+      "title": "Samsung Galaxy S24 - 128 Gb - Onyx Black (at&t)",
+      "price": "$250.00",
+      "extracted_price": 250.0,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTcyODI4NjA4NjY0MDEwODQ1MTkiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzI4Mjg2MDg2NjQwMTA4NDUxOSIsImltYWdlRG9jaWQiOiIxNTYyMjk1OTAxODQxNzExODYyMSIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTcyODI4NjA4NjY0MDEwODQ1MTkiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzI4Mjg2MDg2NjQwMTA4NDUxOSIsImltYWdlRG9jaWQiOiIxNTYyMjk1OTAxODQxNzExODYyMSIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSPDyfwhNKBIFbmSoIRKdWOq4kW5cKPE1AxYwy_NWlhygrcTDY9ztTrCSJphPDmwj7aZgj6vy_gffqXXi26GzwbJSq1YRSdVoPZNnv_ORtKLPm0sgnCFXG8PQ",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRa8w5m1EU53-ezUxHQFtdPIZK2_D4RCEdSntGABfk2syD-YLE79a38rT5jBonaK_WgTGJn6ysDWGMbVruten1fPPJqrM2cbLY_gb1e0I0uXcU",
+      "source": "Unclaimed Baggage",
+      "title": "Galaxy S24 \"AT&T\" 128GB Graphite",
+      "price": "$289.99",
+      "extracted_price": 289.99,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTE0OTAxOTk2MjU5MTI1NzkzMzQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTQ5MDE5OTYyNTkxMjU3OTMzNCIsImltYWdlRG9jaWQiOiIxMjg2OTAzMzg1ODI5MDk3NjA4IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTE0OTAxOTk2MjU5MTI1NzkzMzQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTQ5MDE5OTYyNTkxMjU3OTMzNCIsImltYWdlRG9jaWQiOiIxMjg2OTAzMzg1ODI5MDk3NjA4IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTqS0CU6tZUSgLJzkyv5hGX5A2pda0YZCeC_YauoZW_NZ0kj11YFCAUaxAPT7gqvJngt9Np38ea4ndEjTPq5O62L11EKZlzediNs4Iw0pwpF5Yp4ib324ZDKA",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQttBrLD36PDDPlV8mKHkUuL2gL5QsMg4ntt3fcRg27obElEgwXD4KHiy6oKsUQyKHWCLJlMBH9dRegHElG7A1dgzkbTDgpT4n1BIk",
+      "source": "Back Market",
+      "title": "Samsung Galaxy S24+ 512GB Cobalt Violet Unlocked",
+      "rating": 4.6,
+      "reviews": 47000,
+      "price": "$405.00",
+      "extracted_price": 405.0,
+      "extensions": [
+        "53% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI5OTEzMTg5NjQxNDIwOTE5ODgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI3NzgzMzE1MDY4ODIxOTAwNjc0IiwiaW1hZ2VEb2NpZCI6IjU1NTMxMzc2NTA5MDA3Njk5MDgiLCJyZHMiOiJQQ185MTM1NTIyMzgyNzk5ODE2ODQzfFBST0RfUENfOTEzNTUyMjM4Mjc5OTgxNjg0MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IjI5MDI4MDIwODc0MzQzMDk2NjMiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI5OTEzMTg5NjQxNDIwOTE5ODgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI3NzgzMzE1MDY4ODIxOTAwNjc0IiwiaW1hZ2VEb2NpZCI6IjU1NTMxMzc2NTA5MDA3Njk5MDgiLCJyZHMiOiJQQ185MTM1NTIyMzgyNzk5ODE2ODQzfFBST0RfUENfOTEzNTUyMjM4Mjc5OTgxNjg0MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IjI5MDI4MDIwODc0MzQzMDk2NjMiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTkqclSVEo7P4sq6FOBX4SBhv44_UeIMBPeFoIHXf1cOdRRMAGEel_hs2V90pc4CobcL-E_2x4T8FJF3pLbEJQPS13XpL822YWZMIwZLQEZ",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSfx_X92AqWHdhRgt5U8LovPpGeGgBC9bAmT_iXExtiThv1P_kUtksovu2l2n9hMndJMrh2BKYn26qo4aZplp31CiCJE71U43M",
+      "source": "Reebelo USA",
+      "title": "Galaxy S24 - 128GB - Cobalt Violet - Unlocked",
+      "price": "$378.99",
+      "extracted_price": 378.99,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTEwMzE2OTA2MDYzNzk5MjEwODMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTAzMTY5MDYwNjM3OTkyMTA4MyIsImltYWdlRG9jaWQiOiI5OTQ1ODA4MjYwMDk1NjYyMTMiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTEwMzE2OTA2MDYzNzk5MjEwODMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTAzMTY5MDYwNjM3OTkyMTA4MyIsImltYWdlRG9jaWQiOiI5OTQ1ODA4MjYwMDk1NjYyMTMiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSWEZXD2mGOIjRtRsBpt4YmDvwg86JQglKMK5gfsFwQ2M5svO5vEp66h5C6nuxBt7vxi0ef2V8oElXJXCBFxn2NwqJ02m0_AcgwFa0cz8ugIN8kOsxfC79Bjg",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRR0_zHnaJ3qErUF0QmVnyDMkZsagL2saaoEuixfD9kcC3BfifYr-i6Mb1745RdfmGPuusArl4AC2obvdP1BwJRoInAlVM",
+      "source": "eBay - sidwellsales6",
+      "title": "S24 Ultra 5g Android Smartphone Unlocked – International Model,",
+      "price": "$206.99",
+      "extracted_price": 206.99,
+      "original_price": "Was $380",
+      "extracted_original_price": 380,
+      "extensions": [
+        "45% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMjQ4NTkyMDk0Njc1NTM0MjU2MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjI0ODU5MjA5NDY3NTUzNDI1NjEiLCJpbWFnZURvY2lkIjoiNjEyOTg2OTIwNTkyOTg1Njk3OCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMjQ4NTkyMDk0Njc1NTM0MjU2MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjI0ODU5MjA5NDY3NTUzNDI1NjEiLCJpbWFnZURvY2lkIjoiNjEyOTg2OTIwNTkyOTg1Njk3OCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTj5wWdeJ_m58BaeSXwGTnn_LL6w8LlV-3ioFDcw6UntUdSKzUVIqjbHmSzEOmDn9DgDxIV1Uzjj3mI82QYsOdA9AJKnypw45BqffsHVmXn4XvbgMWIFw2i9g",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSOaYmYvAm5sFNDgprY9YVgCJpY6xnG864Eg5zZv9YSJKrySpK0H9_8xhbksqHy6g0STzHjNZ_dpI617x6QjTxAFamKbvUAQww",
+      "source": "Gazelle Store",
+      "title": "Galaxy S24 256GB (Verizon) in Amber Yellow",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$400.99",
+      "extracted_price": 400.99,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNjYxNjM1MTQ2NjYzODQ4Nzg4MyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY2MTYzNTE0NjY2Mzg0ODc4ODMiLCJpbWFnZURvY2lkIjoiMTYxMDc1NTQ0NjY4MzE1NDY1NzEiLCJyZHMiOiJQQ18yMDk5NjQ5NzkyNjU0NTk0MzUyfFBST0RfUENfMjA5OTY0OTc5MjY1NDU5NDM1MiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiNjYxNjM1MTQ2NjYzODQ4Nzg4MyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY2MTYzNTE0NjY2Mzg0ODc4ODMiLCJpbWFnZURvY2lkIjoiMTYxMDc1NTQ0NjY4MzE1NDY1NzEiLCJyZHMiOiJQQ18yMDk5NjQ5NzkyNjU0NTk0MzUyfFBST0RfUENfMjA5OTY0OTc5MjY1NDU5NDM1MiIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS-bErctmHli24CDYoMKgHAaHK6SGssnIAtA8IX3OryA2pqlLFlw4FN7MsPSAM7gFLUYEV3leuibjbI0P2-EBV5j5b_ZhFc",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRVh5fBlMW91TZREZLuImSio2p2NJoESXkt24mfErVSx2ba3wcTAsRF_ikKOsxw4DbIFCmdEProI4yLRXfCqKlubuA",
+      "source": "bkstr.com",
+      "title": "Galaxy S24 256GB (Unlocked) - Onyx Black",
+      "price": "$744.99",
+      "extracted_price": 744.99,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMjM5NDQzMjg0NzgzNzI5ODE3NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjIzOTQ0MzI4NDc4MzcyOTgxNzYiLCJpbWFnZURvY2lkIjoiMTcyNzMyNTU4NjAwNDA3NzUzOTIiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMjM5NDQzMjg0NzgzNzI5ODE3NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjIzOTQ0MzI4NDc4MzcyOTgxNzYiLCJpbWFnZURvY2lkIjoiMTcyNzMyNTU4NjAwNDA3NzUzOTIiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStTYW1zdW5nK0dhbGF4eStTMjQrb25saW5lIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRi4PLJ9MLUboaUbun5wboINUrGXgzqc-YGi3WtNBNGr7hYewoKtwWEFlLpVAZWxONk7v1HzBwF9QQbQpA6cAA0hNTE-jUPdvyDwvrRUVyU0_m0HkR-iAO_Hw",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSOaYmYvAm5sFNDgprY9YVgCJpY6xnG864Eg5zZv9YSJKrySpK0H9_8xhbksqHy6g0STzHjNZ_dpI617x6QjTxAFamKbvUAQww",
+      "source": "Gazelle Store",
+      "title": "Galaxy S24 Ultra 256GB (AT&T) in Titanium Violet",
+      "rating": 4.6,
+      "reviews": 157000,
+      "price": "$599.99",
+      "extracted_price": 599.99,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTYwMzU4MDU5Mjg4MjY2Mzk0MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE2MDM1ODA1OTI4ODI2NjM5NDIiLCJpbWFnZURvY2lkIjoiMTU5NTI2MzI5NTAwNTA5MzA2MDMiLCJyZHMiOiJQQ180MDEwMTQzOTI3MzA3Nzc3MzkzfFBST0RfUENfNDAxMDE0MzkyNzMwNzc3NzM5MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiMTYwMzU4MDU5Mjg4MjY2Mzk0MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE2MDM1ODA1OTI4ODI2NjM5NDIiLCJpbWFnZURvY2lkIjoiMTU5NTI2MzI5NTAwNTA5MzA2MDMiLCJyZHMiOiJQQ180MDEwMTQzOTI3MzA3Nzc3MzkzfFBST0RfUENfNDAxMDE0MzkyNzMwNzc3NzM5MyIsInF1ZXJ5IjoiQnV5K1NhbXN1bmcrR2FsYXh5K1MyNCtvbmxpbmUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQbg0tyVvFrIw-W3Fml5JT6EvhctrrDPRuxc26dWDI1UwIbUGce866B-kCQnFGAj0xvwEJ_H6R-e_HtHD9o_-xNZ3AD_MSKr8uC5WxXMwZi",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQ2EjHrAd5fXhQOHW0r2pa4GYKF39ChtpDr2gx89a9pCFQhmX_nDdVocyxd7OOBcxVSXlTlxLslf8G3YJAeRmVElkZ2Ig",
+      "source": "a4c.com",
+      "title": "Samsung Galaxy S24 - 128GB (Dish) - Marble Gray (Renewed)",
+      "rating": 4.6,
+      "reviews": 56000,
+      "price": "$334.98",
+      "extracted_price": 334.98,
+      "immersive_product_page_token": "eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiOTU3ODQxNzMzNDI4MzkxMjgwMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijk1Nzg0MTczMzQyODM5MTI4MDAiLCJpbWFnZURvY2lkIjoiNDA0NTM1MDA1MzUwOTU2Mjc4MyIsInJkcyI6IlBDXzIwOTk2NDk3OTI2NTQ1OTQzNTJ8UFJPRF9QQ18yMDk5NjQ5NzkyNjU0NTk0MzUyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Im5OT01hWWlYSnJQVzFzUVBtT0szaUFRIiwicHJvZHVjdGlkIjoiOTU3ODQxNzMzNDI4MzkxMjgwMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijk1Nzg0MTczMzQyODM5MTI4MDAiLCJpbWFnZURvY2lkIjoiNDA0NTM1MDA1MzUwOTU2Mjc4MyIsInJkcyI6IlBDXzIwOTk2NDk3OTI2NTQ1OTQzNTJ8UFJPRF9QQ18yMDk5NjQ5NzkyNjU0NTk0MzUyIiwicXVlcnkiOiJCdXkrU2Ftc3VuZytHYWxheHkrUzI0K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "8i_dl3icxZbdkqI4FMev90GWm54WEbXbrqKmkoCIn9Dats4NBRGDjYASkbbv5l32BfZ19mk24Be0OjVdtVV7qggccnKSE375Fz__Wi4C758__nY3mxV94vkkSUokDMnSKeHQ5y26CzA_D5c0wu53spRiyrlLyQm43VYSOUylMucspKA_6FnTxaQd6a8CNXR_0BEXwOCy4ZJpW9R5Y9nf3yhv8qzx_hRl5pRoyQlK4mhFux_N9WRAS5Wy0CgNeMtnAeA_N41dhsGajpK6Rq4LsYtk7fWRWY8C2oW3aQKY8-E-A4TA0LIZwstMkK2CpA_tNpDJ3KSySk5dn-08XXcf0AEJmxUp6VoujHzyDyHh1c58DcUUh03AxSyX5gKg7p8QSaP05Jyumr0-jG0BODW0UyoP6KCaKFhb3FoTQCFAPfDo6ejm7CD9KB2K_IjtusLPCCOmzNsRuwn8Ars4e4hoChIaNcph040G0J5Hoi3L2B9XzGS9uo-jd78pJDy2WdwytGbOzHTN8rcMWUxPzNI8s_GwuSHaThlgpdQtQeEEbFqjVtxphX20m1Rd2iUChw1J924IjXOAnk4Dh-eRVQAXUDsPaefao-U_tnLMnAGLboWBtKTwcN9b69qSswR9IB8ctZAOnYM1QtjpAAjut-l0yllyVVHS46mFWTaYXJllH6kwT9GydZLjgrUjsAYBELE3MlCrYJpVShTwDLLjyUalVSCigWLJ01PRcMoKfN4D-2W7cuALph0J_QRcHlTl3h7Pt8210_lwXh2XuB_esF6rIDmcJAcwQ9_-gpri_wPdnNam6D5_QpfcRldDbfBrrU3RPWvtMK-1BXThEd2T1rYKWltAt31C97rWFtElv0LXvYGucYEuKqLr3ULXJUA9oasAVNRa4yAQeXS_rLXb39fajGBnfysKb_xGbgpwK-7a4TbRKthcPKzRg_7eqcVK_XWyca4I8NzfPFmz5TdzMXuClfZmN-PWEox3d0PLp3FA7lRrab0zt1K9CwP2F-Nw_jIKpbJVq3v9nUiVSK3KQTNSYxC1XmCnB-2dEIVit_m2AqhvYxQkfiQPh-vAMOpim2hxA1pzTW9NZNX34o0XqijuNLbWo9GbboLRx0z8MaqCca0yBqimvWy98n0PiCPfb3UtUxYebbnumBBBwRzed8SX7rNF5_o4ydZFJU1eWw8P-g8be5xvzagjCZwfYYnxUiWgb4BXknLAUWyZDt1KNbs-m1tYmDewWKnNMOeTzW4lVQWOBpEk_AvIHsk5",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=8i_dl3icxZbdkqI4FMev90GWm54WEbXbrqKmkoCIn9Dats4NBRGDjYASkbbv5l32BfZ19mk24Be0OjVdtVV7qggccnKSE375Fz__Wi4C758__nY3mxV94vkkSUokDMnSKeHQ5y26CzA_D5c0wu53spRiyrlLyQm43VYSOUylMucspKA_6FnTxaQd6a8CNXR_0BEXwOCy4ZJpW9R5Y9nf3yhv8qzx_hRl5pRoyQlK4mhFux_N9WRAS5Wy0CgNeMtnAeA_N41dhsGajpK6Rq4LsYtk7fWRWY8C2oW3aQKY8-E-A4TA0LIZwstMkK2CpA_tNpDJ3KSySk5dn-08XXcf0AEJmxUp6VoujHzyDyHh1c58DcUUh03AxSyX5gKg7p8QSaP05Jyumr0-jG0BODW0UyoP6KCaKFhb3FoTQCFAPfDo6ejm7CD9KB2K_IjtusLPCCOmzNsRuwn8Ars4e4hoChIaNcph040G0J5Hoi3L2B9XzGS9uo-jd78pJDy2WdwytGbOzHTN8rcMWUxPzNI8s_GwuSHaThlgpdQtQeEEbFqjVtxphX20m1Rd2iUChw1J924IjXOAnk4Dh-eRVQAXUDsPaefao-U_tnLMnAGLboWBtKTwcN9b69qSswR9IB8ctZAOnYM1QtjpAAjut-l0yllyVVHS46mFWTaYXJllH6kwT9GydZLjgrUjsAYBELE3MlCrYJpVShTwDLLjyUalVSCigWLJ01PRcMoKfN4D-2W7cuALph0J_QRcHlTl3h7Pt8210_lwXh2XuB_esF6rIDmcJAcwQ9_-gpri_wPdnNam6D5_QpfcRldDbfBrrU3RPWvtMK-1BXThEd2T1rYKWltAt31C97rWFtElv0LXvYGucYEuKqLr3ULXJUA9oasAVNRa4yAQeXS_rLXb39fajGBnfysKb_xGbgpwK-7a4TbRKthcPKzRg_7eqcVK_XWyca4I8NzfPFmz5TdzMXuClfZmN-PWEox3d0PLp3FA7lRrab0zt1K9CwP2F-Nw_jIKpbJVq3v9nUiVSK3KQTNSYxC1XmCnB-2dEIVit_m2AqhvYxQkfiQPh-vAMOpim2hxA1pzTW9NZNX34o0XqijuNLbWo9GbboLRx0z8MaqCca0yBqimvWy98n0PiCPfb3UtUxYebbnumBBBwRzed8SX7rNF5_o4ydZFJU1eWw8P-g8be5xvzagjCZwfYYnxUiWgb4BXknLAUWyZDt1KNbs-m1tYmDewWKnNMOeTzW4lVQWOBpEk_AvIHsk5"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "SAMSUNG Galaxy S24 5G, US Version, 128GB, Onyx Black",
+      "link": "https://www.amazon.com/SAMSUNG-Galaxy-S24-Version-128GB/dp/B0D364RMMP",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/SAMSUNG-Galaxy-S24-Version-128GB/dp/B0D364RMMP&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECBsQAQ",
+      "displayed_link": "https://www.amazon.com › SAMSUNG-Galaxy-S24-Ve...",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTgDb1YpSScU42gLkGogNKQk.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnToxrbnjpIKqz9RCtbrA75s4.png",
+      "snippet": "6.2 Dynamic AMOLED 2X FHD+, 120Hz Adaptive Refresh Rate, 416ppi, 2600nits (Outdoor Peak), 1080x2340px, 4000mAh Battery; 128GB, 8GB RAM, No SD Card Slot, ...",
+      "snippet_highlighted_words": [
+        "6.2 Dynamic AMOLED 2X FHD"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "6.2 Dynamic AMOLED 2X FHD+, 120Hz Adaptive Refresh Rate, 416ppi, 2600nits (Outdoor Peak), 1080x2340px, 4000mAh Battery; 128GB, 8GB RAM, No SD Card Slot, ...",
+          "source_info_link": "https://www.amazon.com/SAMSUNG-Galaxy-S24-Version-128GB/dp/B0D364RMMP",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTn3j9w2llhuToncFxGK3fdhwFjTwnNtRBTg5VAczk7ps.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.com/SAMSUNG-Galaxy-S24-Version-128GB/dp/B0D364RMMP&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.com%2FSAMSUNG-Galaxy-S24-Version-128GB%2Fdp%2FB0D364RMMP",
+      "source": "Amazon.com"
+    },
+    {
+      "position": 2,
+      "title": "Samsung Galaxy S24 for Sale - Shop New & Used ... - eBay",
+      "link": "https://www.ebay.com/b/Samsung-Galaxy-S24/9355/bn_7122005168",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ebay.com/b/Samsung-Galaxy-S24/9355/bn_7122005168&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECCgQAQ",
+      "displayed_link": "https://www.ebay.com › ... › Cell Phones & Smartphones",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnToZZo8vG1AHzIs4RPvRnaOQ.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTneAAzv9fhUi9IaLjd8njbY.png",
+      "snippet": "Samsung Galaxy S24+ 256GB S926U Unlocked - Excellent · $432.99. Was: $999.99was - US $999.99. Free shipping. Est. delivery Fri, Feb 13. 14 sold. eBay Refurbished.",
+      "snippet_highlighted_words": [
+        "Samsung Galaxy S24+ 256GB S926U Unlocked"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 116,
+            "price_to": 543,
+            "currency": "$",
+            "rating": 4.6,
+            "reviews": 2700
+          },
+          "extensions": [
+            "4.6 store rating (2.7K)",
+            "$116 to $543"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Samsung Galaxy S24+ 256GB S926U Unlocked - Excellent · $432.99. Was: $999.99was - US $999.99. Free shipping. Est. delivery Fri, Feb 13. 14 sold. eBay Refurbished.",
+          "source_info_link": "https://www.ebay.com/b/Samsung-Galaxy-S24/9355/bn_7122005168",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTtCnzBvhmKXW_ulml5esenGM9EwqDap3irkv0jUhrEBC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ebay.com/b/Samsung-Galaxy-S24/9355/bn_7122005168&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ebay.com%2Fb%2FSamsung-Galaxy-S24%2F9355%2Fbn_7122005168",
+      "source": "eBay"
+    },
+    {
+      "position": 3,
+      "title": "Samsung Galaxy S24 Series",
+      "link": "https://www.bestbuy.com/site/samsung-store/learn-about-samsung-galaxy-s24/pcmcat1704484109260.c?id=pcmcat1704484109260",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bestbuy.com/site/samsung-store/learn-about-samsung-galaxy-s24/pcmcat1704484109260.c%3Fid%3Dpcmcat1704484109260&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECCIQAQ",
+      "displayed_link": "https://www.bestbuy.com › Name Brands › Samsung",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnThwvjbcLIDzTvAIJG_mHpAE.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTs8n-d4apmz0lO7CPtSI9HQ.png",
+      "snippet": "6.8\" QHD+ flat 2,600 nits bright display*; 200MP high-resolution main camera; Super-fast charging 2.0 (0% to 65% in 30 minutes)*; Titanium; Built-in S Pen.",
+      "snippet_highlighted_words": [
+        "6.8\" QHD+ flat 2,600 nits bright display"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "15-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "6.8\" QHD+ flat 2,600 nits bright display*; 200MP high-resolution main camera; Super-fast charging 2.0 (0% to 65% in 30 minutes)*; Titanium; Built-in S Pen.",
+          "source_info_link": "https://www.bestbuy.com/site/samsung-store/learn-about-samsung-galaxy-s24/pcmcat1704484109260.c?id=pcmcat1704484109260",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTtxnZhxsFEjfY2oAOE8Vxx4HI_xV9FDz59j-6kOVA-w8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bestbuy.com/site/samsung-store/learn-about-samsung-galaxy-s24/pcmcat1704484109260.c?id=pcmcat1704484109260&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bestbuy.com%2Fsite%2Fsamsung-store%2Flearn-about-samsung-galaxy-s24%2Fpcmcat1704484109260.c%3Fid%3Dpcmcat1704484109260",
+      "source": "Best Buy"
+    },
+    {
+      "position": 4,
+      "title": "Galaxy S24",
+      "link": "https://www.samsung.com/us/smartphones/galaxy-s24/buy/galaxy-s24-256gb-unlocked-sm-s921ulbexaa/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/smartphones/galaxy-s24/buy/galaxy-s24-256gb-unlocked-sm-s921ulbexaa/&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECBwQAQ",
+      "displayed_link": "https://www.samsung.com › galaxy-s24 › buy › galaxy...",
+      "thumbnail": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTvJzTtLGBF5DfLzFubaqBPs.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTgziQRAqQ2jZ-uko1xXr74o.png",
+      "about_this_result": {
+        "source": {
+          "source_info_link": "https://www.samsung.com/us/smartphones/galaxy-s24/buy/galaxy-s24-256gb-unlocked-sm-s921ulbexaa/",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTp6alge0z0zfTFXH03ZryAc0t-KGZxuOxU2txD9638Cy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.samsung.com/us/smartphones/galaxy-s24/buy/galaxy-s24-256gb-unlocked-sm-s921ulbexaa/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.samsung.com%2Fus%2Fsmartphones%2Fgalaxy-s24%2Fbuy%2Fgalaxy-s24-256gb-unlocked-sm-s921ulbexaa%2F",
+      "source": "samsung.com"
+    },
+    {
+      "position": 5,
+      "title": "New Samsung Galaxy S24: Colors, Price, Reviews",
+      "link": "https://www.verizon.com/smartphones/samsung-galaxy-s24/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.verizon.com/smartphones/samsung-galaxy-s24/&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECDIQAQ",
+      "displayed_link": "https://www.verizon.com › smartphones › samsung-gala...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRmAGdHw_CapHZRwaIzDduwP9cl3qLLSSUuGbK1YlIlEVFPHYhcAG3&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTt24i9rdPE9wyh9CTLib2_c.png",
+      "snippet": "This item is only available for Express Pickup. Delivery is available with a certified pre-owned Samsung Galaxy S24. Pick up in as little as 1 hour Select ...",
+      "snippet_highlighted_words": [
+        "Samsung Galaxy S24"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This item is only available for Express Pickup. Delivery is available with a certified pre-owned Samsung Galaxy S24. Pick up in as little as 1 hour Select ...",
+          "source_info_link": "https://www.verizon.com/smartphones/samsung-galaxy-s24/",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTunhjjsibdsrZ6IfrAXv2XtgnB4GFyGmTQtI3l0aPM-G.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.verizon.com/smartphones/samsung-galaxy-s24/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.verizon.com%2Fsmartphones%2Fsamsung-galaxy-s24%2F",
+      "source": "Verizon"
+    },
+    {
+      "position": 6,
+      "title": "Galaxy S24",
+      "link": "https://www.samsung.com/us/smartphones/galaxy-s24/buy/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/smartphones/galaxy-s24/buy/&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECDAQAQ",
+      "displayed_link": "https://www.samsung.com › galaxy-s24 › buy",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0r-jvU2D6F2w6v2CiZATYGxHgLWjoBQwK4r63D9jDp8NewBnp5YH4&usqp=CAE&s=0",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTuWUdOBYwZqaaZSgXrEu_J4.png",
+      "snippet": "SHOP. Shop Home · Buy Direct Get More · Discover AI · SmartThings · Samsung Rewards · Samsung Offer Programs · Samsung Care+ · Samsung Experience Stores ...",
+      "snippet_highlighted_words": [
+        "SHOP",
+        "Shop",
+        "Buy",
+        "Samsung",
+        "Samsung",
+        "Samsung",
+        "Samsung"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SHOP. Shop Home · Buy Direct Get More · Discover AI · SmartThings · Samsung Rewards · Samsung Offer Programs · Samsung Care+ · Samsung Experience Stores ...",
+          "source_info_link": "https://www.samsung.com/us/smartphones/galaxy-s24/buy/",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTvCahXr8Am9f4hArzkks-ymrnVSWc5d-95ZSy05bwPT7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.samsung.com/us/smartphones/galaxy-s24/buy/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.samsung.com%2Fus%2Fsmartphones%2Fgalaxy-s24%2Fbuy%2F",
+      "source": "samsung.com"
+    },
+    {
+      "position": 7,
+      "title": "Explore the Latest Galaxy Smartphones | Samsung US",
+      "link": "https://www.samsung.com/us/smartphones/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/smartphones/&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECC4QAQ",
+      "displayed_link": "https://www.samsung.com › smartphones",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7fAl7trnw9TaF5GjEi8AZZuG2fggWkAMapBsGhHBlSjnAgm_-1gsU&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTr9XIHn9fXPfDNxll7ZvTuU.png",
+      "snippet": "Discover our newest Galaxy smartphones and explore Samsung's full lineup—including the Galaxy S25 Series, Flip and Fold phones, Fan Edition, A Series 5G, ...",
+      "snippet_highlighted_words": [
+        "Galaxy",
+        "Samsung's",
+        "Galaxy"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover our newest Galaxy smartphones and explore Samsung's full lineup—including the Galaxy S25 Series, Flip and Fold phones, Fan Edition, A Series 5G, ...",
+          "source_info_link": "https://www.samsung.com/us/smartphones/",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTtgWZ8KnRQnrBi3aCHgtMhQSVGjIx-mywqf0klIKee68.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.samsung.com/us/smartphones/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.samsung.com%2Fus%2Fsmartphones%2F",
+      "source": "samsung.com"
+    },
+    {
+      "position": 8,
+      "title": "Samsung Galaxy S24 256GB US Version, Unlocked ...",
+      "link": "https://www.walmart.com/ip/Samsung-Galaxy-S24-256GB-US-Version-Unlocked-Android-Smartphone-with-50MP-Camera-8K-Video-Long-Battery-Marble-Gray/5221030035",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.walmart.com/ip/Samsung-Galaxy-S24-256GB-US-Version-Unlocked-Android-Smartphone-with-50MP-Camera-8K-Video-Long-Battery-Marble-Gray/5221030035&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECC0QAQ",
+      "displayed_link": "https://www.walmart.com › ... › Unlocked Phones",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHpvxSQYt9ywNL3_ODPSFqosZUed4jLaiyXGl56MDuCu2HwGNdduE9&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTk9nO29KZV1Cd_4DOHgauOQ.png",
+      "snippet": "Samsung Galaxy S24 256GB US Version, Unlocked Android Smartphone with 50MP Camera, 8K Video, Long Battery - Marble Gray ; Gray. $799.97 ; Onyx Black. $670.00.",
+      "snippet_highlighted_words": [
+        "Samsung Galaxy S24 256GB US Version"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Samsung Galaxy S24 256GB US Version, Unlocked Android Smartphone with 50MP Camera, 8K Video, Long Battery - Marble Gray ; Gray. $799.97 ; Onyx Black. $670.00.",
+          "source_info_link": "https://www.walmart.com/ip/Samsung-Galaxy-S24-256GB-US-Version-Unlocked-Android-Smartphone-with-50MP-Camera-8K-Video-Long-Battery-Marble-Gray/5221030035",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTsVAbCDhT80DlCuWWDd-gc8gATUIliMAnrztpaTGXds4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.walmart.com/ip/Samsung-Galaxy-S24-256GB-US-Version-Unlocked-Android-Smartphone-with-50MP-Camera-8K-Video-Long-Battery-Marble-Gray/5221030035&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.walmart.com%2Fip%2FSamsung-Galaxy-S24-256GB-US-Version-Unlocked-Android-Smartphone-with-50MP-Camera-8K-Video-Long-Battery-Marble-Gray%2F5221030035",
+      "source": "Walmart"
+    },
+    {
+      "position": 9,
+      "title": "Where to buy new s24+ : r/GalaxyS24",
+      "link": "https://www.reddit.com/r/GalaxyS24/comments/1p55uf6/where_to_buy_new_s24/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/GalaxyS24/comments/1p55uf6/where_to_buy_new_s24/&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECDEQAQ",
+      "displayed_link": "10+ comments · 2 months ago",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTsQbM-t8MMQypAz6zfdw1rg.png",
+      "snippet": "Im looking to purchase a new unlocked s24+. I've looked online and haven't been able to find one. I keep seeing \"renewed\" or \"refurbished\" ...",
+      "snippet_highlighted_words": [
+        "purchase",
+        "online"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Im looking to purchase a new unlocked s24+. I've looked online and haven't been able to find one. I keep seeing \"renewed\" or \"refurbished\" ...",
+          "source_info_link": "https://www.reddit.com/r/GalaxyS24/comments/1p55uf6/where_to_buy_new_s24/",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTp3ESszSN-tIympPfkCN_fszC7KcGKZNnY_2kyuQV4ai.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/GalaxyS24/comments/1p55uf6/where_to_buy_new_s24/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FGalaxyS24%2Fcomments%2F1p55uf6%2Fwhere_to_buy_new_s24%2F",
+      "source": "Reddit · r/GalaxyS24"
+    },
+    {
+      "position": 10,
+      "title": "Galaxy S Series Phones",
+      "link": "https://www.samsung.com/us/mobile/phones/galaxy-s/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.samsung.com/us/mobile/phones/galaxy-s/&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQFnoECC8QAQ",
+      "displayed_link": "https://www.samsung.com › mobile › phones › galaxy-s",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIHFRFat30m9feDXSgVWhQMx1ZK6_vrgd4eHxnRxAR9vVRPfWi-4iU&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTnOpRMG2JqASNrUae_dyY94.png",
+      "snippet": "Free Delivery. Order by 8pm and get it the next day. 24/7 tracking. θ ...",
+      "snippet_highlighted_words": [
+        "Free Delivery"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Free Delivery. Order by 8pm and get it the next day. 24/7 tracking. θ ...",
+          "source_info_link": "https://www.samsung.com/us/mobile/phones/galaxy-s/",
+          "icon": "https://serpapi.com/searches/698cd39888de927f20165f43/images/KEBa7Jx7-Y2Bamos8iWnTnzxguAcyhK1gLROoYL74JptsTuAMrrbNEt_IjYgXSwJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.samsung.com/us/mobile/phones/galaxy-s/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.samsung.com%2Fus%2Fmobile%2Fphones%2Fgalaxy-s%2F",
+      "source": "samsung.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "2025 삼성 갤럭시 S24+ 모토로라 스마트 워치 남성용 1.53인치 HD 디스플레이 화면 심박수 블루투스 통화 스포츠 방수",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp208I87OwwKt517RY5YhXt5T5a661CRTlD0Rn&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=S+Samsung+Galaxy+S24%2B&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExeTQzcmZscnb6AQCwBACiBRVTIFNhbXN1bmcgR2FsYXh5IFMyNCvaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAQQwIU9nAAAA&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQs9oBKAB6BAhREAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=S+Samsung+Galaxy+S24%2B&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExeTQzcmZscnb6AQCwBACiBRVTIFNhbXN1bmcgR2FsYXh5IFMyNCvaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAQQwIU9nAAAA"
+        },
+        {
+          "name": "A Black Samsung S24 FE",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPkIIfm1TQi48I7DIV6Z4rFPMUPDCVmZY2cbvfGQDnD8BE-lLBX_Jn&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S24+FE&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExd2hobmI4OTj6AQCwBACiBRVTYW1zdW5nIEdhbGF4eSBTMjQgRkXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIATk1M0lnAAAA&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQs9oBKAB6BAhREA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S24+FE&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExd2hobmI4OTj6AQCwBACiBRVTYW1zdW5nIEdhbGF4eSBTMjQgRkXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIATk1M0lnAAAA"
+        },
+        {
+          "name": "Restored Samsung Galaxy S24 5G",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqp5r5UVZlaKe9DHQEHiDKwbhBAgMZLmKm_6buVUfCJEi8nmDoMsBM&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S24&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExbWN0a2gzcGr6AQCwBACiBRJTYW1zdW5nIEdhbGF4eSBTMjTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAS1ERnFkAAAA&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQs9oBKAB6BAhREBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S24&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExbWN0a2gzcGr6AQCwBACiBRJTYW1zdW5nIEdhbGF4eSBTMjTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAS1ERnFkAAAA"
+        },
+        {
+          "name": "Samsung Galaxy S24 Ultra",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9WuuT_WLycmfOdhp_sOAO31stXN_OU2zrMNFcbiA3FmRwdh7GPcdo&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S24+Ultra&stick=H4sIAAAAAAAAAAFqAJX_CDEiDS9nLzExdnJ5emI1X276AQCwBACiBRhTYW1zdW5nIEdhbGF4eSBTMjQgVWx0cmHaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAc_5d9VqAAAA&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQs9oBKAB6BAhREBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S24+Ultra&stick=H4sIAAAAAAAAAAFqAJX_CDEiDS9nLzExdnJ5emI1X276AQCwBACiBRhTYW1zdW5nIEdhbGF4eSBTMjQgVWx0cmHaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAc_5d9VqAAAA"
+        },
+        {
+          "name": "CS Samsung Galaxy S23",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwncPveen6laGXsgcVjkL5SWBwWRXyO-naChJdUOlTmxf2-sTj95Vh&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S23&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExa3JoeHhmOWj6AQCwBACiBRJTYW1zdW5nIEdhbGF4eSBTMjPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAVRewTZkAAAA&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQs9oBKAB6BAhREB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S23&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExa3JoeHhmOWj6AQCwBACiBRJTYW1zdW5nIEdhbGF4eSBTMjPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAVRewTZkAAAA"
+        },
+        {
+          "name": "A Black Samsung S25 Ultra",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToZ9w-e8KtluCLzRzaZJLBbz0VrYcb-wiL1-CJ-T4-ZXA86r7x_0mv&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S25+Ultra&stick=H4sIAAAAAAAAAAFqAJX_CDEiDS9nLzExd3k3cXRscnD6AQCwBACiBRhTYW1zdW5nIEdhbGF4eSBTMjUgVWx0cmHaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAWiwFLJqAAAA&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQs9oBKAB6BAhRECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S25+Ultra&stick=H4sIAAAAAAAAAAFqAJX_CDEiDS9nLzExd3k3cXRscnD6AQCwBACiBRhTYW1zdW5nIEdhbGF4eSBTMjUgVWx0cmHaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAWiwFLJqAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Buy samsung galaxy s24 online unlocked",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Buy+samsung+galaxy+s24+online+unlocked&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAhtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+samsung+galaxy+s24+online+unlocked"
+    },
+    {
+      "block_position": 1,
+      "query": "Buy samsung galaxy s24 online amazon",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Buy+samsung+galaxy+s24+online+amazon&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAhrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+samsung+galaxy+s24+online+amazon"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung Galaxy S24 Unlocked New",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S24+Unlocked+New&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAhqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S24+Unlocked+New"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung Galaxy S24 256GB Unlocked",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S24+256GB+Unlocked&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAhoEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S24+256GB+Unlocked"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung S24 Unlocked best buy",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+S24+Unlocked+best+buy&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAhmEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+S24+Unlocked+best+buy"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung Galaxy S24 Unlocked price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S24+Unlocked+price&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAhiEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S24+Unlocked+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung S24 refurbished Unlocked",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+S24+refurbished+Unlocked&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAhhEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+S24+refurbished+Unlocked"
+    },
+    {
+      "block_position": 1,
+      "query": "Samsung Galaxy S24 T-Mobile",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Samsung+Galaxy+S24+T-Mobile&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Samsung+Galaxy+S24+T-Mobile"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYEiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyBwgSEgNVc2FgAQ&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAF6BQgsEJIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=usa+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Verizon",
+      "link": "https://www.google.com/search?q=verizon+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFwgBEgdWZXJpem9uOgoIlY8rEJyPKzAAWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAJ6BQgsEJMB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=verizon+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "AT&T",
+      "link": "https://www.google.com/search?q=at%26t+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFAgBEgRBVCZUOgoIlY8rEJmPKzAAWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAN6BQgsEJQB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=at%26t+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online+sale&gl=us&hl=en&shoprs=CAESBEoCGAEYBiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyEwgGEgdPbiBzYWxlGAIiBEoCGAFYiaogYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAR6BQgsEJUB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online+sale"
+    },
+    {
+      "query": "T-Mobile",
+      "link": "https://www.google.com/search?q=t-mobile+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGAgBEghULU1vYmlsZToKCJWPKxCYjyswAFiJqiBgAQ&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAV6BQgsEJYB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=t-mobile+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "128 GB storage",
+      "link": "https://www.google.com/search?q=128+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAGBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjwIARIOMTI4IEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAGBAKgIYAToICKuEPRAAMAZYiaogYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAZ6BQgsEJcB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=128+gb+storage+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "256 GB storage",
+      "link": "https://www.google.com/search?q=256+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAHBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjwIARIOMjU2IEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAHBAKgIYAToICKuEPRAAMAZYiaogYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAd6BQgsEJgB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=256+gb+storage+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "5G",
+      "link": "https://www.google.com/search?q=5g+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFAgBEgI1RzoMCLej8AEQuqPwATAAWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAh6BQgsEJkB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=5g+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "512 GB storage",
+      "link": "https://www.google.com/search?q=512+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAAIBAEQAAAAAAAIBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjwIARIONTEyIEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAIBAEQAAAAAAAIBAKgIYAToICKuEPRAAMAZYiaogYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAl6BQgsEJoB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=512+gb+storage+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Under $250",
+      "link": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online+under+$250&gl=us&hl=en&shoprs=CAESDRILEQAAAABlza1BGAEYBSodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyIwgFEgpVbmRlciAkMjUwGAIiDRILEQAAAABlza1BGAEqAhgBWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAp6BQgsEJsB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online+under+%24250"
+    },
+    {
+      "query": "1 TB storage",
+      "link": "https://www.google.com/search?q=1+tb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAQI9AEQAAAAAAQI9AGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjoIARIMMSBUQiBzdG9yYWdlIhoqGAirhD0SEgkAAAAAAECPQBEAAAAAAECPQCoCGAE6CAirhD0QADAGWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAt6BQgsEJwB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=1+tb+storage+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "64 GB storage",
+      "link": "https://www.google.com/search?q=64+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAAFBAEQAAAAAAAFBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjsIARINNjQgR0Igc3RvcmFnZSIaKhgIq4Q9EhIJAAAAAAAAUEARAAAAAAAAUEAqAhgBOggIq4Q9EAAwBliJqiBgAQ&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKAx6BQgsEJ0B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=64+gb+storage+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Cell Phones",
+      "link": "https://www.google.com/search?q=cell+phones+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYCSodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyDwgJEgtDZWxsIFBob25lc2AB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKA16BQgsEJ4B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=cell+phones+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Get it fast",
+      "link": "https://www.google.com/search?q=buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESDZoBCgoIEAM4AUAGSAEYFCodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyJAgUEgtHZXQgaXQgZmFzdCINmgEKCggQAzgBQAZIASoEEAEYAWAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKA56BQgsEJ8B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Black",
+      "link": "https://www.google.com/search?q=black+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFQgBEgVCbGFjazoKCIWwURCHsFEwAFiJqiBgAQ&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKA96BQgsEKAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=black+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "New",
+      "link": "https://www.google.com/search?q=new+Buy+Samsung+Galaxy+S24+online&gl=us&hl=en&shoprs=CAEYCiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyBwgKEgNOZXdYiaogYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBB6BQgsEKEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=new+Buy+Samsung+Galaxy+S24+online"
+    },
+    {
+      "query": "Used",
+      "link": "https://www.google.com/search?q=used+Buy+Samsung+Galaxy+S24+online&gl=us&hl=en&shoprs=CAEYCiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyCAgKEgRVc2VkWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBF6BQgsEKIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=used+Buy+Samsung+Galaxy+S24+online"
+    },
+    {
+      "query": "Smartphone",
+      "link": "https://www.google.com/search?q=smartphone+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGggBEgpTbWFydHBob25lOgoIu90sELzdLDADWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBJ6BQgsEKMB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=smartphone+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Dual SIM",
+      "link": "https://www.google.com/search?q=dual+sim+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGAgBEghEdWFsIFNJTToKCLTKOxC2yjswAFiJqiBgAQ&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBN6BQgsEKQB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=dual+sim+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Free",
+      "link": "https://www.google.com/search?q=free+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYEiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyCAgSEgRGcmVlYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBR6BQgsEKUB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=free+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYEiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyCQgSEgVQcmljZWAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBV6BQgsEKYB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=price+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "8 GB RAM",
+      "link": "https://www.google.com/search?q=8+gb+ram+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCPS88AESEgkAAAAAAAAgQBEAAAAAAAAgQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI4CAESCDggR0IgUkFNIhsqGQj0vPABEhIJAAAAAAAAIEARAAAAAAAAIEAqAhgBOgkI9LzwARAAMAZYiaogYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBZ6BQgsEKcB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=8+gb+ram+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Single SIM",
+      "link": "https://www.google.com/search?q=single+sim+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGggBEgpTaW5nbGUgU0lNOgoItMo7ELXKOzAAWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBd6BQgsEKgB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=single+sim+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Fingerprint Scanner",
+      "link": "https://www.google.com/search?q=fingerprint+scanner+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyIwgBEhNGaW5nZXJwcmludCBTY2FubmVyOgoIuP1pELv9aTAAWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBh6BQgsEKkB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=fingerprint+scanner+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "Blue",
+      "link": "https://www.google.com/search?q=blue+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFAgBEgRCbHVlOgoIhbBREIawUTAAWImqIGAB&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBl6BQgsEKoB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=blue+buy+samsung+galaxy+s24+online"
+    },
+    {
+      "query": "eSIM",
+      "link": "https://www.google.com/search?q=esim+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFggBEgRlU0lNOgwIg9mWAhCAiqQDMABYiaogYAE&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQip4GKBp6BQgsEKsB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=esim+buy+samsung+galaxy+s24+online"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Carrier",
+      "options": [
+        {
+          "title": "Verizon",
+          "link": "https://www.google.com/search?q=verizon+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFwgBEgdWZXJpem9uOgoIlY8rEJyPKzAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=verizon+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "AT&T",
+          "link": "https://www.google.com/search?q=at%26t+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFAgBEgRBVCZUOgoIlY8rEJmPKzAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEAg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=at%26t+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "T-Mobile",
+          "link": "https://www.google.com/search?q=t-mobile+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGAgBEghULU1vYmlsZToKCJWPKxCYjyswAFiJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEAk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=t-mobile+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Unlocked",
+          "link": "https://www.google.com/search?q=unlocked+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGQgBEghVbmxvY2tlZDoLCJWPKxDpuJgCMABYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=unlocked+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Storage Capacity",
+      "options": [
+        {
+          "title": "16 GB storage",
+          "link": "https://www.google.com/search?q=16+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAADBAEQAAAAAAADBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjsIARINMTYgR0Igc3RvcmFnZSIaKhgIq4Q9EhIJAAAAAAAAMEARAAAAAAAAMEAqAhgBOggIq4Q9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEA4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=16+gb+storage+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "64 GB storage",
+          "link": "https://www.google.com/search?q=64+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAAFBAEQAAAAAAAFBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjsIARINNjQgR0Igc3RvcmFnZSIaKhgIq4Q9EhIJAAAAAAAAUEARAAAAAAAAUEAqAhgBOggIq4Q9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=64+gb+storage+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "128 GB storage",
+          "link": "https://www.google.com/search?q=128+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAGBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjwIARIOMTI4IEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAGBAEQAAAAAAAGBAKgIYAToICKuEPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEBA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=128+gb+storage+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "256 GB storage",
+          "link": "https://www.google.com/search?q=256+gb+storage+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAHBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjwIARIOMjU2IEdCIHN0b3JhZ2UiGioYCKuEPRISCQAAAAAAAHBAEQAAAAAAAHBAKgIYAToICKuEPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEBE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=256+gb+storage+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Price",
+      "options": [
+        {
+          "title": "Under $250",
+          "link": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online+under+$250&gl=us&hl=en&shoprs=CAESDRILEQAAAABlza1BGAEYBSodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyIwgFEgpVbmRlciAkMjUwGAIiDRILEQAAAABlza1BGAEqAhgBWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEBc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online+under+%24250"
+        },
+        {
+          "title": "$250 - $500",
+          "link": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online+between+$250+and+$500&gl=us&hl=en&shoprs=CAESFhIUCQAAAABlza1BEQAAAABlzb1BGAEYBSodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyLQgFEgskMjUwIC0gJDUwMBgCIhYSFAkAAAAAZc2tQREAAAAAZc29QRgBKgIYAViJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEBg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online+between+%24250+and+%24500"
+        },
+        {
+          "title": "$500 - $900",
+          "link": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online+between+$500+and+$900&gl=us&hl=en&shoprs=CAESFhIUCQAAAABlzb1BEQAAAIB00spBGAEYBSodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyLQgFEgskNTAwIC0gJDkwMBgCIhYSFAkAAAAAZc29QREAAACAdNLKQRgBKgIYAViJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online+between+%24500+and+%24900"
+        },
+        {
+          "title": "Over $900",
+          "link": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online+over+$900&gl=us&hl=en&shoprs=CAESDRILCQAAAIB00spBGAEYBSodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyIggFEglPdmVyICQ5MDAYAiINEgsJAAAAgHTSykEYASoCGAFYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEBo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online+over+%24900"
+        }
+      ]
+    },
+    {
+      "type": "Sort by",
+      "options": [
+        {
+          "title": "Price: low to high",
+          "link": "https://www.google.com/search?q=buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYFyodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyHAgXEhJQcmljZTogbG93IHRvIGhpZ2gqBBABGAFgAogBAQ&udm=3&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsECE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Price: high to low",
+          "link": "https://www.google.com/search?q=buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYFyodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyHAgXEhJQcmljZTogaGlnaCB0byBsb3cqBBABGAFgAogBAg&udm=3&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsECI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFQgBEgVCbGFjazoKCIWwURCHsFEwAFiJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsECY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=black+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Blue",
+          "link": "https://www.google.com/search?q=blue+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFAgBEgRCbHVlOgoIhbBREIawUTAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsECc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=blue+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Yellow",
+          "link": "https://www.google.com/search?q=yellow+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFwgBEgZZZWxsb3c6CwiFsFEQ44GaATAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsECg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=yellow+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Purple",
+          "link": "https://www.google.com/search?q=purple+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFwgBEgZQdXJwbGU6CwiFsFEQrNjhATAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsECk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=purple+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Features",
+      "options": [
+        {
+          "title": "Smartphone",
+          "link": "https://www.google.com/search?q=smartphone+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGggBEgpTbWFydHBob25lOgoIu90sELzdLDADWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEC8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=smartphone+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "With OLED Display",
+          "link": "https://www.google.com/search?q=buy+samsung+galaxy+s24+online+with+oled+display&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyJQgBEhFXaXRoIE9MRUQgRGlzcGxheRgCOgwIg5nrARCEmesBMANYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEDA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=buy+samsung+galaxy+s24+online+with+oled+display"
+        },
+        {
+          "title": "Water Resistant",
+          "link": "https://www.google.com/search?q=water+resistant+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyHwgBEg9XYXRlciBSZXNpc3RhbnQ6Cgix_WkQsv1pMANYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEDE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=water+resistant+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "With Wireless Charging",
+          "link": "https://www.google.com/search?q=buy+samsung+galaxy+s24+online+with+wireless+charging&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyKAgBEhZXaXRoIFdpcmVsZXNzIENoYXJnaW5nGAI6Cgi9_WkQvv1pMANYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEDI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=buy+samsung+galaxy+s24+online+with+wireless+charging"
+        }
+      ]
+    },
+    {
+      "type": "SIM Support",
+      "options": [
+        {
+          "title": "Dual SIM",
+          "link": "https://www.google.com/search?q=dual+sim+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGAgBEghEdWFsIFNJTToKCLTKOxC2yjswAFiJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEDg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=dual+sim+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Single SIM",
+          "link": "https://www.google.com/search?q=single+sim+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGggBEgpTaW5nbGUgU0lNOgoItMo7ELXKOzAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEDk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=single+sim+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "RAM",
+      "options": [
+        {
+          "title": "667 MB RAM",
+          "link": "https://www.google.com/search?q=667+mb+ram+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCPS88AESEgkAAABgVVXlPxEAAABgVVXlPxgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI6CAESCjY2NyBNQiBSQU0iGyoZCPS88AESEgkAAABgVVXlPxEAAABgVVXlPyoCGAE6CQj0vPABEAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsED0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=667+mb+ram+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "2 GB RAM",
+          "link": "https://www.google.com/search?q=2+gb+ram+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCPS88AESEgkAAAAAAAAAQBEAAAAAAAAAQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI4CAESCDIgR0IgUkFNIhsqGQj0vPABEhIJAAAAAAAAAEARAAAAAAAAAEAqAhgBOgkI9LzwARAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsED4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=2+gb+ram+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "4 GB RAM",
+          "link": "https://www.google.com/search?q=4+gb+ram+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCPS88AESEgkAAAAAAAAQQBEAAAAAAAAQQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI4CAESCDQgR0IgUkFNIhsqGQj0vPABEhIJAAAAAAAAEEARAAAAAAAAEEAqAhgBOgkI9LzwARAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsED8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=4+gb+ram+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "6 GB RAM",
+          "link": "https://www.google.com/search?q=6+gb+ram+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCPS88AESEgkAAAAAAAAYQBEAAAAAAAAYQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI4CAESCDYgR0IgUkFNIhsqGQj0vPABEhIJAAAAAAAAGEARAAAAAAAAGEAqAhgBOgkI9LzwARAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEEA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=6+gb+ram+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Security",
+      "options": [
+        {
+          "title": "Fingerprint Scanner",
+          "link": "https://www.google.com/search?q=fingerprint+scanner+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyIwgBEhNGaW5nZXJwcmludCBTY2FubmVyOgoIuP1pELv9aTAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEEY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=fingerprint+scanner+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Facial Recognition",
+          "link": "https://www.google.com/search?q=facial+recognition+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyIggBEhJGYWNpYWwgUmVjb2duaXRpb246Cgi4_WkQuf1pMABYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEEc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=facial+recognition+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "SIM Card Type",
+      "options": [
+        {
+          "title": "eSIM",
+          "link": "https://www.google.com/search?q=esim+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFggBEgRlU0lNOgwIg9mWAhCAiqQDMABYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEEs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=esim+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Nano SIM",
+          "link": "https://www.google.com/search?q=nano+sim+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGggBEghOYW5vIFNJTToMCIPZlgIQhtmWAjAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEEw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=nano+sim+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Screen Size",
+      "options": [
+        {
+          "title": "Under 6.2″",
+          "link": "https://www.google.com/search?q=under+6.2%E2%80%B3+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESESoPCKX9PBIJEQAAAOD5fi9AGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjEIARIMVW5kZXIgNi4y4oCzIhEqDwil_TwSCREAAADg-X4vQCoCGAE6CAil_TwQADAGWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEFA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=under+6.2%E2%80%B3+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "6.2 – 6.4″",
+          "link": "https://www.google.com/search?q=6.2%E2%80%B3+to+6.4%E2%80%B3+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKX9PBISCQAAAOD5fi9AEQAAAECJQTBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMk4IARIONi4yIOKAkyA2LjTigLMiGioYCKX9PBISCQAAAOD5fi9AEQAAAECJQTBAKhQKEDYuMuKAsyB0byA2LjTigLMYAToICKX9PBAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEFE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=6.2%E2%80%B3+to+6.4%E2%80%B3+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "6.4 – 6.6″",
+          "link": "https://www.google.com/search?q=6.4%E2%80%B3+to+6.6%E2%80%B3+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKX9PBISCQAAAECJQTBAEQAAAICVwzBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMk4IARIONi40IOKAkyA2LjbigLMiGioYCKX9PBISCQAAAECJQTBAEQAAAICVwzBAKhQKEDYuNOKAsyB0byA2LjbigLMYAToICKX9PBAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEFI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=6.4%E2%80%B3+to+6.6%E2%80%B3+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "6.6 – 6.8″",
+          "link": "https://www.google.com/search?q=6.6%E2%80%B3+to+6.8%E2%80%B3+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKX9PBISCQAAAICVwzBAEQAAAMChRTFAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMk4IARIONi42IOKAkyA2LjjigLMiGioYCKX9PBISCQAAAICVwzBAEQAAAMChRTFAKhQKEDYuNuKAsyB0byA2LjjigLMYAToICKX9PBAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEFM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=6.6%E2%80%B3+to+6.8%E2%80%B3+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Over 6.8″",
+          "link": "https://www.google.com/search?q=over+6.8%E2%80%B3+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESESoPCKX9PBIJCQAAAMChRTFAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjAIARILT3ZlciA2LjjigLMiESoPCKX9PBIJCQAAAMChRTFAKgIYAToICKX9PBAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAR6BAgsEFQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=over+6.8%E2%80%B3+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Cellular Network",
+      "options": [
+        {
+          "title": "GSM",
+          "link": "https://www.google.com/search?q=gsm+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyEwgBEgNHU006CgiRqz4Qkqs-MABYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEFg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=gsm+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "CDMA",
+          "link": "https://www.google.com/search?q=cdma+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFAgBEgRDRE1BOgoIkas-EJOrPjAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEFk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=cdma+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Refresh Rate",
+      "options": [
+        {
+          "title": "90Hz refresh rate",
+          "link": "https://www.google.com/search?q=90hz+refresh+rate+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCJKbjQQSEgkAAAAAAIBWQBEAAAAAAIBWQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTJBCAESETkwSHogcmVmcmVzaCByYXRlIhsqGQiSm40EEhIJAAAAAACAVkARAAAAAACAVkAqAhgBOgkIkpuNBBAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEF0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=90hz+refresh+rate+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "120Hz refresh rate",
+          "link": "https://www.google.com/search?q=120hz+refresh+rate+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCJKbjQQSEgkAAAAAAABeQBEAAAAAAABeQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTJCCAESEjEyMEh6IHJlZnJlc2ggcmF0ZSIbKhkIkpuNBBISCQAAAAAAAF5AEQAAAAAAAF5AKgIYAToJCJKbjQQQADAGWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEF4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=120hz+refresh+rate+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Weight",
+      "options": [
+        {
+          "title": "Under 5.89 oz",
+          "link": "https://www.google.com/search?q=under+5.89+oz+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESESoPCKqEPRIJEQAAAAAA4GRAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjIIARINVW5kZXIgNS44OSBveiIRKg8IqoQ9EgkRAAAAAADgZEAqAhgBOggIqoQ9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEGI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=under+5.89+oz+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "5.89 – 6.7 oz",
+          "link": "https://www.google.com/search?q=5.89+oz+to+6.7+oz+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKqEPRISCQAAAAAA4GRAEQAAAEAjvmdAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMlAIARIPNS44OSDigJMgNi43IG96IhoqGAiqhD0SEgkAAAAAAOBkQBEAAABAI75nQCoVChE1Ljg5IG96IHRvIDYuNyBvehgBOggIqoQ9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEGM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=5.89+oz+to+6.7+oz+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "6.7 – 7.37 oz",
+          "link": "https://www.google.com/search?q=6.7+oz+to+7.37+oz+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKqEPRISCQAAAEAjvmdAEQAAAAAAIGpAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMlAIARIPNi43IOKAkyA3LjM3IG96IhoqGAiqhD0SEgkAAABAI75nQBEAAAAAACBqQCoVChE2Ljcgb3ogdG8gNy4zNyBvehgBOggIqoQ9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEGQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=6.7+oz+to+7.37+oz+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "7.37 – 8.22 oz",
+          "link": "https://www.google.com/search?q=7.37+oz+to+8.22+oz+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCKqEPRISCQAAAAAAIGpAEQAAAAAAIG1AGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMlIIARIQNy4zNyDigJMgOC4yMiBveiIaKhgIqoQ9EhIJAAAAAAAgakARAAAAAAAgbUAqFgoSNy4zNyBveiB0byA4LjIyIG96GAE6CAiqhD0QADAGWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEGU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=7.37+oz+to+8.22+oz+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Over 8.22 oz",
+          "link": "https://www.google.com/search?q=over+8.22+oz+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESESoPCKqEPRIJCQAAAAAAIG1AGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjEIARIMT3ZlciA4LjIyIG96IhEqDwiqhD0SCQkAAAAAACBtQCoCGAE6CAiqhD0QADAGWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAR6BAgsEGY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=over+8.22+oz+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Stores",
+      "options": [
+        {
+          "title": "Best Buy",
+          "link": "https://www.google.com/search?q=best+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYAiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyDAgCEghCZXN0IEJ1eViJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEGo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=best+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Walmart",
+          "link": "https://www.google.com/search?q=walmart+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYAiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyCwgCEgdXYWxtYXJ0WImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEGs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=walmart+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "eBay",
+          "link": "https://www.google.com/search?q=ebay+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYAiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyCAgCEgRlQmF5WImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEGw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=ebay+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Swappa",
+          "link": "https://www.google.com/search?q=swappa+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYAiodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyCggCEgZTd2FwcGFYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEG0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=swappa+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&gl=us&hl=en&shoprs=CAESBWIDCJADGB4qHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMhUIHhIINCBhbmQgdXAiBWIDCJADQARgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEHM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online"
+        }
+      ]
+    },
+    {
+      "type": "Front Camera Resolution",
+      "options": [
+        {
+          "title": "Under 10 MP front camera",
+          "link": "https://www.google.com/search?q=under+10+mp+front+camera+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESESoPCOuHPRIJEQAAAAAAACRAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMj0IARIYVW5kZXIgMTAgTVAgZnJvbnQgY2FtZXJhIhEqDwjrhz0SCREAAAAAAAAkQCoCGAE6CAjrhz0QADAGWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BAgsEHg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=under+10+mp+front+camera+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "10 – 13 MP front camera",
+          "link": "https://www.google.com/search?q=10+mp+front+camera+to+13+mp+front+camera+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCOuHPRISCQAAAAAAACRAEQAAAAAAACpAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMnEIARIZMTAg4oCTIDEzIE1QIGZyb250IGNhbWVyYSIaKhgI64c9EhIJAAAAAAAAJEARAAAAAAAAKkAqLAooMTAgTVAgZnJvbnQgY2FtZXJhIHRvIDEzIE1QIGZyb250IGNhbWVyYRgBOggI64c9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BAgsEHk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=10+mp+front+camera+to+13+mp+front+camera+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "13 – 25 MP front camera",
+          "link": "https://www.google.com/search?q=13+mp+front+camera+to+25+mp+front+camera+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCOuHPRISCQAAAAAAACpAEQAAAAAAADlAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMnEIARIZMTMg4oCTIDI1IE1QIGZyb250IGNhbWVyYSIaKhgI64c9EhIJAAAAAAAAKkARAAAAAAAAOUAqLAooMTMgTVAgZnJvbnQgY2FtZXJhIHRvIDI1IE1QIGZyb250IGNhbWVyYRgBOggI64c9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BAgsEHo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=13+mp+front+camera+to+25+mp+front+camera+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "25 – 32 MP front camera",
+          "link": "https://www.google.com/search?q=25+mp+front+camera+to+32+mp+front+camera+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGioYCOuHPRISCQAAAAAAADlAEQAAAAAAAEBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMnEIARIZMjUg4oCTIDMyIE1QIGZyb250IGNhbWVyYSIaKhgI64c9EhIJAAAAAAAAOUARAAAAAAAAQEAqLAooMjUgTVAgZnJvbnQgY2FtZXJhIHRvIDMyIE1QIGZyb250IGNhbWVyYRgBOggI64c9EAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BAgsEHs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=25+mp+front+camera+to+32+mp+front+camera+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Over 32 MP front camera",
+          "link": "https://www.google.com/search?q=over+32+mp+front+camera+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESESoPCOuHPRIJCQAAAAAAAEBAGAEqHWJ1eSBzYW1zdW5nIGdhbGF4eSBzMjQgb25saW5lMjwIARIXT3ZlciAzMiBNUCBmcm9udCBjYW1lcmEiESoPCOuHPRIJCQAAAAAAAEBAKgIYAToICOuHPRAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAR6BAgsEHw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=over+32+mp+front+camera+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Brightness",
+      "options": [
+        {
+          "title": "800 nits",
+          "link": "https://www.google.com/search?q=800+nits+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCODnngQSEgkAAAAAAACJQBEAAAAAAACJQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI4CAESCDgwMCBuaXRzIhsqGQjg554EEhIJAAAAAAAAiUARAAAAAAAAiUAqAhgBOgkI4OeeBBAAMAZYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BQgsEIAB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=800+nits+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "1,000 nits",
+          "link": "https://www.google.com/search?q=1,000+nits+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCODnngQSEgkAAAAAAECPQBEAAAAAAECPQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI6CAESCjEsMDAwIG5pdHMiGyoZCODnngQSEgkAAAAAAECPQBEAAAAAAECPQCoCGAE6CQjg554EEAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BQgsEIEB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=1%2C000+nits+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "1,200 nits",
+          "link": "https://www.google.com/search?q=1,200+nits+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCODnngQSEgkAAAAAAMCSQBEAAAAAAMCSQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI6CAESCjEsMjAwIG5pdHMiGyoZCODnngQSEgkAAAAAAMCSQBEAAAAAAMCSQCoCGAE6CQjg554EEAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BQgsEIIB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=1%2C200+nits+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "1,300 nits",
+          "link": "https://www.google.com/search?q=1,300+nits+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAESGyoZCODnngQSEgkAAAAAAFCUQBEAAAAAAFCUQBgBKh1idXkgc2Ftc3VuZyBnYWxheHkgczI0IG9ubGluZTI6CAESCjEsMzAwIG5pdHMiGyoZCODnngQSEgkAAAAAAFCUQBEAAAAAAFCUQCoCGAE6CQjg554EEAAwBliJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BQgsEIMB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=1%2C300+nits+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    },
+    {
+      "type": "Lens Type",
+      "options": [
+        {
+          "title": "Ultra Wide Angle",
+          "link": "https://www.google.com/search?q=ultra+wide+angle+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyIggBEhBVbHRyYSBXaWRlIEFuZ2xlOgwIntewAhCg17ACMABYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAB6BQgsEIkB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=ultra+wide+angle+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Telephoto",
+          "link": "https://www.google.com/search?q=telephoto+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyGwgBEglUZWxlcGhvdG86DAie17ACEKLXsAIwAFiJqiBgAg&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAF6BQgsEIoB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=telephoto+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Wide Angle",
+          "link": "https://www.google.com/search?q=wide+angle+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyHAgBEgpXaWRlIEFuZ2xlOgwIntewAhCf17ACMABYiaogYAI&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAJ6BQgsEIsB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=wide+angle+buy+samsung+galaxy+s24+online"
+        },
+        {
+          "title": "Macro",
+          "link": "https://www.google.com/search?q=macro+buy+samsung+galaxy+s24+online&gl=us&hl=en&shoprs=CAEYASodYnV5IHNhbXN1bmcgZ2FsYXh5IHMyNCBvbmxpbmUyFwgBEgVNYWNybzoMCJ7XsAIQ4pWRBDAAWImqIGAC&sa=X&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ268JKAN6BQgsEIwB",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=macro+buy+samsung+galaxy+s24+online"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=10&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8NMDegQIDhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=10&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAE",
+      "3": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=20&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAG",
+      "4": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=30&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAI",
+      "5": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=40&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAK",
+      "6": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=50&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAM",
+      "7": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=60&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAO",
+      "8": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=70&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAQ",
+      "9": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=80&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAS",
+      "10": "https://www.google.com/search?q=Buy+Samsung+Galaxy+S24+online&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=nNOMaYiXJrPW1sQPmOK3iAQ&start=90&sa=N&sstk=Af77f_ehTwinOqykpAqWiENR3ZOS-JWm21QhPdMXQsYgBDcV4JF6a05j6watzhF1ItO8SJRCWGd4GGwxbh_tYNCNYvXf1-civWC-IQ&ved=2ahUKEwiI1cK_kdKSAxUzq5UCHRjxDUEQ8tMDegQIDhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Samsung+Galaxy+S24+online&start=90"
+    }
+  }
+}

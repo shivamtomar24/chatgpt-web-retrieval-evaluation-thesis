@@ -1,0 +1,837 @@
+{
+  "search_metadata": {
+    "id": "698cd38e919dfad39aee0380",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/agqujxxKbQUYlH8b7ccgzg/698cd38e919dfad39aee0380.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/agqujxxKbQUYlH8b7ccgzg/698cd38e919dfad39aee0380.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:58 UTC",
+    "processed_at": "2026-02-11 19:07:58 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Tesla&oq=official+website+of+Tesla&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/agqujxxKbQUYlH8b7ccgzg/698cd38e919dfad39aee0380.html",
+    "total_time_taken": 2.19
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Tesla",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Tesla",
+    "total_results": 36300000,
+    "time_taken_displayed": 0.37,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is $9.99 monthly charge by Tesla for?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Tesla is charging you $9.99 a month for Premium Connectivity, a subscription service that enables features like live traffic, satellite-view maps, video/music streaming, and live Sentry Mode camera access via the car's built-in cellular connection, rather than relying on Wi-Fi or your phone's hotspot. While some basic features work with standard connectivity, Premium unlocks the full connected experience, including enhanced navigation and entertainment, even without Wi-Fi.",
+          "snippet_highlighted_words": [
+            "Premium Connectivity"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "What Premium Connectivity Offers:",
+          "reference_indexes": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Enhanced Navigation: Live traffic visualization (not just on your route), satellite-view maps."
+            },
+            {
+              "snippet": "Entertainment: Music (Spotify, Apple Music) & video streaming (Netflix, YouTube)."
+            },
+            {
+              "snippet": "Security: Live camera views from Sentry Mode/Dog Mode on your phone."
+            },
+            {
+              "snippet": "Internet: Access to the in-car web browser."
+            },
+            {
+              "snippet": "Other Features: Caraoke, live weather overlays."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Why You Might Be Charged:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Free Trial Ended: Many new Teslas come with a trial, and the subscription automatically starts after it expires.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "Automatic Enrollment: If you activated it via the touchscreen or app, you're subscribed.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            },
+            {
+              "snippet": "Cellular Data: It uses the car's cellular modem for these features, providing connectivity anywhere.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can manage or cancel this subscription through your Tesla's touchscreen or the Tesla app, as it's an optional service.",
+          "reference_indexes": [
+            0,
+            3
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Connectivity | Tesla Support",
+          "link": "https://www.tesla.com/support/connectivity#:~:text=Premium%20Connectivity%20provides%20the%20ability,touchscreen%20or%20the%20Tesla%20app.",
+          "snippet": "Premium Connectivity provides the ability to access all connectivity features over cellular, in addition to Wi-Fi, for the most in...",
+          "source": "Tesla",
+          "index": 0
+        },
+        {
+          "title": "Is Tesla Premium Connectivity Worth It? - Jowua",
+          "link": "https://www.jowua-life.com/blogs/jowua-blog/is-tesla-premium-connectivity-worth-it#:~:text=Unlike%20Standard%20Connectivity%2C%20with%20Premium,way%20you%20can%20travel%20carefree.",
+          "snippet": "Dec 8, 2025 — Unlike Standard Connectivity, with Premium Connectivity, you get unlimited access to the internet, movie and music stre...",
+          "source": "Jowua",
+          "index": 1
+        },
+        {
+          "title": "Is Tesla Premium Connectivity Still Worth It in 2025?",
+          "link": "https://www.youtube.com/watch?t=23&v=JCqKIi6ZxRg",
+          "snippet": "May 27, 2025 — and how I've been able to work around some things but we'll see if I actually end up subscribing. when I looked into i...",
+          "source": "YouTube · Vegas Tesla Carmen",
+          "index": 2
+        },
+        {
+          "title": "Is Tesla Premium Connectivity WORTH IT in 2026?",
+          "link": "https://www.youtube.com/watch?t=20&v=H1HbTQq2qhQ",
+          "snippet": "Sep 7, 2025 — you didn't know you needed first let's clarify what premium connectivity. is every Tesla comes with standard connectivi...",
+          "source": "YouTube · Mike Seuss Tesla",
+          "index": 3
+        },
+        {
+          "title": "How to Evaluate Tesla's $9.99 Premium Connectivity - CarInterior",
+          "link": "https://carinterior.alibaba.com/buyingguides/tesla-$9.99-charge-explained-is-it-worth-it-#:~:text=About%20Tesla%20Premium%20Connectivity,This%20includes:",
+          "snippet": "Jan 25, 2026 — About Tesla Premium Connectivity. Tesla's $9.99 monthly charge (plus tax) covers Premium Connectivity, a subscription ...",
+          "source": "Alibaba",
+          "index": 4
+        },
+        {
+          "title": "Is Tesla Premium Connectivity Worth It? - JOWUA",
+          "link": "https://www.jowua-life.com/en-jp/blogs/jowua-blog/is-tesla-premium-connectivity-worth-it#:~:text=in%20your%20browser.-,What%20is%20Tesla%20Premium%20Connectivity?,cellular%20network%20in%20your%20Tesla.",
+          "snippet": "Dec 8, 2025 — What is Tesla Premium Connectivity? According to how Tesla markets it, Premium connectivity is a feature-packed subscri...",
+          "source": "jowua-life.com",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgJDkuOTkgbW9udGhseSBjaGFyZ2UgYnkgVGVzbGEgZm9yPyIsImxrIjoiR2lsM2FHRjBJR2x6SUNRNUxqazVJRzF2Ym5Sb2JIa2dZMmhoY21kbElHSjVJSFJsYzJ4aElHWnZjZyIsImJzIjoiYzRYUE1XdkRNQkFGWUxwcTZsSVNEQ0VQN0F4cG9RUkJCeV8xRnBJaFc4QjBsQy1LSlpDbElza1lfNl84d0RpeFc4aFFPdDkzNzkyeExfWmFLaEdoQTdMOFBjX1JPQnVWNlVGSy1GcWk2bkdVd1FpY25TXzRXN0x1X3RIeFI3TUR5MHJWUTNnNVJnUlVrbHlqYlkzV2FodGFMeW9qQzc1SzBtNXk4V19IdGd3NzEtSGtzQWNOdFlMaWROcEplMG5SOU1YOGt2RmxzbEFEaS00WHhRZkVQbGw2eTJsYVV1aTBNUkJURExrd2ZHYkJOX3lqNExQa1pWd2s0Zkh0TmNsd256d19YUUUiLCJpZCI6ImZjX2o5T01hWnkxTzR1UDJyb1BfNk81a1FzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgJDkuOTkgbW9udGhseSBjaGFyZ2UgYnkgVGVzbGEgZm9yPyIsImxrIjoiR2lsM2FHRjBJR2x6SUNRNUxqazVJRzF2Ym5Sb2JIa2dZMmhoY21kbElHSjVJSFJsYzJ4aElHWnZjZyIsImJzIjoiYzRYUE1XdkRNQkFGWUxwcTZsSVNEQ0VQN0F4cG9RUkJCeV8xRnBJaFc4QjBsQy1LSlpDbElza1lfNl84d0RpeFc4aFFPdDkzNzkyeExfWmFLaEdoQTdMOFBjX1JPQnVWNlVGSy1GcWk2bkdVd1FpY25TXzRXN0x1X3RIeFI3TUR5MHJWUTNnNVJnUlVrbHlqYlkzV2FodGFMeW9qQzc1SzBtNXk4V19IdGd3NzEtSGtzQWNOdFlMaWROcEplMG5SOU1YOGt2RmxzbEFEaS00WHhRZkVQbGw2eTJsYVV1aTBNUkJURExrd2ZHYkJOX3lqNExQa1pWd2s0Zkh0TmNsd256d19YUUUiLCJpZCI6ImZjX2o5T01hWnkxTzR1UDJyb1BfNk81a1FzXzEifQ%3D%3D"
+    },
+    {
+      "question": "Why are Teslas becoming uninsurable?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Insurance companies are dropping or limiting Tesla coverage, especially for the Cybertruck, due to high repair costs, limited repairability (structural battery packs), unique design challenges, and uncertainty with advanced software/FSD, making them difficult to rate, leading some, like GEICO, to stop offering policies for certain models. For standard Teslas, high repair costs and the trend of totaling them out rather than fixing them also drive up premiums or cause coverage issues.",
+          "snippet_highlighted_words": [
+            "high repair costs, limited repairability (structural battery packs), unique design challenges, and uncertainty with advanced software/FSD"
+          ],
+          "reference_indexes": [
+            1,
+            3,
+            4,
+            5,
+            9,
+            10
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Reasons for Coverage Issues:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "High Repair Costs & Complexity:",
+              "snippet": "Teslas are expensive to fix, with complex tech requiring specialized parts and labor, leading insurers to declare them total losses even after minor accidents.",
+              "reference_indexes": [
+                5,
+                9,
+                10
+              ]
+            },
+            {
+              "title": "Cybertruck Specifics:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cybertruck+Specifics&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUIjgIQAg",
+              "list": [
+                {
+                  "snippet": "Low Production: Limited numbers make it hard for insurers to assess risk accurately.",
+                  "reference_indexes": [
+                    1,
+                    2,
+                    6
+                  ]
+                },
+                {
+                  "snippet": "Unique Design: The stainless steel body and unconventional build create uncertainty for repairs.",
+                  "reference_indexes": [
+                    1
+                  ]
+                },
+                {
+                  "snippet": "Repairability Concerns: Structural battery packs are seen as difficult or impossible to repair, forcing total loss write-offs.",
+                  "reference_indexes": [
+                    9
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2,
+                6,
+                9
+              ]
+            },
+            {
+              "title": "Software & Data Uncertainty:",
+              "snippet": "While Tesla's FSD can offer data for lower rates with some providers (like Lemonade), the overall complexity and lack of transparency around FSD data can create risk for others, notes Lemonade CEO Daniel Wininger.",
+              "reference_indexes": [
+                7,
+                8
+              ]
+            },
+            {
+              "title": "Safety & Liability:",
+              "snippet": "Some insurers worry about liability from advanced driver-assistance systems and overall safety, making them hesitant to cover high-risk scenarios, according to a Horn Wright, LLP article.",
+              "snippet_links": [
+                {
+                  "text": "Horn Wright, LLP",
+                  "link": "https://www.hornwright.com/blog/2024/october/geico-is-no-longer-insuring-tesla-s-cybertruck/"
+                }
+              ],
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who's Affected?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Cybertruck Owners:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cybertruck+Owners&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUI0wEQAw",
+              "snippet": "Facing cancellations from companies like Hanover Insurance, GEICO and others due to production and repair issues.",
+              "reference_indexes": [
+                1,
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Other Tesla Owners:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Other+Tesla+Owners&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUI7wEQAw",
+              "snippet": "Facing higher premiums and total loss decisions from insurers like State Farm, Progressive, and Farmers due to repair costs.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In short, the unique challenges of Tesla's technology, build, and limited production (for Cybertruck) make them a riskier and more expensive proposition for traditional insurers, leading to coverage gaps, notes Autoblog.",
+          "snippet_links": [
+            {
+              "text": "Autoblog",
+              "link": "https://www.autoblog.com/news/another-tesla-cybertruck-headache-insurance-companies-wont-cover-it"
+            }
+          ],
+          "reference_indexes": [
+            1,
+            9,
+            10
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSn1r7gb1BmxHMcykmHerFPujHT_XgQIFG9Hymq8SZaRY9BqAP_IOP0G9-&s",
+      "references": [
+        {
+          "title": "GEICO is Terminating Insurance Coverage of Tesla Cybertrucks, ...",
+          "link": "https://www.reddit.com/r/RealTesla/comments/1fxsxw4/geico_is_terminating_insurance_coverage_of_tesla/",
+          "snippet": "Oct 6, 2024 — Geico likely concluded that the CT is: * Excessively expensive to repair. * The vehicle easily becomes a total loss .",
+          "source": "Reddit",
+          "index": 0
+        },
+        {
+          "title": "Another Tesla Cybertruck Headache: Insurance Companies Won’t Cover It - Autoblog",
+          "link": "https://www.autoblog.com/news/another-tesla-cybertruck-headache-insurance-companies-wont-cover-it",
+          "snippet": "Aug 19, 2025",
+          "source": "Autoblog",
+          "index": 1
+        },
+        {
+          "title": "Tesla owners gut-punched after receiving unexpected notice from insurance company: 'Mind you, zero accidents in my life'",
+          "link": "https://finance.yahoo.com/news/tesla-owners-gut-punched-receiving-004500233.html",
+          "snippet": "Aug 17, 2025",
+          "source": "Yahoo Finance",
+          "index": 2
+        },
+        {
+          "title": "Tesla vandalism and insurance: What drivers should know - KSBW",
+          "link": "https://www.ksbw.com/article/tesla-vandalism-insurance-premiums-impact/64276265#:~:text=for%20their%20premiums.-,According%20to%20Bankrate%20data%20from%20this%20month%2C%20the%20average%20premium,of%20$2%2C678%20for%20all%20cars.",
+          "snippet": "Mar 24, 2025 — According to Bankrate data from this month, the average premium for full coverage of a Tesla Model 3 sedan is $3,495 p...",
+          "source": "KSBW",
+          "index": 3
+        },
+        {
+          "title": "GEICO is No Longer Insuring Tesla's Cybertruck - Horn Wright, LLP",
+          "link": "https://www.hornwright.com/blog/2024/october/geico-is-no-longer-insuring-tesla-s-cybertruck/#:~:text=Tesla's%20Cybertruck%2C%20while%20revolutionary%20in,limited%20coverage%20options%20moving%20forward.",
+          "snippet": "Oct 6, 2024 — Tesla's Cybertruck, while revolutionary in many respects, presents unique challenges for both owners and insurance prov...",
+          "source": "Horn Wright, LLP",
+          "index": 4
+        },
+        {
+          "title": "Tesla dispute - top auto insurers writing off rather than repairing crashed Tesla EVs",
+          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/tesla-dispute--top-auto-insurers-writing-off-rather-than-repairing-crashed-tesla-evs-434648.aspx",
+          "snippet": "Jan 31, 2023 — Insurers have deemed many Teslas too expensive to repair. Some companies that have totaled and listed Tesla EVs includ...",
+          "source": "Insurance Business",
+          "index": 5
+        },
+        {
+          "title": "Insurance Companies Are Canceling Tesla Cybertruck Coverage ...",
+          "link": "https://www.rivianforums.com/forum/threads/torque-news-insurance-companies-are-canceling-tesla-cybertruck-coverage-citing-low-production-numbers.48437/#:~:text=Well%2DKnown%20Member&text=Multiple%20Tesla%20Cybertruck%20owners%20have,it%20difficult%20to%20assess%20liability.",
+          "snippet": "Jul 30, 2025 — Well-Known Member. Multiple Tesla Cybertruck owners have reported receiving notices that their Cybertruck insurance po...",
+          "source": "Rivian Forum",
+          "index": 6
+        },
+        {
+          "title": "Tesla FSD Owners Just Got a Massive 50% Insurance Rate Cut",
+          "link": "https://teslanorth.com/2026/01/21/tesla-fsd-owners-just-got-a-massive-50-insurance-rate-cut/#:~:text=That%20data%20feeds%20into%20Lemonade's,more%20expansions%20on%20the%20way.",
+          "snippet": "Jan 26, 2026 — That data feeds into Lemonade's usage-based pricing models, allowing it to distinguish between human-driven and FSD-dr...",
+          "source": "TeslaNorth.com",
+          "index": 7
+        },
+        {
+          "title": "Tesla expects cheaper insurance for FSD users, with in-house product",
+          "link": "https://www.drive.com.au/news/tesla-expects-cheaper-insurance-for-fsd-users-with-in-house-product/#:~:text=Though%20FSD%20owners%20are%20still%20legally%20in,when%20it%20comes%20to%20assessing%20the%20technol",
+          "snippet": "2 days ago — Though FSD owners are still legally in control of the car – despite its advanced self-driving capabilities – a spokesper...",
+          "source": "drive.com.au",
+          "index": 8
+        },
+        {
+          "title": "EV insurance set to rise unless car makers address battery repairs | Fleet News",
+          "link": "https://www.fleetnews.co.uk/news/manufacturer-news/2023/03/28/ev-insurance-set-to-rise-unless-car-makers-address-battery-repairs",
+          "snippet": "Mar 28, 2023 — Some car makers, including Ford, are making battery packs easier to repair. However, others, such as Tesla, have opted...",
+          "source": "Fleet News",
+          "index": 9
+        },
+        {
+          "title": "Tesla Insurance Woes: Why Owners Face Coverage Drops - Probono",
+          "link": "https://supabase.probono.net/data-say/tesla-insurance-woes-why-owners-face-coverage-drops-1767648731#:~:text=One%20of%20the%20primary%20reasons,result%20in%20significant%20repair%20bills.",
+          "snippet": "One of the primary reasons insurance companies are hesitant to cover Teslas is the high cost of repairs. Teslas are technologicall...",
+          "source": "supabase.probono.net",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IldoeSBhcmUgVGVzbGFzIGJlY29taW5nIHVuaW5zdXJhYmxlPyIsImxrIjoiR2lOM2FIa2dZWEpsSUhSbGMyeGhjeUJpWldOdmJXbHVaeUIxYm1sdWMzVnlZV0pzWlEiLCJicyI6ImM0WFBNV3ZETUJBRllMcHE2bElTRENFUDdBeHBvUVJCQnlfMUZwSWhXOEIwbEMtS0paQ2xJc2tZXzZfOHdEaXhXOGhRT3Q5Mzc5MnhMX1phS2hHaEE3TDhQY19ST0J1VjZVRkstRnFpNm5HVXdRaWNuU180VzdMdV90SHhSN01EeTByVlEzZzVSZ1JVa2x5amJZM1dhaHRhTHlvakM3NUswbTV5OFdfSHRndzcxLUhrc0FjTnRZTGlkTnBKZTBuUjlNWDhrdkZsc2xBRGktNFh4UWZFUGxsNnkybGFVdWkwTVJCVERMa3dmR2JCTl95ajRMUGtaVndrNGZIdE5jbHduendfWFFFIiwiaWQiOiJmY19qOU9NYVp5MU80dVAycm9QXzZPNWtRc18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IldoeSBhcmUgVGVzbGFzIGJlY29taW5nIHVuaW5zdXJhYmxlPyIsImxrIjoiR2lOM2FIa2dZWEpsSUhSbGMyeGhjeUJpWldOdmJXbHVaeUIxYm1sdWMzVnlZV0pzWlEiLCJicyI6ImM0WFBNV3ZETUJBRllMcHE2bElTRENFUDdBeHBvUVJCQnlfMUZwSWhXOEIwbEMtS0paQ2xJc2tZXzZfOHdEaXhXOGhRT3Q5Mzc5MnhMX1phS2hHaEE3TDhQY19ST0J1VjZVRkstRnFpNm5HVXdRaWNuU180VzdMdV90SHhSN01EeTByVlEzZzVSZ1JVa2x5amJZM1dhaHRhTHlvakM3NUswbTV5OFdfSHRndzcxLUhrc0FjTnRZTGlkTnBKZTBuUjlNWDhrdkZsc2xBRGktNFh4UWZFUGxsNnkybGFVdWkwTVJCVERMa3dmR2JCTl95ajRMUGtaVndrNGZIdE5jbHduendfWFFFIiwiaWQiOiJmY19qOU9NYVp5MU80dVAycm9QXzZPNWtRc18xIn0%3D"
+    },
+    {
+      "question": "How do I contact Tesla directly?",
+      "type": "featured_snippet",
+      "snippet": "Find answers about your order, delivery, ownership and product support. For additional support, contact the Customer Support team at (877) 798-3752, available Monday – Saturday 4 AM to 9 PM PT.",
+      "title": "Customer Support - Tesla",
+      "link": "https://www.tesla.com/support/customer-support#:~:text=Find%20answers%20about%20your%20order,AM%20to%209%20PM%20PT.",
+      "displayed_link": "https://www.tesla.com › support › customer-support",
+      "source_logo": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/I7H4u1BS3tfzErfn_lqGGot2-dbqwvk90QUSbaAupvk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNvbnRhY3QgVGVzbGEgZGlyZWN0bHk/IiwibGsiOiJHaDFvYjNjZ2RHOGdZMjl1ZEdGamRDQjBaWE5zWVNCa2FYSmxZM1JzZVEiLCJicyI6ImM0WFBNV3ZETUJBRllMcHE2bElTRENFUDdBeHBvUVJCQnlfMUZwSWhXOEIwbEMtS0paQ2xJc2tZXzZfOHdEaXhXOGhRT3Q5Mzc5MnhMX1phS2hHaEE3TDhQY19ST0J1VjZVRkstRnFpNm5HVXdRaWNuU180VzdMdV90SHhSN01EeTByVlEzZzVSZ1JVa2x5amJZM1dhaHRhTHlvakM3NUswbTV5OFdfSHRndzcxLUhrc0FjTnRZTGlkTnBKZTBuUjlNWDhrdkZsc2xBRGktNFh4UWZFUGxsNnkybGFVdWkwTVJCVERMa3dmR2JCTl95ajRMUGtaVndrNGZIdE5jbHduendfWFFFIiwiaWQiOiJmY19qOU9NYVp5MU80dVAycm9QXzZPNWtRc18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNvbnRhY3QgVGVzbGEgZGlyZWN0bHk%2FIiwibGsiOiJHaDFvYjNjZ2RHOGdZMjl1ZEdGamRDQjBaWE5zWVNCa2FYSmxZM1JzZVEiLCJicyI6ImM0WFBNV3ZETUJBRllMcHE2bElTRENFUDdBeHBvUVJCQnlfMUZwSWhXOEIwbEMtS0paQ2xJc2tZXzZfOHdEaXhXOGhRT3Q5Mzc5MnhMX1phS2hHaEE3TDhQY19ST0J1VjZVRkstRnFpNm5HVXdRaWNuU180VzdMdV90SHhSN01EeTByVlEzZzVSZ1JVa2x5amJZM1dhaHRhTHlvakM3NUswbTV5OFdfSHRndzcxLUhrc0FjTnRZTGlkTnBKZTBuUjlNWDhrdkZsc2xBRGktNFh4UWZFUGxsNnkybGFVdWkwTVJCVERMa3dmR2JCTl95ajRMUGtaVndrNGZIdE5jbHduendfWFFFIiwiaWQiOiJmY19qOU9NYVp5MU80dVAycm9QXzZPNWtRc18xIn0%3D"
+    },
+    {
+      "question": "How much will a Tesla cost in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Tesla car prices for 2025 vary significantly by model, with starting MSRPs generally ranging from around $38,000 for the Model 3 up to over $117,000 for the Cyberbeast, though average transaction prices saw downward trends with incentives in late 2025, and specific configurations like the Model Y started from roughly $41,000-$42,000. Prices are subject to change and depend on trim levels, options, and incentives, with some models seeing lower prices in late 2025 due to incentives and fluctuating market conditions.",
+          "snippet_links": [
+            {
+              "text": "Model Y",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model+Y&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegQIfRAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "starting MSRPs generally ranging from around $38,000 for the Model 3 up to over $117,000 for the Cyberbeast"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Model-Specific Pricing (Examples at various points in 2025):",
+          "snippet_links": [
+            {
+              "text": "Model-Specific Pricing (Examples at various points in 2025):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model-Specific+Pricing+(Examples+at+various+points+in+2025):&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUIiQEQAg"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Model 3: Starting around $38,630 (RWD), with Long Range and Performance trims higher.",
+              "snippet_links": [
+                {
+                  "text": "Model 3",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model+3&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUIjwEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1,
+                5
+              ]
+            },
+            {
+              "snippet": "Model Y: Starting from approximately $41,630 (RWD) to $59,130 (Performance).",
+              "snippet_links": [
+                {
+                  "text": "Model Y",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model+Y&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUIswEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "snippet": "Model S: Around $81,630 (Standard) to $96,630 (Plaid).",
+              "snippet_links": [
+                {
+                  "text": "Model S",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model+S&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUIywEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Model X: From about $91,630 (AWD) to $106,630 (Plaid).",
+              "snippet_links": [
+                {
+                  "text": "Model X",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model+X&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUI-gEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "snippet": "Cybertruck: Starting near $82,235 (AWD) and reaching over $117,000 (Cyberbeast).",
+              "snippet_links": [
+                {
+                  "text": "Cybertruck",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cybertruck&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQxccNegUI3AEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Factors Affecting Price:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Incentives & Taxes:",
+              "snippet": "Federal tax credits (which expired in late 2025) and local incentives heavily impact final costs.",
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Trim Levels:",
+              "snippet": "Different configurations (e.g., Long Range, Performance, Plaid) have different price points.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            },
+            {
+              "title": "Options:",
+              "snippet": "Upgraded wheels, paint, and features like Full Self-Driving add to the price.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            },
+            {
+              "title": "Market Fluctuations:",
+              "snippet": "Prices often adjusted throughout the year to stimulate sales.",
+              "reference_indexes": [
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEelh27oo0JNu1nRkz4krPEjZelclC2PyZK931iUzfDDAHC23fOdcTDUge&s",
+      "references": [
+        {
+          "title": "Compare | Tesla",
+          "link": "https://www.tesla.com/compare#:~:text=Prices%20listed%20do%20not%20include,Terms%20apply.",
+          "snippet": "Prices listed do not include Destination and Order Fees, taxes and other fees. Subject to change. Vehicle shown has upgrades that ...",
+          "source": "Tesla",
+          "index": 0
+        },
+        {
+          "title": "Model 3 – Sports Electric Sedan | Tesla",
+          "link": "https://www.tesla.com/model3#:~:text=1,based%20on%20constant%20speed%20data.",
+          "snippet": "1. Price includes Destination and Order Fees but excludes taxes and other fees. Subject to change. 1. Model 3 starts at $38,630. P...",
+          "source": "Tesla",
+          "index": 1
+        },
+        {
+          "title": "Model Y – Electric Midsize SUV - Tesla",
+          "link": "https://www.tesla.com/modely",
+          "snippet": "Explore the features that are available with every Model Y. * Model Y Premium Performance. Starting at $41,630 in MA1 Starting at...",
+          "source": "Tesla",
+          "index": 2
+        },
+        {
+          "title": "How Much Does a Tesla Cost in 2026? New & Used Prices!",
+          "link": "https://www.findmyelectric.com/blog/how-much-does-a-tesla-cost/",
+          "snippet": "Jan 7, 2026",
+          "source": "Find My Electric",
+          "index": 3
+        },
+        {
+          "title": "2025 Tesla Model S Price, Reviews, Pictures & More | Kelley Blue Book",
+          "link": "https://www.kbb.com/tesla/model-s/2025/",
+          "source": "Kbb.com",
+          "index": 4
+        },
+        {
+          "title": "Tesla Vehicles: Prices, Reviews & Pictures - Cars US News",
+          "link": "https://cars.usnews.com/cars-trucks/tesla#:~:text=2025%20Tesla%20Cybertruck,2025%20Tesla%20Model%20Y",
+          "snippet": "2025 Tesla Cybertruck. #5 in Electric Pickup Trucks. The 2025 Tesla Cybertruck looks like nothing else on the road, but look past ...",
+          "source": "U.S. News & World Report",
+          "index": 5
+        },
+        {
+          "title": "Tesla sales fall again in 2025 while prices continue to soften - USA Today",
+          "link": "https://www.usatoday.com/story/cars/shopping/evs/2026/01/16/tesla-new-car-average-price-2025/88159197007/#:~:text=The%20average%20price%20for%20a,models%20that%20expired%20in%20September.",
+          "snippet": "Jan 16, 2026 — The average price for a new Tesla in December 2025 was $53,680, a decrease from the previous year. Tesla's total car s...",
+          "source": "USA Today",
+          "index": 6
+        },
+        {
+          "title": "Tesla signals major price hike for its vehicles: 'It's never worked'",
+          "link": "https://finance.yahoo.com/news/tesla-signals-major-price-hike-020000947.html#:~:text=According%20to%20Electrek%2C%20Tesla%20announced,a%20Tesla%20balk%20a%20bit.",
+          "snippet": "Jan 8, 2026 — According to Electrek, Tesla announced it planned to raise lease prices again at the end of 2025, after slashing the co...",
+          "source": "Yahoo Finance",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIHdpbGwgYSBUZXNsYSBjb3N0IGluIDIwMjU/IiwibGsiOiJHaFYwWlhOc1lTQmpZWElnY0hKcFkyVnpJREl3TWpVIiwiYnMiOiJjNFhQTVd2RE1CQUZZTHBxNmxJU0RDRVA3QXhwb1FSQkJ5XzFGcEloVzhCMGxDLUtKWkNsSXNrWV82Xzh3RGl4VzhoUU90OTM3OTJ4TF9aYUtoR2hBN0w4UGNfUk9CdVY2VUZLLUZxaTZuR1V3UWljblNfNFc3THVfdEh4UjdNRHkwclZRM2c1UmdSVWtseWpiWTNXYWh0YUx5b2pDNzVLMG01eThXX0h0Z3c3MS1Ia3NBY050WUxpZE5wSmUwblI5TVg4a3ZGbHNsQURpLTRYeFFmRVBsbDZ5MmxhVXVpME1SQlRETGt3ZkdiQk5feWo0TFBrWlZ3azRmSHROY2x3bnp3X1hRRSIsImlkIjoiZmNfajlPTWFaeTFPNHVQMnJvUF82TzVrUXNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFlrOUZhMFJ6Tmt3ME1IaFZSVEYxWkVsUmVWQjJiMDV3TFhsRVpGUkdhVzVTWHpaV1duQjBVakZxTnpWbVZrNHlhWGwwTUV0b1ZsY3hORTV2WHpkblJYSlpTMFpwUVhKNk1HcFdOalphWjJkWGRFZFVRMHROWmtwRlVSSVhhamxQVFdGYWVURlBOSFZRTW5KdlVGODJUelZyVVhNYUlrRktTMHhHYlVsRFZFMWliMmRqTUdGaFQyRlhOemxZV1RodWFteGxORE01VUdjIiwiZmN2IjoiMyIsImVpIjoiajlPTWFaeTFPNHVQMnJvUF82TzVrUXMiLCJxYyI6IkNobHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFJsYzJ4aEVBQjluS1JhUHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIHdpbGwgYSBUZXNsYSBjb3N0IGluIDIwMjU%2FIiwibGsiOiJHaFYwWlhOc1lTQmpZWElnY0hKcFkyVnpJREl3TWpVIiwiYnMiOiJjNFhQTVd2RE1CQUZZTHBxNmxJU0RDRVA3QXhwb1FSQkJ5XzFGcEloVzhCMGxDLUtKWkNsSXNrWV82Xzh3RGl4VzhoUU90OTM3OTJ4TF9aYUtoR2hBN0w4UGNfUk9CdVY2VUZLLUZxaTZuR1V3UWljblNfNFc3THVfdEh4UjdNRHkwclZRM2c1UmdSVWtseWpiWTNXYWh0YUx5b2pDNzVLMG01eThXX0h0Z3c3MS1Ia3NBY050WUxpZE5wSmUwblI5TVg4a3ZGbHNsQURpLTRYeFFmRVBsbDZ5MmxhVXVpME1SQlRETGt3ZkdiQk5feWo0TFBrWlZ3azRmSHROY2x3bnp3X1hRRSIsImlkIjoiZmNfajlPTWFaeTFPNHVQMnJvUF82TzVrUXNfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Tesla: Electric Cars, Solar & Clean Energy",
+      "link": "https://www.tesla.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tesla.com/&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQFnoECCMQAQ",
+      "displayed_link": "https://www.tesla.com",
+      "favicon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/Y87BnW__GqCQ5qOEbj7Eb8L_95YJQ-PvpKqs5qsfvK0.png",
+      "snippet": "Tesla is building a world of amazing abundance with AI, electric cars, solar, home batteries and integrated renewable energy solutions for homes and ...",
+      "snippet_highlighted_words": [
+        "Tesla"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Model Y",
+            "link": "https://www.tesla.com/modely",
+            "snippet": "Learn about Model Y, a midsize electric SUV with award ..."
+          },
+          {
+            "title": "Model 3",
+            "link": "https://www.tesla.com/model3",
+            "snippet": "Learn about Model 3, a midsize electric sedan designed for ..."
+          },
+          {
+            "title": "Model S",
+            "link": "https://www.tesla.com/models",
+            "snippet": "We use cookies and process data from your device to analyze ..."
+          },
+          {
+            "title": "Shop",
+            "link": "https://shop.tesla.com/",
+            "snippet": "The official Tesla Shop. Purchase Wall Connectors, chargers ..."
+          },
+          {
+            "title": "Current Offers",
+            "link": "https://www.tesla.com/current-offers",
+            "snippet": "All Teslas. Sport Sedan. Model 3. Order NowView Inventory. 2.99 ..."
+          }
+        ]
+      },
+      "source": "Tesla"
+    },
+    {
+      "position": 2,
+      "title": "Tesla phones",
+      "link": "https://tesla.info/en/phones/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://tesla.info/en/phones/&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQFnoECEQQAQ",
+      "displayed_link": "https://tesla.info › phones",
+      "favicon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/Y87BnW__GqCQ5qOEbj7EbzDT51C9kyqYWJKe3rM13u8.png",
+      "snippet": "Tesla phones offer great functions and excellent value for money. An elegant design, seamless performance and perfect communication – to all.",
+      "snippet_highlighted_words": [
+        "Tesla phones offer great functions and excellent value for money"
+      ],
+      "source": "Tesla.info"
+    },
+    {
+      "position": 3,
+      "title": "Tesla, Inc.",
+      "link": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Tesla,_Inc.&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQFnoECE0QAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Tesla,_Inc",
+      "favicon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/Y87BnW__GqCQ5qOEbj7Eb8RYEbvze0CDDisgTdCMCOs.png",
+      "snippet": "Website, tesla.com. Footnotes / references. Financials as of December 31 ... Tesla has been the subject of lawsuits, boycotts, government scrutiny, and ...",
+      "snippet_highlighted_words": [
+        "tesla.com"
+      ],
+      "source": "Wikipedia"
+    },
+    {
+      "position": 4,
+      "title": "Tesla",
+      "link": "https://teslatheband.com/home",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://teslatheband.com/home&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQFnoECEgQAQ",
+      "displayed_link": "https://teslatheband.com › ...",
+      "snippet": "TESLA · Home · News · Tour · Band · Music · Shop · DVD · Videos · NIKOLA. “If you are looking to read about the car, you have come to the wrong place. We are ...",
+      "snippet_highlighted_words": [
+        "TESLA"
+      ],
+      "source": "teslatheband.com"
+    },
+    {
+      "position": 5,
+      "title": "Tesla (@Tesla) / Posts / X",
+      "link": "https://x.com/Tesla",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/Tesla&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQFnoECEcQAQ",
+      "displayed_link": "24.7M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/Y87BnW__GqCQ5qOEbj7Eb7mL76JCXrwGciUb91volIo.png",
+      "snippet": "Tesla✓. Tesla. Website: https://www.tesla.com. Joined: Feb 10, 2008. 10119Posts ... Tesla profile. Tesla. ✓. Tesla. Jan 28. As we shift to an autonomous ...",
+      "snippet_highlighted_words": [
+        "Tesla",
+        "Tesla",
+        "Website",
+        "tesla",
+        "Tesla",
+        "Tesla",
+        "Tesla"
+      ],
+      "source": "X · Tesla"
+    },
+    {
+      "position": 6,
+      "title": "Tesla (@teslamotors) • Instagram photos and videos",
+      "link": "https://www.instagram.com/teslamotors/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/teslamotors/%3Fhl%3Den&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQFnoECFIQAQ",
+      "displayed_link": "9.6M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/Y87BnW__GqCQ5qOEbj7Eb97CasnZF9UQXj0S_brMfRA.png",
+      "snippet": "10M followers · 3 following · 1052 posts · @teslamotors: “Electric vehicles, giant batteries & solar, AI & robotics”",
+      "snippet_highlighted_words": [
+        "teslamotors"
+      ],
+      "source": "Instagram · teslamotors"
+    }
+  ],
+  "latest_posts": [
+    {
+      "title": "Model Y achieves 5-Star Overall Vehicle Score from NHTSA ⭐️⭐️⭐️⭐️⭐️",
+      "link": "https://x.com/Tesla/status/2021014188097929581?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "thumbnail": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/OAUPivWT56zij--wc451cDMQgmD1C-08iNacFBC0kOU.jpeg",
+      "source": "X",
+      "source_icon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/BTPOIe-ADn8sELXZ_XZi7GAIBrjsGBFk8_6_ghg2T0I.png",
+      "channel": "Tesla",
+      "channel_icon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/a8vjVNUU9xMIb-L71J5so44jeMYd0NtHVqqz78SdQ_Q.png",
+      "date": "1 day ago",
+      "likes": "4.8K+ likes",
+      "extracted_likes": 4800
+    },
+    {
+      "title": "In the Tesla crash lab, the pursuit of maximizing safety never ends",
+      "link": "https://x.com/Tesla/status/2018418528882409701?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "thumbnail": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/Vck_bEjSyOot8O6QgNMHrndfoApCnoEHhHv6rHD5xIM.jpeg",
+      "source": "X",
+      "source_icon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/321c1ri5bhnEkKQez32CqjukiHGNDxyFrFdqBkpV87M.png",
+      "channel": "Tesla",
+      "channel_icon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/8L3NxhwSZV3C633PHd_6EexG3wFbfnorEVuu7D7kXWQ.png",
+      "date": "1 week ago",
+      "likes": "6K+ likes",
+      "extracted_likes": 6000
+    },
+    {
+      "title": "Autonomy is inevitable",
+      "link": "https://x.com/Tesla/status/2017284230720721044?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "source": "X",
+      "source_icon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/toM6mGaUGt779jYoX5_yVJ1vGLo2rD1IJ7dezreOGio.png",
+      "channel": "Tesla",
+      "channel_icon": "https://serpapi.com/searches/698cd38e919dfad39aee0380/images/lhdRKwKZs_X5Hb-o6V7usV03kJ95vo17E1UjSGi4wNM.png",
+      "date": "2 weeks ago",
+      "likes": "11.1K+ likes",
+      "extracted_likes": 11100
+    },
+    {
+      "title": "As we shift to an autonomous future, Model S & X production will wind down next quarter. If you’d like to own one of them, now’s a good time to place your order. Tesla wouldn’t be what it is today without Model S & X and their (early) owners – thank you for your support over",
+      "link": "https://x.com/Tesla/status/2016740243354128885?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyFxY_RwaWBnbG5D0JeeIfyN0B87S9LflkjNbMV8TKkcyKkcx_moJaBFUbjorGXKlP-XXJfOM&s=10",
+      "source": "X",
+      "source_icon": "https://www.gstatic.com/diner/images/twitter_icon.png",
+      "channel": "Tesla",
+      "channel_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqfmc7lBrPRXnHj8cVXJBjYDgD5lhn87LFPgLVhZgIWuwgQvnyZ-pmkw&s=10",
+      "date": "2 weeks ago",
+      "likes": "16.8K+ likes",
+      "extracted_likes": 16800
+    },
+    {
+      "title": "Q4 Shareholder Update → ir.tesla.com — Highlights 2025 marked a critical year for Tesla as we further expanded our mission & continued our transition from a hardware-centric business to a physical AI company. We also laid the foundation for the future of Tesla by",
+      "link": "https://x.com/Tesla/status/2016618220611125332?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiYw_qi-OAYgRQ4wReNwVz7Kmc__pHsyAYiBPZKxAbDbnfms2X2K35O16Lnkh1jT9WVRuThA&s=10",
+      "source": "X",
+      "source_icon": "https://www.gstatic.com/diner/images/twitter_icon.png",
+      "channel": "Tesla",
+      "channel_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqfmc7lBrPRXnHj8cVXJBjYDgD5lhn87LFPgLVhZgIWuwgQvnyZ-pmkw&s=10",
+      "date": "2 weeks ago",
+      "likes": "9K+ likes",
+      "extracted_likes": 9000
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Tesla Model Y",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Model+Y&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Model+Y"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of tesla price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+tesla+price&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+tesla+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of tesla suv",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+tesla+suv&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+tesla+suv"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of tesla for sale",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+tesla+for+sale&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+tesla+for+sale"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Model 3",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Model+3&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Model+3"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Model X",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Model+X&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Model+X"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Model S",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Model+S&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Model+S"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla inventory",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+inventory&sa=X&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+inventory"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Tesla&sca_esv=5b6dfac1f9c325dc&ei=j9OMaZy1O4uP2roP_6O5kQs&start=10&sa=N&sstk=Af77f_c8lxclueImTS2vEtk2pGjjspXGzKFyJmR5AYiwh-GRe9Sd_O9Q8M3fOV5zfjQi-639Y5K5FKSNeZYVdkmjdpeIOWeduzff9A&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ8NMDegQIDBAM",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Tesla&sca_esv=5b6dfac1f9c325dc&ei=j9OMaZy1O4uP2roP_6O5kQs&start=10&sa=N&sstk=Af77f_c8lxclueImTS2vEtk2pGjjspXGzKFyJmR5AYiwh-GRe9Sd_O9Q8M3fOV5zfjQi-639Y5K5FKSNeZYVdkmjdpeIOWeduzff9A&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=official+website+of+Tesla&sca_esv=5b6dfac1f9c325dc&ei=j9OMaZy1O4uP2roP_6O5kQs&start=20&sa=N&sstk=Af77f_c8lxclueImTS2vEtk2pGjjspXGzKFyJmR5AYiwh-GRe9Sd_O9Q8M3fOV5zfjQi-639Y5K5FKSNeZYVdkmjdpeIOWeduzff9A&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=official+website+of+Tesla&sca_esv=5b6dfac1f9c325dc&ei=j9OMaZy1O4uP2roP_6O5kQs&start=30&sa=N&sstk=Af77f_c8lxclueImTS2vEtk2pGjjspXGzKFyJmR5AYiwh-GRe9Sd_O9Q8M3fOV5zfjQi-639Y5K5FKSNeZYVdkmjdpeIOWeduzff9A&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=official+website+of+Tesla&sca_esv=5b6dfac1f9c325dc&ei=j9OMaZy1O4uP2roP_6O5kQs&start=40&sa=N&sstk=Af77f_c8lxclueImTS2vEtk2pGjjspXGzKFyJmR5AYiwh-GRe9Sd_O9Q8M3fOV5zfjQi-639Y5K5FKSNeZYVdkmjdpeIOWeduzff9A&ved=2ahUKEwjcuL65kdKSAxWLh1YBHf9RLrIQ8tMDegQIDBAK"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Tesla&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Tesla&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Tesla&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Tesla&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Tesla&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Tesla&start=40"
+    }
+  }
+}

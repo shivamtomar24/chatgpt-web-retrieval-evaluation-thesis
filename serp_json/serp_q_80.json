@@ -1,0 +1,861 @@
+{
+  "search_metadata": {
+    "id": "698cd4fe9c2312d7fc4a31c7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/IPOxS4quCD-ogjI4H5Dodw/698cd4fe9c2312d7fc4a31c7.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/IPOxS4quCD-ogjI4H5Dodw/698cd4fe9c2312d7fc4a31c7.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:06 UTC",
+    "processed_at": "2026-02-11 19:14:06 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&oq=Latest+developments+in+electric+vehicles&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/IPOxS4quCD-ogjI4H5Dodw/698cd4fe9c2312d7fc4a31c7.html",
+    "total_time_taken": 1.59
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest developments in electric vehicles",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest developments in electric vehicles",
+    "total_results": 449000000,
+    "time_taken_displayed": 0.54,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "bottom",
+      "title": "GM's Journey to Zero - The Future of Transportation",
+      "link": "https://www.gm.com/",
+      "displayed_link": "https://www.gm.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiZoProktKSAxV4swMAHajwJZQYACICCAIQABoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMImaD66JLSkgMVeLMDAB2o8CWUEAMYASAAEgIuFPD_BwE&cid=CAAS0wHkaBhphOOQR4cpb4cWPrOPX3r1LwtaOFaYljcqeuUZ4BFzX4-VHP16KMmodzumGUJx58bPwrK8wMmMxGrrGkwCYzufVKp36QFK-tkxxLZQPj7_0wZh44kDYzcmGvgVmeI317zADbnmVe3ucrlDmBncV_FhWJK_n6qtMy5KMLQceAINFm9jSrpsvSpZWN7MZrPfCQtjlPiCrnVq8icArkvLJA-CfS_xwPCg_k5GMmnDgtwCVZw5qP4nLOJr4S2N3WW7dw31vr5jidTQK4wMUfbFlHMY&cce=2&category=acrcp_v1_71&sig=AOD64_1_e4yyBhUo1-qdDPmLS2AcDoR0EA&q&nis=4&adurl",
+      "description": "From electrification to autonomous driving, we're leading the charge on innovation.",
+      "source": "GM",
+      "sitelinks": [
+        {
+          "title": "Electrification",
+          "link": "https://www.gm.com/innovation/electric-vehicles"
+        },
+        {
+          "title": "Path to Autonomous",
+          "link": "https://www.gm.com/innovation/path-to-autonomous"
+        },
+        {
+          "title": "Empowering Next-Gen Vehicles",
+          "link": "https://www.gm.com/%7Bignore%7D?ppc=%7B_dsaccounttype%7D_%7B_dsaccountid%7D_%7B_dscampaignid%7D_%7B_dsadgroupid%7D_%7B_dskeywordid%7D&d_src=313715&d_adsrc=4137267&d_campaign=%7B_dscampaignid%7D&d_site=%7B_dsaccounttype%7D&d_adgroup=%7B_dsadgroupid%7D&d_keyword=%7B_dssearchterm%7D&gclick=%7Bgclid%7D&gclsrc=aw.ds&%7B_dsmrktparam%7D"
+        },
+        {
+          "title": "GM Fast Charge",
+          "link": "https://gmenergy.gm.com/ev-charging/public-charging"
+        },
+        {
+          "title": "GM News",
+          "link": "https://news.gm.com/home.html"
+        }
+      ]
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "The Rise Of Extended-Range Electric Vehicles",
+      "link": "https://www.youtube.com/watch?v=CMIzdj9QNmg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ92sM0Np_c6IcEcHPdFyeaWc4r9-SPJ8IesfbxHSvW0DBuuow4Ne5Uiw&s",
+      "channel": "CNBC",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "The Current : Weekly EV News Ep #100 Feb 1, 2026",
+      "link": "https://www.youtube.com/watch?v=HcFymp-D91Y",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgbVjxBly-eALyfG04mbYC0q24H-H5wBqYC0vIdtUmrWXtkYrKcMDXGQ&s",
+      "channel": "Miss GoElectric",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "People Claiming It's To Do With Electric Cars Are Kidding ...",
+      "link": "https://www.youtube.com/watch?v=DNyU0CaCZAA",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ZDbVtuv7g_FRwvCZ9e6aiYMlVB8yFvfn_kp-jq72WIgJMOhbWtkbfw&s",
+      "channel": "Dave Takes It On",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What are the latest innovations in electric vehicles?",
+      "type": "featured_snippet",
+      "snippet": "Recent breakthroughs include solid-state batteries, wireless charging, electrified roads, lithium-ion development and autonomous driving systems. These advancements improve range, efficiency, and connectivity, integrating EVs seamlessly into smart city infrastructure.",
+      "title": "Electric Vehicle Innovations Shaping the Future of Mobility - Lectron EV",
+      "date": "Jan 2, 2026",
+      "link": "https://ev-lectron.com/blogs/blog/electric-vehicle-innovations-shaping-the-future-of-mobility#:~:text=Recent%20breakthroughs%20include%20solid%2Dstate,seamlessly%20into%20smart%20city%20infrastructure.",
+      "displayed_link": "https://ev-lectron.com › blogs › blog › electric-vehicle-in...",
+      "source_logo": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/fOCUf_FxLsflJ0ngN0DxkjD-cigdptmC47pZEXRe-aI.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGxhdGVzdCBpbm5vdmF0aW9ucyBpbiBlbGVjdHJpYyB2ZWhpY2xlcz8iLCJsayI6IkdpZHNZWFJsYzNRZ2FXNXViM1poZEdsdmJuTWdhVzRnWld4bFkzUnlhV01nZG1Wb2FXTnNaWE0iLCJicyI6ImM1V09NUTdDTUF4RnhlcUpzY3JrRFVvWENFSmk2NFM0QVYxWW9tQklwRFNXa3RDSzg3RnlEZTVCS1FNZ0JtQ3p2dF9UXzBDd3FJeEtxQUpoTW9ST0pZb0pyZmZjcUdUWngtNUdjcVJUc0JvYk1sWTdpbVYyQnBtTDBZODRyQ0h2YTJ6c1c1WlRsRk1NUjBlNDVfRGt0UXF4bEVKa0w4RGJFeHpJdDcyZTJ2dUFqMGJVWEZ0X3dNanN5LXd5bG5NeGFfOFZZUXVUcW9zTnJqWm8xR043eloybWRvM3ltbmFZU0J2UGpnLW5NcnNXc2hCNTJ3dlVmQldHZ3hzIiwiaWQiOiJmY19fOVNNYVo3N0tORzVxdHNQd0l1QnNBSV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGxhdGVzdCBpbm5vdmF0aW9ucyBpbiBlbGVjdHJpYyB2ZWhpY2xlcz8iLCJsayI6IkdpZHNZWFJsYzNRZ2FXNXViM1poZEdsdmJuTWdhVzRnWld4bFkzUnlhV01nZG1Wb2FXTnNaWE0iLCJicyI6ImM1V09NUTdDTUF4RnhlcUpzY3JrRFVvWENFSmk2NFM0QVYxWW9tQklwRFNXa3RDSzg3RnlEZTVCS1FNZ0JtQ3p2dF9UXzBDd3FJeEtxQUpoTW9ST0pZb0pyZmZjcUdUWngtNUdjcVJUc0JvYk1sWTdpbVYyQnBtTDBZODRyQ0h2YTJ6c1c1WlRsRk1NUjBlNDVfRGt0UXF4bEVKa0w4RGJFeHpJdDcyZTJ2dUFqMGJVWEZ0X3dNanN5LXd5bG5NeGFfOFZZUXVUcW9zTnJqWm8xR043eloybWRvM3ltbmFZU0J2UGpnLW5NcnNXc2hCNTJ3dlVmQldHZ3hzIiwiaWQiOiJmY19fOVNNYVo3N0tORzVxdHNQd0l1QnNBSV8xIn0%3D"
+    },
+    {
+      "question": "What is the 80 20 rule for electric cars?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The 80/20 rule for electric cars suggests keeping the battery charged between 20% and 80% for daily driving to maximize battery health and longevity, avoiding the stress of full 100% charges or draining to near 0%. This \"sweet spot\" reduces battery degradation, while charging to 100% is fine for long trips, and it's better to plug in frequently for shallow charges rather than wait for deep discharges.",
+          "snippet_highlighted_words": [
+            "keeping the battery charged between 20% and 80% for daily driving to maximize battery health and longevity"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains the meaning of the 80/20 rule for electric vehicles:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=eBEbLgvDVgM&t=187",
+            "thumbnail": "https://i.ytimg.com/vi/eBEbLgvDVgM/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lJJQEWLvhaT52e5Ai7_9mbYW3i8g",
+            "source": "Jim's EV Adventures",
+            "date": "Jan 22, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How it works"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Battery Health:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Battery+Health&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQxccNegUIjAEQAQ",
+              "snippet": "Lithium-ion batteries experience more stress at the extreme ends of their charge (0% and 100%), so staying within the 20-80% range keeps them in their most resilient state, extending overall battery life.",
+              "reference_indexes": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "title": "Daily Driving:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Daily+Driving&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQxccNegUIoAEQAQ",
+              "snippet": "For commuting, 80% charge (e.g., 240 miles on a 300-mile range car) is often sufficient, making the 20-80% rule practical for everyday use.",
+              "reference_indexes": [
+                3,
+                8
+              ]
+            },
+            {
+              "title": "Charging Habits:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Charging+Habits&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQxccNegUIrAEQAQ",
+              "snippet": "Plug in whenever convenient; you don't need to wait until it hits 20%. Frequent shallow top-ups (e.g., 40% to 60%) are better than a few deep cycles (0-100%).",
+              "reference_indexes": [
+                0,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can watch this video to understand why the 80% rule is important for your EV's battery:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=nThZbWdrusk&t=94",
+            "thumbnail": "https://i.ytimg.com/vi/nThZbWdrusk/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3l40sVxhhONOj0cnCseUNIK0R9W1A",
+            "source": "AC WORKS",
+            "date": "Jan 10, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Exceptions and tips"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Long Trips: Charge to 100% before a long journey, but avoid leaving it at 100% for extended periods.",
+              "snippet_links": [
+                {
+                  "text": "Long Trips",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Long+Trips&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQxccNegUIngEQAQ"
+                }
+              ]
+            },
+            {
+              "snippet": "Battery Type: Some newer batteries (like LFP) are designed to be charged to 100% regularly; check your owner's manual.",
+              "snippet_links": [
+                {
+                  "text": "Battery Type",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Battery+Type&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQxccNegUIogEQAQ"
+                }
+              ]
+            },
+            {
+              "snippet": "Convenience: Use your car's app or settings to set a charge limit to 80% automatically.",
+              "snippet_links": [
+                {
+                  "text": "Convenience",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Convenience&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQxccNegUIpwEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                4,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a comprehensive overview of the 80% rule for electric vehicles:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=wzfKTq7sT84&t=185",
+            "thumbnail": "https://i.ytimg.com/vi/wzfKTq7sT84/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kx3XYo6TBTJsxAtQA50fJ0pemAzw",
+            "source": "EV Pulse",
+            "date": "Oct 3, 2022"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "What it's NOT"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "It's not a strict rule to only charge when you hit 20% and stop at 80%.",
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "snippet": "It's about avoiding the habit of routinely charging to 100% or letting the battery get critically low.",
+              "reference_indexes": [
+                2,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyoq3pH1e3fpW-TXyiZkcTuzujJV5Hp0xG3bK86w1gf_0-waRnzvXn1ioD&s",
+      "references": [
+        {
+          "title": "20-80% or 10-90% What rule do you follow? : r/electricvehicles - Reddit",
+          "link": "https://www.reddit.com/r/electricvehicles/comments/1dkt4g7/2080_or_1090_what_rule_do_you_follow/#:~:text=Outside%20of%20planning%20for%20a,think%20about%20it%20as%20much.",
+          "snippet": "Jun 21, 2024 — Outside of planning for a long drive, I have the max set at 80%. And there's no reason to wait for it to get low to pl...",
+          "source": "RReddit · r/electricvehicles",
+          "index": 0
+        },
+        {
+          "title": "EV battery charging best practices: the 20-80 rule for batteries",
+          "link": "https://www.flo.com/insights/ev-battery-charging-best-practices-the-20-80-rule-for-batteries/#:~:text=Simply%2C%20the%2020%2D80%25,it%20as%20the%20green%20zone.",
+          "snippet": "Nov 28, 2023 — Simply, the 20-80% rule suggests keeping the battery of an electric vehicle charged between 20% and 80% of full capaci...",
+          "source": "Flo Charging Stations",
+          "index": 1
+        },
+        {
+          "title": "Does the 80% Charging Rule Still Matter? | EV Basics",
+          "link": "https://www.youtube.com/watch?t=115&v=nTOMpxycEss",
+          "snippet": "Aug 26, 2024 — it's quick and easy to take a seat. but as the space fills with people it becomes more difficult to find a place to si...",
+          "source": "YouTube · EV Pulse",
+          "index": 2
+        },
+        {
+          "title": "How to Extend the Life of Your EV Battery - AAA Electric Vehicles",
+          "link": "https://ev.aaa.com/articles/how-to-extend-the-life-of-your-ev-battery/#:~:text=Remember%20the%2080/20%20Rule,is%20plenty%20of%20driving%20distance.",
+          "snippet": "Apr 29, 2024 — Remember the 80/20 Rule. EV batteries are not like mobile phones or wearable devices, which should be drained and re-b...",
+          "source": "AAA Electric Vehicles",
+          "index": 3
+        },
+        {
+          "title": "EV101: What Is The 80% Rule For EV Charging",
+          "link": "https://ev.com/news/ev101-what-is-the-80-rule-for-ev-charging",
+          "snippet": "Dec 1, 2024",
+          "source": "EV.com",
+          "index": 4
+        },
+        {
+          "title": "The 80/20 Rule in EV Charging - Chargie",
+          "link": "https://www.chargie.com/resources/what-is-the-80-20-rule-of-ev-charging#:~:text=What%20is%20the%2080/20%20Rule%20in%20EV%20Charging,while%20also%20extending%20battery%20life.",
+          "snippet": "What is the 80/20 Rule in EV Charging. Ultimately, the 80/20 rule suggests keeping your EV charged between 20% and 80%, avoiding d...",
+          "source": "Chargie",
+          "index": 5
+        },
+        {
+          "title": "What is the 80/20 Rule for EV Charging - ENERNOVA",
+          "link": "https://enernova.cn/what-is-the-80-20-rule-of-charging/#:~:text=Wrung%20out%20completely%20(0%25),resilient%20and%20achieves%20maximum%20durability.",
+          "snippet": "Nov 12, 2025 — Wrung out completely (0%), it loses elasticity and becomes brittle. Soaked to the brim (100%), its structure is overst...",
+          "source": "enernova",
+          "index": 6
+        },
+        {
+          "title": "You've Been Lied To - IGNORE the 80% Charge Rule",
+          "link": "https://www.youtube.com/watch?t=396&v=zwX2f8X2odk",
+          "snippet": "Sep 15, 2025 — next there's nickel maganese cobalt or nickel cobalt aluminium batteries these are the other most common battery types...",
+          "source": "YouTube · Efficient Alex - YouTube",
+          "index": 7
+        },
+        {
+          "title": "Many EV Owners Get This Wrong | Battery Charging",
+          "link": "https://www.youtube.com/watch?t=187&v=eBEbLgvDVgM",
+          "snippet": "Jan 22, 2026 — and more enjoyable here at Jim EV Adventures. let's look at what the 8020 rule actually means here's the truth. it's s...",
+          "source": "YouTube · Jim's EV Adventures",
+          "index": 8
+        },
+        {
+          "title": "Optimizing Lithium-ion Battery Performance: 80/20 Charging Rule and Cold Weather",
+          "link": "https://www.drrusa.com/post/optimizing-lithium-ion-battery-performance-80-20-charging-rule-and-cold-weather#:~:text=The%2080/20%20charging%20rule%20for%20lithium%2Dion%20batteries,the%2080/20%20charging%20rule%20for%20its%20vehicles.",
+          "snippet": "Dec 4, 2023 — The 80/20 charging rule for lithium-ion batteries states that: * **Maximum charge** Adhere to a maximum charge of 80% *",
+          "source": "DRR USA",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgODAgMjAgcnVsZSBmb3IgZWxlY3RyaWMgY2Fycz8iLCJsayI6IkdoZzRNQ0F5TUNCeWRXeGxJR1ZzWldOMGNtbGpJR05oY25NIiwiYnMiOiJjNVdPTVE3Q01BeEZ4ZXFKc2Nya0RVb1hDRUppNjRTNEFWMVlvbUJJcERTV2t0Q0s4N0Z5RGU1QktRTWdCbUN6dnRfVF8wQ3dxSXhLcUFKaE1vUk9KWW9KcmZmY3FHVFp4LTVHY3FSVHNCb2JNbFk3aW1WMkJwbUwwWTg0ckNIdmEyenNXNVpUbEZNTVIwZTQ1X0RrdFFxeGxFSmtMOERiRXh6SXQ3MmUydnVBajBiVVhGdF93TWpzeS13eWxuTXhhXzhWWVF1VHFvc05yalpvMUdON3paMm1kbzN5bW5hWVNCdlBqZy1uTXJzV3NoQjUyd3ZVZkJXR2d4cyIsImlkIjoiZmNfXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgODAgMjAgcnVsZSBmb3IgZWxlY3RyaWMgY2Fycz8iLCJsayI6IkdoZzRNQ0F5TUNCeWRXeGxJR1ZzWldOMGNtbGpJR05oY25NIiwiYnMiOiJjNVdPTVE3Q01BeEZ4ZXFKc2Nya0RVb1hDRUppNjRTNEFWMVlvbUJJcERTV2t0Q0s4N0Z5RGU1QktRTWdCbUN6dnRfVF8wQ3dxSXhLcUFKaE1vUk9KWW9KcmZmY3FHVFp4LTVHY3FSVHNCb2JNbFk3aW1WMkJwbUwwWTg0ckNIdmEyenNXNVpUbEZNTVIwZTQ1X0RrdFFxeGxFSmtMOERiRXh6SXQ3MmUydnVBajBiVVhGdF93TWpzeS13eWxuTXhhXzhWWVF1VHFvc05yalpvMUdON3paMm1kbzN5bW5hWVNCdlBqZy1uTXJzV3NoQjUyd3ZVZkJXR2d4cyIsImlkIjoiZmNfXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUlfMSJ9"
+    },
+    {
+      "question": "What are the newest electric vehicles coming soon?",
+      "type": "featured_snippet",
+      "title": "Future Electric Vehicles: The EVs You'll Soon Be Able to Buy",
+      "date": "Jan 21, 2026",
+      "link": "https://www.caranddriver.com/news/g29994375/future-electric-cars-trucks/",
+      "list": [
+        "Afeela 1 (Expected: Late 2026) Afeela. ... ",
+        "Afeela SUV (Expected: 2028) ... ",
+        "Alfa Romeo Giulia EV (Expected: 2028) ... ",
+        "Alfa Romeo Stelvio EV (Expected: 2027) ... ",
+        "Alpine EVs (Expected: 2030) ... ",
+        "Audi TT EV (Expected: 2027) ... ",
+        "Bentley EV SUV (Expected: 2027) ... ",
+        "BMW i3 (Expected: 2027)"
+      ],
+      "displayed_link": "https://www.caranddriver.com › News",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNmcVbXkIecGaaF-jJ1QBVzvfHB3mg6TYBljt9OTN1BA&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIG5ld2VzdCBlbGVjdHJpYyB2ZWhpY2xlcyBjb21pbmcgc29vbj8iLCJsayI6ImN3WEIwUWtBSUFnRndEMzZlaXMwVXNnamhWSklxZlc3YV8zcEtJeERsQkxPeHl4d1VlcVk0RkpORmhNUzIzd2lJX3dEIiwiYnMiOiJjNVdPTVE3Q01BeEZ4ZXFKc2Nya0RVb1hDRUppNjRTNEFWMVlvbUJJcERTV2t0Q0s4N0Z5RGU1QktRTWdCbUN6dnRfVF8wQ3dxSXhLcUFKaE1vUk9KWW9KcmZmY3FHVFp4LTVHY3FSVHNCb2JNbFk3aW1WMkJwbUwwWTg0ckNIdmEyenNXNVpUbEZNTVIwZTQ1X0RrdFFxeGxFSmtMOERiRXh6SXQ3MmUydnVBajBiVVhGdF93TWpzeS13eWxuTXhhXzhWWVF1VHFvc05yalpvMUdON3paMm1kbzN5bW5hWVNCdlBqZy1uTXJzV3NoQjUyd3ZVZkJXR2d4cyIsImlkIjoiZmNfXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIG5ld2VzdCBlbGVjdHJpYyB2ZWhpY2xlcyBjb21pbmcgc29vbj8iLCJsayI6ImN3WEIwUWtBSUFnRndEMzZlaXMwVXNnamhWSklxZlc3YV8zcEtJeERsQkxPeHl4d1VlcVk0RkpORmhNUzIzd2lJX3dEIiwiYnMiOiJjNVdPTVE3Q01BeEZ4ZXFKc2Nya0RVb1hDRUppNjRTNEFWMVlvbUJJcERTV2t0Q0s4N0Z5RGU1QktRTWdCbUN6dnRfVF8wQ3dxSXhLcUFKaE1vUk9KWW9KcmZmY3FHVFp4LTVHY3FSVHNCb2JNbFk3aW1WMkJwbUwwWTg0ckNIdmEyenNXNVpUbEZNTVIwZTQ1X0RrdFFxeGxFSmtMOERiRXh6SXQ3MmUydnVBajBiVVhGdF93TWpzeS13eWxuTXhhXzhWWVF1VHFvc05yalpvMUdON3paMm1kbzN5bW5hWVNCdlBqZy1uTXJzV3NoQjUyd3ZVZkJXR2d4cyIsImlkIjoiZmNfXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUlfMSJ9"
+    },
+    {
+      "question": "Which EV has the most advanced technology?",
+      "type": "featured_snippet",
+      "title": "Most High-Tech Electric Vehicles",
+      "link": "https://www.greencars.com/expert-insights/most-high-tech-electric-vehicles",
+      "list": [
+        "Hyundai Ioniq 5 N. ... ",
+        "Lucid Gravity. ... ",
+        "Mercedes-Benz EQS. ... ",
+        "Polestar 4. ... ",
+        "Porsche Taycan. ... ",
+        "Rivian R1T. ... ",
+        "Tesla Cybertruck. Say what you want about the controversial folded-paper styling of the Cybertruck, but there's no doubt that it's a technological marvel. ... ",
+        "Level Up Your EV Tech Knowledge."
+      ],
+      "displayed_link": "https://www.greencars.com › expert-insights › most-high...",
+      "source_logo": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/fOCUf_FxLsflJ0ngN0DxkpS_i9iVbWltugW1Vbl-j_o.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hpY2ggRVYgaGFzIHRoZSBtb3N0IGFkdmFuY2VkIHRlY2hub2xvZ3k/IiwibGsiOiJHaWwzYUdsamFDQmxkaUJvWVhNZ2RHaGxJRzF2YzNRZ1lXUjJZVzVqWldRZ2RHVmphRzV2Ykc5bmVRIiwiYnMiOiJjNVdPTVE3Q01BeEZ4ZXFKc2Nya0RVb1hDRUppNjRTNEFWMVlvbUJJcERTV2t0Q0s4N0Z5RGU1QktRTWdCbUN6dnRfVF8wQ3dxSXhLcUFKaE1vUk9KWW9KcmZmY3FHVFp4LTVHY3FSVHNCb2JNbFk3aW1WMkJwbUwwWTg0ckNIdmEyenNXNVpUbEZNTVIwZTQ1X0RrdFFxeGxFSmtMOERiRXh6SXQ3MmUydnVBajBiVVhGdF93TWpzeS13eWxuTXhhXzhWWVF1VHFvc05yalpvMUdON3paMm1kbzN5bW5hWVNCdlBqZy1uTXJzV3NoQjUyd3ZVZkJXR2d4cyIsImlkIjoiZmNfXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNHVnJiV2t5VFc1alFYTlRXbkJwVEdOU1RuVTBiWEk0VDJkT05qWjRRbTFRYWtJMmN6aFJkMGsxV0dRdE0xaHVUbWN6UzFsWWFVZFhaa3h6YUZkclJrVmFVek5YWVRrNFZDMVhha3R3ZUhOYVdqQjZkRUpsTW1abWR4SVhYemxUVFdGYU56ZExUa2MxY1hSelVIZEpkVUp6UVVrYUlrRktTMHhHYlVzeFFrazNYMWRaVkRWV1YzUnJaR295YzJ0cFRtTndjSFE1WjJjIiwiZmN2IjoiMyIsImVpIjoiXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUkiLCJxYyI6IkNpaHNZWFJsYzNRZ1pHVjJaV3h2Y0cxbGJuUnpJR2x1SUdWc1pXTjBjbWxqSUhabGFHbGpiR1Z6RUFCOXhlUVdQdyIsInF1ZXN0aW9uIjoiV2hpY2ggRVYgaGFzIHRoZSBtb3N0IGFkdmFuY2VkIHRlY2hub2xvZ3k%2FIiwibGsiOiJHaWwzYUdsamFDQmxkaUJvWVhNZ2RHaGxJRzF2YzNRZ1lXUjJZVzVqWldRZ2RHVmphRzV2Ykc5bmVRIiwiYnMiOiJjNVdPTVE3Q01BeEZ4ZXFKc2Nya0RVb1hDRUppNjRTNEFWMVlvbUJJcERTV2t0Q0s4N0Z5RGU1QktRTWdCbUN6dnRfVF8wQ3dxSXhLcUFKaE1vUk9KWW9KcmZmY3FHVFp4LTVHY3FSVHNCb2JNbFk3aW1WMkJwbUwwWTg0ckNIdmEyenNXNVpUbEZNTVIwZTQ1X0RrdFFxeGxFSmtMOERiRXh6SXQ3MmUydnVBajBiVVhGdF93TWpzeS13eWxuTXhhXzhWWVF1VHFvc05yalpvMUdON3paMm1kbzN5bW5hWVNCdlBqZy1uTXJzV3NoQjUyd3ZVZkJXR2d4cyIsImlkIjoiZmNfXzlTTWFaNzdLTkc1cXRzUHdJdUJzQUlfMSJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "GMcPA3icxZTbkrJGEMev8yDhZr8VUfxWtopKDYiAii4ecM0NBcOIKAd1UHDv8i55hjxMniYDoqKrm9qqVKUth2G6599z-NF__Ol74ervX_5axPEav9J0kiQVN4pcH1VgFNAWPoSQnkc-3sLFb4c9X6cg5qsU8niTG2nW7y8v3b7c2MT4LVF3AgYqlU_hTdvCaEkU0yWmTZo0q1_rLfJSwRUUVtSqNe6tdtZSalZqVYarDGgrIAHgPzeJ_FWVNG0RiNcugfz1vH1gupRPEdTyoHhSPZlMEuRJukep7j0lkWTK5q1ckLyZNeFDP7nc29hRKZWQhUmdRfaiAl29jb27-qNi-77zbk7ptCG2GPic6BKrFZ0o0281wfk0BkftY9aWC1aqBIrzIq3iarA1kIY6eGCCBAQZoJGSio9CcmtP22PDrRJJ2nEJM1Xa3pIHQ3twAfPOFmcoiWOuGkl4YtiRHg7e0CTU40NjMduNV9h0flo6DW0S50eWgxxzYVZ_5NBCfKYWl6kNms_yenZgjV1S6VUE5oxsfvnXR0p2cgvbV_bonnKRDjnos7qSZO36EsECwSvxKRXnfQfZk7-wI7KgfBtlqPNZo6vh1i01RQ4dzIBc9LWr2xVBoU9AJr-VDqTiC5dLm9Sy03NFEtnOUrlAu1I4Wa7kqjqJPa0q7zSObvcoSj60PgvSbKRDdMU8dbbRfIGRCK7hly-bxmSD6hHZb9vkX_wSODF6g1wZVXlje1PD7RmI7ejbZrsf9ma1Dx8wvbFeoBkF9jcqKvw_4C3VW1H8DK_-Fby6JH5Vb4urudTbYf7eBSVnYXoB76XeJidXsZoLvKMzvKO79fYKXgF8Aa_wCF73E7zSNbzqY3gl7QwvSb68qrf5R5AtqQTvt-vt-zfqbc4wOj6ui-9u6T4swu33feLB1fPg0Nj74paZ4uVz_xltuX0IPhfheRC_Wo7_w_ScV6HWiQ8OteF7Voxw_OSgPfKjdYDCGD954RPyEYy3Hnzao4UHfYSpwN9GfNVq2BslGta68-ZsYPQgVNKkP-tPWhvDTmfu8GOxkcHAGLA60tIgTDmuqiWWB7k-B_Fq2Z1rnN18j5Do1JChyL7JvWsvqjI3Y6upgHoDI3Y6TDep0Alq7N5IRx2WaaT2wPKXDV2pt-1nBYxCLwq6zGGhHXCSrwvzM0mZePZabtpNKrAcjHiGCraQJzfAuqCvg6kLIAAUhpaJ8J5v2D-duQWZOQfrtYYDqcCND2ueZSgcbnnmH7K2yjs",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=GMcPA3icxZTbkrJGEMev8yDhZr8VUfxWtopKDYiAii4ecM0NBcOIKAd1UHDv8i55hjxMniYDoqKrm9qqVKUth2G6599z-NF__Ol74ervX_5axPEav9J0kiQVN4pcH1VgFNAWPoSQnkc-3sLFb4c9X6cg5qsU8niTG2nW7y8v3b7c2MT4LVF3AgYqlU_hTdvCaEkU0yWmTZo0q1_rLfJSwRUUVtSqNe6tdtZSalZqVYarDGgrIAHgPzeJ_FWVNG0RiNcugfz1vH1gupRPEdTyoHhSPZlMEuRJukep7j0lkWTK5q1ckLyZNeFDP7nc29hRKZWQhUmdRfaiAl29jb27-qNi-77zbk7ptCG2GPic6BKrFZ0o0281wfk0BkftY9aWC1aqBIrzIq3iarA1kIY6eGCCBAQZoJGSio9CcmtP22PDrRJJ2nEJM1Xa3pIHQ3twAfPOFmcoiWOuGkl4YtiRHg7e0CTU40NjMduNV9h0flo6DW0S50eWgxxzYVZ_5NBCfKYWl6kNms_yenZgjV1S6VUE5oxsfvnXR0p2cgvbV_bonnKRDjnos7qSZO36EsECwSvxKRXnfQfZk7-wI7KgfBtlqPNZo6vh1i01RQ4dzIBc9LWr2xVBoU9AJr-VDqTiC5dLm9Sy03NFEtnOUrlAu1I4Wa7kqjqJPa0q7zSObvcoSj60PgvSbKRDdMU8dbbRfIGRCK7hly-bxmSD6hHZb9vkX_wSODF6g1wZVXlje1PD7RmI7ejbZrsf9ma1Dx8wvbFeoBkF9jcqKvw_4C3VW1H8DK_-Fby6JH5Vb4urudTbYf7eBSVnYXoB76XeJidXsZoLvKMzvKO79fYKXgF8Aa_wCF73E7zSNbzqY3gl7QwvSb68qrf5R5AtqQTvt-vt-zfqbc4wOj6ui-9u6T4swu33feLB1fPg0Nj74paZ4uVz_xltuX0IPhfheRC_Wo7_w_ScV6HWiQ8OteF7Voxw_OSgPfKjdYDCGD954RPyEYy3Hnzao4UHfYSpwN9GfNVq2BslGta68-ZsYPQgVNKkP-tPWhvDTmfu8GOxkcHAGLA60tIgTDmuqiWWB7k-B_Fq2Z1rnN18j5Do1JChyL7JvWsvqjI3Y6upgHoDI3Y6TDep0Alq7N5IRx2WaaT2wPKXDV2pt-1nBYxCLwq6zGGhHXCSrwvzM0mZePZabtpNKrAcjHiGCraQJzfAuqCvg6kLIAAUhpaJ8J5v2D-duQWZOQfrtYYDqcCND2ueZSgcbnnmH7K2yjs"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Future EVs: Every Electric Vehicle Coming Soon",
+      "link": "https://www.caranddriver.com/news/g29994375/future-electric-cars-trucks/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.caranddriver.com/news/g29994375/future-electric-cars-trucks/&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECBsQAQ",
+      "displayed_link": "https://www.caranddriver.com › News",
+      "thumbnail": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRfk6qQRZTvXTXseeih26mKk.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRWrgYj5pYxPvpEm3AR7LH6o.png",
+      "date": "Jan 21, 2026",
+      "snippet": "Bentley's first EV will be revealed in 2026, and the luxury automaker is calling it a \"luxury urban SUV\" that will slot below the gas-powered ...",
+      "snippet_highlighted_words": [
+        "Bentley's first EV will be revealed in 2026"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Bentley's first EV will be revealed in 2026, and the luxury automaker is calling it a \"luxury urban SUV\" that will slot below the gas-powered ...",
+          "source_info_link": "https://www.caranddriver.com/news/g29994375/future-electric-cars-trucks/",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRZZCSLnkZJ2kIUW7BPa4-wUQKLv_4HQGfp1IiQrFHaF8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.caranddriver.com/news/g29994375/future-electric-cars-trucks/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.caranddriver.com%2Fnews%2Fg29994375%2Ffuture-electric-cars-trucks%2F",
+      "source": "Car and Driver"
+    },
+    {
+      "position": 2,
+      "title": "InsideEVs | Electric Vehicle News, Reviews, and Reports",
+      "link": "https://insideevs.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://insideevs.com/&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECBgQAQ",
+      "displayed_link": "https://insideevs.com",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRf9gnZhHQGr1uRcJzUQ4JNo.png",
+      "date": "11 hours ago",
+      "snippet": "Older Rivian R1T And R1S EVs Are Getting Digital Key Support–Sort Of · The latest Rivian EVs have proper digital key support, and now the ...",
+      "snippet_highlighted_words": [
+        "Older Rivian R1T And R1S EVs Are Getting Digital Key Support"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Older Rivian R1T And R1S EVs Are Getting Digital Key Support–Sort Of · The latest Rivian EVs have proper digital key support, and now the ...",
+          "source_info_link": "https://insideevs.com/",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRZvaJmzAKGet1uiYJi3XWSM6EQXfOoSN8kQ6a2eRDG-K.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://insideevs.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Finsideevs.com%2F",
+      "source": "InsideEVs"
+    },
+    {
+      "position": 3,
+      "title": "Electric Cars - Latest News and Upcoming EV Developments",
+      "link": "https://www.greencarreports.com/news/electric-cars",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.greencarreports.com/news/electric-cars&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECDsQAQ",
+      "displayed_link": "https://www.greencarreports.com › news › electric-cars",
+      "thumbnail": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRbwSjj1lFkaFX_iWPH2MZV4.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRQRyX1TQCeB20Ih1FsTAgmw.png",
+      "snippet": "For its upcoming $22,000 EV, Volkswagen aimed to maximize cost-cutting, while an advanced architecture permits a wider range of over-the-air updates.",
+      "snippet_highlighted_words": [
+        "Volkswagen aimed to maximize cost-cutting"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "For its upcoming $22,000 EV, Volkswagen aimed to maximize cost-cutting, while an advanced architecture permits a wider range of over-the-air updates.",
+          "source_info_link": "https://www.greencarreports.com/news/electric-cars",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRdw872BzFGiOlWpvy3MztYPmZnjg2IRFbpa8EzvGmYqd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.greencarreports.com/news/electric-cars&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.greencarreports.com%2Fnews%2Felectric-cars",
+      "source": "Green Car Reports"
+    },
+    {
+      "position": 4,
+      "title": "Electrek | EV and Tesla News, Green Energy, Ebikes, and more",
+      "link": "https://electrek.co/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://electrek.co/&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECDMQAQ",
+      "displayed_link": "https://electrek.co",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRdXQJeKE0iQ25tnwqdqTA58.png",
+      "snippet": "News, reviews, and analysis of the electric vehicle market. We provide coverage of the entire sustainable ecosystems and related products.",
+      "snippet_highlighted_words": [
+        "News, reviews, and analysis of the electric vehicle market"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "News, reviews, and analysis of the electric vehicle market. We provide coverage of the entire sustainable ecosystems and related products.",
+          "source_info_link": "https://electrek.co/",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRZnAqu-IEvSecd-REwzLnoEZkGoSmswdAlgcNVB2y_ez.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://electrek.co/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Felectrek.co%2F",
+      "missing": [
+        "developments"
+      ],
+      "must_include": {
+        "word": "developments",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+%22developments%22+in+electric+vehicles&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ5t4CegQIQRAB"
+      },
+      "source": "Electrek"
+    },
+    {
+      "position": 5,
+      "title": "Best Electric Cars of 2026 and 2027 - Expert Reviews and ...",
+      "link": "https://www.edmunds.com/electric-car/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.edmunds.com/electric-car/&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECDoQAQ",
+      "displayed_link": "https://www.edmunds.com › electric-car",
+      "thumbnail": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRbNTwqa6hthhcltgm1Clg-U.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRc7zZbBnJb0xdn2r6pZi4WI.png",
+      "snippet": "Edmunds expert reviewers rank the best electric vehicles of 2026 and 2027 on a 10-point scale that includes performance, comfort, interior, technology, ...",
+      "snippet_highlighted_words": [
+        "electric vehicles",
+        "technology"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Edmunds expert reviewers rank the best electric vehicles of 2026 and 2027 on a 10-point scale that includes performance, comfort, interior, technology\n, ...",
+          "source_info_link": "https://www.edmunds.com/electric-car/",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRXVnf3P2ChOIY2JEmGyZrY4bkFEM9P0uqPZPYQhw3wCp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.edmunds.com/electric-car/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.edmunds.com%2Felectric-car%2F",
+      "source": "Edmunds"
+    },
+    {
+      "position": 6,
+      "title": "Charged EVs | Electric Vehicles Magazine",
+      "link": "https://chargedevs.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://chargedevs.com/&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECDQQAQ",
+      "displayed_link": "https://chargedevs.com",
+      "thumbnail": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRTc8e6VVjftLe_Av-ftEtXI.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRdK8PILBFN4NZR-Qnr7fprY.png",
+      "snippet": "Versinetic warns EV charger manufacturers to prepare for UK standards changes · German police force chooses ADS-TEC Energy's ChargePost for EV charging pilot ...",
+      "snippet_highlighted_words": [
+        "Versinetic warns EV charger manufacturers to prepare for UK standards changes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Versinetic warns EV charger manufacturers to prepare for UK standards changes · German police force chooses ADS-TEC Energy's ChargePost for EV charging pilot ...",
+          "source_info_link": "https://chargedevs.com/",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRfju_r4uOsJvgxr2oKVFMlbMaqWz8fQoGrCKXLvf4BHJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://chargedevs.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fchargedevs.com%2F",
+      "source": "Charged EVs"
+    },
+    {
+      "position": 7,
+      "title": "Emerging Technologies: Electric Vehicles",
+      "link": "https://www.esfi.org/emerging-technologies-electric-vehicles/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.esfi.org/emerging-technologies-electric-vehicles/&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECDkQAQ",
+      "displayed_link": "https://www.esfi.org › emerging-technologies-electric-v...",
+      "thumbnail": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRfqNl-VYCpzS6DhJ7xwwlY0.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRdEUSsVSzkw76p3vOK9-yrI.png",
+      "snippet": "Extended-Range Electric (ER-EV) – ER-EVs are a cross between a plug-in hybrid and a battery electric vehicle. ER-EVs run on an electric motor to provide power ...",
+      "snippet_highlighted_words": [
+        "Extended-Range Electric (ER-EV"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Extended-Range Electric (ER-EV) – ER-EVs are a cross between a plug-in hybrid and a battery electric vehicle. ER-EVs run on an electric motor to provide power ...",
+          "source_info_link": "https://www.esfi.org/emerging-technologies-electric-vehicles/",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRUAS40UATjaDJ3I1-nLBoKDhLF1iU0iMfoWiHZvcNIKj.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.esfi.org/emerging-technologies-electric-vehicles/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.esfi.org%2Femerging-technologies-electric-vehicles%2F",
+      "source": "Electrical Safety Foundation International"
+    },
+    {
+      "position": 8,
+      "title": "Key Electric Vehicle Technology Innovations for 2025 and ...",
+      "link": "https://www.greenmountainenergy.com/en/blog/electric-vehicle/electric-vehicle-technology-innovations-2025",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.greenmountainenergy.com/en/blog/electric-vehicle/electric-vehicle-technology-innovations-2025&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQFnoECDgQAQ",
+      "displayed_link": "https://www.greenmountainenergy.com › blog › electri...",
+      "favicon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRZq-JLOt1cEp35g9nao6lsQ.png",
+      "date": "Feb 7, 2025",
+      "snippet": "Electric vehicle trends to expect in 2025 include greater affordability, innovation driven by competition, increased driving ranges, advances in electric ...",
+      "snippet_highlighted_words": [
+        "greater affordability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Electric vehicle trends to expect in 2025 include greater affordability, innovation driven by competition, increased driving ranges, advances in electric ...",
+          "source_info_link": "https://www.greenmountainenergy.com/en/blog/electric-vehicle/electric-vehicle-technology-innovations-2025",
+          "icon": "https://serpapi.com/searches/698cd4fe9c2312d7fc4a31c7/images/76OFE1O8zv6fifdAdRktRX1iLljYI2vn_OyPTspSdTXaX3oJOezn3mc321gnWqy3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.greenmountainenergy.com/en/blog/electric-vehicle/electric-vehicle-technology-innovations-2025&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.greenmountainenergy.com%2Fen%2Fblog%2Felectric-vehicle%2Felectric-vehicle-technology-innovations-2025",
+      "source": "Green Mountain Energy"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Nobby On Cars",
+      "author_description": "Irish motoring channel",
+      "source": "YouTube",
+      "duration": "24:50",
+      "extensions": [
+        "8.6K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/9URSASRdbj4/hqdefault.jpg"
+      ],
+      "title": "EV Sales Up, Prices Down — Should You Go Electric in 2026?",
+      "link": "https://www.youtube.com/watch?v=9URSASRdbj4",
+      "date": "1 week ago"
+    },
+    {
+      "author": "CJ Hubbard",
+      "author_description": "Automotive journalist",
+      "source": "Car Magazine",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6rBh-hgoDInTFoFKD_OAiCOqGthL4TWVuPmQW1lZPJrJ44U09jG_ywJLjTQ&usqp=CAI&s"
+      ],
+      "title": "Best electric cars 2026: is BMW the brand to beat now?",
+      "link": "https://www.carmagazine.co.uk/electric/best-electric-cars-and-evs/",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "CARandDRIVER",
+      "author_description": "Automotive magazine",
+      "source": "X",
+      "extensions": [
+        "10+ likes "
+      ],
+      "title": "Future Electric Vehicles: The EVs You'll Soon Be Able to Buy",
+      "link": "https://x.com/CARandDRIVER/status/2014141136923680943?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "3 weeks ago"
+    },
+    {
+      "author": "Miss GoElectric",
+      "author_description": "Electric vehicle product expert & educator",
+      "source": "YouTube",
+      "duration": "12:16",
+      "extensions": [
+        "12.9K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/HcFymp-D91Y/hqdefault.jpg"
+      ],
+      "title": "The Current : Weekly EV News Ep #100 Feb 1, 2026",
+      "link": "https://www.youtube.com/watch?v=HcFymp-D91Y",
+      "date": "1 week ago"
+    },
+    {
+      "author": "r/electricvehicles",
+      "source": "Reddit",
+      "extensions": [
+        "150+ comments "
+      ],
+      "title": "Stellantis swallows $26 billion costs as it rethinks its EV strategy",
+      "snippet": "Popular comment · They had a strategy?",
+      "link": "https://www.reddit.com/r/electricvehicles/comments/1qxz497/stellantis_swallows_26_billion_costs_as_it/",
+      "date": "4 days ago"
+    },
+    {
+      "author": "InsideeVs",
+      "author_description": "Electric vehicle authority",
+      "source": "Facebook",
+      "duration": "0:40",
+      "extensions": [
+        "30+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV8-p7s2FCnZJpz0eBmR-2KhZkurSLgYlv86zCwLpxD7vcpgrl1qMn6F93us8&usqp=CAI&s=10"
+      ],
+      "title": "While U.S. EV sales may have slowed down, there’s one part of the market that’s charging ahead. Get Plugged In wherever you get your podcasts. 🔌⚡️ ————————— #electriccar #electricvehicles #tesla #ev #tech",
+      "link": "https://www.facebook.com/InsideeVs/videos/while-us-ev-sales-may-have-slowed-down-theres-one-part-of-the-market-thats-charg/904752908692102/",
+      "date": "1 week ago"
+    },
+    {
+      "author": "Uncle Tony's Garage",
+      "author_description": "Car enthusiast & YouTube star",
+      "source": "YouTube",
+      "duration": "11:33",
+      "extensions": [
+        "25.9K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/oOQMhdi-wOU/hqdefault.jpg"
+      ],
+      "title": "The Future Of Electric Vehicles Is A Turbocharged Four Cylinder Horse",
+      "link": "https://www.youtube.com/watch?v=oOQMhdi-wOU",
+      "date": "2 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSi9AATRcsDJkoYiriWTA_IYwDUQhFdRVb_ww"
+    },
+    {
+      "author": "Scott Case",
+      "author_description": "Technologist & entrepreneur",
+      "source": "Automotive News",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQL2NOzcjv-FpxK8sNg32VymJHJ15hW4p7JGi0BhTdyadxNMfpqVen-1LmVQ&usqp=CAI&s"
+      ],
+      "title": "Guest commentary: Headlines about cooling EV demand are flat-out wrong",
+      "link": "https://www.autonews.com/opinion/guest-commentary/an-guest-commentary-scott-case-ev-demand-0115/",
+      "date": "4 weeks ago"
+    },
+    {
+      "author": "Bloomberg Television",
+      "author_description": "Financial news network",
+      "source": "YouTube",
+      "duration": "2:38",
+      "extensions": [
+        "3.4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/98gf54S6DWI/hqdefault.jpg"
+      ],
+      "title": "The Global Transition to Electric Vehicles Is Unraveling",
+      "link": "https://www.youtube.com/watch?v=98gf54S6DWI",
+      "date": "Dec 16, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSXlXY_5wtxKuzsTONqKVwLBncWGKbAjs_EzQ"
+    },
+    {
+      "author": "BestInTESLA",
+      "author_description": "Electric vehicle enthusiast",
+      "source": "YouTube",
+      "duration": "16:34",
+      "extensions": [
+        "13.8K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/xQ8PQyBVcS4/hqdefault.jpg"
+      ],
+      "title": "EV Adoption Is Accelerating CRAZY FAST in developing markets - From 25-80% EVs in 2 Years!",
+      "link": "https://www.youtube.com/watch?v=xQ8PQyBVcS4",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT5C4lsVLLj9hAfp_zZiSRpSteOWFfjK-I-Ug"
+    },
+    {
+      "author": "CBC News",
+      "author_description": "Corporation",
+      "source": "YouTube",
+      "duration": "19:58",
+      "extensions": [
+        "53.9K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/HL8bCW07ZcI/hqdefault.jpg"
+      ],
+      "title": "Chinese EVs are coming. What will it mean for drivers — and auto jobs? | The Current",
+      "link": "https://www.youtube.com/watch?v=HL8bCW07ZcI",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "Tim Plouff",
+      "author_description": "Automobile reviewer",
+      "source": "The Ellsworth American",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNBlZfnHvTX-kbWHTWmKXhIAjhtYAx-QRoQn9xRvG0dFSaVjXXsxJ8I5kdmQ&usqp=CAI&s"
+      ],
+      "title": "On the Road Review: What is the future of EVs?",
+      "link": "https://www.ellsworthamerican.com/columnists/roadreview/on-the-road-review-what-is-the-future-of-evs/article_3db4e3ca-d659-4bcb-8adf-97b4e84e3a0b.html",
+      "date": "Dec 7, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest developments in electric vehicles 2023",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+developments+in+electric+vehicles+2023&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles+2023"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest developments in electric vehicles in usa",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+developments+in+electric+vehicles+in+usa&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles+in+usa"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest developments in electric vehicles tesla",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+developments+in+electric+vehicles+tesla&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles+tesla"
+    },
+    {
+      "block_position": 1,
+      "query": "New electric cars 2026",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=New+electric+cars+2026&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=New+electric+cars+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "New electric car company",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=New+electric+car+company&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=New+electric+car+company"
+    },
+    {
+      "block_position": 1,
+      "query": "New electric cars 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=New+electric+cars+2025&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=New+electric+cars+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "New electric cars 2027",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=New+electric+cars+2027&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=New+electric+cars+2027"
+    },
+    {
+      "block_position": 1,
+      "query": "New electric cars 2026 Europe",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=New+electric+cars+2026+Europe&sa=X&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=New+electric+cars+2026+Europe"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=10&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8NMDegQIDRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=10&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAE",
+      "3": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=20&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAG",
+      "4": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=30&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAI",
+      "5": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=40&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAK",
+      "6": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=50&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAM",
+      "7": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=60&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAO",
+      "8": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=70&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAQ",
+      "9": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=80&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAS",
+      "10": "https://www.google.com/search?q=Latest+developments+in+electric+vehicles&sca_esv=5b6dfac1f9c325dc&ei=_9SMaZ77KNG5qtsPwIuBsAI&start=90&sa=N&sstk=Af77f_fYbx4IuxojEi97eSsEvVpWgCwNo2cvgSItQl-ZJpdkWUtSeuHdRFkPYMuG5chgC62b-lfoujqobzC9afTU3PjoN0_wfk6owg&ved=2ahUKEwje9ujoktKSAxXRnGoFHcBFACYQ8tMDegQIDRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+developments+in+electric+vehicles&start=90"
+    }
+  }
+}

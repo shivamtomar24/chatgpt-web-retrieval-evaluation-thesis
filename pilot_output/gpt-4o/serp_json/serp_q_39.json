@@ -1,0 +1,899 @@
+{
+  "search_metadata": {
+    "id": "698d9b12b13aa7180b33a83d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-5vB2cYewFspkgFRh6Dg6g/698d9b12b13aa7180b33a83d.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/-5vB2cYewFspkgFRh6Dg6g/698d9b12b13aa7180b33a83d.json_with_pixel_position",
+    "created_at": "2026-02-12 09:19:14 UTC",
+    "processed_at": "2026-02-12 09:19:14 UTC",
+    "google_url": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&oq=Dell+XPS+13+2025+model+official+product+page&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/-5vB2cYewFspkgFRh6Dg6g/698d9b12b13aa7180b33a83d.html",
+    "total_time_taken": 1.78
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Dell XPS 13 2025 model official product page",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Dell XPS 13 2025 model official product page",
+    "total_results": 2170000,
+    "time_taken_displayed": 1.0,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Is XPS worth buying in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Dell XPS laptops are generally worth buying in 2025 for users who prioritize premium design, stunning displays, strong performance for productivity, and excellent battery life, especially the newer models with Intel Core Ultra processors, but they might not be the best value for budget-conscious buyers or hardcore gamers seeking maximum GPU power for high-end games. The latest iterations (XPS 13, 14, 16) offer significant improvements in efficiency and AI capabilities, making them excellent for professionals, creators, and students, though some design choices (like the capacitive function row) involve trade-offs.",
+          "snippet_links": [
+            {
+              "text": "Intel Core Ultra",
+              "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Intel+Core+Ultra&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QxccNegQIZhAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, Dell XPS laptops are generally worth buying in 2025 for users who prioritize premium design, stunning displays, strong performance for productivity, and excellent battery life"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Pros"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Stunning Displays & Premium Build:",
+              "snippet": "Known for gorgeous designs, high-resolution screens, and high-quality materials.",
+              "reference_indexes": [
+                2,
+                8
+              ]
+            },
+            {
+              "title": "Excellent Battery Life:",
+              "snippet": "Newer models with Arrow Lake processors offer all-day performance for typical use.",
+              "snippet_links": [
+                {
+                  "text": "Arrow Lake",
+                  "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Arrow+Lake&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QxccNegUIywEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Strong Performance:",
+              "snippet": "Great for multitasking, content creation, and running professional software like AutoCAD.",
+              "snippet_links": [
+                {
+                  "text": "AutoCAD",
+                  "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=AutoCAD&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QxccNegUI3gEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "title": "AI Features:",
+              "snippet": "New Copilot+ PC models excel with AI-powered features.",
+              "snippet_links": [
+                {
+                  "text": "Copilot+ PC",
+                  "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Copilot%2B+PC&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QxccNegUI1wEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Portability:",
+              "snippet": "The XPS 13 is a top ultraportable choice, while the XPS 14/16 balance power and portability.",
+              "reference_indexes": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Cons"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Graphics Performance:",
+              "snippet": "Not ideal for demanding AAA gaming at high settings compared to dedicated gaming laptops.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Price:",
+              "snippet": "Premium price means budget users should consider alternatives or older models.",
+              "reference_indexes": [
+                3,
+                7
+              ]
+            },
+            {
+              "title": "Design Trade-offs:",
+              "snippet": "Some users dislike the capacitive function row and may need time to adjust to the keyboard layout.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who should buy one?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Professionals & Digital Nomads: Value portability, premium feel, and productivity.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "snippet": "Creators: Benefit from great screens and strong CPU performance for editing (but watch GPU needs).",
+              "reference_indexes": [
+                4,
+                7
+              ]
+            },
+            {
+              "snippet": "Students: Especially those needing a stylish, long-lasting device for general and academic work.",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who should skip it?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Hardcore Gamers: Dedicated gaming laptops offer better cooling and GPU power.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "snippet": "Budget Buyers: Older or used XPS models, or other brands, can offer better value.",
+              "reference_indexes": [
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Verdict: If you want a top-tier Windows laptop with premium features and a gorgeous design, the 2025 XPS lineup is a strong contender, but ensure your workflow aligns with its strengths (productivity/portability over max gaming).",
+          "reference_indexes": [
+            2,
+            7,
+            8
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "2025 Dell XPS 13 9345 Review – Unbiased Laptop Review - Reddit",
+          "link": "https://www.reddit.com/r/DellXPS/comments/1lct0tm/2025_dell_xps_13_9345_review_unbiased_laptop/#:~:text=Overall:,for%20general%20and%20productive%20use.",
+          "snippet": "Jun 16, 2025 — Overall: The 2025 Dell XPS 13 9345 Copilot+ PC is honestly the best AI-powered business laptop right now. Compared to ...",
+          "source": "Reddit",
+          "index": 0
+        },
+        {
+          "title": "Is it worth buying the Dell XPS 16 for college, or are there better options?",
+          "link": "https://www.reddit.com/r/DellXPS/comments/1lfjz05/is_it_worth_buying_the_dell_xps_16_for_college_or/#:~:text=I%20would%20get%20either%20the,I%20ever%20need%20something%20fixed.",
+          "snippet": "Jun 19, 2025 — I would get either the XPS 16 or the zephyrus g16. I was deciding between the two and got the XPS because I didn't rea...",
+          "source": "RReddit · r/DellXPS",
+          "index": 1
+        },
+        {
+          "title": "Dell XPS 13 (2025): Stunning Design, But Is It Worth It? - YouTube",
+          "link": "https://www.youtube.com/watch?v=854Fh6P0ZvM",
+          "snippet": "Jan 13, 2025 — now here's the bottom line if you value portability a somewhat stunning display. and a premium build the XPS13. is a s...",
+          "source": "YouTube · Real Hardware Reviews",
+          "index": 2
+        },
+        {
+          "title": "2019 Dell XPS in 2025!",
+          "link": "https://www.youtube.com/watch?t=383&v=fBqbSUCckkA",
+          "snippet": "Sep 4, 2025 — so in conclusion the smart ultrabook choice of 2025. let's wrap this up in 2025. does a 5-year-old Dell XPS 137390 make...",
+          "source": "YouTube · Handheld gaming!",
+          "index": 3
+        },
+        {
+          "title": "Dell XPS 15 (2025) Review | Power, Portability & One Big Trade-Off",
+          "link": "https://www.youtube.com/watch?t=353&v=FjjMVI7E0Ys",
+          "snippet": "Sep 20, 2025 — preference. also if you push the GPU hard for long periods there are gaming or workstation laptop alternatives with be...",
+          "source": "YouTube · Golf Sky",
+          "index": 4
+        },
+        {
+          "title": "Are premium Windows laptops worth it in 2025? This Dell settled ... - ZDNET",
+          "link": "https://www.zdnet.com/article/dell-14-premium-review/#:~:text=All%20in%20all%2C%20it's%20a,I've%20acclimated%20to%20it.",
+          "snippet": "Dec 11, 2025 — All in all, it's a gorgeous laptop. The keyboard looks fantastic, but there are some usability trade-offs associated w...",
+          "source": "ZDNET",
+          "index": 5
+        },
+        {
+          "title": "2025 Dell 16 Premium and 14 Premium Review: RIP XPS - Techaeris",
+          "link": "https://techaeris.com/2025/07/28/2025-dell-16-premium-14-premium-review/#:~:text=Battery%20life%20is%20better%20than,that%20run%20Arrow%20Lake%20inside.",
+          "snippet": "Jul 28, 2025 — Battery life is better than the previous year's Meteor Lake XPS versions. The Dell 16 Premium and Dell 14 Premium are ...",
+          "source": "Techaeris",
+          "index": 6
+        },
+        {
+          "title": "Review of the Dell XPS 14 Plus (2025) - Digital Nomad World",
+          "link": "https://digitalnomads.world/tips/review-of-the-dell-xps-14-plus/#:~:text=The%20Dell%20XPS%2014%20Plus%20(2025)%20is%20ideal%20for%20digital,or%20performance%2Dfocused%20options%20available.",
+          "snippet": "Jun 21, 2025 — The Dell XPS 14 Plus (2025) is ideal for digital nomads, professionals, and creatives who need a powerful yet portable...",
+          "source": "Digital Nomad World",
+          "index": 7
+        },
+        {
+          "title": "The stunning Dell XPS 13 is the best Ultrabook of 2025 - TechRadar",
+          "link": "https://www.techradar.com/computing/windows-laptops/the-stunning-dell-xps-13-is-the-best-ultrabook-of-2025-and-right-now-you-can-get-usd350-off-for-labor-day#:~:text=The%20stunning%20Dell%20XPS%2013,off%20for%20Labor%20Day%20%7C%20TechRadar",
+          "snippet": "Sep 1, 2025 — The stunning Dell XPS 13 is the best Ultrabook of 2025 – and right now you can get $350 off for Labor Day | TechRadar.",
+          "source": "TechRadar",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJJcyBYUFMgd29ydGggYnV5aW5nIGluIDIwMjU/IiwibGsiOiJHaGhwY3lCNGNITWdkMjl5ZEdnZ1luVjVhVzVuSURJd01qVSIsImJzIjoiYy1PeTRwTHhMRmFJQ0FoV0tNOHZLc2xRU0NxdHpNeExWOGpNVXpBeU1ESzFONUtTa3Nnc1ZxZ29LRWFWQjBseXVYS3BoV2NrbGlnQUZaUmtwQ29VRjZRbUZ5dmtweW00cE9ia2dJMDBOSWFZSW5GWTEwaENTaXdGSkE0eUNpb08wY0VWeGFXUGJBeFlkMDVpUVVsLWdVSmVZaTdJdHVUOHZMTFV2SkxNZktpckpKNXFHYWxJS2FVUVZNbVZ5S1dIYkhaaVdXcFJZbnFxUWs1bVdtcHhRV0lleUxXSnlPNjFOOUtYMGkwbnFBUEpKd0tNQUEiLCJpZCI6ImZjX0VwdU5hZUQ1TG9MTWtQSVA4YTJMOFFvXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJJcyBYUFMgd29ydGggYnV5aW5nIGluIDIwMjU%2FIiwibGsiOiJHaGhwY3lCNGNITWdkMjl5ZEdnZ1luVjVhVzVuSURJd01qVSIsImJzIjoiYy1PeTRwTHhMRmFJQ0FoV0tNOHZLc2xRU0NxdHpNeExWOGpNVXpBeU1ESzFONUtTa3Nnc1ZxZ29LRWFWQjBseXVYS3BoV2NrbGlnQUZaUmtwQ29VRjZRbUZ5dmtweW00cE9ia2dJMDBOSWFZSW5GWTEwaENTaXdGSkE0eUNpb08wY0VWeGFXUGJBeFlkMDVpUVVsLWdVSmVZaTdJdHVUOHZMTFV2SkxNZktpckpKNXFHYWxJS2FVUVZNbVZ5S1dIYkhaaVdXcFJZbnFxUWs1bVdtcHhRV0lleUxXSnlPNjFOOUtYMGkwbnFBUEpKd0tNQUEiLCJpZCI6ImZjX0VwdU5hZUQ1TG9MTWtQSVA4YTJMOFFvXzEifQ%3D%3D"
+    },
+    {
+      "question": "What is the specs of Dell XPS 13 2025?",
+      "type": "featured_snippet",
+      "snippet": "2025 Dell XPS 13 9345 Laptop, Copilot+ AI PC (13.4\" FHD+ 120Hz, Qualcomm 12-Core Snapdragon X Elite, 32GB 8848MT/s RAM, 1TB SSD), Thin & Light, 27 Hours Battery Life, IR Webcam, Wi-Fi 7, Win 11 Pro. Ships from United States.",
+      "title": "2025 Dell XPS 13 9345 Laptop, Copilot+ AI PC (13.4\" FHD+ 120Hz ...",
+      "date": "May 14, 2025",
+      "link": "https://www.newegg.com/dell-13-4-non-touch-screen-qualcomm-snapdragon-x-elite-x1e-78-100-32gb-memory-1-tb-pcie-ssd/p/1TS-000A-14G28#:~:text=Pro0.00-,2025%20Dell%20XPS%2013%209345%20Laptop%2C%20Copilot%2B%20AI%20PC%20(13.4,Fi%207%2C%20Win%2011%20Pro&text=Ships%20from%20United%20States.",
+      "displayed_link": "https://www.newegg.com › dell-13-4-non-touch-screen-...",
+      "source_logo": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/6xvvc_MK-sVnjcvfriqH4kuzdIA_GkDpjUynvzyaI4k.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBzcGVjcyBvZiBEZWxsIFhQUyAxMyAyMDI1PyIsImxrIjoiR2haa1pXeHNJSGh3Y3lBeE15QXlNREkxSUhOd1pXTnoiLCJicyI6ImMtT3k0cEx4TEZhSUNBaFdLTTh2S3NsUVNDcXR6TXhMVjhqTVV6QXlNREsxTjVLU2tzZ3NWcWdvS0VhVkIwbHl1WEtwaFdja2xpZ0FGWlJrcENvVUY2UW1GeXZrcHltNHBPYmtnSTAwTklhWUluRlkxMGhDU2l3RkpBNHlDaW9PMGNFVnhhV1BiQXhZZDA1aVFVbC1nVUplWWk3SXR1VDh2TExVdkpMTWZLaXJKSjVxR2FsSUthVVFWTW1WeUtXSGJIWmlXV3BSWW5xcVFrNW1XbXB4UVdJZXlMV0p5TzYxTjlLWDBpMG5xQVBKSndLTUFBIiwiaWQiOiJmY19FcHVOYWVENUxvTE1rUElQOGEyTDhRb18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBzcGVjcyBvZiBEZWxsIFhQUyAxMyAyMDI1PyIsImxrIjoiR2haa1pXeHNJSGh3Y3lBeE15QXlNREkxSUhOd1pXTnoiLCJicyI6ImMtT3k0cEx4TEZhSUNBaFdLTTh2S3NsUVNDcXR6TXhMVjhqTVV6QXlNREsxTjVLU2tzZ3NWcWdvS0VhVkIwbHl1WEtwaFdja2xpZ0FGWlJrcENvVUY2UW1GeXZrcHltNHBPYmtnSTAwTklhWUluRlkxMGhDU2l3RkpBNHlDaW9PMGNFVnhhV1BiQXhZZDA1aVFVbC1nVUplWWk3SXR1VDh2TExVdkpMTWZLaXJKSjVxR2FsSUthVVFWTW1WeUtXSGJIWmlXV3BSWW5xcVFrNW1XbXB4UVdJZXlMV0p5TzYxTjlLWDBpMG5xQVBKSndLTUFBIiwiaWQiOiJmY19FcHVOYWVENUxvTE1rUElQOGEyTDhRb18xIn0%3D"
+    },
+    {
+      "question": "What is the Dell laptop naming convention 2025?",
+      "type": "featured_snippet",
+      "snippet": "Dell has officially streamlined its PC lineup for 2025, replacing legacy names like Inspiron, Latitude, Precision, and XPS with a simplified three-tier structure: Dell, Dell Pro, and Dell Pro Max.",
+      "title": "Dell's PC Rebrand 2025: Everything You Need to Know | HardSoft",
+      "date": "Aug 27, 2025",
+      "link": "https://www.hardsoftcomputers.co.uk/blog/technology/dell-pc-rebranding/#:~:text=Dell%20has%20officially%20streamlined%20its,Pro%2C%20and%20Dell%20Pro%20Max.",
+      "displayed_link": "https://www.hardsoftcomputers.co.uk › dell-pc-rebranding",
+      "source_logo": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/6xvvc_MK-sVnjcvfriqH4s_B6xs07U2HoUzCg_MaJIE.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBEZWxsIGxhcHRvcCBuYW1pbmcgY29udmVudGlvbiAyMDI1PyIsImxrIjoiR2lKa1pXeHNJR3hoY0hSdmNDQnVZVzFwYm1jZ1kyOXVkbVZ1ZEdsdmJpQXlNREkxIiwiYnMiOiJjLU95NHBMeExGYUlDQWhXS004dktzbFFTQ3F0ek14TFY4ak1VekF5TURLMU41S1Nrc2dzVnFnb0tFYVZCMGx5dVhLcGhXY2tsaWdBRlpSa3BDb1VGNlFtRnl2a3B5bTRwT2JrZ0kwME5JYVlJbkZZMTBoQ1Npd0ZKQTR5Q2lvTzBjRVZ4YVdQYkF4WWQwNWlRVWwtZ1VKZVlpN0l0dVQ4dkxMVXZKTE1mS2lySko1cUdhbElLYVVRVk1tVnlLV0hiSFppV1dwUllucXFRazVtV21weFFXSWV5TFdKeU82MU45S1gwaTBucUFQSkp3S01BQSIsImlkIjoiZmNfRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW9fMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBEZWxsIGxhcHRvcCBuYW1pbmcgY29udmVudGlvbiAyMDI1PyIsImxrIjoiR2lKa1pXeHNJR3hoY0hSdmNDQnVZVzFwYm1jZ1kyOXVkbVZ1ZEdsdmJpQXlNREkxIiwiYnMiOiJjLU95NHBMeExGYUlDQWhXS004dktzbFFTQ3F0ek14TFY4ak1VekF5TURLMU41S1Nrc2dzVnFnb0tFYVZCMGx5dVhLcGhXY2tsaWdBRlpSa3BDb1VGNlFtRnl2a3B5bTRwT2JrZ0kwME5JYVlJbkZZMTBoQ1Npd0ZKQTR5Q2lvTzBjRVZ4YVdQYkF4WWQwNWlRVWwtZ1VKZVlpN0l0dVQ4dkxMVXZKTE1mS2lySko1cUdhbElLYVVRVk1tVnlLV0hiSFppV1dwUllucXFRazVtV21weFFXSWV5TFdKeU82MU45S1gwaTBucUFQSkp3S01BQSIsImlkIjoiZmNfRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW9fMSJ9"
+    },
+    {
+      "question": "What is the average lifespan of a Dell XPS 13?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "A Dell XPS 13 generally lasts 4 to 7 years, with many users reporting 5-6 years of solid performance, though its lifespan depends heavily on usage, maintenance, and component upgrades like SSD or RAM. With proper care, battery replacements, and dusting, some XPS 13 models can even serve well past the 5-year mark, making them a durable premium choice.",
+          "snippet_highlighted_words": [
+            "4 to 7 years"
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Factors Influencing Lifespan:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Usage:",
+              "snippet": "Heavy users running demanding applications might see shorter lifespans (3-5 years)."
+            },
+            {
+              "title": "Maintenance:",
+              "snippet": "Regular cleaning (dust), thermal paste replacement, and battery swaps significantly extend life."
+            },
+            {
+              "title": "Upgrades:",
+              "snippet": "Replacing the battery, SSD, or RAM can make an older model feel new again."
+            },
+            {
+              "title": "Model Year:",
+              "snippet": "Newer models might benefit from more efficient processors, but overall quality varies slightly by production batch."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Typical Experience:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "4-5 Years:",
+              "snippet": "Performance may start to feel sluggish, especially with heavy multitasking."
+            },
+            {
+              "title": "5-7 Years:",
+              "snippet": "A well-maintained XPS 13 can still be functional, potentially requiring a battery or SSD upgrade to stay relevant."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Tips for Longevity:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Replace the Battery: Batteries are consumables; replacing them (often around the 2-4 year mark) revitalizes the laptop."
+            },
+            {
+              "snippet": "Keep it Cool: Clean fans and repaste the CPU to prevent overheating, which degrades components."
+            },
+            {
+              "snippet": "Upgrade Storage: An SSD upgrade makes a huge difference in speed."
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEitH1nbfZO9R8FjTmw1VLusjtBgOAl1FpV8avA9_wi6iz3DgVcB1-YLmO&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBhdmVyYWdlIGxpZmVzcGFuIG9mIGEgRGVsbCBYUFMgMTM/IiwibGsiOiJHaTEzYUdGMElHbHpJSFJvWlNCaGRtVnlZV2RsSUd4cFptVnpjR0Z1SUc5bUlHRWdaR1ZzYkNCNGNITWdNVE0iLCJicyI6ImMtT3k0cEx4TEZhSUNBaFdLTTh2S3NsUVNDcXR6TXhMVjhqTVV6QXlNREsxTjVLU2tzZ3NWcWdvS0VhVkIwbHl1WEtwaFdja2xpZ0FGWlJrcENvVUY2UW1GeXZrcHltNHBPYmtnSTAwTklhWUluRlkxMGhDU2l3RkpBNHlDaW9PMGNFVnhhV1BiQXhZZDA1aVFVbC1nVUplWWk3SXR1VDh2TExVdkpMTWZLaXJKSjVxR2FsSUthVVFWTW1WeUtXSGJIWmlXV3BSWW5xcVFrNW1XbXB4UVdJZXlMV0p5TzYxTjlLWDBpMG5xQVBKSndLTUFBIiwiaWQiOiJmY19FcHVOYWVENUxvTE1rUElQOGEyTDhRb18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01WRkxTVTB4WjJzMlVtNUliMnh0YlVJMVFYZFNWMDV6UzJKbFZtWlZWMGRRU210aGIxQklkbFZPZVU5U01qaEdXV2xwVWs5UldHRlFNRlpuT0VwcVF6TkZUVlZ3TkVoSVN6ZzVVMWwyVHpWYWVrOVRTR3MyYUZWdVp4SVhSWEIxVG1GbFJEVk1iMHhOYTFCSlVEaGhNa3c0VVc4YUlrRktTMHhHYlV0SFZGWjJTVVpCYWpoaVlrSm5SMWxJVlZGRGVYTlZiR1ZWYTBFIiwiZmN2IjoiMyIsImVpIjoiRXB1TmFlRDVMb0xNa1BJUDhhMkw4UW8iLCJxYyI6IkNpeGtaV3hzSUhod2N5QXhNeUF5TURJMUlHMXZaR1ZzSUc5bVptbGphV0ZzSUhCeWIyUjFZM1FnY0dGblpSQUFmZXFmVGo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBhdmVyYWdlIGxpZmVzcGFuIG9mIGEgRGVsbCBYUFMgMTM%2FIiwibGsiOiJHaTEzYUdGMElHbHpJSFJvWlNCaGRtVnlZV2RsSUd4cFptVnpjR0Z1SUc5bUlHRWdaR1ZzYkNCNGNITWdNVE0iLCJicyI6ImMtT3k0cEx4TEZhSUNBaFdLTTh2S3NsUVNDcXR6TXhMVjhqTVV6QXlNREsxTjVLU2tzZ3NWcWdvS0VhVkIwbHl1WEtwaFdja2xpZ0FGWlJrcENvVUY2UW1GeXZrcHltNHBPYmtnSTAwTklhWUluRlkxMGhDU2l3RkpBNHlDaW9PMGNFVnhhV1BiQXhZZDA1aVFVbC1nVUplWWk3SXR1VDh2TExVdkpMTWZLaXJKSjVxR2FsSUthVVFWTW1WeUtXSGJIWmlXV3BSWW5xcVFrNW1XbXB4UVdJZXlMV0p5TzYxTjlLWDBpMG5xQVBKSndLTUFBIiwiaWQiOiJmY19FcHVOYWVENUxvTE1rUElQOGEyTDhRb18xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "uk-lF3icxZTdjqpIEICv90HWG48CchxkEnLSLe3I-AfjmNG5IdBgg4AwAjJ6d95lk32nfZptwP-fkzPJJluJhd1VXVXd_XX9_Mt3l94_f_ztJEkUPzJMlmV1EobEt-s4DBgj3iwxMw_9eIWdH5u1xFdwLLEV25VQlA4NW272w_7AUxW1ZTT6LS2sFEsk3TRie0Ejfi5iRmeo8v7kZTqox3V7We-1QJRslUgV2HqD5cT6iDEC6gD-c9Hoj-Sqh_bDvbRzU6FvCoK5mX7J2exllFnppWmTMlLvVhEoX6IAhIicrXUWyocI5NxTKRMU0ilsWpsMAFKAplyFhbdSlVsjV5FPUlwI2bnK-xXapcdJvsGuNhpHAfNjMJjlGu0mUiB3YBm70PC73AVbB03uRKYBNTAwYBNgdL3Po0wgasRvIa2QsQjlhWXMFf1wjIsdXPxZxTlG7VeRDZ_0-fQjIs-OGgv4AS1rlmdas6nTEvmMwSb180PDsi3d0dlvBbA4PhAbnxIb4ebaX_a29Ijq_TrkDrgWtcKze4D5-d07-0tBdy3t3DaG2vGS1TwoHB9dWgB8Au8kGDnq6wTHSy1xPdZ4jRECk7PV8vl-yH4ZodkgKQenbxcdOMxNyCsG2qCcOBTiAqRpGqRn2HaLie5Vjn0M-hjpgaC9pfgjl1unBvo8YE6muStmTHO4ZYWKVuTr5PrssLNDhnYGUrjD9asC7z2VvaA9oBe8nXLafes8TRofg3XqPYQy7Mhq9u6N-7wikmzHZRiYX2il-P8g96TR5uS-XJBL7pOLICK_arS7Mz422pKW3g1ytYLc00ab7U3koApyFeQdyL3VaM_IHYJfkUvukKtck0vOydXukJvfy-BArqKg80ZLdo32lNyvNlr4-4224NcuP-ddN12Qu923-95-sWHcUvio-bn-nPWspeCp4eurGpLr7jsPkkfD8r_prvUIG8_Jxqp8SLLt-9WpOq5yfLXBNprVILRsvxrO5y52Db8arUIrxUk1MohdCfxVKLHGg9N0Ohxu6ay20CeJyPtiTXXnbPqmJJw78vmkKwxn882GXz1722E62zxNhzSz9rDcJlyvVpvKaiD6vIHReONH3Htb6X_YpGEKKWwGTqLro6y29BZTViO6pQhr40XebgRLyEYDJR7BdWOWzCadWBwKLs5aoKgrllCYjker2jpNZ5VghSWKxncChhp4IwADUImxodvxWjINs2kZIocFzHPi3KwEJNlEkshW4uVK4v4FDsPIXw",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=uk-lF3icxZTdjqpIEICv90HWG48CchxkEnLSLe3I-AfjmNG5IdBgg4AwAjJ6d95lk32nfZptwP-fkzPJJluJhd1VXVXd_XX9_Mt3l94_f_ztJEkUPzJMlmV1EobEt-s4DBgj3iwxMw_9eIWdH5u1xFdwLLEV25VQlA4NW272w_7AUxW1ZTT6LS2sFEsk3TRie0Ejfi5iRmeo8v7kZTqox3V7We-1QJRslUgV2HqD5cT6iDEC6gD-c9Hoj-Sqh_bDvbRzU6FvCoK5mX7J2exllFnppWmTMlLvVhEoX6IAhIicrXUWyocI5NxTKRMU0ilsWpsMAFKAplyFhbdSlVsjV5FPUlwI2bnK-xXapcdJvsGuNhpHAfNjMJjlGu0mUiB3YBm70PC73AVbB03uRKYBNTAwYBNgdL3Po0wgasRvIa2QsQjlhWXMFf1wjIsdXPxZxTlG7VeRDZ_0-fQjIs-OGgv4AS1rlmdas6nTEvmMwSb180PDsi3d0dlvBbA4PhAbnxIb4ebaX_a29Ijq_TrkDrgWtcKze4D5-d07-0tBdy3t3DaG2vGS1TwoHB9dWgB8Au8kGDnq6wTHSy1xPdZ4jRECk7PV8vl-yH4ZodkgKQenbxcdOMxNyCsG2qCcOBTiAqRpGqRn2HaLie5Vjn0M-hjpgaC9pfgjl1unBvo8YE6muStmTHO4ZYWKVuTr5PrssLNDhnYGUrjD9asC7z2VvaA9oBe8nXLafes8TRofg3XqPYQy7Mhq9u6N-7wikmzHZRiYX2il-P8g96TR5uS-XJBL7pOLICK_arS7Mz422pKW3g1ytYLc00ab7U3koApyFeQdyL3VaM_IHYJfkUvukKtck0vOydXukJvfy-BArqKg80ZLdo32lNyvNlr4-4224NcuP-ddN12Qu923-95-sWHcUvio-bn-nPWspeCp4eurGpLr7jsPkkfD8r_prvUIG8_Jxqp8SLLt-9WpOq5yfLXBNprVILRsvxrO5y52Db8arUIrxUk1MohdCfxVKLHGg9N0Ohxu6ay20CeJyPtiTXXnbPqmJJw78vmkKwxn882GXz1722E62zxNhzSz9rDcJlyvVpvKaiD6vIHReONH3Htb6X_YpGEKKWwGTqLro6y29BZTViO6pQhr40XebgRLyEYDJR7BdWOWzCadWBwKLs5aoKgrllCYjker2jpNZ5VghSWKxncChhp4IwADUImxodvxWjINs2kZIocFzHPi3KwEJNlEkshW4uVK4v4FDsPIXw"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Dell XPS 13 Laptop - Thin Laptops | Dell USA",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECBoQAQ",
+      "displayed_link": "https://www.dell.com › ... › XPS Laptops › XPS 13",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDuubplO3q7_bWsg4eGiigLE.png",
+      "snippet": "Shop the Dell XPS 13 Laptop featuring Copilot+, Snapdragon X Elite CPU, Windows 11 ARM, and Dolby Vision & Dolby Atmos.",
+      "snippet_highlighted_words": [
+        "Dell XPS 13 Laptop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop the Dell XPS 13 Laptop featuring Copilot+, Snapdragon X Elite CPU, Windows 11 ARM, and Dolby Vision & Dolby Atmos.",
+          "source_info_link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDsePMdIudTfurG8ZOvswjQL8lWKGkSCQohn4jx-byR7u.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dell.com%2Fen-us%2Fshop%2Fdell-laptops%2Fxps-13-laptop%2Fspd%2Fxps-13-9345-laptop",
+      "source": "Dell"
+    },
+    {
+      "position": 2,
+      "title": "Dell XPS 13 Laptop - Thin and Lightweight Laptop | Dell USA",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECB0QAQ",
+      "displayed_link": "https://www.dell.com › ... › XPS Laptops › XPS 13",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDmnEaPQkp7FrIDW321Rns8k.png",
+      "snippet": "Shop the Dell XPS 13 thin laptop at Dell.com. Explore its AI features, iconic design, and Intel Core Ultra processors.",
+      "snippet_highlighted_words": [
+        "Shop the Dell XPS 13 thin laptop at Dell.com"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 2049.99,
+            "price_to": 2109.99,
+            "currency": "$",
+            "rating": 4.1,
+            "reviews": 634
+          },
+          "extensions": [
+            "$2,049.99 to $2,109.99",
+            "In stock",
+            "4.1(634)",
+            "Free delivery",
+            "Free 30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop the Dell XPS 13 thin laptop at Dell.com. Explore its AI features, iconic design, and Intel Core Ultra processors.",
+          "source_info_link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDv_d9_d2rOCZhVSbRGc7PVME3JfPQ7-UBBEnVNhNgWog.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dell.com%2Fen-us%2Fshop%2Fdell-laptops%2Fxps-13-laptop%2Fspd%2Fxps-13-9350-intel-laptop",
+      "source": "Dell"
+    },
+    {
+      "position": 3,
+      "title": "Dell XPS Laptop Computers & 2-in-1 PCs | Dell USA",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=xps-product-line",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref%3Dxps-product-line&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECDQQAQ",
+      "displayed_link": "https://www.dell.com › USA › Laptop Computers",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDvhLaoWlIBZz5ned6Wg2Z1g.png",
+      "snippet": "Explore Dell's XPS Laptop computers—where cutting-edge performance meets stunning design. Ideal for professionals seeking power and style.",
+      "snippet_highlighted_words": [
+        "Explore Dell's XPS Laptop computers"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 330,
+            "price_to": 4050,
+            "currency": "$"
+          },
+          "extensions": [
+            "$330 to $4,050",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explore Dell's XPS Laptop computers—where cutting-edge performance meets stunning design. Ideal for professionals seeking power and style.",
+          "source_info_link": "https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=xps-product-line",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDjpvC1d0Zscjf8Kov2FwsyjNFhlciXNz4EWOzg-dVUXn.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=xps-product-line&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dell.com%2Fen-us%2Fshop%2Fdell-laptops%2Fscr%2Flaptops%2Fappref%3Dxps-product-line",
+      "source": "Dell"
+    },
+    {
+      "position": 4,
+      "title": "XPS 9320 Plus Laptop | Dell USA",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/xps-9320-plus-laptop/spd/xps-13-9320-laptop",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dell.com/en-us/shop/dell-laptops/xps-9320-plus-laptop/spd/xps-13-9320-laptop&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECDAQAQ",
+      "displayed_link": "https://www.dell.com › ... › XPS Laptops › XPS 13 Plus",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDjGwlKHrFJ2Fs-Xl5RaEYRM.png",
+      "snippet": "Shop the Dell XPS Plus 13 inch laptop featuring 13th Gen Intel Core processors with a modern design, or view all Dell XPS laptop computers at Dell.com.",
+      "snippet_highlighted_words": [
+        "Dell XPS Plus 13 inch laptop"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "rating": 4.2,
+            "reviews": 3336
+          },
+          "extensions": [
+            "4.2(3,336)",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop the Dell XPS Plus 13 inch laptop featuring 13th Gen Intel Core processors with a modern design, or view all Dell XPS laptop computers at Dell.com.",
+          "source_info_link": "https://www.dell.com/en-us/shop/dell-laptops/xps-9320-plus-laptop/spd/xps-13-9320-laptop",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDvpSy2EOC2HS_iXdNLYtcUzn0nbIU5qnj5GVINVfX3Sd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dell.com/en-us/shop/dell-laptops/xps-9320-plus-laptop/spd/xps-13-9320-laptop&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dell.com%2Fen-us%2Fshop%2Fdell-laptops%2Fxps-9320-plus-laptop%2Fspd%2Fxps-13-9320-laptop",
+      "source": "Dell"
+    },
+    {
+      "position": 5,
+      "title": "XPS 13 (9350) spec sheet",
+      "link": "https://www.delltechnologies.com/asset/pt-pt/products/laptops-and-2-in-1s/technical-support/xps-13-9350-spec-sheet.pdf.external",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.delltechnologies.com/asset/pt-pt/products/laptops-and-2-in-1s/technical-support/xps-13-9350-spec-sheet.pdf.external&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECDEQAQ",
+      "displayed_link": "https://www.delltechnologies.com › products › x...",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDsTFl5zRDrHmppMjhE5VJ2M.png",
+      "snippet": "Enjoy up to 26 hours streaming battery life with an FHD+ display*. New AI experiences and multi-day battery life. Page 2. XPS 13.",
+      "snippet_highlighted_words": [
+        "Page",
+        "XPS 13"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Enjoy up to 26 hours streaming battery life with an FHD+ display*. New AI experiences and multi-day battery life. Page 2. XPS 13.",
+          "source_info_link": "https://www.delltechnologies.com/asset/pt-pt/products/laptops-and-2-in-1s/technical-support/xps-13-9350-spec-sheet.pdf.external",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDsnarkkEP-eU08tZYGXjc-qKPFCmVD_VDPCM2X6bSNMk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.delltechnologies.com/asset/pt-pt/products/laptops-and-2-in-1s/technical-support/xps-13-9350-spec-sheet.pdf.external&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.delltechnologies.com%2Fasset%2Fpt-pt%2Fproducts%2Flaptops-and-2-in-1s%2Ftechnical-support%2Fxps-13-9350-spec-sheet.pdf.external",
+      "source": "Dell"
+    },
+    {
+      "position": 6,
+      "title": "Dell's controversial farewell to XPS : r/hardware",
+      "link": "https://www.reddit.com/r/hardware/comments/1hw7v9v/dells_controversial_farewell_to_xps/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/hardware/comments/1hw7v9v/dells_controversial_farewell_to_xps/&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECDUQAQ",
+      "displayed_link": "50+ comments · 1 year ago",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDmTsswGlwgWwBfOJW3jlWNM.png",
+      "snippet": "In a major shakeup announced at CES 2025, Dell is retiring its iconic XPS brand along with other product lines like Inspiron and Latitude in ...",
+      "snippet_highlighted_words": [
+        "Dell is retiring its iconic XPS brand"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In a major shakeup announced at CES 2025, Dell is retiring its iconic XPS brand along with other product lines like Inspiron and Latitude in ...",
+          "source_info_link": "https://www.reddit.com/r/hardware/comments/1hw7v9v/dells_controversial_farewell_to_xps/",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDrz55a8LqVw3h3JGW7v6E33Bp48CzEOAeutTsbf7QYFd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/hardware/comments/1hw7v9v/dells_controversial_farewell_to_xps/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fhardware%2Fcomments%2F1hw7v9v%2Fdells_controversial_farewell_to_xps%2F",
+      "source": "Reddit · r/hardware"
+    },
+    {
+      "position": 7,
+      "title": "Dell XPS",
+      "link": "https://en.wikipedia.org/wiki/Dell_XPS",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Dell_XPS&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECDMQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Dell_XPS",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDvSYuWdj2ALETNqzP5PE3so.png",
+      "snippet": "XPS (\"Extreme Performance System\") is a line of consumer-oriented high-end laptop and desktop computers manufactured by Dell since 1993, formerly part of ...",
+      "snippet_highlighted_words": [
+        "XPS"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Desktops",
+            "link": "https://en.wikipedia.org/wiki/Dell_XPS#Desktops"
+          },
+          {
+            "title": "XPS Tower 8000 series",
+            "link": "https://en.wikipedia.org/wiki/Dell_XPS#XPS_Tower_8000_series"
+          },
+          {
+            "title": "Laptops",
+            "link": "https://en.wikipedia.org/wiki/Dell_XPS#Laptops"
+          },
+          {
+            "title": "XPS 13",
+            "link": "https://en.wikipedia.org/wiki/Dell_XPS#XPS_13"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "XPS (\"Extreme Performance System\") is a line of consumer-oriented high-end laptop and desktop computers manufactured by Dell since 1993, formerly part of ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Dell_XPS",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDkuZI7SM0SHsfNEua0OmNFR6YuvxhsMTPVlqzFDbg-vC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Dell_XPS&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDell_XPS",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 8,
+      "title": "YouTube",
+      "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY",
+      "displayed_link": "105.2K+ views · 1 year ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXC3XrKGJWIc3uaIU4MNDjqYyG2xE2yC6CE-_agTVeDS3cJvxAour9lw&s",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDh73hmUXZUC43a4b73TYtlU.png",
+      "snippet": "Dell's XPS brand has grown into one of the most respected and well-known in the industry and now it's gone or at least it will be very soon.",
+      "duration": "8:32",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro: The End of Dell XPS",
+          "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY&t=0",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5u5ueBiaP11ySi3to53AbtWaoYqAIVM5STSUALjU9DQ&s"
+        },
+        {
+          "time": "00:37",
+          "title": "Big Changes: The New Dell Naming Scheme",
+          "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY&t=37",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB0ZiFKCz-UYGNgYCKt9UqewYLmHJeupLJJImghRTkWQ&s"
+        },
+        {
+          "time": "02:06",
+          "title": "XPS Evolution: What’s Next?",
+          "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY&t=126",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfs3iX_DmDmwvpJjVFM4UMSzMLM3I_O3bSbotq8pNLxQ&s"
+        },
+        {
+          "time": "02:55",
+          "title": "Dell, Dell Plus, Dell Premium Laptops",
+          "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY&t=175",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMxMOwVCLRYG72Nyc2lrY1Fv0OYWb9VOtp4naZ9wM6aQ&s"
+        },
+        {
+          "time": "04:03",
+          "title": "Dell Pro: Business-Centric Laptops",
+          "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY&t=243",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlKjBP-xgf2EWas0XrSulILyl_Nc7mhGbIKBMJnSfnWg&s"
+        },
+        {
+          "time": "04:58",
+          "title": "Dell Pro Max: The Workstation Line",
+          "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY&t=298",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScP4ZnFcqM_uDC_gyIqBfdY_-EVo_Z8KAPiQD9gq1SzQ&s"
+        },
+        {
+          "time": "05:13",
+          "title": "Concerns About Naming Simplicity",
+          "link": "https://www.youtube.com/watch?v=yHWAFF6WcDY&t=313",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmJQAlxYYZsrPeMC2Q732tBdcD-RvY9JxxEveK_YzDgQ&s"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Dell's XPS brand has grown into one of the most respected and well-known in the industry and now it's gone or at least it will be very soon.",
+          "source_info_link": "https://www.youtube.com/watch?v=yHWAFF6WcDY",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDg6UXDKcuMcl6-3WMa5P6OPyrSNufHs7BniQ9hgJDidi.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=yHWAFF6WcDY&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DyHWAFF6WcDY",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTSnaisqW8Beh3wVJyeLMo3I3cjB2UgR9YVYQ",
+      "source": "YouTube · Digital Trends"
+    },
+    {
+      "position": 9,
+      "title": "ist computers Dell XPS 13 Business Laptop, Intel Core, Win ...",
+      "link": "https://www.amazon.com/ist-computers-Dell-XPS-13/dp/B0DS58DZ79",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/ist-computers-Dell-XPS-13/dp/B0DS58DZ79&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECC8QAQ",
+      "displayed_link": "https://www.amazon.com › ist-computers-Dell-XPS-13",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDsubbwyG3e17ZVAqXs_hM7c.png",
+      "snippet": "Top highlights · Brand. ist computers · Model Name. Dell XPS 13 9350 · Screen Size. 13.4 Inches · Color. Black · Hard Disk Size. 1 TB · CPU Model. Core i7.",
+      "snippet_highlighted_words": [
+        "Dell XPS 13 9350"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Top highlights · Brand. ist computers · Model Name. Dell XPS 13 9350 · Screen Size. 13.4 Inches · Color. Black · Hard Disk Size. 1 TB · CPU Model. Core i7.",
+          "source_info_link": "https://www.amazon.com/ist-computers-Dell-XPS-13/dp/B0DS58DZ79",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDiupulGHPU5C-uCZ8IpNiu8wP04TDY_Ac27POLs0nsVR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.com/ist-computers-Dell-XPS-13/dp/B0DS58DZ79&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.com%2Fist-computers-Dell-XPS-13%2Fdp%2FB0DS58DZ79",
+      "source": "Amazon.com"
+    },
+    {
+      "position": 10,
+      "title": "Dell - XPS 13 Gen 6 | Specs, reviews and EoL info",
+      "link": "https://invgate.com/itdb/xps-13-gen-6",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://invgate.com/itdb/xps-13-gen-6&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4QFnoECDIQAQ",
+      "displayed_link": "https://invgate.com › itdb › xps-13-gen-6",
+      "favicon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDnEKRc1MzUIR5bZbP0nQB4Q.png",
+      "snippet": "Discover the Dell XPS 13 9340, a sleek ultrabook with Intel Core Ultra processors and vibrant display options for portability and performance.",
+      "snippet_highlighted_words": [
+        "Dell XPS 13 9340"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the Dell XPS 13 9340, a sleek ultrabook with Intel Core Ultra processors and vibrant display options for portability and performance.",
+          "source_info_link": "https://invgate.com/itdb/xps-13-gen-6",
+          "icon": "https://serpapi.com/searches/698d9b12b13aa7180b33a83d/images/7o1BJnBA8XN_ypJFlwKnDvQIF46MY6_yYjJ00-mwkfa9RLd7iRDeuCyYMEgH2SYe.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://invgate.com/itdb/xps-13-gen-6&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Finvgate.com%2Fitdb%2Fxps-13-gen-6",
+      "source": "InvGate"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Dell 14.5\" XPS 14 9440 Intel Core Ultra 7 155H Laptop",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeBDzV-f9_5RXwVW6yxzv_yHQnb_I3vLmGD_LGG0IwT0Qw8RbBVFiq&s=0",
+          "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=dell+xps+14+9440&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExd2dnNHBwYnb6AQCwBACiBRBkZWxsIHhwcyAxNCA5NDQw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEhA4aUYgAAAA&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Qs9oBKAB6BAg2EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=dell+xps+14+9440&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExd2dnNHBwYnb6AQCwBACiBRBkZWxsIHhwcyAxNCA5NDQw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEhA4aUYgAAAA"
+        },
+        {
+          "name": "Dell XPS 13 Laptop",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMANGv0xbPLTnW0IJHSUVEk4QDGUS2uArc2NsikTKKExcSgBgctohy&s=0",
+          "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+13+Laptop&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExeGd3eW1tcjX6AQCwBACiBRJEZWxsIFhQUyAxMyBMYXB0b3DaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAfyAvzlkAAAA&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Qs9oBKAB6BAg2EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+Laptop&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExeGd3eW1tcjX6AQCwBACiBRJEZWxsIFhQUyAxMyBMYXB0b3DaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAfyAvzlkAAAA"
+        },
+        {
+          "name": "Dell XPS 9350 Core SSD",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDeVnkykkhvQLyLtlfFvWBj_upCTHRYqtEU28m&s=0",
+          "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+9350+Core+SSD&stick=H4sIAAAAAAAAAAFoAJf_CDEiDS9nLzExeGNsNXR3dmf6AQCwBACiBRZEZWxsIFhQUyA5MzUwIENvcmUgU1NE2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAE9qpdMaAAAAA&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Qs9oBKAB6BAg2EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+9350+Core+SSD&stick=H4sIAAAAAAAAAAFoAJf_CDEiDS9nLzExeGNsNXR3dmf6AQCwBACiBRZEZWxsIFhQUyA5MzUwIENvcmUgU1NE2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAE9qpdMaAAAAA"
+        },
+        {
+          "name": "Dell XPS 13 Plus 9320",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNUqNSVvacgwpg_FhENfE3XYgWMpX5Jt0frG2OeIfQ4Aq_sQmwZv1K&s=0",
+          "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+13+Plus+9320&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExbTVyZnBqZDT6AQCwBACiBRVEZWxsIFhQUyAxMyBQbHVzIDkzMjDaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUoKzwlnAAAA&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Qs9oBKAB6BAg2EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+Plus+9320&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExbTVyZnBqZDT6AQCwBACiBRVEZWxsIFhQUyAxMyBQbHVzIDkzMjDaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUoKzwlnAAAA"
+        },
+        {
+          "name": "Dell XPS 13 9310 13.4 inch Touch SSD",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9qe0A786OaAHSIA1y_5ht9QH7lEduhgkFNcmeWlD-cHtgr4tkqr5p&s=0",
+          "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+13+9310+13.4+inch+Touch+SSD&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxOMagyzC00_sXIsIGFYRGriktqTo5CRECwgqGxgqWxoQGQ1jNRyMxLzlAIyS8FksHBLrfYJBmWKt_mb-0JWaxU08WQwZjl-FG68-Sn-cf3LuIQC0jNL8hJVUjMKc5XKE5NLAJqSssvWsHBCADF4iTrdgAAAA&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Qs9oBKAB6BAg2EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+9310+13.4+inch+Touch+SSD&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxOMagyzC00_sXIsIGFYRGriktqTo5CRECwgqGxgqWxoQGQ1jNRyMxLzlAIyS8FksHBLrfYJBmWKt_mb-0JWaxU08WQwZjl-FG68-Sn-cf3LuIQC0jNL8hJVUjMKc5XKE5NLAJqSssvWsHBCADF4iTrdgAAAA"
+        },
+        {
+          "name": "Dell XPS 16 16.3\" Touch Laptop Intel Core Ultra",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0AkvEdsyylbwQR7vDUsWTe100fxgPMoUj4QDi&s=0",
+          "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+16+9640+16.3%22+Laptop+Intel+Core+Ultra+9+185H&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzPys0yjDcs-MXIsIGFYRGrqUtqTo5CRECwgqGZgqWZiQGQ1jNWUvBJLCjJL1DwzCtJzVFwzi9KVQjNKSlKVLBUMLQw9bjFJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYALAu2KocAAAA&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Qs9oBKAB6BAg2ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+16+9640+16.3%22+Laptop+Intel+Core+Ultra+9+185H&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzPys0yjDcs-MXIsIGFYRGrqUtqTo5CRECwgqGZgqWZiQGQ1jNWUvBJLCjJL1DwzCtJzVFwzi9KVQjNKSlKVLBUMLQw9bjFJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYALAu2KocAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Dell xps 13 2025 model official product page specs",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+xps+13+2025+model+official+product+page+specs&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+xps+13+2025+model+official+product+page+specs"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell xps 13 2025 model official product page price",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+xps+13+2025+model+official+product+page+price&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+xps+13+2025+model+official+product+page+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell xps 13 2025 model official product page release date",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+xps+13+2025+model+official+product+page+release+date&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+xps+13+2025+model+official+product+page+release+date"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell xps 13 2025 model official product page 2022",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+xps+13+2025+model+official+product+page+2022&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+xps+13+2025+model+official+product+page+2022"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS models by year",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+models+by+year&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+models+by+year"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 9350",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+13+9350&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+9350"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 models",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+13+models&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+models"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 9350 i7",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Dell+XPS+13+9350+i7&sa=X&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+9350+i7"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=10&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8NMDegQIDhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=10&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAE",
+      "3": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=20&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAG",
+      "4": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=30&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAI",
+      "5": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=40&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAK",
+      "6": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=50&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAM",
+      "7": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=60&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAO",
+      "8": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=70&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAQ",
+      "9": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=80&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAS",
+      "10": "https://www.google.com/search?q=Dell+XPS+13+2025+model+official+product+page&sca_esv=bab5da91c7c319fb&ei=EpuNaeD5LoLMkPIP8a2L8Qo&start=90&sa=N&sstk=Af77f_fWmTGEQa4V6HjMegCIHgs6nV1fHCHPWdCbPy9fxJuh4cRiPLleVPwC1gogkiKPHulSWCiCs3pDbzA3pZRt3ldzCLJIkLmWsg&ved=2ahUKEwjgyuzbz9OSAxUCJkQIHfHWIq4Q8tMDegQIDhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+2025+model+official+product+page&start=90"
+    }
+  }
+}

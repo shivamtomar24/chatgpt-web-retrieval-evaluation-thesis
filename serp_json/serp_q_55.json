@@ -1,0 +1,754 @@
+{
+  "search_metadata": {
+    "id": "698cd4518ffd7bb47a3b6c38",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/DWZst3dm368WJRKlSMnkUg/698cd4518ffd7bb47a3b6c38.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/DWZst3dm368WJRKlSMnkUg/698cd4518ffd7bb47a3b6c38.json_with_pixel_position",
+    "created_at": "2026-02-11 19:11:13 UTC",
+    "processed_at": "2026-02-11 19:11:13 UTC",
+    "google_url": "https://www.google.com/search?q=How+does+SEO+work%3F&oq=How+does+SEO+work%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/DWZst3dm368WJRKlSMnkUg/698cd4518ffd7bb47a3b6c38.html",
+    "total_time_taken": 2.92
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "How does SEO work?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "How does SEO work?",
+    "total_results": 1550000000,
+    "time_taken_displayed": 0.76,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "What is SEO and How Does it Work?",
+      "link": "https://www.youtube.com/watch?v=R-XxAk8-OXY",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRuVqsncWORtdNkHVDSNvl7LoC5DqdKWPdA1TE5IC74dz7kicX65ahsfVdvo9DgSYKHTs2b6AlV0iTXI_F3GhOAws9AMVKfwWApvoP_B4LXvA&s&ec=121528441",
+      "channel": "Ahrefs",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "SEO for Beginners: Rank #1 In Google (2023)",
+      "link": "https://www.youtube.com/watch?v=IkmPjeNKkBQ",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zA5J6L3wxsmw-dVq6dkc7wUOcJ1Eeu4x60-ROwLmVjCgtUCu-i-rc6i2RbW1_5jiGJQFtV4nN_F0aCozXTnrNuHdekFlB2FvaWME3vKtL3A&s&ec=121528441",
+      "channel": "Brian Dean",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "What is SEO? How Does SEO Work? SPPC SEO Tutorial #1",
+      "link": "https://www.youtube.com/watch?v=vAxThQvxzgE",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHomBJtjNjzq5kI4UsBlS64FVYEffbEGCXVr7kwSLgW3mv5y7sv4cpSQPggW_C5RJM3tEUGtj7PfQxFzuSZAqXefLgDZVLsCxjya8SW9hQJPU&s&ec=121528441",
+      "channel": "Surfside PPC",
+      "platform": "YouTube"
+    }
+  ],
+  "short_videos": [
+    {
+      "position": 1,
+      "title": "What Is SEO? Search Engine Optimisation Explained",
+      "source": "YouTube",
+      "profile_name": "Garrett Lindsay",
+      "extensions": [
+        "Garrett Lindsay"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/Y1L77COQ_im8DdTkSLzzdxSGPFVHOaXKt8TnKPRHSXg.png",
+      "duration": "0:41",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQKgFTwZwgVyhGvco6Vc657P4m9rcFva_pq6xm83l7FFQ&ec=121528441",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4sPfy_pby66PBCZ5Kfi3Nqqj5y3rF3oZUllKwHFUyZ4ANg5OSt3T1qO-DHvW8ZS0BrwgfKJXWqCDQG0YcQ6lCMgFCviBbtQlQReA&s&ec=121528441",
+      "link": "https://www.youtube.com/shorts/H2j0nLeFrUk"
+    },
+    {
+      "position": 2,
+      "title": "Marketing Term of the Day: SEO or Search Engine ... by Studio Movellan | Marta de Movellan on Instagram. Play on Instagram. 0:25",
+      "source": "Instagram",
+      "profile_name": "Studio Movellan | Marta de Movellan",
+      "extensions": [
+        "Studio Movellan | Marta de Movellan"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/gq3MeRU1o4qTWIq6-XmIDIxsY_FsCUZtkn0oQIwVOOA.png",
+      "duration": "0:25",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWaYZqMEzGuv4Vy3nOnFjmzaptltAL1mrTLdKAtPX14ME60VOcyL3fEmtgI4UqI8Kuo5EMfXCKP7se4Qn1wZmQUmOkJFOoIME1eLYU85Q-2SBL&s&ec=121528441",
+      "link": "https://www.instagram.com/reel/DTdtEoHEa1C/?hl=en"
+    },
+    {
+      "position": 3,
+      "title": "I love getting clear, actionable advice, and that's exactly what I ... by Katie Couric on Instagram. Play on Instagram. 0:34",
+      "source": "Instagram",
+      "profile_name": "Katie Couric",
+      "extensions": [
+        "Katie Couric"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/Sdb63apR1YSFguRFaP0-rCRWzTWMn7qMyT3H9KfB6aA.png",
+      "duration": "0:34",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUccI4-mkeJfvH2rgErqJpyW1W_nzsP9eFluJkYfHTRZYkQpLsHdF7erFhktWtGlNrRXYRxl-QTyo5Z819imdG09UVoKOi2wow5Epxek_1UGBH&s&ec=121528441",
+      "link": "https://www.instagram.com/reel/DUlZIvbDmw2/"
+    },
+    {
+      "position": 4,
+      "title": "What Is Technical SEO? (SEO Explained)",
+      "source": "YouTube",
+      "profile_name": "Embarque",
+      "extensions": [
+        "Embarque"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/WfxdA0EnxscQIza7zjhXyGO8soZMWjx1WAHeYcAqXLk.png",
+      "duration": "0:37",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRcUnw7dqcGx9A8os4Oaf0b8flPEoNeHPQpPvH_HFCQXQ&ec=121528441",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFNaUJ0aKLy-sqET2PgFuj76r6K6HU9nYI5aJvECbi6U3AUZ6zerISpdI9_ke-0_BMJ-6xW1bN5kJYaXhpHMoA5eX8qXqWy9l_wK0&s&ec=121528441",
+      "link": "https://www.youtube.com/shorts/WaAHkPh8l8k"
+    },
+    {
+      "position": 5,
+      "title": "SEO explained by our student ‍ From basics to advanced ... by Inspyr | Trainings & Certifications on Instagram. Play on Instagram. 0:58",
+      "source": "Instagram",
+      "profile_name": "Inspyr | Trainings & Certifications",
+      "extensions": [
+        "Inspyr | Trainings & Certifications"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/NU1vP9rRv9ifs2tIdj4GsUetlUYwkEWI2heCE1D1po4.png",
+      "duration": "0:58",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS5l8GosP2Mj8zRLMRZ4HfcESVpsuKEMwtKqiHOpb5DhJi9Zkk2GY7puEOs05iNRPhceF_JtR-PH3Ag73X6odmMRk9MBu9O-9J8v8i9zn4RKx9&s&ec=121528441",
+      "link": "https://www.instagram.com/reel/DTkAqbUjYE4/"
+    },
+    {
+      "position": 6,
+      "title": "\"What is SEO? | Ultimate Guide to Search Engine Optimization\"",
+      "source": "YouTube",
+      "profile_name": "Digital Wisdom",
+      "extensions": [
+        "Digital Wisdom"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/REpKDGfnyHyY6bzJgjnxvsUPt-V14rR4IXuv1kf3r0Q.png",
+      "duration": "1:19",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcREKGL53cu4yrbqFyxDG_HGryNDiZZIxfTD36SMXw6GRg&ec=121528441",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoGm9o4LPMEJc87YDQAP7oVllsQHAkimCgpWUfZh6TfkC_oDRWYSIjHicP7ubKqMCAmnekpDCEMMiJsHtWtF1RweVXJ8klltzN6eA&s&ec=121528441",
+      "link": "https://www.youtube.com/watch?v=Hg36Qk_mJks"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How does SEO work step by step?",
+      "type": "featured_snippet",
+      "next_page_token": "eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVdsdll6QnNXSFY0VDNaNU1FY3dlbHBsU1c5VE5tRkVkMHB0WTNGb1dGOXBPR3BaVm05VVVraFNObU5EVVd0bmVFdDJUV0ZZTlUxalNXODBTMkpGWVhJd2FEZE1SM0JTY2xSU00wVlRSV2xFV0c1ZlVXZEVXa0prVmxGemVFdHdOemxOV1dWaExVOUJiRTkzYWpKc1VVODNRVXhxV21FelRETmFRMjFHZUZoUk1pMTNRMUVTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMU1RWEZwTkZCWExWZHJTbVJSWW5OTU1EWk9Za05CZW5sYVRVSjMiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IkhvdyBkb2VzIFNFTyB3b3JrIHN0ZXAgYnkgc3RlcD8iLCJsayI6ImM1T1N5c2d2VnloT3pWY296eV9LTGxZb0xra3RVRWlxQk5NQSIsImJzIjoiYzFXT3NRckNNQlJGY1gyVGs5WWc5b0lmWUltTHVHUVFSU2NIQjhHdGFpVEYya2hTQ2YwX2Y4S19NUWtvN2ZTR2M5N2xrS0IwcXgydVdsb2MxbnM0YmU2d3RYemkzTVFyLUpneDVSVXJkYVMyZzJsRDZWSGxOUXFMV2trc3NoblBZRjZseEUyYk1DbVN6NG1EVFZ6SFF0dnkwelNuNFNxdnNQTXBNVVJYZURUUXJoSThZWU9MUjBWQW9lS1BhRW1qVHIyUmVWazJNVk1rN3lsbkxGRV9IajVidk5fN0FnIiwiaWQiOiJmY19VdFNNYWZXZUpNeWJ3YmtQeTZqYzRBd18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVdsdll6QnNXSFY0VDNaNU1FY3dlbHBsU1c5VE5tRkVkMHB0WTNGb1dGOXBPR3BaVm05VVVraFNObU5EVVd0bmVFdDJUV0ZZTlUxalNXODBTMkpGWVhJd2FEZE1SM0JTY2xSU00wVlRSV2xFV0c1ZlVXZEVXa0prVmxGemVFdHdOemxOV1dWaExVOUJiRTkzYWpKc1VVODNRVXhxV21FelRETmFRMjFHZUZoUk1pMTNRMUVTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMU1RWEZwTkZCWExWZHJTbVJSWW5OTU1EWk9Za05CZW5sYVRVSjMiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IkhvdyBkb2VzIFNFTyB3b3JrIHN0ZXAgYnkgc3RlcD8iLCJsayI6ImM1T1N5c2d2VnloT3pWY296eV9LTGxZb0xra3RVRWlxQk5NQSIsImJzIjoiYzFXT3NRckNNQlJGY1gyVGs5WWc5b0lmWUltTHVHUVFSU2NIQjhHdGFpVEYya2hTQ2YwX2Y4S19NUWtvN2ZTR2M5N2xrS0IwcXgydVdsb2MxbnM0YmU2d3RYemkzTVFyLUpneDVSVXJkYVMyZzJsRDZWSGxOUXFMV2trc3NoblBZRjZseEUyYk1DbVN6NG1EVFZ6SFF0dnkwelNuNFNxdnNQTXBNVVJYZURUUXJoSThZWU9MUjBWQW9lS1BhRW1qVHIyUmVWazJNVk1rN3lsbkxGRV9IajVidk5fN0FnIiwiaWQiOiJmY19VdFNNYWZXZUpNeWJ3YmtQeTZqYzRBd18xIn0%3D"
+    },
+    {
+      "question": "What is the 80/20 rule for SEO?",
+      "type": "featured_snippet",
+      "snippet": "The Pareto Principle of SEO (or 80/20 rule of SEO) is the concept that 20% of efforts drive 80% of results. It helps emerging brands steer their SEO investments towards the highest-impact opportunities to scale organic traffic and revenue.",
+      "title": "The Pareto Principle of SEO | Intergrowth®",
+      "date": "Aug 25, 2025",
+      "link": "https://intergrowth.com/seo/pareto-principle/#:~:text=The%20Pareto%20Principle%20of%20SEO%20(or%2080%2F20%20rule%20of,scale%20organic%20traffic%20and%20revenue.",
+      "displayed_link": "https://intergrowth.com › seo › pareto-principle",
+      "source_logo": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/4idqqZlYmkPO3UN8Rx-AiKCZ8aHNYY0eAAsm4YJFAGk.png",
+      "next_page_token": "eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVdsdll6QnNXSFY0VDNaNU1FY3dlbHBsU1c5VE5tRkVkMHB0WTNGb1dGOXBPR3BaVm05VVVraFNObU5EVVd0bmVFdDJUV0ZZTlUxalNXODBTMkpGWVhJd2FEZE1SM0JTY2xSU00wVlRSV2xFV0c1ZlVXZEVXa0prVmxGemVFdHdOemxOV1dWaExVOUJiRTkzYWpKc1VVODNRVXhxV21FelRETmFRMjFHZUZoUk1pMTNRMUVTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMU1RWEZwTkZCWExWZHJTbVJSWW5OTU1EWk9Za05CZW5sYVRVSjMiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIDgwLzIwIHJ1bGUgZm9yIFNFTz8iLCJsayI6IkdoNTNhR0YwSUdseklIUm9aU0E0TUNBeU1DQnlkV3hsSUdadmNpQnpaVzgiLCJicyI6ImMxV09zUXJDTUJSRmNYMlRrOVlnOW9JZllJbUx1R1FRUlNjSEI4R3RhaVRGMmtoU0NmMF9mOEtfTVFrbzdmU0djOTdsa0tCMHF4MnVXbG9jMW5zNGJlNnd0WHppM01Rci1KZ3g1UlVyZGFTMmcybEQ2VkhsTlFxTFdra3NzaG5QWUY2bHhFMmJNQ21TejRtRFRWekhRdHZ5MHpTbjRTcXZzUE1wTVVSWGVEVFFyaEk4WVlPTFIwVkFvZUtQYUVtalRyMlJlVmsyTVZNazd5bG5MRkVfSGo1YnZOXzdBZyIsImlkIjoiZmNfVXRTTWFmV2VKTXlid2JrUHk2amM0QXdfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVdsdll6QnNXSFY0VDNaNU1FY3dlbHBsU1c5VE5tRkVkMHB0WTNGb1dGOXBPR3BaVm05VVVraFNObU5EVVd0bmVFdDJUV0ZZTlUxalNXODBTMkpGWVhJd2FEZE1SM0JTY2xSU00wVlRSV2xFV0c1ZlVXZEVXa0prVmxGemVFdHdOemxOV1dWaExVOUJiRTkzYWpKc1VVODNRVXhxV21FelRETmFRMjFHZUZoUk1pMTNRMUVTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMU1RWEZwTkZCWExWZHJTbVJSWW5OTU1EWk9Za05CZW5sYVRVSjMiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIDgwLzIwIHJ1bGUgZm9yIFNFTz8iLCJsayI6IkdoNTNhR0YwSUdseklIUm9aU0E0TUNBeU1DQnlkV3hsSUdadmNpQnpaVzgiLCJicyI6ImMxV09zUXJDTUJSRmNYMlRrOVlnOW9JZllJbUx1R1FRUlNjSEI4R3RhaVRGMmtoU0NmMF9mOEtfTVFrbzdmU0djOTdsa0tCMHF4MnVXbG9jMW5zNGJlNnd0WHppM01Rci1KZ3g1UlVyZGFTMmcybEQ2VkhsTlFxTFdra3NzaG5QWUY2bHhFMmJNQ21TejRtRFRWekhRdHZ5MHpTbjRTcXZzUE1wTVVSWGVEVFFyaEk4WVlPTFIwVkFvZUtQYUVtalRyMlJlVmsyTVZNazd5bG5MRkVfSGo1YnZOXzdBZyIsImlkIjoiZmNfVXRTTWFmV2VKTXlid2JrUHk2amM0QXdfMSJ9"
+    },
+    {
+      "question": "Can I do SEO on my own?",
+      "type": "featured_snippet",
+      "next_page_token": "eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVRSQ1FXVkJlV3Q1WW1oMWF6QlNVQzFSVGtOMlQxODBTWGxFVTJsWE1qWTViRzVLU0c4dFgyaDRTVXAyTUVWNlNHWkZRa2syVVUxSGNWZHVVVXRVY0haTU9XNVRTbXA0V1MxUmVYSkpNMEpTVUdOQlJsVjZVazAzU0d4R1JUUlZNVGxyYlVwaU1XcG9XVEpCUWxwcGVuZHpjell0ZERSb1QyRjBYemQxWm5reVpIZGFSa1VTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMUxlVVV4VjA0MlZFeDZNMDl6VjFsb2VVMDFSMnRFZDFSc1NEUlIiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IkNhbiBJIGRvIFNFTyBvbiBteSBvd24/IiwibGsiOiJHaFpqWVc0Z2FTQmtieUJ6Wlc4Z2IyNGdiWGtnYjNkdSIsImJzIjoiYzFXT3NRckNNQlJGY1gyVGs5WWc5b0lmWUltTHVHUVFSU2NIQjhHdGFpVEYya2hTQ2YwX2Y4S19NUWtvN2ZTR2M5N2xrS0IwcXgydVdsb2MxbnM0YmU2d3RYemkzTVFyLUpneDVSVXJkYVMyZzJsRDZWSGxOUXFMV2trc3NoblBZRjZseEUyYk1DbVN6NG1EVFZ6SFF0dnkwelNuNFNxdnNQTXBNVVJYZURUUXJoSThZWU9MUjBWQW9lS1BhRW1qVHIyUmVWazJNVk1rN3lsbkxGRV9IajVidk5fN0FnIiwiaWQiOiJmY19VdFNNYWZXZUpNeWJ3YmtQeTZqYzRBd18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVRSQ1FXVkJlV3Q1WW1oMWF6QlNVQzFSVGtOMlQxODBTWGxFVTJsWE1qWTViRzVLU0c4dFgyaDRTVXAyTUVWNlNHWkZRa2syVVUxSGNWZHVVVXRVY0haTU9XNVRTbXA0V1MxUmVYSkpNMEpTVUdOQlJsVjZVazAzU0d4R1JUUlZNVGxyYlVwaU1XcG9XVEpCUWxwcGVuZHpjell0ZERSb1QyRjBYemQxWm5reVpIZGFSa1VTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMUxlVVV4VjA0MlZFeDZNMDl6VjFsb2VVMDFSMnRFZDFSc1NEUlIiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IkNhbiBJIGRvIFNFTyBvbiBteSBvd24%2FIiwibGsiOiJHaFpqWVc0Z2FTQmtieUJ6Wlc4Z2IyNGdiWGtnYjNkdSIsImJzIjoiYzFXT3NRckNNQlJGY1gyVGs5WWc5b0lmWUltTHVHUVFSU2NIQjhHdGFpVEYya2hTQ2YwX2Y4S19NUWtvN2ZTR2M5N2xrS0IwcXgydVdsb2MxbnM0YmU2d3RYemkzTVFyLUpneDVSVXJkYVMyZzJsRDZWSGxOUXFMV2trc3NoblBZRjZseEUyYk1DbVN6NG1EVFZ6SFF0dnkwelNuNFNxdnNQTXBNVVJYZURUUXJoSThZWU9MUjBWQW9lS1BhRW1qVHIyUmVWazJNVk1rN3lsbkxGRV9IajVidk5fN0FnIiwiaWQiOiJmY19VdFNNYWZXZUpNeWJ3YmtQeTZqYzRBd18yIn0%3D"
+    },
+    {
+      "question": "How does SEO really work?",
+      "type": "featured_snippet",
+      "snippet": "On-page SEO strategy focuses on optimizing the content hosted on your own website, so things like your title tags, page content, site speed and more. To optimize this content, you need to understand the relevant keywords your audience is looking for and use that as a guide to build your site content.",
+      "title": "How Does SEO Work? 9 Elements for Beginners to Know",
+      "link": "https://pce.sandiego.edu/how-does-seo-work-9-elements-for-beginners-to-know/#:~:text=On%2Dpage%20SEO%20strategy%20focuses,to%20build%20your%20site%20content.",
+      "displayed_link": "https://pce.sandiego.edu › Blog",
+      "next_page_token": "eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVdsdll6QnNXSFY0VDNaNU1FY3dlbHBsU1c5VE5tRkVkMHB0WTNGb1dGOXBPR3BaVm05VVVraFNObU5EVVd0bmVFdDJUV0ZZTlUxalNXODBTMkpGWVhJd2FEZE1SM0JTY2xSU00wVlRSV2xFV0c1ZlVXZEVXa0prVmxGemVFdHdOemxOV1dWaExVOUJiRTkzYWpKc1VVODNRVXhxV21FelRETmFRMjFHZUZoUk1pMTNRMUVTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMU1RWEZwTkZCWExWZHJTbVJSWW5OTU1EWk9Za05CZW5sYVRVSjMiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IkhvdyBkb2VzIFNFTyByZWFsbHkgd29yaz8iLCJsayI6IkdoaG9iM2NnWkc5bGN5QnpaVzhnY21WaGJHeDVJSGR2Y21zIiwiYnMiOiJjMVdPc1FyQ01CUkZjWDJUazlZZzlvSWZZSW1MdUdRUVJTY0hCOEd0YWlURjJraFNDZjBfZjhLX01Ra283ZlNHYzk3bGtLQjBxeDJ1V2xvYzFuczRiZTZ3dFh6aTNNUXItSmd4NVJVcmRhUzJnMmxENlZIbE5RcUxXa2tzc2huUFlGNmx4RTJiTUNtU3o0bURUVnpIUXR2eTB6U240U3F2c1BNcE1VUlhlRFRRcmhJOFlZT0xSMFZBb2VLUGFFbWpUcjJSZVZrMk1WTWs3eWxuTEZFX0hqNWJ2Tl83QWciLCJpZCI6ImZjX1V0U01hZldlSk15Yndia1B5NmpjNEF3XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiI2NzYxIiwiZmMiOiJFc3dCQ293QlFVMXVNeTE1VVdsdll6QnNXSFY0VDNaNU1FY3dlbHBsU1c5VE5tRkVkMHB0WTNGb1dGOXBPR3BaVm05VVVraFNObU5EVVd0bmVFdDJUV0ZZTlUxalNXODBTMkpGWVhJd2FEZE1SM0JTY2xSU00wVlRSV2xFV0c1ZlVXZEVXa0prVmxGemVFdHdOemxOV1dWaExVOUJiRTkzYWpKc1VVODNRVXhxV21FelRETmFRMjFHZUZoUk1pMTNRMUVTRjFWMFUwMWhabGRsU2sxNVluZGlhMUI1Tm1wak5FRjNHaUpCU2t0TVJtMU1RWEZwTkZCWExWZHJTbVJSWW5OTU1EWk9Za05CZW5sYVRVSjMiLCJmY3YiOiIzIiwiZWkiOiJVdFNNYWZXZUpNeWJ3YmtQeTZqYzRBdyIsInFjIjoiQ2hGb2IzY2daRzlsY3lCelpXOGdkMjl5YXhBQWZiUlVJajgiLCJxdWVzdGlvbiI6IkhvdyBkb2VzIFNFTyByZWFsbHkgd29yaz8iLCJsayI6IkdoaG9iM2NnWkc5bGN5QnpaVzhnY21WaGJHeDVJSGR2Y21zIiwiYnMiOiJjMVdPc1FyQ01CUkZjWDJUazlZZzlvSWZZSW1MdUdRUVJTY0hCOEd0YWlURjJraFNDZjBfZjhLX01Ra283ZlNHYzk3bGtLQjBxeDJ1V2xvYzFuczRiZTZ3dFh6aTNNUXItSmd4NVJVcmRhUzJnMmxENlZIbE5RcUxXa2tzc2huUFlGNmx4RTJiTUNtU3o0bURUVnpIUXR2eTB6U240U3F2c1BNcE1VUlhlRFRRcmhJOFlZT0xSMFZBb2VLUGFFbWpUcjJSZVZrMk1WTWs3eWxuTEZFX0hqNWJ2Tl83QWciLCJpZCI6ImZjX1V0U01hZldlSk15Yndia1B5NmpjNEF3XzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "SEO (Search Engine Optimization) works by optimizing a website's content, technical structure, and authority to rank higher in search engine results, increasing organic traffic. It involves three main pillars—on-page (keywords/content), off-page (backlinks), and technical (speed/mobile-friendliness)—to help search bots crawl, index, and rank pages for user queries.",
+        "reference_indexes": [
+          2,
+          5,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "This video explains the basics of how SEO works:00:59Flux AcademyYouTube • Jun 20, 2021",
+        "snippet_links": [
+          {
+            "text": "Flux AcademyYouTube • Jun 20, 2021",
+            "link": "https://www.youtube.com/shorts/l8jj5ZXclW0"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Mechanisms of How SEO Works:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Crawling & Indexing: Search engines use bots to crawl the web, discovering new pages and adding them to a massive database called an index."
+          },
+          {
+            "snippet": "Ranking Factors: Over 200+ signals determine ranking, including, but not limited to, keyword relevance, site speed, and user experience."
+          },
+          {
+            "snippet": "Search Intent: Successful SEO aligns content with what the user is looking for (informational, navigational, or transactional)."
+          },
+          {
+            "snippet": "The Three Pillars of SEO:",
+            "list": [
+              {
+                "snippet": "On-Page SEO: Optimizing individual pages with relevant keywords, meta descriptions, and quality content."
+              },
+              {
+                "snippet": "Off-Page SEO: Building site authority and reputation through backlinks from other reputable websites."
+              },
+              {
+                "snippet": "Technical SEO: Improving backend structure, such as site speed, mobile-friendliness, and site architecture, to help bots crawl efficiently."
+              }
+            ]
+          }
+        ],
+        "reference_indexes": [
+          1,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Why SEO Matters:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Organic Traffic: It drives unpaid traffic, reducing reliance on paid ads."
+          },
+          {
+            "snippet": "Credibility: High-ranking, relevant sites are trusted more by users."
+          },
+          {
+            "snippet": "Long-Term Results: Consistent, ethical, and tested SEO strategies can yield lasting, high-impact traffic."
+          }
+        ],
+        "reference_indexes": [
+          2,
+          0,
+          4,
+          6
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "What Is SEO and How Does it Work? - Digital Marketing Institute",
+        "link": "https://digitalmarketinginstitute.com/blog/what-is-seo",
+        "snippet": "There are more than 200 ranking signals that search engines use to sort and rank content, and they all fit under the three pillars...",
+        "source": "Digital Marketing Institute",
+        "index": 0
+      },
+      {
+        "title": "SEO Basics: What is SEO and Why is it Important? [SEO Course by Ahrefs]",
+        "link": "https://www.youtube.com/watch?v=btwC4zmewss",
+        "snippet": "Crawling and indexation are the processes that enable Google to discover web pages and build its search index. Google utilizes cra...",
+        "source": "YouTube",
+        "index": 1
+      },
+      {
+        "title": "What Is SEO? Search Engine Optimization Best Practices - Moz",
+        "link": "https://moz.com/learn/seo/what-is-seo",
+        "snippet": "Updated by Chima Mmeje — April 14, 2025. What is SEO and how does it work? SEO stands for search engine optimization. It is the pr...",
+        "source": "moz.com",
+        "index": 2
+      },
+      {
+        "title": "How Does SEO Work? 9 Elements for Beginners to Know",
+        "link": "https://pce.sandiego.edu/how-does-seo-work-9-elements-for-beginners-to-know/",
+        "snippet": "Understand user intent: Craft your content with the understanding of the searcher's end goal so you can help them accomplish their...",
+        "source": "University of San Diego Professional & Continuing Ed",
+        "index": 3
+      },
+      {
+        "title": "How Does SEO Work? - Search Engine Journal",
+        "link": "https://www.searchenginejournal.com/seo/how-seo-works/",
+        "snippet": "Test, Test, And Test Again. SEO is about determining what works for your site in your industry based on your unique landscape. The...",
+        "source": "Search Engine Journal",
+        "index": 4
+      },
+      {
+        "title": "What Is SEO? An Intro to Search Engine Optimization - Semrush",
+        "link": "https://www.semrush.com/blog/what-is-seo/",
+        "snippet": "How Do Search Engines Work? Search engines work by crawling, indexing, and ranking content on the internet. Here's what each proce...",
+        "source": "Semrush",
+        "index": 5
+      },
+      {
+        "title": "The Pareto Principle of SEO | Intergrowth®",
+        "link": "https://intergrowth.com/seo/pareto-principle/#:~:text=The%20Pareto%20Principle%20of%20SEO%20(or%2080/20,opportunities%20to%20scale%20organic%20traffic%20and%20revenue.",
+        "snippet": "The Pareto Principle of SEO (or 80/20 rule of SEO) is the concept that 20% of efforts drive 80% of results. It helps emerging bran...",
+        "source": "intergrowth.com",
+        "index": 6
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Search Engine Optimization (SEO) Starter Guide",
+      "link": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developers.google.com/search/docs/fundamentals/seo-starter-guide&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQFnoECBgQAQ",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "favicon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2E1NqGht6bBiS9UZz2VOThA.png",
+      "snippet": "SEO—short for search engine optimization—is about helping search engines understand your content, and helping users find your site and make a decision about ...",
+      "snippet_highlighted_words": [
+        "SEO"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SEO—short for search engine optimization—is about helping search engines understand your content, and helping users find your site and make a decision about ...",
+          "source_info_link": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "icon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2Nwq0uhsgH-rLwM__ZTxYSYgRqVBmFoLEoZTX5H-auQU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developers.google.com/search/docs/fundamentals/seo-starter-guide&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Ffundamentals%2Fseo-starter-guide",
+      "source": "Google for Developers"
+    },
+    {
+      "position": 2,
+      "title": "What Is SEO and How Does it Work?",
+      "link": "https://digitalmarketinginstitute.com/blog/what-is-seo",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://digitalmarketinginstitute.com/blog/what-is-seo&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQFnoECBkQAQ",
+      "displayed_link": "https://digitalmarketinginstitute.com › blog › what-is-seo",
+      "favicon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2IjdXafgCKlCyZXdcfv3Q6o.png",
+      "date": "Apr 28, 2025",
+      "snippet": "SEO stands for 'Search Engine Optimization', which is the process of getting traffic from free, organic, editorial, or natural search results in search engines.",
+      "snippet_highlighted_words": [
+        "SEO"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SEO stands for 'Search Engine Optimization', which is the process of getting traffic from free, organic, editorial, or natural search results in search engines.",
+          "source_info_link": "https://digitalmarketinginstitute.com/blog/what-is-seo",
+          "icon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2FN4krRTng-Yo_JmJatekTwrlwSEk0iLwDeACB6IPxXr.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://digitalmarketinginstitute.com/blog/what-is-seo&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdigitalmarketinginstitute.com%2Fblog%2Fwhat-is-seo",
+      "source": "Digital Marketing Institute"
+    },
+    {
+      "position": 3,
+      "title": "Can you eli5 what is seo is, what it does, and how its ...",
+      "link": "https://www.reddit.com/r/webdev/comments/1b3wowf/can_you_eli5_what_is_seo_is_what_it_does_and_how/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/webdev/comments/1b3wowf/can_you_eli5_what_is_seo_is_what_it_does_and_how/&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQFnoECFAQAQ",
+      "displayed_link": "70+ comments · 1 year ago",
+      "favicon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2G-536fmd8Y6s4Pr4WO9Fco.png",
+      "snippet": "SEO, or Search Engine Optimization, is the process of optimizing your website to rank higher in search engine results pages (SERPs) organically.",
+      "snippet_highlighted_words": [
+        "SEO"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "ELI5: How does SEO work? Either paid for or free ...",
+            "link": "https://www.reddit.com/r/explainlikeimfive/comments/198ydkk/eli5_how_does_seo_work_either_paid_for_or_free/",
+            "answer_count": 6,
+            "date": "Jan 18, 2024"
+          },
+          {
+            "title": "How does Google SEO work? - Reddit",
+            "link": "https://www.reddit.com/r/SEO/comments/1bcrju7/how_does_google_seo_work/",
+            "answer_count": 4,
+            "date": "Mar 12, 2024"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "SEO, or Search Engine Optimization, is the process of optimizing your website to rank higher in search engine results pages (SERPs) organically.",
+          "source_info_link": "https://www.reddit.com/r/webdev/comments/1b3wowf/can_you_eli5_what_is_seo_is_what_it_does_and_how/",
+          "icon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2FuB66MpV63ELYX-f3Nhf3bWM1JmcUSRjzkwp6wED0ci.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/webdev/comments/1b3wowf/can_you_eli5_what_is_seo_is_what_it_does_and_how/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fwebdev%2Fcomments%2F1b3wowf%2Fcan_you_eli5_what_is_seo_is_what_it_does_and_how%2F",
+      "source": "Reddit · r/webdev"
+    },
+    {
+      "position": 4,
+      "title": "How Does SEO Work? 9 Elements for Beginners to Know",
+      "link": "https://pce.sandiego.edu/how-does-seo-work-9-elements-for-beginners-to-know/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pce.sandiego.edu/how-does-seo-work-9-elements-for-beginners-to-know/&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQFnoECEEQAQ",
+      "displayed_link": "https://pce.sandiego.edu › Blog",
+      "favicon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2NdMKTM_oYTA5z9V-Ix7nd8.png",
+      "snippet": "SEO utilizes things like keywords, internal and external links, and optimized content to help search engines find content and rank websites higher on search ...",
+      "snippet_highlighted_words": [
+        "SEO utilizes things like keywords, internal and external links, and optimized content"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SEO utilizes things like keywords, internal and external links, and optimized content to help search engines find content and rank websites higher on search ...",
+          "source_info_link": "https://pce.sandiego.edu/how-does-seo-work-9-elements-for-beginners-to-know/",
+          "icon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2Om3Atsx6pqggL6ZDqpUsrpXAwvxRBv1rVHuTp0jOfHO.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://pce.sandiego.edu/how-does-seo-work-9-elements-for-beginners-to-know/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpce.sandiego.edu%2Fhow-does-seo-work-9-elements-for-beginners-to-know%2F",
+      "source": "University of San Diego Professional & Continuing Ed"
+    },
+    {
+      "position": 5,
+      "title": "What Is SEO: How Does It Work, What's Included and ...",
+      "link": "https://thriveagency.com/what-is-seo/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://thriveagency.com/what-is-seo/&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQFnoECEAQAQ",
+      "displayed_link": "https://thriveagency.com › what-is-seo",
+      "favicon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2L90keh7lqzqo3qge5FKtYg.png",
+      "snippet": "Search engine optimization (SEO) is the process of driving traffic to your website from free, organic search results.",
+      "snippet_highlighted_words": [
+        "Search engine optimization (SEO"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Search engine optimization (SEO) is the process of driving traffic to your website from free, organic search results.",
+          "source_info_link": "https://thriveagency.com/what-is-seo/",
+          "icon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2HZ9uglxkcdLasSxb_vENGCYNtCLvLs-0c4kEkjb-IsD.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://thriveagency.com/what-is-seo/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fthriveagency.com%2Fwhat-is-seo%2F",
+      "source": "Thrive Internet Marketing Agency"
+    },
+    {
+      "position": 6,
+      "title": "Search engine optimization",
+      "link": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Search_engine_optimization&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQFnoECEIQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Search_engine_optimi...",
+      "favicon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2LeBZMjfPKrtDovkdwwD4_U.png",
+      "snippet": "Search engine optimization (SEO) is the practice of improving the visibility and performance of websites and web pages in search engine results pages (SERPs).",
+      "snippet_highlighted_words": [
+        "improving the visibility and performance of websites and web pages"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Search engine optimization (SEO) is the practice of improving the visibility and performance of websites and web pages in search engine results pages (SERPs).",
+          "source_info_link": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+          "icon": "https://serpapi.com/searches/698cd4518ffd7bb47a3b6c38/images/RDooBRt7soXsInyLQvay2GigVcqrtSMTJEPqjju7W4RcIdnnOHVBHIIaup45Rhy4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Search_engine_optimization&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FSearch_engine_optimization",
+      "source": "Wikipedia"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "gab1930s",
+      "source": "Medium",
+      "extensions": [
+        "50+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhlpvvw8wQoJxxJHbZCZsWlVb5m1lrArJ3PVwf0HrPmmlWgvIWe2UorOibJv1qbfL_OIC552h3wKxRfqkWc8jQwCABUlC7TH7xyVlfZbQv_mkeMp0&usqp=CAI&s&ec=121528441"
+      ],
+      "title": "The SEO Algorithms (Search Engine Optimization) | by gab1930s | Feb, 2026",
+      "link": "https://medium.com/@lovefoods_54026/the-seo-algorithms-search-engine-optimization-6b286501ee2d",
+      "date": "6 days ago"
+    },
+    {
+      "author": "Learn From Top Rated Freelancer",
+      "author_description": "SEO expert",
+      "source": "YouTube",
+      "duration": "22:46",
+      "extensions": [
+        "4.4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/vt_2VUhRDrk/hqdefault.jpg"
+      ],
+      "title": "Search Intent Explained | The Most Important SEO Concept | SEO Course (Part 05)",
+      "link": "https://www.youtube.com/watch?v=vt_2VUhRDrk",
+      "date": "3 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQrJWQVq7wzMW3Tdw3-YLyms8NLguRHolhpI-yJxbCjADwtdMETfvUrWH2Zh9-JzLOnFBt3aQO--BCxpLtDvIucg14&ec=121528441"
+    },
+    {
+      "author": "Exposure Ninja",
+      "author_description": "Search marketing agency",
+      "source": "YouTube",
+      "duration": "15:47",
+      "extensions": [
+        "7.5K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/52PdGqnfgo0/hqdefault.jpg"
+      ],
+      "title": "The Truth About SEO in 2026",
+      "link": "https://www.youtube.com/watch?v=52PdGqnfgo0",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Garrett Lindsay",
+      "author_description": "Gaming & tech content creator",
+      "source": "YouTube",
+      "duration": "0:41",
+      "extensions": [
+        "1.2K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/H2j0nLeFrUk/hqdefault.jpg"
+      ],
+      "title": "What Is SEO? Search Engine Optimisation Explained",
+      "link": "https://www.youtube.com/shorts/H2j0nLeFrUk",
+      "date": "2 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQKgFTwZwgVyhGvco6Vc657P4m9rcFva_pq6xm83l7FFQ&ec=121528441"
+    },
+    {
+      "author": "Umer Faheem SEO Consultant",
+      "author_description": "SEO consultant",
+      "source": "YouTube",
+      "duration": "1:32",
+      "extensions": [
+        "20+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/uucC0ORHhR8/hqdefault.jpg"
+      ],
+      "title": "What is SEO? SEO is an Approach | How to Generate Leads with SEO? SEO is a Mindset",
+      "link": "https://www.youtube.com/shorts/uucC0ORHhR8",
+      "date": "1 week ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRZybGGhu-jHdsTevNhkI3fDMvAcwNHoSQhuCaV72azzg&ec=121528441"
+    },
+    {
+      "author": "Minara Jahan",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDBaGzZTrdNrDPFwYLGJcKPRD1NXMhS2dEbNQ03hnJita9ow0hj6azGBa3AY2c5zmU_SPobB8p34Phd4QLGSOFUpmmDPPFwjCDiYRXDHNmwIedwcU&usqp=CAI&s&ec=121528441"
+      ],
+      "title": "How Google Actually Works (and What That Means for Your Blog’s SEO)",
+      "link": "https://medium.com/ai-blogging-by-minarajahan/how-google-actually-works-and-what-that-means-for-your-blogs-seo-455864200873",
+      "date": "Dec 1, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "How does seo work reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+seo+work+reddit&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+seo+work+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "How does seo work with examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+seo+work+with+examples&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+seo+work+with+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "How does seo work in business",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+seo+work+in+business&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+seo+work+in+business"
+    },
+    {
+      "block_position": 1,
+      "query": "How does seo work pdf",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+seo+work+pdf&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+seo+work+pdf"
+    },
+    {
+      "block_position": 1,
+      "query": "What is SEO in digital marketing",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+SEO+in+digital+marketing&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+SEO+in+digital+marketing"
+    },
+    {
+      "block_position": 1,
+      "query": "How to do SEO for website step by-step",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+to+do+SEO+for+website+step+by-step&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+to+do+SEO+for+website+step+by-step"
+    },
+    {
+      "block_position": 1,
+      "query": "How does SEO work on Google",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+SEO+work+on+Google&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work+on+Google"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine optimization example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Search+engine+optimization+example&sa=X&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Search+engine+optimization+example"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "ELI5: How does SEO work? Either paid for or free?",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/198ydkk/eli5_how_does_seo_work_either_paid_for_or_free/",
+      "date": "2 years ago",
+      "extensions": [
+        "r/explainlikeimfive",
+        "6 comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "SEO is Search Engine Optimization . It's tactics and techniques to get your site to rank more highly in search results on Google and other ...",
+          "link": "https://www.reddit.com/r/explainlikeimfive/comments/198ydkk/eli5_how_does_seo_work_either_paid_for_or_free/"
+        }
+      ]
+    },
+    {
+      "title": "What SEO is and how it works – how can you learn more?",
+      "link": "https://www.quora.com/What-SEO-is-and-how-it-works-how-can-you-learn-more",
+      "date": "5 months ago",
+      "extensions": [
+        "1 answer"
+      ],
+      "source": "Quora",
+      "answers": [
+        {
+          "snippet": "No need to waste your money an institute if you really want to knowledge about current ...",
+          "link": "https://www.quora.com/What-SEO-is-and-how-it-works-how-can-you-learn-more?top_ans=19514814",
+          "extensions": [
+            "Top answer",
+            "103 votes",
+            "9 years ago"
+          ]
+        },
+        {
+          "snippet": "Search Engine Optimization (SEO) world is fast-moving and hence, learning SEO for the present ...",
+          "link": "https://www.quora.com/What-SEO-is-and-how-it-works-how-can-you-learn-more?top_ans=249295221",
+          "extensions": [
+            "69 votes",
+            "5 years ago"
+          ]
+        },
+        {
+          "snippet": "Start right from the horse's mouth: Google * Google SEO Starter Guide: http://www.google.com/webmas ...",
+          "link": "https://www.quora.com/What-SEO-is-and-how-it-works-how-can-you-learn-more?top_ans=333706",
+          "extensions": [
+            "44 votes",
+            "15 years ago"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How does SEO work exactly, and how can you make the most of it?",
+      "link": "https://www.quora.com/How-does-SEO-work-exactly-and-how-can-you-make-the-most-of-it",
+      "date": "2 years ago",
+      "extensions": [
+        "4 answers"
+      ],
+      "source": "Quora",
+      "answers": [
+        {
+          "snippet": "The SEO Services have acquired big popularity in almost all parts of the globe. It is ...",
+          "link": "https://www.quora.com/How-does-SEO-work-exactly-and-how-can-you-make-the-most-of-it?top_ans=64376941",
+          "extensions": [
+            "Top answer",
+            "76 votes",
+            "8 years ago"
+          ]
+        },
+        {
+          "snippet": "How Search Engine Optimization Works * Search engines spiders crawl the web * They are brought ...",
+          "link": "https://www.quora.com/How-does-SEO-work-exactly-and-how-can-you-make-the-most-of-it?top_ans=217478926",
+          "extensions": [
+            "34 votes",
+            "5 years ago"
+          ]
+        },
+        {
+          "snippet": "This is an important question and needs to be always answered with context. Does SEO work? ...",
+          "link": "https://www.quora.com/How-does-SEO-work-exactly-and-how-can-you-make-the-most-of-it?top_ans=74964632",
+          "extensions": [
+            "28 votes",
+            "7 years ago"
+          ]
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=10&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=10&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=20&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=30&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=40&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=50&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=60&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=70&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=80&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=How+does+SEO+work?&sca_esv=5b6dfac1f9c325dc&ei=UtSMafWeJMybwbkPy6jc4Aw&start=90&sa=N&sstk=Af77f_ccauYa-tg5Gnng0ClrK6gl7a46y2noUfjPAEm_MdGnHNhk74nyjXoqYkUfH5xYY8ubdx6v4EpAR7Fz8RMa3A-3NH0ntAHKkw&ved=2ahUKEwj1j6WWktKSAxXMTTABHUsUF8wQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SEO+work%3F&start=90"
+    }
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "search_metadata": {
+    "id": "698cd50a9f8abc750aa22726",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/dlsFdFV1GOHQrztXZPBirg/698cd50a9f8abc750aa22726.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/dlsFdFV1GOHQrztXZPBirg/698cd50a9f8abc750aa22726.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:18 UTC",
+    "processed_at": "2026-02-11 19:14:18 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&oq=Recent+AI+regulation+news+EU&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/dlsFdFV1GOHQrztXZPBirg/698cd50a9f8abc750aa22726.html",
+    "total_time_taken": 2.9
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent AI regulation news EU",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent AI regulation news EU",
+    "total_results": 543000000,
+    "time_taken_displayed": 0.74,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Global AI Regulation 2026: US, China, India, EU Policies ...",
+      "link": "https://www.youtube.com/watch?v=ceg4iHBWsok",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm7SqIQDCSZHS4FsUgFi8kky0osiG6iEu2w1BXe7Nhum9DdqC-nVs1Xg&s",
+      "channel": "DD India",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Will AI laws protect us? EU AI Act explained",
+      "link": "https://www.dw.com/en/will-ai-laws-protect-us-eu-ai-act-explained/video-75817705",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS43BvNfcZEivEanlbPBMpUMXpkrejO4pVhzerWHMSWose2riwp02TB5A&s",
+      "channel": "DW.com",
+      "platform": "DW.com"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the new AI law in the EU?",
+      "type": "featured_snippet",
+      "snippet": "In April 2021, the European Commission proposed the first EU artificial intelligence law, establishing a risk-based AI classification system. AI systems that can be used in different applications are analysed and classified according to the risk they pose to users.",
+      "title": "EU AI Act: first regulation on artificial intelligence | Topics",
+      "date": "Feb 19, 2025",
+      "link": "https://www.europarl.europa.eu/topics/en/article/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence#:~:text=In%20April%202021%2C%20the%20European,risk%20they%20pose%20to%20users.",
+      "displayed_link": "https://www.europarl.europa.eu › topics › article › eu-ai-...",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/KhTLXZgA2gCO5aQLL2L90-cGzL0r7rQ-zYaLbINdwT8.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBuZXcgQUkgbGF3IGluIHRoZSBFVT8iLCJsayI6IkdnMXVaWGNnWVdrZ1pYVWdiR0YzIiwiYnMiOiJjMldPelFxQ1VCQ0ZpUmJCaGFoZDVtcXNJRnBaRjZLbENQMEpiYU5sakRtbUVCYmVLLUt1Ui1nQmVxUWVxdXRQSmJTZDg1MXZEbHN3NHhDZ2hGQ0FEQWdpU3NGMjRJSXBoRkZ4V2UwdDdkN2lIYjJkWnhnQ0pYbk1kbXl3UlZFaHB1cllKd2t1VVFRM0ZJSTh5RWhhMm12RGg3b1JWS0NxS2dILWcyekpSdlVaSE96a25BZ0pmTXJueWctbDM5S2VNOTdYZXh5d0ZuLXQ3TWhNNXpPcHFvQl9qZDNRODlRNzlDWEZzQ1kzVGpET2lxNmxQWnA4b285X3cwcklyME1fUmJmeEJnIiwiaWQiOiJmY19ETldNYWJDUEFaemwycm9QdHBxZjhRRV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBuZXcgQUkgbGF3IGluIHRoZSBFVT8iLCJsayI6IkdnMXVaWGNnWVdrZ1pYVWdiR0YzIiwiYnMiOiJjMldPelFxQ1VCQ0ZpUmJCaGFoZDVtcXNJRnBaRjZLbENQMEpiYU5sakRtbUVCYmVLLUt1Ui1nQmVxUWVxdXRQSmJTZDg1MXZEbHN3NHhDZ2hGQ0FEQWdpU3NGMjRJSXBoRkZ4V2UwdDdkN2lIYjJkWnhnQ0pYbk1kbXl3UlZFaHB1cllKd2t1VVFRM0ZJSTh5RWhhMm12RGg3b1JWS0NxS2dILWcyekpSdlVaSE96a25BZ0pmTXJueWctbDM5S2VNOTdYZXh5d0ZuLXQ3TWhNNXpPcHFvQl9qZDNRODlRNzlDWEZzQ1kzVGpET2lxNmxQWnA4b285X3cwcklyME1fUmJmeEJnIiwiaWQiOiJmY19ETldNYWJDUEFaemwycm9QdHBxZjhRRV8yIn0%3D"
+    },
+    {
+      "question": "Has the EU/AI Act been passed yet?",
+      "type": "featured_snippet",
+      "snippet": "On 9 December 2023, after three days of \"marathon\" talks, the EU Council and Parliament concluded an agreement. The law was passed in the European Parliament on 13 March 2024, when MEPs adopted the final text in plenary session by a vote of 523 for, 46 against, and 49 abstaining.",
+      "title": "Artificial Intelligence Act - Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act#:~:text=On%209%20December%202023%2C%20after,46%20against%2C%20and%2049%20abstaining.",
+      "displayed_link": "https://en.wikipedia.org › wiki › Artificial_Intelligence_...",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/KhTLXZgA2gCO5aQLL2L90zNPc6Jw5F07F7wFXH8jeX4.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJIYXMgdGhlIEVVL0FJIEFjdCBiZWVuIHBhc3NlZCB5ZXQ/IiwibGsiOiJHaUZvWVhNZ2RHaGxJR1YxSUdGcElHRmpkQ0JpWldWdUlIQmhjM05sWkNCNVpYUSIsImJzIjoiYzJXT3pRcUNVQkNGaVJiQmhhaGQ1bXFzSUZwWkY2S2xDUDBKYmFObGpEbW1FQmJlSy1LdVItZ0JlcVFlcXV0UEpiU2Q4NTF2RGxzdzR4Q2doRkNBREFnaVNzRjI0SUlwaEZGeFdlMHQ3ZDdpSGIyZFp4Z0NKWG5NZG15d1JWRWhwdXJZSndrdVVRUTNGSUk4eUVoYTJtdkRoN29SVktDcUtnSC1nMnpKUnZVWkhPemtuQWdKZk1ybnlnLWwzOUtlTTk3WGV4eXdGbi10N01oTTV6T3Bxb0JfamQzUTg5UTc5Q1hGc0NZM1RqRE9pcTZsUFpwOG9vOV93MHJJcjBNX1JiZnhCZyIsImlkIjoiZmNfRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUVfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJIYXMgdGhlIEVVL0FJIEFjdCBiZWVuIHBhc3NlZCB5ZXQ%2FIiwibGsiOiJHaUZvWVhNZ2RHaGxJR1YxSUdGcElHRmpkQ0JpWldWdUlIQmhjM05sWkNCNVpYUSIsImJzIjoiYzJXT3pRcUNVQkNGaVJiQmhhaGQ1bXFzSUZwWkY2S2xDUDBKYmFObGpEbW1FQmJlSy1LdVItZ0JlcVFlcXV0UEpiU2Q4NTF2RGxzdzR4Q2doRkNBREFnaVNzRjI0SUlwaEZGeFdlMHQ3ZDdpSGIyZFp4Z0NKWG5NZG15d1JWRWhwdXJZSndrdVVRUTNGSUk4eUVoYTJtdkRoN29SVktDcUtnSC1nMnpKUnZVWkhPemtuQWdKZk1ybnlnLWwzOUtlTTk3WGV4eXdGbi10N01oTTV6T3Bxb0JfamQzUTg5UTc5Q1hGc0NZM1RqRE9pcTZsUFpwOG9vOV93MHJJcjBNX1JiZnhCZyIsImlkIjoiZmNfRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUVfMiJ9"
+    },
+    {
+      "question": "What is the 2 August 2025 EU AI Act?",
+      "type": "featured_snippet",
+      "snippet": "General-purpose AI Obligations Under the EU AI Act Kick in From 2 August 2025. 2 August 2025 was an important deadline under the EU AI Act: obligations for providers of general-purpose AI (GPAI) models entered into force, provided the model is placed on the market on or after this date.",
+      "title": "General-purpose AI Obligations Under the EU AI Act Kick in From 2 ...",
+      "date": "Aug 6, 2025",
+      "link": "https://www.bakermckenzie.com/en/insight/publications/2025/08/general-purpose-ai-obligations#:~:text=06%20August%202025-,General%2Dpurpose%20AI%20Obligations%20Under%20the%20EU%20AI%20Act,in%20From%202%20August%202025&text=2%20August%202025%20was%20an,on%20or%20after%20this%20date.",
+      "displayed_link": "https://www.bakermckenzie.com › publications › 2025/08",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/KhTLXZgA2gCO5aQLL2L90xNiFQuc3dqywyZFOsMNwLk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSAyIEF1Z3VzdCAyMDI1IEVVIEFJIEFjdD8iLCJsayI6IkdoY3lJR0YxWjNWemRDQXlNREkxSUdWMUlHRnBJR0ZqZEEiLCJicyI6ImMyV096UXFDVUJDRmlSYkJoYWhkNW1xc0lGcFpGNktsQ1AwSmJhTmxqRG1tRUJiZUstS3VSLWdCZXFRZXF1dFBKYlNkODUxdkRsc3c0eENnaEZDQURBZ2lTc0YyNElJcGhGRnhXZTB0N2Q3aUhiMmRaeGdDSlhuTWRteXdSVkVocHVyWUp3a3VVUVEzRklJOHlFaGEybXZEaDdvUlZLQ3FLZ0gtZzJ6SlJ2VVpIT3prbkFnSmZNcm55Zy1sMzlLZU05N1hleHl3Rm4tdDdNaE01ek9wcW9CX2pkM1E4OVE3OUNYRnNDWTNUakRPaXE2bFBacDhvbzlfdzBySXIwTV9SYmZ4QmciLCJpZCI6ImZjX0ROV01hYkNQQVp6bDJyb1B0cHFmOFFFXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSAyIEF1Z3VzdCAyMDI1IEVVIEFJIEFjdD8iLCJsayI6IkdoY3lJR0YxWjNWemRDQXlNREkxSUdWMUlHRnBJR0ZqZEEiLCJicyI6ImMyV096UXFDVUJDRmlSYkJoYWhkNW1xc0lGcFpGNktsQ1AwSmJhTmxqRG1tRUJiZUstS3VSLWdCZXFRZXF1dFBKYlNkODUxdkRsc3c0eENnaEZDQURBZ2lTc0YyNElJcGhGRnhXZTB0N2Q3aUhiMmRaeGdDSlhuTWRteXdSVkVocHVyWUp3a3VVUVEzRklJOHlFaGEybXZEaDdvUlZLQ3FLZ0gtZzJ6SlJ2VVpIT3prbkFnSmZNcm55Zy1sMzlLZU05N1hleHl3Rm4tdDdNaE01ek9wcW9CX2pkM1E4OVE3OUNYRnNDWTNUakRPaXE2bFBacDhvbzlfdzBySXIwTV9SYmZ4QmciLCJpZCI6ImZjX0ROV01hYkNQQVp6bDJyb1B0cHFmOFFFXzIifQ%3D%3D"
+    },
+    {
+      "question": "Is the EU AI Act forbidden after February 2025?",
+      "type": "featured_snippet",
+      "snippet": "Article 5 of the AI Act prohibits the placing on the market, putting into service or use of certain AI systems for manipulative, exploitative and social control or surveillance practices that inherently violate fundamental rights and Union values. These prohibitions have been in place since 2 February 2025.",
+      "title": "Prohibited practices - Bundesnetzagentur",
+      "link": "https://www.bundesnetzagentur.de/EN/Areas/Digitalisation/AI/08_ProhibitedPractices/start.html#:~:text=Article%205%20of%20the%20AI,place%20since%202%20February%202025.",
+      "displayed_link": "https://www.bundesnetzagentur.de › Areas › AI › start",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/KhTLXZgA2gCO5aQLL2L903j2ktroAwEM-qpjfC6Df3g.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJJcyB0aGUgRVUgQUkgQWN0IGZvcmJpZGRlbiBhZnRlciBGZWJydWFyeSAyMDI1PyIsImxrIjoiR2lkbGRTQmhhU0JoWTNRZ1lXWjBaWElnWm1WaWNuVmhjbmtnTWpBeU5TQm1iM0ppYVdSa1pXNCIsImJzIjoiYzJXT3pRcUNVQkNGaVJiQmhhaGQ1bXFzSUZwWkY2S2xDUDBKYmFObGpEbW1FQmJlSy1LdVItZ0JlcVFlcXV0UEpiU2Q4NTF2RGxzdzR4Q2doRkNBREFnaVNzRjI0SUlwaEZGeFdlMHQ3ZDdpSGIyZFp4Z0NKWG5NZG15d1JWRWhwdXJZSndrdVVRUTNGSUk4eUVoYTJtdkRoN29SVktDcUtnSC1nMnpKUnZVWkhPemtuQWdKZk1ybnlnLWwzOUtlTTk3WGV4eXdGbi10N01oTTV6T3Bxb0JfamQzUTg5UTc5Q1hGc0NZM1RqRE9pcTZsUFpwOG9vOV93MHJJcjBNX1JiZnhCZyIsImlkIjoiZmNfRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUVfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVprUkJNRUpGVVdkV05rbHZhM05SYUdKNVFrSlVkVlZJZGpsck1VeHJZM2hMYlROQllqbDZRblZsZGpkSWRFNUpMVUo2UTFKMWQzY3lhMXBzYjBaeVUxQlJkV1ZRVEZSVlJYcHRRVFpIV21OTFZtRnhNRkpzY0VkSVp4SVhSRTVYVFdGaVExQkJXbnBzTW5KdlVIUndjV1k0VVVVYUlrRktTMHhHYlVzMU0wbERjMkZYWTJOVlIzRm9NVlJMZFUxak5XOW5kMHRhUVhjIiwiZmN2IjoiMyIsImVpIjoiRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUUiLCJxYyI6IkNoeHlaV05sYm5RZ1lXa2djbVZuZFd4aGRHbHZiaUJ1WlhkeklHVjFFQUI5eG04clB3IiwicXVlc3Rpb24iOiJJcyB0aGUgRVUgQUkgQWN0IGZvcmJpZGRlbiBhZnRlciBGZWJydWFyeSAyMDI1PyIsImxrIjoiR2lkbGRTQmhhU0JoWTNRZ1lXWjBaWElnWm1WaWNuVmhjbmtnTWpBeU5TQm1iM0ppYVdSa1pXNCIsImJzIjoiYzJXT3pRcUNVQkNGaVJiQmhhaGQ1bXFzSUZwWkY2S2xDUDBKYmFObGpEbW1FQmJlSy1LdVItZ0JlcVFlcXV0UEpiU2Q4NTF2RGxzdzR4Q2doRkNBREFnaVNzRjI0SUlwaEZGeFdlMHQ3ZDdpSGIyZFp4Z0NKWG5NZG15d1JWRWhwdXJZSndrdVVRUTNGSUk4eUVoYTJtdkRoN29SVktDcUtnSC1nMnpKUnZVWkhPemtuQWdKZk1ybnlnLWwzOUtlTTk3WGV4eXdGbi10N01oTTV6T3Bxb0JfamQzUTg5UTc5Q1hGc0NZM1RqRE9pcTZsUFpwOG9vOV93MHJJcjBNX1JiZnhCZyIsImlkIjoiZmNfRE5XTWFiQ1BBWnpsMnJvUHRwcWY4UUVfMiJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "EU threatens temporary measures to stop Meta blocking AI ...",
+      "link": "https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECCMQAQ",
+      "displayed_link": "https://www.reuters.com › world › eu-threatens-meta-wi...",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJjpr1cbAC1yGls01w6Zu9Js.png",
+      "date": "2 days ago",
+      "snippet": "EU competition regulators have threatened to stop Meta Platforms from blocking artificial intelligence rivals from its WhatsApp messaging ...",
+      "snippet_highlighted_words": [
+        "EU",
+        "artificial intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "EU competition regulators have threatened to stop Meta Platforms from blocking artificial intelligence rivals from its WhatsApp messaging ...",
+          "source_info_link": "https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJoN2daa1ZjPvzJrYkzpgauEI9AwK5Lo3gpgREGU9GQaB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reuters.com%2Fworld%2Feu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09%2F",
+      "source": "Reuters"
+    },
+    {
+      "position": 2,
+      "title": "Commission notifies Meta of possible interim measures",
+      "link": "https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECB8QAQ",
+      "displayed_link": "https://digital-strategy.ec.europa.eu › news › commissio...",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJsz0fcDlzzotqgXohcUwK3M.png",
+      "date": "2 days ago",
+      "snippet": "The European Commission has sent a Statement of Objections to Meta, setting out its preliminary view that Meta breached EU antitrust rules ...",
+      "snippet_highlighted_words": [
+        "European",
+        "EU"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The European Commission has sent a Statement of Objections to Meta, setting out its preliminary view that Meta breached EU antitrust rules ...",
+          "source_info_link": "https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJtc2CnRC89Wd2S8J1WazeGFgx-HFiB5LDdrkewccGW6w.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://digital-strategy.ec.europa.eu/en/news/commission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdigital-strategy.ec.europa.eu%2Fen%2Fnews%2Fcommission-notifies-meta-possible-interim-measures-reverse-exclusion-third-party-ai-assistants",
+      "source": "Shaping Europe’s digital future"
+    },
+    {
+      "position": 3,
+      "title": "EU Artificial Intelligence Act | Up-to-date developments and ...",
+      "link": "https://artificialintelligenceact.eu/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://artificialintelligenceact.eu/&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECBwQAQ",
+      "displayed_link": "https://artificialintelligenceact.eu",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJtbrCti5_LcwKU970KI-hRk.png",
+      "snippet": "According to Article 57 of the AI Act, each Member State must establish at least one AI regulatory sandbox at the national level by 2 August 2026. This post ...",
+      "snippet_highlighted_words": [
+        "AI",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "According to Article 57 of the AI Act, each Member State must establish at least one AI regulatory sandbox at the national level by 2 August 2026. This post ...",
+          "source_info_link": "https://artificialintelligenceact.eu/",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJga3K4KTBzdJJjm1AlojMrpcTDZidruGXnyQLLUMZroo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://artificialintelligenceact.eu/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fartificialintelligenceact.eu%2F",
+      "source": "EU AI Act"
+    },
+    {
+      "position": 4,
+      "title": "EU Legislators and Tech Industry Leaders Take Steps to ...",
+      "link": "https://www.lowenstein.com/news-insights/publications/articles/eu-legislators-and-tech-industry-leaders-take-steps-to-facilitate-compliance-under-eu-ai-act-moss",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lowenstein.com/news-insights/publications/articles/eu-legislators-and-tech-industry-leaders-take-steps-to-facilitate-compliance-under-eu-ai-act-moss&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECEUQAQ",
+      "displayed_link": "https://www.lowenstein.com › publications › articles › e...",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJvLLMn7XQFyDNJo6KUAPGuU.png",
+      "date": "22 hours ago",
+      "snippet": "The EU AI Act (the “Act”), the first set of laws to provide a legal framework addressing the risks associated with AI, became effective in ...",
+      "snippet_highlighted_words": [
+        "EU AI",
+        "laws",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The EU AI Act (the “Act”), the first set of laws to provide a legal framework addressing the risks associated with AI, became effective in ...",
+          "source_info_link": "https://www.lowenstein.com/news-insights/publications/articles/eu-legislators-and-tech-industry-leaders-take-steps-to-facilitate-compliance-under-eu-ai-act-moss",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJus7Id9kyrCkM5jQheeM-HZMcZmI1dpipLkpzrcC9hJ1.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lowenstein.com/news-insights/publications/articles/eu-legislators-and-tech-industry-leaders-take-steps-to-facilitate-compliance-under-eu-ai-act-moss&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lowenstein.com%2Fnews-insights%2Fpublications%2Farticles%2Feu-legislators-and-tech-industry-leaders-take-steps-to-facilitate-compliance-under-eu-ai-act-moss",
+      "source": "Lowenstein Sandler LLP"
+    },
+    {
+      "position": 5,
+      "title": "Germany Approves Draft Law to Implement EU Regulation ...",
+      "link": "https://qna.org.qa/en/News-Area/News/2026-2/11/germany-approves-draft-law-to-implement-eu-regulation-on-ai-applications",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://qna.org.qa/en/News-Area/News/2026-2/11/germany-approves-draft-law-to-implement-eu-regulation-on-ai-applications&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECEAQAQ",
+      "displayed_link": "https://qna.org.qa › News-Area › News › germany-appr...",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJjv5pMvUORVTxVlqKVhCjRo.png",
+      "date": "52 minutes ago",
+      "snippet": "The draft law aims to build a fair and transparent digital space for information in the age of artificial intelligence, enabling technological ...",
+      "snippet_highlighted_words": [
+        "artificial intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The draft law aims to build a fair and transparent digital space for information in the age of artificial intelligence, enabling technological ...",
+          "source_info_link": "https://qna.org.qa/en/News-Area/News/2026-2/11/germany-approves-draft-law-to-implement-eu-regulation-on-ai-applications",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJgURhLKJPMaXyIQP3oqxdSCz3zANPZN2T-gyw5k8CkVh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://qna.org.qa/en/News-Area/News/2026-2/11/germany-approves-draft-law-to-implement-eu-regulation-on-ai-applications&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fqna.org.qa%2Fen%2FNews-Area%2FNews%2F2026-2%2F11%2Fgermany-approves-draft-law-to-implement-eu-regulation-on-ai-applications",
+      "source": "Qatar news agency"
+    },
+    {
+      "position": 6,
+      "title": "EU Targets Meta Over WhatsApp AI Rules in New Antitrust ...",
+      "link": "https://www.eweek.com/news/eu-meta-whatsapp-ai-antitrust-2026/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.eweek.com/news/eu-meta-whatsapp-ai-antitrust-2026/&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECEIQAQ",
+      "displayed_link": "https://www.eweek.com › Latest News",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJrCQ07zkBvszCKVv9p7pD34.png",
+      "date": "1 day ago",
+      "snippet": "EU regulators warn Meta over WhatsApp policy changes that may block rival AI chatbots, raising new antitrust concerns in Europe's ...",
+      "snippet_highlighted_words": [
+        "EU regulators warn Meta over WhatsApp policy changes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "EU regulators warn Meta over WhatsApp policy changes that may block rival AI chatbots, raising new antitrust concerns in Europe's ...",
+          "source_info_link": "https://www.eweek.com/news/eu-meta-whatsapp-ai-antitrust-2026/",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJrirlK6N0rNH_NLWdZDnZ4KXmdY9dujWPzePCeI7KQWf.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.eweek.com/news/eu-meta-whatsapp-ai-antitrust-2026/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.eweek.com%2Fnews%2Feu-meta-whatsapp-ai-antitrust-2026%2F",
+      "source": "eWeek"
+    },
+    {
+      "position": 7,
+      "title": "Belgium's De Wever pans AI 'overregulation' in new book",
+      "link": "https://www.politico.eu/article/europe-overregulates-ai-belgian-pm-bart-de-wever-warns/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.politico.eu/article/europe-overregulates-ai-belgian-pm-bart-de-wever-warns/&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECEYQAQ",
+      "displayed_link": "https://www.politico.eu › article › europe-overregulates...",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJqHLiRk0fLXYN3IsEB0ycjE.png",
+      "date": "4 days ago",
+      "snippet": "Belgian Prime Minister Bart De Wever called out European \"overregulation\" in the field of artificial intelligence, in a new book released on ...",
+      "snippet_highlighted_words": [
+        "European \"overregulation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Belgian Prime Minister Bart De Wever called out European \"overregulation\" in the field of artificial intelligence, in a new book released on ...",
+          "source_info_link": "https://www.politico.eu/article/europe-overregulates-ai-belgian-pm-bart-de-wever-warns/",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJjufIrBiCP-dtWDQHEClhmiIg3dNPUdJLH5thLgAvv_E.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.politico.eu/article/europe-overregulates-ai-belgian-pm-bart-de-wever-warns/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.politico.eu%2Farticle%2Feurope-overregulates-ai-belgian-pm-bart-de-wever-warns%2F",
+      "source": "politico.eu"
+    },
+    {
+      "position": 8,
+      "title": "Ireland Moves to Establish AI Office Under 2026 Bill ...",
+      "link": "https://babl.ai/ireland-moves-to-establish-ai-office-under-2026-bill-to-enforce-eu-ai-act/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://babl.ai/ireland-moves-to-establish-ai-office-under-2026-bill-to-enforce-eu-ai-act/&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4QFnoECD8QAQ",
+      "displayed_link": "https://babl.ai › ireland-moves-to-establish-ai-office-un...",
+      "favicon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJsyp6ETwNOYsnRNFn0GnUCk.png",
+      "date": "19 hours ago",
+      "snippet": "Ireland has published the General Scheme of the Regulation of Artificial Intelligence Bill 2026, setting out how the State intends to fully ...",
+      "snippet_highlighted_words": [
+        "Regulation",
+        "Artificial Intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Ireland has published the General Scheme of the Regulation of Artificial Intelligence Bill 2026, setting out how the State intends to fully ...",
+          "source_info_link": "https://babl.ai/ireland-moves-to-establish-ai-office-under-2026-bill-to-enforce-eu-ai-act/",
+          "icon": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/pzpnFJar8PFwDQHkg7RxJhjeL6qPlemAHZIPSbStaC8zUghHoFBEkKqupE1t1uOI.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://babl.ai/ireland-moves-to-establish-ai-office-under-2026-bill-to-enforce-eu-ai-act/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbabl.ai%2Fireland-moves-to-establish-ai-office-under-2026-bill-to-enforce-eu-ai-act%2F",
+      "source": "BABL AI"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "EU Digital Omnibus amendments to GDPR to facilitate AI training miss the mark",
+      "link": "https://iapp.org/news/a/eu-digital-omnibus-amendments-to-gdpr-to-facilitate-ai-training-miss-the-mark",
+      "source": "IAPP",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/qaLmjyK3Mjx0aEVc7aVjU79JN1dUda-RB-vjwlqB44g.png",
+      "date": "2 days ago"
+    },
+    {
+      "title": "EU threatens temporary measures to stop Meta blocking AI rivals from WhatsApp",
+      "link": "https://www.reuters.com/world/eu-threatens-meta-with-interim-measure-blocking-ai-rivals-whatsapp-2026-02-09/",
+      "source": "Reuters",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/4kpcEFRHmDOY8QZxo9Mwt6V1Tqyh8L8VrIhesSEBcmg.png",
+      "date": "2 days ago"
+    },
+    {
+      "title": "Germany Approves Draft Law to Implement EU Regulation on AI Applications",
+      "link": "https://qna.org.qa/en/News-Area/News/2026-2/11/germany-approves-draft-law-to-implement-eu-regulation-on-ai-applications",
+      "source": "Qatar news agency",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/BWw6HWbIEQg12gqJqKxWqkYMMgm98eL4-mxiJE2DX70.png",
+      "date": "52 minutes ago"
+    },
+    {
+      "title": "Ireland Moves to Establish AI Office Under 2026 Bill to Enforce EU AI Act",
+      "link": "https://babl.ai/ireland-moves-to-establish-ai-office-under-2026-bill-to-enforce-eu-ai-act/",
+      "source": "BABL AI",
+      "source_logo": "https://serpapi.com/searches/698cd50a9f8abc750aa22726/images/mnm5kt7TdfaKlAstJpYDseHhdqhn72wStarLj0MUFgM.png",
+      "date": "19 hours ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+AI+regulation+news+EU&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Qt8YBKAJ6BAgWEAU",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&tbm=nws",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent ai regulation news eu 2022",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+ai+regulation+news+eu+2022&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+ai+regulation+news+eu+2022"
+    },
+    {
+      "block_position": 1,
+      "query": "Laws regarding AI",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Laws+regarding+AI&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Laws+regarding+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "AI adoption in Europe",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+adoption+in+Europe&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+adoption+in+Europe"
+    },
+    {
+      "block_position": 1,
+      "query": "European commission generative ai",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=European+commission+generative+ai&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=European+commission+generative+ai"
+    },
+    {
+      "block_position": 1,
+      "query": "Europe ai continent",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Europe+ai+continent&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Europe+ai+continent"
+    },
+    {
+      "block_position": 1,
+      "query": "Generative AI laws",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Generative+AI+laws&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Generative+AI+laws"
+    },
+    {
+      "block_position": 1,
+      "query": "EU AI safety Institute",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=EU+AI+safety+Institute&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=EU+AI+safety+Institute"
+    },
+    {
+      "block_position": 1,
+      "query": "EU accounts signed off",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=EU+accounts+signed+off&sa=X&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=EU+accounts+signed+off"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=10&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=10&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=20&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=30&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=40&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=50&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=60&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=70&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=80&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=Recent+AI+regulation+news+EU&sca_esv=5b6dfac1f9c325dc&ei=DNWMabCPAZzl2roPtpqf8QE&start=90&sa=N&sstk=Af77f_dcR2m1HV9xeKse7g9BAwDigHvD5DzhfEPO_Tx1IWe2-Ia0S2o00b3U8a73nX1O42NdB_QhftoT_4xB-XvtAukdUbj-CE06Gw&ved=2ahUKEwiwxdruktKSAxWcslYBHTbNJx4Q8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+regulation+news+EU&start=90"
+    }
+  }
+}

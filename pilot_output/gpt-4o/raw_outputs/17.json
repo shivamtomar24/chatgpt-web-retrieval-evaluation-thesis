@@ -1,0 +1,3 @@
+{
+  "raw_text": "```json\n{\n  \"answer_text\": \"DHL provides package tracking services through their official website, where you can enter your tracking number to get the latest status of your shipment.\",\n  \"sources\": [\n    {\n      \"url\": \"https://www.dhl.com/global-en/home/tracking.html\",\n      \"title\": \"DHL Tracking\",\n      \"why\": \"This is the official DHL tracking page where users can track their shipments by entering a tracking number.\"\n    },\n    {\n      \"url\": \"https://www.dhl.com/global-en/home.html\",\n      \"title\": \"DHL Official Website\",\n      \"why\": \"This is the official homepage of DHL, providing access to all their services including tracking, shipping, and customer support.\"\n    }\n  ]\n}\n```"
+}

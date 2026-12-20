@@ -1,0 +1,552 @@
+{
+  "search_metadata": {
+    "id": "698cd3b92ddc43488d85ac5e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/qd8Ij1GKBy90bvuKjCUwdQ/698cd3b92ddc43488d85ac5e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/qd8Ij1GKBy90bvuKjCUwdQ/698cd3b92ddc43488d85ac5e.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:41 UTC",
+    "processed_at": "2026-02-11 19:08:41 UTC",
+    "google_url": "https://www.google.com/search?q=Download+Zoom+official+site&oq=Download+Zoom+official+site&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/qd8Ij1GKBy90bvuKjCUwdQ/698cd3b92ddc43488d85ac5e.html",
+    "total_time_taken": 4.2
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Download Zoom official site",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Download Zoom official site",
+    "total_results": 156000000,
+    "time_taken_displayed": 0.32,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I download Zoom to my desktop?",
+      "type": "featured_snippet",
+      "snippet": "Access the Download Center. Under Zoom Workplace for Windows, click Download (32-bit), Download (64-bit), or Download (ARM64). Note: View system requirements for more information. The Zoom installer (ZoomInstaller.exe for Windows) will automatically start downloading the Zoom desktop app.",
+      "title": "Downloading the Zoom Workplace desktop or mobile app",
+      "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060928#:~:text=Access%20the%20Download%20Center.,downloading%20the%20Zoom%20desktop%20app.",
+      "displayed_link": "https://support.zoom.com › article",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZG93bmxvYWQgWm9vbSB0byBteSBkZXNrdG9wPyIsImxrIjoiR2hoa2IzZHViRzloWkNCNmIyOXRJSFJ2SUdSbGMydDBiM0EiLCJicyI6ImMtTnk0MUwxeUM5WFNNbFg4QVFTNVhrNS1Za3BDbEg1LWJrS0pma0t1WlVLS2FuRjJTWDVCZllTNnhPTnBLUWs0RXFxb0VxZzhsem1YSkxPaVhsQVE3SktpMHRRVGJJSGFVd0dTbWFpU1lMTTRMTGhrZ3JQU0MxS1ZVZ0dhMGZWS2ZHM3draGFTckljckNBVHJBUlZ0eC1Yc21leFFnbFlQbEdoUERXcE9MTWtWYUVzdGFnNE16OVBJVDhOYXN3RFJ5TVZLYVZNdkNwQjVna3dBZ0EiLCJpZCI6ImZjX3U5T01hZWJlT05hdzJyb1BpSUQxdVFzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZG93bmxvYWQgWm9vbSB0byBteSBkZXNrdG9wPyIsImxrIjoiR2hoa2IzZHViRzloWkNCNmIyOXRJSFJ2SUdSbGMydDBiM0EiLCJicyI6ImMtTnk0MUwxeUM5WFNNbFg4QVFTNVhrNS1Za3BDbEg1LWJrS0pma0t1WlVLS2FuRjJTWDVCZllTNnhPTnBLUWs0RXFxb0VxZzhsem1YSkxPaVhsQVE3SktpMHRRVGJJSGFVd0dTbWFpU1lMTTRMTGhrZ3JQU0MxS1ZVZ0dhMGZWS2ZHM3draGFTckljckNBVHJBUlZ0eC1Yc21leFFnbFlQbEdoUERXcE9MTWtWYUVzdGFnNE16OVBJVDhOYXN3RFJ5TVZLYVZNdkNwQjVna3dBZ0EiLCJpZCI6ImZjX3U5T01hZWJlT05hdzJyb1BpSUQxdVFzXzEifQ%3D%3D"
+    },
+    {
+      "question": "Can I just download Zoom?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, you can just download Zoom from the official Zoom Download Center for your Windows, Mac, iOS, or Android device, and it's often prompted automatically when joining a meeting if you don't have it installed. You don't need an account just to join a meeting as a participant, but you will need to download the app for the best experience on mobile, though you can use a browser on desktop with limited features.",
+          "snippet_links": [
+            {
+              "text": "Zoom Download Center",
+              "link": "https://support.zoom.com/hc/en/download-and-configuration?id=download_and_configuration"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How to download and install"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Go to the Download Center:",
+              "snippet": "Visit zoom.us/download or search \"Zoom download\" in your browser.",
+              "snippet_links": [
+                {
+                  "text": "zoom.us/download",
+                  "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061316"
+                }
+              ],
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Select your device:",
+              "snippet": "Choose the \"Zoom Workplace Client\" for your desktop (Windows/Mac/Linux) or the mobile app for your phone.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Run the installer:",
+              "snippet": "Open the downloaded file (like an .exe or .dmg) and follow the on-screen prompts to install.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            },
+            {
+              "title": "Join a meeting:",
+              "snippet": "Click the meeting link or go to zoom.us/join and enter the Meeting ID to join.",
+              "snippet_links": [
+                {
+                  "text": "zoom.us/join",
+                  "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059553"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Important notes"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Desktop vs. Browser: While you can join from your browser on a computer, the full-featured app provides a much better experience.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Mobile requirement: The mobile app is required for Android and iOS devices.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Account: You only need an account (which can be free) to host or schedule meetings; not just to join as a guest.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Frequently asked questions - Zoom Support",
+          "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063407",
+          "snippet": "Getting started with Zoom * You can download the latest version of Zoom from our Download Center. ... * After downloading Zoom, l...",
+          "source": "Zoom",
+          "index": 0
+        },
+        {
+          "title": "Downloading the Zoom Workplace desktop or mobile app",
+          "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060928",
+          "snippet": "How to download the Zoom Workplace app * Access the Download Center. * Under Zoom Workplace for Windows, click Download (32-bit),",
+          "source": "Zoom",
+          "index": 1
+        },
+        {
+          "title": "Joining a Zoom meeting without an account - Zoom Support",
+          "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059553#:~:text=as%20a%20guest.-,Enter%20the%20meeting%20ID%20and%20passcode%20in%20Zoom,download%20the%20Zoom%20mobile%20app.",
+          "snippet": "Enter the meeting ID and passcode in Zoom. In your web browser, go to zoom.us/join. Enter the meeting ID provided by the host/orga...",
+          "source": "Zoom",
+          "index": 2
+        },
+        {
+          "title": "ZOOM Download - Free & Easy!",
+          "link": "https://www.youtube.com/watch?t=56&v=mjJLPc1wBDA",
+          "snippet": "Nov 4, 2023 — address line i can go ahead and just type in Zoom Zoom M once you do that the very first link that should come up is Zo...",
+          "source": "YouTube · nickscomputerfix",
+          "index": 3
+        },
+        {
+          "title": "Getting started guide for new users - Zoom Support",
+          "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061316#:~:text=Click%20Save.-,How%20to%20download%20the%20Zoom%20desktop%20or%20mobile%20app,from%20the%20respective%20app%20store.",
+          "snippet": "How to download the Zoom desktop or mobile app. From the Download Center, you can download the Zoom desktop app for macOS, Windows...",
+          "source": "Zoom",
+          "index": 4
+        },
+        {
+          "title": "How To Download Zoom App in Laptop (Step By Step)",
+          "link": "https://www.youtube.com/watch?t=7&v=vmxXiCBxHXQ",
+          "snippet": "Apr 23, 2025 — it how you can sign up for an account and then how you can configure your audio settings. make sure your microphone is...",
+          "source": "YouTube · KnowledgeBase",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiQ2FuIEkganVzdCBkb3dubG9hZCBab29tPyIsImxrIjoiR2hoallXNGdhU0JxZFhOMElHUnZkMjVzYjJGa0lIcHZiMjAiLCJicyI6ImMtTnk0MUwxeUM5WFNNbFg4QVFTNVhrNS1Za3BDbEg1LWJrS0pma0t1WlVLS2FuRjJTWDVCZllTNnhPTnBLUWs0RXFxb0VxZzhsem1YSkxPaVhsQVE3SktpMHRRVGJJSGFVd0dTbWFpU1lMTTRMTGhrZ3JQU0MxS1ZVZ0dhMGZWS2ZHM3draGFTckljckNBVHJBUlZ0eC1Yc21leFFnbFlQbEdoUERXcE9MTWtWYUVzdGFnNE16OVBJVDhOYXN3RFJ5TVZLYVZNdkNwQjVna3dBZ0EiLCJpZCI6ImZjX3U5T01hZWJlT05hdzJyb1BpSUQxdVFzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiQ2FuIEkganVzdCBkb3dubG9hZCBab29tPyIsImxrIjoiR2hoallXNGdhU0JxZFhOMElHUnZkMjVzYjJGa0lIcHZiMjAiLCJicyI6ImMtTnk0MUwxeUM5WFNNbFg4QVFTNVhrNS1Za3BDbEg1LWJrS0pma0t1WlVLS2FuRjJTWDVCZllTNnhPTnBLUWs0RXFxb0VxZzhsem1YSkxPaVhsQVE3SktpMHRRVGJJSGFVd0dTbWFpU1lMTTRMTGhrZ3JQU0MxS1ZVZ0dhMGZWS2ZHM3draGFTckljckNBVHJBUlZ0eC1Yc21leFFnbFlQbEdoUERXcE9MTWtWYUVzdGFnNE16OVBJVDhOYXN3RFJ5TVZLYVZNdkNwQjVna3dBZ0EiLCJpZCI6ImZjX3U5T01hZWJlT05hdzJyb1BpSUQxdVFzXzEifQ%3D%3D"
+    },
+    {
+      "question": "Where can I download Zoom?",
+      "type": "featured_snippet",
+      "snippet": "Type zoom.us/download into the top of the browser you use. Press enter on your keyboard. Click on the Download button under Zoom Client for Meetings. Zoom Cloud Meetings is the name of the Zoom app.",
+      "title": "How to download Zoom? You are using a computer or laptop.",
+      "link": "https://clearcommunityweb.co.uk/wp-content/uploads/2020/07/How-to-download-zoom-on-a-computer-or-laptop-1.pdf",
+      "displayed_link": "https://clearcommunityweb.co.uk › uploads › 2020/07",
+      "source_logo": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/KrsLKH_acMIimvveOg6g5dTGJVyop3UtNfKNowrI5rU.jpeg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiV2hlcmUgY2FuIEkgZG93bmxvYWQgWm9vbT8iLCJsayI6IkdobDNhR1Z5WlNCcElHTmhiaUJrYjNkdWJHOWhaQ0I2YjI5dCIsImJzIjoiYy1OeTQxTDF5QzlYU01sWDhBUVM1WGs1LVlrcENsSDUtYmtLSmZrS3VaVUtLYW5GMlNYNUJmWVM2eE9OcEtRazRFcXFvRXFnOGx6bVhKTE9pWGxBUTdKS2kwdFFUYklIYVV3R1NtYWlTWUxNNExMaGtnclBTQzFLVlVnR2EwZlZLZkczd2toYVNySWNyQ0FUckFSVnR4LVhzbWV4UWdsWVBsR2hQRFdwT0xNa1ZhRXN0YWc0TXo5UElUOE5hc3dEUnlNVkthVk12Q3BCNWdrd0FnQSIsImlkIjoiZmNfdTlPTWFlYmVPTmF3MnJvUGlJRDF1UXNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiV2hlcmUgY2FuIEkgZG93bmxvYWQgWm9vbT8iLCJsayI6IkdobDNhR1Z5WlNCcElHTmhiaUJrYjNkdWJHOWhaQ0I2YjI5dCIsImJzIjoiYy1OeTQxTDF5QzlYU01sWDhBUVM1WGs1LVlrcENsSDUtYmtLSmZrS3VaVUtLYW5GMlNYNUJmWVM2eE9OcEtRazRFcXFvRXFnOGx6bVhKTE9pWGxBUTdKS2kwdFFUYklIYVV3R1NtYWlTWUxNNExMaGtnclBTQzFLVlVnR2EwZlZLZkczd2toYVNySWNyQ0FUckFSVnR4LVhzbWV4UWdsWVBsR2hQRFdwT0xNa1ZhRXN0YWc0TXo5UElUOE5hc3dEUnlNVkthVk12Q3BCNWdrd0FnQSIsImlkIjoiZmNfdTlPTWFlYmVPTmF3MnJvUGlJRDF1UXNfMSJ9"
+    },
+    {
+      "question": "Is there a website version of Zoom?",
+      "type": "featured_snippet",
+      "snippet": "The Zoom Web App allows joining a Zoom meeting or webinar in a web browser without downloading any plugins or software.",
+      "title": "Getting started with the Zoom Web App",
+      "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0064261#:~:text=The%20Zoom%20Web%20App%20allows,downloading%20any%20plugins%20or%20software.",
+      "displayed_link": "https://support.zoom.com › article",
+      "source_logo": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/KrsLKH_acMIimvveOg6g5WuIq8HCwTDy0MAa-HUEcrw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSB3ZWJzaXRlIHZlcnNpb24gb2YgWm9vbT8iLCJsayI6IkdpSnBjeUIwYUdWeVpTQmhJSGRsWW5OcGRHVWdkbVZ5YzJsdmJpQnZaaUI2YjI5dCIsImJzIjoiYy1OeTQxTDF5QzlYU01sWDhBUVM1WGs1LVlrcENsSDUtYmtLSmZrS3VaVUtLYW5GMlNYNUJmWVM2eE9OcEtRazRFcXFvRXFnOGx6bVhKTE9pWGxBUTdKS2kwdFFUYklIYVV3R1NtYWlTWUxNNExMaGtnclBTQzFLVlVnR2EwZlZLZkczd2toYVNySWNyQ0FUckFSVnR4LVhzbWV4UWdsWVBsR2hQRFdwT0xNa1ZhRXN0YWc0TXo5UElUOE5hc3dEUnlNVkthVk12Q3BCNWdrd0FnQSIsImlkIjoiZmNfdTlPTWFlYmVPTmF3MnJvUGlJRDF1UXNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVN6VlNkRGh4VFRCTWNteFBaVVp1T0RoQlptaHhOMUJGWlVkNFJsTnRhMEZUU0d4VlVtaEZVVzFyUW5GVlN6VjFOV2N5U25Cb2NEaFBRbkJRWTBoU1YwOVdVVGxYV0dkUFIxSXRkMWxMWTIxM05rdHlUSFo2U1dZeFVSSVhkVGxQVFdGbFltVlBUbUYzTW5KdlVHbEpSREYxVVhNYUlrRktTMHhHYlVsbGVUSXhWV0l0WkVWTGJuVkllbmw1UTBOYWVXaHBWRlU0UTBFIiwiZmN2IjoiMyIsImVpIjoidTlPTWFlYmVPTmF3MnJvUGlJRDF1UXMiLCJxYyI6IkNodGtiM2R1Ykc5aFpDQjZiMjl0SUc5bVptbGphV0ZzSUhOcGRHVVFBSDBDeEZjXyIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSB3ZWJzaXRlIHZlcnNpb24gb2YgWm9vbT8iLCJsayI6IkdpSnBjeUIwYUdWeVpTQmhJSGRsWW5OcGRHVWdkbVZ5YzJsdmJpQnZaaUI2YjI5dCIsImJzIjoiYy1OeTQxTDF5QzlYU01sWDhBUVM1WGs1LVlrcENsSDUtYmtLSmZrS3VaVUtLYW5GMlNYNUJmWVM2eE9OcEtRazRFcXFvRXFnOGx6bVhKTE9pWGxBUTdKS2kwdFFUYklIYVV3R1NtYWlTWUxNNExMaGtnclBTQzFLVlVnR2EwZlZLZkczd2toYVNySWNyQ0FUckFSVnR4LVhzbWV4UWdsWVBsR2hQRFdwT0xNa1ZhRXN0YWc0TXo5UElUOE5hc3dEUnlNVkthVk12Q3BCNWdrd0FnQSIsImlkIjoiZmNfdTlPTWFlYmVPTmF3MnJvUGlJRDF1UXNfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Download Center for Zoom Apps and Plugins",
+      "link": "https://zoom.us/download",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zoom.us/download&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECBAQAQ",
+      "displayed_link": "https://zoom.us › download",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9IGTDwfAXokgu1PlWApT3m0.png",
+      "snippet": "Download Zoom apps, plugins, and add-ons for mobile devices, desktop, web browsers, and operating systems. Available for Mac, PC, Android, Chrome, ...",
+      "snippet_highlighted_words": [
+        "Download Zoom",
+        "web"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Windows",
+            "link": "https://zoom.us/download?os=win",
+            "snippet": "Schedule, join, and manage Zoom meetings from your Outlook web ..."
+          },
+          {
+            "title": "Download Zoom for Mac",
+            "link": "https://zoom.us/download?os=mac",
+            "snippet": "Other download options ... Schedule, join, and manage ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Download Zoom apps, plugins, and add-ons for mobile devices, desktop, web browsers, and operating systems. Available for Mac, PC, Android, Chrome, ...",
+          "source_info_link": "https://zoom.us/download",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9HhpLbFVxKq6LFt7tE_QzBfcySjT9ofJPEix7cDP8WVh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://zoom.us/download&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzoom.us%2Fdownload",
+      "source": "Zoom"
+    },
+    {
+      "position": 2,
+      "title": "Downloading the Zoom Workplace desktop or mobile app",
+      "link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060928",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.zoom.com/hc/en/article%3Fid%3Dzm_kb%26sysparm_article%3DKB0060928&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECB0QAQ",
+      "displayed_link": "https://support.zoom.com › article",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9FcibFQY9JJmZIHPnkXZWag.png",
+      "snippet": "From the Download Center, you can download the Zoom desktop app for macOS, Windows, or Linux, as well as the Zoom mobile app for iOS or Android.",
+      "snippet_highlighted_words": [
+        "Zoom desktop app for macOS, Windows, or Linux"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "From the Download Center, you can download the Zoom desktop app for macOS, Windows, or Linux, as well as the Zoom mobile app for iOS or Android.",
+          "source_info_link": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060928",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9KUjPvB8HqSBzS8riiewSM2kpvGDjYKHMggUVEKTRI-b.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060928&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsupport.zoom.com%2Fhc%2Fen%2Farticle%3Fid%3Dzm_kb%26sysparm_article%3DKB0060928",
+      "source": "Zoom"
+    },
+    {
+      "position": 3,
+      "title": "Zoom: One platform to connect",
+      "link": "https://www.zoom.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.zoom.com/&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECCMQAQ",
+      "displayed_link": "https://www.zoom.com",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9LEkcpbugzQS1QoNAp_Iu7Y.png",
+      "snippet": "Zoom Workplace for Apple. Download on Apple Store. Zoom Workplace for Apple · Zoom Workplace for Android. Download on Google Play. Zoom Workplace for Android.",
+      "snippet_highlighted_words": [
+        "Download on Apple Store"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Zoom Workplace for Apple. Download on Apple Store. Zoom Workplace for Apple · Zoom Workplace for Android. Download on Google Play. Zoom Workplace for Android.",
+          "source_info_link": "https://www.zoom.com/",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9MfluFMzlis_OlzUzzqfiNOLh5S6NBHOPS7BF2KkSKtI.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.zoom.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.zoom.com%2F",
+      "source": "Zoom"
+    },
+    {
+      "position": 4,
+      "title": "Zoom Workplace - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dus.zoom.videomeetings%26hl%3Den_US&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECCAQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=us.z...",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9G4w0J8RY7Xmessq4eFJf_g.png",
+      "date": "Dec 30, 2025",
+      "snippet": "Reimagine teamwork with Zoom Workplace, an AI-first, open collaboration platform that combines team chat, meetings, phone, whiteboard, calendar, mail, docs, ...",
+      "snippet_highlighted_words": [
+        "Zoom Workplace"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Reimagine teamwork with Zoom Workplace, an AI-first, open collaboration platform that combines team chat, meetings, phone, whiteboard, calendar, mail, docs, ...",
+          "source_info_link": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings&hl=en_US",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9JQQtB63EZ05NfdxENJbUvxZRKKKORCJvrYxtn2hPguP.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://play.google.com/store/apps/details?id=us.zoom.videomeetings&hl=en_US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dus.zoom.videomeetings%26hl%3Den_US",
+      "source": "Google Play"
+    },
+    {
+      "position": 5,
+      "title": "Zoom Workplace - App Store - Apple",
+      "link": "https://apps.apple.com/us/app/zoom-workplace/id546505307",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/us/app/zoom-workplace/id546505307&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECEgQAQ",
+      "displayed_link": "https://apps.apple.com › app › zoom-workplace",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9CNh1g5XE8mx7hrQIPcf3MA.png",
+      "snippet": "Download Zoom Workplace by Zoom Communications, Inc. on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Zoom Workplace.",
+      "snippet_highlighted_words": [
+        "Download Zoom Workplace"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Download Zoom Workplace by Zoom Communications, Inc. on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Zoom Workplace.",
+          "source_info_link": "https://apps.apple.com/us/app/zoom-workplace/id546505307",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9PjpHeW7u6xkBFbqCcH-ZbcLRgXWz-XaHrk_skvK-uej.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://apps.apple.com/us/app/zoom-workplace/id546505307&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fzoom-workplace%2Fid546505307",
+      "source": "Apple"
+    },
+    {
+      "position": 6,
+      "title": "Download and Configuration Support",
+      "link": "https://support.zoom.com/hc/en/download-and-configuration?id=download_and_configuration",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.zoom.com/hc/en/download-and-configuration%3Fid%3Ddownload_and_configuration&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECEQQAQ",
+      "displayed_link": "https://support.zoom.com › download-and-configuration",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9POGB4nQpo_zfwmvpjLRBHo.png",
+      "snippet": "Access downloads for Zoom Workplace, including apps, add-ins, and extensions. ... Discover the latest features, improvements, and fixes for your Zoom product.",
+      "snippet_highlighted_words": [
+        "Access downloads for Zoom Workplace"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Access downloads for Zoom Workplace, including apps, add-ins, and extensions. ... Discover the latest features, improvements, and fixes for your Zoom product.",
+          "source_info_link": "https://support.zoom.com/hc/en/download-and-configuration?id=download_and_configuration",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9CVQaIt2FQprTx6SjQNcyclbz2WRzEb4xR3CiaVrxzZ3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://support.zoom.com/hc/en/download-and-configuration?id=download_and_configuration&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsupport.zoom.com%2Fhc%2Fen%2Fdownload-and-configuration%3Fid%3Ddownload_and_configuration",
+      "source": "Zoom"
+    },
+    {
+      "position": 7,
+      "title": "Sign Up Free - Zoom",
+      "link": "https://zoom.us/signup",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zoom.us/signup&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECEAQAQ",
+      "displayed_link": "https://zoom.us › signup",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9NV_e-F0fBxouu6mIppZWVA.png",
+      "snippet": "Free sign up for Zoom virtual meetings and chat. Host secure, free video conference calls on any device and collaborate with others using team chat ...",
+      "snippet_highlighted_words": [
+        "Free sign up for Zoom virtual meetings and chat"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Free sign up for Zoom virtual meetings and chat. Host secure, free video conference calls on any device and collaborate with others using team chat ...",
+          "source_info_link": "https://zoom.us/signup",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9PqL19cJX1-NfHW6CweCpzQEvqS86vh3giaSURyRdwK6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://zoom.us/signup&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzoom.us%2Fsignup",
+      "source": "Zoom"
+    },
+    {
+      "position": 8,
+      "title": "How to Download & Install Zoom App on Windows 11/10 PC ...",
+      "link": "https://www.youtube.com/watch?v=MTrCzVKGI0w&vl=en",
+      "displayed_link": "3.2K+ views · 3 months ago",
+      "thumbnail": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9KEY-HizRv7NuNQhOOgD0dk.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9MUFDMDLbXziWXqi2oME8CI.png",
+      "snippet": "In this quick video I will show you how to download and install the Zoom app on your Windows 10 or 11 laptop.",
+      "duration": "3:03",
+      "about_this_result": {
+        "source": {
+          "description": "In this quick video I will show you how to download and install the Zoom app on your Windows 10 or 11 laptop.",
+          "source_info_link": "https://www.youtube.com/watch?v=MTrCzVKGI0w&vl=en",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9HtlM6dl1HiwXA9wwjt4WVRjHkk2qOdmWl_rjzXgi8aq.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=MTrCzVKGI0w&vl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMTrCzVKGI0w%26vl%3Den",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTHCPSKXr1fWqJZtmGJydAHrymKLiS40thGKQ",
+      "source": "YouTube · FIXsage"
+    },
+    {
+      "position": 9,
+      "title": "Zoom Meetings - Download",
+      "link": "https://zoom.en.softonic.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zoom.en.softonic.com/&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQFnoECEIQAQ",
+      "displayed_link": "https://zoom.en.softonic.com",
+      "favicon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9FYkNNhuG9Y8QZ0VkGdHf0Q.png",
+      "date": "Jan 23, 2025",
+      "snippet": "Zoom Meetings, free and safe download. Zoom Meetings latest version: A massively popular video conferencing application.",
+      "snippet_highlighted_words": [
+        "Zoom Meetings"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Zoom Meetings, free and safe download. Zoom Meetings latest version: A massively popular video conferencing application.",
+          "source_info_link": "https://zoom.en.softonic.com/",
+          "icon": "https://serpapi.com/searches/698cd3b92ddc43488d85ac5e/images/UW6Vdmbb-Hl1d5x_RXQH9Naz839MvIp-K5WlTtkyONSDt8OTYLG9a5UNpHfz3RQ5.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://zoom.en.softonic.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzoom.en.softonic.com%2F",
+      "source": "Softonic"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Download Zoom for Windows",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+Zoom+for+Windows&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+for+Windows"
+    },
+    {
+      "block_position": 1,
+      "query": "Zoom meeting",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zoom+meeting&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zoom+meeting"
+    },
+    {
+      "block_position": 1,
+      "query": "Zoom download for Windows 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zoom+download+for+Windows+10&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zoom+download+for+Windows+10"
+    },
+    {
+      "block_position": 1,
+      "query": "Download Zoom for Mac",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+Zoom+for+Mac&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+for+Mac"
+    },
+    {
+      "block_position": 1,
+      "query": "Zoom Workplace download",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zoom+Workplace+download&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zoom+Workplace+download"
+    },
+    {
+      "block_position": 1,
+      "query": "Zoom app",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zoom+app&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zoom+app"
+    },
+    {
+      "block_position": 1,
+      "query": "Zoom app download for mobile",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zoom+app+download+for+mobile&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zoom+app+download+for+mobile"
+    },
+    {
+      "block_position": 1,
+      "query": "Zoom login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zoom+login&sa=X&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zoom+login"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=10&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8NMDegQINRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=10&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAE",
+      "3": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=20&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAG",
+      "4": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=30&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAI",
+      "5": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=40&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAK",
+      "6": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=50&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAM",
+      "7": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=60&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAO",
+      "8": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=70&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAQ",
+      "9": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=80&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAS",
+      "10": "https://www.google.com/search?q=Download+Zoom+official+site&sca_esv=5b6dfac1f9c325dc&ei=u9OMaebeONaw2roPiID1uQs&start=90&sa=N&sstk=Af77f_c45F8_PyTsskMtoo87sGqLu1vtX1DUHSLR6cQFrqRNk0_cZPNGHUZKQEHTFVheMpVaC6NbPxTsDzUct1xm2SN9LWGHmRDPoQ&ved=2ahUKEwimqLnOkdKSAxVWmFYBHQhAPbcQ8tMDegQINRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Zoom+official+site&start=90"
+    }
+  }
+}

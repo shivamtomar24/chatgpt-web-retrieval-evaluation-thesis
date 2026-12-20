@@ -1,0 +1,1508 @@
+{
+  "search_metadata": {
+    "id": "698cd3dc03610a9170bebad0",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/iDO3iU77LmoA9nFttijuMQ/698cd3dc03610a9170bebad0.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/iDO3iU77LmoA9nFttijuMQ/698cd3dc03610a9170bebad0.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:16 UTC",
+    "processed_at": "2026-02-11 19:09:16 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&oq=Buy+Sony+WH-1000XM5&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/iDO3iU77LmoA9nFttijuMQ/698cd3dc03610a9170bebad0.html",
+    "total_time_taken": 3.36
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy Sony WH-1000XM5",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy Sony WH-1000XM5",
+    "total_results": 6560000,
+    "time_taken_displayed": 0.28,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "product_result": {
+    "title": "Refurbished Sony Wh-1000xm5 Over-Ear Noise Cancelling Bluetooth Headphones",
+    "reviews": 25000,
+    "rating": 4.7,
+    "pricing": [
+      {
+        "price": "$263.99",
+        "extracted_price": 263.99,
+        "original_price": "$398",
+        "extracted_original_price": 398,
+        "tag": "33% off",
+        "link": "https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-canceling-over-the-ear-headphones-silver/J7XSRH5CXV/sku/11835293?ref=212&loc=marketplace",
+        "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/ycKeOrANcJlIYUe_XziAj4ZHe3jIdvW-qyQOCnPZ6ErShui4cFjEBILx1yY9IW4h.png",
+        "name": "Best Buy",
+        "description": "Sony - WH-1000XM5 Wireless Noise-Canceling Over-the-Ear Headphones - Silver",
+        "buying_options": [
+          "In stock online",
+          "Delivery between Feb 12 – 24 $16.49"
+        ]
+      },
+      {
+        "price": "$287.20",
+        "extracted_price": 287.2,
+        "original_price": "$400",
+        "extracted_original_price": 400,
+        "tag": "28% off",
+        "link": "https://www.walmart.com/ip/Sony-WH-1000XM5-The-Best-Wireless-Noise-Canceling-Headphones-Silver/557977956?wmlspartner=wlpa&selectedSellerId=4650&selectedOfferId=2C04CD2D6C9F3D4896913850BB4055D2&conditionGroupCode=1",
+        "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/ycKeOrANcJlIYUe_XziAjxelKDtoNnfmmDppCWTQLvKt88vt9ETd6WsgKSKhxScL.png",
+        "name": "Walmart - Classy Outfit",
+        "description": "Sony Wh-1000xm5 The Best Wireless Noise Canceling Headphones, Silver",
+        "buying_options": [
+          "In stock online",
+          "Free delivery by Mon"
+        ]
+      },
+      {
+        "price": "$299.99",
+        "extracted_price": 299.99,
+        "original_price": "$400",
+        "extracted_original_price": 400,
+        "tag": "25% off",
+        "link": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-s?srsltid=AfmBOooU77gTLmMU0H4d77no5G7TDMqihWxZ7TUXUfxWn-qxHkBeuGk4yfw",
+        "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/ycKeOrANcJlIYUe_XziAjzd2wGaCOjicg9gzFypwI3-ppA1KZ6KqEweQbW1XFjpa.png",
+        "name": "Sony",
+        "description": "Sony WH-1000XM5 Premium Wireless Noise Canceling Headphones Silver",
+        "buying_options": [
+          "In stock online",
+          "4.9/5",
+          "Free delivery between Fri - Mon",
+          "Free 30-day returns"
+        ]
+      },
+      {
+        "price": "$299.99",
+        "extracted_price": 299.99,
+        "original_price": "$400",
+        "extracted_original_price": 400,
+        "tag": "25% off",
+        "link": "https://www.target.com/p/sony-wh-1000xm5-bluetooth-wireless-noise-canceling-headphones-silver/-/A-86314263?TCID=OGS&AFID=google&CPNG=Electronics&adgroup=8-7&srsltid=AfmBOor9T0yQA5MDPVcGhNkSiLtT_p0MeljvDzMGSCw-mg7iGRoJ9RKqi5M",
+        "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/ycKeOrANcJlIYUe_XziAj8PRJkOG2_N1-OVkn0_9zdZSZqmIjhRoE5yedW4UaybK.png",
+        "name": "Target",
+        "description": "Sony WH-1000XM5 Bluetooth Wireless Noise-Canceling Headphones - Silver",
+        "buying_options": [
+          "In stock online",
+          "4.8/5",
+          "Free delivery between Feb 14 – 18",
+          "Free 90-day returns"
+        ]
+      }
+    ],
+    "typical_price": "Typically $268–$300",
+    "description": "SONY WH-1000XM5 is a wireless headphone that provides high-resolution quality and high-quality sound with the industry's highest class noise canceling function that realizes the quietness of the \"new generation\". Industry's highest class noise canceling performance that has achieved the greatest evolution in the history of the 1000X series -Maximize the performance of the high-quality noise canceling processor QN1 by combining it with the integrated processor V1.",
+    "features": {
+      "bluetooth_version": "Bluetooth 3.0",
+      "cable_length": "3.9 ft",
+      "connectivity": "Wired, Wireless",
+      "depth": "3.03 in",
+      "ear_pad_material": "Leather",
+      "features": "Headset, Noise Canceling, Over-ear, With Bass Effects, With Detachable Cable, With Earpads, With In-cord Volume Control, With Integrated Microphone, With Microphone, With Rechargeable Battery, With Remote Control, With Touch Controls",
+      "headphone_cup_type": "Closed",
+      "headphone_driver_technology": "Dynamic",
+      "headphone_impedance": "48 ohms",
+      "headphone_magnet_material": "Neodymium",
+      "headphone_sensitivity": "102 dB headphones",
+      "height": "3.03 in",
+      "maximum_run_time": "32 hours run time",
+      "microphone_impedance": "48 ohms microphone",
+      "microphone_mount_type": "Built-in",
+      "microphone_technology": "Dynamic Technology",
+      "plated_connector_material": "Gold",
+      "quantity": "5 Pack",
+      "radio_frequency_range": "2.4 GHz",
+      "recharge_time": "4 hours",
+      "recommended_use": "Portable Electronics",
+      "remote_control_function": "Volume",
+      "sound_output": "Stereo",
+      "style": "On-ear",
+      "transmission_range": "Range: 33 ft",
+      "use": "Mobile Phone, Tablet",
+      "weight": "8.8 oz",
+      "width": "8 in",
+      "wireless_type": "Bluetooth"
+    },
+    "thumbnails": [
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXXMWhdYC_RGG46drbiaRjmQ.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXRaHZ3sLak3oZkWO7puhX7o.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXTdPuPmNTIbh2Dbo6Jfj5xE.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXcr83tO3wiJz9WxLW1E_xUQ.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXWaRAfNyzi6t8CTu2lYGX3o.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXa6TgU1j7Sc9CclLswLQPNM.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXapHSR60REKgSaKu4uv3_R0.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXeqmXvYvOX6nen_MsqfJ9kM.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXTtNOm_YWlZDUjzgkIyy-Q8.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXVRJOwDo_edBErGU1J2fYwQ.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXd4zIJwlfhskaQjTU2DdffM.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXWysM-pBtiBQKyC4zXf5slU.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXa9Lx4ImimyJ-mQYNVSxKtA.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXXaZxmdh3Q6W0XN_KyCQnV0.webp",
+      "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/4vCBFJJITNmdBIiwRFOiXfW0eDLjzzcF1Fo7cKyZo6o.webp"
+    ],
+    "reviews_results": {
+      "user_reviews": {
+        "rating": 4.7,
+        "reviews_original": "24,672 reviews",
+        "reviews": 24672,
+        "review": [
+          {
+            "title": "Not Worth It!",
+            "date": "10 months ago",
+            "rating": 2.0,
+            "source": "Reviewed on sony.com.au",
+            "user": "R Christian Fitzner",
+            "snippet": "I just returned a set of Bose Ultra headphones as the ear-cups had blown out within 6 months of use and the multi-function button made controlling audio-books and music with the headset controls tedious and slow. Having heard nothing but praise for the Sony's I chose to exchange them for ...More"
+          }
+        ]
+      }
+    }
+  },
+  "related_questions": [
+    {
+      "question": "Is it worth buying a Sony WH-1000XM5?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the Sony WH-1000XM5 headphones are generally considered worth it in 2025/2026, especially at their now-reduced price, offering top-tier noise cancellation, excellent sound quality (better with EQ), great comfort, and clear call quality, making them a strong all-around choice for travel and daily use, though some find the headband uncomfortable or miss the older folding design.",
+          "snippet_highlighted_words": [
+            "Yes, the Sony WH-1000XM5 headphones are generally considered worth it in 2025/2026"
+          ],
+          "reference_indexes": [
+            2,
+            4,
+            7,
+            10
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a detailed review of the Sony WH-1000XM5 headphones:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=vRc_6PgmM8M&t=39",
+            "thumbnail": "https://i.ytimg.com/vi/vRc_6PgmM8M/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kPutdT-SFwTPXpnk59Fyz4LPiGEw",
+            "source": "SoundGuys",
+            "date": "Dec 23, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Pros (Why They're Worth It):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Exceptional Noise Cancellation:",
+              "snippet": "Still class-leading, effectively silencing planes, commutes, and chatter.",
+              "reference_indexes": [
+                2,
+                4,
+                9
+              ]
+            },
+            {
+              "title": "Great Sound:",
+              "snippet": "Rich, detailed sound, especially after adjusting the EQ to boost detail and energy.",
+              "reference_indexes": [
+                2,
+                5
+              ]
+            },
+            {
+              "title": "Superb Comfort:",
+              "snippet": "Lightweight design with soft ear pads for long listening sessions, say many users.",
+              "reference_indexes": [
+                10
+              ]
+            },
+            {
+              "title": "Excellent Call Quality:",
+              "snippet": "Four beamforming mics ensure clear voice pickup, even in noisy environments.",
+              "reference_indexes": [
+                6,
+                10
+              ]
+            },
+            {
+              "title": "Strong Battery & Features:",
+              "snippet": "Around 27 hours of battery, useful touch controls, and a convenient carry case.",
+              "reference_indexes": [
+                9,
+                10
+              ]
+            },
+            {
+              "title": "Value:",
+              "snippet": "Significant price drops make them a much better investment now compared to launch.",
+              "reference_indexes": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses whether the Sony WH-1000XM5 headphones are still worth buying:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=vMi6olkSj7g&t=365",
+            "thumbnail": "https://i.ytimg.com/vi/vMi6olkSj7g/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lteP6PNSsiPkq7_H1DAnktBC_Lvg",
+            "source": "SoundGuys",
+            "date": "Jul 13, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Cons (Potential Drawbacks):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Comfort (Subjective):",
+              "snippet": "Some users with smaller heads find the headband puts too much pressure on the top of their head.",
+              "reference_indexes": [
+                1,
+                9
+              ]
+            },
+            {
+              "title": "Design:",
+              "snippet": "They don't fold as compactly as the older XM4s, making them bulkier for travel.",
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Build (Minor Concern):",
+              "snippet": "Some users report questionable hinge durability, though others find them robust.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Verdict: If you prioritize best-in-class ANC, comfort, clear calls, and can find them at a good sale price (under $300/£250), the WH-1000XM5s are a fantastic purchase. If you're upgrading from the XM4, the comfort and sound improvements might not justify the price for everyone unless you need the better call quality or ANC. Always try them on if possible to check headband comfort.",
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            7,
+            8
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Sony WH-1000XM5 Two-Years Later Review: Still Worth BUYING?",
+          "link": "https://www.youtube.com/watch?t=365&v=vMi6olkSj7g",
+          "snippet": "Jul 13, 2024 — whether I was in a city environment or at home i thought the connection was reliable i will say though most people are...",
+          "source": "YouTube · SoundGuys",
+          "index": 0
+        },
+        {
+          "title": "Should you buy the Sony WH-1000MX5? Answers to questions from ...",
+          "link": "https://www.reddit.com/r/headphones/comments/182yc3h/should_you_buy_the_sony_wh1000mx5_answers_to/#:~:text=I%20was%20expecting%20a%20monstrosity,Sony%20model%20in%20my%20opinion.",
+          "snippet": "Nov 24, 2023 — I was expecting a monstrosity based on what some people were writing but was pleasantly surprised to see how compact i...",
+          "source": "Reddit",
+          "index": 1
+        },
+        {
+          "title": "Sony WH 1000XM5 Review: WORTH IT in 2025? - RecordingNOW.com",
+          "link": "https://recordingnow.com/blog/sony-wh-1000xm5-review/#:~:text=The%20Sony%20WH%201000XM5%20headphones,An%20error%20occurred.",
+          "snippet": "May 21, 2025 — The Sony WH 1000XM5 headphones are an excellent all-arounder, but not quite perfect. The newer Sony WH-1000XM6, Bose Q...",
+          "source": "RecordingNOW.com",
+          "index": 2
+        },
+        {
+          "title": "Is it still worth it getting a WH-1000XM5? : r/SonyHeadphones - Reddit",
+          "link": "https://www.reddit.com/r/SonyHeadphones/comments/1dtfrpi/is_it_still_worth_it_getting_a_wh1000xm5/",
+          "snippet": "Jul 2, 2024 — Comments Section * Broquen12. • 2y ago. I'd say yes. Most people that answered here didn't realise that you're talking...",
+          "source": "Reddit",
+          "index": 3
+        },
+        {
+          "title": "Sony WH-1000XM5 - 3 Years Later Review",
+          "link": "https://www.youtube.com/watch?t=8&v=vRc_6PgmM8M",
+          "snippet": "Dec 23, 2025 — however you might be surprised to know that the XM5 headphones honestly are still pretty good to this day and in this ...",
+          "source": "YouTube · SoundGuys",
+          "index": 4
+        },
+        {
+          "title": "Sony WH-1000XM6 vs WH-1000XM5: Is the Upgrade Worth It? | Audio46",
+          "link": "https://audio46.com/blogs/headphones/sony-wh-1000xm6-vs-wh-1000xm5-is-the-upgrade-worth-it#:~:text=Meanwhile%2C%20the%20WH%2D1000XM5%20plays,such%20as%20classical%20or%20folk.",
+          "snippet": "May 29, 2025 — Meanwhile, the WH-1000XM5 plays it safer, with a smoother and more rolled-off treble that prevents harshness but also ...",
+          "source": "Audio46",
+          "index": 5
+        },
+        {
+          "title": "SONY WH-1000XM5 — 3 Years Later (Still Worth It in 2026?)",
+          "link": "https://www.youtube.com/watch?t=2&v=_A6AIdol-Xg",
+          "snippet": "Jan 18, 2026 — i've been using these headphones for about 3 years. now. and they're not perfect but with the price dropping nearly 50...",
+          "source": "YouTube · Mr K",
+          "index": 6
+        },
+        {
+          "title": "Should you buy the Sony WH-1000XM5 headphones in 2025?",
+          "link": "https://www.techradar.com/audio/headphones/should-you-buy-the-sony-wh-1000xm5-headphones-in-2025#:~:text=However%2C%20the%20WH%2D1000XM5%20headphones,making%20them%20even%20better%20value.",
+          "snippet": "Feb 7, 2025 — However, the WH-1000XM5 headphones still do cover more bases than most alternatives. Although they no longer have a sin...",
+          "source": "TechRadar",
+          "index": 7
+        },
+        {
+          "title": "What is your experience with Sony's WH-1000XM5 headphones?",
+          "link": "https://www.quora.com/What-is-your-experience-with-Sonys-WH-1000XM5-headphones#:~:text=They%20are%20robust%20and%20feel,however%2C%20before%20you%20buy%20them.",
+          "snippet": "Jun 13, 2023 — They are robust and feel as if they are made for quality materials but nothing lasts forever and depending on usage, t...",
+          "source": "Quora",
+          "index": 8
+        },
+        {
+          "title": "Sony WH-1000XM5 Wireless Headphones Review - RTINGS.com",
+          "link": "https://www.rtings.com/headphones/reviews/sony/wh-1000xm5-wireless#:~:text=The%20Sony%20WH%2D1000XM5%20are%20great%20for%20travel.,Fantastic%20ANC%20performance.",
+          "snippet": "The Sony WH-1000XM5 are great for travel. They have roughly 27 hours of continuous playback time, which will last through long day...",
+          "source": "RTINGS.com",
+          "index": 9
+        },
+        {
+          "title": "Sony WH-1000XM5 Premium Noise Canceling Headphones, Auto ...",
+          "link": "https://www.amazon.com/Sony-WH-1000XM5-Canceling-Headphones-Hands-Free/dp/B09XS7JWHH#:~:text=This%20unique%2C%20distraction%2Dfree%20listening,who%20value%20clear%2C%20crisp%20communication.&text=COMFORT%20&%20STYLE:%20Experience%20the%20perfect,who%20value%20convenience%20and%20control.",
+          "snippet": "This unique, distraction-free listening experience sets the Sony WH-1000XM5 apart from other headphones in the market. HANDS-FREE ...",
+          "source": "Amazon.com",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJJcyBpdCB3b3J0aCBidXlpbmcgYSBTb255IFdILTEwMDBYTTU/IiwibGsiOiJHaUpwY3lCcGRDQjNiM0owYUNCaWRYbHBibWNnYzI5dWVTQjNhQ0F4TURBd2VHMDEiLCJicyI6ImM0Mk9NUXZDTUJCR0VaeHVjdFM0SEVVSHBZVVk2Rnh3cWtnbmg3bzR0Q1UxQVcwa2lkVC1BWC0zQ2FXZ09PaDZ2T19kZ3d5V080UFNZcXUwRlZqZU85bWNzY0NEYWpyTTAyaERLVDFtY2NJV0pKRGZvUEZZSzlCamoyc01KNGotMGFGc2tGSG10Q0ZaXzlZT09PeGhsWXZDb3B0WXdmR2lXbTRzM3JTc09LcTZfeklVVDU5ak5pY3pNOXk4NTMwQUtRUzVrSlh3dHBKYnkzWFlHM3lnMHJoVmhpY3NJQzdrZy1ycnZNNUJwWU1tb3hjIiwiaWQiOiJmY18zOU9NYVllZkNLMklqdU1QenNPdGdRMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJJcyBpdCB3b3J0aCBidXlpbmcgYSBTb255IFdILTEwMDBYTTU%2FIiwibGsiOiJHaUpwY3lCcGRDQjNiM0owYUNCaWRYbHBibWNnYzI5dWVTQjNhQ0F4TURBd2VHMDEiLCJicyI6ImM0Mk9NUXZDTUJCR0VaeHVjdFM0SEVVSHBZVVk2Rnh3cWtnbmg3bzR0Q1UxQVcwa2lkVC1BWC0zQ2FXZ09PaDZ2T19kZ3d5V080UFNZcXUwRlZqZU85bWNzY0NEYWpyTTAyaERLVDFtY2NJV0pKRGZvUEZZSzlCamoyc01KNGotMGFGc2tGSG10Q0ZaXzlZT09PeGhsWXZDb3B0WXdmR2lXbTRzM3JTc09LcTZfeklVVDU5ak5pY3pNOXk4NTMwQUtRUzVrSlh3dHBKYnkzWFlHM3lnMHJoVmhpY3NJQzdrZy1ycnZNNUJwWU1tb3hjIiwiaWQiOiJmY18zOU9NYVllZkNLMklqdU1QenNPdGdRMF8xIn0%3D"
+    },
+    {
+      "question": "Is it worth buying a Sony WH-1000XM5 in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the Sony WH-1000XM5 are generally considered very much worth it in 2025, especially due to significant price drops, offering near-top-tier noise cancellation, excellent sound, and comfort that still rivals newer models like the XM6. They remain a smart buy for travelers, students, and professionals seeking premium features at a better value, though some users report minor durability concerns (like hinge wear) and connectivity quirks, notes RecordingNOW.com and Reddit users.",
+          "snippet_links": [
+            {
+              "text": "XM6",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=XM6&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQxccNegUI7QEQAg"
+            },
+            {
+              "text": "RecordingNOW.com and Reddit users",
+              "link": "https://www.reddit.com/r/SonyHeadphones/comments/1nb4omo/should_i_get_sony_wh1000xm5_in_2025/"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, the Sony WH-1000XM5 are generally considered very much worth it in 2025"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a review of the Sony WH-1000XM5 and whether it is still a worthwhile purchase in 2025:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=kd1-iS8e7uw&t=631",
+            "thumbnail": "https://i.ytimg.com/vi/kd1-iS8e7uw/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lU9iRi-Ieq6_AdQWLEw1l3mB_Ldw",
+            "source": "RecordingNOW",
+            "date": "Mar 19, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Why They're Worth It (Pros):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Top-Tier ANC:",
+              "snippet": "Their active noise cancellation is still considered among the best, effectively blocking out loud environments like planes and subways.",
+              "reference_indexes": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "title": "Great Sound Quality:",
+              "snippet": "Provide clear, enjoyable audio that can be customized with the app's EQ for a personalized experience.",
+              "reference_indexes": [
+                1,
+                7,
+                9
+              ]
+            },
+            {
+              "title": "Excellent Comfort:",
+              "snippet": "Designed for long listening sessions, offering a comfortable fit for most users, notes TechGearLab and YouTube reviewers https://www.youtube.com/watch?v=Ge8cbvm4VKs,.",
+              "snippet_links": [
+                {
+                  "text": "https://www.youtube.com/watch?v=Ge8cbvm4VKs",
+                  "link": "https://www.youtube.com/watch?v=Ge8cbvm4VKs"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                7,
+                9
+              ]
+            },
+            {
+              "title": "Value:",
+              "snippet": "With newer models out, their price has dropped, making them a strong contender for budget-conscious buyers seeking premium features, according to TechRadar and The Verge https://www.theverge.com/gadgets/872182/sony-xm5-noise-canceling-headphones-super-bowl-tv-deal-sale,.",
+              "snippet_links": [
+                {
+                  "text": "https://www.theverge.com/gadgets/872182/sony-xm5-noise-canceling-headphones-super-bowl-tv-deal-sale",
+                  "link": "https://www.theverge.com/gadgets/872182/sony-xm5-noise-canceling-headphones-super-bowl-tv-deal-sale"
+                }
+              ],
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Battery Life & Features:",
+              "snippet": "Solid battery life and useful features like ambient sound mode and fast charging remain relevant.",
+              "reference_indexes": [
+                5,
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can watch this video for a comprehensive review of the Sony WH-1000XM5 after two years of use:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=vMi6olkSj7g&t=386",
+            "thumbnail": "https://i.ytimg.com/vi/vMi6olkSj7g/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lteP6PNSsiPkq7_H1DAnktBC_Lvg",
+            "source": "SoundGuys",
+            "date": "Jul 13, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Points to Consider (Cons):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Non-Folding Design:",
+              "snippet": "They don't fold as compactly as older models, which can be a drawback for travel.",
+              "reference_indexes": [
+                5,
+                8
+              ]
+            },
+            {
+              "title": "Potential Durability:",
+              "snippet": "Some users report material peeling near hinges over time, though it often doesn't affect function.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            },
+            {
+              "title": "Connectivity Quirks:",
+              "snippet": "A few users experience random disconnections across different devices, though this isn't universal.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Verdict: If you prioritize exceptional noise cancellation and comfort, and can find them at a good price, the WH-1000XM5s are an excellent purchase in 2025, offering near-flagship performance without the absolute top-tier price tag, says Gogemio and YouTube reviewers https://gogemio.com/is-the-sony-wh-1000xm5-still-a-smart-buy/,.",
+          "snippet_links": [
+            {
+              "text": "Gogemio and YouTube reviewers https://gogemio.com/is-the-sony-wh-1000xm5-still-a-smart-buy/,",
+              "link": "https://www.youtube.com/watch?v=vRc_6PgmM8M"
+            }
+          ],
+          "reference_indexes": [
+            2,
+            5,
+            7
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Should I get Sony wh-1000xm5 in 2025? : r/SonyHeadphones - Reddit",
+          "link": "https://www.reddit.com/r/SonyHeadphones/comments/1nb4omo/should_i_get_sony_wh1000xm5_in_2025/#:~:text=I%20have%20mines%20for%20over,backmarket%20for%20like%20200%20quid.",
+          "snippet": "Sep 7, 2025 — I have mines for over 3 years now. I saw comments about the quality of the materials, in my case (almost 3 years as I m...",
+          "source": "RReddit · r/SonyHeadphones",
+          "index": 0
+        },
+        {
+          "title": "Wh-1000XM5 Review After 2 Years: The Good, the Bad, and Why I ...",
+          "link": "https://www.reddit.com/r/SonyHeadphones/comments/1hcq85p/wh1000xm5_review_after_2_years_the_good_the_bad/",
+          "snippet": "Dec 12, 2024 — Wh-1000XM5 Review After 2 Years: The Good, the Bad, and Why I Still Love Them * the material peeling near the hinges.",
+          "source": "Reddit",
+          "index": 1
+        },
+        {
+          "title": "Are Sony XM5 Headphones Still Worth It in 2025? - YouTube",
+          "link": "https://www.youtube.com/watch?v=Ge8cbvm4VKs",
+          "snippet": "Jun 4, 2025 — videos taking calls or just unwinding with some music they deliver consistent performance and the comfort factor is a b...",
+          "source": "YouTube · Elesha Naomi",
+          "index": 2
+        },
+        {
+          "title": "Sony WH-1000XM5 - 3 Years Later Review",
+          "link": "https://www.youtube.com/watch?t=8&v=vRc_6PgmM8M",
+          "snippet": "Dec 23, 2025 — however you might be surprised to know that the XM5 headphones honestly are still pretty good to this day and in this ...",
+          "source": "YouTube · SoundGuys",
+          "index": 3
+        },
+        {
+          "title": "Should you buy the Sony WH-1000XM5 headphones in 2025?",
+          "link": "https://www.techradar.com/audio/headphones/should-you-buy-the-sony-wh-1000xm5-headphones-in-2025#:~:text=Conclusion%20%E2%80%93%20are%20the%20Sony%20WH,just%20such%20good%20all%2Drounders.",
+          "snippet": "Feb 7, 2025 — Conclusion – are the Sony WH-1000XM5 a good buy in 2025? Thanks to the price drops, we think the XM5 are a good buy if ...",
+          "source": "TechRadar",
+          "index": 4
+        },
+        {
+          "title": "SONY WH-1000XM5 — 3 Years Later (Still Worth It in 2026?)",
+          "link": "https://www.youtube.com/watch?t=2&v=_A6AIdol-Xg",
+          "snippet": "Jan 18, 2026 — i've been using these headphones for about 3 years. now. and they're not perfect but with the price dropping nearly 50...",
+          "source": "YouTube · Mr K",
+          "index": 5
+        },
+        {
+          "title": "Sony's last-gen, but still great 1000XM5 are cheaper than ever",
+          "link": "https://www.theverge.com/gadgets/872182/sony-xm5-noise-canceling-headphones-super-bowl-tv-deal-sale#:~:text=Sony%20WH%2D1000XM5&text=The%20XM5s%20are%20worth%20considering,among%20the%20best%20currently%20available.",
+          "snippet": "Feb 2, 2026 — Sony WH-1000XM5 The XM5s are worth considering if you're curious about the newer XM6 from 2025, but are reluctant to dr...",
+          "source": "The Verge",
+          "index": 6
+        },
+        {
+          "title": "Is the Sony WH-1000XM5 Still a Smart Buy? - Gogemio",
+          "link": "https://gogemio.com/is-the-sony-wh-1000xm5-still-a-smart-buy/#:~:text=%E2%80%9CSound%20quality%20is%20excellent%2C%20though,to%20be%20a%20fan%20favorite.",
+          "snippet": "Oct 31, 2025 — “Sound quality is excellent, though the build feels a bit delicate over time.” – Yeetusdelete0, Sony Forum. Conclusion...",
+          "source": "Gogemio",
+          "index": 7
+        },
+        {
+          "title": "Sony WH-1000XM5 Review: Best Noise-Canceling Headphones for ...",
+          "link": "https://robbsutton.com/sony-wh-review/#:~:text=in%20the%20app-,Final%20Verdict,investment%20you%20won't%20regret.",
+          "snippet": "Dec 20, 2025 — Final Verdict In summary, the Sony WH-1000XM5 represents a significant step forward in noise-canceling headphone techn...",
+          "source": "robbsutton.com",
+          "index": 8
+        },
+        {
+          "title": "Sony WH-1000XM5 Review | Tested & Rated - TechGearLab",
+          "link": "https://www.techgearlab.com/reviews/audio/wireless-headphones/sony-wh-1000xm5#:~:text=Our%20Verdict,of%20our%20favorite%20wireless%20headphones.",
+          "snippet": "Aug 1, 2025 — Our Verdict The Sony WH-1000XM5 stands out above most competitors, offering vibrant, immersive sound across all genres,",
+          "source": "TechGearLab",
+          "index": 9
+        },
+        {
+          "title": "Sony WH-1000XM5 headphones review: New design and improved sound quality | Mashable",
+          "link": "https://mashable.com/review/sony-wh-1000xm5-headphones#:~:text=According%20to%20Mashable%2C%20the%20Sony%20WH%2D1000XM5%20headphones,Customizable%20controls%2C%20including%20ambient%20mode%20and%20services",
+          "snippet": "May 21, 2022 — According to Mashable, the Sony WH-1000XM5 headphones are a good choice for first-time buyers and those upgrading from...",
+          "source": "Mashable",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJJcyBpdCB3b3J0aCBidXlpbmcgYSBTb255IFdILTEwMDBYTTUgaW4gMjAyNT8iLCJsayI6IkdpcHBjeUJwZENCM2IzSjBhQ0JpZFhscGJtY2djMjl1ZVNCM2FDQXhNREF3ZUcwMUlHbHVJREl3TWpVIiwiYnMiOiJjNDJPTVF2Q01CQkdFWnh1Y3RTNEhFVUhwWVVZNkZ4d3FrZ25oN280dENVMUFXMGtpZFQtQVgtM0NhV2dPT2g2dk9fZGd3eVdPNFBTWXF1MEZWamVPOW1jc2NDRGFqck0wMmhES1QxbWNjSVdKSkRmb1BGWUs5QmpqMnNNSjRqLTBhRnNrRkhtdENGWl85WU9PT3hobFl2Q29wdFl3ZkdpV200czNyU3NPS3E2X3pJVVQ1OWpOaWN6TTl5ODUzMEFLUVM1a0pYd3RwSmJ5M1hZRzN5ZzByaFZoaWNzSUM3a2ctcnJ2TTVCcFlNbW94YyIsImlkIjoiZmNfMzlPTWFZZWZDSzJJanVNUHpzT3RnUTBfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJJcyBpdCB3b3J0aCBidXlpbmcgYSBTb255IFdILTEwMDBYTTUgaW4gMjAyNT8iLCJsayI6IkdpcHBjeUJwZENCM2IzSjBhQ0JpZFhscGJtY2djMjl1ZVNCM2FDQXhNREF3ZUcwMUlHbHVJREl3TWpVIiwiYnMiOiJjNDJPTVF2Q01CQkdFWnh1Y3RTNEhFVUhwWVVZNkZ4d3FrZ25oN280dENVMUFXMGtpZFQtQVgtM0NhV2dPT2g2dk9fZGd3eVdPNFBTWXF1MEZWamVPOW1jc2NDRGFqck0wMmhES1QxbWNjSVdKSkRmb1BGWUs5QmpqMnNNSjRqLTBhRnNrRkhtdENGWl85WU9PT3hobFl2Q29wdFl3ZkdpV200czNyU3NPS3E2X3pJVVQ1OWpOaWN6TTl5ODUzMEFLUVM1a0pYd3RwSmJ5M1hZRzN5ZzByaFZoaWNzSUM3a2ctcnJ2TTVCcFlNbW94YyIsImlkIjoiZmNfMzlPTWFZZWZDSzJJanVNUHpzT3RnUTBfMSJ9"
+    },
+    {
+      "question": "What is the lowest price of Sony 1000XM5?",
+      "type": "featured_snippet",
+      "snippet": "This product's current Price in India is ₹27,989 and the lowest final price is ₹21,990. The average and highest prices are ₹28,436 and ₹83,999 respectively. The current offer price of the product is ₹26,489, which is ₹1,947 less than the average price.",
+      "title": "Sony WH-1000XM5 Best Active Noise Cancelling Wireless - Price History",
+      "link": "https://pricehistory.app/p/sony-wh-1000xm5-best-active-noise-cancelling-1n4hLvyp#:~:text=This%20product's%20current%20Price%20in,less%20than%20the%20average%20price.",
+      "displayed_link": "https://pricehistory.app › sony-wh-1000xm5-best-active-...",
+      "source_logo": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/SK8Y0NqaHP7WE_9YNwZ7B1cIGafJq2SJlrVE_miLdbA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsb3dlc3QgcHJpY2Ugb2YgU29ueSAxMDAwWE01PyIsImxrIjoiR2hsemIyNTVJREV3TURCNGJUVWdiRzkzWlhOMElIQnlhV05sIiwiYnMiOiJjNDJPTVF2Q01CQkdFWnh1Y3RTNEhFVUhwWVVZNkZ4d3FrZ25oN280dENVMUFXMGtpZFQtQVgtM0NhV2dPT2g2dk9fZGd3eVdPNFBTWXF1MEZWamVPOW1jc2NDRGFqck0wMmhES1QxbWNjSVdKSkRmb1BGWUs5QmpqMnNNSjRqLTBhRnNrRkhtdENGWl85WU9PT3hobFl2Q29wdFl3ZkdpV200czNyU3NPS3E2X3pJVVQ1OWpOaWN6TTl5ODUzMEFLUVM1a0pYd3RwSmJ5M1hZRzN5ZzByaFZoaWNzSUM3a2ctcnJ2TTVCcFlNbW94YyIsImlkIjoiZmNfMzlPTWFZZWZDSzJJanVNUHpzT3RnUTBfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsb3dlc3QgcHJpY2Ugb2YgU29ueSAxMDAwWE01PyIsImxrIjoiR2hsemIyNTVJREV3TURCNGJUVWdiRzkzWlhOMElIQnlhV05sIiwiYnMiOiJjNDJPTVF2Q01CQkdFWnh1Y3RTNEhFVUhwWVVZNkZ4d3FrZ25oN280dENVMUFXMGtpZFQtQVgtM0NhV2dPT2g2dk9fZGd3eVdPNFBTWXF1MEZWamVPOW1jc2NDRGFqck0wMmhES1QxbWNjSVdKSkRmb1BGWUs5QmpqMnNNSjRqLTBhRnNrRkhtdENGWl85WU9PT3hobFl2Q29wdFl3ZkdpV200czNyU3NPS3E2X3pJVVQ1OWpOaWN6TTl5ODUzMEFLUVM1a0pYd3RwSmJ5M1hZRzN5ZzByaFZoaWNzSUM3a2ctcnJ2TTVCcFlNbW94YyIsImlkIjoiZmNfMzlPTWFZZWZDSzJJanVNUHpzT3RnUTBfMSJ9"
+    },
+    {
+      "question": "Which is better, Sony XM5 or Bose?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Neither the Sony WH-1000XM5 nor Bose (QuietComfort Ultra/QC) is definitively \"better\"; they excel in different areas, with Sony often winning on battery, features, and value (more detailed sound after EQ, better mic/controls), while Bose leads in out-of-box comfort, build, best-in-class ANC (especially wind), and sometimes richer out-of-box sound or portability. Your choice depends on prioritizing battery life, features, and value (Sony) or comfort, build, and top-tier ANC/sound (Bose).",
+          "snippet_highlighted_words": [
+            "Neither the Sony WH-1000XM5 nor Bose (QuietComfort Ultra/QC) is definitively \"better\""
+          ],
+          "reference_indexes": [
+            1,
+            6,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a detailed comparison of the two headphones:",
+          "video": {
+            "link": "https://www.youtube.com/shorts/423vOauZTM4",
+            "thumbnail": "https://i.ytimg.com/vi/423vOauZTM4/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3m_2_oByoT5CmFbwyGTN-MmIvoSlg",
+            "source": "RecordingNOW",
+            "date": "Mar 21, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Choose Sony WH-1000XM5 if:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Battery Life: You need longer listening times."
+            },
+            {
+              "snippet": "Features & Value: Want more features for potentially a lower price and better overall value."
+            },
+            {
+              "snippet": "Controls: Prefer intuitive, precise tap controls."
+            },
+            {
+              "snippet": "Microphone: Better call quality."
+            },
+            {
+              "snippet": "Sound (with EQ): Want detailed, balanced sound after using the app's equalizer.",
+              "reference_indexes": [
+                1,
+                2,
+                4,
+                7,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video highlights the sound quality differences between the two models:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=jOGSXa5wOe4&t=270",
+            "thumbnail": "https://i.ytimg.com/vi/jOGSXa5wOe4/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nn3nB54-8q2ij50j1E0ZTJU2YrEQ",
+            "source": "RecordingNOW",
+            "date": "Mar 18, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Choose Bose QuietComfort (Ultra/QC) if:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Comfort & Build: Prioritize all-day comfort, lighter feel, and a sturdier build.",
+              "reference_indexes": [
+                0,
+                1,
+                6,
+                10
+              ]
+            },
+            {
+              "snippet": "Noise Cancellation (ANC): Need the absolute best ANC, especially for wind noise.",
+              "reference_indexes": [
+                3,
+                6,
+                9
+              ]
+            },
+            {
+              "snippet": "Sound (Out-of-Box): Prefer rich, consumer-friendly bass and treble without needing EQ.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "snippet": "Portability: Value the more compact folding design and case.",
+              "reference_indexes": [
+                9
+              ]
+            },
+            {
+              "snippet": "Audiophile Sound: Want richer sound with better depth and soundstage (especially QC Ultra).",
+              "reference_indexes": [
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this video for a direct comparison of the sound and noise cancellation features:",
+          "video": {
+            "link": "https://www.youtube.com/shorts/UgFCqdUI6q4",
+            "thumbnail": "https://i.ytimg.com/vi/UgFCqdUI6q4/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3khaelIeDY0dvVX0jr18uh8CohO9g",
+            "source": "RecordingNOW",
+            "date": "Apr 4, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Differences at a Glance:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "ANC: Bose generally wins, especially for wind/chatter.",
+              "snippet_links": [
+                {
+                  "text": "ANC",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=ANC&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQxccNegUIygIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                6,
+                9
+              ]
+            },
+            {
+              "snippet": "Sound: Sony needs EQ for detail; Bose offers richer sound out-of-box but can also be great with EQ.",
+              "snippet_links": [
+                {
+                  "text": "Sound",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sound&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQxccNegUI4gIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4,
+                5,
+                8
+              ]
+            },
+            {
+              "snippet": "Comfort: Bose often feels lighter/more comfortable for long sessions.",
+              "snippet_links": [
+                {
+                  "text": "Comfort",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Comfort&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQxccNegUI6wIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1,
+                10
+              ]
+            },
+            {
+              "snippet": "Battery: Sony has longer battery life.",
+              "snippet_links": [
+                {
+                  "text": "Battery",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Battery&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQxccNegUI7wIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                9,
+                10
+              ]
+            },
+            {
+              "snippet": "Features: Sony offers LDAC, 360 Reality Audio, better mics/controls. Bose offers aptX Adaptive and spatial audio (Ultra).",
+              "snippet_links": [
+                {
+                  "text": "Features",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Features&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQxccNegUI8AIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                6,
+                7,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Bose Quietcomfort Ultra headphones vs Sony WH-1000XM5 - Reddit",
+          "link": "https://www.reddit.com/r/bose/comments/17g7vw2/bose_quietcomfort_ultra_headphones_vs_sony/#:~:text=Bose%20are%20well%20built%2C%20but,have%20tested%20in%20my%20house.",
+          "snippet": "Oct 25, 2023 — Bose are well built, but they feel more fragile than the XM5 (or the QC45 from memory). The ear cups feel shallow and ...",
+          "source": "RReddit · r/bose",
+          "index": 0
+        },
+        {
+          "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra Headphones - Reddit",
+          "link": "https://www.reddit.com/r/SonyHeadphones/comments/1gnbzch/sony_wh1000xm5_vs_bose_quietcomfort_ultra/#:~:text=If%20you%20want%20better%20comfort,get%20the%20Sony%20WH%2D1000XM5",
+          "snippet": "Nov 9, 2024 — If you want better comfort, better build quality, better transparency mode, better after sales support, prefer warmer s...",
+          "source": "Reddit",
+          "index": 1
+        },
+        {
+          "title": "Bose QuietComfort Ultra VS Sony WH-1000XM5 - Reddit",
+          "link": "https://www.reddit.com/r/bose/comments/1dy8gzz/bose_quietcomfort_ultra_vs_sony_wh1000xm5/#:~:text=Overall:%20*%20Sony%20XM5%20offers%20superior%20value,drawbacks%20like%20ANC%20hiss%20and%20control%20issues.",
+          "snippet": "Jul 8, 2024 — Overall: * Sony XM5 offers superior value with better features and performance despite some comfort and portability dr...",
+          "source": "Reddit",
+          "index": 2
+        },
+        {
+          "title": "Sony xm5 vs bose qc ultra (headphones) review from a ... - Reddit",
+          "link": "https://www.reddit.com/r/headphones/comments/1hsbbvc/sony_xm5_vs_bose_qc_ultra_headphones_review_from/#:~:text=I%20found%20that%20both%20perform,much%20better%20at%20handling%20it.",
+          "snippet": "Jan 3, 2025 — I found that both perform well, but excel in different settings. In a quiet environment, the Bose provides clearer soun...",
+          "source": "Reddit",
+          "index": 3
+        },
+        {
+          "title": "Bose QuietComfort vs Sony WH-1000XM5: Honest Comparison ...",
+          "link": "https://www.youtube.com/watch?t=247&v=jOGSXa5wOe4",
+          "snippet": "Mar 18, 2025 — and full transparency mode. so you can dial in your setting. although the XM5. does allow you to turn both of these of...",
+          "source": "YouTube · RecordingNOW",
+          "index": 4
+        },
+        {
+          "title": "Bose QuietComfort vs Sony WH-1000XM5: Honest Comparison ...",
+          "link": "https://www.youtube.com/shorts/423vOauZTM4?t=31",
+          "snippet": "Mar 21, 2025 — performance I think the XM5 is one of the best in the world right now but the quiet comfort is no slouch. and is nearl...",
+          "source": "YouTube · RecordingNOW",
+          "index": 5
+        },
+        {
+          "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra Headphones ...",
+          "link": "https://www.rtings.com/headphones/tools/compare/sony-wh-1000xm5-wireless-vs-bose-quietcomfort-ultra-headphones-wireless/33024/44629#:~:text=The%20Bose%20QuietComfort%20Ultra%20Headphones,5",
+          "snippet": "The Bose QuietComfort Ultra Headphones Wireless have the edge over the Sony WH-1000XM5 Wireless. The Bose are more comfortable and...",
+          "source": "RTINGS.com",
+          "index": 6
+        },
+        {
+          "title": "Bose QuietComfort Ultra Headphones vs Sony WH-1000XM5 - What Hi-Fi?",
+          "link": "https://www.whathifi.com/advice/bose-quietcomfort-ultra-headphones-vs-sony-wh-1000xm5#:~:text=The%20short%20answer:,more%20balanced%20all%2Dround%20choice.",
+          "snippet": "Oct 17, 2024 — The short answer: Bose QuietComfort Ultra Headphones and Sony WH-1000XM5 are premium flagship wireless noise-cancellin...",
+          "source": "What Hi-Fi?",
+          "index": 7
+        },
+        {
+          "title": "Bose QuietComfort Ultra vs Sony WH-1000XM5: Which is Better?",
+          "link": "https://recordingnow.com/blog/bose-quietcomfort-ultra-vs-sony-wh-1000xm5/#:~:text=Both%20the%20Bose%20QuietComfort%20Ultra,the%20XM5%2C%20depending%20on%20sales.",
+          "snippet": "Both the Bose QuietComfort Ultra and Sony WH-1000XM5 have equally best-in-class noise cancelling performance and all-day comfort.",
+          "source": "RecordingNOW.com",
+          "index": 8
+        },
+        {
+          "title": "Bose QuietComfort Ultra vs. Sony WH-1000XM5: Tried and Tested",
+          "link": "https://www.rollingstone.com/product-recommendations/electronics/bose-quietcomfort-ultra-vs-sony-wh-1000xm5-headphones-review-1235323480/#:~:text=Overall%2C%20I%20like%20the%20customizability,and%20slightly%20more%20detailed%20sound.",
+          "snippet": "Apr 23, 2025 — Overall, I like the customizability of Bose's ANC, and it slightly outperforms Sony in cutting out background noise, w...",
+          "source": "Rolling Stone",
+          "index": 9
+        },
+        {
+          "title": "Bose 700 Headphones vs Sony WH-1000XM5 Wireless",
+          "link": "https://www.rtings.com/headphones/tools/compare/bose-700-headphones-wireless-vs-sony-wh-1000xm5-wireless/896/33024#:~:text=The%20Bose%20700%20Headphones%20Wireless%20and%20the,support%20LDAC%2C%20and%20have%20360%20Reality%20Audio.",
+          "snippet": "The Bose 700 Headphones Wireless and the Sony WH-1000XM5 Wireless are both noise-cancelling headphones. The Bose are more comforta...",
+          "source": "RTINGS.com",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJXaGljaCBpcyBiZXR0ZXIsIFNvbnkgWE01IG9yIEJvc2U/IiwibGsiOiJHaUIzYUdsamFDQnBjeUJpWlhSMFpYSWdjMjl1ZVNCNGJUVWdiM0lnWW05elpRIiwiYnMiOiJjNDJPTVF2Q01CQkdFWnh1Y3RTNEhFVUhwWVVZNkZ4d3FrZ25oN280dENVMUFXMGtpZFQtQVgtM0NhV2dPT2g2dk9fZGd3eVdPNFBTWXF1MEZWamVPOW1jc2NDRGFqck0wMmhES1QxbWNjSVdKSkRmb1BGWUs5QmpqMnNNSjRqLTBhRnNrRkhtdENGWl85WU9PT3hobFl2Q29wdFl3ZkdpV200czNyU3NPS3E2X3pJVVQ1OWpOaWN6TTl5ODUzMEFLUVM1a0pYd3RwSmJ5M1hZRzN5ZzByaFZoaWNzSUM3a2ctcnJ2TTVCcFlNbW94YyIsImlkIjoiZmNfMzlPTWFZZWZDSzJJanVNUHpzT3RnUTBfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGMzaGFOVUZKUWtwRE9XZElURjh5ZVhOeGFuWlVka0ZHYWxwUGRHOUlTbkZ1VmxZeUxWRlRWazVLVmpkR1YzUldNMkZQTVVNd1NVTXRZelZqTTB0UmEzSjFaMmRyZFdwMlZVWTVYMVJpVkd4elNtRlhSek4xTVhJMVp4SVhNemxQVFdGWlpXWkRTekpKYW5WTlVIcHpUM1JuVVRBYUlrRktTMHhHYlVsdWJHOHpWekZOVDJkNlVtOUhPVmRpZVdKdFNYWnFaV2x4WmtFIiwiZmN2IjoiMyIsImVpIjoiMzlPTWFZZWZDSzJJanVNUHpzT3RnUTAiLCJxYyI6IkNoTmlkWGtnYzI5dWVTQjNhQ0F4TURBd2VHMDFFQUI5eExSQVB3IiwicXVlc3Rpb24iOiJXaGljaCBpcyBiZXR0ZXIsIFNvbnkgWE01IG9yIEJvc2U%2FIiwibGsiOiJHaUIzYUdsamFDQnBjeUJpWlhSMFpYSWdjMjl1ZVNCNGJUVWdiM0lnWW05elpRIiwiYnMiOiJjNDJPTVF2Q01CQkdFWnh1Y3RTNEhFVUhwWVVZNkZ4d3FrZ25oN280dENVMUFXMGtpZFQtQVgtM0NhV2dPT2g2dk9fZGd3eVdPNFBTWXF1MEZWamVPOW1jc2NDRGFqck0wMmhES1QxbWNjSVdKSkRmb1BGWUs5QmpqMnNNSjRqLTBhRnNrRkhtdENGWl85WU9PT3hobFl2Q29wdFl3ZkdpV200czNyU3NPS3E2X3pJVVQ1OWpOaWN6TTl5ODUzMEFLUVM1a0pYd3RwSmJ5M1hZRzN5ZzByaFZoaWNzSUM3a2ctcnJ2TTVCcFlNbW94YyIsImlkIjoiZmNfMzlPTWFZZWZDSzJJanVNUHpzT3RnUTBfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Sony WH-1000XM5 Premium Wireless Noise Canceling ...",
+      "link": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-b?srsltid=AfmBOorCDtSSslT8jPaOwf9j7z8VjVAaz9Yl8Pdl_3mMwpAm0l_MeF-3",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-b%3Fsrsltid%3DAfmBOorCDtSSslT8jPaOwf9j7z8VjVAaz9Yl8Pdl_3mMwpAm0l_MeF-3&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECBYQAQ",
+      "displayed_link": "https://electronics.sony.com › headphones › headband",
+      "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtokkDItgToL6jC-eSoSdaDg.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtl3nL1RdK2293-GMjXblh4Y.png",
+      "snippet": "Explore Sony's WH-1000XM5 wireless headphones with noise cancellation, superior sound and call quality. Learn more now!",
+      "snippet_highlighted_words": [
+        "Explore Sony's WH-1000XM5 wireless headphones"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 299.99,
+            "currency": "$",
+            "rating": 4.4,
+            "reviews": 6188
+          },
+          "extensions": [
+            "$299.99",
+            "Old price $400",
+            "$400",
+            "In stock",
+            "4.4(6,188)",
+            "Free delivery",
+            "Free 30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explore Sony's WH-1000XM5 wireless headphones with noise cancellation, superior sound and call quality. Learn more now!",
+          "source_info_link": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-b?srsltid=AfmBOorCDtSSslT8jPaOwf9j7z8VjVAaz9Yl8Pdl_3mMwpAm0l_MeF-3",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtgysOnq9zRyubjr_CJymEdkuPwUQGTD5dsctMMplFrgg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-b?srsltid=AfmBOorCDtSSslT8jPaOwf9j7z8VjVAaz9Yl8Pdl_3mMwpAm0l_MeF-3&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Felectronics.sony.com%2Faudio%2Fheadphones%2Fheadband%2Fp%2Fwh1000xm5-b%3Fsrsltid%3DAfmBOorCDtSSslT8jPaOwf9j7z8VjVAaz9Yl8Pdl_3mMwpAm0l_MeF-3",
+      "source": "Sony Electronics"
+    },
+    {
+      "position": 2,
+      "title": "Sony WH-1000XM5 Premium Noise Canceling ...",
+      "link": "https://www.amazon.com/Sony-WH-1000XM5-Canceling-Headphones-Hands-Free/dp/B09XS7JWHH",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/Sony-WH-1000XM5-Canceling-Headphones-Hands-Free/dp/B09XS7JWHH&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECBUQAQ",
+      "displayed_link": "https://www.amazon.com › Sony-WH-1000XM5-Cance...",
+      "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCth4lUl4eJK_-VgxUQGqpY0c.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtsN6NLL_UACf6WWIQbK3d3M.png",
+      "snippet": "Sony WH-1000XM5 Premium Noise Canceling Headphones, Auto NC Optimizer, 30-Hour Battery, Alexa Voice Control, Black. 1K+ bought in past month.",
+      "snippet_highlighted_words": [
+        "Sony WH-1000XM5 Premium Noise Canceling Headphones"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sony WH-1000XM5 Premium Noise Canceling Headphones, Auto NC Optimizer, 30-Hour Battery, Alexa Voice Control, Black. 1K+ bought in past month.",
+          "source_info_link": "https://www.amazon.com/Sony-WH-1000XM5-Canceling-Headphones-Hands-Free/dp/B09XS7JWHH",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtlcmT6Arat4oZhjCEUGQ-Dm1HwyM_U3tPLwIE4dp2INU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.com/Sony-WH-1000XM5-Canceling-Headphones-Hands-Free/dp/B09XS7JWHH&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.com%2FSony-WH-1000XM5-Canceling-Headphones-Hands-Free%2Fdp%2FB09XS7JWHH",
+      "source": "Amazon.com"
+    },
+    {
+      "position": 3,
+      "title": "WH-1000XM5 Wireless Noise-Canceling Over-the-Ear ...",
+      "link": "https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-canceling-over-the-ear-headphones-silver/J7XSRH5CXV",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-canceling-over-the-ear-headphones-silver/J7XSRH5CXV&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECBkQAQ",
+      "displayed_link": "https://www.bestbuy.com › Headphones › All Headphones",
+      "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtn5CmEDj3lkzh512kIxgm4o.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtgvBqaD0-bs4PG88RLKfg9Q.png",
+      "snippet": "Sony - WH-1000XM5 Wireless Noise-Canceling Over-the-Ear Headphones - Silver ; Model · WH1000XM5/S ; Comp. Value: $398.00 ; or. 4 payments starting at$66.00. with.",
+      "snippet_highlighted_words": [
+        "Sony - WH-1000XM5 Wireless Noise-Canceling Over-the-Ear Headphones"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 298.0,
+            "currency": "$",
+            "rating": 4.6,
+            "reviews": 6108
+          },
+          "extensions": [
+            "$298.00",
+            "Old price $398",
+            "$398",
+            "In stock",
+            "4.6(6,108)",
+            "Free delivery",
+            "15-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Sony - WH-1000XM5 Wireless Noise-Canceling Over-the-Ear Headphones - Silver ; Model · WH1000XM5/S ; Comp. Value: $398.00 ; or. 4 payments starting at$66.00. with.",
+          "source_info_link": "https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-canceling-over-the-ear-headphones-silver/J7XSRH5CXV",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtkHMIt-KlWrE867qRiNXObBvLSclI_q89sTGEbLQhwbp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-canceling-over-the-ear-headphones-silver/J7XSRH5CXV&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bestbuy.com%2Fproduct%2Fsony-wh-1000xm5-wireless-noise-canceling-over-the-ear-headphones-silver%2FJ7XSRH5CXV",
+      "source": "Best Buy"
+    },
+    {
+      "position": 4,
+      "title": "Sony WH-1000XM5 (Black) Over-ear Bluetooth® wireless ...",
+      "link": "https://www.crutchfield.com/p_158100XM5B/Sony-WH-1000XM5-Black.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.crutchfield.com/p_158100XM5B/Sony-WH-1000XM5-Black.html&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECBgQAQ",
+      "displayed_link": "https://www.crutchfield.com › Sony-WH-1000XM5-Bl...",
+      "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtiRsKHpDDy_FKK-wGH8fySo.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtp1ZLYjvL0b3yGz9wZPX0sQ.png",
+      "snippet": "Product info: closed-back, over-the-ear headphones with active noise cancellation; flexible headband with large, breathable earcups.",
+      "snippet_highlighted_words": [
+        "closed-back, over-the-ear headphones with active noise cancellation"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 298.0,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 125
+          },
+          "extensions": [
+            "$298.00",
+            "Old price $398",
+            "$398",
+            "In stock",
+            "4.5(125)",
+            "Free delivery",
+            "60-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Product info: closed-back, over-the-ear headphones with active noise cancellation; flexible headband with large, breathable earcups.",
+          "source_info_link": "https://www.crutchfield.com/p_158100XM5B/Sony-WH-1000XM5-Black.html",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtjL7CPaMUVdA3q0llEO_oaDhXpgTKH3o0kF213ixXjxO.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.crutchfield.com/p_158100XM5B/Sony-WH-1000XM5-Black.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.crutchfield.com%2Fp_158100XM5B%2FSony-WH-1000XM5-Black.html",
+      "source": "Crutchfield"
+    },
+    {
+      "position": 5,
+      "title": "Sony WH-1000XM5/B Wireless Industry Leading Noise ...",
+      "link": "https://www.ebay.com/itm/314074071401",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ebay.com/itm/314074071401&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECBcQAQ",
+      "displayed_link": "https://www.ebay.com › itm",
+      "thumbnail": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtoBXCoRv9u3MO-4GQsB7iYI.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtkcsMtBuVPB8X2hVJvhJYBQ.png",
+      "snippet": "Crystal clear hands-free calling with 4 beamforming microphones, precise voice pickup, and advanced audio signal processing.",
+      "snippet_highlighted_words": [
+        "Crystal clear hands-free calling"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 169.99,
+            "currency": "$",
+            "rating": 4.8,
+            "reviews": 238
+          },
+          "extensions": [
+            "$169.99",
+            "Old price $400",
+            "$400",
+            "In stock",
+            "4.8(238)",
+            "Free delivery",
+            "Free 30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Crystal clear hands-free calling with 4 beamforming microphones, precise voice pickup, and advanced audio signal processing.",
+          "source_info_link": "https://www.ebay.com/itm/314074071401",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtuYFFVZZodZMILScPIpa86cJ_SstxTTDiBtjOpFzrIZq.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ebay.com/itm/314074071401&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ebay.com%2Fitm%2F314074071401",
+      "source": "eBay"
+    },
+    {
+      "position": 6,
+      "title": "Sony WH-1000XM5 The Best Wireless Noise Canceling ...",
+      "link": "https://www.walmart.com/ip/Sony-WH-1000XM5-The-Best-Wireless-Noise-Canceling-Headphones-Black/386006068",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.walmart.com/ip/Sony-WH-1000XM5-The-Best-Wireless-Noise-Canceling-Headphones-Black/386006068&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECHQQAQ",
+      "displayed_link": "https://www.walmart.com › Sony-WH-1000XM5-The-...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdnkVRXqP2svGRCwSzDOMa1204TRbLBxJnFzeGXA-FmnnfFChAcJiO&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtiEtjD2fIShrpbNUreW3Uws.png",
+      "snippet": "Magnificent Sound, engineered to perfection; Crystal clear hands-free calling; Up to 30-hour battery life with quick charging (3 min charge for 3 hours of ...",
+      "snippet_highlighted_words": [
+        "Magnificent Sound, engineered to perfection"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 298.0,
+            "currency": "$",
+            "rating": 4.4,
+            "reviews": 1361
+          },
+          "extensions": [
+            "$298.00",
+            "Old price $400",
+            "$400",
+            "In stock",
+            "4.4(1,361)",
+            "Free delivery",
+            "Free 90-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Magnificent Sound, engineered to perfection; Crystal clear hands-free calling; Up to 30-hour battery life with quick charging (3 min charge for 3 hours of ...",
+          "source_info_link": "https://www.walmart.com/ip/Sony-WH-1000XM5-The-Best-Wireless-Noise-Canceling-Headphones-Black/386006068",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtrfXyrL-6kTi_XfAX6rfeVPfR3P9oM8XNG3XgEUPJIaB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.walmart.com/ip/Sony-WH-1000XM5-The-Best-Wireless-Noise-Canceling-Headphones-Black/386006068&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.walmart.com%2Fip%2FSony-WH-1000XM5-The-Best-Wireless-Noise-Canceling-Headphones-Black%2F386006068",
+      "source": "Walmart"
+    },
+    {
+      "position": 7,
+      "title": "Sony WH-1000XM5 Bluetooth Wireless Noise-Canceling ...",
+      "link": "https://www.target.com/p/sony-wh-1000xm5-bluetooth-wireless-noise-canceling-headphones-black/-/A-86314264",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.target.com/p/sony-wh-1000xm5-bluetooth-wireless-noise-canceling-headphones-black/-/A-86314264&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECHAQAQ",
+      "displayed_link": "https://www.target.com › sony-wh-1000xm5-bluetooth-...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Bns-fk8o76JrmSK2XYgyNokKqzn1EeSbHRXqOsTcpUaucx684LCN&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtsttj6qkYqP9HLzejm_9K5A.png",
+      "snippet": "Shop Sony WH-1000XM5 Bluetooth Wireless Noise-Canceling Headphones - Black at Target. Choose from Same Day Delivery, Drive Up or Order Pickup.",
+      "snippet_highlighted_words": [
+        "Sony WH-1000XM5 Bluetooth Wireless Noise-Canceling Headphones"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 299.99,
+            "currency": "$",
+            "rating": 4.4,
+            "reviews": 1618
+          },
+          "extensions": [
+            "$299.99",
+            "Old price $400",
+            "$400",
+            "In stock",
+            "4.4(1,618)",
+            "Free delivery",
+            "Free 90-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop Sony WH-1000XM5 Bluetooth Wireless Noise-Canceling Headphones - Black at Target. Choose from Same Day Delivery, Drive Up or Order Pickup.",
+          "source_info_link": "https://www.target.com/p/sony-wh-1000xm5-bluetooth-wireless-noise-canceling-headphones-black/-/A-86314264",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCthGOmPUw0Bi520QhCQrR-DAq4NY5Q0Dye9VlElKlLcWR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.target.com/p/sony-wh-1000xm5-bluetooth-wireless-noise-canceling-headphones-black/-/A-86314264&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.target.com%2Fp%2Fsony-wh-1000xm5-bluetooth-wireless-noise-canceling-headphones-black%2F-%2FA-86314264",
+      "source": "Target"
+    },
+    {
+      "position": 8,
+      "title": "Sony WH1000XM5 Wireless Bluetooth Noise Canceling ...",
+      "link": "https://www.shopmyexchange.com/sony-wh1000xm5-wireless-bluetooth-noise-canceling-over-ear-headphones-black/3251926",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.shopmyexchange.com/sony-wh1000xm5-wireless-bluetooth-noise-canceling-over-ear-headphones-black/3251926&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECG4QAQ",
+      "displayed_link": "https://www.shopmyexchange.com › sony-wh1000xm5-...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvQYdOqIOToOISxxoN-G_RnMIitr8egAfeCXtz6ZIlyyo-rZogPilD&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtkAhpmJzH64jyx-I2SkQbgc.png",
+      "snippet": "Industry-leading noise cancellation optimized to you. Magnificent Sound, engineered to perfection. Crystal clear hands-free calling.",
+      "snippet_highlighted_words": [
+        "Industry-leading noise cancellation optimized to you"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "rating": 4.2,
+            "reviews": 350
+          },
+          "extensions": [
+            "4.2(350)",
+            "Free delivery over $49",
+            "90-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Industry-leading noise cancellation optimized to you. Magnificent Sound, engineered to perfection. Crystal clear hands-free calling.",
+          "source_info_link": "https://www.shopmyexchange.com/sony-wh1000xm5-wireless-bluetooth-noise-canceling-over-ear-headphones-black/3251926",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtqEjsz9IuI-KY3qX29LamiDwAyfqGv-tnUZAVVew_bxr.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.shopmyexchange.com/sony-wh1000xm5-wireless-bluetooth-noise-canceling-over-ear-headphones-black/3251926&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.shopmyexchange.com%2Fsony-wh1000xm5-wireless-bluetooth-noise-canceling-over-ear-headphones-black%2F3251926",
+      "source": "Exchange"
+    },
+    {
+      "position": 9,
+      "title": "Does anyone know any major stores where you can try out ...",
+      "link": "https://www.reddit.com/r/SonyHeadphones/comments/vqy96h/does_anyone_know_any_major_stores_where_you_can/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/SonyHeadphones/comments/vqy96h/does_anyone_know_any_major_stores_where_you_can/&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQFnoECG0QAQ",
+      "displayed_link": "8 comments · 3 years ago",
+      "favicon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCtmA-bJhT7NUHQP6FtGjwHYY.png",
+      "snippet": "[Headphones ] Sony WH-1000XM5 + Free WF-C700N Earbuds - $248 (52% off) - Amazon. 154. 56 ...",
+      "snippet_highlighted_words": [
+        "Sony WH-1000XM5"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "[Headphones ] Sony WH-1000XM5 + Free WF-C700N Earbuds - $248 (52% off) - Amazon. 154. 56 ...",
+          "source_info_link": "https://www.reddit.com/r/SonyHeadphones/comments/vqy96h/does_anyone_know_any_major_stores_where_you_can/",
+          "icon": "https://serpapi.com/searches/698cd3dc03610a9170bebad0/images/9yq5EVTlEuqwHC7-gRMCttytyKc3q5i1HY6pYTisK5DxRR69-di0XaLa2Ojc7mCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/SonyHeadphones/comments/vqy96h/does_anyone_know_any_major_stores_where_you_can/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FSonyHeadphones%2Fcomments%2Fvqy96h%2Fdoes_anyone_know_any_major_stores_where_you_can%2F",
+      "source": "Reddit · r/SonyHeadphones"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Refurbished Sony Wh-1000xm5 Over-Ear Noise Cancelling Bluetooth Headphones",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXhb4G4-qBAl5tVjyoJ4Xd7_L91U2tHcXZokzEr8RifQYM-j4ugXOP&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=sony+wh+1000xm5&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExd3hxODg1OWb6AQCwBACiBQ9zb255IHdoIDEwMDB4bTXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZsL3RVhAAAA&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQs9oBKAB6BAhpEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=sony+wh+1000xm5&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExd3hxODg1OWb6AQCwBACiBQ9zb255IHdoIDEwMDB4bTXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAZsL3RVhAAAA"
+        },
+        {
+          "name": "Sony WH-1000XM6 Wireless Noise Canceling Headphones",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkly-KEIwpPcjtGO0TnjIPv6EFnUQNVZoFVPe9&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+WH-1000XM6+Wireless+Noise+Canceling+Headphones&stick=H4sIAAAAAAAAAAGFAHr_CDEiDS9nLzExeGQ5Mnd0OTn6AQCwBACiBTNTb255IFdILTEwMDBYTTYgV2lyZWxlc3MgTm9pc2UgQ2FuY2VsaW5nIEhlYWRwaG9uZXPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAU5FeJSFAAAA&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQs9oBKAB6BAhpEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+WH-1000XM6+Wireless+Noise+Canceling+Headphones&stick=H4sIAAAAAAAAAAGFAHr_CDEiDS9nLzExeGQ5Mnd0OTn6AQCwBACiBTNTb255IFdILTEwMDBYTTYgV2lyZWxlc3MgTm9pc2UgQ2FuY2VsaW5nIEhlYWRwaG9uZXPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAU5FeJSFAAAA"
+        },
+        {
+          "name": "Sony LinkBuds S Truly Wireless Noise Canceling Earbuds",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGJRVYZYNny2QcTFkFJFlKMpA6yekUeiCFZZrW&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+LinkBuds+S+Truly+Wireless+Noise+Canceling+Earbuds&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCw3jE8ujy-3_MXIsIGFYRGrWXB-XqWCT2ZetlNpSrFCsEJIUWlOpUJ4ZlFqTmpxsYJffmZxqoJzYl5yak5mXrqCa2JRElDhLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvMLclIVEnOK8xWKUxOLkjMU0vKLVnAwAgCzrz98iAAAAA&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQs9oBKAB6BAhpEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+LinkBuds+S+Truly+Wireless+Noise+Canceling+Earbuds&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCw3jE8ujy-3_MXIsIGFYRGrWXB-XqWCT2ZetlNpSrFCsEJIUWlOpUJ4ZlFqTmpxsYJffmZxqoJzYl5yak5mXrqCa2JRElDhLTZJhqXKt_lbe0IWK9V0MWQwZjl-lO48-Wn-8b2LOMQCUvMLclIVEnOK8xWKUxOLkjMU0vKLVnAwAgCzrz98iAAAAA"
+        },
+        {
+          "name": "SONY WH-1000XM4",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgjV809nne4a07M8lLtMm22B_8qNJ685-pMmpg&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=SONY+WH-1000XM4&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExamdjbm01ejD6AQCwBACiBQ9TT05ZIFdILTEwMDBYTTTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAR4ii4BhAAAA&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQs9oBKAB6BAhpEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=SONY+WH-1000XM4&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExamdjbm01ejD6AQCwBACiBQ9TT05ZIFdILTEwMDBYTTTaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAR4ii4BhAAAA"
+        },
+        {
+          "name": "Sony ULT WEAR Wireless Noise Canceling Headphones",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR796uMq3KcKskTfqSF9VVn6j-pkc7br_oCXJhh&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+ULT+WEAR+Wireless+Noise+Canceling+Headphones&stick=H4sIAAAAAAAAAAGDAHz_CDEiDS9nLzExdnoxZzE3Z3j6AQCwBACiBTFTb255IFVMVCBXRUFSIFdpcmVsZXNzIE5vaXNlIENhbmNlbGluZyBIZWFkcGhvbmVz2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAGd0lnPgwAAAA&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQs9oBKAB6BAhpEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+ULT+WEAR+Wireless+Noise+Canceling+Headphones&stick=H4sIAAAAAAAAAAGDAHz_CDEiDS9nLzExdnoxZzE3Z3j6AQCwBACiBTFTb255IFVMVCBXRUFSIFdpcmVsZXNzIE5vaXNlIENhbmNlbGluZyBIZWFkcGhvbmVz2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAGd0lnPgwAAAA"
+        },
+        {
+          "name": "Sony Wh-1000XM3 Wireless Noise-Canceling Headphones",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGJwWpIexmoyl8c-YpeB2NOQk8nHMJiNUM6iNGrw067Gzc-xWfFM3-&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=sony+wh+1000xm3&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExZjdzNXRjZmb6AQCwBACiBQ9zb255IHdoIDEwMDB4bTPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAfiGfDNhAAAA&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQs9oBKAB6BAhpECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=sony+wh+1000xm3&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExZjdzNXRjZmb6AQCwBACiBQ9zb255IHdoIDEwMDB4bTPaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAfiGfDNhAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Sony WH-1000XM5 price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+WH-1000XM5+price&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BAh_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+WH-1000XM5+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Amazon Sony WH-1000XM5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Amazon+Sony+WH-1000XM5&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BQiDARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Amazon+Sony+WH-1000XM5"
+    },
+    {
+      "block_position": 1,
+      "query": "Sony WH-1000XM5 SA",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+WH-1000XM5+SA&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BAhrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+WH-1000XM5+SA"
+    },
+    {
+      "block_position": 1,
+      "query": "Sony WH-1000XM5/B",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+WH-1000XM5/B&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BQiAARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+WH-1000XM5%2FB"
+    },
+    {
+      "block_position": 1,
+      "query": "Sony WH-1000XM5SA vs Sony WH-1000XM5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+WH-1000XM5SA+vs+Sony+WH-1000XM5&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BQiFARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+WH-1000XM5SA+vs+Sony+WH-1000XM5"
+    },
+    {
+      "block_position": 1,
+      "query": "Best Buy Sony WH-1000XM5",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Best+Buy+Sony+WH-1000XM5&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BQiEARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Best+Buy+Sony+WH-1000XM5"
+    },
+    {
+      "block_position": 1,
+      "query": "Sony WH-1000XM5 sale",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+WH-1000XM5+sale&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BAh8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+WH-1000XM5+sale"
+    },
+    {
+      "block_position": 1,
+      "query": "Sony WH-1000xm5 touch controls",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Sony+WH-1000xm5+touch+controls&sa=X&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ1QJ6BAh-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Sony+WH-1000xm5+touch+controls"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Should I buy the Sony WH-1000XM5 now(2025) or wait for the WH-1000XM6?",
+      "link": "https://www.reddit.com/r/SonyHeadphones/comments/1k6oh1h/should_i_buy_the_sony_wh1000xm5_now2025_or_wait/",
+      "date": "9 months ago",
+      "extensions": [
+        "r/SonyHeadphones",
+        "70+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "Buy the XM5 now bro, it'll be broken in time for the XM6 release so you can justify the new ...",
+          "link": "https://www.reddit.com/r/SonyHeadphones/comments/1k6oh1h/should_i_buy_the_sony_wh1000xm5_now2025_or_wait/mortpmq/",
+          "extensions": [
+            "Top answer",
+            "45 votes",
+            "9 months ago"
+          ]
+        },
+        {
+          "snippet": "Wait for XM6.",
+          "link": "https://www.reddit.com/r/SonyHeadphones/comments/1k6oh1h/should_i_buy_the_sony_wh1000xm5_now2025_or_wait/morh83x/",
+          "extensions": [
+            "15 votes",
+            "9 months ago"
+          ]
+        },
+        {
+          "snippet": "Xm4 if you can't wait and want a deal, xm6 if you wanna pay full price for (probably) ...",
+          "link": "https://www.reddit.com/r/SonyHeadphones/comments/1k6oh1h/should_i_buy_the_sony_wh1000xm5_now2025_or_wait/mork96s/",
+          "extensions": [
+            "12 votes",
+            "9 months ago"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sony WH-1000XM5: Overpriced and Underwhelming for Sony’s Reputation",
+      "link": "https://www.reddit.com/r/headphones/comments/1kd28pj/sony_wh1000xm5_overpriced_and_underwhelming_for/",
+      "date": "9 months ago",
+      "extensions": [
+        "r/headphones",
+        "50+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "I read this as mean \"Don't buy something just because it's from a particular brand. Instead, buy the best product regardless of who makes it\"&nbs...",
+          "link": "https://www.reddit.com/r/headphones/comments/1kd28pj/sony_wh1000xm5_overpriced_and_underwhelming_for/"
+        }
+      ]
+    },
+    {
+      "title": "Sony WH-1000XM5 Noise-Canceling Wireless Over-Ear Headphones ...",
+      "link": "https://www.realjourneytravels.com/topic/sony-wh-1000xm5-noise-canceling-wireless-over-ear-headphones-black/",
+      "date": "1 year ago",
+      "source": "Real Journey Travels",
+      "answers": [
+        {
+          "snippet": "Company: Sony; Price: $398.00; Shop: B&H Photo-Video-Audio. Introducing the Sony WH-1000XM5 Noise-Canceling Wireless Over-Ear Headp...",
+          "link": "https://www.realjourneytravels.com/topic/sony-wh-1000xm5-noise-canceling-wireless-over-ear-headphones-black/"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=10&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=10&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=20&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=30&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=40&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=50&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=60&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=70&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=80&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=Buy+Sony+WH-1000XM5&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=39OMaYefCK2IjuMPzsOtgQ0&start=90&sa=N&sstk=Af77f_ex9-8ot4JX00Bns2J_3_1ld2GdgONUgu9kmwgUUFhqYzWdCohguRh_iwSUNp1nZLpEOmNmTxcMBSym6gTX36PMHHKC2QeCBg&ved=2ahUKEwjHip7fkdKSAxUthGMGHc5hK9AQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Buy+Sony+WH-1000XM5&start=90"
+    }
+  }
+}

@@ -1,0 +1,653 @@
+{
+  "search_metadata": {
+    "id": "698cd48822abf7b4db57a1c4",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/yyZuUGVhU3qkfm_6I5fJOg/698cd48822abf7b4db57a1c4.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/yyZuUGVhU3qkfm_6I5fJOg/698cd48822abf7b4db57a1c4.json_with_pixel_position",
+    "created_at": "2026-02-11 19:12:08 UTC",
+    "processed_at": "2026-02-11 19:12:08 UTC",
+    "google_url": "https://www.google.com/search?q=How+do+search+engines+rank+websites%3F&oq=How+do+search+engines+rank+websites%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/yyZuUGVhU3qkfm_6I5fJOg/698cd48822abf7b4db57a1c4.html",
+    "total_time_taken": 4.19
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "How do search engines rank websites?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "How do search engines rank websites?",
+    "total_results": 11900000,
+    "time_taken_displayed": 0.52,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "How Search Engines Work - Understanding Algorithms and ...",
+      "link": "https://www.youtube.com/watch?v=E3Gm8OjA-EI",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv2xDhapoua2CVehsIEFJN4JUuGTrFeO82Sk1v_uu7OMLaqxb9VEfIsg&s",
+      "channel": "Sam Bretzmann",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "How Search Engine Indexing Works?",
+      "link": "https://www.youtube.com/watch?v=C-N4-SYyBW8",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCjduUrrOjOnaNIc8Jd5TdAGDOoH7iZXo36V_TXhHXEajsXd0miFJLww&s",
+      "channel": "Rank Math SEO",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "How Search Engines Rank and Sort Results (The Search ...",
+      "link": "https://www.youtube.com/watch?v=nEwCApQ5l_c",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRws0U39xXYWxNqIZweOCa_Ucrapvk9oURIK3iH5rNTnnYiTXATN8j3QQ&s",
+      "channel": "Tech By Ralph",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How does a search engine rank websites?",
+      "type": "featured_snippet",
+      "snippet": "To give you the most useful information, Search algorithms look at many factors and signals, including the words of your query, relevance and usability of pages, expertise of sources, and your location and settings.",
+      "title": "How Does Google Determine Ranking Results - Google Search",
+      "link": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results#:~:text=To%20give%20you%20the%20most,and%20your%20location%20and%20settings.",
+      "displayed_link": "https://www.google.com › search › how-search-works",
+      "source_logo": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/B82z6-DI83NM7vFDW9XsgiWlfur9dAA-g-i2MtYNv_c.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJIb3cgZG9lcyBhIHNlYXJjaCBlbmdpbmUgcmFuayB3ZWJzaXRlcz8iLCJsayI6IkdpWm9iM2NnWkc5bGN5QmhJSE5sWVhKamFDQmxibWRwYm1VZ2NtRnVheUIzWldKemFYUmxjdyIsImJzIjoiYy1NSzQxTDN5QzlYU01sUExWWklWQ2hPVFN4S3psQkl6VXZQekV0VktFck15MVlvVDAwcXppeEpMYmFYLUpGaHBDR2xsa0dVYWk0WExqbVF1WWxGcWFqS2lzSHFVbFBzSmZva2pPU2xaRFB3S2VLeTVaSUx6MGdzVWNnc1ZpakpTRld3TU5BM01sQW9LczFKVmNqTVV3aDI5YmMza3BhU0xJZXFzREJRUUpJdFRzM25DdUpTaFhnTzNmak12SlRVQ2lTdnJYTTBVcE5TeVNCQ3JRQWpBQSIsImlkIjoiZmNfaTlTTWFjMlVMTzdPMnJvUHdhcXotQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJIb3cgZG9lcyBhIHNlYXJjaCBlbmdpbmUgcmFuayB3ZWJzaXRlcz8iLCJsayI6IkdpWm9iM2NnWkc5bGN5QmhJSE5sWVhKamFDQmxibWRwYm1VZ2NtRnVheUIzWldKemFYUmxjdyIsImJzIjoiYy1NSzQxTDN5QzlYU01sUExWWklWQ2hPVFN4S3psQkl6VXZQekV0VktFck15MVlvVDAwcXppeEpMYmFYLUpGaHBDR2xsa0dVYWk0WExqbVF1WWxGcWFqS2lzSHFVbFBzSmZva2pPU2xaRFB3S2VLeTVaSUx6MGdzVWNnc1ZpakpTRld3TU5BM01sQW9LczFKVmNqTVV3aDI5YmMza3BhU0xJZXFzREJRUUpJdFRzM25DdUpTaFhnTzNmak12SlRVQ2lTdnJYTTBVcE5TeVNCQ3JRQWpBQSIsImlkIjoiZmNfaTlTTWFjMlVMTzdPMnJvUHdhcXotQThfMSJ9"
+    },
+    {
+      "question": "How are search engines ranked?",
+      "type": "featured_snippet",
+      "snippet": "Search engine ranking When someone performs a search, search engines scour their index for highly relevant content and then orders that content in the hopes of solving the searcher's query. This ordering of search results by relevance is known as ranking.",
+      "title": "How Search Engines Work: Crawling, Indexing, and Ranking",
+      "link": "https://moz.com/beginners-guide-to-seo/how-search-engines-operate#:~:text=Search%20engine%20ranking,relevance%20is%20known%20as%20ranking.",
+      "displayed_link": "https://moz.com › Introduction",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJIb3cgYXJlIHNlYXJjaCBlbmdpbmVzIHJhbmtlZD8iLCJsayI6IkdoMW9iM2NnWVhKbElITmxZWEpqYUNCbGJtZHBibVZ6SUhKaGJtdGxaQSIsImJzIjoiYy1NSzQxTDN5QzlYU01sUExWWklWQ2hPVFN4S3psQkl6VXZQekV0VktFck15MVlvVDAwcXppeEpMYmFYLUpGaHBDR2xsa0dVYWk0WExqbVF1WWxGcWFqS2lzSHFVbFBzSmZva2pPU2xaRFB3S2VLeTVaSUx6MGdzVWNnc1ZpakpTRld3TU5BM01sQW9LczFKVmNqTVV3aDI5YmMza3BhU0xJZXFzREJRUUpJdFRzM25DdUpTaFhnTzNmak12SlRVQ2lTdnJYTTBVcE5TeVNCQ3JRQWpBQSIsImlkIjoiZmNfaTlTTWFjMlVMTzdPMnJvUHdhcXotQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJIb3cgYXJlIHNlYXJjaCBlbmdpbmVzIHJhbmtlZD8iLCJsayI6IkdoMW9iM2NnWVhKbElITmxZWEpqYUNCbGJtZHBibVZ6SUhKaGJtdGxaQSIsImJzIjoiYy1NSzQxTDN5QzlYU01sUExWWklWQ2hPVFN4S3psQkl6VXZQekV0VktFck15MVlvVDAwcXppeEpMYmFYLUpGaHBDR2xsa0dVYWk0WExqbVF1WWxGcWFqS2lzSHFVbFBzSmZva2pPU2xaRFB3S2VLeTVaSUx6MGdzVWNnc1ZpakpTRld3TU5BM01sQW9LczFKVmNqTVV3aDI5YmMza3BhU0xJZXFzREJRUUpJdFRzM25DdUpTaFhnTzNmak12SlRVQ2lTdnJYTTBVcE5TeVNCQ3JRQWpBQSIsImlkIjoiZmNfaTlTTWFjMlVMTzdPMnJvUHdhcXotQThfMSJ9"
+    },
+    {
+      "question": "What is the 80/20 rule in SEO?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The 80/20 rule (Pareto Principle) in SEO means that roughly 80% of your results (traffic, conversions) come from 20% of your efforts (keywords, content, links), so you should focus on identifying and optimizing those high-impact activities for maximum efficiency, rather than getting lost in trivial tasks. Key applications include doubling down on top-performing pages, targeting high-converting keywords, and prioritizing crucial technical fixes that yield the biggest organic traffic gains.",
+          "snippet_links": [
+            {
+              "text": "Pareto Principle",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Pareto+Principle&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QxccNegQIbxAB"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "roughly 80% of your results (traffic, conversions) come from 20% of your efforts (keywords, content, links)"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Applications in SEO:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Content:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Content&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QxccNegQIcRAB",
+              "snippet": "80% of your organic traffic often comes from 20% of your blog posts or pages; focus on updating and promoting those winners.",
+              "reference_indexes": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "title": "Keywords:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Keywords&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QxccNegQIfBAB",
+              "snippet": "A small set of niche or long-tail keywords might drive the majority of your conversions, so identify them and build targeted content.",
+              "reference_indexes": [
+                6,
+                8
+              ]
+            },
+            {
+              "title": "Link Building:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Link+Building&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QxccNegUImQEQAQ",
+              "snippet": "A few high-authority backlinks can provide most of your link equity (link juice).",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Technical SEO:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Technical+SEO&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QxccNegUImgEQAQ",
+              "snippet": "Focus on fixing the critical 20% of technical issues (like core web vitals or major crawl errors) that significantly hinder 80% of your site's performance.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Conversions:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Conversions&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QxccNegQIfRAB",
+              "snippet": "Analyze which traffic sources or page elements drive most of your goals (sign-ups, purchases) and optimize them.",
+              "reference_indexes": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "How to Apply It:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Analyze Data:",
+              "snippet": "Use tools like Google Analytics and Search Console to find your top pages, keywords, and traffic sources.",
+              "reference_indexes": [
+                2,
+                7
+              ]
+            },
+            {
+              "title": "Identify the \"Vital Few\":",
+              "snippet": "Pinpoint the specific 20% of content, keywords, or links that deliver the most significant results.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Double Down:",
+              "snippet": "Invest your time and resources into enhancing those high-impact areas, rather than spreading yourself thin across everything.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Prioritize:",
+              "snippet": "For technical audits, tackle the issues that will provide the biggest performance boost first.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpCgy32Grzks3Ar6X2Kh_DIJHTuwHeHkKs4R2s5VYwlw&s",
+      "references": [
+        {
+          "title": "80/20 Approach to SEO",
+          "link": "https://www.youtube.com/watch?t=256&v=clvkVzoURJQ",
+          "snippet": "Jul 14, 2022 — so what is pareto rule. well it has so many applications that i will try to go. as high level as possible. so in gener...",
+          "source": "YouTube · Hostinger Academy",
+          "index": 0
+        },
+        {
+          "title": "The SEO Pareto Principle: Achieve 80% of SEO Success with 20% Effort - Bart Platteeuw",
+          "link": "https://bartplatteeuw.com/blog/seo-pareto-principle/",
+          "snippet": "Jul 6, 2024",
+          "source": "Bart Platteeuw",
+          "index": 1
+        },
+        {
+          "title": "What Is the 80/20 Rule in Social Media Marketing? - SEO Locale",
+          "link": "https://seolocale.com/what-is-the-80-20-rule-in-social-media-marketing/#:~:text=their%20message%20significantly.-,Conclusion,and%20sustainable%20social%20media%20success.",
+          "snippet": "Oct 6, 2025 — Conclusion. The 80/20 rule in social media marketing offers a strategic framework to boost your online presence with gr...",
+          "source": "SEO Locale",
+          "index": 2
+        },
+        {
+          "title": "Pareto SEO: The 20% of SEO That Matters | Edward Sturm",
+          "link": "https://edwardsturm.com/articles/pareto-seo/",
+          "snippet": "Jul 6, 2024",
+          "source": "Edward Sturm",
+          "index": 3
+        },
+        {
+          "title": "The Secret to Smarter SEO: What Is The 80/20 Rule for SEO?",
+          "link": "https://www.grownearby.com/blog/the-secret-to-smarter-seo-what-is-the-80-20-rule-for-seo/#:~:text=Decoding%20the%2080/20%20Rule,accelerate%20in%20a%20better%20way.",
+          "snippet": "Decoding the 80/20 Rule for SEO SEO rule of 80/20 states that a negligible percent of effort (some 20%) produces the lion's portio...",
+          "source": "Grow Nearby",
+          "index": 4
+        },
+        {
+          "title": "80/20 Rule: The Secret Behind SEO Experts’ Fast Results",
+          "link": "https://www.yadavbikash.com/blogs/80-20-rule-in-seo/#:~:text=Double%20Down%20on%20Winners:,instead%20of%20writing%20new%20posts.",
+          "snippet": "Oct 29, 2025 — Double Down on Winners: Identify your top-performing posts – the ones that already bring in heaps of Google traffic or...",
+          "source": "yadavbikash.com",
+          "index": 5
+        },
+        {
+          "title": "Pareto Rule in SEO: What 20% of Your Inputs Bring 80% of Outputs",
+          "link": "https://www.webceo.com/blog/pareto-rule-in-seo-what-20-of-your-inputs-bring-80-of-outputs/#:~:text=20%25%20of%20Your%20Niche%20Keywords,give%20it%20a%20second%20wind.",
+          "snippet": "Aug 26, 2015 — 20% of Your Niche Keywords Drive 80% of Traffic Mighty content dandelions grow from little keyword seeds. You should f...",
+          "source": "WebCEO",
+          "index": 6
+        },
+        {
+          "title": "The 80/20 Rule in Marketing - Dream Local Digital",
+          "link": "https://dreamlocal.com/blog/the-80-20-rule-in-marketing/#:~:text=The%2080/20%20Rule%20in%20Marketing:%20How,to%20Focus%20on%20What's%20Working&text=In%20marketing%2C%20more%20is%20not,from%2020%25%20of%20your%20channels.",
+          "snippet": "Jun 30, 2025 — The 80/20 Rule in Marketing: How to Focus on What's Working. ... In marketing, more is not always better. In fact, the...",
+          "source": "Dream Local Digital",
+          "index": 7
+        },
+        {
+          "title": "80/20 Rule of Marketing: What It Is and How To Apply It - Indeed",
+          "link": "https://www.indeed.com/career-advice/career-development/80-20-rule-marketing",
+          "snippet": "Dec 15, 2025 — Here are ways you can start implementing the 80/20 rule to improve efficiency, increase sales and grow a business: *",
+          "source": "Indeed",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA4MC8yMCBydWxlIGluIFNFTz8iLCJsayI6IkdobDNhR0YwSUdseklEZ3dJREl3SUhKMWJHVWdhVzRnYzJWdiIsImJzIjoiYy1NSzQxTDN5QzlYU01sUExWWklWQ2hPVFN4S3psQkl6VXZQekV0VktFck15MVlvVDAwcXppeEpMYmFYLUpGaHBDR2xsa0dVYWk0WExqbVF1WWxGcWFqS2lzSHFVbFBzSmZva2pPU2xaRFB3S2VLeTVaSUx6MGdzVWNnc1ZpakpTRld3TU5BM01sQW9LczFKVmNqTVV3aDI5YmMza3BhU0xJZXFzREJRUUpJdFRzM25DdUpTaFhnTzNmak12SlRVQ2lTdnJYTTBVcE5TeVNCQ3JRQWpBQSIsImlkIjoiZmNfaTlTTWFjMlVMTzdPMnJvUHdhcXotQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA4MC8yMCBydWxlIGluIFNFTz8iLCJsayI6IkdobDNhR0YwSUdseklEZ3dJREl3SUhKMWJHVWdhVzRnYzJWdiIsImJzIjoiYy1NSzQxTDN5QzlYU01sUExWWklWQ2hPVFN4S3psQkl6VXZQekV0VktFck15MVlvVDAwcXppeEpMYmFYLUpGaHBDR2xsa0dVYWk0WExqbVF1WWxGcWFqS2lzSHFVbFBzSmZva2pPU2xaRFB3S2VLeTVaSUx6MGdzVWNnc1ZpakpTRld3TU5BM01sQW9LczFKVmNqTVV3aDI5YmMza3BhU0xJZXFzREJRUUpJdFRzM25DdUpTaFhnTzNmak12SlRVQ2lTdnJYTTBVcE5TeVNCQ3JRQWpBQSIsImlkIjoiZmNfaTlTTWFjMlVMTzdPMnJvUHdhcXotQThfMSJ9"
+    },
+    {
+      "question": "How do search engines index websites?",
+      "type": "featured_snippet",
+      "snippet": "Crawling: Google downloads text, images, and videos from pages it found on the internet with automated programs called crawlers. Indexing: Google analyzes the text, images, and video files on the page, and stores the information in the Google index, which is a large database.",
+      "title": "In-Depth Guide to How Google Search Works | Documentation",
+      "link": "https://developers.google.com/search/docs/fundamentals/how-search-works#:~:text=Crawling%3A%20Google%20downloads%20text%2C%20images,which%20is%20a%20large%20database.",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJIb3cgZG8gc2VhcmNoIGVuZ2luZXMgaW5kZXggd2Vic2l0ZXM/IiwibGsiOiJHaVJvYjNjZ1pHOGdjMlZoY21Ob0lHVnVaMmx1WlhNZ2FXNWtaWGdnZDJWaWMybDBaWE0iLCJicyI6ImMtTUs0MUwzeUM5WFNNbFBMVlpJVkNoT1RTeEt6bEJJelV2UHpFdFZLRXJNeTFZb1QwMHF6aXhKTGJhWC1KRmhwQ0dsbGtHVWFpNFhMam1RdVlsRnFhaktpc0hxVWxQc0pmb2tqT1NsWkRQd0tlS3k1WklMejBnc1VjZ3NWaWpKU0ZXd01OQTNNbEFvS3MxSlZjak1Vd2gyOWJjM2twYVNMSWVxc0RCUVFKSXRUczNuQ3VKU2hYZ08zZmpNdkpUVUNpU3ZyWE0wVXBOU3lTQkNyUUFqQUEiLCJpZCI6ImZjX2k5U01hYzJVTE83TzJyb1B3YXF6LUE4XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWJWRTJXRXhFWDFoRVF6TlhlR05QYkVkRWRVdDVRbXR4V0VSalEyZGFPV3d5ZFZWbU9VRlRaSEkxWm5OamNsOXJVRFJFVTA5R05HeG5MVzkzV1VsME0xWkZaWGhzTVZSUGJXNVFSMDVKZGtwalRHODViSE56YzNWaGR4SVhhVGxUVFdGak1sVk1UemRQTW5KdlVIZGhjWG90UVRnYUlrRktTMHhHYlVsUFJqZGxTVEpITmxsUVRGUlNiR1l5TXpFeVltSmtVbVkxVVhjIiwiZmN2IjoiMyIsImVpIjoiaTlTTWFjMlVMTzdPMnJvUHdhcXotQTgiLCJxYyI6IkNpTm9iM2NnWkc4Z2MyVmhjbU5vSUdWdVoybHVaWE1nY21GdWF5QjNaV0p6YVhSbGN4QUFmU2l4SlQ4IiwicXVlc3Rpb24iOiJIb3cgZG8gc2VhcmNoIGVuZ2luZXMgaW5kZXggd2Vic2l0ZXM%2FIiwibGsiOiJHaVJvYjNjZ1pHOGdjMlZoY21Ob0lHVnVaMmx1WlhNZ2FXNWtaWGdnZDJWaWMybDBaWE0iLCJicyI6ImMtTUs0MUwzeUM5WFNNbFBMVlpJVkNoT1RTeEt6bEJJelV2UHpFdFZLRXJNeTFZb1QwMHF6aXhKTGJhWC1KRmhwQ0dsbGtHVWFpNFhMam1RdVlsRnFhaktpc0hxVWxQc0pmb2tqT1NsWkRQd0tlS3k1WklMejBnc1VjZ3NWaWpKU0ZXd01OQTNNbEFvS3MxSlZjak1Vd2gyOWJjM2twYVNMSWVxc0RCUVFKSXRUczNuQ3VKU2hYZ08zZmpNdkpUVUNpU3ZyWE0wVXBOU3lTQkNyUUFqQUEiLCJpZCI6ImZjX2k5U01hYzJVTE83TzJyb1B3YXF6LUE4XzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "How Does Google Determine Ranking Results",
+      "link": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECBkQAQ",
+      "displayed_link": "https://www.google.com › search › how-search-works",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpsJ0LPccrO4z49oMzZe9DQo.png",
+      "snippet": "Discover how key factors such as meaning, relevance, and quality are used to generate how websites are ranking on Google.",
+      "snippet_highlighted_words": [
+        "key factors such as meaning, relevance, and quality"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover how key factors such as meaning, relevance, and quality are used to generate how websites are ranking on Google.",
+          "source_info_link": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxporKH98XZJD3JFNyUQU10QpTDfoJZW_HiZNH6cfZ06I1.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.google.com%2Fintl%2Fen_us%2Fsearch%2Fhowsearchworks%2Fhow-search-works%2Franking-results",
+      "source": "Google"
+    },
+    {
+      "position": 2,
+      "title": "In-Depth Guide to How Google Search Works",
+      "link": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developers.google.com/search/docs/fundamentals/how-search-works&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECBoQAQ",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxppSt9O5icq4Iuzz1c0mtAqE.png",
+      "snippet": "Serving search results​​ Google doesn't accept payment to rank pages higher, and ranking is done programmatically. Learn more about ads on Google Search.",
+      "snippet_highlighted_words": [
+        "ranking is done programmatically"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Serving search results\n\nGoogle doesn't accept payment to rank pages higher, and ranking is done programmatically. Learn more about ads on Google Search.",
+          "source_info_link": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpvzLA4e3TrSS0yUjE8gIlP10RYV07Pir8IQFltq2bK5x.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developers.google.com/search/docs/fundamentals/how-search-works&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Ffundamentals%2Fhow-search-works",
+      "source": "Google for Developers"
+    },
+    {
+      "position": 3,
+      "title": "ELI5: How do Google and other search engines provide ...",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/1plb35a/eli5_how_do_google_and_other_search_engines/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/explainlikeimfive/comments/1plb35a/eli5_how_do_google_and_other_search_engines/&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECEYQAQ",
+      "displayed_link": "50+ comments · 2 months ago",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpiWVyq64vEHeotVN0RdKk90.png",
+      "snippet": "Basically, the search engine stores an inverted index - much like the one at the end of a book. It can quickly find all the pages that contain ...",
+      "about_this_result": {
+        "source": {
+          "description": "Basically, the search engine stores an inverted index - much like the one at the end of a book. It can quickly find all the pages that contain ...",
+          "source_info_link": "https://www.reddit.com/r/explainlikeimfive/comments/1plb35a/eli5_how_do_google_and_other_search_engines/",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxphwub49nEqt8TRJrEmujz1bg_qdMRx-jv5GlxG-0GjNl.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/explainlikeimfive/comments/1plb35a/eli5_how_do_google_and_other_search_engines/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fexplainlikeimfive%2Fcomments%2F1plb35a%2Feli5_how_do_google_and_other_search_engines%2F",
+      "source": "Reddit · r/explainlikeimfive"
+    },
+    {
+      "position": 4,
+      "title": "How Do Search Engines Work? All You Need To Know To ...",
+      "link": "https://surferseo.com/blog/how-do-search-engines-work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://surferseo.com/blog/how-do-search-engines-work/&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECDMQAQ",
+      "displayed_link": "https://surferseo.com › blog",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxphfB4EEW7Nu74_v0oneD0a0.png",
+      "date": "Aug 8, 2024",
+      "snippet": "Search engines like Google use web crawlers to discover, index, and rank web pages based on relevance and quality. Web crawlers systematically ...",
+      "snippet_highlighted_words": [
+        "Search engines like Google use web crawlers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Search engines like Google use web crawlers to discover, index, and rank web pages based on relevance and quality. Web crawlers systematically ...",
+          "source_info_link": "https://surferseo.com/blog/how-do-search-engines-work/",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpjLXheogggaEHj3A2e09AcZKa9Ks-Wo7n0S7srzTW5Nv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://surferseo.com/blog/how-do-search-engines-work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsurferseo.com%2Fblog%2Fhow-do-search-engines-work%2F",
+      "source": "SurferSEO"
+    },
+    {
+      "position": 5,
+      "title": "How Search Engines Work: Crawling, Indexing, and Ranking",
+      "link": "https://moz.com/beginners-guide-to-seo/how-search-engines-operate",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://moz.com/beginners-guide-to-seo/how-search-engines-operate&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECDgQAQ",
+      "displayed_link": "https://moz.com › Introduction",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpjtfIyEwfJgr5bxnnR0xbDY.png",
+      "snippet": "Ranking: Provide the pieces of content that will best answer a searcher's query, which means that results are ordered by most relevant to least relevant. What ...",
+      "snippet_highlighted_words": [
+        "Provide the pieces of content that will best answer a searcher's query"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Tell search engines how to...",
+            "link": "https://moz.com/beginners-guide-to-seo/how-search-engines-operate#tell-search-engines-how-to-crawl-your-site"
+          },
+          {
+            "title": "Indexing: How do search...",
+            "link": "https://moz.com/beginners-guide-to-seo/how-search-engines-operate#indexing:-how-do-search-engines-interpret-and-store-your-pages?"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Ranking: Provide the pieces of content that will best answer a searcher's query, which means that results are ordered by most relevant to least relevant. What ...",
+          "source_info_link": "https://moz.com/beginners-guide-to-seo/how-search-engines-operate",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpsED7Emrlavk65qZXA2ktLB22jArnrogUNag-eO-YNB7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://moz.com/beginners-guide-to-seo/how-search-engines-operate&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmoz.com%2Fbeginners-guide-to-seo%2Fhow-search-engines-operate",
+      "source": "moz.com"
+    },
+    {
+      "position": 6,
+      "title": "PageRank",
+      "link": "https://en.wikipedia.org/wiki/PageRank",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/PageRank&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECDIQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › PageRank",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpokS4MbQ4e4OWcP0bBwKk9g.png",
+      "snippet": "PageRank (PR) is an algorithm used by Google Search to rank web pages in their search engine results. It is named after both the term \"web page\" and co-founder ...",
+      "snippet_highlighted_words": [
+        "PageRank"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PageRank (PR) is an algorithm used by Google Search to rank web pages in their search engine results. It is named after both the term \"web page\" and co-founder ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/PageRank",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpiAtA9mwEUAYHYZ_G7iDak8JHK5xddX1n7bsDuW8vBiv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/PageRank&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPageRank",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 7,
+      "title": "How Search Engines Rank Pages",
+      "link": "https://www.searchenginejournal.com/search-engines/ranking/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.searchenginejournal.com/search-engines/ranking/&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECDYQAQ",
+      "displayed_link": "https://www.searchenginejournal.com › ranking",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpiwvoYKlDzWsM1qWcVFRh4g.png",
+      "date": "May 26, 2020",
+      "snippet": "Learn how search engines rank webpages – from the classification of a query, to assigning context, and determining which signals are most important.",
+      "snippet_highlighted_words": [
+        "Learn how search engines rank webpages"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn how search engines rank webpages – from the classification of a query, to assigning context, and determining which signals are most important.",
+          "source_info_link": "https://www.searchenginejournal.com/search-engines/ranking/",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxprOW5erGv4WtbZWY7-wltq3XThi0QNDKEF3T71IQTUKk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.searchenginejournal.com/search-engines/ranking/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.searchenginejournal.com%2Fsearch-engines%2Franking%2F",
+      "source": "Search Engine Journal"
+    },
+    {
+      "position": 8,
+      "title": "How Do Search Engines Rank Websites? | Realtor SEO ...",
+      "link": "https://www.realestatewebmasters.com/seo-guide/seo-guide-search-engines/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.realestatewebmasters.com/seo-guide/seo-guide-search-engines/&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECDEQAQ",
+      "displayed_link": "https://www.realestatewebmasters.com › seo-guide › seo...",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxpgF8oDmp-LksdNH7an7itOs.png",
+      "snippet": "Search engines prioritize user safety and security, and websites that prioritize security measures are more likely to rank higher in search results.",
+      "snippet_highlighted_words": [
+        "Search engines prioritize user safety and security"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "1. Content Quality",
+            "link": "https://www.realestatewebmasters.com/seo-guide/seo-guide-search-engines/#:~:text=1.%20Content%20Quality"
+          },
+          {
+            "title": "4. Relevance",
+            "link": "https://www.realestatewebmasters.com/seo-guide/seo-guide-search-engines/#:~:text=4.%20Relevance"
+          },
+          {
+            "title": "5. Authority",
+            "link": "https://www.realestatewebmasters.com/seo-guide/seo-guide-search-engines/#:~:text=5.%20Authority"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Search engines prioritize user safety and security, and websites that prioritize security measures are more likely to rank higher in search results.",
+          "source_info_link": "https://www.realestatewebmasters.com/seo-guide/seo-guide-search-engines/",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxptk-ufbc1WKPKi2xB5TWE1SwMoL73GLBueF0Igv26Ptp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.realestatewebmasters.com/seo-guide/seo-guide-search-engines/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.realestatewebmasters.com%2Fseo-guide%2Fseo-guide-search-engines%2F",
+      "source": "Real Estate Webmasters"
+    },
+    {
+      "position": 9,
+      "title": "How Do Search Engines Work?",
+      "link": "https://www.spyfu.com/blog/how-do-search-engines-work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.spyfu.com/blog/how-do-search-engines-work/&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8QFnoECDoQAQ",
+      "displayed_link": "https://www.spyfu.com › blog › how-do-search-engines-...",
+      "favicon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxptqhVqyT4vBNkbAnBxMemjg.png",
+      "date": "May 24, 2024",
+      "snippet": "Search engines rank the results in order of relevance. The goal is to give the searcher the best possible answer to their query that they typed.",
+      "snippet_highlighted_words": [
+        "Search engines rank the results in order of relevance"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Crawling: How Search Engines...",
+            "link": "https://www.spyfu.com/blog/how-do-search-engines-work/#:~:text=Crawling%3A%20How%20search%20engines%20find%20your%20pages"
+          },
+          {
+            "title": "Indexing: How Search Engines...",
+            "link": "https://www.spyfu.com/blog/how-do-search-engines-work/#:~:text=Indexing%3A%20How%20search%20engines%20store%20your%20page%20details"
+          },
+          {
+            "title": "Ranking: How Search Engines...",
+            "link": "https://www.spyfu.com/blog/how-do-search-engines-work/#:~:text=Ranking%3A%20How%20search%20engines%20show%20pages%20in%20search%20results"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Search engines rank the results in order of relevance. The goal is to give the searcher the best possible answer to their query that they typed.",
+          "source_info_link": "https://www.spyfu.com/blog/how-do-search-engines-work/",
+          "icon": "https://serpapi.com/searches/698cd48822abf7b4db57a1c4/images/TZNGj5mXk6-4glquvRNxptTUfzO21-TByRsH8bGO6O88K9IgWo085Of7wWDXaHRJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.spyfu.com/blog/how-do-search-engines-work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.spyfu.com%2Fblog%2Fhow-do-search-engines-work%2F",
+      "source": "SpyFu"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Ranking in search engine",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Ranking+in+search+engine&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Ranking+in+search+engine"
+    },
+    {
+      "block_position": 1,
+      "query": "Indexing in search engine",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Indexing+in+search+engine&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Indexing+in+search+engine"
+    },
+    {
+      "block_position": 1,
+      "query": "How search engine works step by step",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+search+engine+works+step+by+step&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+search+engine+works+step+by+step"
+    },
+    {
+      "block_position": 1,
+      "query": "How does a search engine works",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+a+search+engine+works&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+a+search+engine+works"
+    },
+    {
+      "block_position": 1,
+      "query": "How does Google rank search results",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+Google+rank+search+results&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+Google+rank+search+results"
+    },
+    {
+      "block_position": 1,
+      "query": "Search engine ranking checker",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Search+engine+ranking+checker&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Search+engine+ranking+checker"
+    },
+    {
+      "block_position": 1,
+      "query": "Crawling, indexing and ranking",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Crawling,+indexing+and+ranking&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Crawling%2C+indexing+and+ranking"
+    },
+    {
+      "block_position": 1,
+      "query": "What range of options is available when selecting a search engine",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+range+of+options+is+available+when+selecting+a+search+engine&sa=X&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+range+of+options+is+available+when+selecting+a+search+engine"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=10&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8NMDegQITBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=10&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAE",
+      "3": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=20&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAG",
+      "4": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=30&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAI",
+      "5": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=40&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAK",
+      "6": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=50&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAM",
+      "7": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=60&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAO",
+      "8": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=70&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAQ",
+      "9": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=80&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAS",
+      "10": "https://www.google.com/search?q=How+do+search+engines+rank+websites?&sca_esv=5b6dfac1f9c325dc&ei=i9SMac2ULO7O2roPwaqz-A8&start=90&sa=N&sstk=Af77f_fAOqpxdqdk7L0Wmc_2ah_8CX9XtBZCCP25KO_iX4t8wPbntnHznYIZvSHtkN22XFYQtY2NJNgyceeuij00C_vC3Ai09xDabA&ved=2ahUKEwiNhsSxktKSAxVup1YBHUHVDP8Q8tMDegQITBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+search+engines+rank+websites%3F&start=90"
+    }
+  }
+}

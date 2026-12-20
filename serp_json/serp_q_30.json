@@ -1,0 +1,1178 @@
+{
+  "search_metadata": {
+    "id": "698cd3a90558c004199e7d88",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/MoScrIWJaNV8WffJt_k4bA/698cd3a90558c004199e7d88.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/MoScrIWJaNV8WffJt_k4bA/698cd3a90558c004199e7d88.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:25 UTC",
+    "processed_at": "2026-02-11 19:08:25 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&oq=Buy+Nike+Air+Max+online&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/MoScrIWJaNV8WffJt_k4bA/698cd3a90558c004199e7d88.html",
+    "total_time_taken": 6.05
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy Nike Air Max online",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy Nike Air Max online",
+    "total_results": 91500000,
+    "time_taken_displayed": 0.41,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDJj3Tgy8LzSJKA-bw1vAC-E.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDCGv6TMMrUMdyqeZV04Uj-mAeNgLI3wpbo30X8LAkgYl.png",
+      "source": "DICK'S Sporting Goods",
+      "title": "Nike Men's Air Max SC",
+      "rating": 4.6,
+      "reviews": 5000,
+      "price": "$94.99",
+      "extracted_price": 94.99,
+      "delivery": "Free delivery by Tue",
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTY2NzU1OTc0NDMyODkyMDUwODQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI4NjQ2MzQ0MDk4Mjk2OTA3OTk4IiwiaW1hZ2VEb2NpZCI6IjExMDM3MTE3MzUyODM3OTUwNjA1IiwicmRzIjoiUENfMTE1MzAwNTExODM1MjIzMDEzNjV8UFJPRF9QQ18xMTUzMDA1MTE4MzUyMjMwMTM2NSIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjExNTMwMDUxMTgzNTIyMzAxMzY1IiwibWlkIjoiNTc2NDYyNDc3NjA2MjA3NDMwIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTY2NzU1OTc0NDMyODkyMDUwODQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI4NjQ2MzQ0MDk4Mjk2OTA3OTk4IiwiaW1hZ2VEb2NpZCI6IjExMDM3MTE3MzUyODM3OTUwNjA1IiwicmRzIjoiUENfMTE1MzAwNTExODM1MjIzMDEzNjV8UFJPRF9QQ18xMTUzMDA1MTE4MzUyMjMwMTM2NSIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjExNTMwMDUxMTgzNTIyMzAxMzY1IiwibWlkIjoiNTc2NDYyNDc3NjA2MjA3NDMwIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDC4CxuTWf4e5oit6lxUUPr0.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDDXTyao5Ob5sRUiRLDs042euoXv62BGSZ2Ft_bEN-at-.png",
+      "source": "Famous Footwear",
+      "title": "Nike Men's Air Max Ltd3 Sneakers",
+      "rating": 4.2,
+      "reviews": 108,
+      "price": "$99.98",
+      "extracted_price": 99.98,
+      "original_price": "$135",
+      "extracted_original_price": 135,
+      "extensions": [
+        "25% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTYzMDgwNzk2NTYxMzk1OTcxMjUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI3MTY4NDc0MjAzMzY3MjgzMzY4IiwiaW1hZ2VEb2NpZCI6IjEzMDQzNTM4NDY3NjYyODQ3MzM1IiwicmRzIjoiUENfMjA4NjEzNDI3MTAwNjQ0NjA4NHxQUk9EX1BDXzIwODYxMzQyNzEwMDY0NDYwODQiLCJxdWVyeSI6IkJ1eStOaWtlK0FpcitNYXgrb25saW5lIiwiZ3BjaWQiOiIyMDg2MTM0MjcxMDA2NDQ2MDg0IiwibWlkIjoiNTc2NDYyNTM2MzA1NDM3NjY0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTYzMDgwNzk2NTYxMzk1OTcxMjUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI3MTY4NDc0MjAzMzY3MjgzMzY4IiwiaW1hZ2VEb2NpZCI6IjEzMDQzNTM4NDY3NjYyODQ3MzM1IiwicmRzIjoiUENfMjA4NjEzNDI3MTAwNjQ0NjA4NHxQUk9EX1BDXzIwODYxMzQyNzEwMDY0NDYwODQiLCJxdWVyeSI6IkJ1eStOaWtlK0FpcitNYXgrb25saW5lIiwiZ3BjaWQiOiIyMDg2MTM0MjcxMDA2NDQ2MDg0IiwibWlkIjoiNTc2NDYyNTM2MzA1NDM3NjY0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDCcxXG77x4z1kOXokdasysY.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDAbYNNi7zrKyayh-AY2F60ZyZPaJvNuFvWbd3CLZ5Yya.png",
+      "source": "Academy Sports + Outdoors",
+      "title": "Nike Men's Air Max SC Sneakers",
+      "rating": 4.6,
+      "reviews": 2400,
+      "price": "$99.99",
+      "extracted_price": 99.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA5MDYwNDY4NzQ1MzQyNjMwNzIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjgxOTM1MjI4ODUxNzM3MDg0MiIsImltYWdlRG9jaWQiOiI5MzEyNzAxMTk5OTYyODA4NTA5IiwicmRzIjoiUENfNDQyNDIyMzkyNzkyMTE1NDQ5OHxQUk9EX1BDXzQ0MjQyMjM5Mjc5MjExNTQ0OTgiLCJxdWVyeSI6IkJ1eStOaWtlK0FpcitNYXgrb25saW5lIiwiZ3BjaWQiOiI0NDI0MjIzOTI3OTIxMTU0NDk4IiwibWlkIjoiNTc2NDYyODc1ODA0NzM3NTc3IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA5MDYwNDY4NzQ1MzQyNjMwNzIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjgxOTM1MjI4ODUxNzM3MDg0MiIsImltYWdlRG9jaWQiOiI5MzEyNzAxMTk5OTYyODA4NTA5IiwicmRzIjoiUENfNDQyNDIyMzkyNzkyMTE1NDQ5OHxQUk9EX1BDXzQ0MjQyMjM5Mjc5MjExNTQ0OTgiLCJxdWVyeSI6IkJ1eStOaWtlK0FpcitNYXgrb25saW5lIiwiZ3BjaWQiOiI0NDI0MjIzOTI3OTIxMTU0NDk4IiwibWlkIjoiNTc2NDYyODc1ODA0NzM3NTc3IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDAFO9JK9v4CuJiZCipgWiQo.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDAIS98nFnPBHKW3rwjJh3nN32doyDKFCQGPlkXq5qFLq.png",
+      "source": "Al's Sporting Goods",
+      "title": "Nike Men's Air Max DN",
+      "rating": 4.7,
+      "reviews": 1800,
+      "price": "$84.99",
+      "extracted_price": 84.99,
+      "original_price": "$170",
+      "extracted_original_price": 170,
+      "delivery": "Free delivery",
+      "extensions": [
+        "50% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTM4NTQyMzU4OTcwNjA1ODYzIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTY1MTgwMjgzMDg1MDEzODM5MTUiLCJpbWFnZURvY2lkIjoiNzIzNDY5Njk5OTAxMjgxODE2MSIsInJkcyI6IlBDXzMzODE5MDEwNjc4MDk5MzIwNDB8UFJPRF9QQ18zMzgxOTAxMDY3ODA5OTMyMDQwIiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiMzM4MTkwMTA2NzgwOTkzMjA0MCIsIm1pZCI6IjU3NjQ2Mjc4MTQ5NzkzNTgyOCIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTM4NTQyMzU4OTcwNjA1ODYzIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiMTY1MTgwMjgzMDg1MDEzODM5MTUiLCJpbWFnZURvY2lkIjoiNzIzNDY5Njk5OTAxMjgxODE2MSIsInJkcyI6IlBDXzMzODE5MDEwNjc4MDk5MzIwNDB8UFJPRF9QQ18zMzgxOTAxMDY3ODA5OTMyMDQwIiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiMzM4MTkwMTA2NzgwOTkzMjA0MCIsIm1pZCI6IjU3NjQ2Mjc4MTQ5NzkzNTgyOCIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDELH0xWZPvEHxLGm9jITNFw.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDIZiTxmkJsEsvw_YFxO2FDyX5f7UTBHIO0_0mCcHKIxY.png",
+      "source": "Academy Sports + Outdoors",
+      "title": "Nike Men's Air Max Excee Sneakers",
+      "rating": 4.3,
+      "reviews": 4700,
+      "price": "$74.99",
+      "extracted_price": 74.99,
+      "original_price": "$100",
+      "extracted_original_price": 100,
+      "delivery": "Free delivery",
+      "extensions": [
+        "25% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTU5ODQwNzI2MzAxOTcwODU3NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY4OTk4OTAyOTY3NjY2Mzg2NzEiLCJpbWFnZURvY2lkIjoiMTAzMzM3OTQ3NDA2NzEyMTYzMzUiLCJyZHMiOiJQQ182MjY2MTMxMzY3NzQ5Mjk0ODQwfFBST0RfUENfNjI2NjEzMTM2Nzc0OTI5NDg0MCIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjYyNjYxMzEzNjc3NDkyOTQ4NDAiLCJtaWQiOiI1NzY0NjI4NjI2NTM4ODk1NzAiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTU5ODQwNzI2MzAxOTcwODU3NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY4OTk4OTAyOTY3NjY2Mzg2NzEiLCJpbWFnZURvY2lkIjoiMTAzMzM3OTQ3NDA2NzEyMTYzMzUiLCJyZHMiOiJQQ182MjY2MTMxMzY3NzQ5Mjk0ODQwfFBST0RfUENfNjI2NjEzMTM2Nzc0OTI5NDg0MCIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjYyNjYxMzEzNjc3NDkyOTQ4NDAiLCJtaWQiOiI1NzY0NjI4NjI2NTM4ODk1NzAiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDHif76HQDo8oXuoksa8L0kg.webp",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQf_eChhigdDMCNxEJ9ax-jQFuFEh63Tjp6Zt3ev4sRAWS44A0swigxkuQarmteDUzmilr_oqAytyR0sggtP8R-RWbAAPs",
+      "source": "blacklife.de",
+      "title": "Grey Nike Air Max 90 Essential Men Shoes Nike Mens Air Max 90",
+      "rating": 4.6,
+      "reviews": 1100,
+      "price": "$35.00",
+      "extracted_price": 35.0,
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiMzI3Mzk1MzAxOTA1NzE3NjA1NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjMyNzM5NTMwMTkwNTcxNzYwNTYiLCJpbWFnZURvY2lkIjoiNDU3Nzk5ODg2OTI5MjUzOTY2MSIsInJkcyI6IlBDXzczMjE4MjA3MDAxODM3ODIzODR8UFJPRF9QQ183MzIxODIwNzAwMTgzNzgyMzg0IiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiMzI3Mzk1MzAxOTA1NzE3NjA1NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjMyNzM5NTMwMTkwNTcxNzYwNTYiLCJpbWFnZURvY2lkIjoiNDU3Nzk5ODg2OTI5MjUzOTY2MSIsInJkcyI6IlBDXzczMjE4MjA3MDAxODM3ODIzODR8UFJPRF9QQ183MzIxODIwNzAwMTgzNzgyMzg0IiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDNfYxIQFsCYPHbVk0kArJYM.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDMIOW5d4_ZzMfzPlw4c3gjkJdpIqB7x4O8ke3M8dweZy.png",
+      "source": "Famous Footwear",
+      "title": "Nike Air Max Ltd 3 Txt Men's",
+      "rating": 4.1,
+      "reviews": 166,
+      "price": "$119.98",
+      "extracted_price": 119.98,
+      "original_price": "$135",
+      "extracted_original_price": 135,
+      "extensions": [
+        "11% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc3ODM3ODAwODY4Njc2Mzg1NCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE0Mzk4NTY0Mzg0NzM0MTcwOTQyIiwiaW1hZ2VEb2NpZCI6IjE1Mzg2NjIxNzcxMDkyNTI0MzExIiwicmRzIjoiUENfMTY5NzU1NTAxODY1Nzc1MTI2Mzl8UFJPRF9QQ18xNjk3NTU1MDE4NjU3NzUxMjYzOSIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjE2OTc1NTUwMTg2NTc3NTEyNjM5IiwibWlkIjoiNTc2NDYyODM5NTA1MjgyMDQzIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc3ODM3ODAwODY4Njc2Mzg1NCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE0Mzk4NTY0Mzg0NzM0MTcwOTQyIiwiaW1hZ2VEb2NpZCI6IjE1Mzg2NjIxNzcxMDkyNTI0MzExIiwicmRzIjoiUENfMTY5NzU1NTAxODY1Nzc1MTI2Mzl8UFJPRF9QQ18xNjk3NTU1MDE4NjU3NzUxMjYzOSIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjE2OTc1NTUwMTg2NTc3NTEyNjM5IiwibWlkIjoiNTc2NDYyODM5NTA1MjgyMDQzIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDFQMwrS1Ny0xrN8E-MhUk-M.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDM3TdS9lqKYWAoHVL5ih4ZfMZNox4jOMJWHFC47SFoiu.png",
+      "source": "ShopWSS",
+      "title": "Nike Men's Air Max Fire Shoes",
+      "rating": 4.6,
+      "reviews": 69,
+      "price": "$74.99",
+      "extracted_price": 74.99,
+      "original_price": "$105",
+      "extracted_original_price": 105,
+      "delivery": "Free delivery on $99+",
+      "extensions": [
+        "28% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQ5NTk3Mzc3NTM3MjcwODgwNDciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzQyODkzOTY4ODYyODA0ODgwIiwiaW1hZ2VEb2NpZCI6IjM4OTc3NDE0MTQ1NjQwNjYzMjYiLCJyZHMiOiJQQ18xNjkwMzQ5NTA0MjA1MjE4NDIzNXxQUk9EX1BDXzE2OTAzNDk1MDQyMDUyMTg0MjM1IiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiMTc0OTc0Nzg5MDIxODkxNDE3ODAiLCJtaWQiOiI1NzY0NjI4ODAyNjYzMjE0NzUiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQ5NTk3Mzc3NTM3MjcwODgwNDciLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzQyODkzOTY4ODYyODA0ODgwIiwiaW1hZ2VEb2NpZCI6IjM4OTc3NDE0MTQ1NjQwNjYzMjYiLCJyZHMiOiJQQ18xNjkwMzQ5NTA0MjA1MjE4NDIzNXxQUk9EX1BDXzE2OTAzNDk1MDQyMDUyMTg0MjM1IiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiMTc0OTc0Nzg5MDIxODkxNDE3ODAiLCJtaWQiOiI1NzY0NjI4ODAyNjYzMjE0NzUiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDF16qlO88Ue_nDO4IHwbG4o.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDHqjw1UUUu33X8UQmW0FGXYyujPqpuFle-SXxKf46O7T.png",
+      "source": "Finish Line",
+      "title": "Nike Men's Air Max 90 Reflective Casual Shoes",
+      "rating": 5.0,
+      "reviews": 5,
+      "price": "$135.00",
+      "extracted_price": 135.0,
+      "delivery": "Free delivery by Tue",
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTcwNDMwNDg5MTEyNjEzMDA0MSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY4OTYyOTkyMDEwODM3ODU0NzIiLCJpbWFnZURvY2lkIjoiMTYwOTI4MTk1OTc0MjA1MTQzNzciLCJyZHMiOiJQQ18zNzI4NjU4OTAyNzI1NjY5MzkyfFBST0RfUENfMzcyODY1ODkwMjcyNTY2OTM5MiIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjM3Mjg2NTg5MDI3MjU2NjkzOTIiLCJtaWQiOiI1NzY0NjI4NjkwNDg3NjYxNjUiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTcwNDMwNDg5MTEyNjEzMDA0MSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY4OTYyOTkyMDEwODM3ODU0NzIiLCJpbWFnZURvY2lkIjoiMTYwOTI4MTk1OTc0MjA1MTQzNzciLCJyZHMiOiJQQ18zNzI4NjU4OTAyNzI1NjY5MzkyfFBST0RfUENfMzcyODY1ODkwMjcyNTY2OTM5MiIsInF1ZXJ5IjoiQnV5K05pa2UrQWlyK01heCtvbmxpbmUiLCJncGNpZCI6IjM3Mjg2NTg5MDI3MjU2NjkzOTIiLCJtaWQiOiI1NzY0NjI4NjkwNDg3NjYxNjUiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDI-MVcA7mI9-aj2dMmkHK3A.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/mkHwhr2p7IQ2ScqktH6aDC2WasE47tgXLebHzd7FmVoc3BwKQ_m1V6onIl78vNAQ.png",
+      "source": "Nike",
+      "title": "Nike Men's Air Max Phoenix Sneakers",
+      "rating": 4.8,
+      "reviews": 26,
+      "price": "$155.00",
+      "extracted_price": 155.0,
+      "delivery": "Free delivery by Tue",
+      "immersive_product_page_token": "eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQ2OTg2MDIwNjI4MjY4ODQzODkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjUxNTYyMTkyNzY1MzYyNzc1NyIsImltYWdlRG9jaWQiOiI0NTE4NjIzNDM0MDQyODI1OTAiLCJyZHMiOiJQQ18xMzE0ODM0NTI3NTY4NDQwOTA2N3xQUk9EX1BDXzEzMTQ4MzQ1Mjc1Njg0NDA5MDY3IiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiMTMxNDgzNDUyNzU2ODQ0MDkwNjciLCJtaWQiOiI1NzY0NjI4NjU3NTk4MjEzOTYiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6InJ0T01hZWFSRGRiZTJyb1B3NmZKeUFNIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQ2OTg2MDIwNjI4MjY4ODQzODkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjUxNTYyMTkyNzY1MzYyNzc1NyIsImltYWdlRG9jaWQiOiI0NTE4NjIzNDM0MDQyODI1OTAiLCJyZHMiOiJQQ18xMzE0ODM0NTI3NTY4NDQwOTA2N3xQUk9EX1BDXzEzMTQ4MzQ1Mjc1Njg0NDA5MDY3IiwicXVlcnkiOiJCdXkrTmlrZStBaXIrTWF4K29ubGluZSIsImdwY2lkIjoiMTMxNDgzNDUyNzU2ODQ0MDkwNjciLCJtaWQiOiI1NzY0NjI4NjU3NTk4MjEzOTYiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Air Max Shoes",
+      "link": "https://www.nike.com/w/air-max-shoes-a6d8hzy7ok",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nike.com/w/air-max-shoes-a6d8hzy7ok&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECBoQAQ",
+      "displayed_link": "https://www.nike.com › air-max-shoes-a6d8hzy7ok",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZVFL0jkdojyuDNWq3rO5CXc.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZSAh11fFxfXCwpENu3dUdq8.png",
+      "snippet": "Explore new and classic styles of Nike Air Max shoes and shop the latest colors.",
+      "snippet_highlighted_words": [
+        "Nike Air Max",
+        "shop"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 57,
+            "price_to": 230,
+            "currency": "$",
+            "rating": 4.7,
+            "reviews": 7300
+          },
+          "extensions": [
+            "4.7 store rating (7.3K)",
+            "$57 to $230",
+            "Free 60-day returns"
+          ]
+        }
+      },
+      "source": "Nike"
+    },
+    {
+      "position": 2,
+      "title": "Men's Air Max Shoes",
+      "link": "https://www.nike.com/w/mens-air-max-shoes-a6d8hznik1zy7ok",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nike.com/w/mens-air-max-shoes-a6d8hznik1zy7ok&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECBkQAQ",
+      "displayed_link": "https://www.nike.com › Shoes › Air Max",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZQcuscViKzLjud9ytlpkfwc.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZXCQBkinV213L7QrY-mbHlg.png",
+      "snippet": "Embrace the past, present and future of Nike innovation and technology with men's Air Max shoes from Nike.com.",
+      "snippet_highlighted_words": [
+        "men's Air Max shoes from Nike.com"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 71,
+            "price_to": 230,
+            "currency": "$"
+          },
+          "extensions": [
+            "$71 to $230",
+            "Free 60-day returns"
+          ]
+        }
+      },
+      "source": "Nike"
+    },
+    {
+      "position": 3,
+      "title": "Nike Air Max Shoes",
+      "link": "https://www.footlocker.com/category/shoes/nike/air-max.html?srsltid=AfmBOoruZsmWVVPIRgNTDg04Z76XPNx2VDHj94O-AnU0mPgk7Rp-g_RS",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.footlocker.com/category/shoes/nike/air-max.html%3Fsrsltid%3DAfmBOoruZsmWVVPIRgNTDg04Z76XPNx2VDHj94O-AnU0mPgk7Rp-g_RS&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECC0QAQ",
+      "displayed_link": "https://www.footlocker.com › category › nike › air-max",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZeoo3nXKnUbozv9hY5Esl-k.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZZFuoY4HsDnomHQaXnnV1cM.png",
+      "snippet": "Shop the latest selection of Nike Air Max Shoes at Foot Locker. Find the hottest sneaker drops from brands like Jordan, Nike, Under Armour, ...",
+      "snippet_highlighted_words": [
+        "Nike Air Max Shoes at Foot Locker"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 100,
+            "price_to": 220,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 217
+          },
+          "extensions": [
+            "4.5 store rating (217)",
+            "$100 to $220",
+            "$8.99 delivery",
+            "Free in-store returns"
+          ]
+        }
+      },
+      "source": "Foot Locker"
+    },
+    {
+      "position": 4,
+      "title": "Sale Nike Air Max Shoes",
+      "link": "https://www.champssports.com/category/sale/shoes/nike/air-max.html?srsltid=AfmBOoo_gSaXHjV76bpHQd1511npO-hpVnRTPSOUmCmfK49-2MFtRPhZ",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.champssports.com/category/sale/shoes/nike/air-max.html%3Fsrsltid%3DAfmBOoo_gSaXHjV76bpHQd1511npO-hpVnRTPSOUmCmfK49-2MFtRPhZ&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECD8QAQ",
+      "displayed_link": "https://www.champssports.com › category › nike › air-max",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZeNhTomo0beU5obquvla-IY.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZT_cNiRQvwOeTZU6msJfK00.png",
+      "snippet": "Shop the latest selection of Sale Nike Air Max Shoes at Champs Sports. Find the hottest sneaker drops from brands like Jordan, Nike, Under Armour, ...",
+      "snippet_highlighted_words": [
+        "Sale Nike Air Max Shoes at Champs Sports"
+      ],
+      "images": [
+        "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZQV7Rbx9izoGhW0L8HRTfhA.jpeg"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 70,
+            "price_to": 200,
+            "currency": "$",
+            "rating": 4.3,
+            "reviews": 20
+          },
+          "extensions": [
+            "4.3 store rating (20)",
+            "$70 to $200",
+            "1-day delivery",
+            "Free in-store returns"
+          ]
+        }
+      },
+      "source": "Champs Sports"
+    },
+    {
+      "position": 5,
+      "title": "Nike Air Max",
+      "link": "https://www.nike.com/air-max",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nike.com/air-max&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECCoQAQ",
+      "displayed_link": "https://www.nike.com › air-max",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZYOuLcd3juAMWVpphaim3MM.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZRiY81IooG_uyTkow355kOw.png",
+      "snippet": "Experience an unreal sensation of movement. Shop Nike Air Max. Unreal Cushioning Full-length Dynamic Air cushioning activates each step.",
+      "snippet_highlighted_words": [
+        "Shop Nike Air Max"
+      ],
+      "source": "Nike"
+    },
+    {
+      "position": 6,
+      "title": "Nike Air Max All Sale",
+      "link": "https://www.finishline.com/plp/all-sale/collection=nike-air-max?srsltid=AfmBOop6ZeXpods7RHt7WjCVvsSAVxtR7NuaBg874pPsDBR5SMBgQoIc",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.finishline.com/plp/all-sale/collection%3Dnike-air-max%3Fsrsltid%3DAfmBOop6ZeXpods7RHt7WjCVvsSAVxtR7NuaBg874pPsDBR5SMBgQoIc&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECDsQAQ",
+      "displayed_link": "https://www.finishline.com › Sale",
+      "thumbnail": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZVDEUgGfMVBQ7X2nhR5ldwg.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZU92HR8CCLLgsNO2TluF06E.png",
+      "snippet": "Nike Air Max All Sale ; Men's Nike Air Max Dn8 Casual Shoes · See price in bag ; Men's Nike Air Max Fire Casual Shoes. $90.00 ; Men's Nike Air Max 97 Casual Shoes.",
+      "snippet_highlighted_words": [
+        "Nike Air Max All Sale"
+      ],
+      "images": [
+        "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZUzibafKSYHyddpW8d75gFw.jpeg"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 20,
+            "price_to": 220,
+            "currency": "$",
+            "rating": 4.6,
+            "reviews": 148
+          },
+          "extensions": [
+            "4.6 store rating (148)",
+            "$20 to $220",
+            "Free delivery over $75",
+            "Free 45-day returns",
+            "Items up to 60% off"
+          ]
+        }
+      },
+      "source": "Finish Line"
+    },
+    {
+      "position": 7,
+      "title": "Nike Air Max Shoes & Sneakers",
+      "link": "https://www.shoestation.com/nike-air?srsltid=AfmBOoqvhqoGwPNeapxZ6lIir6DvrwqE0vCZPFAJtYIqRoVdqaQmsXRW",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.shoestation.com/nike-air%3Fsrsltid%3DAfmBOoqvhqoGwPNeapxZ6lIir6DvrwqE0vCZPFAJtYIqRoVdqaQmsXRW&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECC4QAQ",
+      "displayed_link": "https://www.shoestation.com › nike-air",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCf2atMWTcJYbbdFaSOlRftkAeImBppLGWONa5EeHJcdb0Y4qMXZVc&s",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZfmCtcUrS9mv1g5i28ajMHY.png",
+      "snippet": "Find the best Nike Air sneaker to cushion your feet in style! Shop Nike Air Max shoes for men, women, and kids. Members get FREE shipping!",
+      "snippet_highlighted_words": [
+        "Nike Air Max shoes for men, women, and kids"
+      ],
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCf2atMWTcJYbbdFaSOlRftkAeImBppLGWONa5EeHJcdb0Y4qMXZVc&s"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 67,
+            "price_to": 105,
+            "currency": "$",
+            "rating": 4.7,
+            "reviews": 1200
+          },
+          "extensions": [
+            "4.7 store rating (1.2K)",
+            "$67 to $105",
+            "Free delivery over $100",
+            "60-day returns",
+            "Items up to 20% off",
+            "Trending store"
+          ]
+        }
+      },
+      "source": "Shoe Station"
+    },
+    {
+      "position": 8,
+      "title": "Nike Air Max Shoes",
+      "link": "https://www.shopwss.com/collections/nike-air-max?srsltid=AfmBOorvdHvPRj3xZqpVPpfgdw8S_mmsmjNpAf8r1QVcMkulcI4mzSkX",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.shopwss.com/collections/nike-air-max%3Fsrsltid%3DAfmBOorvdHvPRj3xZqpVPpfgdw8S_mmsmjNpAf8r1QVcMkulcI4mzSkX&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECDoQAQ",
+      "displayed_link": "https://www.shopwss.com › collections › nike-air-max",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9-FtUK_JiTk7S2OfVY-uons4PtUc3aJkBLMwPsqiIpKtJ_8P9DdDdldrxLEpEzlnEbH0&s",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZaBKSWV2T-vLEhDBOGeHpNs.png",
+      "snippet": "Get the latest Nike Air Max kicks online and in-store from your neighborhood WSS store. From Air Max 90s to Air Max 270s to Air Max LTD 3, WSS has Air Max ...",
+      "snippet_highlighted_words": [
+        "Get the latest Nike Air Max kicks online"
+      ],
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9-FtUK_JiTk7S2OfVY-uons4PtUc3aJkBLMwPsqiIpKtJ_8P9DdDdldrxLEpEzlnEbH0&s"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 50,
+            "price_to": 220,
+            "currency": "$",
+            "rating": 4.7,
+            "reviews": 16
+          },
+          "extensions": [
+            "4.7 store rating (16)",
+            "$50 to $220",
+            "Free delivery over $99",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "ShopWSS"
+    },
+    {
+      "position": 9,
+      "title": "Nike Air Max Shoes",
+      "link": "https://www.dickssportinggoods.com/f/nike-air-max-shoes?srsltid=AfmBOopjaWA1WgAOwZin6AixNlsxcw5kFGwtBibbhfK01ar-ukJ27zJu",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dickssportinggoods.com/f/nike-air-max-shoes%3Fsrsltid%3DAfmBOopjaWA1WgAOwZin6AixNlsxcw5kFGwtBibbhfK01ar-ukJ27zJu&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQFnoECDYQAQ",
+      "displayed_link": "https://www.dickssportinggoods.com › nike-air-max-shoes",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgKptCHyG6YqR9IXinUL2mfDHazYHrJVZHxYoeNJHZ1hgssykEZAD&s",
+      "favicon": "https://serpapi.com/searches/698cd3a90558c004199e7d88/images/t3L-Y4YSG_CHt6CVCTBOZcUUAzrJp2QsrVKDSQ8Vd_U.png",
+      "snippet": "Shop the best selection of Nike Air Max shoes for men, women and kids at DICK'S Sporting Goods today. Find the lowest prices on Nike Air Max with our Best ...",
+      "snippet_highlighted_words": [
+        "Nike Air Max shoes for men, women and kids at DICK'S Sporting Goods"
+      ],
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgKptCHyG6YqR9IXinUL2mfDHazYHrJVZHxYoeNJHZ1hgssykEZAD&s"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "rating": 4.7,
+            "reviews": 419
+          },
+          "extensions": [
+            "4.7 store rating (419)",
+            "Free delivery over $49",
+            "Free 90-day returns"
+          ]
+        }
+      },
+      "source": "DICK'S Sporting Goods"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "ComplexSneakers",
+      "source": "Facebook",
+      "extensions": [
+        "10+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryqthz6bvr32y8QWErEVy9LDpB-kykmPZzd5hrEC-h0JtyK1ckaxmN2o4lA&usqp=CAI&s"
+      ],
+      "title": "Nike Air Max 90 PRM Valentine's Day: How to Buy on Complex More details here: https://www.complex.com/sneakers/a/complexstaff3/nike-air-max-90-prm-red",
+      "link": "https://www.facebook.com/ComplexSneakers/posts/nike-air-max-90-prm-valentines-day-how-to-buy-on-complexmore-details-here-httpsw/926486453063461/",
+      "date": "2 days ago"
+    },
+    {
+      "author": "livekickz",
+      "author_description": "Sneaker & clothing retailer",
+      "source": "Instagram",
+      "extensions": [
+        "30+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5XLNnDzgcQjXe5M9KffvAQMnJM_jmAvkxVW_amFUSAmolt0VDjVPEu8ncIg&usqp=CAI&s"
+      ],
+      "title": "NIKE AIR MAX 95 BLACK RED MEN SIZES AVAILABLE NOW ONLINE AT www.LIVE-KICKZ.com",
+      "link": "https://www.instagram.com/p/DUmT6Rhj7ED/",
+      "date": "18 hours ago"
+    },
+    {
+      "author": "soleseriouss",
+      "author_description": "Online sneaker marketplace",
+      "source": "Instagram",
+      "duration": "0:31",
+      "extensions": [
+        "1 like "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4A8P21GCbiA7_ymIYw8wflRV1K2BrmuodqhgkvzXzbw58i1XGm8tL-wBoyPQ&usqp=CAI&s=10"
+      ],
+      "title": "Which One You Rocking?! 🍭🍬 Shop Nike Air Max 720 Today! Available Now online on SoleSeriouss.com - 100% Authentic & Brand New Guaranteed! - FREE Shipping on all orders over $250 - Hassle-free Returns/Exchanges within 14 Days - PAY LATER with Klarna, Afterpay, Affirm, Zip or Shop Pay #SoleSeriouss #Nike #NikeRunning #AirMax #NikeAirMax",
+      "link": "https://www.instagram.com/reel/DUoGctmiX5E/",
+      "date": "1 hour ago"
+    },
+    {
+      "author": "PassionForSavings",
+      "source": "Facebook",
+      "extensions": [
+        "2 reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsTfcTuIwQtJDAWbVCYm3b1P3M_q2GIxF4Os4XCOuvObW4bXQWJ8WiCt5sxw&usqp=CAI&s"
+      ],
+      "title": "Nike Air Max Shoes ONLY $49.38 (Reg $100)! https://p4save.com/7jqD",
+      "link": "https://www.facebook.com/PassionForSavings/posts/nike-air-max-shoes-only-4938-reg-100httpsp4savecom7jqd/1315115960662864/",
+      "date": "1 week ago"
+    },
+    {
+      "author": "thesolesupplier",
+      "author_description": "Sneaker news outlet",
+      "source": "Facebook",
+      "extensions": [
+        "20+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTevx3ABEoDu-VlSjRN1Sp_7m_do19QtWck3EkhrlriWZTT6vm4tWUoHLganQ&usqp=CAI&s"
+      ],
+      "title": "The Nike Air Max 95 Total 90 Pack is available at Nike! Link > https://thesolesupplier.co.uk/cl/imtdwp0",
+      "link": "https://www.facebook.com/thesolesupplier/posts/the-nike-air-max-95-total-90-pack-is-available-at-nikelink-httpsthesolesupplierc/1230511802543191/",
+      "date": "1 week ago"
+    },
+    {
+      "author": "jdsports",
+      "source": "Instagram",
+      "duration": "0:12",
+      "extensions": [
+        "2.6K+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFOaUwWNY6ugVG0vwjLq8x9pZYlBMEd3hFd6Uo6ZCcBH1UPBKHccX6kdOLUy4&usqp=CAI&s=10"
+      ],
+      "title": "These are too clean 🧼 @nikesportswear Air Max 95 in ‘Granite’ 🔥 Available now in-store and online",
+      "link": "https://www.instagram.com/reel/DTAckOdDVAt/?hl=en",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Deals for Moms",
+      "author_description": "Online deals finder",
+      "source": "Facebook",
+      "extensions": [
+        "90+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwZYnsTZPiuXGtiLnANsEjZ4q2Wl-zwgtoLbX4u30guaNfCuBGjs21C0-iCA&usqp=CAI&s"
+      ],
+      "title": "[ad] ‼️ Look what I just found!! Men's Nike Air Max sneakers for crazy cheap!! And I love the look! I'm currently seeing sizes 6, 6.5, 9.5-11, 14, & 15. 🔗⬇️",
+      "link": "https://www.facebook.com/groups/dealsformoms/posts/25425004863793867/",
+      "date": "1 month ago"
+    },
+    {
+      "author": "sizeofficial",
+      "author_description": "Streetwear retailer",
+      "source": "Instagram",
+      "duration": "0:08",
+      "extensions": [
+        "990+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHQ-XfmW5sZxd6FPSSo2611ZofjBKiu0lUGeloZS1htaieytq3FUUTub5PiA&usqp=CAI&s=10"
+      ],
+      "title": "We’ll just leave this here. size? x Nike Air Max 90. Available online & in-store now.",
+      "link": "https://www.instagram.com/reel/DR6pi1_jDpl/?hl=en",
+      "date": "Dec 6, 2025"
+    },
+    {
+      "author": "everythingairmax",
+      "author_description": "Nike Air Max enthusiast page",
+      "source": "Instagram",
+      "duration": "0:08",
+      "extensions": [
+        "500+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaWoAOxehzerSvNITVnWvNEE9FKvNCLRgHFu2BcfHueSqoKjYqO28mej8yO6Y&usqp=CAI&s=10"
+      ],
+      "title": "The @sizeofficial x Nike Air Max 90’s are available now in-stores and online! Did you hit on the raffles, online or grabbing from store? 🎥 @sizeofficial . Keep # tagging #everythingairmax ✌🏾",
+      "link": "https://www.instagram.com/reel/DR6tetKAqWF/?hl=en",
+      "date": "Dec 6, 2025"
+    },
+    {
+      "author": "thehouseofheat",
+      "author_description": "Sneaker blog",
+      "source": "Facebook",
+      "extensions": [
+        "20+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSnItPMa-CtYVaeSPG0KOkxBGQ0I22YU2kjojTsmif-hpSMoQbfswtIL53gQ&usqp=CAI&s"
+      ],
+      "title": "Nike Air Max 95 OG \"Sapphire\" Available Now 🫐 📲 https://hoh.deals/7D91JtkB",
+      "link": "https://www.facebook.com/thehouseofheat/posts/nike-air-max-95-og-sapphire-available-now-httpshohdeals7d91jtkb/1180030600975393/",
+      "date": "1 month ago"
+    },
+    {
+      "author": "sizeofficialca",
+      "author_description": "Community sneaker store",
+      "source": "Instagram",
+      "duration": "0:25",
+      "extensions": [
+        "10+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVedQLRJYzHCtfvpbg4Ui_4JgmWYfJd7kksgMsI5Z2vZYuRbk0FdKNvwGIWH8&usqp=CAI&s=10"
+      ],
+      "title": "The size? x Nike Air Max 90 is now available in-stores and online (FCFS).⁠ ⁠ No bullsh*t.",
+      "link": "https://www.instagram.com/reel/DR4tI8nCm6V/",
+      "date": "Dec 5, 2025"
+    },
+    {
+      "author": "soldout_la",
+      "author_description": "Los Angeles-based sneaker store",
+      "source": "Instagram",
+      "duration": "0:39",
+      "extensions": [
+        "80+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmUTUC3ZyLaEzi7nO25hP-02pzppoJyFuoke1xl794Ka6SNGdcksXPHCx6WJE&usqp=CAI&s=10"
+      ],
+      "title": "Day #12 of 25 Days of Soldout LA 🎁 Nike Air Max 90 Off-White Desert Ore Size 10.5 (no box) for $199.99 Available in-store & online NOW, FCFS! 📍The Village at Topanga ♻️Buy, Sell, Trade ☎️(747) 230 4471 💻SoldoutLA.com #soldoutla",
+      "link": "https://www.instagram.com/reel/DSLUMqlkh46/",
+      "date": "Dec 12, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "AIRMAX Dn8 hyper pink エアマックスDN",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8okEdMqX1eIs8_INiKKlkLBgZB696f7-NViFJqGLc6CPDSZIzBn-1&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+Air+Max+Dn8&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExbTV6emNqdHj6AQCwBACiBRBOaWtlIEFpciBNYXggRG442gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEFuWp7YgAAAA&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQs9oBKAB6BAgpEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+Air+Max+Dn8&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExbTV6emNqdHj6AQCwBACiBRBOaWtlIEFpciBNYXggRG442gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEFuWp7YgAAAA"
+        },
+        {
+          "name": "Air Max 90 Lemon Venom/Blackened Blue",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA6ygvakZC61e1JZhLB4TNTST6nvKaNILMIUmcn59fqFi2GdONfYwj&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Air+Max+90+Lemon+Venom/Blackened+Blue&stick=H4sIAAAAAAAAAAF3AIj_CDEiDS9nLzExeGY2bjAwOHD6AQCwBACiBSVBaXIgTWF4IDkwIExlbW9uIFZlbm9tL0JsYWNrZW5lZCBCbHVl2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFMkgZYdwAAAA&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQs9oBKAB6BAgpEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Air+Max+90+Lemon+Venom%2FBlackened+Blue&stick=H4sIAAAAAAAAAAF3AIj_CDEiDS9nLzExeGY2bjAwOHD6AQCwBACiBSVBaXIgTWF4IDkwIExlbW9uIFZlbm9tL0JsYWNrZW5lZCBCbHVl2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFMkgZYdwAAAA"
+        },
+        {
+          "name": "AIR MAX 1 11 / white/black-deep royal",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJhbOcabTmhlqq3uZ_8WFt4liEVJ1aPxPyEeF_e8aT2nWAlG1opZPT&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+Air+Max+1+Essential&stick=H4sIAAAAAAAAAAFqAJX_CDEiDS9nLzExbGR2djdmd2r6AQCwBACiBRhOaWtlIEFpciBNYXggMSBFc3NlbnRpYWzaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAf6EZ2JqAAAA&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQs9oBKAB6BAgpEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+Air+Max+1+Essential&stick=H4sIAAAAAAAAAAFqAJX_CDEiDS9nLzExbGR2djdmd2r6AQCwBACiBRhOaWtlIEFpciBNYXggMSBFc3NlbnRpYWzaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAf6EZ2JqAAAA"
+        },
+        {
+          "name": "Air Max DN Black DK Smoke Grey - 38",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlj8qat57w2JdbIYAN0N3xZVg-WzyvosUkmwIYh3kcGRffQPQBiDUh&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=air+max+dn&stick=H4sIAAAAAAAAAAFcAKP_CDEiDS9nLzExdzF2cXExem76AQCwBACiBQphaXIgbWF4IGRu2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAH4gsF9XAAAAA&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQs9oBKAB6BAgpEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=air+max+dn&stick=H4sIAAAAAAAAAAFcAKP_CDEiDS9nLzExdzF2cXExem76AQCwBACiBQphaXIgbWF4IGRu2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAH4gsF9XAAAAA"
+        },
+        {
+          "name": "Nike - Air Max SC Men's Shoes - White and Khaki - 40.5 EUR",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZuwXntmrP8nctig8epbOU_tpJQ_yEN-JRf-a4idGl4RM4dXL5Q8ow&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+AIR+MAX+SC&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExbDZ2MHpoejb6AQCwBACiBQ9OaWtlIEFJUiBNQVggU0PaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAS5lLMZhAAAA&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQs9oBKAB6BAgpEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+AIR+MAX+SC&stick=H4sIAAAAAAAAAAFhAJ7_CDEiDS9nLzExbDZ2MHpoejb6AQCwBACiBQ9OaWtlIEFJUiBNQVggU0PaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAS5lLMZhAAAA"
+        },
+        {
+          "name": "Air Max 270 Mens Size 9.5",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR39CF_i5avijsd3-CJ4y_vw1KzC_F2ZbMkNt71XeLaDW7kHLY6T4oP&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Air+Max+270+Mens+Size+9.5&stick=H4sIAAAAAAAAAAFrAJT_CDEiDS9nLzExeDB6cjM1azD6AQCwBACiBRlBaXIgTWF4IDI3MCBNZW5zIFNpemUgOS412gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAG-MLxXawAAAA&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQs9oBKAB6BAgpECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Air+Max+270+Mens+Size+9.5&stick=H4sIAAAAAAAAAAFrAJT_CDEiDS9nLzExeDB6cjM1azD6AQCwBACiBRlBaXIgTWF4IDI3MCBNZW5zIFNpemUgOS412gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAG-MLxXawAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Women buy nike air max online",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Women+buy+nike+air+max+online&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Women+buy+nike+air+max+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Nike Air Max 7",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+Air+Max+7&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+Air+Max+7"
+    },
+    {
+      "block_position": 1,
+      "query": "Men buy nike air max online",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Men+buy+nike+air+max+online&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Men+buy+nike+air+max+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Nike Air Max 2024",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+Air+Max+2024&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+Air+Max+2024"
+    },
+    {
+      "block_position": 1,
+      "query": "Nike Air Max 2023",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+Air+Max+2023&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+Air+Max+2023"
+    },
+    {
+      "block_position": 1,
+      "query": "Nike Air Max 270",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+Air+Max+270&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+Air+Max+270"
+    },
+    {
+      "block_position": 1,
+      "query": "Nike Air Max clearance Sale",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nike+Air+Max+clearance+Sale&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nike+Air+Max+clearance+Sale"
+    },
+    {
+      "block_position": 1,
+      "query": "Air Max 90",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Air+Max+90&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Air+Max+90"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Men's",
+      "link": "https://www.google.com/search?q=men's+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgVNZW4nczoKCICjPhCBoz4wBVjmpyBgAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAF6BAgYEGg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+buy+nike+air+max+online"
+    },
+    {
+      "query": "Women's",
+      "link": "https://www.google.com/search?q=women's+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFwgBEgdXb21lbidzOgoIgKM-EIKjPjAFWOanIGAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAJ6BAgYEGk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+buy+nike+air+max+online"
+    },
+    {
+      "query": "Kids'",
+      "link": "https://www.google.com/search?q=kids'+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgVLaWRzJzoKCICjPhCEoz4wBVjmpyBgAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAN6BAgYEGo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=kids%27+buy+nike+air+max+online"
+    },
+    {
+      "query": "Black",
+      "link": "https://www.google.com/search?q=black+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFwgBEgVCbGFjazoMCNiM9QEQ5Yr1ATALWOanIGAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAR6BAgYEGs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+buy+nike+air+max+online"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Buy+Nike+Air+Max+online+sale&shoprs=CAESBEoCGAEYBioXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyEwgGEgdPbiBzYWxlGAIiBEoCGAFY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAV6BAgYEGw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online+sale"
+    },
+    {
+      "query": "White",
+      "link": "https://www.google.com/search?q=white+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFwgBEgVXaGl0ZToMCNiM9QEQoYv1ATALWOanIGAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAZ6BAgYEG0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=white+buy+nike+air+max+online"
+    },
+    {
+      "query": "Boys'",
+      "link": "https://www.google.com/search?q=boys'+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgVCb3lzJzoKCICjPhCFoz4wBVjmpyBgAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAd6BAgYEG4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=boys%27+buy+nike+air+max+online"
+    },
+    {
+      "query": "Nike Air Max 90",
+      "link": "https://www.google.com/search?q=nike+air+max+90+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHwgBEg9OaWtlIEFpciBNYXggOTA6CgiO6DwQj-g8MARY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAh6BAgYEG8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+90+buy+online"
+    },
+    {
+      "query": "Nike Air Max Plus",
+      "link": "https://www.google.com/search?q=nike+air+max+plus+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIQgBEhFOaWtlIEFpciBNYXggUGx1czoKCI7oPBD5sXswBFjmpyBgAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAl6BAgYEHA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+plus+buy+online"
+    },
+    {
+      "query": "Nike Air Max 270",
+      "link": "https://www.google.com/search?q=nike+air+max+270+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIAgBEhBOaWtlIEFpciBNYXggMjcwOgoIjug8ENKnezAEWOanIGAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAp6BAgYEHE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+270+buy+online"
+    },
+    {
+      "query": "Red",
+      "link": "https://www.google.com/search?q=red+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgNSZWQ6DAjYjPUBEOeK9QEwC1jmpyBgAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAt6BAgYEHI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=red+buy+nike+air+max+online"
+    },
+    {
+      "query": "Gray",
+      "link": "https://www.google.com/search?q=gray+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFggBEgRHcmF5OgwI2Iz1ARDqivUBMAtY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKAx6BAgYEHM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=gray+buy+nike+air+max+online"
+    },
+    {
+      "query": "Under $100",
+      "link": "https://www.google.com/search?q=Buy+Nike+Air+Max+online+under+$100&shoprs=CAESDRILEQAAAACE15dBGAEYBSoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIwgFEgpVbmRlciAkMTAwGAIiDRILEQAAAACE15dBGAEqAhgBWOanIGAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKA16BAgYEHQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online+under+%24100"
+    },
+    {
+      "query": "Girls'",
+      "link": "https://www.google.com/search?q=girls'+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFggBEgZHaXJscyc6CgiAoz4QhqM-MAVY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKA56BAgYEHU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=girls%27+buy+nike+air+max+online"
+    },
+    {
+      "query": "Blue",
+      "link": "https://www.google.com/search?q=blue+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFggBEgRCbHVlOgwI2Iz1ARDmivUBMAtY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKA96BAgYEHY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=blue+buy+nike+air+max+online"
+    },
+    {
+      "query": "Shoes",
+      "link": "https://www.google.com/search?q=shoes+buy+nike+air+max+online&shoprs=CAEYCSoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyCQgJEgVTaG9lc2AB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBB6BAgYEHc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=shoes+buy+nike+air+max+online"
+    },
+    {
+      "query": "Get it by Fri",
+      "link": "https://www.google.com/search?q=buy+nike+air+max+online&shoprs=CAESDZoBCgoIEAI4AUAFSAEYFCoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyJggUEg1HZXQgaXQgYnkgRnJpIg2aAQoKCBACOAFABUgBKgQQARgBYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBF6BAgYEHg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+nike+air+max+online"
+    },
+    {
+      "query": "Nike Air Max 97",
+      "link": "https://www.google.com/search?q=nike+air+max+97+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHwgBEg9OaWtlIEFpciBNYXggOTc6CgiO6DwQrZ9vMARY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBJ6BAgYEHk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+97+buy+online"
+    },
+    {
+      "query": "Sneakers",
+      "link": "https://www.google.com/search?q=sneakers+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyGggBEghTbmVha2VyczoMCLS-tgIQxL62AjACWOanIGAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBN6BAgYEHo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=sneakers+buy+nike+air+max+online"
+    },
+    {
+      "query": "Nike Air Max 95",
+      "link": "https://www.google.com/search?q=nike+air+max+95+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHwgBEg9OaWtlIEFpciBNYXggOTU6CgiO6DwQzvA8MARY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBR6BAgYEHs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+95+buy+online"
+    },
+    {
+      "query": "For Athletics",
+      "link": "https://www.google.com/search?q=buy+nike+air+max+online+for+athletics&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIQgBEg1Gb3IgQXRobGV0aWNzGAI6DAiRvrYCEJK-tgIwA1jmpyBgAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBV6BAgYEHw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+nike+air+max+online+for+athletics"
+    },
+    {
+      "query": "Running",
+      "link": "https://www.google.com/search?q=running+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyGQgBEgdSdW5uaW5nOgwI1JuJAhDim4kCMAJY5qcgYAE&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBZ6BAgYEH0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=running+buy+nike+air+max+online"
+    },
+    {
+      "query": "Fashion Sneaker",
+      "link": "https://www.google.com/search?q=fashion+sneaker+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIQgBEg9GYXNoaW9uIFNuZWFrZXI6DAjwm4kCEPGbiQIwA1jmpyBgAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBd6BAgYEH4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=fashion+sneaker+buy+nike+air+max+online"
+    },
+    {
+      "query": "Custom",
+      "link": "https://www.google.com/search?q=custom+buy+nike+air+max+online&shoprs=CAEYEioXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyCggSEgZDdXN0b21gAQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBh6BAgYEH8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=custom+buy+nike+air+max+online"
+    },
+    {
+      "query": "Rubber Outsole",
+      "link": "https://www.google.com/search?q=rubber+outsole+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIAgBEg5SdWJiZXIgT3V0c29sZToMCIb6nAMQnvecAzAAWOanIGAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBl6BQgYEIAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=rubber+outsole+buy+nike+air+max+online"
+    },
+    {
+      "query": "Large",
+      "link": "https://www.google.com/search?q=large+buy+nike+air+max+online&shoprs=CAEYEioXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyCQgSEgVMYXJnZWAB&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQip4GKBp6BQgYEIEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=large+buy+nike+air+max+online"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Department",
+      "options": [
+        {
+          "title": "Men's",
+          "link": "https://www.google.com/search?q=men's+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgVNZW4nczoKCICjPhCBoz4wBVjmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+buy+nike+air+max+online"
+        },
+        {
+          "title": "Women's",
+          "link": "https://www.google.com/search?q=women's+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFwgBEgdXb21lbidzOgoIgKM-EIKjPjAFWOanIGAC&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEAg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+buy+nike+air+max+online"
+        },
+        {
+          "title": "Kids'",
+          "link": "https://www.google.com/search?q=kids'+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgVLaWRzJzoKCICjPhCEoz4wBVjmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEAk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=kids%27+buy+nike+air+max+online"
+        },
+        {
+          "title": "Boys'",
+          "link": "https://www.google.com/search?q=boys'+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgVCb3lzJzoKCICjPhCFoz4wBVjmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAN6BAgYEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=boys%27+buy+nike+air+max+online"
+        },
+        {
+          "title": "Girls'",
+          "link": "https://www.google.com/search?q=girls'+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFggBEgZHaXJscyc6CgiAoz4QhqM-MAVY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAR6BAgYEAs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=girls%27+buy+nike+air+max+online"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFwgBEgVCbGFjazoMCNiM9QEQ5Yr1ATALWOanIGAC&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+buy+nike+air+max+online"
+        },
+        {
+          "title": "White",
+          "link": "https://www.google.com/search?q=white+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFwgBEgVXaGl0ZToMCNiM9QEQoYv1ATALWOanIGAC&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEBA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=white+buy+nike+air+max+online"
+        },
+        {
+          "title": "Red",
+          "link": "https://www.google.com/search?q=red+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFQgBEgNSZWQ6DAjYjPUBEOeK9QEwC1jmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEBE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=red+buy+nike+air+max+online"
+        },
+        {
+          "title": "Gray",
+          "link": "https://www.google.com/search?q=gray+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFggBEgRHcmF5OgwI2Iz1ARDqivUBMAtY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAN6BAgYEBI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=gray+buy+nike+air+max+online"
+        }
+      ]
+    },
+    {
+      "type": "Nike Air Max Product Line",
+      "options": [
+        {
+          "title": "Nike Air Max 90",
+          "link": "https://www.google.com/search?q=nike+air+max+90+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHwgBEg9OaWtlIEFpciBNYXggOTA6CgiO6DwQj-g8MARY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEBg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+90+buy+online"
+        },
+        {
+          "title": "Nike Air Max Plus",
+          "link": "https://www.google.com/search?q=nike+air+max+plus+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIQgBEhFOaWtlIEFpciBNYXggUGx1czoKCI7oPBD5sXswBFjmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+plus+buy+online"
+        },
+        {
+          "title": "Nike Air Max 270",
+          "link": "https://www.google.com/search?q=nike+air+max+270+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIAgBEhBOaWtlIEFpciBNYXggMjcwOgoIjug8ENKnezAEWOanIGAC&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEBo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+270+buy+online"
+        },
+        {
+          "title": "Nike Air Max 97",
+          "link": "https://www.google.com/search?q=nike+air+max+97+buy+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHwgBEg9OaWtlIEFpciBNYXggOTc6CgiO6DwQrZ9vMARY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAN6BAgYEBs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nike+air+max+97+buy+online"
+        }
+      ]
+    },
+    {
+      "type": "Price",
+      "options": [
+        {
+          "title": "Under $100",
+          "link": "https://www.google.com/search?q=Buy+Nike+Air+Max+online+under+$100&shoprs=CAESDRILEQAAAACE15dBGAEYBSoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIwgFEgpVbmRlciAkMTAwGAIiDRILEQAAAACE15dBGAEqAhgBWOanIGAC&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYECE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online+under+%24100"
+        },
+        {
+          "title": "Over $100",
+          "link": "https://www.google.com/search?q=Buy+Nike+Air+Max+online+over+$100&shoprs=CAESDRILCQAAAACE15dBGAEYBSoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIggFEglPdmVyICQxMDAYAiINEgsJAAAAAITXl0EYASoCGAFY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYECI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online+over+%24100"
+        }
+      ]
+    },
+    {
+      "type": "Sort by",
+      "options": [
+        {
+          "title": "Price: low to high",
+          "link": "https://www.google.com/search?q=buy+nike+air+max+online&shoprs=CAEYFyoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHAgXEhJQcmljZTogbG93IHRvIGhpZ2gqBBABGAFgAogBAQ&udm=3&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYECk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+nike+air+max+online"
+        },
+        {
+          "title": "Price: high to low",
+          "link": "https://www.google.com/search?q=buy+nike+air+max+online&shoprs=CAEYFyoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHAgXEhJQcmljZTogaGlnaCB0byBsb3cqBBABGAFgAogBAg&udm=3&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYECo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+nike+air+max+online"
+        }
+      ]
+    },
+    {
+      "type": "Features",
+      "options": [
+        {
+          "title": "For Athletics",
+          "link": "https://www.google.com/search?q=buy+nike+air+max+online+for+athletics&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIQgBEg1Gb3IgQXRobGV0aWNzGAI6DAiRvrYCEJK-tgIwA1jmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEC4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+nike+air+max+online+for+athletics"
+        },
+        {
+          "title": "Fashion Sneaker",
+          "link": "https://www.google.com/search?q=fashion+sneaker+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyIQgBEg9GYXNoaW9uIFNuZWFrZXI6DAjwm4kCEPGbiQIwA1jmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEC8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=fashion+sneaker+buy+nike+air+max+online"
+        },
+        {
+          "title": "Breathable",
+          "link": "https://www.google.com/search?q=breathable+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHAgBEgpCcmVhdGhhYmxlOgwI6-uXAxDii5gDMANY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEDA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=breathable+buy+nike+air+max+online"
+        },
+        {
+          "title": "Reflective",
+          "link": "https://www.google.com/search?q=reflective+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHAgBEgpSZWZsZWN0aXZlOgwIhqSYAxCT-pgDMANY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAN6BAgYEDE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=reflective+buy+nike+air+max+online"
+        },
+        {
+          "title": "With Arch Support",
+          "link": "https://www.google.com/search?q=buy+nike+air+max+online+with+arch+support&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyJQgBEhFXaXRoIEFyY2ggU3VwcG9ydBgCOgwIjZWYAxCBoJgDMANY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAR6BAgYEDI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+nike+air+max+online+with+arch+support"
+        }
+      ]
+    },
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&shoprs=CAESBWIDCJADGB4qF2J1eSBuaWtlIGFpciBtYXggb25saW5lMhUIHhIINCBhbmQgdXAiBWIDCJADQARgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEDY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online"
+        }
+      ]
+    },
+    {
+      "type": "Support Type",
+      "options": [
+        {
+          "title": "Cushioning",
+          "link": "https://www.google.com/search?q=cushioning+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHAgBEgpDdXNoaW9uaW5nOgwIo_OcAxCg9ZwDMABY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEDs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=cushioning+buy+nike+air+max+online"
+        },
+        {
+          "title": "Stability",
+          "link": "https://www.google.com/search?q=stability+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyGwgBEglTdGFiaWxpdHk6DAij85wDENaKowMwAFjmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEDw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=stability+buy+nike+air+max+online"
+        }
+      ]
+    },
+    {
+      "type": "Stores",
+      "options": [
+        {
+          "title": "Nordstrom",
+          "link": "https://www.google.com/search?q=nordstrom+buy+nike+air+max+online&shoprs=CAEYAioXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyDQgCEglOb3Jkc3Ryb21Y5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEEA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=nordstrom+buy+nike+air+max+online"
+        },
+        {
+          "title": "StockX",
+          "link": "https://www.google.com/search?q=stockx+buy+nike+air+max+online&shoprs=CAEYAioXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyCggCEgZTdG9ja1hY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEEE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=stockx+buy+nike+air+max+online"
+        },
+        {
+          "title": "Finish Line",
+          "link": "https://www.google.com/search?q=finish+line+buy+nike+air+max+online&shoprs=CAEYAioXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyDwgCEgtGaW5pc2ggTGluZVjmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEEI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=finish+line+buy+nike+air+max+online"
+        },
+        {
+          "title": "Kohl's",
+          "link": "https://www.google.com/search?q=kohl's+buy+nike+air+max+online&shoprs=CAEYAioXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyCggCEgZLb2hsJ3NY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAN6BAgYEEM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=kohl%27s+buy+nike+air+max+online"
+        }
+      ]
+    },
+    {
+      "type": "Men's Size",
+      "options": [
+        {
+          "title": "7",
+          "link": "https://www.google.com/search?q=men's+size+7+buy+nike+air+max+online&shoprs=CAESCgoICKT-RRCx_kUYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyOwgBEgE3IgoKCAik_kUQsf5FKhAKDE1lbidzIHNpemUgNxgBOhYI-enQAxD96dADGIGjPiABKKT-RTAAWOanIGACaisI-enQAxCBoz4aHP3p0AON69ADh-rQA_7p0AOO69ADierQA53l0AMgpP5F&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEEk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+size+7+buy+nike+air+max+online"
+        },
+        {
+          "title": "8",
+          "link": "https://www.google.com/search?q=men's+size+8+buy+nike+air+max+online&shoprs=CAESCgoICKT-RRCz_kUYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyOwgBEgE4IgoKCAik_kUQs_5FKhAKDE1lbidzIHNpemUgOBgBOhYI-enQAxCN69ADGIGjPiABKKT-RTAAWOanIGACaisI-enQAxCBoz4aHP3p0AON69ADh-rQA_7p0AOO69ADierQA53l0AMgpP5F&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEEo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+size+8+buy+nike+air+max+online"
+        },
+        {
+          "title": "9.5",
+          "link": "https://www.google.com/search?q=men's+size+9.5+buy+nike+air+max+online&shoprs=CAESCgoICKT-RRC2_kUYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyPwgBEgM5LjUiCgoICKT-RRC2_kUqEgoOTWVuJ3Mgc2l6ZSA5LjUYAToWCPnp0AMQh-rQAxiBoz4gASik_kUwAFjmpyBgAmorCPnp0AMQgaM-Ghz96dADjevQA4fq0AP-6dADjuvQA4nq0AOd5dADIKT-RQ&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEEs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+size+9.5+buy+nike+air+max+online"
+        },
+        {
+          "title": "10",
+          "link": "https://www.google.com/search?q=men's+size+10+buy+nike+air+max+online&shoprs=CAESCgoICKT-RRC3_kUYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyPQgBEgIxMCIKCggIpP5FELf-RSoRCg1NZW4ncyBzaXplIDEwGAE6Fgj56dADEP7p0AMYgaM-IAEopP5FMABY5qcgYAJqKwj56dADEIGjPhoc_enQA43r0AOH6tAD_unQA47r0AOJ6tADneXQAyCk_kU&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAN6BAgYEEw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+size+10+buy+nike+air+max+online"
+        },
+        {
+          "title": "11",
+          "link": "https://www.google.com/search?q=men's+size+11+buy+nike+air+max+online&shoprs=CAESCgoICKT-RRC5_kUYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyPQgBEgIxMSIKCggIpP5FELn-RSoRCg1NZW4ncyBzaXplIDExGAE6Fgj56dADEI7r0AMYgaM-IAEopP5FMABY5qcgYAJqKwj56dADEIGjPhoc_enQA43r0AOH6tAD_unQA47r0AOJ6tADneXQAyCk_kU&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAR6BAgYEE0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+size+11+buy+nike+air+max+online"
+        },
+        {
+          "title": "11.5",
+          "link": "https://www.google.com/search?q=men's+size+11.5+buy+nike+air+max+online&shoprs=CAESCgoICKT-RRC6_kUYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyQQgBEgQxMS41IgoKCAik_kUQuv5FKhMKD01lbidzIHNpemUgMTEuNRgBOhYI-enQAxCJ6tADGIGjPiABKKT-RTAAWOanIGACaisI-enQAxCBoz4aHP3p0AON69ADh-rQA_7p0AOO69ADierQA53l0AMgpP5F&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAV6BAgYEE4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+size+11.5+buy+nike+air+max+online"
+        },
+        {
+          "title": "12",
+          "link": "https://www.google.com/search?q=men's+size+12+buy+nike+air+max+online&shoprs=CAESCgoICKT-RRC7_kUYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyPQgBEgIxMiIKCggIpP5FELv-RSoRCg1NZW4ncyBzaXplIDEyGAE6Fgj56dADEJ3l0AMYgaM-IAEopP5FMABY5qcgYAJqKwj56dADEIGjPhoc_enQA43r0AOH6tAD_unQA47r0AOJ6tADneXQAyCk_kU&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAZ6BAgYEE8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+size+12+buy+nike+air+max+online"
+        }
+      ]
+    },
+    {
+      "type": "Free shipping",
+      "options": [
+        {
+          "title": "Free shipping",
+          "link": "https://www.google.com/search?q=Buy+Nike+Air+Max+online+free+shipping&shoprs=CAESBFICEAEYGSoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFwgZEg1GcmVlIHNoaXBwaW5nIgRSAhABYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEFM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online+free+shipping"
+        }
+      ]
+    },
+    {
+      "type": "Material",
+      "options": [
+        {
+          "title": "Rubber",
+          "link": "https://www.google.com/search?q=rubber+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFggBEgZSdWJiZXI6Cgj2kmMQmpNjMABY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEFc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=rubber+buy+nike+air+max+online"
+        },
+        {
+          "title": "Mesh",
+          "link": "https://www.google.com/search?q=mesh+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyFAgBEgRNZXNoOgoI9pJjEJGTYzAAWOanIGAC&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEFg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=mesh+buy+nike+air+max+online"
+        },
+        {
+          "title": "Genuine Leather",
+          "link": "https://www.google.com/search?q=genuine+leather+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHwgBEg9HZW51aW5lIExlYXRoZXI6Cgj2kmMQi5NjMABY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEFk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=genuine+leather+buy+nike+air+max+online"
+        },
+        {
+          "title": "Faux Leather",
+          "link": "https://www.google.com/search?q=faux+leather+buy+nike+air+max+online&shoprs=CAEYASoXYnV5IG5pa2UgYWlyIG1heCBvbmxpbmUyHAgBEgxGYXV4IExlYXRoZXI6Cgj2kmMQhZNjMABY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAN6BAgYEFo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=faux+leather+buy+nike+air+max+online"
+        }
+      ]
+    },
+    {
+      "type": "Weight",
+      "options": [
+        {
+          "title": "10.4 – 12 ounces",
+          "link": "https://www.google.com/search?q=10.4+ounces+to+12+ounces+buy+nike+air+max+online&shoprs=CAESGyoZCO6dygMSEgkAAABgXG1yQBEAAADAG0N1QBgBKhdidXkgbmlrZSBhaXIgbWF4IG9ubGluZTJcCAESEjEwLjQg4oCTIDEyIG91bmNlcyIbKhkI7p3KAxISCQAAAGBcbXJAEQAAAMAbQ3VAKhwKGDEwLjQgb3VuY2VzIHRvIDEyIG91bmNlcxgBOgkI7p3KAxAAMAZY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAB6BAgYEGA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=10.4+ounces+to+12+ounces+buy+nike+air+max+online"
+        },
+        {
+          "title": "12 – 13.6 ounces",
+          "link": "https://www.google.com/search?q=12+ounces+to+13.6+ounces+buy+nike+air+max+online&shoprs=CAESGyoZCO6dygMSEgkAAADAG0N1QBEAAABA2xh4QBgBKhdidXkgbmlrZSBhaXIgbWF4IG9ubGluZTJcCAESEjEyIOKAkyAxMy42IG91bmNlcyIbKhkI7p3KAxISCQAAAMAbQ3VAEQAAAEDbGHhAKhwKGDEyIG91bmNlcyB0byAxMy42IG91bmNlcxgBOgkI7p3KAxAAMAZY5qcgYAI&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAF6BAgYEGE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=12+ounces+to+13.6+ounces+buy+nike+air+max+online"
+        },
+        {
+          "title": "Over 13.6 ounces",
+          "link": "https://www.google.com/search?q=over+13.6+ounces+buy+nike+air+max+online&shoprs=CAESEioQCO6dygMSCQkAAABA2xh4QBgBKhdidXkgbmlrZSBhaXIgbWF4IG9ubGluZTI3CAESEE92ZXIgMTMuNiBvdW5jZXMiEioQCO6dygMSCQkAAABA2xh4QCoCGAE6CQjuncoDEAAwBljmpyBgAg&sa=X&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ268JKAJ6BAgYEGI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+13.6+ounces+buy+nike+air+max+online"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=10&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=10&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=20&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=30&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=40&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=50&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=60&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=70&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=80&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=Buy+Nike+Air+Max+online&sca_esv=5b6dfac1f9c325dc&ei=rtOMaeaRDdbe2roPw6fJyAM&start=90&sa=N&sstk=Af77f_dUvcGC0JlYy2PZWGQZin7QTISe7d86uSONPCksSjskt_HkyzXaA6-Am7rhXaj4k3Gn4esK2QTp3qCP050qu5gaELn1Aah6Iw&ved=2ahUKEwjmoPTHkdKSAxVWr1YBHcNTEjkQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Nike+Air+Max+online&start=90"
+    }
+  }
+}

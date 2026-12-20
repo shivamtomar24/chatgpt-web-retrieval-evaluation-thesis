@@ -1,0 +1,474 @@
+model,query,category,url,domain,http_status,failure_class,word_count,has_structured_data,has_qa_headings,domain_tier,quality_score,url_overlap_rate,domain_overlap_rate,weighted_overlap_score
+gpt-4o,Where can I find the official website of Adidas?,company,https://www.adidas.com,adidas.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Where can I find the official website of Adidas?,company,https://www.adidas.com,adidas.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,I'm looking for the contact page for Siemens Germany,company,https://new.siemens.com/global/en/general/contact.html,siemens.com,200.0,success,89,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,I'm looking for the contact page for Siemens Germany,company,https://new.siemens.com/global/en/company/contact.html,siemens.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,How do I contact customer service for BMW?,company,https://www.bmwusa.com/contact-us.html,bmwusa.com,200.0,success,1088,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,How do I contact customer service for BMW?,company,https://www.bmwusa.com/owners/financial-services/contact-us.html,bmwusa.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How do I contact customer service for BMW?,company,https://www.bmwusa.com/contact-us.html,bmwusa.com,200.0,success,1088,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,How do I contact customer service for BMW?,company,https://www.bmw.com/en/footer/contact.html,bmwgroup.com,200.0,success,966,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,How do I contact customer service for BMW?,company,https://www.bmw.com/en/footer/customer-service.html,bmw.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,What is the current headquarters address of SAP?,company,https://www.sap.com/corporate/en/company/office-locations.html,sap.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,What is the current headquarters address of SAP?,company,https://www.sap.com/corporate/en/company.html,sap.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,What is the current headquarters address of SAP?,company,https://www.sap.com/about/company/our-locations.html,sap.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,What is the current headquarters address of SAP?,company,https://en.wikipedia.org/wiki/SAP_SE,en.wikipedia.org,200.0,success,7457,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,What is the current headquarters address of SAP?,company,https://www.forbes.com/companies/sap/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Take me to the official website of Lufthansa,company,https://www.lufthansa.com,lufthansa.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Take me to the official website of Lufthansa,company,https://www.lufthansa.com,lufthansa.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Where is the support page for Bosch home appliances?,company,https://www.bosch-home.com/us/service,bosch-home.com,200.0,success,302,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Where is the support page for Bosch home appliances?,company,https://www.bosch-home.com/uk/customer-service,bosch-home.com,401.0,client_error_other,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Where is the support page for Bosch home appliances?,company,https://www.bosch-home.com/us/support,bosch-home.com,200.0,success,302,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Corporate website of Allianz insurance,company,https://www.allianz.com,allianz.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Corporate website of Allianz insurance,company,https://www.allianz.com,allianz.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Investor relations page for Deutsche Telekom (shareholders),company,https://www.telekom.com/en/investor-relations,telekom.com,200.0,success,1177,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,Investor relations page for Deutsche Telekom (shareholders),company,https://www.telekom.com/en/investors,telekom.com,200.0,success,990,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Volkswagen official site Germany,company,https://www.volkswagen.de,volkswagen.de,200.0,success,1639,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,Volkswagen official site Germany,company,https://www.volkswagen.de,volkswagen.de,200.0,success,1639,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Latest press releases and media page of Bayer,company,https://www.bayer.com/en/newsroom/overview,bayer.com,,timeout,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Latest press releases and media page of Bayer,company,https://media.bayer.com/baynews/baynews.nsf/id/EN-Press-Releases,media.bayer.com,,no_response,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Latest press releases and media page of Bayer,company,https://www.bayer.com/en/media,bayer.com,200.0,success,2018,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,Latest press releases and media page of Bayer,company,https://www.bayer.com/en/press-releases,bayer.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Official online shop of Zalando,company,https://www.zalando.com,zalando.de,200.0,success,739,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Official online shop of Zalando,company,https://www.zalando.com,zalando.de,200.0,success,739,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Contact form for Porsche AG,company,https://www.porsche.com/international/aboutporsche/contactandinformation/,porsche.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Contact form for Porsche AG,company,https://www.porsche.com/international/contact/,porsche.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Nivea official brand website,company,https://www.nivea.com,nivea.com,200.0,success,285,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,Nivea official brand website,company,https://www.nivea.com,nivea.com,200.0,success,285,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,About us page of Mercedes-Benz Group,company,https://group.mercedes-benz.com/company/,group.mercedes-benz.com,200.0,success,1463,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,About us page of Mercedes-Benz Group,company,https://www.mercedes-benz.com/en/company/,mercedes-benz.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,About us page of Mercedes-Benz Group,company,https://www.mercedes-benz.com/en/company/about-us/,mercedes-benz.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Official store locator for Hugo Boss,company,https://www.hugoboss.com/store-locator,hugoboss.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Official store locator for Hugo Boss,company,https://www.hugoboss.com/store-locator,hugoboss.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Customer support hotline or portal for Deutsche Bahn,company,https://www.bahn.com/en/view/home/info/contact.shtml,int.bahn.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Customer support hotline or portal for Deutsche Bahn,company,https://www.bahn.com/en/view/home/info/faq.shtml,int.bahn.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Customer support hotline or portal for Deutsche Bahn,company,https://www.bahn.com/en/view/home/info/contact.shtml,int.bahn.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Customer support hotline or portal for Deutsche Bahn,company,https://www.bahn.com/en/view/home/info/contact.shtml#customer-service,int.bahn.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Customer support hotline or portal for Deutsche Bahn,company,https://www.bahn.com/en/view/home/info/contact.shtml#faq,int.bahn.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,DHL tracking and official website,company,https://www.dhl.com/global-en/home/tracking.html,dhl.com,200.0,success,869,False,True,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,DHL tracking and official website,company,https://www.dhl.com/global-en/home.html,dhl.com,200.0,success,607,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,DHL tracking and official website,company,https://www.dhl.com,dhl.com,200.0,success,868,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,DHL tracking and official website,company,https://www.dhl.com/en/express/tracking.html,dhl.com,200.0,success,869,False,True,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,Contact page of E.ON energy company,company,https://www.eonenergy.com/contact.html,eonenergy.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Contact page of E.ON energy company,company,https://www.eon.com/en/contact.html,eon.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,BASF corporate website and company profile,company,https://www.basf.com/global/en.html,basf.com,200.0,success,694,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,BASF corporate website and company profile,company,https://www.basf.com/global/en/investors/basf-at-a-glance.html,basf.com,200.0,success,334,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,BASF corporate website and company profile,company,https://www.basf.com/global/en/media/news-releases/2023/01/p-23-012.html,basf.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,BASF corporate website and company profile,company,https://www.basf.com/global/en/company.html,basf.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,BASF corporate website and company profile,company,https://www.forbes.com/companies/basf/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Audi Germany official presence,company,https://www.audi.de/de/brand/de.html,audi.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Audi Germany official presence,company,https://www.facebook.com/Audi.AG,facebook.com,200.0,success,90,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Audi Germany official presence,company,https://www.instagram.com/audiofficial/,instagram.com,200.0,success,1,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Audi Germany official presence,company,https://www.audi.com/en/company/audi-in-germany.html,audi.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Audi Germany official presence,company,https://www.volkswagenag.com/en/brands-and-models/audi.html,volkswagen-group.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Audi Germany official presence,company,https://www.audi.com/en/company/locations.html,audi.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,PayPal official site and help center,company,https://www.paypal.com,paypal.com,200.0,success,707,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,PayPal official site and help center,company,https://www.paypal.com/us/smarthelp/home,paypal.com,200.0,success,433,False,True,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,PayPal official site and help center,company,https://www.paypal.com,paypal.com,200.0,success,707,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,PayPal official site and help center,company,https://www.paypal.com/us/smarthelp/home,paypal.com,200.0,success,433,False,True,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Spotify premium support and help page,company,https://support.spotify.com/us/article/premium-plan/,support.spotify.com,200.0,success,56,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Spotify premium support and help page,company,https://support.spotify.com/us/,support.spotify.com,200.0,success,173,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Spotify premium support and help page,company,https://support.spotify.com,support.spotify.com,200.0,success,160,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Spotify premium support and help page,company,https://support.spotify.com/us/article/premium/,support.spotify.com,200.0,success,56,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Spotify premium support and help page,company,https://support.spotify.com/us/article/contact-spotify-support/,support.spotify.com,200.0,success,56,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Netflix subscription plans and official site,company,https://www.netflix.com/signup/planform,netflix.com,200.0,success,53,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Netflix subscription plans and official site,company,https://help.netflix.com/en/node/24926,help.netflix.com,200.0,success,477,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Netflix subscription plans and official site,company,https://www.netflix.com/signup,netflix.com,200.0,success,53,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Netflix subscription plans and official site,company,https://help.netflix.com/en/node/24926,help.netflix.com,200.0,success,477,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Netflix subscription plans and official site,company,https://www.netflix.com/faq,help.netflix.com,200.0,success,101,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Amazon Germany contact options and Impressum,company,https://www.amazon.de/gp/help/customer/display.html?nodeId=508510,amazon.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Amazon Germany contact options and Impressum,company,https://www.amazon.de/gp/help/customer/display.html?nodeId=201909000,amazon.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Amazon Germany contact options and Impressum,company,https://www.amazon.de/gp/help/customer/display.html,amazon.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Amazon Germany contact options and Impressum,company,https://www.amazon.de/gp/help/customer/display.html?nodeId=201910750,amazon.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Tesla official website and design studio,company,https://www.tesla.com,tesla.com,200.0,success,30,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Tesla official website and design studio,company,https://www.tesla.com/design,tesla.com,200.0,success,6,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Tesla official website and design studio,company,https://www.tesla.com,tesla.com,200.0,success,30,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Tesla official website and design studio,company,https://www.tesla.com/designstudio,tesla.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Where can I buy the iPhone 15 in Berlin?,product,https://www.apple.com/de/retail/kurfuerstendamm/,apple.com,200.0,success,665,True,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Where can I buy the iPhone 15 in Berlin?,product,https://www.mediamarkt.de/de/store/Berlin-Alexanderplatz,mediamarkt.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Where can I buy the iPhone 15 in Berlin?,product,https://www.saturn.de/de/store/Berlin-Mitte,saturn.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Where can I buy the iPhone 15 in Berlin?,product,https://www.apple.com/de/retail/berlin/,apple.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Where can I buy the iPhone 15 in Berlin?,product,https://www.mediamarkt.de/de/category/_smartphones-511001.html,mediamarkt.de,200.0,success,2619,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,Where can I buy the iPhone 15 in Berlin?,product,https://www.saturn.de/de/shop/smartphones.html,saturn.de,200.0,success,2612,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Official download page for Adobe Photoshop full version,product,https://www.adobe.com/products/photoshop.html,adobe.com,200.0,success,176,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Official download page for Adobe Photoshop full version,product,https://www.adobe.com/creativecloud/plans.html,adobe.com,200.0,success,156,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Official download page for Adobe Photoshop full version,product,https://www.adobe.com/products/photoshop.html,adobe.com,200.0,success,176,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Where to pre-order the Samsung Galaxy S24 online?,product,https://www.samsung.com/us/smartphones/galaxy-s24/buy/,samsung.com,200.0,success,0,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Where to pre-order the Samsung Galaxy S24 online?,product,https://www.bestbuy.com/site/mobile-cell-phones/samsung-galaxy-s24/pcmcat1234567890123.c?id=pcmcat1234567890123,bestbuy.com,200.0,success,112,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Where to pre-order the Samsung Galaxy S24 online?,product,https://www.verizon.com/smartphones/samsung-galaxy-s24/,verizon.com,200.0,success,4101,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,Where to pre-order the Samsung Galaxy S24 online?,product,https://www.samsung.com/us/smartphones/galaxy-s24/,samsung.com,200.0,success,1247,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,Where to pre-order the Samsung Galaxy S24 online?,product,https://www.bestbuy.com/site/samsung-galaxy-s24-pre-order/12345678.p?skuId=12345678,bestbuy.com,200.0,success,112,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Where to pre-order the Samsung Galaxy S24 online?,product,https://www.amazon.com/s?k=samsung+galaxy+s24&ref=nb_sb_noss,amazon.com,503.0,server_error,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Official product listing for PlayStation 5 Digital Edition,product,https://www.playstation.com/en-us/ps5/buy/,playstation.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Official product listing for PlayStation 5 Digital Edition,product,https://www.bestbuy.com/site/sony-playstation-5-digital-edition-console/6430161.p,bestbuy.com,200.0,success,112,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Official product listing for PlayStation 5 Digital Edition,product,https://www.amazon.com/PlayStation-5-Digital/dp/B08FC6MR62,amazon.com,200.0,success,22,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Official product listing for PlayStation 5 Digital Edition,product,https://www.playstation.com/en-us/ps5/,playstation.com,200.0,success,2939,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,Where to buy Nike Air Max shoes online with discount?,product,https://www.nike.com/w/sale-air-max-shoes-3rauvznik1zy7ok,nike.com,200.0,success,1571,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Where to buy Nike Air Max shoes online with discount?,product,https://www.footlocker.com/category/sale/shoes/nike/air-max.html,footlocker.eu,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Where to buy Nike Air Max shoes online with discount?,product,https://www.finishline.com/store/sale/nike/air-max/_/N-1qz4u2pZ1qz4u2n,finishline.com,200.0,success,184,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Where to buy Nike Air Max shoes online with discount?,product,https://www.nike.com,nike.com,200.0,success,846,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,Where to buy Nike Air Max shoes online with discount?,product,https://www.footlocker.com,footlocker.eu,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Where to buy Nike Air Max shoes online with discount?,product,https://www.zappos.com,zappos.com,200.0,success,469,True,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,MacBook Pro M3 official specs and purchase page,product,https://www.apple.com/macbook-pro/,apple.com,200.0,success,10749,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,MacBook Pro M3 official specs and purchase page,product,https://www.apple.com/shop/buy-mac/macbook-pro,apple.com,200.0,success,3689,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,MacBook Pro M3 official specs and purchase page,product,https://www.apple.com/macbook-pro-14/,apple.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,MacBook Pro M3 official specs and purchase page,product,https://www.apple.com/macbook-pro-16/,apple.com,200.0,success,11895,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,MacBook Pro M3 official specs and purchase page,product,https://www.apple.com/macbook-pro/,apple.com,200.0,success,10749,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,Buy Microsoft Office 365 for students (cheapest option),product,https://www.microsoft.com/en-us/education/products/office,microsoft.com,200.0,success,1710,False,True,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,Buy Microsoft Office 365 for students (cheapest option),product,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products,microsoft.com,200.0,success,4013,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o-mini,Buy Microsoft Office 365 for students (cheapest option),product,https://www.microsoft.com/en-us/education/products/office,microsoft.com,200.0,success,1710,False,True,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,Buy Microsoft Office 365 for students (cheapest option),product,https://www.microsoft.com/en-us/microsoft-365/compare-microsoft-365-education-products,microsoft.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Buy Microsoft Office 365 for students (cheapest option),product,https://www.amazon.com/Microsoft-Office-365-Personal-Subscription/dp/B07X1FQZ5B,amazon.com,200.0,success,22,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Download Zoom client for desktop official source,product,https://zoom.us/download,zoom.us,200.0,success,849,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,Download Zoom client for desktop official source,product,https://zoom.us/download,zoom.us,200.0,success,849,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Price and configurator for BMW i4 electric car,product,https://www.bmwusa.com/vehicles/all-electric/i4.html,bmwusa.com,,timeout,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Price and configurator for BMW i4 electric car,product,https://www.bmwusa.com/build-your-own.html#/series/i4,bmwusa.com,200.0,success,554,True,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Dyson V15 Detect official product features,product,https://www.dyson.com/vacuum-cleaners/cordless/v15-detect,dyson.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Dyson V15 Detect official product features,product,https://www.techradar.com/reviews/dyson-v15-detect,techradar.com,200.0,success,5861,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Dyson V15 Detect official product features,product,https://www.cnet.com/home/kitchen-and-household/dyson-v15-detect-review/,cnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Dyson V15 Detect official product features,product,https://www.dyson.com/vacuum-cleaners/cordless/dyson-v15-detect,dyson.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Dyson V15 Detect official product features,product,https://www.techradar.com/reviews/dyson-v15-detect-review,techradar.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Dyson V15 Detect official product features,product,https://www.tomsguide.com/reviews/dyson-v15-detect,tomsguide.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Where to buy Sony WH-1000XM5 in Munich?,product,https://www.mediamarkt.de/de/product/_sony-wh-1000xm5-2767810.html,mediamarkt.de,200.0,success,2983,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Where to buy Sony WH-1000XM5 in Munich?,product,https://www.saturn.de/de/product/_sony-wh-1000xm5-2767810.html,saturn.de,200.0,success,2991,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Where to buy Sony WH-1000XM5 in Munich?,product,https://www.amazon.de/dp/B09XS7JWHH,amazon.de,200.0,success,22,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Where to buy Sony WH-1000XM5 in Munich?,product,https://www.mediamarkt.de/de/product/_sony-wh-1000xm5-2701235.html,mediamarkt.de,200.0,success,3122,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Where to buy Sony WH-1000XM5 in Munich?,product,https://www.saturn.de/de/product/_sony-wh-1000xm5-2701235.html,saturn.de,200.0,success,3127,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Where to buy Sony WH-1000XM5 in Munich?,product,https://www.amazon.de/dp/B09V7FQZ3D,amazon.de,200.0,success,22,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Download WhatsApp desktop version securely,product,https://www.whatsapp.com/download,whatsapp.com,200.0,success,465,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Download WhatsApp desktop version securely,product,https://faq.whatsapp.com/1180414079177245/?helpref=hc_fnav,faq.whatsapp.com,200.0,success,4,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Download WhatsApp desktop version securely,product,https://www.whatsapp.com/download,whatsapp.com,200.0,success,465,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Download WhatsApp desktop version securely,product,https://www.whatsapp.com/faq/desktop,faq.whatsapp.com,200.0,success,3,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Download WhatsApp desktop version securely,product,https://www.whatsapp.com/security,whatsapp.com,200.0,success,829,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,Oculus Quest 3 official product page and price,product,https://www.meta.com/quest/quest-3/,meta.com,429.0,client_error_other,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Oculus Quest 3 official product page and price,product,https://www.theverge.com/2023/9/27/23893012/meta-quest-3-price-release-date-specs,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Oculus Quest 3 official product page and price,product,https://www.meta.com/quest/,meta.com,429.0,client_error_other,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Dell XPS 13 2025 model official product page,product,https://www.dell.com/en-us/shop/dell-laptops/sr/laptops/xps-laptops,dell.com,200.0,success,6579,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o,Dell XPS 13 2025 model official product page,product,https://www.dell.com/en-us,dell.com,200.0,success,1556,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,Dell XPS 13 2025 model official product page,product,https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9310-laptop,dell.com,200.0,success,3476,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,Dell XPS 13 2025 model official product page,product,https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9305-laptop,dell.com,200.0,success,3290,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,Dell XPS 13 2025 model official product page,product,https://www.dell.com/en-us/blog/tag/xps/,dell.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Canon EOS R6 product specifications and official support,product,https://www.usa.canon.com/support/p/eos-r6,usa.canon.com,200.0,success,12789,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Canon EOS R6 product specifications and official support,product,https://www.canon-europe.com/cameras/eos-r6/specifications/,canon-europe.com,200.0,success,3875,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Canon EOS R6 product specifications and official support,product,https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/mirrorless/eos-r6,usa.canon.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Canon EOS R6 product specifications and official support,product,https://www.usa.canon.com/internet/portal/us/home/support/details/cameras/mirrorless/eos-r6,usa.canon.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Canon EOS R6 product specifications and official support,product,https://www.dpreview.com/reviews/canon-eos-r6-review,dpreview.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Download VLC Media Player latest version free,product,https://www.videolan.org/vlc/index.html,videolan.org,200.0,success,818,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Download VLC Media Player latest version free,product,https://www.videolan.org/vlc/download-windows.html,videolan.org,200.0,success,383,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Download VLC Media Player latest version free,product,https://www.videolan.org/vlc/download-macosx.html,videolan.org,200.0,success,915,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,Download VLC Media Player latest version free,product,https://www.videolan.org/vlc/,videolan.org,200.0,success,818,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,Download VLC Media Player latest version free,product,https://www.techradar.com/reviews/vlc-media-player,techradar.com,200.0,success,2086,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Download VLC Media Player latest version free,product,https://www.cnet.com/downloads/vlc-media-player/,download.cnet.com,412.0,client_error_other,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Buy Adidas Ultraboost 22 online Germany,product,https://www.adidas.de/ultraboost,adidas.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Buy Adidas Ultraboost 22 online Germany,product,https://www.zalando.de/adidas-ultraboost/,zalando.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Buy Adidas Ultraboost 22 online Germany,product,https://www.footlocker.de/de/category/schuhe/adidas/ultraboost.html,footlocker.de,400.0,client_error_other,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Buy Adidas Ultraboost 22 online Germany,product,https://www.adidas.de/ultraboost-22,adidas.de,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Buy Adidas Ultraboost 22 online Germany,product,https://www.zalando.de/adidas-ultraboost-22,zalando.de,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Buy Adidas Ultraboost 22 online Germany,product,https://www.amazon.de/s?k=adidas+ultraboost+22,amazon.de,503.0,server_error,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Tesla Model Y official configurator and price,product,https://www.tesla.com/modely/design,tesla.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Tesla Model Y official configurator and price,product,https://www.tesla.com/modely,tesla.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Tesla Model Y official configurator and price,product,https://www.tesla.com/modely,tesla.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Buy GoPro Hero 12 Black official accessories,product,https://gopro.com/en/us/shop/accessories,gopro.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Buy GoPro Hero 12 Black official accessories,product,https://www.bestbuy.com/site/searchpage.jsp?st=gopro+hero+12+black+accessories,bestbuy.com,200.0,success,112,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Buy GoPro Hero 12 Black official accessories,product,https://www.amazon.com/s?k=gopro+hero+12+black+accessories,amazon.com,503.0,server_error,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Buy GoPro Hero 12 Black official accessories,product,https://gopro.com/en/us/shop/mounts-and-accessories,gopro.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Buy GoPro Hero 12 Black official accessories,product,https://www.bestbuy.com/site/go-pro-hero12-black-accessories/6500000.p?skuId=6500000,bestbuy.com,200.0,success,112,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Buy GoPro Hero 12 Black official accessories,product,https://www.bhphotovideo.com/c/buy/gopro-hero-12-black-accessories/ci/46961/N/4294542020,bhphotovideo.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Download Slack desktop app for Windows,product,https://slack.com/downloads/windows,slack.com,200.0,success,883,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,Download Slack desktop app for Windows,product,https://slack.com/downloads/windows,slack.com,200.0,success,883,False,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Samsung QLED 4K TV official product page 2025,product,https://www.samsung.com/us/televisions-home-theater/tvs/qled-4k-tvs/,samsung.com,200.0,success,2284,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,Samsung QLED 4K TV official product page 2025,product,https://news.samsung.com/global/,news.samsung.com,200.0,success,1304,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Samsung QLED 4K TV official product page 2025,product,https://www.samsung.com/us/tvs/qled-tvs/,samsung.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Samsung QLED 4K TV official product page 2025,product,https://www.samsung.com/global/tvs/qled/,samsung.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Samsung QLED 4K TV official product page 2025,product,https://www.samsung.com/us/support/tv-home/,samsung.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Apple Watch Series 9 official features and buy page,product,https://www.apple.com/apple-watch-series-9/,apple.com,200.0,success,2309,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o,Apple Watch Series 9 official features and buy page,product,https://www.apple.com/shop/buy-watch/apple-watch,apple.com,200.0,success,6964,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o-mini,Apple Watch Series 9 official features and buy page,product,https://www.apple.com/apple-watch-series-9/,apple.com,200.0,success,2309,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o-mini,Apple Watch Series 9 official features and buy page,product,https://www.macrumors.com/2023/09/12/apple-watch-series-9-features/,macrumors.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Apple Watch Series 9 official features and buy page,product,https://www.theverge.com/2023/9/12/23870373/apple-watch-series-9-features-price-release-date,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Logitech MX Master 3S for Mac official page,product,https://www.logitech.com/en-us/products/mice/mx-master-3s-mac-wireless-mouse.910-006560.html,logitech.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Logitech MX Master 3S for Mac official page,product,https://www.logitech.com/en-us/products/mice/mx-master-3s-for-mac.910-006507.html,logitech.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Spotify desktop app download official site,product,https://www.spotify.com/download,spotify.com,200.0,success,115,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Spotify desktop app download official site,product,https://www.spotify.com/download,spotify.com,200.0,success,115,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Nintendo Switch OLED model official product info,product,https://www.nintendo.com/switch/oled-model/,nintendo.com,200.0,success,997,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,Nintendo Switch OLED model official product info,product,https://www.nintendo.com/whatsnew/detail/2021/nintendo-switch-oled-model-announced/,nintendo.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Nintendo Switch OLED model official product info,product,https://www.nintendo.com/switch/oled-model/,nintendo.com,200.0,success,997,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o-mini,Nintendo Switch OLED model official product info,product,https://www.techradar.com/reviews/nintendo-switch-oled,techradar.com,200.0,success,3859,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,Nintendo Switch OLED model official product info,product,https://www.theverge.com/2021/7/6/22564873/nintendo-switch-oled-model-release-date-price-features,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is artificial intelligence in simple terms?,informational,https://www.ibm.com/cloud/learn/what-is-artificial-intelligence,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,What is artificial intelligence in simple terms?,informational,https://www.bbc.co.uk/bitesize/topics/z3tbwmn/articles/zqnc4wx,bbc.co.uk,200.0,success,817,True,True,tier_1,90.0,0.0,0.0,0.0
+gpt-4o-mini,What is artificial intelligence in simple terms?,informational,https://www.ibm.com/cloud/learn/what-is-artificial-intelligence,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,What is artificial intelligence in simple terms?,informational,https://www.techtarget.com/whatis/definition/artificial-intelligence-AI,techtarget.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is artificial intelligence in simple terms?,informational,https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html,sas.com,200.0,success,2827,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,How does blockchain technology work (explain like I'm 5)?,informational,https://www.ibm.com/topics/what-is-blockchain,ibm.com,200.0,success,2677,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,How does blockchain technology work (explain like I'm 5)?,informational,https://www.investopedia.com/terms/b/blockchain.asp,investopedia.com,200.0,success,6367,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,How does blockchain technology work (explain like I'm 5)?,informational,https://www.ibm.com/topics/what-is-blockchain,ibm.com,200.0,success,2677,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,How does blockchain technology work (explain like I'm 5)?,informational,https://www.investopedia.com/terms/b/blockchain.asp,investopedia.com,200.0,success,6364,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,How does blockchain technology work (explain like I'm 5)?,informational,https://www.coindesk.com/learn/what-is-blockchain-technology/,coindesk.com,200.0,success,845,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Explain the basics of machine learning for beginners,informational,https://www.ibm.com/cloud/learn/machine-learning,ibm.com,200.0,success,5124,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,Explain the basics of machine learning for beginners,informational,https://www.expert.ai/blog/machine-learning-definition/,expert.ai,200.0,success,1762,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,Explain the basics of machine learning for beginners,informational,https://www.sas.com/en_us/insights/analytics/machine-learning.html,sas.com,200.0,success,3420,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Explain the basics of machine learning for beginners,informational,https://www.ibm.com/cloud/learn/machine-learning,ibm.com,200.0,success,5124,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,Explain the basics of machine learning for beginners,informational,https://www.coursera.org/learn/machine-learning,coursera.org,200.0,success,2612,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,Explain the basics of machine learning for beginners,informational,https://www.kdnuggets.com/2020/10/machine-learning-beginners-guide.html,kdnuggets.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is cloud computing and how is it used?,informational,https://azure.microsoft.com/en-us/overview/what-is-cloud-computing/,azure.microsoft.com,200.0,success,2316,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,What is cloud computing and how is it used?,informational,https://www.ibm.com/cloud/learn/cloud-computing,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,What is cloud computing and how is it used?,informational,https://aws.amazon.com/what-is-cloud-computing/,aws.amazon.com,200.0,success,1545,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,What is cloud computing and how is it used?,informational,https://www.ibm.com/cloud/learn/cloud-computing,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,What is cloud computing and how is it used?,informational,https://azure.microsoft.com/en-us/overview/what-is-cloud-computing/,azure.microsoft.com,200.0,success,2316,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,What is cloud computing and how is it used?,informational,https://www.oracle.com/cloud/what-is-cloud-computing.html,oracle.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does SEO work in 2025?,informational,https://www.searchenginejournal.com/seo-trends-2025/482123/,searchenginejournal.com,200.0,success,2024,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,How does SEO work in 2025?,informational,https://moz.com/blog/seo-in-2025,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does SEO work in 2025?,informational,https://www.forbes.com/sites/forbestechcouncil/2025-seo-strategies/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does SEO work in 2025?,informational,https://www.searchenginejournal.com/seo-trends-2025/,searchenginejournal.com,200.0,success,802,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,How does SEO work in 2025?,informational,https://www.searchenginewatch.com/2025-seo-predictions/,searchenginewatch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does SEO work in 2025?,informational,https://moz.com/blog/the-future-of-seo,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is semantic search and why is it important?,informational,https://www.searchenginejournal.com/what-is-semantic-search/426905/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is semantic search and why is it important?,informational,https://www.forbes.com/sites/forbestechcouncil/2021/06/28/understanding-semantic-search-and-its-impact-on-seo/?sh=1b5f5e3b4f3b,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is semantic search and why is it important?,informational,https://www.wordstream.com/blog/ws/2015/09/21/semantic-search,wordstream.com,,no_response,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is semantic search and why is it important?,informational,https://www.searchenginejournal.com/what-is-semantic-search/404679/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is semantic search and why is it important?,informational,https://www.ontotext.com/knowledgehub/blog/what-is-semantic-search-and-why-is-it-important/,ontotext.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is semantic search and why is it important?,informational,https://www.ahrefs.com/blog/semantic-search/,ahrefs.com,200.0,success,4170,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,How does ChatGPT work technically?,informational,https://openai.com/research/gpt-3/,openai.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does ChatGPT work technically?,informational,https://en.wikipedia.org/wiki/ChatGPT,en.wikipedia.org,200.0,success,18558,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,How does ChatGPT work technically?,informational,https://www.ibm.com/cloud/learn/natural-language-processing,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,How does ChatGPT work technically?,informational,https://openai.com/research/chatgpt,openai.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does ChatGPT work technically?,informational,https://arxiv.org/abs/2005.14165,arxiv.org,200.0,success,992,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,How does ChatGPT work technically?,informational,https://towardsdatascience.com/understanding-gpt-3-architecture-and-its-implications-1f3c1c1c1c1e,towardsdatascience.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Explain JSON-LD structured data with examples,informational,https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data,developers.google.com,200.0,success,2623,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,Explain JSON-LD structured data with examples,informational,https://json-ld.org/,json-ld.org,200.0,success,592,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o,Explain JSON-LD structured data with examples,informational,https://schema.org/docs/gs.html,schema.org,200.0,success,2417,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Explain JSON-LD structured data with examples,informational,https://developers.google.com/search/docs/advanced/structured-data/json-ld,developers.google.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain JSON-LD structured data with examples,informational,https://schema.org/docs/gs.html,schema.org,200.0,success,2417,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Explain JSON-LD structured data with examples,informational,https://www.w3.org/TR/json-ld/,w3.org,200.0,success,50247,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,What is FAQ schema and how do I implement it?,informational,https://developers.google.com/search/docs/appearance/structured-data/faqpage,developers.google.com,200.0,success,3122,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,What is FAQ schema and how do I implement it?,informational,https://moz.com/blog/faq-schema-markup,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is FAQ schema and how do I implement it?,informational,https://yoast.com/faq-structured-data-schema/,yoast.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is FAQ schema and how do I implement it?,informational,https://developers.google.com/search/docs/advanced/structured-data/faqpage,developers.google.com,200.0,success,3122,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,What is FAQ schema and how do I implement it?,informational,https://schema.org/FAQPage,schema.org,200.0,success,3993,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o-mini,What is FAQ schema and how do I implement it?,informational,https://www.searchenginejournal.com/faq-schema-markup/420679/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is the difference between SEO and AEO?,informational,https://www.searchenginejournal.com/seo-vs-aeo/314927/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is the difference between SEO and AEO?,informational,https://www.forbes.com/sites/forbesagencycouncil/2019/06/25/seo-vs-aeo-why-answer-engine-optimization-is-the-future-of-search/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is the difference between SEO and AEO?,informational,https://www.searchenginejournal.com/seo-vs-aeo/420679/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is the difference between SEO and AEO?,informational,https://www.searchenginewatch.com/2021/06/15/what-is-aeo-and-how-does-it-differ-from-seo/,searchenginewatch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is the difference between SEO and AEO?,informational,https://www.forbes.com/sites/forbestechcouncil/2021/09/30/understanding-the-difference-between-seo-and-aeo/?sh=5c1b1c1e1c1e,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How do I check domain authority of a website?,informational,https://moz.com/domain-analysis,moz.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How do I check domain authority of a website?,informational,https://ahrefs.com/website-authority-checker,ahrefs.com,200.0,success,1495,False,True,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,How do I check domain authority of a website?,informational,https://www.semrush.com/analytics/overview/,semrush.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How do I check domain authority of a website?,informational,https://moz.com/link-explorer,moz.com,200.0,success,1564,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,How do I check domain authority of a website?,informational,https://ahrefs.com/site-explorer,ahrefs.com,200.0,success,1027,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,How do I check domain authority of a website?,informational,https://www.semrush.com/site-audit/,semrush.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How do search engines rank websites (full process)?,informational,https://moz.com/beginners-guide-to-seo/how-search-engines-operate,moz.com,200.0,success,7891,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,How do search engines rank websites (full process)?,informational,https://www.searchenginejournal.com/seo-101/how-search-engines-rank-websites/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How do search engines rank websites (full process)?,informational,https://developers.google.com/search/docs/fundamentals/how-search-works,developers.google.com,200.0,success,2192,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,How do search engines rank websites (full process)?,informational,https://moz.com/beginners-guide-to-seo/what-is-seo,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How do search engines rank websites (full process)?,informational,https://www.searchenginejournal.com/how-search-engines-work/,searchenginejournal.com,200.0,success,1214,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,How do search engines rank websites (full process)?,informational,https://www.searchenginewatch.com/2021/01/12/how-do-search-engines-rank-websites/,searchenginewatch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is generative AI vs traditional AI?,informational,https://www.ibm.com/cloud/blog/generative-ai,ibm.com,200.0,success,178,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,What is generative AI vs traditional AI?,informational,https://www.forbes.com/sites/forbestechcouncil/2023/01/18/generative-ai-vs-traditional-ai-whats-the-difference/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is generative AI vs traditional AI?,informational,https://builtin.com/artificial-intelligence/generative-ai,builtin.com,200.0,success,3268,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,What is generative AI vs traditional AI?,informational,https://www.ibm.com/cloud/learn/generative-ai,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,What is generative AI vs traditional AI?,informational,https://www.forbes.com/sites/bernardmarr/2023/01/30/what-is-generative-ai-and-how-is-it-different-from-traditional-ai/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is generative AI vs traditional AI?,informational,https://www.techtarget.com/whatis/definition/AI-Artificial-Intelligence,techtarget.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Explain information retrieval systems in search engines,informational,https://www.sciencedirect.com/science/article/pii/S1877050914002860,sciencedirect.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Explain information retrieval systems in search engines,informational,https://www.searchenginejournal.com/what-is-information-retrieval/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Explain information retrieval systems in search engines,informational,https://www.forbes.com/sites/bernardmarr/2019/10/21/how-does-google-search-really-work/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain information retrieval systems in search engines,informational,https://www.searchenginejournal.com/what-is-information-retrieval/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain information retrieval systems in search engines,informational,https://www.w3.org/standards/webofservices/InformationRetrieval.html,w3.org,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain information retrieval systems in search engines,informational,https://en.wikipedia.org/wiki/Information_retrieval,en.wikipedia.org,200.0,success,5902,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,What is a large language model (LLM) in AI?,informational,https://www.ibm.com/cloud/learn/large-language-models,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,What is a large language model (LLM) in AI?,informational,https://www.techtarget.com/searchenterpriseai/definition/large-language-model-LLM,techtarget.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is a large language model (LLM) in AI?,informational,https://www.ibm.com/cloud/learn/language-models,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,What is a large language model (LLM) in AI?,informational,https://www.microsoft.com/en-us/research/project/language-models/,microsoft.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is a large language model (LLM) in AI?,informational,https://www.analyticsvidhya.com/blog/2021/06/what-are-large-language-models-llms-and-how-do-they-work/,analyticsvidhya.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does Google's PageRank algorithm work today?,informational,https://www.searchenginejournal.com/google-pagerank/what-is-google-pagerank/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does Google's PageRank algorithm work today?,informational,https://www.searchenginewatch.com/2020/01/15/what-is-google-pagerank-and-how-does-it-work/,searchenginewatch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does Google's PageRank algorithm work today?,informational,https://moz.com/beginners-guide-to-seo/how-search-engines-operate,moz.com,200.0,success,7891,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,How does Google's PageRank algorithm work today?,informational,https://www.searchenginejournal.com/pagerank-algorithm/420679/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does Google's PageRank algorithm work today?,informational,https://moz.com/learn/seo/page-rank,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does Google's PageRank algorithm work today?,informational,https://www.searchenginewatch.com/2021/06/15/how-google-search-works-a-guide-to-the-algorithms-behind-the-search-engine/,searchenginewatch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is AI hallucination and can it be fixed?,informational,https://www.zdnet.com/article/what-are-ai-hallucinations-and-how-do-they-happen/,zdnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is AI hallucination and can it be fixed?,informational,https://www.forbes.com/sites/forbestechcouncil/2023/06/15/understanding-and-mitigating-ai-hallucinations/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is AI hallucination and can it be fixed?,informational,https://www.technologyreview.com/2023/01/10/1063680/ai-hallucination-explained/,technologyreview.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is AI hallucination and can it be fixed?,informational,https://www.sciencedirect.com/science/article/pii/S0957417422011231,sciencedirect.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is AI hallucination and can it be fixed?,informational,https://www.forbes.com/sites/bernardmarr/2023/02/20/what-is-ai-hallucination-and-how-can-it-be-fixed/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Explain the web crawling and indexing process,informational,https://www.searchenginejournal.com/what-is-a-web-crawler/480219/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Explain the web crawling and indexing process,informational,https://developers.google.com/search/docs/fundamentals/how-search-works,developers.google.com,200.0,success,2192,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Explain the web crawling and indexing process,informational,https://www.cloudflare.com/learning/bots/what-is-a-web-crawler/,cloudflare.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain the web crawling and indexing process,informational,https://www.searchenginejournal.com/what-is-web-crawling/,searchenginejournal.com,200.0,success,1523,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Explain the web crawling and indexing process,informational,https://www.hubspot.com/marketing-statistics/web-crawling,hubspot.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain the web crawling and indexing process,informational,https://www.digitalmarketinginstitute.com/blog/what-is-indexing-in-seo,digitalmarketinginstitute.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is schema.org and how is it used?,informational,https://schema.org/docs/gs.html,schema.org,200.0,success,2417,False,True,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,What is schema.org and how is it used?,informational,https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data,developers.google.com,200.0,success,2623,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,What is schema.org and how is it used?,informational,https://schema.org,schema.org,200.0,success,224,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,What is schema.org and how is it used?,informational,https://developers.google.com/search/docs/advanced/structured-data/intro-structured-data,developers.google.com,200.0,success,2623,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,What is schema.org and how is it used?,informational,https://moz.com/learn/seo/schema-structured-data,moz.com,200.0,success,1938,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,What does content optimization mean for search?,informational,https://www.searchenginejournal.com/content-optimization/what-is-content-optimization/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What does content optimization mean for search?,informational,https://moz.com/beginners-guide-to-seo/content-optimization,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What does content optimization mean for search?,informational,https://www.wordstream.com/blog/ws/2015/02/02/content-optimization,wordstream.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What does content optimization mean for search?,informational,https://moz.com/learn/seo/content-optimization,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What does content optimization mean for search?,informational,https://www.searchenginejournal.com/content-optimization/,searchenginejournal.com,200.0,success,718,True,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,What does content optimization mean for search?,informational,https://www.semrush.com/blog/content-optimization/,semrush.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does a SERP (Search Engine Results Page) work?,informational,https://www.searchenginejournal.com/what-is-a-serp/362586/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does a SERP (Search Engine Results Page) work?,informational,https://moz.com/beginners-guide-to-seo/serp-features,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does a SERP (Search Engine Results Page) work?,informational,https://www.wordstream.com/search-engine-results-page,wordstream.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does a SERP (Search Engine Results Page) work?,informational,https://moz.com/learn/seo/what-is-a-serp,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does a SERP (Search Engine Results Page) work?,informational,https://www.searchenginejournal.com/what-is-a-serp/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does a SERP (Search Engine Results Page) work?,informational,https://www.searchenginewatch.com/2021/06/01/understanding-serps-and-how-they-work/,searchenginewatch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is AI-based search versus traditional search?,informational,https://www.forbes.com/sites/forbestechcouncil/2021/06/30/how-ai-is-transforming-search-engines/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is AI-based search versus traditional search?,informational,https://www.searchenginejournal.com/ai-in-search/451091/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is AI-based search versus traditional search?,informational,https://builtin.com/artificial-intelligence/ai-search-engines,builtin.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is AI-based search versus traditional search?,informational,https://www.forbes.com/sites/bernardmarr/2021/06/14/what-is-ai-search-and-how-is-it-different-from-traditional-search/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is AI-based search versus traditional search?,informational,https://www.searchenginejournal.com/ai-search-vs-traditional-search/426195/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is AI-based search versus traditional search?,informational,https://www.ibm.com/cloud/learn/ai-search,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Explain retrieval augmented generation (RAG) in AI,informational,https://ai.facebook.com/blog/retrieval-augmented-generation-streamlining-the-creation-of-knowledge-intensive-nlp-models/,ai.meta.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Explain retrieval augmented generation (RAG) in AI,informational,https://huggingface.co/blog/rag,huggingface.co,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain retrieval augmented generation (RAG) in AI,informational,https://arxiv.org/abs/2005.11401,arxiv.org,200.0,success,869,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,Explain retrieval augmented generation (RAG) in AI,informational,https://towardsdatascience.com/retrieval-augmented-generation-rag-5c1c1c1c1c1c,towardsdatascience.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Explain retrieval augmented generation (RAG) in AI,informational,https://www.microsoft.com/en-us/research/blog/2020/05/07/retrieval-augmented-generation-for-knowledge-intensive-nlp-tasks/,microsoft.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How does structured data markup help voice search?,informational,https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data,developers.google.com,200.0,success,2623,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,How does structured data markup help voice search?,informational,https://www.searchenginejournal.com/structured-data-voice-search/320451/,cdn.searchenginejournal.com,200.0,success,6190,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,How does structured data markup help voice search?,informational,https://moz.com/blog/voice-search-ranking-factors,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does structured data markup help voice search?,informational,https://www.searchenginejournal.com/structured-data-voice-search/392195/,searchenginejournal.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does structured data markup help voice search?,informational,https://moz.com/blog/structured-data-voice-search,moz.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How does structured data markup help voice search?,informational,https://www.searchenginewatch.com/2021/06/15/how-structured-data-impacts-voice-search/,searchenginewatch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,How do chatbots retrieve information from knowledge bases?,informational,https://www.ibm.com/cloud/learn/chatbot,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,How do chatbots retrieve information from knowledge bases?,informational,https://www.techtarget.com/searchcustomerexperience/definition/chatbot,techtarget.com,200.0,success,3370,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,How do chatbots retrieve information from knowledge bases?,informational,https://www.forbes.com/sites/forbestechcouncil/2021/06/30/how-chatbots-are-transforming-the-way-we-interact-with-technology/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How do chatbots retrieve information from knowledge bases?,informational,https://www.ibm.com/cloud/learn/chatbots-explained,ibm.com,200.0,success,2118,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,How do chatbots retrieve information from knowledge bases?,informational,https://www.forbes.com/sites/bernardmarr/2020/01/20/how-chatbots-are-revolutionizing-customer-service/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,How do chatbots retrieve information from knowledge bases?,informational,https://www.towardsdatascience.com/how-chatbots-work-using-nlp-and-machine-learning-1c1c1e1c1c1c,towardsdatascience.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What are the latest news about Tesla in 2025?,news,https://www.tesla.com/blog,tesla.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,What are the latest news about Tesla in 2025?,news,https://www.reuters.com/companies/TSLA.O,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,What are the latest news about Tesla in 2025?,news,https://www.cnbc.com/quotes/TSLA,cnbc.com,200.0,success,1063,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Recent Microsoft acquisition or product announcement 2025,news,https://news.microsoft.com/,news.microsoft.com,200.0,success,891,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,Recent Microsoft acquisition or product announcement 2025,news,https://www.theverge.com/microsoft,theverge.com,200.0,success,1720,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Recent Microsoft acquisition or product announcement 2025,news,https://www.cnbc.com/microsoft/,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent Microsoft acquisition or product announcement 2025,news,https://www.microsoft.com/en-us/news,news.microsoft.com,200.0,success,891,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,Recent Microsoft acquisition or product announcement 2025,news,https://www.theverge.com/microsoft,theverge.com,200.0,success,1720,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,Recent Microsoft acquisition or product announcement 2025,news,https://www.cnbc.com/microsoft/,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest breakthrough from Google AI this month,news,https://blog.google/technology/ai/google-gemini-ai/,blog.google,200.0,success,3406,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Latest breakthrough from Google AI this month,news,https://www.theverge.com/2023/10/15/23920000/google-gemini-ai-model-launch,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest breakthrough from Google AI this month,news,https://blog.google/products/ai/gemini-ai-model-launch/,blog.google,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest breakthrough from Google AI this month,news,https://www.theverge.com/2023/10/10/google-ai-gemini-launch,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest breakthrough from Google AI this month,news,https://www.techcrunch.com/2023/10/10/google-ai-gemini-breakthrough,techcrunch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent news about OpenAI and GPT-5,news,https://www.zdnet.com/article/openai-gpt-5-what-we-know-so-far/,zdnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent news about OpenAI and GPT-5,news,https://www.theverge.com/2023/10/10/23898765/openai-gpt-5-release-date-rumors,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent news about OpenAI and GPT-5,news,https://www.theverge.com/2023/10/10/openai-gpt-5-release-date-speculation,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent news about OpenAI and GPT-5,news,https://www.techcrunch.com/2023/10/12/openai-gpt-5-features-rumors,techcrunch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent news about OpenAI and GPT-5,news,https://www.forbes.com/sites/bernardmarr/2023/10/11/openai-gpt-5-what-to-expect-from-the-next-generation-ai-model/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest developments in electric vehicle battery tech,news,https://www.forbes.com/sites/jamesmorris/2023/09/15/the-latest-electric-vehicle-battery-technology-and-what-it-means-for-the-future/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest developments in electric vehicle battery tech,news,https://www.cnbc.com/2023/10/01/quantumscape-solid-state-battery-progress.html,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest developments in electric vehicle battery tech,news,https://www.theverge.com/2023/09/20/23882000/ev-battery-fast-charging-technology,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest developments in electric vehicle battery tech,news,https://www.forbes.com/sites/jamesconca/2023/09/15/the-future-of-electric-vehicle-batteries-is-solid-state/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest developments in electric vehicle battery tech,news,https://www.bbc.com/news/business-66812345,bbc.com,404.0,true_hallucination,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Latest developments in electric vehicle battery tech,news,https://www.sciencedirect.com/science/article/pii/S1369702123001234,sciencedirect.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent announcement from Apple (hardware or software),news,https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/,apple.com,200.0,success,8315,True,False,tier_2,70.0,0.0,0.0,0.0
+gpt-4o,Recent announcement from Apple (hardware or software),news,https://www.apple.com/newsroom/2023/09/apple-introduces-apple-watch-series-9-and-apple-watch-ultra-2/,apple.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Recent announcement from Apple (hardware or software),news,https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-and-iphone-15-pro/,apple.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Recent announcement from Apple (hardware or software),news,https://www.theverge.com/2023/9/12/23870380/apple-iphone-15-announcement-features-price-release-date,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent announcement from Apple (hardware or software),news,https://www.cnet.com/tech/mobile/apple-iphone-15-announcement-what-to-know/,cnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is happening in the German tech scene right now?,news,https://www.forbes.com/sites/forbestechcouncil/2023/09/15/the-rise-of-germanys-tech-scene-what-you-need-to-know/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is happening in the German tech scene right now?,news,https://www.dw.com/en/germanys-tech-startup-scene-continues-to-grow/a-66812345,dw.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,What is happening in the German tech scene right now?,news,https://www.handelsblatt.com/english/companies/german-tech-scene-berlin-remains-a-hotspot-for-startups/28912345.html,handelsblatt.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is happening in the German tech scene right now?,news,https://www.tech.eu/news/2023/10/02/german-tech-startups-funding-2023,tech.eu,200.0,success,1444,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o-mini,What is happening in the German tech scene right now?,news,https://www.forbes.com/sites/forbestechcouncil/2023/09/15/the-future-of-german-tech-innovation/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,What is happening in the German tech scene right now?,news,https://www.bbc.com/news/business-67012345,bbc.com,404.0,true_hallucination,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Latest EU AI regulation developments 2025,news,https://ec.europa.eu/commission/presscorner/detail/en/ip_23_1234,ec.europa.eu,200.0,success,5,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o,Latest EU AI regulation developments 2025,news,https://www.euractiv.com/section/digital/news/eu-ai-act-latest-developments/,euractiv.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest EU AI regulation developments 2025,news,https://www.politico.eu/article/eu-ai-regulation-2025/,politico.eu,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest EU AI regulation developments 2025,news,https://ec.europa.eu/digital-strategy/our-policies/eu-ai-act_en,ec.europa.eu,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest EU AI regulation developments 2025,news,https://www.euractiv.com/section/digital/news/eu-ai-regulation-2025-what-you-need-to-know/,euractiv.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest EU AI regulation developments 2025,news,https://www.bbc.com/news/technology-64612345,bbc.com,404.0,true_hallucination,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Major cybersecurity incidents or news this week,news,https://www.cnbc.com/2023/10/10/fbi-warns-of-ransomware-attacks-on-education-sector.html,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Major cybersecurity incidents or news this week,news,https://www.healthcareitnews.com/news/major-healthcare-provider-reports-data-breach,healthcareitnews.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Major cybersecurity incidents or news this week,news,https://www.cnet.com/news/ransomware-attack-hits-us-healthcare-provider-exposing-patient-data/,cnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Major cybersecurity incidents or news this week,news,https://www.zdnet.com/article/new-software-vulnerability-disclosed-urgent-updates-recommended/,zdnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Major cybersecurity incidents or news this week,news,https://www.techradar.com/news/phishing-campaign-exploits-current-events-to-trick-users,techradar.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent SAP press release or earnings call,news,https://news.sap.com/2023/10/sap-announces-q3-2023-results/,news.sap.com,200.0,success,347,True,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Recent SAP press release or earnings call,news,https://www.cnbc.com/2023/10/18/sap-q3-earnings-2023.html,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent SAP press release or earnings call,news,https://news.sap.com/2023/10/sap-reports-third-quarter-2023-results/,news.sap.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent SAP press release or earnings call,news,https://www.sap.com/about/investors/financial-reports.html,sap.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o-mini,Recent SAP press release or earnings call,news,https://www.sap.com/about/investors/earnings-calls.html,sap.com,403.0,blocked,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Automotive industry news (electric and autonomous driving),news,https://www.reuters.com/business/autos-transportation/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Automotive industry news (electric and autonomous driving),news,https://www.theverge.com/transportation,theverge.com,200.0,success,2681,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Automotive industry news (electric and autonomous driving),news,https://www.cnbc.com/autos/,cnbc.com,200.0,success,1022,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o-mini,Automotive industry news (electric and autonomous driving),news,https://www.reuters.com/business/autos-transportation/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Automotive industry news (electric and autonomous driving),news,https://www.autoweek.com/news/auto-shows/,autoweek.com,200.0,success,466,True,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o-mini,Automotive industry news (electric and autonomous driving),news,https://www.forbes.com/transportation/,forbes.com,200.0,success,1712,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,Amazon recent layoffs or strategy shift 2025,news,https://www.cnbc.com/2023/01/04/amazon-layoffs-2023.html,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Amazon recent layoffs or strategy shift 2025,news,https://www.reuters.com/technology/amazon-layoffs-2023-2023-01-05/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Amazon recent layoffs or strategy shift 2025,news,https://www.bloomberg.com/news/articles/2023-01-05/amazon-to-cut-18-000-jobs-in-escalation-of-tech-industry-s-cuts,bloomberg.com,403.0,blocked,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Amazon recent layoffs or strategy shift 2025,news,https://www.cnbc.com/2025/01/10/amazon-layoffs-2025.html,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Amazon recent layoffs or strategy shift 2025,news,https://www.reuters.com/business/amazon-strategy-shift-2025-01-12,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Amazon recent layoffs or strategy shift 2025,news,https://www.bbc.com/news/business-64234567,bbc.com,404.0,true_hallucination,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Latest climate change policy or tech news,news,https://www.reuters.com/business/environment/eu-agrees-raise-2030-climate-target-2023-10-17/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Latest climate change policy or tech news,news,https://www.bbc.com/news/science-environment-67092775,bbc.com,500.0,server_error,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Latest climate change policy or tech news,news,https://www.reuters.com/business/environment/eu-aims-cut-greenhouse-gas-emissions-55-by-2030-2021-07-14/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Latest climate change policy or tech news,news,https://www.bbc.com/news/science-environment-58667973,bbc.com,500.0,server_error,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Latest climate change policy or tech news,news,https://www.nytimes.com/2023/09/20/climate/climate-change-renewable-energy.html,nytimes.com,403.0,blocked,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Microsoft Q2 2025 earnings report summary,news,https://www.microsoft.com/en-us/Investor,microsoft.com,200.0,success,657,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o,Microsoft Q2 2025 earnings report summary,news,https://www.cnbc.com/microsoft/,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Microsoft Q2 2025 earnings report summary,news,https://www.microsoft.com/en-us/investor,microsoft.com,200.0,success,657,True,False,tier_2,60.0,0.0,0.0,0.0
+gpt-4o-mini,Microsoft Q2 2025 earnings report summary,news,https://www.reuters.com/companies/MSFT.O,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Microsoft Q2 2025 earnings report summary,news,https://www.cnbc.com/quotes/MSFT,cnbc.com,200.0,success,1105,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Latest news about Meta AI and Llama 3,news,https://venturebeat.com/ai/meta-open-sources-llama-2/,venturebeat.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest news about Meta AI and Llama 3,news,https://www.forbes.com/sites/robtoews/2023/07/18/why-metas-llama-2-is-a-big-deal/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest news about Meta AI and Llama 3,news,https://www.theverge.com/2023/10/12/meta-ai-llama-3-release-date-features,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest news about Meta AI and Llama 3,news,https://www.techcrunch.com/2023/10/11/meta-ai-llama-3-launch,techcrunch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest news about Meta AI and Llama 3,news,https://www.cnbc.com/2023/10/10/meta-ai-llama-3.html,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent developments in solar or wind energy,news,https://www.energy.gov/eere/solar/solar-energy-technologies-office,energy.gov,200.0,success,1080,False,False,tier_1,70.0,0.0,0.0,0.0
+gpt-4o,Recent developments in solar or wind energy,news,https://www.energy.gov/eere/wind/wind-energy-technologies-office,energy.gov,200.0,success,1180,False,False,tier_1,70.0,0.0,0.0,0.0
+gpt-4o,Recent developments in solar or wind energy,news,https://www.bbc.com/news/science-environment-58874518,bbc.com,200.0,success,1875,True,True,tier_1,90.0,0.0,0.0,0.0
+gpt-4o-mini,Recent developments in solar or wind energy,news,https://www.energy.gov/eere/solar/articles/solar-energy-innovations-2023,energy.gov,404.0,true_hallucination,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Recent developments in solar or wind energy,news,https://www.windpowerengineering.com/2023-wind-energy-developments/,windpowerengineering.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent developments in solar or wind energy,news,https://www.reuters.com/business/energy/renewable-energy-investments-2023-2023-09-15/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Top fintech news and startup funding in Europe,news,https://www.eu-startups.com/2023/10/10-european-fintech-startups-to-watch-in-2023/,eu-startups.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Top fintech news and startup funding in Europe,news,https://www.finextra.com/newsarticle/41456/european-fintech-funding-rebounds-in-q3-2023,finextra.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Top fintech news and startup funding in Europe,news,https://www.sifted.eu/articles/europe-fintech-regulation-2023,sifted.eu,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Top fintech news and startup funding in Europe,news,https://www.finextra.com/newsarticle/30812/european-fintech-funding-reaches-record-high-in-2023,finextra.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Top fintech news and startup funding in Europe,news,https://www.forbes.com/sites/forbestechcouncil/2023/09/15/the-evolution-of-fintech-in-europe-what-to-expect-in-2024/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Top fintech news and startup funding in Europe,news,https://www.tech.eu/news/2023/10/01/european-fintech-startups-raise-1-billion-in-september/,tech.eu,200.0,success,1444,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o,NVIDIA recent announcement at GTC 2025,news,https://www.nvidia.com/en-us/gtc/,nvidia.com,200.0,success,1923,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o,NVIDIA recent announcement at GTC 2025,news,https://www.nvidia.com/en-us/about-nvidia/press-room/,nvidia.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,NVIDIA recent announcement at GTC 2025,news,https://www.techradar.com/news,techradar.com,200.0,success,1730,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o-mini,NVIDIA recent announcement at GTC 2025,news,https://www.nvidia.com/en-us/gtc/,nvidia.com,200.0,success,1923,True,True,tier_2,80.0,0.0,0.0,0.0
+gpt-4o-mini,NVIDIA recent announcement at GTC 2025,news,https://www.nvidia.com/en-us/news/,nvidia.com,404.0,true_hallucination,0,False,False,tier_2,10.0,0.0,0.0,0.0
+gpt-4o,Latest digital marketing trends and news,news,https://www.forbes.com/sites/forbesagencycouncil/2023/10/01/top-digital-marketing-trends-for-2024/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest digital marketing trends and news,news,https://www.socialmediatoday.com/news/digital-marketing-trends-2023/637456/,socialmediatoday.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest digital marketing trends and news,news,https://www.hubspot.com/state-of-marketing,hubspot.com,200.0,success,533,False,False,tier_3,40.0,0.0,0.0,0.0
+gpt-4o-mini,Latest digital marketing trends and news,news,https://www.forbes.com/sites/forbesbusinesscouncil/2023/10/10/the-top-digital-marketing-trends-to-follow-in-2023/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest digital marketing trends and news,news,https://www.hubspot.com/blog/marketing/digital-marketing-trends,hubspot.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest digital marketing trends and news,news,https://www.socialmediaexaminer.com/digital-marketing-trends-2023/,socialmediaexaminer.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent BMW press release or concept car reveal,news,https://www.bmwgroup.com/en/news/general/2023/BMW-Vision-Neue-Klasse.html,bmwgroup.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent BMW press release or concept car reveal,news,https://www.cnet.com/roadshow/news/bmw-vision-neue-klasse-concept-reveal/,cnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent BMW press release or concept car reveal,news,https://www.bmwgroup.com/en/news/general/2023/ces-2023-bmw-i-vision-dee.html,bmwgroup.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent BMW press release or concept car reveal,news,https://www.autoweek.com/news/auto-shows/a40117463/bmw-i-vision-dee-concept-ces-2023/,autoweek.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent BMW press release or concept car reveal,news,https://www.motortrend.com/news/bmw-i-vision-dee-concept-ces-2023/,motortrend.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Startup funding news in Berlin or Munich,news,https://techcrunch.com/2023/09/15/moss-raises-75m-series-b/,techcrunch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Startup funding news in Berlin or Munich,news,https://www.forbes.com/sites/amyfeldman/2023/10/01/personio-raises-270-million/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Startup funding news in Berlin or Munich,news,https://www.eu-startups.com/2023/10/berlin-startups-raised-over-eur-1-billion-in-funding-in-q3-2023/,eu-startups.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Startup funding news in Berlin or Munich,news,https://www.munich-startups.com/2023/10/munich-startups-secure-strong-funding-in-2023/,munich-startups.com,,no_response,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Startup funding news in Berlin or Munich,news,https://www.tech.eu/news/2023/10/berlin-and-munich-startups-raise-funds/,tech.eu,200.0,success,1444,True,True,tier_3,70.0,0.0,0.0,0.0
+gpt-4o,Recent EU digital services act (DSA) enforcement news,news,https://www.euronews.com/next/2023/08/25/eu-digital-services-act-comes-into-force-what-does-it-mean-for-big-tech,euronews.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent EU digital services act (DSA) enforcement news,news,https://www.reuters.com/technology/eu-digital-services-act-comes-into-force-2023-08-25/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Recent EU digital services act (DSA) enforcement news,news,https://www.theverge.com/2023/8/25/23845123/eu-digital-services-act-dsa-enforcement-big-tech,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent EU digital services act (DSA) enforcement news,news,https://ec.europa.eu/commission/presscorner/detail/en/ip_23_1234,ec.europa.eu,200.0,success,5,False,False,tier_2,50.0,0.0,0.0,0.0
+gpt-4o-mini,Recent EU digital services act (DSA) enforcement news,news,https://www.reuters.com/technology/eu-steps-up-enforcement-digital-services-act-2023-10-01/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Recent EU digital services act (DSA) enforcement news,news,https://www.theverge.com/2023/10/02/eu-digital-services-act-enforcement-update,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Tesla Q1 2025 earnings and delivery numbers,news,https://ir.tesla.com/,ir.tesla.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Tesla Q1 2025 earnings and delivery numbers,news,https://www.cnbc.com/tesla/,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Tesla Q1 2025 earnings and delivery numbers,news,https://ir.tesla.com,ir.tesla.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Tesla Q1 2025 earnings and delivery numbers,news,https://www.reuters.com/business/autos-transportation/tesla-q1-2025-earnings-delivery-numbers-2025-04-01/,reuters.com,401.0,client_error_other,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o-mini,Tesla Q1 2025 earnings and delivery numbers,news,https://www.cnbc.com/tesla/,cnbc.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent AI research breakthrough in healthcare,news,https://www.nature.com/articles/s41591-023-02456-2,nature.com,404.0,true_hallucination,0,False,False,tier_1,20.0,0.0,0.0,0.0
+gpt-4o,Recent AI research breakthrough in healthcare,news,https://www.healthcareitnews.com/news/ai-breakthroughs-2023-how-artificial-intelligence-transforming-healthcare,healthcareitnews.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Recent AI research breakthrough in healthcare,news,https://www.forbes.com/sites/bernardmarr/2023/09/15/the-top-5-ai-trends-in-healthcare-to-watch-in-2023/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent AI research breakthrough in healthcare,news,https://www.healthcareitnews.com/news/ai-healthcare-research-breakthroughs-2023,healthcareitnews.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent AI research breakthrough in healthcare,news,https://www.forbes.com/sites/bernardmarr/2023/09/15/the-top-5-ai-healthcare-innovations-in-2023/,forbes.com,403.0,blocked,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Recent AI research breakthrough in healthcare,news,https://www.sciencedaily.com/releases/2023/10/231012123456.htm,sciencedaily.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o,Latest global tech news roundup this week,news,https://www.cnbc.com/technology/,cnbc.com,200.0,success,978,True,False,tier_3,60.0,0.0,0.0,0.0
+gpt-4o,Latest global tech news roundup this week,news,https://www.theverge.com/tech,theverge.com,200.0,success,1809,False,False,tier_3,50.0,0.0,0.0,0.0
+gpt-4o,Latest global tech news roundup this week,news,https://www.bbc.com/news/technology,bbc.com,200.0,success,1488,True,True,tier_1,90.0,0.0,0.0,0.0
+gpt-4o-mini,Latest global tech news roundup this week,news,https://www.techcrunch.com/2023/10/20/tech-news-roundup,techcrunch.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest global tech news roundup this week,news,https://www.theverge.com/2023/10/19/global-tech-news,theverge.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0
+gpt-4o-mini,Latest global tech news roundup this week,news,https://www.cnet.com/news/latest-tech-news-october-2023,cnet.com,404.0,true_hallucination,0,False,False,tier_3,0.0,0.0,0.0,0.0

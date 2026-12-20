@@ -1,0 +1,816 @@
+{
+  "search_metadata": {
+    "id": "698cd2f7bc3f0bb027fcee8c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/KpgK-VTXEdKWTu-a3GjmDw/698cd2f7bc3f0bb027fcee8c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/KpgK-VTXEdKWTu-a3GjmDw/698cd2f7bc3f0bb027fcee8c.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:27 UTC",
+    "processed_at": "2026-02-11 19:05:27 UTC",
+    "google_url": "https://www.google.com/search?q=customer+service+of+BMW&oq=customer+service+of+BMW&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/KpgK-VTXEdKWTu-a3GjmDw/698cd2f7bc3f0bb027fcee8c.html",
+    "total_time_taken": 1.39
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "customer service of BMW",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "customer service of BMW",
+    "total_results": 117000000,
+    "time_taken_displayed": 0.34,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I contact BMW customer service?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "To contact BMW Support, use the main customer service line at (800) 831-1117 for general inquiries, the BMW Genius Hotline (1-844-4GENIUS) for product questions, or 1-800-332-4BMW for 24/7 Roadside Assistance, or use their online contact forms on the BMW USA website for specific issues like financial services or general feedback, with options available via the MyBMW App or iDrive system for immediate assistance.",
+          "snippet_links": [
+            {
+              "text": "MyBMW App",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MyBMW+App&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QxccNegUInwEQAQ"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "For General & Product Inquiries"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Customer Service: (800) 831-1117 (Mon-Thurs 9am-9pm EST, Fri 9am-6pm EST)."
+            },
+            {
+              "snippet": "BMW Genius Hotline: 1-844-4GENIUS (443-6487) for product questions."
+            },
+            {
+              "snippet": "BMW Assist (ConnectedDrive): 888-333-6118 for account credentials."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "For Roadside Assistance"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Phone: 1-800-332-4BMW (800-332-4269).",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "Via App/Car: Use the MyBMW App or your vehicle's iDrive system for direct support.",
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "For Financial Services"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Phone: 800-578-5000 (for payments)."
+            },
+            {
+              "snippet": "Online: Use the contact form on the BMW Financial Services website.",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Other Methods"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Online Forms: BMW USA contact forms for various issues.",
+              "snippet_links": [
+                {
+                  "text": "BMW USA contact forms",
+                  "link": "https://my.bmwusa.com/contact-form.html"
+                }
+              ]
+            },
+            {
+              "snippet": "Corporate: (201) 307-4000 for BMW of North America, LLC.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Contact us - BMW USA",
+          "link": "https://my.bmwusa.com/contact-form.html",
+          "snippet": "What can we help with? Select the Subject. Site Content; Technical Issues; Corporate Requests; Takata Questions; Other. Please pro...",
+          "source": "BMW USA",
+          "index": 0
+        },
+        {
+          "title": "Contact Us - BMW Financial Services",
+          "link": "https://myaccount.bmwfs.com/contactus#:~:text=ATTN:%20Customer%20Correspondence,are%20trademarks%20of%20BMW%20AG.",
+          "snippet": "ATTN: Customer Correspondence. P.O. BOX 3608. Dublin, OH 43016-0306. FAQ. Contact Us. Military Customers. BMWUSA.com. My Garage. ©...",
+          "source": "BMW Financial Services",
+          "index": 1
+        },
+        {
+          "title": "BMW Customer Support",
+          "link": "https://www.bmw.ie/en/more-bmw/customer-support.html",
+          "snippet": "BMW Accident and Breakdown Assistance. * Tip: Where possible please contact directly from your car. * Contact: For BMW Roadside A...",
+          "source": "BMW.ie",
+          "index": 2
+        },
+        {
+          "title": "BMW Online Stores",
+          "link": "https://faq.bmwusa.com/s/article/BMW-Store-Lifestyle-Web-page-link-hhONX?language=en_US#:~:text=How%20do%20I%20contact%20BMW,(800%2D332...",
+          "snippet": "How do I contact BMW Roadside Assistance? Trained BMW Roadside Agents are available 24 hours a day, 365 days a year. The team can ...",
+          "source": "BMW USA",
+          "index": 3
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNvbnRhY3QgQk1XIGN1c3RvbWVyIHNlcnZpY2U/IiwibGsiOiJHaVZvYjNjZ1pHOGdhU0JqYjI1MFlXTjBJR0p0ZHlCamRYTjBiMjFsY2lCelpYSjJhV05sIiwiYnMiOiJjNTJRUFF2Q01CQ0djYzNrS0owT19KejdCOFNQUVFkQmNYQS0yOU1FbWx4SnJnWm5KXy0xYlVVWEVjRTFQUGU4RDFFN05WcHhoSnhoRFJrN3dVeGd2amxBVmdWaFN4NEMtWXZKYUpxT2s2Ri1rdVpOSG0zOElOVzlvLVlIalFJYXk1SmNnS2pKd1pVcktEZ19FeUNjMkZzc2Fvc3RDelJPSUJyUnoxbjJKWHVVZW0tUnpPSWZsamJwWlZGN05XNVRUQURSQkphRE5BZVdYZjBVS25vdlQ5TkpNb3FfMFZxdnRtcXdaQXB0c01ZTHdaazVfX3l4M2czVFlkTFBHN1NwLW81Mk93OCIsImlkIjoiZmNfOTlLTWFacThNdkt1dXI4UHBhWEEtUTBfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNvbnRhY3QgQk1XIGN1c3RvbWVyIHNlcnZpY2U%2FIiwibGsiOiJHaVZvYjNjZ1pHOGdhU0JqYjI1MFlXTjBJR0p0ZHlCamRYTjBiMjFsY2lCelpYSjJhV05sIiwiYnMiOiJjNTJRUFF2Q01CQ0djYzNrS0owT19KejdCOFNQUVFkQmNYQS0yOU1FbWx4SnJnWm5KXy0xYlVVWEVjRTFQUGU4RDFFN05WcHhoSnhoRFJrN3dVeGd2amxBVmdWaFN4NEMtWXZKYUpxT2s2Ri1rdVpOSG0zOElOVzlvLVlIalFJYXk1SmNnS2pKd1pVcktEZ19FeUNjMkZzc2Fvc3RDelJPSUJyUnoxbjJKWHVVZW0tUnpPSWZsamJwWlZGN05XNVRUQURSQkphRE5BZVdYZjBVS25vdlQ5TkpNb3FfMFZxdnRtcXdaQXB0c01ZTHdaazVfX3l4M2czVFlkTFBHN1NwLW81Mk93OCIsImlkIjoiZmNfOTlLTWFacThNdkt1dXI4UHBhWEEtUTBfMiJ9"
+    },
+    {
+      "question": "What happens when you lodge a formal complaint with BMW corporate?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "When you lodge a formal complaint with BMW corporate, they acknowledge receipt (often within a week), assign it to an advisor, and launch a thorough investigation, potentially involving the dealership, to provide a fair, documented response detailing their decision and reasons, aiming for quick resolution but sometimes needing more time for complex issues.",
+          "snippet_highlighted_words": [
+            "they acknowledge receipt (often within a week), assign it to an advisor, and launch a thorough investigation, potentially involving the dealership, to provide a fair, documented response detailing their decision and reasons, aiming for quick resolution but sometimes needing more time for complex issues"
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "The Process Unfolds:",
+          "reference_indexes": [
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Acknowledgement: You'll get a case reference number and confirmation of receipt, usually within a few days to a week."
+            },
+            {
+              "snippet": "Assignment: A dedicated advisor takes charge, becoming your point person for updates."
+            },
+            {
+              "snippet": "Investigation:",
+              "list": [
+                {
+                  "snippet": "The complaint is thoroughly reviewed for sufficient details."
+                },
+                {
+                  "snippet": "They might contact you for more information or reach out to the BMW Center (dealership)."
+                },
+                {
+                  "snippet": "Facts are clarified, either internally or by relevant departments."
+                }
+              ]
+            },
+            {
+              "snippet": "Updates: BMW keeps you informed about the progress."
+            },
+            {
+              "snippet": "Resolution:",
+              "list": [
+                {
+                  "snippet": "A fair response is offered, with a clear explanation for the decision."
+                },
+                {
+                  "snippet": "For simple issues, a Summary Resolution Letter might arrive quickly (by day three)."
+                },
+                {
+                  "snippet": "For complex cases, a final response will be provided, explaining the outcome or why a final decision isn't yet possible."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Tips for Your Complaint:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Be Factual & Specific: Include dates, times, names, and precise details of what happened.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Document Everything: Attach relevant paperwork (receipts, CarFax reports, etc.).",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Focus on Corporate: Address the corporate office for systemic issues rather than just the dealership level.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Be Clear About Desired Outcome: While not always guaranteed, clarity helps them understand your goal (e.g., resolution for a vehicle issue, addressing unprofessional conduct).",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "If Unresolved:",
+          "reference_indexes": [
+            1,
+            4
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "If you're unsatisfied, you can escalate the complaint to relevant authorities, like a data protection authority or consumer protection agencies (FTC, State Attorney General in the US)."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Customer Complaints Procedure | Contact Us - BMW UK",
+          "link": "https://www.bmw.co.uk/en/footer/contact/contact-us/customer-complaints-procedure.html",
+          "snippet": "Our commitment to you. * Once received, we will notify you of a case reference number and this should be used in any further comm...",
+          "source": "BMW UK",
+          "index": 0
+        },
+        {
+          "title": "Legal & Privacy | BMW.com",
+          "link": "https://www.bmw.com/en/footer/legal-notice.html#:~:text=Complaints%20to%20supervisory%20authorities,a%20competent%20data%20protection%20authority.",
+          "snippet": "Apr 29, 2025 — Complaints to supervisory authorities BMW takes your rights and concerns very seriously. However, if you believe that ...",
+          "source": "BMW.com",
+          "index": 1
+        },
+        {
+          "title": "BMW Dealership Complaint: Expert Help & Next Steps Guide",
+          "link": "https://www.justanswer.com/consumer-protection-law/tdlpb-bmw-dealership-carfax-damage-accusation.html#:~:text=Your%20frustration%20is%20entirely%20valid,false%2C%20humiliating%2C%20and%20unprofessional.",
+          "snippet": "Oct 5, 2025 — Your frustration is entirely valid, and it is understandable to feel humiliated by the treatment you and your spouse re...",
+          "source": "JustAnswer",
+          "index": 2
+        },
+        {
+          "title": "BMW Group complaints mechanism - Rules of procedure for informants",
+          "link": "https://www.bmwgroupdesignworks.com/wp-content/themes/dw-vite/assets/docs/human_rights_rules_of_procedure_EN_2024.pdf",
+          "snippet": "1. Receipt of information. ▪ Once you have submitted information through one of our channels, the BMW Group Compliance department ...",
+          "source": "BMW Group Designworks",
+          "index": 3
+        },
+        {
+          "title": "What should I do if I think an auto dealer or lender is breaking the law?",
+          "link": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-think-an-auto-dealer-or-lender-is-breaking-the-law-en-719/#:~:text=For%20issues%20with%20an%20auto,your%20local%20Legal%20Assistance%20Office%20.",
+          "snippet": "Mar 5, 2024 — For issues with an auto dealership, file a complaint with the FTC . You can also file a report with your state's attorn...",
+          "source": "CFPB (.gov)",
+          "index": 4
+        },
+        {
+          "title": "Customer Complaint Procedure | BMW Motorrad UK",
+          "link": "https://www.bmw-motorrad.co.uk/en/service/contactus/customer-complaint-procedure.html#:~:text=BMW%20will%20investigate%20your%20complaint%20thoroughly%20and:,position%20to%20give%20you%20a%20final%20response**",
+          "snippet": "BMW will investigate your complaint thoroughly and: * **Offer a fair response** * **Send a Summary Resolution Letter if your compl...",
+          "source": "BMW Motorrad UK",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IldoYXQgaGFwcGVucyB3aGVuIHlvdSBsb2RnZSBhIGZvcm1hbCBjb21wbGFpbnQgd2l0aCBCTVcgY29ycG9yYXRlPyIsImxrIjoiY3czSXdRMkFRQWdFd0Q1OGJTdVdnb3B5Q1J3RU1jVHVkWjZ6ckMxVUVJcmdlYU9GSjE1X29INWNETUxwYWFUWTNVSnB6RUtQRW16V2YyVjRVdkVIIiwiYnMiOiJjNTJRUFF2Q01CQ0djYzNrS0owT19KejdCOFNQUVFkQmNYQS0yOU1FbWx4SnJnWm5KXy0xYlVVWEVjRTFQUGU4RDFFN05WcHhoSnhoRFJrN3dVeGd2amxBVmdWaFN4NEMtWXZKYUpxT2s2Ri1rdVpOSG0zOElOVzlvLVlIalFJYXk1SmNnS2pKd1pVcktEZ19FeUNjMkZzc2Fvc3RDelJPSUJyUnoxbjJKWHVVZW0tUnpPSWZsamJwWlZGN05XNVRUQURSQkphRE5BZVdYZjBVS25vdlQ5TkpNb3FfMFZxdnRtcXdaQXB0c01ZTHdaazVfX3l4M2czVFlkTFBHN1NwLW81Mk93OCIsImlkIjoiZmNfOTlLTWFacThNdkt1dXI4UHBhWEEtUTBfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IldoYXQgaGFwcGVucyB3aGVuIHlvdSBsb2RnZSBhIGZvcm1hbCBjb21wbGFpbnQgd2l0aCBCTVcgY29ycG9yYXRlPyIsImxrIjoiY3czSXdRMkFRQWdFd0Q1OGJTdVdnb3B5Q1J3RU1jVHVkWjZ6ckMxVUVJcmdlYU9GSjE1X29INWNETUxwYWFUWTNVSnB6RUtQRW16V2YyVjRVdkVIIiwiYnMiOiJjNTJRUFF2Q01CQ0djYzNrS0owT19KejdCOFNQUVFkQmNYQS0yOU1FbWx4SnJnWm5KXy0xYlVVWEVjRTFQUGU4RDFFN05WcHhoSnhoRFJrN3dVeGd2amxBVmdWaFN4NEMtWXZKYUpxT2s2Ri1rdVpOSG0zOElOVzlvLVlIalFJYXk1SmNnS2pKd1pVcktEZ19FeUNjMkZzc2Fvc3RDelJPSUJyUnoxbjJKWHVVZW0tUnpPSWZsamJwWlZGN05XNVRUQURSQkphRE5BZVdYZjBVS25vdlQ5TkpNb3FfMFZxdnRtcXdaQXB0c01ZTHdaazVfX3l4M2czVFlkTFBHN1NwLW81Mk93OCIsImlkIjoiZmNfOTlLTWFacThNdkt1dXI4UHBhWEEtUTBfMiJ9"
+    },
+    {
+      "question": "What is the most common issue with BMW?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The most common BMW problems center around the cooling system (water pump, thermostat, leaks), oil leaks (valve cover/oil filter housing gaskets), electrical issues, and sometimes fuel pump or timing chain problems, often stemming from aging plastic components and heat stress, requiring diligent maintenance to prevent costly repairs.",
+          "snippet_highlighted_words": [
+            "cooling system (water pump, thermostat, leaks), oil leaks (valve cover/oil filter housing gaskets), electrical issues, and sometimes fuel pump or timing chain problems"
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains some of the most common maintenance mistakes BMW owners make that can lead to costly repairs:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=DYTgv20T-7U&t=144",
+            "thumbnail": "https://i.ytimg.com/vi/DYTgv20T-7U/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mmiuwl5SzOJSAjf5cqWc-_k521RA",
+            "source": "All German Motors",
+            "date": "Sep 26, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "1. Cooling System Failures",
+          "reference_indexes": [
+            0,
+            4
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "What:",
+              "snippet": "Water pumps, thermostats, and plastic housings fail, leading to leaks and potential engine overheating."
+            },
+            {
+              "title": "Why:",
+              "snippet": "Heat and pressure cause plastic parts to become brittle and crack over time."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "2. Oil Leaks"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What: Leaks from valve cover gaskets, oil filter housing gaskets, and oil pan gaskets are frequent.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "snippet": "Why: Gaskets degrade due to engine heat and age.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this video to see an example of a BMW engine with common oil and coolant leaks:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=ecI55M8TB4c&t=326",
+            "thumbnail": "https://i.ytimg.com/vi/ecI55M8TB4c/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3m3xphNH5dZomy1tPgUInDiE-gDQg",
+            "source": "ExoticCar PlayPlace",
+            "date": "Sep 20, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "3. Electrical Issues",
+          "reference_indexes": [
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What: Problems with automatic headlights, door locks, window regulators, and battery drain."
+            },
+            {
+              "snippet": "Why: Complex electronics and environmental factors."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "4. Fuel Pump Problems",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What: High-Pressure Fuel Pump (HPFP) failure, causing rough idling, stalling, or long cranking."
+            },
+            {
+              "snippet": "Why: Common in turbocharged, direct-injection engines."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "5. Timing Chain Issues",
+          "reference_indexes": [
+            3
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "What: Can lead to poor acceleration or engine failure if the chain stretches or guides fail."
+            },
+            {
+              "snippet": "Why: Wear and tear, especially in some older models."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "6. Other Common Issues",
+          "reference_indexes": [
+            1,
+            3,
+            8
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Shaking Steering Wheel: Often related to wheel balance or suspension."
+            },
+            {
+              "snippet": "Door Handle Failures: Physical handle works, but the door doesn't unlock/open."
+            },
+            {
+              "snippet": "Transmission Problems: Jerking or erratic shifting."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains the common problems with the N52 engine, often found in modern BMWs:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=s1oOQYMr43o&t=723",
+            "thumbnail": "https://i.ytimg.com/vi/s1oOQYMr43o/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lW66gtxoQVS8SZ1PtPeLhGVVbGEQ",
+            "source": "All German Motors",
+            "date": "Feb 4, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Prevention Tips",
+          "reference_indexes": [
+            2
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Regular Inspections: Catch small leaks or issues early."
+            },
+            {
+              "snippet": "Use Quality Parts: Avoid cheap replacements that fail sooner."
+            },
+            {
+              "snippet": "Address Problems Promptly: Don't ignore warning lights or symptoms."
+            },
+            {
+              "snippet": "Drive Regularly: Short trips can strain the battery; ensure it gets charged."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "What Are the 8 Most Common Problems in Newer BMW Models?",
+          "link": "https://www.europeanautowerks.com/blog/what-are-the-8-most-common-problems-in-newer-bmw-models#:~:text=1.,to%20fail%20earlier%20than%20expected.",
+          "snippet": "May 30, 2025 — 1. Oil Leaks from the Valve Cover or Oil Filter Housing. One of the most common issues in BMW engines is oil leakage.",
+          "source": "European Autowerks – Virginia Beach",
+          "index": 0
+        },
+        {
+          "title": "9 Common BMW Problems and What To Do About Them | Steve's Imports",
+          "link": "https://stevesimports.com/blog/9-common-bmw-problems-and-what-to-do-about-them/",
+          "snippet": "Oct 28, 2019",
+          "source": "Steve's Imports",
+          "index": 1
+        },
+        {
+          "title": "Most Common BMW Problems, Why They Happen, and How To Avoid | Rolf's Import Auto Service",
+          "link": "https://www.rolfsimport.com/most-common-bmw-problems-why-they-happen-and-how-to-avoid",
+          "snippet": "Jan 30, 2024",
+          "source": "Rolf's Import Auto Service",
+          "index": 2
+        },
+        {
+          "title": "Top BMW Models: Most Common Problems - Erics Car Care",
+          "link": "https://ericscarcare.com/blogs/most-reported-bmw-problems-by-model/",
+          "snippet": "Most Reported BMW Problems * Oil Leaks. Despite the fact that it is not a problem with the newer versions of BMW, oil leaks are t...",
+          "source": "Erics Car Care",
+          "index": 3
+        },
+        {
+          "title": "Common BMW Problems & Maintenance Tips",
+          "link": "https://qualitystarbenzandbimmer.com/common-bmw-problems-every-owner-should-know-how-to-prevent-them/#:~:text=Cooling%20System%20Failures,and%20repairs%20costing%20$2%2C000%E2%80%93$3%2C000.",
+          "snippet": "May 29, 2025 — Cooling System Failures Among the most frequent BMW issues are coolant-system leaks or component failures, usually due...",
+          "source": "Quality Star Benz",
+          "index": 4
+        },
+        {
+          "title": "Most Common BMW Problems and How to Fix Them",
+          "link": "https://alleuropeanautorepair.com/most-common-bmw-problems-and-how-to-fix-them/#:~:text=Engine%20Oil%20Leaks%20Are%20a,that%20can%20affect%20engine%20performance.",
+          "snippet": "Sep 10, 2025 — Engine Oil Leaks Are a Frequent BMW Issue One of the most common problems in BMW engines is an oil leak, which in many...",
+          "source": "All European Auto Repair Las Vegas",
+          "index": 5
+        },
+        {
+          "title": "Common BMW Faults and How to Resolve Them - Fitch Autos",
+          "link": "https://www.fitch-autos.co.uk/2023/03/29/common-bmw-faults-and-how-to-resolve-them/",
+          "snippet": "Mar 29, 2023 — Common BMW Faults: What Causes Them to Happen? * Wear and tear: Over time, parts and components in your BMW can wear ...",
+          "source": "Fitch Autos",
+          "index": 6
+        },
+        {
+          "title": "4 Common Issues With BMW Cars & How to Identify Them",
+          "link": "https://www.powerevolutionperformance.com/4-common-issues-with-bmw-cars-how-to-identify-them/",
+          "snippet": "Jul 30, 2024 — Let's take a closer look at these four notorious BMW problems. * Automatic headlights malfunction. One of the most co...",
+          "source": "Power Evolution Performance",
+          "index": 7
+        },
+        {
+          "title": "INFO. BMW MOST COMMON FAILURES - German Experts",
+          "link": "https://germanexperts.ae/blog/info-bmw-most-common-failures/#:~:text=BMWs%20are%20known%20for%20their%20quality%2C%20but,lower%20*%20Rolling%20sensation%20*%20Oily%20struts",
+          "snippet": "BMWs are known for their quality, but issues can arise with any vehicle. Some common failures include: * Lower acceleration power ...",
+          "source": "German Experts",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG1vc3QgY29tbW9uIGlzc3VlIHdpdGggQk1XPyIsImxrIjoiR2laM2FHRjBJR2x6SUhSb1pTQnRiM04wSUdOdmJXMXZiaUJwYzNOMVpTQjNhWFJvSUdKdGR3IiwiYnMiOiJjNTJRUFF2Q01CQ0djYzNrS0owT19KejdCOFNQUVFkQmNYQS0yOU1FbWx4SnJnWm5KXy0xYlVVWEVjRTFQUGU4RDFFN05WcHhoSnhoRFJrN3dVeGd2amxBVmdWaFN4NEMtWXZKYUpxT2s2Ri1rdVpOSG0zOElOVzlvLVlIalFJYXk1SmNnS2pKd1pVcktEZ19FeUNjMkZzc2Fvc3RDelJPSUJyUnoxbjJKWHVVZW0tUnpPSWZsamJwWlZGN05XNVRUQURSQkphRE5BZVdYZjBVS25vdlQ5TkpNb3FfMFZxdnRtcXdaQXB0c01ZTHdaazVfX3l4M2czVFlkTFBHN1NwLW81Mk93OCIsImlkIjoiZmNfOTlLTWFacThNdkt1dXI4UHBhWEEtUTBfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG1vc3QgY29tbW9uIGlzc3VlIHdpdGggQk1XPyIsImxrIjoiR2laM2FHRjBJR2x6SUhSb1pTQnRiM04wSUdOdmJXMXZiaUJwYzNOMVpTQjNhWFJvSUdKdGR3IiwiYnMiOiJjNTJRUFF2Q01CQ0djYzNrS0owT19KejdCOFNQUVFkQmNYQS0yOU1FbWx4SnJnWm5KXy0xYlVVWEVjRTFQUGU4RDFFN05WcHhoSnhoRFJrN3dVeGd2amxBVmdWaFN4NEMtWXZKYUpxT2s2Ri1rdVpOSG0zOElOVzlvLVlIalFJYXk1SmNnS2pKd1pVcktEZ19FeUNjMkZzc2Fvc3RDelJPSUJyUnoxbjJKWHVVZW0tUnpPSWZsamJwWlZGN05XNVRUQURSQkphRE5BZVdYZjBVS25vdlQ5TkpNb3FfMFZxdnRtcXdaQXB0c01ZTHdaazVfX3l4M2czVFlkTFBHN1NwLW81Mk93OCIsImlkIjoiZmNfOTlLTWFacThNdkt1dXI4UHBhWEEtUTBfMiJ9"
+    },
+    {
+      "question": "Does BMW have good customer service?",
+      "type": "featured_snippet",
+      "snippet": "Within 18 months, BMW's service transformation delivered results that exceeded expectations: Service revenue increased 23% as BMW owners returned more consistently for maintenance instead of seeking alternatives. Customer satisfaction scores rose 31 points, moving BMW service above the luxury vehicle segment average.",
+      "title": "How BMW Turned Their Most Hated Customer Experience Into a Profit ...",
+      "link": "https://globalengagementsolutions.com/why-ges/blog/blog-detail/how-bmw-turned-their-most-hated-customer-experience-into-a-profit-engine#:~:text=Within%2018%20months%2C%20BMW's%20service,the%20luxury%20vehicle%20segment%20average.",
+      "displayed_link": "https://globalengagementsolutions.com › blog › blog-detail",
+      "source_logo": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/Yl2kMuT3A9_tgx3iFBcW-r2TWer-tYuL7kdUkRRjQKY.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IkRvZXMgQk1XIGhhdmUgZ29vZCBjdXN0b21lciBzZXJ2aWNlPyIsImxrIjoiR2lOa2IyVnpJR0p0ZHlCb1lYWmxJR2R2YjJRZ1kzVnpkRzl0WlhJZ2MyVnlkbWxqWlEiLCJicyI6ImM1MlFQUXZDTUJDR2NjM2tLSjBPX0p6N0I4U1BRUWRCY1hBLTI5TUVtbHhKcmdabkpfLTFiVVVYRWNFMVBQZThEMUU3TlZweGhKeGhEUms3d1V4Z3ZqbEFWZ1ZoU3g0Qy1ZdkphSnFPazZGLWt1Wk5IbTM4SU5XOW8tWUhqUUlheTVKY2dLakp3WlVyS0RnX0V5Q2MyRnNzYW9zdEN6Uk9JQnJSejFuMkpYdVVlbS1Sek9JZmxqYnBaVkY3Tlc1VFRBRFJCSmFETkFlV1hmMFVLbm92VDlOSk1vcV8wVnF2dG1xd1pBcHRzTVlMd1prNV9feXgzZzNUWWRMUEc3U3AtbzUyT3c4IiwiaWQiOiJmY185OUtNYVpxOE12S3V1cjhQcGFYQS1RMF8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWQwVkRWV1l3TFdSMlFXVXliR010ZUVvMlVqWnFWemRUUm5GMll6Tm9NRTVaTVRsdVNteFdZWGRqVURodmNtUmxkbFpsVlV0NFJtUkZYekp4YlhSNVZWbzBTa2szYjNJeldVSnlZMVJHTTA5b1V5MWZXbXBpTkVsRFp4SVhPVGxMVFdGYWNUaE5ka3QxZFhJNFVIQmhXRUV0VVRBYUlrRktTMHhHYlV4MlMzVmtOV2Q1ZGpsdFVIRndlaTFTZEZSQlJ6SkRMWEZyTWxFIiwiZmN2IjoiMyIsImVpIjoiOTlLTWFacThNdkt1dXI4UHBhWEEtUTAiLCJxYyI6IkNoZGpkWE4wYjIxbGNpQnpaWEoyYVdObElHOW1JR0p0ZHhBQWZiU0hUejgiLCJxdWVzdGlvbiI6IkRvZXMgQk1XIGhhdmUgZ29vZCBjdXN0b21lciBzZXJ2aWNlPyIsImxrIjoiR2lOa2IyVnpJR0p0ZHlCb1lYWmxJR2R2YjJRZ1kzVnpkRzl0WlhJZ2MyVnlkbWxqWlEiLCJicyI6ImM1MlFQUXZDTUJDR2NjM2tLSjBPX0p6N0I4U1BRUWRCY1hBLTI5TUVtbHhKcmdabkpfLTFiVVVYRWNFMVBQZThEMUU3TlZweGhKeGhEUms3d1V4Z3ZqbEFWZ1ZoU3g0Qy1ZdkphSnFPazZGLWt1Wk5IbTM4SU5XOW8tWUhqUUlheTVKY2dLakp3WlVyS0RnX0V5Q2MyRnNzYW9zdEN6Uk9JQnJSejFuMkpYdVVlbS1Sek9JZmxqYnBaVkY3Tlc1VFRBRFJCSmFETkFlV1hmMFVLbm92VDlOSk1vcV8wVnF2dG1xd1pBcHRzTVlMd1prNV9feXgzZzNUWWRMUEc3U3AtbzUyT3c4IiwiaWQiOiJmY185OUtNYVpxOE12S3V1cjhQcGFYQS1RMF8yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "error": "An AI Overview is not available for this search"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Contact Us",
+      "link": "https://www.bmwusa.com/contact-us.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwusa.com/contact-us.html&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECBYQAQ",
+      "displayed_link": "https://www.bmwusa.com › contact-us",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPG8BbkHnlx2eR4ZFSfmBiOk.png",
+      "snippet": "Trained BMW Roadside Agents are available 24 hours a day, 365 days a year. 1-800-332-4BMW (800-332-4269).",
+      "snippet_highlighted_words": [
+        "1-800-332-4BMW"
+      ],
+      "source": "BMW USA"
+    },
+    {
+      "position": 2,
+      "title": "Contact us",
+      "link": "https://my.bmwusa.com/contact-form.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://my.bmwusa.com/contact-form.html&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECCsQAQ",
+      "displayed_link": "https://my.bmwusa.com › contact-form",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPIcjAbjit7mR5TRilhwCvqM.png",
+      "snippet": "Please feel free to call us at 1-800-831-11171-800-831-1117 or let us know how we can assist by providing the requested information below.",
+      "snippet_highlighted_words": [
+        "1-800-831-11171"
+      ],
+      "source": "BMW USA"
+    },
+    {
+      "position": 3,
+      "title": "Contact Our Service Department",
+      "link": "https://www.bmwoffortlauderdale.com/service/contact-service/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwoffortlauderdale.com/service/contact-service/&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECC4QAQ",
+      "displayed_link": "https://www.bmwoffortlauderdale.com › service › conta...",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPMCBjdvIzpIVljbCNGHeujk.png",
+      "snippet": "Dealership Info · Main:954-756-7998 · Call Us:954-756-7998.",
+      "source": "BMW of Fort Lauderdale"
+    },
+    {
+      "position": 4,
+      "title": "Contact Us - BMW Financial Services",
+      "link": "https://myaccount.bmwfs.com/contactus",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://myaccount.bmwfs.com/contactus&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECCwQAQ",
+      "displayed_link": "https://myaccount.bmwfs.com › standalonenavigation",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPOHeGcHCpKzLxrvrADrb-Xc.png",
+      "snippet": "For international calls, dial (614) 718-6350. BMW Customer Service is available Monday to Thursday 9 a.m. to 9 p.m. ET or Friday 9 a.m. to 6 p.m. ET.",
+      "snippet_highlighted_words": [
+        "BMW Customer Service is available Monday to Thursday 9 a.m. to 9 p.m. ET"
+      ],
+      "source": "bmwfs.com"
+    },
+    {
+      "position": 5,
+      "title": "Contact Us",
+      "link": "https://www.bramanmotorsbmw.com/contact-us/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bramanmotorsbmw.com/contact-us/&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECC8QAQ",
+      "displayed_link": "https://www.bramanmotorsbmw.com › contact-us",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPHyqzfHE8RQMKYQ7YpewvJU.png",
+      "snippet": "Phone Numbers: Main:786-235-9765; Sales:786-235-9765; Service:786-374-2132; Parts:786-475-2580. Sales Hours: Mon - Fri8:30 AM - 8:00 PM",
+      "snippet_highlighted_words": [
+        "Service"
+      ],
+      "source": "Braman BMW Miami"
+    },
+    {
+      "position": 6,
+      "title": "BMW Roadside Assistance",
+      "link": "https://faq.bmwusa.com/s/article/Contacting-BMW-Roadside-Assistance-91sks?",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://faq.bmwusa.com/s/article/Contacting-BMW-Roadside-Assistance-91sks%3F&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECDEQAQ",
+      "displayed_link": "https://faq.bmwusa.com › article › Contacting-BMW-Roa...",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPMoRgoEpfBpwC8HDVb0f25Y.png",
+      "snippet": "Call 1-800-332-4BMW (800-332-4269). · Select BMW Roadside Assistance from the BMW Assist menu of ConnectedDrive, or with the My BMW App.",
+      "snippet_highlighted_words": [
+        "1-800-332-4BMW"
+      ],
+      "source": "BMW USA"
+    },
+    {
+      "position": 7,
+      "title": "BMW Genius - Technical Support and Advice",
+      "link": "https://www.bmwoffortlauderdale.com/bmw-genius/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwoffortlauderdale.com/bmw-genius/&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECCoQAQ",
+      "displayed_link": "https://www.bmwoffortlauderdale.com › bmw-genius",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPJ-Xf0SwhC_kod9NvLwAeHY.png",
+      "snippet": "Call our BMW Genius Hotline at 1.844.4GENIUS (443-6487) where our dedicated team is available to help. The BMW Genius is a free service available to ensure you ...",
+      "snippet_highlighted_words": [
+        "1.844.4GENIUS (443-6487"
+      ],
+      "source": "BMW of Fort Lauderdale"
+    },
+    {
+      "position": 8,
+      "title": "Contact | BMW Motorrad",
+      "link": "https://www.bmwmotorcycles.com/en/info/contact.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwmotorcycles.com/en/info/contact.html&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECFsQAQ",
+      "displayed_link": "https://www.bmwmotorcycles.com › info › contact",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPDh_swkdN-_IFYUnkgbPlOs.png",
+      "snippet": "Call our Customer Service Department at 1-800-831-1117 and follow the automated voice prompts. There is a live representative between the hours of 9:00AM - 9: ...",
+      "snippet_highlighted_words": [
+        "1-800-831-1117"
+      ],
+      "source": "bmwmotorcycles.com"
+    },
+    {
+      "position": 9,
+      "title": "Contact Our Service Department",
+      "link": "https://www.bmwofpompano.com/service/contact-service/?srsltid=AfmBOoqIvHoIA0XomJVL3zyugHAn3g4KzYsXuY9WKI9BL22BGXjoWHub",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwofpompano.com/service/contact-service/%3Fsrsltid%3DAfmBOoqIvHoIA0XomJVL3zyugHAn3g4KzYsXuY9WKI9BL22BGXjoWHub&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECC0QAQ",
+      "displayed_link": "https://www.bmwofpompano.com › service › contact-ser...",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPNsyeq9mB7GqZK0OawnypEA.png",
+      "snippet": "Dealership Info. Phone Numbers: Main:954-480-1188; Sales:954-480-1188; Service:954-388-7646; Parts:954-799-3889. Sales Hours: Mon - Thu9:00 AM - 8:00 PM",
+      "snippet_highlighted_words": [
+        "Service"
+      ],
+      "source": "BMW of Pompano Beach"
+    },
+    {
+      "position": 10,
+      "title": "LAUDERDALE BMW SERVICE CENTER - Auto Repair",
+      "link": "https://www.yelp.com/biz/lauderdale-bmw-service-center-fort-lauderdale",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/lauderdale-bmw-service-center-fort-lauderdale&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8QFnoECDAQAQ",
+      "displayed_link": "https://www.yelp.com › ... › Automotive › Auto Repair",
+      "favicon": "https://serpapi.com/searches/698cd2f7bc3f0bb027fcee8c/images/jYGWob8ID5g6SPSzxfSZPPj7sDhiZJjSQzyA8xB4lgA.png",
+      "snippet": "LAUDERDALE BMW SERVICE CENTER, 2601 S Andrews Ave, Fort Lauderdale, FL 33316, 35 Photos, (877) 853-3109, Mon - 7:30 am - 6:00 pm, Tue - 7:30 am - 6:00 pm, ...",
+      "snippet_highlighted_words": [
+        "BMW SERVICE"
+      ],
+      "source": "Yelp"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Customer service of bmw telephone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+service+of+bmw+telephone+number&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+service+of+bmw+telephone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW customer service 24/7",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+customer+service+24/7&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+customer+service+24%2F7"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer service of bmw phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+service+of+bmw+phone+number&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+service+of+bmw+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer service of bmw near me",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+service+of+bmw+near+me&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+service+of+bmw+near+me"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer service of bmw complaints",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+service+of+bmw+complaints&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+service+of+bmw+complaints"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW Financial Services phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+Financial+Services+phone+number&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+Financial+Services+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer service of bmw number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+service+of+bmw+number&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+service+of+bmw+number"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW customer service hours",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+customer+service+hours&sa=X&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+customer+service+hours"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=10&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=10&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=20&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=30&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=40&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=50&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=60&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=70&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=80&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=customer+service+of+BMW&sca_esv=5b6dfac1f9c325dc&ei=99KMaZq8MvKuur8PpaXA-Q0&start=90&sa=N&sstk=Af77f_e5m4cAamU2NJ1u2U2FVWdS7uDUSnj-Ic95j_tB_Mt_pyMZQ7Gc9ipbqt8GgCVHpKRW643GvbU_UPMLhLanXWWrW2sra0mdGw&ved=2ahUKEwjak_jwkNKSAxVyl-4BHaUSMN8Q8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+service+of+BMW&start=90"
+    }
+  }
+}

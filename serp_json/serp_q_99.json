@@ -1,0 +1,593 @@
+{
+  "search_metadata": {
+    "id": "698cd57e9df9ddb163160a69",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/lMknhiUZUur1vIMNKY3q4w/698cd57e9df9ddb163160a69.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/lMknhiUZUur1vIMNKY3q4w/698cd57e9df9ddb163160a69.json_with_pixel_position",
+    "created_at": "2026-02-11 19:16:14 UTC",
+    "processed_at": "2026-02-11 19:16:14 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+AI+research+breakthrough&oq=Recent+AI+research+breakthrough&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/lMknhiUZUur1vIMNKY3q4w/698cd57e9df9ddb163160a69.html",
+    "total_time_taken": 6.08
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent AI research breakthrough",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent AI research breakthrough",
+    "total_results": 108000000,
+    "time_taken_displayed": 0.61,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "One Survivor's AI Breakthrough Predicts Cancer Years Ahead ...",
+      "link": "https://www.youtube.com/watch?v=-0qOzx3URO4",
+      "thumbnail": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/W7uncSZylg29bcswM4GjGr9rQYzU3BBArvEaEb0tM4s.jpeg",
+      "channel": "BBC News",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Microsoft Research on Instagram: \"What if the next Nobel ...",
+      "link": "https://www.instagram.com/reel/DUoCmcLiTeT/",
+      "thumbnail": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/Yvc1G4a-QEwpgsAxk6WgeMigSL0s_Uj1Cd0AtSa1xok.jpeg",
+      "channel": "Microsoft Research",
+      "platform": "Instagram"
+    },
+    {
+      "position": 3,
+      "title": "This New AI Breakthrough Isn't Good News",
+      "link": "https://www.youtube.com/watch?v=QuXEtWv-TMI",
+      "thumbnail": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/Kh1Q6nnWSLEUMONxg5tCBlMCulc1XgImTs8hZ6HFmks.jpeg",
+      "channel": "AI Uncovered",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the latest breakthrough in artificial intelligence research?",
+      "type": "featured_snippet",
+      "snippet": "(AI Breakthrough) AI Analysis of Chest X-Rays Can Predict Biological Aging. Summary: A new study reveals that AI models trained on chest X-rays may be able to detect early signs of biological aging and cardiovascular risk that are invisible to the human eye.",
+      "title": "Latest AI News and AI Breakthroughs that Matter Most: 2026 ...",
+      "link": "https://www.crescendo.ai/news/latest-ai-news-and-updates#:~:text=(AI%20Breakthrough)%20AI%20Analysis%20of,Rays%20Can%20Predict%20Biological%20Aging&text=Summary%3A%20A%20new%20study%20reveals,invisible%20to%20the%20human%20eye.",
+      "displayed_link": "https://www.crescendo.ai › news › latest-ai-news-and-u...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF0ZXN0IGJyZWFrdGhyb3VnaCBpbiBhcnRpZmljaWFsIGludGVsbGlnZW5jZSByZXNlYXJjaD8iLCJsayI6ImN3M0h3UTJBTUF3RHdEMTRlUmNtQ1pWcElxSWlKVWFzRF9lN2JYX2RoR2pJaVRTeGhhTm9sN3p1WnpwaXdVcHh4Z2pMZjJKbVRLNUJGSnRXd3o4IiwiYnMiOiJjNldRdlE2Q01CQ0E0OXJKa1hUUUd4UmR4UWNneHBfbzVLYnpnUWR0UUVqYUktZ2JPTHI1Qmo2bmxRa05nNGxqazZfZmZYZmkzaE9ybzBJR2JZRVZRWTVNbGlFeWhCa3JVMWFwQWwwQUd0YUpqalhtN3NXVTV6cWxJaVl3WkFsTnJFTHZPUXZXY2xuX3J4SWJNV3lLMmg4dEtMU3cyTUVaVHhSNmp5d0FPYWk3S2RRTkpmWmkzSGpRVU5NemgtamQ0eVNXeXpoemtTVkUxVFVNZkRtcU8wRG4tUURGUVV6YXB5cm84clVkSmt6R0RRaTkyemFZU3JfLWdVYmQ3NzBBIiwiaWQiOiJmY19nOVdNYWNqa0VNLTkxc1FQNV83YXlBNF80In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF0ZXN0IGJyZWFrdGhyb3VnaCBpbiBhcnRpZmljaWFsIGludGVsbGlnZW5jZSByZXNlYXJjaD8iLCJsayI6ImN3M0h3UTJBTUF3RHdEMTRlUmNtQ1pWcElxSWlKVWFzRF9lN2JYX2RoR2pJaVRTeGhhTm9sN3p1WnpwaXdVcHh4Z2pMZjJKbVRLNUJGSnRXd3o4IiwiYnMiOiJjNldRdlE2Q01CQ0E0OXJKa1hUUUd4UmR4UWNneHBfbzVLYnpnUWR0UUVqYUktZ2JPTHI1Qmo2bmxRa05nNGxqazZfZmZYZmkzaE9ybzBJR2JZRVZRWTVNbGlFeWhCa3JVMWFwQWwwQUd0YUpqalhtN3NXVTV6cWxJaVl3WkFsTnJFTHZPUXZXY2xuX3J4SWJNV3lLMmg4dEtMU3cyTUVaVHhSNmp5d0FPYWk3S2RRTkpmWmkzSGpRVU5NemgtamQ0eVNXeXpoemtTVkUxVFVNZkRtcU8wRG4tUURGUVV6YXB5cm84clVkSmt6R0RRaTkyemFZU3JfLWdVYmQ3NzBBIiwiaWQiOiJmY19nOVdNYWNqa0VNLTkxc1FQNV83YXlBNF80In0%3D"
+    },
+    {
+      "question": "What breakthroughs has AI made?",
+      "type": "featured_snippet",
+      "snippet": "AI Peers Into the Heart By recording signals from outside of heart muscle cells and using AI to reconstruct what's happening inside these cells, engineers were able to monitor heart activity with remarkable accuracy — without invasive methods or physically penetrating the cells.",
+      "title": "Nine Breakthroughs Made Possible by AI - UC San Diego Today",
+      "date": "Nov 21, 2025",
+      "link": "https://today.ucsd.edu/story/nine-breakthroughs-made-possible-by-ai#:~:text=AI%20Peers%20Into%20the%20Heart,or%20physically%20penetrating%20the%20cells.",
+      "displayed_link": "https://today.ucsd.edu › story › nine-breakthroughs-mad...",
+      "source_logo": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/6iikudF9K6mOywkPAQ9cVJ38Ye-GVeAzxp9otidXSpo.jpeg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBicmVha3Rocm91Z2hzIGhhcyBBSSBtYWRlPyIsImxrIjoiR2g1M2FHRjBJR0p5WldGcmRHaHliM1ZuYUhNZ2FHRnpJR0ZwSUcxaFpHVSIsImJzIjoiYzZXUXZRNkNNQkNBNDlySmtYVFFHeFJkeFFjZ3hwX281S2J6Z1FkdFFFamFJLWdiT0xyNUJqNm5sUWtOZzRsams2X2ZmWGZpM2hPcm8wSUdiWUVWUVk1TWxpRXloQmtyVTFhcEFsMEFHdGFKampYbTdzV1U1enFsSWlZd1pBbE5yRUx2T1F2V2Nsbl9yeEliTVd5SzJoOHRLTFN3Mk1FWlR4UjZqeXdBT2FpN0tkUU5KZlppM0hqUVVOTXpoLWpkNHlTV3l6aHprU1ZFMVRVTWZEbXFPMERuLVFERlFVemFweXJvOHJVZEprekdEUWk5MnphWVNyXy1nVWJkNzcwQSIsImlkIjoiZmNfZzlXTWFjamtFTS05MXNRUDVfN2F5QTRfNCJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBicmVha3Rocm91Z2hzIGhhcyBBSSBtYWRlPyIsImxrIjoiR2g1M2FHRjBJR0p5WldGcmRHaHliM1ZuYUhNZ2FHRnpJR0ZwSUcxaFpHVSIsImJzIjoiYzZXUXZRNkNNQkNBNDlySmtYVFFHeFJkeFFjZ3hwX281S2J6Z1FkdFFFamFJLWdiT0xyNUJqNm5sUWtOZzRsams2X2ZmWGZpM2hPcm8wSUdiWUVWUVk1TWxpRXloQmtyVTFhcEFsMEFHdGFKampYbTdzV1U1enFsSWlZd1pBbE5yRUx2T1F2V2Nsbl9yeEliTVd5SzJoOHRLTFN3Mk1FWlR4UjZqeXdBT2FpN0tkUU5KZlppM0hqUVVOTXpoLWpkNHlTV3l6aHprU1ZFMVRVTWZEbXFPMERuLVFERlFVemFweXJvOHJVZEprekdEUWk5MnphWVNyXy1nVWJkNzcwQSIsImlkIjoiZmNfZzlXTWFjamtFTS05MXNRUDVfN2F5QTRfNCJ9"
+    },
+    {
+      "question": "What are the 3 best AI stocks to buy?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "While specific recommendations vary, top AI stocks consistently mentioned for purchase now (early 2026) include Nvidia (NVDA) for its GPU dominance, Microsoft (MSFT) for cloud AI integration, and Broadcom (AVGO) for custom AI chips, with Micron (MU) and Alphabet (GOOGL) also frequently cited for strong AI infrastructure and growth. These companies are leaders in AI hardware, software, and cloud services, positioning them well for continued AI expansion.",
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Top AI Stocks to Consider:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Nvidia (NVDA):",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Nvidia+(NVDA)&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegQIcxAB",
+              "snippet": "Remains the dominant force in AI infrastructure, supplying the essential GPUs powering large language models and AI data centers.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            },
+            {
+              "title": "Microsoft (MSFT):",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Microsoft+(MSFT)&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegQIdhAB",
+              "snippet": "Leverages its Azure cloud platform and strategic partnership with OpenAI (ChatGPT) to deliver AI services across its vast enterprise customer base.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            },
+            {
+              "title": "Broadcom (AVGO):",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Broadcom+(AVGO)&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegUIkwEQAQ",
+              "snippet": "Excels at providing custom silicon (ASICs) for hyperscalers, enabling efficient AI processing in massive data centers.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Other Strong Contenders:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Micron Technology (MU):",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Micron+Technology+(MU)&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegQIbBAB",
+              "snippet": "Poised to benefit significantly from high demand for High Bandwidth Memory (HBM), a crucial component for AI accelerators.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "title": "Alphabet (GOOGL):",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Alphabet+(GOOGL)&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegQIdRAB",
+              "snippet": "Its Google Cloud and AI research (like Gemini) offer strong growth potential in AI services and cloud computing.",
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "title": "Adobe (ADBE):",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Adobe+(ADBE)&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegQIdxAB",
+              "snippet": "Integrating AI into its creative and marketing software (Firefly), enhancing its established product suite.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Factors to Consider:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Infrastructure vs. Software:",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Infrastructure+vs.+Software&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegUIiwEQAw",
+              "snippet": "Some stocks (Nvidia, Broadcom, Micron) focus on the foundational hardware, while others (Microsoft, Adobe) are in AI applications and software.",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            },
+            {
+              "title": "Market Position:",
+              "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Market+Position&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQxccNegUIjAEQAw",
+              "snippet": "Companies like Nvidia hold significant market share, while others like Broadcom are carving out key niches.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "What Are the 3 Top Artificial Intelligence (AI) Stocks to Buy Right Now?",
+          "link": "https://finance.yahoo.com/news/3-top-artificial-intelligence-ai-114300078.html",
+          "snippet": "Jan 24, 2026 — What Are the 3 Top Artificial Intelligence (AI) Stocks to Buy... * Key Points. Nvidia remains the king of artificial ...",
+          "source": "Yahoo Finance",
+          "index": 0
+        },
+        {
+          "title": "Best AI Stocks to Buy Now - Morningstar",
+          "link": "https://www.morningstar.com/stocks/best-ai-stocks-buy-now",
+          "snippet": "Best AI Stocks to Buy Now * Adobe ADBE. * Oracle ORCL. * Alibaba BABA. * Broadcom AVGO. * Marvell Technology MRVL. * Tencent Hold...",
+          "source": "Morningstar",
+          "index": 1
+        },
+        {
+          "title": "3 No-Brainer AI Stocks to Buy Right Now - Nasdaq",
+          "link": "https://www.nasdaq.com/articles/3-no-brainer-ai-stocks-buy-right-now-4",
+          "snippet": "6 days ago — 3 No-Brainer AI Stocks to Buy Right Now * Nvidia remains the king of AI infrastructure. * Broadcom has an enormous oppo...",
+          "source": "Nasdaq",
+          "index": 2
+        },
+        {
+          "title": "Forget the Sell-Off: These 3 AI Stocks Are Still the Best Buys for 2026",
+          "link": "https://finance.yahoo.com/news/forget-sell-off-3-ai-213700352.html#:~:text=For%20these%20reasons%2C%20my%20top,you'd%20have%20$1%2C164%2C984!*",
+          "snippet": "22 hours ago — For these reasons, my top three AI stock picks for 2026 are Nvidia, Microsoft, and Broadcom. Should you buy stock in N...",
+          "source": "Yahoo Finance",
+          "index": 3
+        },
+        {
+          "title": "3 Unstoppable Artificial Intelligence (AI) Stocks to Buy Right Now for ...",
+          "link": "https://www.nasdaq.com/articles/3-unstoppable-artificial-intelligence-ai-stocks-buy-right-now-less-1000",
+          "snippet": "5 days ago — 3 Unstoppable Artificial Intelligence (AI) Stocks to Buy Right Now for Less Than $1,000 * Palantir had another blowout ...",
+          "source": "Nasdaq",
+          "index": 4
+        },
+        {
+          "title": "Forget the Sell-Off: These 3 AI Stocks Are Still the Best Buys for 2026",
+          "link": "https://www.nasdaq.com/articles/forget-sell-these-3-ai-stocks-are-still-best-buys-2026",
+          "snippet": "22 hours ago — Forget the Sell-Off: These 3 AI Stocks Are Still the Best Buys... * Nvidia still controls approximately 92% of the GP...",
+          "source": "Nasdaq",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDMgYmVzdCBBSSBzdG9ja3MgdG8gYnV5PyIsImxrIjoiR2lSM2FHRjBJR0Z5WlNCMGFHVWdNeUJpWlhOMElHRnBJSE4wYjJOcmN5QjBieUJpZFhrIiwiYnMiOiJjNldRdlE2Q01CQ0E0OXJKa1hUUUd4UmR4UWNneHBfbzVLYnpnUWR0UUVqYUktZ2JPTHI1Qmo2bmxRa05nNGxqazZfZmZYZmkzaE9ybzBJR2JZRVZRWTVNbGlFeWhCa3JVMWFwQWwwQUd0YUpqalhtN3NXVTV6cWxJaVl3WkFsTnJFTHZPUXZXY2xuX3J4SWJNV3lLMmg4dEtMU3cyTUVaVHhSNmp5d0FPYWk3S2RRTkpmWmkzSGpRVU5NemgtamQ0eVNXeXpoemtTVkUxVFVNZkRtcU8wRG4tUURGUVV6YXB5cm84clVkSmt6R0RRaTkyemFZU3JfLWdVYmQ3NzBBIiwiaWQiOiJmY19nOVdNYWNqa0VNLTkxc1FQNV83YXlBNF80In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDMgYmVzdCBBSSBzdG9ja3MgdG8gYnV5PyIsImxrIjoiR2lSM2FHRjBJR0Z5WlNCMGFHVWdNeUJpWlhOMElHRnBJSE4wYjJOcmN5QjBieUJpZFhrIiwiYnMiOiJjNldRdlE2Q01CQ0E0OXJKa1hUUUd4UmR4UWNneHBfbzVLYnpnUWR0UUVqYUktZ2JPTHI1Qmo2bmxRa05nNGxqazZfZmZYZmkzaE9ybzBJR2JZRVZRWTVNbGlFeWhCa3JVMWFwQWwwQUd0YUpqalhtN3NXVTV6cWxJaVl3WkFsTnJFTHZPUXZXY2xuX3J4SWJNV3lLMmg4dEtMU3cyTUVaVHhSNmp5d0FPYWk3S2RRTkpmWmkzSGpRVU5NemgtamQ0eVNXeXpoemtTVkUxVFVNZkRtcU8wRG4tUURGUVV6YXB5cm84clVkSmt6R0RRaTkyemFZU3JfLWdVYmQ3NzBBIiwiaWQiOiJmY19nOVdNYWNqa0VNLTkxc1FQNV83YXlBNF80In0%3D"
+    },
+    {
+      "question": "What is the next breakthrough after AI?",
+      "type": "featured_snippet",
+      "snippet": "The post-AI era is multi-dimensional, encompassing quantum computing, XR, autonomous systems, neurotechnology, biotechnology, and decentralized networks. Businesses that anticipate these trends, embrace innovation responsibly, and cultivate an adaptable workforce will thrive.",
+      "title": "The Next Big Thing After AI: What Businesses Should Prepare For",
+      "date": "Nov 18, 2025",
+      "link": "https://www.prolanceit.com/blogs/the-next-big-thing-after-ai-what-businesses-should-prepare-for#:~:text=The%20post%2DAI%20era%20is,an%20adaptable%20workforce%20will%20thrive.",
+      "displayed_link": "https://www.prolanceit.com › blogs › the-next-big-thing-...",
+      "source_logo": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/6iikudF9K6mOywkPAQ9cVA5gRTmEzoNScE3lHd1Dw0M.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbmV4dCBicmVha3Rocm91Z2ggYWZ0ZXIgQUk/IiwibGsiOiJHaVozYUdGMElHbHpJSFJvWlNCdVpYaDBJR0p5WldGcmRHaHliM1ZuYUNCaFpuUmxjaUJoYVEiLCJicyI6ImM2V1F2UTZDTUJDQTQ5ckprWFRRR3hSZHhRY2d4cF9vNUtiemdRZHRRRWphSS1nYk9McjVCajZubFFrTmc0bGprNl9mZlhmaTNoT3JvMElHYllFVlFZNU1saUV5aEJrclUxYXBBbDBBR3RhSmpqWG03c1dVNXpxbElpWXdaQWxOckVMdk9RdldjbG5fcnhJYk1XeUsyaDh0S0xTdzJNRVpUeFI2anl3QU9haTdLZFFOSmZaaTNIalFVTk16aC1qZDR5U1d5emh6a1NWRTFUVU1mRG1xTzBEbi1RREZRVXphcHlybzhyVWRKa3pHRFFpOTJ6YVlTcl8tZ1ViZDc3MEEiLCJpZCI6ImZjX2c5V01hY2prRU0tOTFzUVA1XzdheUE0XzQifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldsVk5TVlYxVUdOUlRHcEVZbGhHWjFac1VWSnVjRzVvTldKblNGSmpjbmg1YUhGcWFUZHdWVGRvY0hwTlVHVnpPV1ZYUlc5dmJuQjZOMDVhWTA1NE5ESktNRkl0WDJGaExXbEVNVFpmWjFSc05GQkdRVVJFU1UxRFp4SVhaemxYVFdGamFtdEZUUzA1TVhOUlVEVmZOMkY1UVRRYUlrRktTMHhHYlVwaFZFOVdTVkZvUmtoak5YaENjVmxRUzNaalVIUlZPWE5zYjBFIiwiZmN2IjoiMyIsImVpIjoiZzlXTWFjamtFTS05MXNRUDVfN2F5QTQiLCJxYyI6IkNoOXlaV05sYm5RZ1lXa2djbVZ6WldGeVkyZ2dZbkpsWVd0MGFISnZkV2RvRUFCOV9IQWhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbmV4dCBicmVha3Rocm91Z2ggYWZ0ZXIgQUk%2FIiwibGsiOiJHaVozYUdGMElHbHpJSFJvWlNCdVpYaDBJR0p5WldGcmRHaHliM1ZuYUNCaFpuUmxjaUJoYVEiLCJicyI6ImM2V1F2UTZDTUJDQTQ5ckprWFRRR3hSZHhRY2d4cF9vNUtiemdRZHRRRWphSS1nYk9McjVCajZubFFrTmc0bGprNl9mZlhmaTNoT3JvMElHYllFVlFZNU1saUV5aEJrclUxYXBBbDBBR3RhSmpqWG03c1dVNXpxbElpWXdaQWxOckVMdk9RdldjbG5fcnhJYk1XeUsyaDh0S0xTdzJNRVpUeFI2anl3QU9haTdLZFFOSmZaaTNIalFVTk16aC1qZDR5U1d5emh6a1NWRTFUVU1mRG1xTzBEbi1RREZRVXphcHlybzhyVWRKa3pHRFFpOTJ6YVlTcl8tZ1ViZDc3MEEiLCJpZCI6ImZjX2c5V01hY2prRU0tOTFzUVA1XzdheUE0XzQifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "86_EP3icxZbbkqI4GMev90GWmx5FPIzSVdRWOKiItIC2Tu8NBQEjykEJiszdvMve7gvN00xAtLG1e7ertmpTBYTky3dIfvyLH3_5Xrj5-dvfqyTZ4keaTtO0jqII-W4dRgFt4SyE9DLycQxXf2QHrkVBzDUo1-MQu1AtuN5Iao1lsK51zK6VgTZVLOFM28Lumng8rjFt0uS2-b0lkpc6rrth3dAWOtteNsZGWm82GLY-oa2AGID_vMnk0nVyU6T8Va9MCeRCxf2dhmSQLxKqi4qRwuu5qSevui4JfP7-fM-TRCKRNhqRvmYmYhOVM_yN7aaaYpoHm-U5SjpA-o3xnexLj8rdyfsx5XNB6ak8cBvo1fal7OhgAMCwDS67oeaO-TKqCPgXPZ84OZTABMi9IZQ9dOPxXIoMBBW0N1r2cQIKVoKYj4hL2kGEmQZtx-TB0B5cwaIT4xwlYcY2or4QDHfr43c-PCwO2nje8FNj3p8b4xgjGtrEzo8sx3XMldn4UkAL8YVaXKW274eLQbv_bcbC-rjOMxdki-r5qz0llZR1_6v23jkVTqa8_npgWr57_PRiIaZAlCp8yuV-30H2PF-2E7KgehpVqItVm6vh4dv0yhiIUKOWfRlV90ECpX-JlCLwMgKycFqmVoqUgUF2TyKWyikUvJd54YkHOip3Wj5jnBVG_GlIJx_aOOW9fEwABnnkofOQRpGxJF3Dr74W_UIKNE7IfrpF_zAvgzOjb5CroiqpnWD5LD43e539fmcpMLE7obwVR_s-KtGMAvsTigr_D3grepvDa7yBF30EL5Klj_T2IjNnvfUqent9bqiE96K3rbd6-wrvpgLvPb29gncKPoA3X3YPXv4WXvkaXv19eHO9LeEdAP5ab0dnva3A-2m9PXxCbwuG3dPjWnz3a_S-CEu9cYhEdiRnaDYYedHSqoVzrbc9kA_jRoSXQfJoOf4X03Me-eYoyRxqxxkudMPkAcgPsYtdi_yNPNixa22SVRzt0YoK_DjiGlbH831V6X3vLIfH7mx4HKVbjzGdF3TYtcB6uvWnvXGrI25hs7P886uZJCFUUgtLA1tbbmrpJOPnpjxWZiHLOEMfp93OkybYqT6rdYWR-bxqh9tBtpuAtpyyqRato69NK6iJqTZvun10IIfXO0LFjyZPnjZTv4EiL8yNGSsx-08te5lSgeVgl2OoIIYcObo2Ak86WCACjkRhaJkuPnBuz7a7DGQh7EK36ThUgJJsy7ENCocxx_wCNoPG7g",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=86_EP3icxZbbkqI4GMev90GWmx5FPIzSVdRWOKiItIC2Tu8NBQEjykEJiszdvMve7gvN00xAtLG1e7ertmpTBYTky3dIfvyLH3_5Xrj5-dvfqyTZ4keaTtO0jqII-W4dRgFt4SyE9DLycQxXf2QHrkVBzDUo1-MQu1AtuN5Iao1lsK51zK6VgTZVLOFM28Lumng8rjFt0uS2-b0lkpc6rrth3dAWOtteNsZGWm82GLY-oa2AGID_vMnk0nVyU6T8Va9MCeRCxf2dhmSQLxKqi4qRwuu5qSevui4JfP7-fM-TRCKRNhqRvmYmYhOVM_yN7aaaYpoHm-U5SjpA-o3xnexLj8rdyfsx5XNB6ak8cBvo1fal7OhgAMCwDS67oeaO-TKqCPgXPZ84OZTABMi9IZQ9dOPxXIoMBBW0N1r2cQIKVoKYj4hL2kGEmQZtx-TB0B5cwaIT4xwlYcY2or4QDHfr43c-PCwO2nje8FNj3p8b4xgjGtrEzo8sx3XMldn4UkAL8YVaXKW274eLQbv_bcbC-rjOMxdki-r5qz0llZR1_6v23jkVTqa8_npgWr57_PRiIaZAlCp8yuV-30H2PF-2E7KgehpVqItVm6vh4dv0yhiIUKOWfRlV90ECpX-JlCLwMgKycFqmVoqUgUF2TyKWyikUvJd54YkHOip3Wj5jnBVG_GlIJx_aOOW9fEwABnnkofOQRpGxJF3Dr74W_UIKNE7IfrpF_zAvgzOjb5CroiqpnWD5LD43e539fmcpMLE7obwVR_s-KtGMAvsTigr_D3grepvDa7yBF30EL5Klj_T2IjNnvfUqent9bqiE96K3rbd6-wrvpgLvPb29gncKPoA3X3YPXv4WXvkaXv19eHO9LeEdAP5ab0dnva3A-2m9PXxCbwuG3dPjWnz3a_S-CEu9cYhEdiRnaDYYedHSqoVzrbc9kA_jRoSXQfJoOf4X03Me-eYoyRxqxxkudMPkAcgPsYtdi_yNPNixa22SVRzt0YoK_DjiGlbH831V6X3vLIfH7mx4HKVbjzGdF3TYtcB6uvWnvXGrI25hs7P886uZJCFUUgtLA1tbbmrpJOPnpjxWZiHLOEMfp93OkybYqT6rdYWR-bxqh9tBtpuAtpyyqRato69NK6iJqTZvun10IIfXO0LFjyZPnjZTv4EiL8yNGSsx-08te5lSgeVgl2OoIIYcObo2Ak86WCACjkRhaJkuPnBuz7a7DGQh7EK36ThUgJJsy7ENCocxx_wCNoPG7g"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Latest AI News and AI Breakthroughs that Matter Most",
+      "link": "https://www.crescendo.ai/news/latest-ai-news-and-updates",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.crescendo.ai/news/latest-ai-news-and-updates&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECBgQAQ",
+      "displayed_link": "https://www.crescendo.ai › news › latest-ai-news-and-u...",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYb8xy8kbuiCOEl_Y_5ZBcY0.png",
+      "snippet": "(AI Breakthrough) AI Boosts Early Detection of Diabetic Eye Disease. Date: July 16, 2025. Summary: New research shows AI can accurately screen for diabetic ...",
+      "snippet_highlighted_words": [
+        "AI Boosts Early Detection of Diabetic Eye Disease"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "(AI Breakthrough) AI Boosts Early Detection of Diabetic Eye Disease. Date: July 16, 2025. Summary: New research shows AI can accurately screen for diabetic ...",
+          "source_info_link": "https://www.crescendo.ai/news/latest-ai-news-and-updates",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYTQriMr7lefItqJd38tezxSGw5IkRpQsfY7LnjoosBao.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.crescendo.ai/news/latest-ai-news-and-updates&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.crescendo.ai%2Fnews%2Flatest-ai-news-and-updates",
+      "source": "Crescendo.ai"
+    },
+    {
+      "position": 2,
+      "title": "Google 2025 recap: Research breakthroughs of the year",
+      "link": "https://blog.google/innovation-and-ai/products/2025-research-breakthroughs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://blog.google/innovation-and-ai/products/2025-research-breakthroughs/&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECBkQAQ",
+      "displayed_link": "https://blog.google › innovation-and-ai › products › 20...",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYR7KkyVEnStFmAceoV3h5g8.png",
+      "date": "Dec 23, 2025",
+      "snippet": "In 2025, Google made significant AI research breakthroughs with models like Gemini 3 and Gemma 3. These advancements improved AI's reasoning, ...",
+      "snippet_highlighted_words": [
+        "Google made significant AI research breakthroughs"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In 2025, Google made significant AI research breakthroughs with models like Gemini 3 and Gemma 3. These advancements improved AI's reasoning, ...",
+          "source_info_link": "https://blog.google/innovation-and-ai/products/2025-research-breakthroughs/",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYYosG5qARe0FdpOBzbTMxpadkzfSS_qchluvb0iwwFXa.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://blog.google/innovation-and-ai/products/2025-research-breakthroughs/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fproducts%2F2025-research-breakthroughs%2F",
+      "source": "blog.google"
+    },
+    {
+      "position": 3,
+      "title": "Artificial Intelligence News -- ScienceDaily",
+      "link": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sciencedaily.com/news/computers_math/artificial_intelligence/&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECCQQAQ",
+      "displayed_link": "https://www.sciencedaily.com › news › computers_math",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYSgWkuE9e7FLI9Ri6xnCFCQ.png",
+      "snippet": "Breakthrough Optical Processor Lets AI Compute at the Speed of Light. Oct. 28, 2025 — Researchers at Tsinghua University developed the Optical Feature ...",
+      "snippet_highlighted_words": [
+        "Breakthrough Optical Processor Lets AI Compute at the Speed of Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Breakthrough Optical Processor Lets AI Compute at the Speed of Light. Oct. 28, 2025 — Researchers at Tsinghua University developed the Optical Feature ...",
+          "source_info_link": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYZhrRtKquDvsJIAyrRYPKL4SI1Dmy_A8TVBynonXt64H.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sciencedaily.com/news/computers_math/artificial_intelligence/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sciencedaily.com%2Fnews%2Fcomputers_math%2Fartificial_intelligence%2F",
+      "source": "ScienceDaily"
+    },
+    {
+      "position": 4,
+      "title": "Breakthrough AI research - Google AI",
+      "link": "https://ai.google/research/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ai.google/research/&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECCUQAQ",
+      "displayed_link": "https://ai.google › research",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYWMqjrUfqgSp0AiXTNobAMI.png",
+      "snippet": "Our latest research breakthroughs ; SIMA 2: An agent that plays, reasons, and learns with you in virtual 3D worlds. November 2025 ; Quantum Echoes algorithm is a ...",
+      "snippet_highlighted_words": [
+        "SIMA 2: An agent that plays, reasons, and learns with you in virtual 3D worlds"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our latest research breakthroughs ; SIMA 2: An agent that plays, reasons, and learns with you in virtual 3D worlds. November 2025 ; Quantum Echoes algorithm is a ...",
+          "source_info_link": "https://ai.google/research/",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYTb7kJO4lhaf86dhYZecmxGNdMzGbf7xGeVKY4_lyVh7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ai.google/research/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fai.google%2Fresearch%2F",
+      "source": "ai.google"
+    },
+    {
+      "position": 5,
+      "title": "Nine Breakthroughs Made Possible by AI",
+      "link": "https://today.ucsd.edu/story/nine-breakthroughs-made-possible-by-ai",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://today.ucsd.edu/story/nine-breakthroughs-made-possible-by-ai&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECC0QAQ",
+      "displayed_link": "https://today.ucsd.edu › story › nine-breakthroughs-mad...",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYZDtfYY7Xd4zJgjFNes7wT0.jpeg",
+      "date": "Nov 21, 2025",
+      "snippet": "AI Helps Uncover Alzheimer's Trigger · AI Targets Tuberculosis · AI Peers Into the Heart · AI Sharpens Breast Cancer Treatment Plans · AI in Motion.",
+      "snippet_highlighted_words": [
+        "AI Helps Uncover Alzheimer's Trigger"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI Helps Uncover Alzheimer's Trigger · AI Targets Tuberculosis · AI Peers Into the Heart · AI Sharpens Breast Cancer Treatment Plans · AI in Motion.",
+          "source_info_link": "https://today.ucsd.edu/story/nine-breakthroughs-made-possible-by-ai",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYVWNVGHXjl3EGYh7gOcuOJ8wTsIYBbbt9j7u9IWkYJpA.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://today.ucsd.edu/story/nine-breakthroughs-made-possible-by-ai&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftoday.ucsd.edu%2Fstory%2Fnine-breakthroughs-made-possible-by-ai",
+      "source": "UC San Diego Today"
+    },
+    {
+      "position": 6,
+      "title": "Breakthrough AI Tool Identifies 25 Previously Unknown ...",
+      "link": "https://scitechdaily.com/?p=509562",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://scitechdaily.com/%3Fp%3D509562&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECCYQAQ",
+      "displayed_link": "https://scitechdaily.com › Technology",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYSw1F_-1tLbkNYZe7WoJ1oA.png",
+      "date": "3 days ago",
+      "snippet": "Scientists at the University of New Hampshire are using artificial intelligence to dramatically speed up the search for new magnetic materials.",
+      "snippet_highlighted_words": [
+        "New",
+        "artificial intelligence",
+        "new"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Scientists at the University of New Hampshire are using artificial intelligence to dramatically speed up the search for new magnetic materials.",
+          "source_info_link": "https://scitechdaily.com/?p=509562",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYftRSBb56bDZ3Pi9HNYg9MZJuIffUqANH8R9cYswTznK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://scitechdaily.com/?p=509562&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fscitechdaily.com%2F%3Fp%3D509562",
+      "source": "SciTechDaily"
+    },
+    {
+      "position": 7,
+      "title": "Projects — Google DeepMind",
+      "link": "https://deepmind.google/research/projects/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://deepmind.google/research/projects/&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECCMQAQ",
+      "displayed_link": "https://deepmind.google › research › projects",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYUoWA0atv_xHiKRLwxpU5ic.png",
+      "snippet": "New AI system designs proteins that successfully bind to target molecules, with potential for advancing drug design, disease understanding and more. Learn more.",
+      "snippet_highlighted_words": [
+        "designs proteins that successfully bind to target molecules"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "New AI system designs proteins that successfully bind to target molecules, with potential for advancing drug design, disease understanding and more. Learn more.",
+          "source_info_link": "https://deepmind.google/research/projects/",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYYf58pKxKQ4lPSLbabJZXixOjJy8CFpaTx9xRwFlqqrx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://deepmind.google/research/projects/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdeepmind.google%2Fresearch%2Fprojects%2F",
+      "source": "Google DeepMind"
+    },
+    {
+      "position": 8,
+      "title": "The Latest Breakthroughs in AI Research & Development",
+      "link": "https://helloskillio.com/the-latest-breakthroughs-in-ai-research-and-development/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://helloskillio.com/the-latest-breakthroughs-in-ai-research-and-development/&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECCIQAQ",
+      "displayed_link": "https://helloskillio.com › Blog",
+      "date": "Oct 16, 2025",
+      "snippet": "A massive breakthrough in AI research is the rise of multimodal systems that integrate multiple types of data. Tools like OpenAI's Sora, ...",
+      "snippet_highlighted_words": [
+        "rise of multimodal systems that integrate multiple types of data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A massive breakthrough in AI research is the rise of multimodal systems that integrate multiple types of data. Tools like OpenAI's Sora, ...",
+          "source_info_link": "https://helloskillio.com/the-latest-breakthroughs-in-ai-research-and-development/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://helloskillio.com/the-latest-breakthroughs-in-ai-research-and-development/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhelloskillio.com%2Fthe-latest-breakthroughs-in-ai-research-and-development%2F",
+      "source": "helloskillio.com"
+    },
+    {
+      "position": 9,
+      "title": "2025's AI-fueled scientific breakthroughs",
+      "link": "https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQFnoECCcQAQ",
+      "displayed_link": "https://www.axios.com › Axios › Technology",
+      "favicon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYQKAi2VWksF1famtFs__9UE.png",
+      "date": "Dec 31, 2025",
+      "snippet": "AI-driven scientific innovation accelerated in 2025 — fueling major progress in fields ranging from robotics to health care.",
+      "snippet_highlighted_words": [
+        "AI-driven scientific innovation accelerated in 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI-driven scientific innovation accelerated in 2025 — fueling major progress in fields ranging from robotics to health care.",
+          "source_info_link": "https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs",
+          "icon": "https://serpapi.com/searches/698cd57e9df9ddb163160a69/images/U2CWWD14UQvFgd2CuU3FYXoBiNQa1DXuEzs3HXZLo4cATIBOe2goZ0ARAr9tnyCG.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.axios.com/2025/12/31/2025-ai-scientific-breakthroughs&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.axios.com%2F2025%2F12%2F31%2F2025-ai-scientific-breakthroughs",
+      "source": "Axios"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "AI breakthrough News",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=AI+breakthrough+News&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+breakthrough+News"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest AI technology news",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Latest+AI+technology+news&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+AI+technology+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest AI breakthroughs",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Latest+AI+breakthroughs&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+AI+breakthroughs"
+    },
+    {
+      "block_position": 1,
+      "query": "AI research news",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=AI+research+news&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+research+news"
+    },
+    {
+      "block_position": 1,
+      "query": "New AI technology ChatGPT",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=New+AI+technology+ChatGPT&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=New+AI+technology+ChatGPT"
+    },
+    {
+      "block_position": 1,
+      "query": "AI news today live",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=AI+news+today+live&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+news+today+live"
+    },
+    {
+      "block_position": 1,
+      "query": "Future of AI news",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=Future+of+AI+news&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Future+of+AI+news"
+    },
+    {
+      "block_position": 1,
+      "query": "AI breakthroughs in medicine",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&q=AI+breakthroughs+in+medicine&sa=X&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+breakthroughs+in+medicine"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=10&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8NMDegQICBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=10&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAE",
+      "3": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=20&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAG",
+      "4": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=30&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAI",
+      "5": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=40&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAK",
+      "6": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=50&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAM",
+      "7": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=60&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAO",
+      "8": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=70&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAQ",
+      "9": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=80&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAS",
+      "10": "https://www.google.com/search?q=Recent+AI+research+breakthrough&sca_esv=e8bb71c9cc7ce2dd&ei=g9WMacjkEM-91sQP5_7ayA4&start=90&sa=N&sstk=Af77f_cnHlV86S-2C2tPi2b54C_Esy9eGRTOD19kPjOGifBEh4PexvClS7EX1if-6fKQf4v8d5iTKdhW_HDP-UhyP_g0tn1UqL-VzQ&ved=2ahUKEwiIssmnk9KSAxXPnpUCHWe_FukQ8tMDegQICBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+AI+research+breakthrough&start=90"
+    }
+  }
+}

@@ -1,0 +1,1439 @@
+{
+  "search_metadata": {
+    "id": "698cd2ecf9c5e9c11800685a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/xaoq4g2-EIip0cM1G7RhlA/698cd2ecf9c5e9c11800685a.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/xaoq4g2-EIip0cM1G7RhlA/698cd2ecf9c5e9c11800685a.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:16 UTC",
+    "processed_at": "2026-02-11 19:05:16 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Adidas&oq=official+website+of+Adidas&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/xaoq4g2-EIip0cM1G7RhlA/698cd2ecf9c5e9c11800685a.html",
+    "total_time_taken": 2.67
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Adidas",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Adidas",
+    "total_results": 49100000,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSegWGvWKXPZdelEThUwJnqqxyA6s_8jYQrE6xujALUdnaKdTo3UvlyUG_fQ1-3oCpR-z5lbtWUCr6G2huigV7BujSE249eG_ih7KmxegfJ3-YMSBM5CrZV",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Women's Originals Handball Spezial",
+      "rating": 4.7,
+      "reviews": 1200,
+      "price": "$110.00",
+      "extracted_price": 110.0,
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjMzMTk5OTYwNTQzMTQxNTYyNCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE1MzMzMjM4MjgyMjQ3NTQzMzE4IiwiaW1hZ2VEb2NpZCI6IjEyMTMzMjAyODYyODAyOTAwNTA0IiwicmRzIjoiUENfMTkzNDczNzMxMDUyNDk0ODMxNXxQUk9EX1BDXzE5MzQ3MzczMTA1MjQ5NDgzMTUiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIxOTM0NzM3MzEwNTI0OTQ4MzE1IiwibWlkIjoiIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjMzMTk5OTYwNTQzMTQxNTYyNCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE1MzMzMjM4MjgyMjQ3NTQzMzE4IiwiaW1hZ2VEb2NpZCI6IjEyMTMzMjAyODYyODAyOTAwNTA0IiwicmRzIjoiUENfMTkzNDczNzMxMDUyNDk0ODMxNXxQUk9EX1BDXzE5MzQ3MzczMTA1MjQ5NDgzMTUiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIxOTM0NzM3MzEwNTI0OTQ4MzE1IiwibWlkIjoiIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRNepHOQqTG82xYPhPmJpFe-V5almwSYCiDUqf9npS0BFr-tPIS3S-5TQsa7EOcEib8rpBPkyowq5TRP0rT6BpsgRFSZ1BFuyoi94_wn0Y85XxsMoiie-Jt",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Training Spezial",
+      "rating": 4.7,
+      "reviews": 266,
+      "price": "$84.00",
+      "extracted_price": 84.0,
+      "original_price": "$120",
+      "extracted_original_price": 120,
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTM1NjIxMTgyMjg2NTY4NDYwMzYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0Mzk0NDM5MDk1NjQyMTY2MTc4IiwiaW1hZ2VEb2NpZCI6IjE3ODE1OTQ3NzIxNDk2Mzk4MDU4IiwicmRzIjoiUENfNjA3OTkzODEyOTc1ODg3MzM0MnxQUk9EX1BDXzYwNzk5MzgxMjk3NTg4NzMzNDIiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiI2MDc5OTM4MTI5NzU4ODczMzQyIiwibWlkIjoiNTc2NDYyNTMwMDYwNzM4Nzc0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTM1NjIxMTgyMjg2NTY4NDYwMzYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0Mzk0NDM5MDk1NjQyMTY2MTc4IiwiaW1hZ2VEb2NpZCI6IjE3ODE1OTQ3NzIxNDk2Mzk4MDU4IiwicmRzIjoiUENfNjA3OTkzODEyOTc1ODg3MzM0MnxQUk9EX1BDXzYwNzk5MzgxMjk3NTg4NzMzNDIiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiI2MDc5OTM4MTI5NzU4ODczMzQyIiwibWlkIjoiNTc2NDYyNTMwMDYwNzM4Nzc0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSOZFLLjOxTO7zstAsWDUSHH88ruhLDXv5-TPcPd81VKTozr0m-Oa5DpOrcV0_v2mEYai034kfxw1LqBDaVKEMrfmLtkXNZo_hHuFNsNq4",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Women's Samba OG Shoes",
+      "rating": 4.6,
+      "reviews": 1900,
+      "price": "$100.00",
+      "extracted_price": 100.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjc2MjYyMDcxNDIxOTMxMjUyNiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE1MTUyMTE0MTc2NzI3NjQzNTc0IiwiaW1hZ2VEb2NpZCI6IjExOTQzODk3NDMzMTE1MjU1MjU2IiwicmRzIjoiUENfMTc0MDc3MzY0MDYxNDY2MTE1ODR8UFJPRF9QQ18xNzQwNzczNjQwNjE0NjYxMTU4NCIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjE3NDA3NzM2NDA2MTQ2NjExNTg0IiwibWlkIjoiNTc2NDYyODI4NDQ0MTUzMDcxIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMjc2MjYyMDcxNDIxOTMxMjUyNiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE1MTUyMTE0MTc2NzI3NjQzNTc0IiwiaW1hZ2VEb2NpZCI6IjExOTQzODk3NDMzMTE1MjU1MjU2IiwicmRzIjoiUENfMTc0MDc3MzY0MDYxNDY2MTE1ODR8UFJPRF9QQ18xNzQwNzczNjQwNjE0NjYxMTU4NCIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjE3NDA3NzM2NDA2MTQ2NjExNTg0IiwibWlkIjoiNTc2NDYyODI4NDQ0MTUzMDcxIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQOSyt_iMnzFMmayfmcmoB2UJqgYv2vyVQO7O9JFtrPDGfKHbjNhLCtrWPZwq4stRHUPfsLGbxyA1dKrkVoNshrKjWN9w0UAvYGczlznbI",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Women's Samba OG Shoes Black",
+      "rating": 4.6,
+      "reviews": 1700,
+      "price": "$100.00",
+      "extracted_price": 100.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjQxMDY3NzkzMzA2MzM0MDYwNyIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjcxMzc5NzQ5NDE0ODM0NDI1NDgiLCJpbWFnZURvY2lkIjoiMTE1ODQ1MjA3MjAwNDUxMjE0MDkiLCJyZHMiOiJQQ18xMzk1Mzk4MzYzMzQ2Mjk3NjkxM3xQUk9EX1BDXzEzOTUzOTgzNjMzNDYyOTc2OTEzIiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiMTM5NTM5ODM2MzM0NjI5NzY5MTMiLCJtaWQiOiI1NzY0NjI1NDI4Njg3MjA3NjEiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNjQxMDY3NzkzMzA2MzM0MDYwNyIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjcxMzc5NzQ5NDE0ODM0NDI1NDgiLCJpbWFnZURvY2lkIjoiMTE1ODQ1MjA3MjAwNDUxMjE0MDkiLCJyZHMiOiJQQ18xMzk1Mzk4MzYzMzQ2Mjk3NjkxM3xQUk9EX1BDXzEzOTUzOTgzNjMzNDYyOTc2OTEzIiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiMTM5NTM5ODM2MzM0NjI5NzY5MTMiLCJtaWQiOiI1NzY0NjI1NDI4Njg3MjA3NjEiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRHqmHsiujA740azv6_Qy55KdZIauV1xfIlrZU8BPrXO4orWHpw5meu7dYfn4VKG702quHJLzcjfqUYwBBGjMaquxwW-I80AtDSCk5QQX8",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Men's Samba OG",
+      "rating": 4.7,
+      "reviews": 1400,
+      "price": "$100.00",
+      "extracted_price": 100.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTQxNTUzMTkzMTQ5ODUzNzM1OCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEzNjQ4MjgwODQ5NzQyNTkwNzE0IiwiaW1hZ2VEb2NpZCI6IjkxOTYxMzU4NTY1MjE1NjMwNTAiLCJyZHMiOiJQQ18xMjk2MjYzNDY0NzM2MDU4NjY5NXxQUk9EX1BDXzEyOTYyNjM0NjQ3MzYwNTg2Njk1IiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiMzA0ODUyMjkyNjk1MzU3MTc3NSIsIm1pZCI6IjU3NjQ2Mjg3OTMyMTI3OTU3MyIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTQxNTUzMTkzMTQ5ODUzNzM1OCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEzNjQ4MjgwODQ5NzQyNTkwNzE0IiwiaW1hZ2VEb2NpZCI6IjkxOTYxMzU4NTY1MjE1NjMwNTAiLCJyZHMiOiJQQ18xMjk2MjYzNDY0NzM2MDU4NjY5NXxQUk9EX1BDXzEyOTYyNjM0NjQ3MzYwNTg2Njk1IiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiMzA0ODUyMjkyNjk1MzU3MTc3NSIsIm1pZCI6IjU3NjQ2Mjg3OTMyMTI3OTU3MyIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQkdjsRvbA8b-2UpdnkOVXoZu20I1i-IXFLyollNLpQG_gjAueW0auyrbdWWZTa6wHCIlD0MGZ5WdM_ojaVeKOXqkO5BFrxqM8zGXQCaS_E",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Women's Handball Spezial",
+      "rating": 4.8,
+      "reviews": 17000,
+      "price": "$110.00",
+      "extracted_price": 110.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc5NDQyMTM0Mzc0MzQ2MTIyNzUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjMyNzIyNjExNzA4MjQ4OTU4MSIsImltYWdlRG9jaWQiOiIyNjM1NTg3MDAyODI0MDg0OTI1IiwicmRzIjoiUENfMjA0Mjg3MTQ3MDE1NzM5Mzc4MHxQUk9EX1BDXzIwNDI4NzE0NzAxNTczOTM3ODAiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIyMDQyODcxNDcwMTU3MzkzNzgwIiwibWlkIjoiNTc2NDYyODQzMjAwMTcwNDA2IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc5NDQyMTM0Mzc0MzQ2MTIyNzUiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjMyNzIyNjExNzA4MjQ4OTU4MSIsImltYWdlRG9jaWQiOiIyNjM1NTg3MDAyODI0MDg0OTI1IiwicmRzIjoiUENfMjA0Mjg3MTQ3MDE1NzM5Mzc4MHxQUk9EX1BDXzIwNDI4NzE0NzAxNTczOTM3ODAiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIyMDQyODcxNDcwMTU3MzkzNzgwIiwibWlkIjoiNTc2NDYyODQzMjAwMTcwNDA2IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSTp563Hmtj_L7EwjXgOYaYxBBbTnfyzyxPSb3QjxywIt8Gdal7-yYSx-2r382IMn0rntPJCcryOpiHIPOmuCEQo8nzxwudN33FTpq3nRmGM7I-vgoHSRAD",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Women's Samba OG",
+      "rating": 4.8,
+      "reviews": 4200,
+      "price": "$100.00",
+      "extracted_price": 100.0,
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTM0Mzk1ODYwMTAwMzE3MjI4OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjExMDgwMDUyNzA4NTM3Mjc1MjgxIiwiaW1hZ2VEb2NpZCI6IjcxMTc4Njk5MDU2NTY4Nzk0MjYiLCJyZHMiOiJQQ185NDI2Nzg3NjA5NDE5ODQ3ODE4fFBST0RfUENfOTQyNjc4NzYwOTQxOTg0NzgxOCIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6Ijk0MjY3ODc2MDk0MTk4NDc4MTgiLCJtaWQiOiI1NzY0NjI1NDI4NzkzNjE1MjUiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTM0Mzk1ODYwMTAwMzE3MjI4OSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjExMDgwMDUyNzA4NTM3Mjc1MjgxIiwiaW1hZ2VEb2NpZCI6IjcxMTc4Njk5MDU2NTY4Nzk0MjYiLCJyZHMiOiJQQ185NDI2Nzg3NjA5NDE5ODQ3ODE4fFBST0RfUENfOTQyNjc4NzYwOTQxOTg0NzgxOCIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6Ijk0MjY3ODc2MDk0MTk4NDc4MTgiLCJtaWQiOiI1NzY0NjI1NDI4NzkzNjE1MjUiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS_B24XguUZjdUvGqih_Q7kwlAEnRkvKKyEWBQeYZwx-k3yuffDuubwgMw75ccqOpqI669X6TEGiiSklfDfWW9h-_nPxdURr6Ea3Bf014il",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "Adidas Women's Samba OG",
+      "rating": 4.8,
+      "reviews": 4800,
+      "price": "$100.00",
+      "extracted_price": 100.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTAwNjQ5MzA1OTYyMzc4MjIwOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE3NDQ4NDYxMTAwNTE3OTU0MDE2IiwiaW1hZ2VEb2NpZCI6IjE1NTEyODU4ODgyMTM4MzM0MjM2IiwicmRzIjoiUENfMTc0Mzc4OTc5OTI5MjI5Mjg5NHxQUk9EX1BDXzE3NDM3ODk3OTkyOTIyOTI4OTQiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIxMjUwNzUxOTI5MDgwNDU2NDM2NiIsIm1pZCI6IjU3NjQ2Mjg3OTkxMzY4NDE3NiIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTAwNjQ5MzA1OTYyMzc4MjIwOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE3NDQ4NDYxMTAwNTE3OTU0MDE2IiwiaW1hZ2VEb2NpZCI6IjE1NTEyODU4ODgyMTM4MzM0MjM2IiwicmRzIjoiUENfMTc0Mzc4OTc5OTI5MjI5Mjg5NHxQUk9EX1BDXzE3NDM3ODk3OTkyOTIyOTI4OTQiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIxMjUwNzUxOTI5MDgwNDU2NDM2NiIsIm1pZCI6IjU3NjQ2Mjg3OTkxMzY4NDE3NiIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS-cFYao7mKJN8fHtobE7KqdLsBO79Eswrz1tlqGHi1Q_ChHuB8xiTxSN2l5e1yR4B2B-5HxpeTkKwBSL55fF2i1CDka88ojNqvNU7Rjts",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "Adidas Samba ADV",
+      "rating": 4.7,
+      "reviews": 2000,
+      "price": "$100.00",
+      "extracted_price": 100.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTcxMDY1NjQ5MjY5OTc3MTA0NTMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI5MDU2MTg3ODQwNjEyMTAyMzA1IiwiaW1hZ2VEb2NpZCI6IjEyNDY3MzA2NzU1MDU0NzQ1ODAyIiwicmRzIjoiUENfMTEwMTgyMDA0MDEzMjM5MjEyODZ8UFJPRF9QQ18xMTAxODIwMDQwMTMyMzkyMTI4NiIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjExMDE4MjAwNDAxMzIzOTIxMjg2IiwibWlkIjoiNTc2NDYyODc2NTg3NzczMTU0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTcxMDY1NjQ5MjY5OTc3MTA0NTMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI5MDU2MTg3ODQwNjEyMTAyMzA1IiwiaW1hZ2VEb2NpZCI6IjEyNDY3MzA2NzU1MDU0NzQ1ODAyIiwicmRzIjoiUENfMTEwMTgyMDA0MDEzMjM5MjEyODZ8UFJPRF9QQ18xMTAxODIwMDQwMTMyMzkyMTI4NiIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjExMDE4MjAwNDAxMzIzOTIxMjg2IiwibWlkIjoiNTc2NDYyODc2NTg3NzczMTU0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSp-mb7PkVkq5YVfLKSVXReQNt6DYfJgGoj5mKqXDuqUJiIIdxjd8_wNhB-M2LDxrBZp_NuMfIle8T6MHWoIiRJvPJIRuVQYGldLF-YRk4",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Men's Gazelle Indoor",
+      "rating": 4.7,
+      "reviews": 7700,
+      "price": "$120.00",
+      "extracted_price": 120.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc1MDA3MjA2NTU3NTYwMzg4MzgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDMzNjQ3MTg5NDY4OTU0NTA5IiwiaW1hZ2VEb2NpZCI6IjM3MzU4MzcyNTY0NDAxOTc0MyIsInJkcyI6IlBDXzU2NDY1NzU0ODI4ODExMjE5MjV8UFJPRF9QQ181NjQ2NTc1NDgyODgxMTIxOTI1IiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiNTY0NjU3NTQ4Mjg4MTEyMTkyNSIsIm1pZCI6IjU3NjQ2MjUzNjU3MzY5NDcyOCIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc1MDA3MjA2NTU3NTYwMzg4MzgiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDMzNjQ3MTg5NDY4OTU0NTA5IiwiaW1hZ2VEb2NpZCI6IjM3MzU4MzcyNTY0NDAxOTc0MyIsInJkcyI6IlBDXzU2NDY1NzU0ODI4ODExMjE5MjV8UFJPRF9QQ181NjQ2NTc1NDgyODgxMTIxOTI1IiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiNTY0NjU3NTQ4Mjg4MTEyMTkyNSIsIm1pZCI6IjU3NjQ2MjUzNjU3MzY5NDcyOCIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSPnCoo0nKqLayVsYrZTKdEwefWU4vqFy_IeGxcYUsYgvRNq4aA3X_LjcO8sG_I2ISYPFWk-5jCObF6P9vUiV1KGPxiszNTvKP3DXZn8eND",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Women's Sambae",
+      "rating": 4.7,
+      "reviews": 5700,
+      "price": "$110.00",
+      "extracted_price": 110.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU4MDE4MzQ3ODkxNTMyOTA4ODMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzMzNDY1NzU5MDQ2MTExNTgzOCIsImltYWdlRG9jaWQiOiIxNDc0NTgwNzEzMTQ5NjI0MzA4MSIsInJkcyI6IlBDXzE2NzE2NTk5MDUyMDIxMTE4MDMyfFBST0RfUENfMTY3MTY1OTkwNTIwMjExMTgwMzIiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIxNjcxNjU5OTA1MjAyMTExODAzMiIsIm1pZCI6IjU3NjQ2MjkwMDg3MjQ1NjM2MSIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU4MDE4MzQ3ODkxNTMyOTA4ODMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzMzNDY1NzU5MDQ2MTExNTgzOCIsImltYWdlRG9jaWQiOiIxNDc0NTgwNzEzMTQ5NjI0MzA4MSIsInJkcyI6IlBDXzE2NzE2NTk5MDUyMDIxMTE4MDMyfFBST0RfUENfMTY3MTY1OTkwNTIwMjExMTgwMzIiLCJxdWVyeSI6Im9mZmljaWFsK3dlYnNpdGUrb2YrQWRpZGFzIiwiZ3BjaWQiOiIxNjcxNjU5OTA1MjAyMTExODAzMiIsIm1pZCI6IjU3NjQ2MjkwMDg3MjQ1NjM2MSIsInB2dCI6ImEiLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS4FrNUlNQk1pWN8WhlXKBEjMJH9I9VJ_ZTKIgeIRzeDaf0eqGHAy9Q1_Rl9Z03iQ7aIxgD8jclxWEwj3DlH2FhJPIbF2V42RWg4d8fKuF6",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Men's Adizero Evo SL",
+      "rating": 4.8,
+      "reviews": 13000,
+      "price": "$150.00",
+      "extracted_price": 150.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI1NDYwOTE1MzUxOTU4NTI3NTEiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0MDQ3NzEyNjIxNzAwMjU0OTIwIiwiaW1hZ2VEb2NpZCI6IjE0MDAxNTAxNTk3NTUzMDc1ODcyIiwicmRzIjoiUENfMTE1NTk3MTY5MDgzMzQyMzM5OTF8UFJPRF9QQ18xMTU1OTcxNjkwODMzNDIzMzk5MSIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjExNTU5NzE2OTA4MzM0MjMzOTkxIiwibWlkIjoiNTc2NDYyNTAyMzQ0MDQ3OTUxIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTI1NDYwOTE1MzUxOTU4NTI3NTEiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0MDQ3NzEyNjIxNzAwMjU0OTIwIiwiaW1hZ2VEb2NpZCI6IjE0MDAxNTAxNTk3NTUzMDc1ODcyIiwicmRzIjoiUENfMTE1NTk3MTY5MDgzMzQyMzM5OTF8UFJPRF9QQ18xMTU1OTcxNjkwODMzNDIzMzk5MSIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjExNTU5NzE2OTA4MzM0MjMzOTkxIiwibWlkIjoiNTc2NDYyNTAyMzQ0MDQ3OTUxIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcThU73Z89G5tkSd3TBys417-UmjAm7hq6mD-z7n3MnY2Tw743UsitTyOQ7LhW4eoV0yuG4kCP9Oy48whZbyofHvwGWsuf-7G_rKauw3wKHp",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Men's Ultraboost 1.0",
+      "rating": 4.6,
+      "reviews": 13000,
+      "price": "$180.00",
+      "extracted_price": 180.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc1MjI2Nzc5MzY4NDkzMjg5MjkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDU0NjQ0Mzc3NzY5Nzc1NjQ5NCIsImltYWdlRG9jaWQiOiIxMzg4NTY0MjY5MDIzNzMzNzE2IiwicmRzIjoiUENfMTc2MDA4NDA5NzI3MTIzNDY2ODZ8UFJPRF9QQ18xNzYwMDg0MDk3MjcxMjM0NjY4NiIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjE3NjAwODQwOTcyNzEyMzQ2Njg2IiwibWlkIjoiNTc2NDYyNTM2MzAyNDc4NjU0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTc1MjI2Nzc5MzY4NDkzMjg5MjkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDU0NjQ0Mzc3NzY5Nzc1NjQ5NCIsImltYWdlRG9jaWQiOiIxMzg4NTY0MjY5MDIzNzMzNzE2IiwicmRzIjoiUENfMTc2MDA4NDA5NzI3MTIzNDY2ODZ8UFJPRF9QQ18xNzYwMDg0MDk3MjcxMjM0NjY4NiIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjE3NjAwODQwOTcyNzEyMzQ2Njg2IiwibWlkIjoiNTc2NDYyNTM2MzAyNDc4NjU0IiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSZKbeunCqKjQs-_epr8byBYNplITjOLZVRXO5yn_t8Com4rmXNgn7asfia683T1AySHOteDGxbn5PPwtTpLbnmZ3lJ_moyx8SjbszxN_fh",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "adidas Women's Handball Spezial W",
+      "rating": 4.8,
+      "reviews": 17000,
+      "price": "$110.00",
+      "extracted_price": 110.0,
+      "extensions": [
+        "360"
+      ],
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU1Mzk2NDc3NzY5MzAwODcyMzEiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI1NDA2MzAyNjI3ODU1NDA3NjM1IiwiaW1hZ2VEb2NpZCI6IjczNDA2Njg4MTk1ODcyNzU3NTYiLCJyZHMiOiJQQ181NzM2MTE5MzI2NDYyODkzNDY0fFBST0RfUENfNTczNjExOTMyNjQ2Mjg5MzQ2NCIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjEwMzczNTA4MzQyMjcwNTkzOTkwIiwibWlkIjoiIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU1Mzk2NDc3NzY5MzAwODcyMzEiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI1NDA2MzAyNjI3ODU1NDA3NjM1IiwiaW1hZ2VEb2NpZCI6IjczNDA2Njg4MTk1ODcyNzU3NTYiLCJyZHMiOiJQQ181NzM2MTE5MzI2NDYyODkzNDY0fFBST0RfUENfNTczNjExOTMyNjQ2Mjg5MzQ2NCIsInF1ZXJ5Ijoib2ZmaWNpYWwrd2Vic2l0ZStvZitBZGlkYXMiLCJncGNpZCI6IjEwMzczNTA4MzQyMjcwNTkzOTkwIiwibWlkIjoiIiwicHZ0IjoiYSIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR2MzTxr0UcCLijPBCTaVtGL8XLWAr4Iq1Mh93X4oqKtHAFV5DZunGubs6nlADUtvwIz395yqYT5RwamILhM3KLOhwfOXWiF3FjQCAa7i2uGfmibKzVObwW",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRpmemxcpbe5IHToZZCxbFWmmQKQ9wQTQkAZ-4Z677k2eiteKoEkfvlvE2hj6OoncBuwkgJxnonvIJz6BNhCpmy3So1oSFs",
+      "source": "adidas",
+      "title": "Women's adidas Samba OG Shoes",
+      "rating": 4.6,
+      "reviews": 1700,
+      "price": "$110.00",
+      "extracted_price": 110.0,
+      "immersive_product_page_token": "eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQ2MzAxNDA5MDAxNzcyMjEwMjMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIzODcyMDkzMDE1ODU5MDk5NzEiLCJpbWFnZURvY2lkIjoiMTcyMjI5NDUxMzQyNjg5MDI0ODUiLCJyZHMiOiJQQ18xNDAwNzUxMjA4MjY2NTg4ODY5MXxQUk9EX1BDXzE0MDA3NTEyMDgyNjY1ODg4NjkxIiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiMTQwMDc1MTIwODI2NjU4ODg2OTEiLCJtaWQiOiI1NzY0NjI1NDI2Mjg3NzMxNzIiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6Ijd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQ2MzAxNDA5MDAxNzcyMjEwMjMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIzODcyMDkzMDE1ODU5MDk5NzEiLCJpbWFnZURvY2lkIjoiMTcyMjI5NDUxMzQyNjg5MDI0ODUiLCJyZHMiOiJQQ18xNDAwNzUxMjA4MjY2NTg4ODY5MXxQUk9EX1BDXzE0MDA3NTEyMDgyNjY1ODg4NjkxIiwicXVlcnkiOiJvZmZpY2lhbCt3ZWJzaXRlK29mK0FkaWRhcyIsImdwY2lkIjoiMTQwMDc1MTIwODI2NjU4ODg2OTEiLCJtaWQiOiI1NzY0NjI1NDI2Mjg3NzMxNzIiLCJwdnQiOiJhIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How to verify if Adidas is original?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "To check Adidas authenticity, inspect the label for a unique serial number on the left shoe that differs from the right, check for crisp printing and correct font spacing on tags, examine the logo for quality and embossing (not just a sticker), look for precise stitching and consistent material quality (like brighter suede on Sambas), and ensure the barcode is correct (not white on soles). Buying from official Adidas channels is the best way to guarantee authenticity, but detailed physical inspection is key for other purchases.",
+          "snippet_highlighted_words": [
+            "inspect the label for a unique serial number on the left shoe that differs from the right, check for crisp printing and correct font spacing on tags, examine the logo for quality and embossing (not just a sticker), look for precise stitching and consistent material quality (like brighter suede on Sambas), and ensure the barcode is correct (not white on soles)"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Checks for Shoes & Apparel"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Serial Number:",
+              "snippet": "Authentic shoes have a unique code on the inside tag for the left shoe and a different one for the right; fakes often have matching codes or none at all.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Tags & Labels:",
+              "snippet": "Look for sharp, clear printing, correct font spacing, and readable QR codes. Blurry or misaligned text is a red flag.",
+              "reference_indexes": [
+                5,
+                8
+              ]
+            },
+            {
+              "title": "Logo:",
+              "snippet": "Genuine logos are embossed or stitched with precision, not just cheap stickers that fade quickly.",
+              "reference_indexes": [
+                1,
+                8,
+                9
+              ]
+            },
+            {
+              "title": "Stitching & Seams:",
+              "snippet": "Expect precise, even stitching and well-defined shapes. Irregular seams suggest a counterfeit.",
+              "reference_indexes": [
+                5,
+                8
+              ]
+            },
+            {
+              "title": "Material Quality:",
+              "snippet": "Suede on authentic shoes (like Sambas) is often brighter and crisper; fake versions may use darker, lower-quality materials.",
+              "reference_indexes": [
+                5,
+                6
+              ]
+            },
+            {
+              "title": "Barcode:",
+              "snippet": "On some shoes, a black barcode on the sole is authentic; a white barcode can indicate a fake.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "General Tips"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Source:",
+              "snippet": "Buy directly from Adidas's official store, their CONFIRMED app, or authorized retailers to minimize risk.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "title": "Online Sellers:",
+              "snippet": "Be wary of flea markets, street vendors, and less reputable online sellers.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Smell:",
+              "snippet": "Sometimes, authentic sneakers have a distinct smell compared to fakes.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "title": "Use Experts:",
+              "snippet": "Apps like LegitApp use AI and human experts to help verify authenticity for a fee.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA82_eCSrNXJJpOKSfrtL-mj3mhKqthYsQKOu5ONVc6Q&s",
+      "references": [
+        {
+          "title": "How Do I Know If My Product Is Authentic | adidas US",
+          "link": "https://www.adidas.com/us/help/us-products/how-do-i-know-if-my-product-is-authentic#:~:text=Buying%20your%20products%20from%20our,be%20fake%20are%20greatly%20increased.",
+          "snippet": "Buying your products from our Online shop or official retailers is the best way to make sure they will be authentic. If you buy th...",
+          "source": "adidas US",
+          "index": 0
+        },
+        {
+          "title": "Easy Ways to Check if Your Adidas Shoes Are Authentic - En.tempo.co",
+          "link": "https://en.tempo.co/read/1913731/easy-ways-to-check-if-your-adidas-shoes-are-authentic#:~:text=1.,on%20products%20using%20German%20codes.",
+          "snippet": "Sep 8, 2024 — 1. Check the serial number. One of the easiest ways to check if your Adidas shoes are authentic is to check the shoes'",
+          "source": "Tempo.co English",
+          "index": 1
+        },
+        {
+          "title": "WELCOME TO CONFIRMED - Adidas",
+          "link": "https://www.adidas.com/us/blog/830402-welcome-to-confirmed#:~:text=Fair%20and%20Secure%20Releases,%2Dthe%2Dart%20digital%20security.",
+          "snippet": "Fair and Secure Releases CONFIRMED was built to bring you the fairest way to cop. Each release offers a fast, honest, and secure w...",
+          "source": "adidas US",
+          "index": 2
+        },
+        {
+          "title": "Authenticate Adidas - Authentication Service | LegitApp | Your Trusted ...",
+          "link": "https://legitapp.com/what-we-authenticate/adidas#:~:text=Authenticate%20Adidas%20Products,Adidas%20products%20step%20by%20step.",
+          "snippet": "Sep 26, 2024 — Authenticate Adidas Products. Whether you are looking to resell or purchase a pre-loved item from Adidas, we can help ...",
+          "source": "LegitApp",
+          "index": 3
+        },
+        {
+          "title": "How to Legit Check Adidas Sneakers with LegitApp Authentication | Step ...",
+          "link": "https://www.youtube.com/watch?t=69&v=-uzuzEKhMY8",
+          "snippet": "Sep 15, 2024 — use your phone's flashlight to check out the inside sewing and insole cardboard. and don't miss that inside label fina...",
+          "source": "YouTube · LegitApp Authentication",
+          "index": 4
+        },
+        {
+          "title": "HOW TO SPOT A FAKE PAIR OF ADIDAS SAMBAS | REALLY SIMPLE!",
+          "link": "https://www.youtube.com/watch?t=25&v=wkhu3HhL9n0",
+          "snippet": "Aug 16, 2025 — Samba. so without further ado be sure to like and share for that YouTube algorithm as well as subscribe. any support w...",
+          "source": "YouTube · SHOW ME",
+          "index": 5
+        },
+        {
+          "title": "HOW TO SPOT FAKE ADIDAS SAMBAS | QUICK TUTORIAL ...",
+          "link": "https://www.youtube.com/shorts/lacLIRvH5ww",
+          "snippet": "Oct 11, 2025 — how to spot a fake pair of Adidas Sambas sizing tag so these are getting a lot better with that these sneakers are goi...",
+          "source": "YouTube · SHOW ME",
+          "index": 6
+        },
+        {
+          "title": "Are your Adidas shoes fake? 5 ways to find out - Times of India",
+          "link": "https://timesofindia.indiatimes.com/life-style/fashion/style-guide/are-your-adidas-shoes-fake-5-ways-to-find-out/photostory/109562518.cms#:~:text=Serial%20number%20on%20the%20tag,your%20product%20being%20a%20fake.",
+          "snippet": "Apr 27, 2024 — Serial number on the tag Look for the tag on the product which will have the size and other product information mainly...",
+          "source": "Times of India",
+          "index": 7
+        },
+        {
+          "title": "How to recognize adidas Campus 00s replicas: A complete guide",
+          "link": "https://solemarket.cz/en/pages/how-to-recognize-adidas-campus-00s-replicas-complete-guide",
+          "snippet": "Here are the main signs to distinguish fake adidas Campus sneakers from the originals. * Check the size label. One of the first w...",
+          "source": "Solemarket",
+          "index": 8
+        },
+        {
+          "title": "6 Tips On Identifying Fake Adidas Products - Catwalk Yourself",
+          "link": "https://www.catwalkyourself.com/fashion-news/6-tips-on-identifying-fake-adidas-products/#:~:text=Inspect%20the%20logo%20of%20your,quickly%2C%20unlike%20the%20other%20products.",
+          "snippet": "Inspect the logo of your product The logo of your Adidas product is one thing that can quickly inform you if the one you have boug...",
+          "source": "Catwalk Yourself",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJIb3cgdG8gdmVyaWZ5IGlmIEFkaWRhcyBpcyBvcmlnaW5hbD8iLCJsayI6IkdpTm9iM2NnZEc4Z2RtVnlhV1o1SUdsbUlHRmthV1JoY3lCcGN5QnZjbWxuYVc1aGJBIiwiYnMiOiJjMjJPdXdyQ1FCQkZzZDNLVGcwcTF4YzJWbHZhQkRzRkJhMnN4MlNUSFVoMnhDeUdfTGUxU05DQXIzYnU0Y3hST3pWZFN3a3Z1Sm9MSnhVNHdTcm1tQXB3QWJsd3lvNnlVTS1DaWYzbTZJZFRXelUtMmdvUnVibkhCcW54RU5jSVMzTXEySnV3ZTlfcVNUQXFueUE4dUFIcEExUUh0VGhhOHZVSGJ3MGtTVGhpeWhCSmZpWlh3VkZlWDFfLXNIdmI2MkhRZjBuLTBtcXBCblZnTEUyVXBhdUJMd1dacEZLRXVoZDA2akI2V19WemE3Y2UiLCJpZCI6ImZjXzd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJIb3cgdG8gdmVyaWZ5IGlmIEFkaWRhcyBpcyBvcmlnaW5hbD8iLCJsayI6IkdpTm9iM2NnZEc4Z2RtVnlhV1o1SUdsbUlHRmthV1JoY3lCcGN5QnZjbWxuYVc1aGJBIiwiYnMiOiJjMjJPdXdyQ1FCQkZzZDNLVGcwcTF4YzJWbHZhQkRzRkJhMnN4MlNUSFVoMnhDeUdfTGUxU05DQXIzYnU0Y3hST3pWZFN3a3Z1Sm9MSnhVNHdTcm1tQXB3QWJsd3lvNnlVTS1DaWYzbTZJZFRXelUtMmdvUnVibkhCcW54RU5jSVMzTXEySnV3ZTlfcVNUQXFueUE4dUFIcEExUUh0VGhhOHZVSGJ3MGtTVGhpeWhCSmZpWlh3VkZlWDFfLXNIdmI2MkhRZjBuLTBtcXBCblZnTEUyVXBhdUJMd1dacEZLRXVoZDA2akI2V19WemE3Y2UiLCJpZCI6ImZjXzd0S01hZHZ0R0xDMXF0c1B5dG0ybVEwXzEifQ%3D%3D"
+    },
+    {
+      "question": "Why can't I get on Adidas website?",
+      "type": "featured_snippet",
+      "snippet": "Probably the server is overloaded, down or unreachable because of a network problem, outage or a website maintenance is in progress... Is Adidas.com down for you right now? Submit your comments about Adidas.com service status or report an issue below to let others know that they aren't the only ones having trouble.",
+      "title": "Is Adidas Down Right Now?",
+      "link": "https://www.isitdownrightnow.com/adidas.com.html#:~:text=Probably%20the%20server%20is%20overloaded,maintenance%20is%20in%20progress...&text=Is%20Adidas.com%20down%20for,the%20only%20ones%20having%20trouble.",
+      "displayed_link": "https://www.isitdownrightnow.com › adidas.com.html",
+      "source_logo": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/VeDVAbaFyzha_bW8_-xycRYrezKs_AXniaFmS5mJhq0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJXaHkgY2FuJ3QgSSBnZXQgb24gQWRpZGFzIHdlYnNpdGU/IiwibGsiOiJHaUYzYUhrZ1kyRnVJSFFnYVNCblpYUWdiMjRnWVdScFpHRnpJSGRsWW5OcGRHVSIsImJzIjoiYzIyT3V3ckNRQkJGc2QzS1RnMHExeGMyVmx2YUJEc0ZCYTJzeDJTVEhVaDJ4Q3lHX0xlMVNOQ0FyM2J1NGN4Uk96VmRTd2t2dUpvTEp4VTR3U3JtbUFwd0FibHd5bzZ5VU0tQ2lmM202SWRUV3pVLTJnb1J1Ym5IQnFueEVOY0lTM01xMkp1d2U5X3FTVEFxbnlBOHVBSHBBMVFIdFRoYTh2VUhidzBrU1RoaXloQkpmaVpYd1ZGZVgxXy1zSHZiNjJIUWYwbi0wbXFwQm5WZ0xFMlVwYXVCTHdXWnBGS0V1aGQwNmpCNldfVnphN2NlIiwiaWQiOiJmY183dEtNYWR2dEdMQzFxdHNQeXRtMm1RMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJXaHkgY2FuJ3QgSSBnZXQgb24gQWRpZGFzIHdlYnNpdGU%2FIiwibGsiOiJHaUYzYUhrZ1kyRnVJSFFnYVNCblpYUWdiMjRnWVdScFpHRnpJSGRsWW5OcGRHVSIsImJzIjoiYzIyT3V3ckNRQkJGc2QzS1RnMHExeGMyVmx2YUJEc0ZCYTJzeDJTVEhVaDJ4Q3lHX0xlMVNOQ0FyM2J1NGN4Uk96VmRTd2t2dUpvTEp4VTR3U3JtbUFwd0FibHd5bzZ5VU0tQ2lmM202SWRUV3pVLTJnb1J1Ym5IQnFueEVOY0lTM01xMkp1d2U5X3FTVEFxbnlBOHVBSHBBMVFIdFRoYTh2VUhidzBrU1RoaXloQkpmaVpYd1ZGZVgxXy1zSHZiNjJIUWYwbi0wbXFwQm5WZ0xFMlVwYXVCTHdXWnBGS0V1aGQwNmpCNldfVnphN2NlIiwiaWQiOiJmY183dEtNYWR2dEdMQzFxdHNQeXRtMm1RMF8xIn0%3D"
+    },
+    {
+      "question": "What is the official company name of Adidas?",
+      "type": "featured_snippet",
+      "snippet": "adidas AG (adidas) designs, manufactures, and markets athletic and sports lifestyle products.",
+      "title": "adidas AG",
+      "link": "https://www.globaldata.com/company-profile/adidas-ag/#:~:text=adidas%20AG%20(adidas)%20designs%2C,athletic%20and%20sports%20lifestyle%20products.",
+      "displayed_link": "https://www.globaldata.com › company-profile › adidas-ag",
+      "source_logo": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/VeDVAbaFyzha_bW8_-xycZfflGoxGFtknOnRxjNiacw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBvZmZpY2lhbCBjb21wYW55IG5hbWUgb2YgQWRpZGFzPyIsImxrIjoiR2h4aFpHbGtZWE1nYjJabWFXTnBZV3dnWTI5dGNHRnVlU0J1WVcxbCIsImJzIjoiYzIyT3V3ckNRQkJGc2QzS1RnMHExeGMyVmx2YUJEc0ZCYTJzeDJTVEhVaDJ4Q3lHX0xlMVNOQ0FyM2J1NGN4Uk96VmRTd2t2dUpvTEp4VTR3U3JtbUFwd0FibHd5bzZ5VU0tQ2lmM202SWRUV3pVLTJnb1J1Ym5IQnFueEVOY0lTM01xMkp1d2U5X3FTVEFxbnlBOHVBSHBBMVFIdFRoYTh2VUhidzBrU1RoaXloQkpmaVpYd1ZGZVgxXy1zSHZiNjJIUWYwbi0wbXFwQm5WZ0xFMlVwYXVCTHdXWnBGS0V1aGQwNmpCNldfVnphN2NlIiwiaWQiOiJmY183dEtNYWR2dEdMQzFxdHNQeXRtMm1RMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBvZmZpY2lhbCBjb21wYW55IG5hbWUgb2YgQWRpZGFzPyIsImxrIjoiR2h4aFpHbGtZWE1nYjJabWFXTnBZV3dnWTI5dGNHRnVlU0J1WVcxbCIsImJzIjoiYzIyT3V3ckNRQkJGc2QzS1RnMHExeGMyVmx2YUJEc0ZCYTJzeDJTVEhVaDJ4Q3lHX0xlMVNOQ0FyM2J1NGN4Uk96VmRTd2t2dUpvTEp4VTR3U3JtbUFwd0FibHd5bzZ5VU0tQ2lmM202SWRUV3pVLTJnb1J1Ym5IQnFueEVOY0lTM01xMkp1d2U5X3FTVEFxbnlBOHVBSHBBMVFIdFRoYTh2VUhidzBrU1RoaXloQkpmaVpYd1ZGZVgxXy1zSHZiNjJIUWYwbi0wbXFwQm5WZ0xFMlVwYXVCTHdXWnBGS0V1aGQwNmpCNldfVnphN2NlIiwiaWQiOiJmY183dEtNYWR2dEdMQzFxdHNQeXRtMm1RMF8xIn0%3D"
+    },
+    {
+      "question": "Why do Adidas have two logos?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Adidas uses multiple logos to differentiate its diverse product lines, primarily separating high-performance sports gear from its heritage and lifestyle collections, with the iconic Trefoil for Originals (lifestyle) and the Mountain/Performance logo for modern sports, while the three stripes remain the core brand identifier. Each logo serves a distinct purpose, representing different aspects of the brand's history and focus, from retro icons to contemporary athletic achievement.",
+          "snippet_highlighted_words": [
+            "to differentiate its diverse product lines"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "The Main Logos & Their Meanings:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Trefoil Logo (The Leaf):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Trefoil+Logo&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQxccNegQIfBAB",
+              "snippet": "Represents the Adidas Originals line, focusing on lifestyle, streetwear, and retro fashion, celebrating the brand's heritage.",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            },
+            {
+              "title": "Performance Logo (Mountain/Three Bars):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Performance+Logo&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQxccNegUIrwEQAQ",
+              "snippet": "The main brand mark, symbolizing athletic achievement and used for performance sportswear, representing overcoming challenges.",
+              "reference_indexes": [
+                0,
+                6
+              ]
+            },
+            {
+              "title": "Badge of Sport (Three Bars):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Badge+of+Sport&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQxccNegUI1wEQAQ",
+              "snippet": "A modern, minimalist version of the mountain logo, used for the Sportswear category, blending sport with everyday life.",
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "The Three Stripes:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=The+Three+Stripes&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQxccNegUI9AEQAw",
+              "snippet": "The foundational element across all logos, originally added for durability and now a universal symbol of Adidas.",
+              "reference_indexes": [
+                0,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Why Different Logos?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Brand Segmentation:",
+              "snippet": "It allows Adidas to target different consumers (athletes vs. fashion enthusiasts) with distinct product ranges.",
+              "reference_indexes": [
+                0,
+                3,
+                4
+              ]
+            },
+            {
+              "title": "Historical Evolution:",
+              "snippet": "The Trefoil came first, then the Performance logo for the '90s Equipment range, with the Trefoil becoming heritage while the Mountain became performance.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "title": "Modernization:",
+              "snippet": "The Badge of Sport offers a unified, clean look for the core brand, acting as an umbrella for its segments.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In essence, Adidas uses these logos like different chapters of its story, keeping its iconic past alive (Trefoil) while looking forward with modern performance and lifestyle wear (Performance & Badge of Sport).",
+          "reference_indexes": [
+            0,
+            1,
+            5
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "adidas Logos: History and Meaning",
+          "link": "https://www.adidas.com/us/blog/932571-adidas-logos-history-and-meaning#:~:text=Clearly%20there%20isn't%20a,of%20the%20past%20and%20future.",
+          "snippet": "Clearly there isn't a single logo for a brand as dynamic and expansive as ours. But if you're looking for a simple answer to the q...",
+          "source": "adidas US",
+          "index": 0
+        },
+        {
+          "title": "why does some adidas items has the trefoil logo, and others use the triple ...",
+          "link": "https://www.reddit.com/r/adidas/comments/1gouwvy/beginner_question_why_does_some_adidas_items_has/#:~:text=Initially%2C%20the%20adidas%20logo%20was,stripes%20is%20their%20performance%20line.",
+          "snippet": "Nov 11, 2024 — Initially, the adidas logo was just the wordmark. In 1972 the Trefoil was introduced, and it was used on apparel and f...",
+          "source": "RReddit · r/adidas",
+          "index": 1
+        },
+        {
+          "title": "Did you know why Adidas has two different logos ... - Instagram",
+          "link": "https://www.instagram.com/reel/DCq-YeGTQiZ/#:~:text=You%20know%20Adidas%20has%20two,where%20Adidas%20was%20growing%20fast.",
+          "snippet": "Nov 22, 2024 — You know Adidas has two logos? Here's why. It all began in 19twenty-four, Germany with two brothers, Addy Dossler, the...",
+          "source": "Instagram · marketingmentor.in",
+          "index": 2
+        },
+        {
+          "title": "Why does ADIDAS has two different logos? - Quora",
+          "link": "https://www.quora.com/Why-does-ADIDAS-has-two-different-logos#:~:text=The%20distinction%20between%20the%202,different%20kinds%20/%20types%20of%20costumers.",
+          "snippet": "Jul 7, 2016 — The distinction between the 2 logos, is to differ the products of the two departments and two different kinds / types o...",
+          "source": "Quora",
+          "index": 3
+        },
+        {
+          "title": "Why does Adidas have multiple logos and what do they actually ...",
+          "link": "https://www.instagram.com/p/DLCu3_AzLtS/#:~:text=they%20actually%20mean?-,If%20you've%20spotted%20the%20trefoil%2C%20the%20three%20stripes%2C,%F0%9F%94%B9%20Mountain%20stripes%20=%20performance%20&%20sportswear",
+          "snippet": "Jun 18, 2025 — If you've spotted the trefoil, the three stripes, or even other variations… you're not wrong. Adidas uses different lo...",
+          "source": "Instagram · melonbranding",
+          "index": 4
+        },
+        {
+          "title": "Adidas Logo History and Evolution - Tailor Brands",
+          "link": "https://www.tailorbrands.com/blog/adidas-logo#:~:text=of%20the%20company.-,The%20Current%20Adidas%20Logos,the%20Adidas%20high%2Dperformance%20line.",
+          "snippet": "Jan 8, 2026 — The Current Adidas Logos Since its creation, the Adidas logo has certainly gone through quite the transformation. Inter...",
+          "source": "Tailor Brands",
+          "index": 5
+        },
+        {
+          "title": "History and Meaning Behind Adidas Logo - ZenBusiness",
+          "link": "https://www.zenbusiness.com/blog/adidas-logo/#:~:text=three%20curvy%20lines.-,Meaning%20behind%20the%20Adidas%20logo,which%20is%20accessible%20to%20everyone.",
+          "snippet": "Mar 13, 2025 — Meaning behind the Adidas logo Initially, Adidas added stripes to its running shoes to make them more durable. By the ...",
+          "source": "ZenBusiness",
+          "index": 6
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJXaHkgZG8gQWRpZGFzIGhhdmUgdHdvIGxvZ29zPyIsImxrIjoiR2hkM2FIa2dZV1JwWkdGeklHaGhkbVVnTWlCc2IyZHZjdyIsImJzIjoiYzIyT3V3ckNRQkJGc2QzS1RnMHExeGMyVmx2YUJEc0ZCYTJzeDJTVEhVaDJ4Q3lHX0xlMVNOQ0FyM2J1NGN4Uk96VmRTd2t2dUpvTEp4VTR3U3JtbUFwd0FibHd5bzZ5VU0tQ2lmM202SWRUV3pVLTJnb1J1Ym5IQnFueEVOY0lTM01xMkp1d2U5X3FTVEFxbnlBOHVBSHBBMVFIdFRoYTh2VUhidzBrU1RoaXloQkpmaVpYd1ZGZVgxXy1zSHZiNjJIUWYwbi0wbXFwQm5WZ0xFMlVwYXVCTHdXWnBGS0V1aGQwNmpCNldfVnphN2NlIiwiaWQiOiJmY183dEtNYWR2dEdMQzFxdHNQeXRtMm1RMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWRWcEZhbmhOYUVSSVpFSlFhR1l3VEU1WWJXa3djbmcxT0dOalYxUXRPRkpRVXpaT2VUWkZhSFJXYVZGbVdqVkJiM0Z6VFZGWE4xQmxTbTVmZFRVeGRsRjNiR2RYZDBad1NtdFRWV1ZYYVRSNmFIRnJXazR0ZGpaeFp4SVhOM1JMVFdGa2RuUkhURU14Y1hSelVIbDBiVEp0VVRBYUlrRktTMHhHYlV4Q1ZscGtaMGszZFVoSFFtOXVTa0o2UkdrNGNrTkRYMlpGTkdjIiwiZmN2IjoiMyIsImVpIjoiN3RLTWFkdnRHTEMxcXRzUHl0bTJtUTAiLCJxYyI6IkNocHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR0ZrYVdSaGN4QUFmU2dGVmo4IiwicXVlc3Rpb24iOiJXaHkgZG8gQWRpZGFzIGhhdmUgdHdvIGxvZ29zPyIsImxrIjoiR2hkM2FIa2dZV1JwWkdGeklHaGhkbVVnTWlCc2IyZHZjdyIsImJzIjoiYzIyT3V3ckNRQkJGc2QzS1RnMHExeGMyVmx2YUJEc0ZCYTJzeDJTVEhVaDJ4Q3lHX0xlMVNOQ0FyM2J1NGN4Uk96VmRTd2t2dUpvTEp4VTR3U3JtbUFwd0FibHd5bzZ5VU0tQ2lmM202SWRUV3pVLTJnb1J1Ym5IQnFueEVOY0lTM01xMkp1d2U5X3FTVEFxbnlBOHVBSHBBMVFIdFRoYTh2VUhidzBrU1RoaXloQkpmaVpYd1ZGZVgxXy1zSHZiNjJIUWYwbi0wbXFwQm5WZ0xFMlVwYXVCTHdXWnBGS0V1aGQwNmpCNldfVnphN2NlIiwiaWQiOiJmY183dEtNYWR2dEdMQzFxdHNQeXRtMm1RMF8xIn0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Sneakers and Activewear | adidas US",
+      "link": "https://www.adidas.com/us",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECDAQAQ",
+      "displayed_link": "https://www.adidas.com › ...",
+      "thumbnail": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvqeuH2tqIGs_Ae_Qc3OBqW4.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvkMvN-t1xUbvKScO-t0A1Ys.png",
+      "snippet": "Explore adidas sneakers for sports and daily wear. From versatile activewear to sporting goods and accessories for all ages and all levels.",
+      "snippet_highlighted_words": [
+        "Explore adidas sneakers for sports and daily wear"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "$6.99 delivery",
+            "Free 60-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explore adidas sneakers for sports and daily wear. From versatile activewear to sporting goods and accessories for all ages and all levels.",
+          "source_info_link": "https://www.adidas.com/us",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvulpv09rN2_83V79jYcLoI-7YKFG_KN2wCbgKuNBEuUE.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus",
+      "source": "Adidas"
+    },
+    {
+      "position": 2,
+      "title": "Originals Sneakers & Clothing",
+      "link": "https://www.adidas.com/us/originals",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/originals&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECBgQAQ",
+      "displayed_link": "https://www.adidas.com › originals",
+      "thumbnail": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvhA_NM4LGp4GzQIeFsqimIo.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvgkWmowD8lvC8Aj3bnIMjk4.png",
+      "snippet": "Browse adidas Originals clothing, sneakers and gear at adidas. Cutting-edge sport fashion for all day, every day.",
+      "snippet_highlighted_words": [
+        "adidas Originals clothing, sneakers and gear"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Browse adidas Originals clothing, sneakers and gear at adidas. Cutting-edge sport fashion for all day, every day.",
+          "source_info_link": "https://www.adidas.com/us/originals",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qviAnLREVd5GqU2vqEMaohcuT91YrPtECxPgSU8wHUYKB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/originals&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Foriginals",
+      "source": "adidas US"
+    },
+    {
+      "position": 3,
+      "title": "adidas Online Shop",
+      "link": "https://www.adidas.com/us/account-login",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/account-login&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECBcQAQ",
+      "displayed_link": "https://www.adidas.com › account-login",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvpeFGCiZ3AR5sOjZSUtfGfU.png",
+      "snippet": "Your Bag is Empty. MEN; WOMEN; KIDS; SPORTS; New & Trending; SALE. My Account · Exchanges & Returns · Order Tracker · adiClub · Gift Cards · Store Locator ...",
+      "snippet_highlighted_words": [
+        "MEN; WOMEN; KIDS; SPORTS"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "$6.99 delivery",
+            "Free 60-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Your Bag is Empty. MEN; WOMEN; KIDS; SPORTS; New & Trending; SALE. My Account · Exchanges & Returns · Order Tracker · adiClub · Gift Cards · Store Locator ...",
+          "source_info_link": "https://www.adidas.com/us/account-login",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvijtmKKmvK9QUqq9joVrCqRSfaBywGugxUrMLsNKI9hy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/account-login&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Faccount-login",
+      "source": "adidas US"
+    },
+    {
+      "position": 4,
+      "title": "Men's Sneakers and Activewear",
+      "link": "https://www.adidas.com/us/men",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/men&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECB4QAQ",
+      "displayed_link": "https://www.adidas.com › men",
+      "thumbnail": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvsNN0lFPhjw6XlhuYzKc8Rc.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvsGvH35PXAyekCYhnX-RppE.png",
+      "snippet": "The gym calls. Gear up for your workout with the latest men's sneakers and activewear. Enjoy the distraction-free comfort of purpose-built training gear.",
+      "snippet_highlighted_words": [
+        "men's sneakers and activewear"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 120,
+            "price_to": 150,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 355
+          },
+          "extensions": [
+            "4.5 store rating (355)",
+            "$120 to $150",
+            "$6.99 delivery",
+            "Free 60-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The gym calls. Gear up for your workout with the latest men's sneakers and activewear. Enjoy the distraction-free comfort of purpose-built training gear.",
+          "source_info_link": "https://www.adidas.com/us/men",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvjbnqBT3ySgCrk5uVyU3ZJygTFjjhfARnSNBQMQibdS4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/men&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Fmen",
+      "source": "adidas US"
+    },
+    {
+      "position": 5,
+      "title": "adidas Shoes, Sneakers & Slides",
+      "link": "https://www.adidas.com/us/shoes",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/shoes&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECEoQAQ",
+      "displayed_link": "https://www.adidas.com › shoes",
+      "thumbnail": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvs3N8ad8XUnmgvjvrkrhX5w.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvraBShCMue_pm-SUVneZdBc.png",
+      "snippet": "Shop adidas shoes for training, sport, and casual lifestyle at the official adidas online store. Browse all the hottest styles like UltraBoost, NMD, ...",
+      "snippet_highlighted_words": [
+        "adidas",
+        "official adidas"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop adidas shoes for training, sport, and casual lifestyle at the official adidas online store. Browse all the hottest styles like UltraBoost, NMD, ...",
+          "source_info_link": "https://www.adidas.com/us/shoes",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvh9YAcweQTV6OZBMBDyvLhFQ4R6p1xyv3TDs04FPOSP5.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/shoes&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Fshoes",
+      "source": "adidas US"
+    },
+    {
+      "position": 6,
+      "title": "Home | Originals Hub",
+      "link": "https://www.adidas.com/us/go/campaign/originals",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/go/campaign/originals&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECD0QAQ",
+      "displayed_link": "https://www.adidas.com › campaign › originals",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvvbHh94WDd1IejgFZZpECOw.png",
+      "snippet": "Explore the adidas Originals lookbook, stories, and Originals styling. Get access to rewards, community events, and iconic adidas shoes including Superstar.",
+      "snippet_highlighted_words": [
+        "Explore the adidas Originals lookbook, stories, and Originals styling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore the adidas Originals lookbook, stories, and Originals styling. Get access to rewards, community events, and iconic adidas shoes including Superstar.",
+          "source_info_link": "https://www.adidas.com/us/go/campaign/originals",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvqbLwoDRQKqq3auTHaaOBu9jFfbecpqyMncF7I61nnc2.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/go/campaign/originals&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Fgo%2Fcampaign%2Foriginals",
+      "source": "adidas US"
+    },
+    {
+      "position": 7,
+      "title": "Running Shoes, Clothing & Gear",
+      "link": "https://www.adidas.com/us/running",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/running&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECEkQAQ",
+      "displayed_link": "https://www.adidas.com › running",
+      "thumbnail": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvoFw5aOL_dLE9TqoywVG-nM.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvkFwJ_d9YsnlrsOUIYt5MmM.png",
+      "snippet": "Shop our collection of adidas running shoes, clothes & gear featuring Boost technology. See the latest colors and styles in the official adidas online store.",
+      "snippet_highlighted_words": [
+        "adidas running shoes, clothes & gear featuring Boost technology"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop our collection of adidas running shoes, clothes & gear featuring Boost technology. See the latest colors and styles in the official adidas online store.",
+          "source_info_link": "https://www.adidas.com/us/running",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvjC_3f-u29gdAJuRjs9t17W2gnHvAASqgiudjvmUkaCr.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/running&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Frunning",
+      "source": "adidas US"
+    },
+    {
+      "position": 8,
+      "title": "Women's Clothes",
+      "link": "https://www.adidas.com/us/women-clothing",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/women-clothing&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECFAQAQ",
+      "displayed_link": "https://www.adidas.com › Home › Women",
+      "thumbnail": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvtGp8hh6xnKi9Du7XqfIGwo.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvtLMX0cG_tNcW41hSj0MlaY.png",
+      "snippet": "Gear up and go in women's clothes from adidas. Choose from the latest tees, tanks, jackets, shorts, skirts and pants for sport or an everyday athletic look.",
+      "snippet_highlighted_words": [
+        "women's clothes from adidas"
+      ],
+      "images": [
+        "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvjhVZCQVbkl_hMhCtHtzuyw.jpeg"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 45,
+            "price_to": 120,
+            "currency": "$"
+          },
+          "extensions": [
+            "$45 to $120",
+            "$6.99 delivery",
+            "Free 60-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Gear up and go in women's clothes from adidas. Choose from the latest tees, tanks, jackets, shorts, skirts and pants for sport or an everyday athletic look.",
+          "source_info_link": "https://www.adidas.com/us/women-clothing",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvoF41X3bXee5A2tGA1XcDh16I48I8BqSmG9NA4N-BJzH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/women-clothing&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Fwomen-clothing",
+      "source": "adidas US"
+    },
+    {
+      "position": 9,
+      "title": "Women's Sneakers and Activewear",
+      "link": "https://www.adidas.com/us/women",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/women&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECEcQAQ",
+      "displayed_link": "https://www.adidas.com › women",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb36vI957Qr3Tt2qYvoxaFmJRuTXvlkRqq2D8p1VHAI6A8LzfsGkgL&s",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvjbU4zQ1iuALTs0NwgOSgQY.png",
+      "snippet": "Inspire your next workout with the latest in women's sneakers and activewear. Discover the distraction-free comfort of purpose-built workout wear.",
+      "snippet_highlighted_words": [
+        "women's sneakers and activewear"
+      ],
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb36vI957Qr3Tt2qYvoxaFmJRuTXvlkRqq2D8p1VHAI6A8LzfsGkgL&s"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 90,
+            "price_to": 104,
+            "currency": "$"
+          },
+          "extensions": [
+            "$90 to $104",
+            "$6.99 delivery",
+            "Free 60-day returns",
+            "Items up to 20% off"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Inspire your next workout with the latest in women's sneakers and activewear. Discover the distraction-free comfort of purpose-built workout wear.",
+          "source_info_link": "https://www.adidas.com/us/women",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvpClf9VoNzPcVE7F1CgGt4jJjAqyNuc9MMzP808stCRW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/women&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Fwomen",
+      "source": "adidas US"
+    },
+    {
+      "position": 10,
+      "title": "Clothes & Shoes on Sale: Extra 30% Off",
+      "link": "https://www.adidas.com/us/sale",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adidas.com/us/sale&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQFnoECE4QAQ",
+      "displayed_link": "https://www.adidas.com › sale",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbzVHlvjBa34T1HJEGn6OY_ocrzEQbEyYqls8IpEo3-U3hUQeCcSCd&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvlh8M4VT3Ym2oqcj66tinpg.png",
+      "snippet": "Explore clothes and shoes on sale at adidas. Find unbeatable deals on sneakers, apparel and accessories for your favorite sports or everyday wear.",
+      "snippet_highlighted_words": [
+        "Explore clothes and shoes on sale at adidas"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 38,
+            "price_to": 104,
+            "currency": "$"
+          },
+          "extensions": [
+            "$38 to $104",
+            "$6.99 delivery",
+            "Free 60-day returns",
+            "Items up to 20% off"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explore clothes and shoes on sale at adidas. Find unbeatable deals on sneakers, apparel and accessories for your favorite sports or everyday wear.",
+          "source_info_link": "https://www.adidas.com/us/sale",
+          "icon": "https://serpapi.com/searches/698cd2ecf9c5e9c11800685a/images/4d05IEeOmCEFhUjHTk3qvqTQH-sO2a-b4pX6-fFS68qhglxZnUqvinXTRVnUGa5X.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adidas.com/us/sale&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adidas.com%2Fus%2Fsale",
+      "source": "adidas US"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Adidas USA",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+USA&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+USA"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas international website",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+international+website&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+international+website"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas Shoes Gazelle",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+Shoes+Gazelle&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+Shoes+Gazelle"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas mx",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+mx&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+mx"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas europe website",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+europe+website&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+europe+website"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas sign in",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+sign+in&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+sign+in"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas it",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+it&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+it"
+    },
+    {
+      "block_position": 1,
+      "query": "Adidas us sale",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Adidas+us+sale&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adidas+us+sale"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Women's",
+      "link": "https://www.google.com/search?q=women's+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFwgBEgdXb21lbidzOgoIgKM-EIKjPjAFWOanIGAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAF6BAgWEFE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+official+website+of+adidas"
+    },
+    {
+      "query": "Men's",
+      "link": "https://www.google.com/search?q=men's+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFQgBEgVNZW4nczoKCICjPhCBoz4wBVjmpyBgAQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAJ6BAgWEFI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+official+website+of+adidas"
+    },
+    {
+      "query": "Shoes",
+      "link": "https://www.google.com/search?q=shoes+official+website+of+adidas&shoprs=CAEYCSoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCQgJEgVTaG9lc2AB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAN6BAgWEFM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=shoes+official+website+of+adidas"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=official+website+of+Adidas+sale&shoprs=CAESBEoCGAEYBioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyEwgGEgdPbiBzYWxlGAIiBEoCGAFY5qcgYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAR6BAgWEFQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas+sale"
+    },
+    {
+      "query": "Black",
+      "link": "https://www.google.com/search?q=black+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFwgBEgVCbGFjazoMCNiM9QEQ5Yr1ATALWOanIGAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAV6BAgWEFU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+official+website+of+adidas"
+    },
+    {
+      "query": "Sneakers",
+      "link": "https://www.google.com/search?q=sneakers+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGggBEghTbmVha2VyczoMCLS-tgIQxL62AjACWOanIGAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAZ6BAgWEFY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=sneakers+official+website+of+adidas"
+    },
+    {
+      "query": "White",
+      "link": "https://www.google.com/search?q=white+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFwgBEgVXaGl0ZToMCNiM9QEQoYv1ATALWOanIGAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAd6BAgWEFc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=white+official+website+of+adidas"
+    },
+    {
+      "query": "Reviews",
+      "link": "https://www.google.com/search?q=reviews+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCwgSEgdSZXZpZXdzYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAh6BAgWEFg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=reviews+official+website+of+adidas"
+    },
+    {
+      "query": "Store",
+      "link": "https://www.google.com/search?q=store+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCQgSEgVTdG9yZWAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAl6BAgWEFk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=store+official+website+of+adidas"
+    },
+    {
+      "query": "adidas Originals",
+      "link": "https://www.google.com/search?q=adidas+originals+official+website+of&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyIAgBEhBhZGlkYXMgT3JpZ2luYWxzOgoIsrs8ELO7PDAEWOanIGAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAp6BAgWEFo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=adidas+originals+official+website+of"
+    },
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyBwgSEgNVc2FgAQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAt6BAgWEFs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=usa+official+website+of+adidas"
+    },
+    {
+      "query": "Basketball",
+      "link": "https://www.google.com/search?q=basketball+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHAgBEgpCYXNrZXRiYWxsOgwI1JuJAhDWm4kCMAJY5qcgYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKAx6BAgWEFw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=basketball+official+website+of+adidas"
+    },
+    {
+      "query": "Jersey",
+      "link": "https://www.google.com/search?q=jersey+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCggSEgZKZXJzZXlgAQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKA16BAgWEF0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=jersey+official+website+of+adidas"
+    },
+    {
+      "query": "Buy",
+      "link": "https://www.google.com/search?q=buy+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyBwgSEgNCdXlgAQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKA56BAgWEF4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+official+website+of+adidas"
+    },
+    {
+      "query": "For Athletics",
+      "link": "https://www.google.com/search?q=official+website+of+adidas+for+athletics&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyIQgBEg1Gb3IgQXRobGV0aWNzGAI6DAiRvrYCEJK-tgIwA1jmpyBgAQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKA96BAgWEF8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+adidas+for+athletics"
+    },
+    {
+      "query": "Clothing",
+      "link": "https://www.google.com/search?q=clothing+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyDAgSEghDbG90aGluZ2AB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBB6BAgWEGA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=clothing+official+website+of+adidas"
+    },
+    {
+      "query": "Clothes",
+      "link": "https://www.google.com/search?q=clothes+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCwgSEgdDbG90aGVzYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBF6BAgWEGE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=clothes+official+website+of+adidas"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCQgSEgVQcmljZWAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBJ6BAgWEGI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=price+official+website+of+adidas"
+    },
+    {
+      "query": "Running",
+      "link": "https://www.google.com/search?q=running+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGQgBEgdSdW5uaW5nOgwI1JuJAhDim4kCMAJY5qcgYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBN6BAgWEGM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=running+official+website+of+adidas"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+official+website+of+adidas&shoprs=CAEYEioab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyCggSEgZPbmxpbmVgAQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBR6BAgWEGQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=online+official+website+of+adidas"
+    },
+    {
+      "query": "Platform",
+      "link": "https://www.google.com/search?q=platform+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGggBEghQbGF0Zm9ybToMCIGXogEQgpeiATADWOanIGAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBV6BAgWEGU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=platform+official+website+of+adidas"
+    },
+    {
+      "query": "Fashion Sneaker",
+      "link": "https://www.google.com/search?q=fashion+sneaker+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyIQgBEg9GYXNoaW9uIFNuZWFrZXI6DAjwm4kCEPGbiQIwA1jmpyBgAQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBZ6BAgWEGY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=fashion+sneaker+official+website+of+adidas"
+    },
+    {
+      "query": "adidas Adizero",
+      "link": "https://www.google.com/search?q=adidas+adizero+official+website+of&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHwgBEg5hZGlkYXMgQWRpemVybzoLCLK7PBCZ2ZYBMARY5qcgYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBd6BAgWEGc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=adidas+adizero+official+website+of"
+    },
+    {
+      "query": "Rubber Outsole",
+      "link": "https://www.google.com/search?q=rubber+outsole+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyIAgBEg5SdWJiZXIgT3V0c29sZToMCIb6nAMQnvecAzAAWOanIGAB&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBh6BAgWEGg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=rubber+outsole+official+website+of+adidas"
+    },
+    {
+      "query": "Slip-on",
+      "link": "https://www.google.com/search?q=slip-on+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGQgBEgdTbGlwLW9uOgwIktfcAxDl2dwDMANY5qcgYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBl6BAgWEGk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=slip-on+official+website+of+adidas"
+    },
+    {
+      "query": "Cushioning",
+      "link": "https://www.google.com/search?q=cushioning+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHAgBEgpDdXNoaW9uaW5nOgwIo_OcAxCg9ZwDMABY5qcgYAE&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQip4GKBp6BAgWEGo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=cushioning+official+website+of+adidas"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Department",
+      "options": [
+        {
+          "title": "Women's",
+          "link": "https://www.google.com/search?q=women's+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFwgBEgdXb21lbidzOgoIgKM-EIKjPjAFWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+official+website+of+adidas"
+        },
+        {
+          "title": "Men's",
+          "link": "https://www.google.com/search?q=men's+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFQgBEgVNZW4nczoKCICjPhCBoz4wBVjmpyBgAg&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWEAg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=men%27s+official+website+of+adidas"
+        },
+        {
+          "title": "Unisex",
+          "link": "https://www.google.com/search?q=unisex+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFggBEgZVbmlzZXg6CgiAoz4Qg6M-MAVY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAJ6BAgWEAk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=unisex+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFwgBEgVCbGFjazoMCNiM9QEQ5Yr1ATALWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEA0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+official+website+of+adidas"
+        },
+        {
+          "title": "White",
+          "link": "https://www.google.com/search?q=white+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFwgBEgVXaGl0ZToMCNiM9QEQoYv1ATALWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWEA4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=white+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "adidas Product Line",
+      "options": [
+        {
+          "title": "adidas Originals",
+          "link": "https://www.google.com/search?q=adidas+originals+official+website+of&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyIAgBEhBhZGlkYXMgT3JpZ2luYWxzOgoIsrs8ELO7PDAEWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEBI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=adidas+originals+official+website+of"
+        },
+        {
+          "title": "adidas Adizero",
+          "link": "https://www.google.com/search?q=adidas+adizero+official+website+of&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHwgBEg5hZGlkYXMgQWRpemVybzoLCLK7PBCZ2ZYBMARY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWEBM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=adidas+adizero+official+website+of"
+        }
+      ]
+    },
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=official+website+of+Adidas&shoprs=CAESBWIDCJADGB4qGm9mZmljaWFsIHdlYnNpdGUgb2YgYWRpZGFzMhUIHhIINCBhbmQgdXAiBWIDCJADQARgAg&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEBc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas"
+        }
+      ]
+    },
+    {
+      "type": "Athletic Style",
+      "options": [
+        {
+          "title": "Basketball",
+          "link": "https://www.google.com/search?q=basketball+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHAgBEgpCYXNrZXRiYWxsOgwI1JuJAhDWm4kCMAJY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEBw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=basketball+official+website+of+adidas"
+        },
+        {
+          "title": "Running",
+          "link": "https://www.google.com/search?q=running+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGQgBEgdSdW5uaW5nOgwI1JuJAhDim4kCMAJY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWEB0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=running+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Features",
+      "options": [
+        {
+          "title": "For Athletics",
+          "link": "https://www.google.com/search?q=official+website+of+adidas+for+athletics&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyIQgBEg1Gb3IgQXRobGV0aWNzGAI6DAiRvrYCEJK-tgIwA1jmpyBgAg&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWECE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+adidas+for+athletics"
+        },
+        {
+          "title": "Platform",
+          "link": "https://www.google.com/search?q=platform+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGggBEghQbGF0Zm9ybToMCIGXogEQgpeiATADWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWECI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=platform+official+website+of+adidas"
+        },
+        {
+          "title": "Fashion Sneaker",
+          "link": "https://www.google.com/search?q=fashion+sneaker+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyIQgBEg9GYXNoaW9uIFNuZWFrZXI6DAjwm4kCEPGbiQIwA1jmpyBgAg&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAJ6BAgWECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=fashion+sneaker+official+website+of+adidas"
+        },
+        {
+          "title": "Slip-on",
+          "link": "https://www.google.com/search?q=slip-on+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGQgBEgdTbGlwLW9uOgwIktfcAxDl2dwDMANY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAN6BAgWECQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=slip-on+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Women's Size",
+      "options": [
+        {
+          "title": "6",
+          "link": "https://www.google.com/search?q=women's+size+6+official+website+of+adidas&shoprs=CAESCgoICKT-RRCv_kUYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyPQgBEgE2IgoKCAik_kUQr_5FKhIKDldvbWVuJ3Mgc2l6ZSA2GAE6Fgj56dADEJvl0AMYgqM-IAEopP5FMABY5qcgYAJqJwj56dADEIKjPhoYm-XQA4Xq0AP96dADjevQA4fq0AOI6tADIKT-RQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWECo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+size+6+official+website+of+adidas"
+        },
+        {
+          "title": "6.5",
+          "link": "https://www.google.com/search?q=women's+size+6.5+official+website+of+adidas&shoprs=CAESCgoICKT-RRCw_kUYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyQQgBEgM2LjUiCgoICKT-RRCw_kUqFAoQV29tZW4ncyBzaXplIDYuNRgBOhYI-enQAxCF6tADGIKjPiABKKT-RTAAWOanIGACaicI-enQAxCCoz4aGJvl0AOF6tAD_enQA43r0AOH6tADiOrQAyCk_kU&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWECs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+size+6.5+official+website+of+adidas"
+        },
+        {
+          "title": "7",
+          "link": "https://www.google.com/search?q=women's+size+7+official+website+of+adidas&shoprs=CAESCgoICKT-RRCx_kUYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyPQgBEgE3IgoKCAik_kUQsf5FKhIKDldvbWVuJ3Mgc2l6ZSA3GAE6Fgj56dADEP3p0AMYgqM-IAEopP5FMABY5qcgYAJqJwj56dADEIKjPhoYm-XQA4Xq0AP96dADjevQA4fq0AOI6tADIKT-RQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAJ6BAgWECw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+size+7+official+website+of+adidas"
+        },
+        {
+          "title": "8",
+          "link": "https://www.google.com/search?q=women's+size+8+official+website+of+adidas&shoprs=CAESCgoICKT-RRCz_kUYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyPQgBEgE4IgoKCAik_kUQs_5FKhIKDldvbWVuJ3Mgc2l6ZSA4GAE6Fgj56dADEI3r0AMYgqM-IAEopP5FMABY5qcgYAJqJwj56dADEIKjPhoYm-XQA4Xq0AP96dADjevQA4fq0AOI6tADIKT-RQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAN6BAgWEC0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+size+8+official+website+of+adidas"
+        },
+        {
+          "title": "9.5",
+          "link": "https://www.google.com/search?q=women's+size+9.5+official+website+of+adidas&shoprs=CAESCgoICKT-RRC2_kUYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyQQgBEgM5LjUiCgoICKT-RRC2_kUqFAoQV29tZW4ncyBzaXplIDkuNRgBOhYI-enQAxCH6tADGIKjPiABKKT-RTAAWOanIGACaicI-enQAxCCoz4aGJvl0AOF6tAD_enQA43r0AOH6tADiOrQAyCk_kU&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAR6BAgWEC4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+size+9.5+official+website+of+adidas"
+        },
+        {
+          "title": "10.5",
+          "link": "https://www.google.com/search?q=women's+size+10.5+official+website+of+adidas&shoprs=CAESCgoICKT-RRC4_kUYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyQwgBEgQxMC41IgoKCAik_kUQuP5FKhUKEVdvbWVuJ3Mgc2l6ZSAxMC41GAE6Fgj56dADEIjq0AMYgqM-IAEopP5FMABY5qcgYAJqJwj56dADEIKjPhoYm-XQA4Xq0AP96dADjevQA4fq0AOI6tADIKT-RQ&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAV6BAgWEC8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=women%27s+size+10.5+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Support Type",
+      "options": [
+        {
+          "title": "Cushioning",
+          "link": "https://www.google.com/search?q=cushioning+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHAgBEgpDdXNoaW9uaW5nOgwIo_OcAxCg9ZwDMABY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEDM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=cushioning+official+website+of+adidas"
+        },
+        {
+          "title": "Stability",
+          "link": "https://www.google.com/search?q=stability+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyGwgBEglTdGFiaWxpdHk6DAij85wDENaKowMwAFjmpyBgAg&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWEDQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=stability+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Embellishment Style",
+      "options": [
+        {
+          "title": "Perforated",
+          "link": "https://www.google.com/search?q=perforated+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHAgBEgpQZXJmb3JhdGVkOgwIgsecAxCDx5wDMABY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEDg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=perforated+official+website+of+adidas"
+        },
+        {
+          "title": "Contrast Stitching",
+          "link": "https://www.google.com/search?q=contrast+stitching+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyJAgBEhJDb250cmFzdCBTdGl0Y2hpbmc6DAiCx5wDELvtnAMwAFjmpyBgAg&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWEDk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=contrast+stitching+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Weight",
+      "options": [
+        {
+          "title": "7.9 ounces",
+          "link": "https://www.google.com/search?q=7.9+ounces+official+website+of+adidas&shoprs=CAESGyoZCO6dygMSEgkAAABgwv5rQBEAAABgwv5rQBgBKhpvZmZpY2lhbCB3ZWJzaXRlIG9mIGFkaWRhczI6CAESCjcuOSBvdW5jZXMiGyoZCO6dygMSEgkAAABgwv5rQBEAAABgwv5rQCoCGAE6CQjuncoDEAAwBljmpyBgAg&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWED0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=7.9+ounces+official+website+of+adidas"
+        },
+        {
+          "title": "10 ounces",
+          "link": "https://www.google.com/search?q=10+ounces+official+website+of+adidas&shoprs=CAESGyoZCO6dygMSEgkAAACA7LdxQBEAAACA7LdxQBgBKhpvZmZpY2lhbCB3ZWJzaXRlIG9mIGFkaWRhczI5CAESCTEwIG91bmNlcyIbKhkI7p3KAxISCQAAAIDst3FAEQAAAIDst3FAKgIYAToJCO6dygMQADAGWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWED4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=10+ounces+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Material",
+      "options": [
+        {
+          "title": "Genuine Leather",
+          "link": "https://www.google.com/search?q=genuine+leather+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHwgBEg9HZW51aW5lIExlYXRoZXI6Cgj2kmMQi5NjMABY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEEI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=genuine+leather+official+website+of+adidas"
+        },
+        {
+          "title": "Rubber",
+          "link": "https://www.google.com/search?q=rubber+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFggBEgZSdWJiZXI6Cgj2kmMQmpNjMABY5qcgYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAF6BAgWEEM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=rubber+official+website+of+adidas"
+        },
+        {
+          "title": "Genuine Suede",
+          "link": "https://www.google.com/search?q=genuine+suede+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyHQgBEg1HZW51aW5lIFN1ZWRlOgoI9pJjEIyTYzAAWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAJ6BAgWEEQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=genuine+suede+official+website+of+adidas"
+        },
+        {
+          "title": "Mesh",
+          "link": "https://www.google.com/search?q=mesh+official+website+of+adidas&shoprs=CAEYASoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFAgBEgRNZXNoOgoI9pJjEJGTYzAAWOanIGAC&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAN6BAgWEEU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=mesh+official+website+of+adidas"
+        }
+      ]
+    },
+    {
+      "type": "Free shipping",
+      "options": [
+        {
+          "title": "Free shipping",
+          "link": "https://www.google.com/search?q=official+website+of+Adidas+free+shipping&shoprs=CAESBFICEAEYGSoab2ZmaWNpYWwgd2Vic2l0ZSBvZiBhZGlkYXMyFwgZEg1GcmVlIHNoaXBwaW5nIgRSAhABYAI&sa=X&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ268JKAB6BAgWEEs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas+free+shipping"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=10&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8NMDegQIERAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=10&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAE",
+      "3": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=20&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAG",
+      "4": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=30&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAI",
+      "5": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=40&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAK",
+      "6": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=50&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAM",
+      "7": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=60&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAO",
+      "8": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=70&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAQ",
+      "9": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=80&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAS",
+      "10": "https://www.google.com/search?q=official+website+of+Adidas&sca_esv=5b6dfac1f9c325dc&ei=7tKMadvtGLC1qtsPytm2mQ0&start=90&sa=N&sstk=Af77f_fKoMzOiGHsYy3p3cbWakAXKrpAVRvVrlFsUaIOQdc4l9S8ahpS8MwCFo9B2jfzr1BChPbGDBa2PMst4MSszodPQhztU-5Zmw&ved=2ahUKEwjbnLnskNKSAxWwmmoFHcqsLdMQ8tMDegQIERAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Adidas&start=90"
+    }
+  }
+}

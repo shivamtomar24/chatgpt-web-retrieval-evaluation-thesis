@@ -1,0 +1,26 @@
+{
+  "success_rate": {
+    "chi_square": 6.117204358489738,
+    "p_value": 0.013387235800076116,
+    "cramers_v": 0.1137223758571347,
+    "significant": "True"
+  },
+  "hallucination_rate": {
+    "chi_square": 5.8015379235645295,
+    "p_value": 0.01601216316278218,
+    "cramers_v": 0.11074930190402758,
+    "significant": "True"
+  },
+  "structured_data": {
+    "chi_square": 1.38913914586919,
+    "p_value": 0.2385505310672748,
+    "cramers_v": 0.05419288911072578,
+    "significant": "False"
+  },
+  "quality_score": {
+    "t_statistic": 2.1911388016265954,
+    "p_value": 0.0289308971437698,
+    "cohens_d": 0.20220839540561808,
+    "significant": "True"
+  }
+}

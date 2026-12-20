@@ -1,0 +1,338 @@
+{
+  "search_metadata": {
+    "id": "698cd5626561a6bd9081f593",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/CdlqxOLcI1rw0tJsZbz1ZQ/698cd5626561a6bd9081f593.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/CdlqxOLcI1rw0tJsZbz1ZQ/698cd5626561a6bd9081f593.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:46 UTC",
+    "processed_at": "2026-02-11 19:15:46 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+BMW+press+release&oq=Recent+BMW+press+release&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/CdlqxOLcI1rw0tJsZbz1ZQ/698cd5626561a6bd9081f593.html",
+    "total_time_taken": 7.79
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent BMW press release",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent BMW press release",
+    "total_results": 26200000,
+    "time_taken_displayed": 0.51,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "aIXdNXicxZTbjqpIFIav50HGm94KeGi1E7JTICie6BLbQ98YKEpUTjalot7tF5mreap5mikQFWztnU4mmWUsoNaqf9Xhq_Xrb2fp2f_88ddis1mTF4YJw7Bg-b7l4ALyXUYnBw8xc98hAVr8POz4Ug4Rns3hJa-b456uF1Ejb-Bi4L9y00adBXYuHsLPDJ3gFVXcrwgzY2hj_1lq0I8CKWCvoLD6sGtv9ZVUKxRZrl5QGd2lAeA_N4n-FYU2sgjErEugfxi3DwxK8RBBSXeKZ9WzNWmCOEnnJNW5pyTSTNE42wLh66woHOHZZd3GaqlUQhQmtRfRhwKgcht7d_YnRfm-825O6bygctLxOdE1tpe8-JF-owYuu6GetE9ZGxawFQkk-0XbltVDDVUaQPDABAkITYC11l58FBKbPJaHI4ulkoxpUWZYxgjog2OWaIHil4BEKInDOutL5G1k-NBTX_GbBzeHymK6HdpkZj7rkEEGjXN83cTmbDFjf8TQInKhlqSpdWv55np6KI-2YaFbELgLsvHhZ7eUruQWtq_s0TnFIm260Rf1Vhi162tEGQjLFJ9Sst93kD37EzshC9KnkYY6HqVluhu31CQ5IJiCZvLey5yuCBJ9CjL92RBIyQ1vphbZi3bPEmmkHKWyQC-jcLZYyVIgjT3PKn6pnNzWSZRetH4Z7KOeNtUV49TRQuMJ-iLIwt-8LprQBSonZL9tb7_xS-DM6A1yaVSbH8ZyPLK6I1xuw6Am973utHh0ANcdwgRN3zW-UVHR_wFvqt6K4md44VfwQkn8qt4mR3Ott4P4uwNSzsRgAu-13oZnVzKbK7zaBV7tbr3NwCuAL-AVHsFrfYJXysKrPIZX6l3gpclXmXobX4JoSil4v11vJ9-otzHD-PTIFt_tynpYhOXJLlwiO68eKjtHDLgxWeX7eRzUdx74XITn7uZFN50fs6X5IhTbm4OZ--AHGGFv8yT0xk_rABPyFGAH0yuRc53A51m9-j5VJ3u2Le6qO2la1Vr1dm1Sk4KKMlG9A-Re3W4laAXvA5hfD1ivahzdjiyHw_DYDSfVUcXvBPO6fTxqhu97vbkacC0VbGw4HeDpStFWXntc0gYzaWW9V7d4N-b2z7Ykm2CwRM78bV_y9WIbzT-2ehd75VoNxPMivMppk0p_tCxzds4NEC8CpWyDPgRNCyAAcgTpM0x2fMV4Nuc64uZ1VCpWTJRzrc1hzZe5HPECnvsXlSHAUA",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=aIXdNXicxZTbjqpIFIav50HGm94KeGi1E7JTICie6BLbQ98YKEpUTjalot7tF5mreap5mikQFWztnU4mmWUsoNaqf9Xhq_Xrb2fp2f_88ddis1mTF4YJw7Bg-b7l4ALyXUYnBw8xc98hAVr8POz4Ug4Rns3hJa-b456uF1Ejb-Bi4L9y00adBXYuHsLPDJ3gFVXcrwgzY2hj_1lq0I8CKWCvoLD6sGtv9ZVUKxRZrl5QGd2lAeA_N4n-FYU2sgjErEugfxi3DwxK8RBBSXeKZ9WzNWmCOEnnJNW5pyTSTNE42wLh66woHOHZZd3GaqlUQhQmtRfRhwKgcht7d_YnRfm-825O6bygctLxOdE1tpe8-JF-owYuu6GetE9ZGxawFQkk-0XbltVDDVUaQPDABAkITYC11l58FBKbPJaHI4ulkoxpUWZYxgjog2OWaIHil4BEKInDOutL5G1k-NBTX_GbBzeHymK6HdpkZj7rkEEGjXN83cTmbDFjf8TQInKhlqSpdWv55np6KI-2YaFbELgLsvHhZ7eUruQWtq_s0TnFIm260Rf1Vhi162tEGQjLFJ9Sst93kD37EzshC9KnkYY6HqVluhu31CQ5IJiCZvLey5yuCBJ9CjL92RBIyQ1vphbZi3bPEmmkHKWyQC-jcLZYyVIgjT3PKn6pnNzWSZRetH4Z7KOeNtUV49TRQuMJ-iLIwt-8LprQBSonZL9tb7_xS-DM6A1yaVSbH8ZyPLK6I1xuw6Am973utHh0ANcdwgRN3zW-UVHR_wFvqt6K4md44VfwQkn8qt4mR3Ott4P4uwNSzsRgAu-13oZnVzKbK7zaBV7tbr3NwCuAL-AVHsFrfYJXysKrPIZX6l3gpclXmXobX4JoSil4v11vJ9-otzHD-PTIFt_tynpYhOXJLlwiO68eKjtHDLgxWeX7eRzUdx74XITn7uZFN50fs6X5IhTbm4OZ--AHGGFv8yT0xk_rABPyFGAH0yuRc53A51m9-j5VJ3u2Le6qO2la1Vr1dm1Sk4KKMlG9A-Re3W4laAXvA5hfD1ivahzdjiyHw_DYDSfVUcXvBPO6fTxqhu97vbkacC0VbGw4HeDpStFWXntc0gYzaWW9V7d4N-b2z7Ykm2CwRM78bV_y9WIbzT-2ehd75VoNxPMivMppk0p_tCxzds4NEC8CpWyDPgRNCyAAcgTpM0x2fMV4Nuc64uZ1VCpWTJRzrc1hzZe5HPECnvsXlSHAUA"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "PressClub Global. - BMW Group",
+      "link": "https://www.press.bmwgroup.com/global",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.press.bmwgroup.com/global&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQFnoECBsQAQ",
+      "displayed_link": "https://www.press.bmwgroup.com › global",
+      "favicon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiMnwYuTfBVtR2xjFXQEpCQM.png",
+      "snippet": "BMW i. Wed Feb 04 10:00:00 CET 2026 Press Release. Top. Major milestone: First pre-series vehicles for new BMW i3 roll off the assembly line at BMW Group Plant ...",
+      "snippet_highlighted_words": [
+        "BMW",
+        "Press Release",
+        "new BMW",
+        "BMW"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Articles.",
+            "link": "https://www.press.bmwgroup.com/global/article",
+            "snippet": "The official press portal of the BMW Group in 19 languages ..."
+          },
+          {
+            "title": "Neue Klasse",
+            "link": "https://www.press.bmwgroup.com/global/article/search/Neue%20%20Klasse",
+            "snippet": "The official press portal of the BMW Group in 19 languages ..."
+          },
+          {
+            "title": "Add Tag",
+            "link": "https://www.press.bmwgroup.com/global/article/search/BMW%20i5?forceSitePreference=DESKTOP",
+            "snippet": "The official press portal of the BMW Group in 19 languages ..."
+          },
+          {
+            "title": "PressClub Global · Articles.",
+            "link": "https://www.press.bmwgroup.com/global/article/search/244?forceSitePreference=DESKTOP",
+            "snippet": "The official press portal of the BMW Group in 19 languages ..."
+          },
+          {
+            "title": "Brands.",
+            "link": "https://www.press.bmwgroup.com/global/article/topic/4099/brands",
+            "snippet": "BMW ALPINA: Launch of the new exclusive BMW Group brand. Fri ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "BMW i. Wed Feb 04 10:00:00 CET 2026 Press Release. Top. Major milestone: First pre-series vehicles for new BMW i3 roll off the assembly line at BMW Group Plant ...",
+          "source_info_link": "https://www.press.bmwgroup.com/global",
+          "icon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiOajWxalYZdsjFksK2GmWlg1ojQiEZ0-uUphgSKQhrbZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.press.bmwgroup.com/global&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.press.bmwgroup.com%2Fglobal",
+      "source": "BMW Group"
+    },
+    {
+      "position": 2,
+      "title": "BMW USA News",
+      "link": "https://www.bmwusanews.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwusanews.com/&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQFnoECBcQAQ",
+      "displayed_link": "https://www.bmwusanews.com",
+      "snippet": "The latest news relating to BMW, MINI and BMW Motorrad in the U.S. continue to be posted on www.press.bmwgroup.com/usa until the migration to the new press site ...",
+      "snippet_highlighted_words": [
+        "BMW, MINI and BMW Motorrad in the U.S"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The latest news relating to BMW, MINI and BMW Motorrad in the U.S. continue to be posted on www.press.bmwgroup.com/usa until the migration to the new press site ...",
+          "source_info_link": "https://www.bmwusanews.com/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bmwusanews.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bmwusanews.com%2F",
+      "source": "BMW USA News"
+    },
+    {
+      "position": 3,
+      "title": "PressClub USA.",
+      "link": "https://www.press.bmwgroup.com/usa",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.press.bmwgroup.com/usa&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQFnoECDIQAQ",
+      "displayed_link": "https://www.press.bmwgroup.com › usa",
+      "favicon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiPfz9qRmTlEiFGc5HJ-YDFE.png",
+      "snippet": "BMW Group to Showcase New BMW iX3 with its Key Innovations at Consumer Electronics Show (CES) 2026. Wed Dec 17 13:00:00 CET 2025. Press Release. Top. Woodcliff ...",
+      "snippet_highlighted_words": [
+        "BMW Group to Showcase New BMW iX3 with its Key Innovations"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BMW Group to Showcase New BMW iX3 with its Key Innovations at Consumer Electronics Show (CES) 2026. Wed Dec 17 13:00:00 CET 2025. Press Release. Top. Woodcliff ...",
+          "source_info_link": "https://www.press.bmwgroup.com/usa",
+          "icon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiFDuHAsHFhYKCUkdMhen-PQTE1BEtJWSDtr7dxuFHmUv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.press.bmwgroup.com/usa&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.press.bmwgroup.com%2Fusa",
+      "source": "BMW Group"
+    },
+    {
+      "position": 4,
+      "title": "PressClub USA · Articles.",
+      "link": "https://www.press.bmwgroup.com/usa/article",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.press.bmwgroup.com/usa/article&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQFnoECDMQAQ",
+      "displayed_link": "https://www.press.bmwgroup.com › usa › article",
+      "favicon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiD1q3HShcN68PQxYah9Xe4E.png",
+      "snippet": "The official press portal of the BMW Group in 19 languages. We provide you with the latest press releases of the BMW Group free of charge and at first hand.",
+      "snippet_highlighted_words": [
+        "BMW Group"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The official press portal of the BMW Group in 19 languages. We provide you with the latest press releases of the BMW Group free of charge and at first hand.",
+          "source_info_link": "https://www.press.bmwgroup.com/usa/article",
+          "icon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiM1L8E1b0XXgay2iTYMtfpP3rJ4eSN4BMLHIwypK4lls.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.press.bmwgroup.com/usa/article&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.press.bmwgroup.com%2Fusa%2Farticle",
+      "source": "BMW Group"
+    },
+    {
+      "position": 5,
+      "title": "Default Newsroom",
+      "link": "https://www.bmwusanews.com/newsroom.do",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwusanews.com/newsroom.do&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQFnoECDQQAQ",
+      "displayed_link": "https://www.bmwusanews.com › newsroom",
+      "snippet": "Dear media friends and colleagues, in 2026, BMW will be unveiling a brand new and improved global press website. As part of this transition, www.bmwusanews.com ...",
+      "snippet_highlighted_words": [
+        "BMW will be unveiling a brand new and improved global press website"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Dear media friends and colleagues, in 2026, BMW will be unveiling a brand new and improved global press website. As part of this transition, www.bmwusanews.com ...",
+          "source_info_link": "https://www.bmwusanews.com/newsroom.do"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bmwusanews.com/newsroom.do&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bmwusanews.com%2Fnewsroom.do",
+      "source": "BMW USA News"
+    },
+    {
+      "position": 6,
+      "title": "BMW BLOG - Latest BMW News, Reviews and New Models",
+      "link": "https://www.bmwblog.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bmwblog.com/&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQFnoECDAQAQ",
+      "displayed_link": "https://www.bmwblog.com",
+      "favicon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiPojLqJBPZ8YYGcHsWZqs60.png",
+      "snippet": "Latest News · BMW Recalls 575,000 Cars Worldwide Over a Potential Starter Fire Risk · BMW Invites 200+ People To Discover The iX3 On Snowy Roads · Two-Tone BMW 7 ...",
+      "snippet_highlighted_words": [
+        "BMW Recalls 575,000 Cars Worldwide Over a Potential Starter Fire Risk"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Latest News · BMW Recalls 575,000 Cars Worldwide Over a Potential Starter Fire Risk · BMW Invites 200+ People To Discover The iX3 On Snowy Roads · Two-Tone BMW 7 ...",
+          "source_info_link": "https://www.bmwblog.com/",
+          "icon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiKLDVRQ9XV7zCTp9b1ZamEXzbQhm0KKD3m2-z1hqnvDo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bmwblog.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bmwblog.com%2F",
+      "source": "BMW Blog"
+    },
+    {
+      "position": 7,
+      "title": "BMW and Eon cooperate on V2G - Renewable Energy Industry",
+      "link": "https://www.renewable-energy-industry.com/news/world/article-7225-bmw-and-eon-cooperate-on-v2g-bmw-and-eon-launch-first-commercial-vehicle-to-grid-offering-in-germany",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.renewable-energy-industry.com/news/world/article-7225-bmw-and-eon-cooperate-on-v2g-bmw-and-eon-launch-first-commercial-vehicle-to-grid-offering-in-germany&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQFnoECC8QAQ",
+      "displayed_link": "https://www.renewable-energy-industry.com › world",
+      "favicon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiBsRLxopoEgg3fmMolt5e1o.jpeg",
+      "date": "12 hours ago",
+      "snippet": "Munich (Germany) - BMW Group and Eon are launching the first commercial vehicle-to-grid (V2G) offering for private customers in Germany.",
+      "snippet_highlighted_words": [
+        "BMW"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Munich (Germany) - BMW Group and Eon are launching the first commercial vehicle-to-grid (V2G) offering for private customers in Germany.",
+          "source_info_link": "https://www.renewable-energy-industry.com/news/world/article-7225-bmw-and-eon-cooperate-on-v2g-bmw-and-eon-launch-first-commercial-vehicle-to-grid-offering-in-germany",
+          "icon": "https://serpapi.com/searches/698cd5626561a6bd9081f593/images/7nJdC8eOHc-o17sWE-yQiHheTWIEldhPDv9P2bf6ziqtiz6Vlp0YJ6EJ8Kmm5ZmZ.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.renewable-energy-industry.com/news/world/article-7225-bmw-and-eon-cooperate-on-v2g-bmw-and-eon-launch-first-commercial-vehicle-to-grid-offering-in-germany&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.renewable-energy-industry.com%2Fnews%2Fworld%2Farticle-7225-bmw-and-eon-cooperate-on-v2g-bmw-and-eon-launch-first-commercial-vehicle-to-grid-offering-in-germany",
+      "source": "renewable-energy-industry.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent bmw press release today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+bmw+press+release+today&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAglEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+bmw+press+release+today"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW USA Press Release",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+USA+Press+Release&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+USA+Press+Release"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW Group news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+Group+news&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+Group+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Press Club BMW",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Press+Club+BMW&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Press+Club+BMW"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW press global",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+press+global&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAgpEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+press+global"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW Motorrad Press Release",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+Motorrad+Press+Release&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAgoEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+Motorrad+Press+Release"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW press contact",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+press+contact&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAgmEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+press+contact"
+    },
+    {
+      "block_position": 1,
+      "query": "BMW rumors",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BMW+rumors&sa=X&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ1QJ6BAgnEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=BMW+rumors"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=10&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=10&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=20&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=30&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=40&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=50&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=60&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=70&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=80&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Recent+BMW+press+release&sca_esv=5b6dfac1f9c325dc&ei=adWMaa2cD-be2roP1YD90Ak&start=90&sa=N&sstk=Af77f_eo8re27-tWZUvGza4Ux7WIGsA5hkTsfHxVqK5AfSh322cHJWovoOQZfnGvVLve7INLUSZ15wb6swclRszLyP5DXou45FM_dg&ved=2ahUKEwjt9JSbk9KSAxVmr1YBHVVAH5oQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+BMW+press+release&start=90"
+    }
+  }
+}

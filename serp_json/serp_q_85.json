@@ -1,0 +1,481 @@
+{
+  "search_metadata": {
+    "id": "698cd51ff2593ad978718f60",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/j7gfstyHUVo8Ni2DzFNApA/698cd51ff2593ad978718f60.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/j7gfstyHUVo8Ni2DzFNApA/698cd51ff2593ad978718f60.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:39 UTC",
+    "processed_at": "2026-02-11 19:14:39 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+SAP+press+release&oq=Recent+SAP+press+release&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/j7gfstyHUVo8Ni2DzFNApA/698cd51ff2593ad978718f60.html",
+    "total_time_taken": 2.46
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent SAP press release",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent SAP press release",
+    "total_results": 121,
+    "time_taken_displayed": 0.41,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Is SAP laying off employees in 2025?",
+      "type": "featured_snippet",
+      "snippet": "The company did what it promised, said Greyhound Research chief analyst Sanchit Vir Gogia: It wrapped up its restructuring plan, affecting 10,000 employees, by early 2025, kept headcount steady, and delivered strong financial results.",
+      "title": "SAP employees' trust in leadership has diminished since the restructuring",
+      "date": "Dec 3, 2025",
+      "link": "https://www.cio.com/article/4100056/sap-employees-trust-in-leadership-has-diminished-since-the-restructuring.html#:~:text=The%20company%20did%20what%20it,and%20delivered%20strong%20financial%20results.",
+      "displayed_link": "https://www.cio.com › article › sap-employees-trust-in-le...",
+      "source_logo": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/lcaHIyIDrjdcRTf63Tu0D3LiRpcT9CWNkq-6G-qRGg4.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJJcyBTQVAgbGF5aW5nIG9mZiBlbXBsb3llZXMgaW4gMjAyNT8iLCJsayI6IkdpTnBjeUJ6WVhBZ2JHRjVhVzVuSUc5bVppQmxiWEJzYjNsbFpYTWdhVzRnTWpBeU5RIiwiYnMiOiJjLU1LNEZMeExGWUlkZ3hReUVtc3pNeExWOGhQUzFOSXpTM0l5YTlNVFMxV3lNeFRNREl3TXJXWG1LdG5wQ3FsbkZtc1VKeFlnRmNwbHdlWFFuaEdZb2tDVUcxSlJpcFFiVWxxY1lsQ1NWRnFYZ3BJRGRBcWU0bVpZVWFLVXZMbGVKUUJyZUd5NFpJQ21hUmVySkNSV0ZDUW1nZXlzenl6SkFOaXhxRXlJMmtweVhLc0NrQzY3Ymlrb1Q3TFNDd0R5V1FXRjVjQzNWbVNuNUpZYVNfeE84bElSa29LNmlFc0tnUVlBUSIsImlkIjoiZmNfSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJJcyBTQVAgbGF5aW5nIG9mZiBlbXBsb3llZXMgaW4gMjAyNT8iLCJsayI6IkdpTnBjeUJ6WVhBZ2JHRjVhVzVuSUc5bVppQmxiWEJzYjNsbFpYTWdhVzRnTWpBeU5RIiwiYnMiOiJjLU1LNEZMeExGWUlkZ3hReUVtc3pNeExWOGhQUzFOSXpTM0l5YTlNVFMxV3lNeFRNREl3TXJXWG1LdG5wQ3FsbkZtc1VKeFlnRmNwbHdlWFFuaEdZb2tDVUcxSlJpcFFiVWxxY1lsQ1NWRnFYZ3BJRGRBcWU0bVpZVWFLVXZMbGVKUUJyZUd5NFpJQ21hUmVySkNSV0ZDUW1nZXlzenl6SkFOaXhxRXlJMmtweVhLc0NrQzY3Ymlrb1Q3TFNDd0R5V1FXRjVjQzNWbVNuNUpZYVNfeE84bElSa29LNmlFc0tnUVlBUSIsImlkIjoiZmNfSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWtfMiJ9"
+    },
+    {
+      "question": "What is the latest trend in SAP?",
+      "type": "featured_snippet",
+      "snippet": "The main trends include agentic AI with SAP Joule, a Clean Core approach using SAP BTP, Bluefield migrations to SAP S/4HANA, sustainability tracking through the Green Ledger, and the use of SAP Cloud ALM. Clean Core helps keep SAP systems stable and easy to upgrade.",
+      "title": "Latest SAP Technology Trends 2026: Insights from TechEd",
+      "date": "Jan 8, 2026",
+      "link": "https://www.lucentinnovation.com/resources/it-insights/latest-sap-trends#:~:text=The%20main%20trends%20include%20agentic,stable%20and%20easy%20to%20upgrade.",
+      "displayed_link": "https://www.lucentinnovation.com › resources › it-insights",
+      "source_logo": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/lcaHIyIDrjdcRTf63Tu0D8EOTWonRh4q3mZDFxeq0bg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgdHJlbmQgaW4gU0FQPyIsImxrIjoiR2g5M2FHRjBJR2x6SUhSb1pTQnNZWFJsYzNRZ2RISmxibVFnYVc0Z2MyRnciLCJicyI6ImMtTUs0Rkx4TEZZSWRneFF5RW1zek14TFY4aFBTMU5JelMzSXlhOU1UUzFXeU14VE1ESXdNcldYbUt0bnBDcWxuRm1zVUp4WWdGY3Bsd2VYUW5oR1lva0NVRzFKUmlwUWJVbHFjWWxDU1ZGcVhncElEZEFxZTRtWllVYUtVdkxsZUpRQnJlR3k0WklDbWFSZXJKQ1JXRkNRbWdleXN6eXpKQU5peHFFeUkya3B5WEtzQ2tDNjdiaWtvVDdMU0N3RHlXUVdGNWNDM1ZtU241SllhU194TzhsSVJrb0s2aUVzS2dRWUFRIiwiaWQiOiJmY19JZFdNYWZhdkRmT1Z3YmtQek9YUTZBa18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgdHJlbmQgaW4gU0FQPyIsImxrIjoiR2g5M2FHRjBJR2x6SUhSb1pTQnNZWFJsYzNRZ2RISmxibVFnYVc0Z2MyRnciLCJicyI6ImMtTUs0Rkx4TEZZSWRneFF5RW1zek14TFY4aFBTMU5JelMzSXlhOU1UUzFXeU14VE1ESXdNcldYbUt0bnBDcWxuRm1zVUp4WWdGY3Bsd2VYUW5oR1lva0NVRzFKUmlwUWJVbHFjWWxDU1ZGcVhncElEZEFxZTRtWllVYUtVdkxsZUpRQnJlR3k0WklDbWFSZXJKQ1JXRkNRbWdleXN6eXpKQU5peHFFeUkya3B5WEtzQ2tDNjdiaWtvVDdMU0N3RHlXUVdGNWNDM1ZtU241SllhU194TzhsSVJrb0s2aUVzS2dRWUFRIiwiaWQiOiJmY19JZFdNYWZhdkRmT1Z3YmtQek9YUTZBa18yIn0%3D"
+    },
+    {
+      "question": "What's happening with SAP?",
+      "type": "featured_snippet",
+      "snippet": "September 23, 2025: SAP has reportedly submitted concessions to the European Commission, aimed at resolving antitrust concerns related to its ERP software business practices. The move represents a preemptive effort to avoid a formal investigation that could result in fines of up to 10% of its annual global revenue.",
+      "title": "SAP: Latest news and insights - CIO",
+      "link": "https://www.cio.com/article/3487010/sap-latest-news-and-insights.html#:~:text=September%2023%2C%202025%3A%20SAP%20has,of%20its%20annual%20global%20revenue.",
+      "displayed_link": "https://www.cio.com › article › sap-latest-news-and-insig...",
+      "source_logo": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/lcaHIyIDrjdcRTf63Tu0D1YtzOAszjn57gMlg6b68Xk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJXaGF0J3MgaGFwcGVuaW5nIHdpdGggU0FQPyIsImxrIjoiR2hsM2FHRjBKM01nYUdGd2NHVnVhVzVuSUhkcGRHZ2djMkZ3IiwiYnMiOiJjLU1LNEZMeExGWUlkZ3hReUVtc3pNeExWOGhQUzFOSXpTM0l5YTlNVFMxV3lNeFRNREl3TXJXWG1LdG5wQ3FsbkZtc1VKeFlnRmNwbHdlWFFuaEdZb2tDVUcxSlJpcFFiVWxxY1lsQ1NWRnFYZ3BJRGRBcWU0bVpZVWFLVXZMbGVKUUJyZUd5NFpJQ21hUmVySkNSV0ZDUW1nZXlzenl6SkFOaXhxRXlJMmtweVhLc0NrQzY3Ymlrb1Q3TFNDd0R5V1FXRjVjQzNWbVNuNUpZYVNfeE84bElSa29LNmlFc0tnUVlBUSIsImlkIjoiZmNfSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJXaGF0J3MgaGFwcGVuaW5nIHdpdGggU0FQPyIsImxrIjoiR2hsM2FHRjBKM01nYUdGd2NHVnVhVzVuSUhkcGRHZ2djMkZ3IiwiYnMiOiJjLU1LNEZMeExGWUlkZ3hReUVtc3pNeExWOGhQUzFOSXpTM0l5YTlNVFMxV3lNeFRNREl3TXJXWG1LdG5wQ3FsbkZtc1VKeFlnRmNwbHdlWFFuaEdZb2tDVUcxSlJpcFFiVWxxY1lsQ1NWRnFYZ3BJRGRBcWU0bVpZVWFLVXZMbGVKUUJyZUd5NFpJQ21hUmVySkNSV0ZDUW1nZXlzenl6SkFOaXhxRXlJMmtweVhLc0NrQzY3Ymlrb1Q3TFNDd0R5V1FXRjVjQzNWbVNuNUpZYVNfeE84bElSa29LNmlFc0tnUVlBUSIsImlkIjoiZmNfSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWtfMiJ9"
+    },
+    {
+      "question": "Is SAP having issues today?",
+      "type": "featured_snippet",
+      "snippet": "Sap.com is UP and reachable by us. Please check and report on local outages below ...",
+      "title": "Sap.com - Is SAP Down Right Now?",
+      "link": "https://www.isitdownrightnow.com/sap.com.html#:~:text=Sap.com%20is%20UP%20and,on%20local%20outages%20below%20...",
+      "displayed_link": "https://www.isitdownrightnow.com › sap.com.html",
+      "source_logo": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/lcaHIyIDrjdcRTf63Tu0D93mwV00AV4YxhGZjoF5GX8.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJJcyBTQVAgaGF2aW5nIGlzc3VlcyB0b2RheT8iLCJsayI6IkdocHBjeUJ6WVhBZ2FHRjJhVzVuSUdsemMzVmxjeUIwYjJSaGVRIiwiYnMiOiJjLU1LNEZMeExGWUlkZ3hReUVtc3pNeExWOGhQUzFOSXpTM0l5YTlNVFMxV3lNeFRNREl3TXJXWG1LdG5wQ3FsbkZtc1VKeFlnRmNwbHdlWFFuaEdZb2tDVUcxSlJpcFFiVWxxY1lsQ1NWRnFYZ3BJRGRBcWU0bVpZVWFLVXZMbGVKUUJyZUd5NFpJQ21hUmVySkNSV0ZDUW1nZXlzenl6SkFOaXhxRXlJMmtweVhLc0NrQzY3Ymlrb1Q3TFNDd0R5V1FXRjVjQzNWbVNuNUpZYVNfeE84bElSa29LNmlFc0tnUVlBUSIsImlkIjoiZmNfSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWtfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlpWQXRTSEZLVUhocGVqUk5SRU5uV2poYVpFVjFXa2N5ZWw5aWNVVk5USFZ1ZDA5dWNrRXRSR1ZsWVdKTkxVRTFTRXB5UW1Wc2JVWkdNRXN3YzNGQ05XdFZiMjF3UjNaTk5qTXdkVE5aYkRONFpWUjVlVWQzT0cwMGR4SVhTV1JYVFdGbVlYWkVaazlXZDJKclVIcFBXRkUyUVdzYUlrRktTMHhHYlV4clYyeE5Zell4VVdFNFdWVTNTMnBETW14clVFWjJiV3MxY0VFIiwiZmN2IjoiMyIsImVpIjoiSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWsiLCJxYyI6IkNoaHlaV05sYm5RZ2MyRndJSEJ5WlhOeklISmxiR1ZoYzJVUUFIMF83VEFfIiwicXVlc3Rpb24iOiJJcyBTQVAgaGF2aW5nIGlzc3VlcyB0b2RheT8iLCJsayI6IkdocHBjeUJ6WVhBZ2FHRjJhVzVuSUdsemMzVmxjeUIwYjJSaGVRIiwiYnMiOiJjLU1LNEZMeExGWUlkZ3hReUVtc3pNeExWOGhQUzFOSXpTM0l5YTlNVFMxV3lNeFRNREl3TXJXWG1LdG5wQ3FsbkZtc1VKeFlnRmNwbHdlWFFuaEdZb2tDVUcxSlJpcFFiVWxxY1lsQ1NWRnFYZ3BJRGRBcWU0bVpZVWFLVXZMbGVKUUJyZUd5NFpJQ21hUmVySkNSV0ZDUW1nZXlzenl6SkFOaXhxRXlJMmtweVhLc0NrQzY3Ymlrb1Q3TFNDd0R5V1FXRjVjQzNWbVNuNUpZYVNfeE84bElSa29LNmlFc0tnUVlBUSIsImlkIjoiZmNfSWRXTWFmYXZEZk9Wd2JrUHpPWFE2QWtfMiJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "vfFpDHicxZTbcqpIFIav50HGm-wIntCkitrVHERUoniK5oaC5igghkbB3O33mMt5qnmaaRAVjGZXqqZqlmUDvVb_qw9fr19_e87G_eePv-wo2qJngojjuGoFgeUZVRj4hIoOG0iYgYdCaP887OlGBSKarBgOLeqvkmqqe84cLWLNHX-MljIF3Eo2hFY0FRlrrJisEaEQuHH_bHD4o4qqxqYqkups6O7UNd-p1snaU3VEqD4OAP-58fgvirjpsoAtuxj8l7P2jsl8NoQRi53sSfVkAk6QJRkcpQa3lFicKR3nWiAeK3XmQz65rOvYaSEVk4bxfTv9EIEsXsfenP1RsXvbeTMnf1pQM-_4nOg8JV7KX4NUn-uA826MjtrHrJwFXJEH-X7htmdJkBvxExncMYYHjACMaS9h74Vk1n3tzhYWiSUJ3cLMkIQW4keNcKANs5cQpSixsycy6Jpc-OoOHMHVJdcJF3Cz3LWcaK8ka5mAGo7zAlU3dMVWyB8ZtBCdqUVFav3Oo7BdHZqLXVwdVpnaGdns8MtbildyDdtXdu-cMpE-3uizei9O2-0logkYp8Ann-_3DWRP_tyOyILiaRShzkZNS93cNTV5DhmsgJC_S6XTZUGuj0HGP1cGfH7DhcIipXT3LBZHdtNUFpBKCifLlCxRxrGnWWUvraPbOorii_bSBEna08e66Z3nsoVmEwxYUIZfuCwa4QWKR2S_bfPf-HlwYvQKuSKqvBfN-lTzVfTGk3fhHXYoVXVa4850L8Q5moGvfaOiwv8D3kK9ZdnP8MpfwSvz7Ff1Nj-aS72dZN8DUHDmJufwXuptfHLls7nAOz3DO71Zb0vwMuALeJl78Fqf4OXL8Ir34eWlM7w4-bpUb7NLkE6pAO-36-3yG_U2Y9g4PsrFd7e27hbhXtsRdADFrcV3G6xNLZNuW6BWvXnt5UYRNv3oWdW9H4qjPzP1fnTQK-_0xIDGJnqYgvHDNjQQeggNz8BXouJ7YUCTalswlWUnWkmd991iOEHUWyQAaja0dcA9rhMpiWMD36G3OtiN7frKUdGjII3lptRShqGpzS3ODkZkEq_aK6Y9o2xrtHhbPL1Rj3HSDpdIENBQN6b7pRLVNYXyPWazTbhZv6nNTfTRQFqU9B0BenPOmbZfhGxWiB6SPXI0aPiND7Lih5Bmgdh0wYsMBAtAACoIqoqB9nRLo3RThTXzCTbqLR1WfCs6bOlmrYI2IV37F4JYv8Q",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=vfFpDHicxZTbcqpIFIav50HGm-wIntCkitrVHERUoniK5oaC5igghkbB3O33mMt5qnmaaRAVjGZXqqZqlmUDvVb_qw9fr19_e87G_eePv-wo2qJngojjuGoFgeUZVRj4hIoOG0iYgYdCaP887OlGBSKarBgOLeqvkmqqe84cLWLNHX-MljIF3Eo2hFY0FRlrrJisEaEQuHH_bHD4o4qqxqYqkups6O7UNd-p1snaU3VEqD4OAP-58fgvirjpsoAtuxj8l7P2jsl8NoQRi53sSfVkAk6QJRkcpQa3lFicKR3nWiAeK3XmQz65rOvYaSEVk4bxfTv9EIEsXsfenP1RsXvbeTMnf1pQM-_4nOg8JV7KX4NUn-uA826MjtrHrJwFXJEH-X7htmdJkBvxExncMYYHjACMaS9h74Vk1n3tzhYWiSUJ3cLMkIQW4keNcKANs5cQpSixsycy6Jpc-OoOHMHVJdcJF3Cz3LWcaK8ka5mAGo7zAlU3dMVWyB8ZtBCdqUVFav3Oo7BdHZqLXVwdVpnaGdns8MtbildyDdtXdu-cMpE-3uizei9O2-0logkYp8Ann-_3DWRP_tyOyILiaRShzkZNS93cNTV5DhmsgJC_S6XTZUGuj0HGP1cGfH7DhcIipXT3LBZHdtNUFpBKCifLlCxRxrGnWWUvraPbOorii_bSBEna08e66Z3nsoVmEwxYUIZfuCwa4QWKR2S_bfPf-HlwYvQKuSKqvBfN-lTzVfTGk3fhHXYoVXVa4850L8Q5moGvfaOiwv8D3kK9ZdnP8MpfwSvz7Ff1Nj-aS72dZN8DUHDmJufwXuptfHLls7nAOz3DO71Zb0vwMuALeJl78Fqf4OXL8Ir34eWlM7w4-bpUb7NLkE6pAO-36-3yG_U2Y9g4PsrFd7e27hbhXtsRdADFrcV3G6xNLZNuW6BWvXnt5UYRNv3oWdW9H4qjPzP1fnTQK-_0xIDGJnqYgvHDNjQQeggNz8BXouJ7YUCTalswlWUnWkmd991iOEHUWyQAaja0dcA9rhMpiWMD36G3OtiN7frKUdGjII3lptRShqGpzS3ODkZkEq_aK6Y9o2xrtHhbPL1Rj3HSDpdIENBQN6b7pRLVNYXyPWazTbhZv6nNTfTRQFqU9B0BenPOmbZfhGxWiB6SPXI0aPiND7Lih5Bmgdh0wYsMBAtAACoIqoqB9nRLo3RThTXzCTbqLR1WfCs6bOlmrYI2IV37F4JYv8Q"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "SAP Press Releases, Press Resources",
+      "link": "https://news.sap.com/press-room/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.sap.com/press-room/&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECBYQAQ",
+      "displayed_link": "https://news.sap.com › press-room",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PspnZw92_U1fCNKISdxA5TrQ.png",
+      "snippet": "SAP Announces Q4 and FY 2025 Results · AI in Healthcare: SAP and Fresenius Accelerate Digital Healthcare Delivery · SAP and Syngenta Announce Partnership to ...",
+      "snippet_highlighted_words": [
+        "SAP Announces Q4 and FY 2025 Results"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SAP Announces Q4 and FY 2025 Results · AI in Healthcare: SAP and Fresenius Accelerate Digital Healthcare Delivery · SAP and Syngenta Announce Partnership to ...",
+          "source_info_link": "https://news.sap.com/press-room/",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PstTozHwUB-qAF9ccEHShlmBUQq-jp02Y03NDFBufDiap.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://news.sap.com/press-room/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnews.sap.com%2Fpress-room%2F",
+      "source": "SAP News Center"
+    },
+    {
+      "position": 2,
+      "title": "SAP SE (SAP) Latest Press Releases & Corporate News",
+      "link": "https://finance.yahoo.com/quote/SAP/press-releases/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://finance.yahoo.com/quote/SAP/press-releases/&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECBQQAQ",
+      "displayed_link": "https://finance.yahoo.com › quote › SAP › press-releases",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsoJavwg-724yBNQeEcypgyE.png",
+      "snippet": "SAP SE (SAP) · Pathlock Brings Real-Time SAP Threat Detection to Microsoft Sentinel Solution for SAP · Lemongrass Appoints Abe Iruegas as Chief Sales Officer to ...",
+      "snippet_highlighted_words": [
+        "Pathlock Brings Real-Time SAP Threat Detection to Microsoft Sentinel Solution for SAP"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SAP SE (SAP) · Pathlock Brings Real-Time SAP Threat Detection to Microsoft Sentinel Solution for SAP · Lemongrass Appoints Abe Iruegas as Chief Sales Officer to ...",
+          "source_info_link": "https://finance.yahoo.com/quote/SAP/press-releases/",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsnE_IUQ_wYFw6qzFWHbPcfizOfGGxSVboVmQSziAG9IK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://finance.yahoo.com/quote/SAP/press-releases/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffinance.yahoo.com%2Fquote%2FSAP%2Fpress-releases%2F",
+      "source": "Yahoo Finance"
+    },
+    {
+      "position": 3,
+      "title": "SAP News Center | Company & Customer Stories | Press Room",
+      "link": "https://news.sap.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.sap.com/&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECBoQAQ",
+      "displayed_link": "https://news.sap.com",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_Psi6KCrBnmKzlM1TTDNFD6zI.png",
+      "snippet": "News & press releases from SAP: Read in-depth feature articles on current business and technology trends, customer stories & videos on SAP TV.",
+      "snippet_highlighted_words": [
+        "News & press releases from SAP"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Press",
+            "link": "https://news.sap.com/press-room/"
+          },
+          {
+            "title": "Features",
+            "link": "https://news.sap.com/type/feature-article/"
+          },
+          {
+            "title": "Video",
+            "link": "https://news.sap.com/videos/"
+          },
+          {
+            "title": "Topics",
+            "link": "https://news.sap.com/#topics"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "News & press releases from SAP: Read in-depth feature articles on current business and technology trends, customer stories & videos on SAP TV.",
+          "source_info_link": "https://news.sap.com/",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_Psu7uWWNOw1xPLG0Z4y7nyLQVMo2fSFXMivzUXvYm2TJU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://news.sap.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnews.sap.com%2F",
+      "source": "SAP News Center"
+    },
+    {
+      "position": 4,
+      "title": "SAP PRESS | Official Site",
+      "link": "https://www.sap-press.com/?srsltid=AfmBOopAsnQyZF6D0nSrWb-ql5pOpXT5sgxk1AjmcaT6pWwPf73O54qd",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sap-press.com/%3Fsrsltid%3DAfmBOopAsnQyZF6D0nSrWb-ql5pOpXT5sgxk1AjmcaT6pWwPf73O54qd&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECBkQAQ",
+      "displayed_link": "https://www.sap-press.com",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsqZN8KClcCSf85BrtAStJdA.png",
+      "snippet": "SAP books from the official SAP publisher: SAP HANA, SAP programming, SAP FICO, and more. The only place for SAP PRESS e-books!",
+      "snippet_highlighted_words": [
+        "SAP books from the official SAP publisher"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Finance",
+            "link": "https://www.sap-press.com/finance-controlling/"
+          },
+          {
+            "title": "Logistics",
+            "link": "https://www.sap-press.com/logistics/"
+          },
+          {
+            "title": "Programming",
+            "link": "https://www.sap-press.com/programming/"
+          },
+          {
+            "title": "Administration",
+            "link": "https://www.sap-press.com/administration/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "SAP books from the official SAP publisher: SAP HANA, SAP programming, SAP FICO, and more. The only place for SAP PRESS e-books!",
+          "source_info_link": "https://www.sap-press.com/?srsltid=AfmBOopAsnQyZF6D0nSrWb-ql5pOpXT5sgxk1AjmcaT6pWwPf73O54qd",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PstZ9-SzBobhaywdZexB5H67XnOOl_2EED8R9nczZkoV7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sap-press.com/?srsltid=AfmBOopAsnQyZF6D0nSrWb-ql5pOpXT5sgxk1AjmcaT6pWwPf73O54qd&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sap-press.com%2F%3Fsrsltid%3DAfmBOopAsnQyZF6D0nSrWb-ql5pOpXT5sgxk1AjmcaT6pWwPf73O54qd",
+      "source": "SAP Press"
+    },
+    {
+      "position": 5,
+      "title": "SAP SE ADS (SAP) Press Releases",
+      "link": "https://www.nasdaq.com/market-activity/stocks/sap/press-releases",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nasdaq.com/market-activity/stocks/sap/press-releases&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECC0QAQ",
+      "displayed_link": "https://www.nasdaq.com › ... › Stocks › SAP",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_Psn6_qAfvzS64vUqw8tTQlF8.png",
+      "snippet": "Latest Press Releases ; SAP Quarterly Statement Q4 2025. 7 days ago ; SAP and Syngenta Announce Partnership to Scale AI-Assisted Agriculture. Jan 15, 2026 ; SAP ...",
+      "snippet_highlighted_words": [
+        "SAP Quarterly Statement Q4 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Latest Press Releases ; SAP Quarterly Statement Q4 2025. 7 days ago ; SAP and Syngenta Announce Partnership to Scale AI-Assisted Agriculture. Jan 15, 2026 ; SAP ...",
+          "source_info_link": "https://www.nasdaq.com/market-activity/stocks/sap/press-releases",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_Psuw3q7_NHbTg6dMJBdUKa-Et1ja-AguibL9eN4yvZ07k.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nasdaq.com/market-activity/stocks/sap/press-releases&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nasdaq.com%2Fmarket-activity%2Fstocks%2Fsap%2Fpress-releases",
+      "source": "Nasdaq"
+    },
+    {
+      "position": 6,
+      "title": "SAP Fioneer newsroom",
+      "link": "https://www.sapfioneer.com/news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sapfioneer.com/news/&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECDAQAQ",
+      "displayed_link": "https://www.sapfioneer.com › news",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsjcKZaa6CUFLIV2jSm7N3gI.png",
+      "snippet": "Browse all press releases · SAP Fioneer announces management changes · SAP Fioneer launches Net Zero module for portfolio decarbonization · SAP Fioneer launches AI ...",
+      "snippet_highlighted_words": [
+        "SAP Fioneer announces management changes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Browse all press releases · SAP Fioneer announces management changes · SAP Fioneer launches Net Zero module for portfolio decarbonization · SAP Fioneer launches AI ...",
+          "source_info_link": "https://www.sapfioneer.com/news/",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PshXhAfk1dIGHDxbMSy1Ra4_hmlRhVuIhEugUj4am3JVv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sapfioneer.com/news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sapfioneer.com%2Fnews%2F",
+      "source": "SAP Fioneer"
+    },
+    {
+      "position": 7,
+      "title": "Press Release Archives",
+      "link": "https://news.sap.com/type/press-release/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.sap.com/type/press-release/&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECDEQAQ",
+      "displayed_link": "https://news.sap.com › type › press-release",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PshzTFiMsnD6mNc53R-jR2c4.png",
+      "snippet": "SAP Announces Q4 and FY 2025 Results · SAP Unveils EU AI Cloud: A Unified Vision for Europe's Sovereign AI and Cloud Future · SAP Joins Forces with France's AI ...",
+      "snippet_highlighted_words": [
+        "SAP Announces Q4 and FY 2025 Results"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SAP Announces Q4 and FY 2025 Results · SAP Unveils EU AI Cloud: A Unified Vision for Europe's Sovereign AI and Cloud Future · SAP Joins Forces with France's AI ...",
+          "source_info_link": "https://news.sap.com/type/press-release/",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsngDLZ38_yl_wIJW08Igic85uiiJmRrU7gyO-igT_jJR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://news.sap.com/type/press-release/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnews.sap.com%2Ftype%2Fpress-release%2F",
+      "source": "SAP News Center"
+    },
+    {
+      "position": 8,
+      "title": "sap se News and Press Releases",
+      "link": "https://www.prnewswire.com/news/sap-se/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.prnewswire.com/news/sap-se/&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECC4QAQ",
+      "displayed_link": "https://www.prnewswire.com › news › sap-se",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PssJh5KZ60F-iFOWXGcpChiA.png",
+      "snippet": "Jul 22, 2025, 16:05 ET SAP Quarterly Statement Q2 2025. SAP SE (NYSE: SAP) announced today its financial results for the second quarter ended June 30, 2025....",
+      "snippet_highlighted_words": [
+        "SAP Quarterly Statement Q2 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Jul 22, 2025, 16:05 ET SAP Quarterly Statement Q2 2025. SAP SE (NYSE: SAP) announced today its financial results for the second quarter ended June 30, 2025....",
+          "source_info_link": "https://www.prnewswire.com/news/sap-se/",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsrqVjV9X-OSDnuHI6_CA31UuATdjsDCpaKT1XxNjc3KL.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.prnewswire.com/news/sap-se/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.prnewswire.com%2Fnews%2Fsap-se%2F",
+      "source": "PR Newswire"
+    },
+    {
+      "position": 9,
+      "title": "Press Releases",
+      "link": "https://sapinsider.org/type/press-releases/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sapinsider.org/type/press-releases/&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECC8QAQ",
+      "displayed_link": "https://sapinsider.org › type › press-releases",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsrJj2w5kCFiAR8nUqv5lMgY.png",
+      "snippet": "Stay informed with the latest updates, announcements and events from the largest and fastest growing SAP community worldwide - SAPinsider.",
+      "snippet_highlighted_words": [
+        "Stay informed with the latest updates, announcements and events"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Stay informed with the latest updates, announcements and events from the largest and fastest growing SAP community worldwide - SAPinsider.",
+          "source_info_link": "https://sapinsider.org/type/press-releases/",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PshFJBbLMVmFeKVtydEGtSu6BXBLXfnTzzzyBUalh4184.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://sapinsider.org/type/press-releases/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsapinsider.org%2Ftype%2Fpress-releases%2F",
+      "source": "SAPinsider"
+    },
+    {
+      "position": 10,
+      "title": "Recent Results | SAP Investor Relations",
+      "link": "https://www.sap.com/investors/en/financial-documents-and-events/recent-results.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sap.com/investors/en/financial-documents-and-events/recent-results.html&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0QFnoECDIQAQ",
+      "displayed_link": "https://www.sap.com › financial-documents-and-events",
+      "favicon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PskgjyCwhp_1xxhGWM2bnJDE.png",
+      "snippet": "SAP meets revenue and exceeds non-IFRS operating profit and free cash flow outlook for FY2025 · Total cloud backlog up 22% and up 30% at constant currencies.",
+      "snippet_highlighted_words": [
+        "SAP meets revenue and exceeds non-IFRS operating profit and free cash flow outlook for FY2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SAP meets revenue and exceeds non-IFRS operating profit and free cash flow outlook for FY2025 · Total cloud backlog up 22% and up 30% at constant currencies.",
+          "source_info_link": "https://www.sap.com/investors/en/financial-documents-and-events/recent-results.html",
+          "icon": "https://serpapi.com/searches/698cd51ff2593ad978718f60/images/TlhgzfYx1vq-HPJvyy_PsqbI6BVt3D7NKnfjtT9KHiH7fTd67-SXtwBZosKPLYHi.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sap.com/investors/en/financial-documents-and-events/recent-results.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sap.com%2Finvestors%2Fen%2Ffinancial-documents-and-events%2Frecent-results.html",
+      "source": "SAP"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent sap press release today",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Recent+sap+press+release+today&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+sap+press+release+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent sap press release s 4hana",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Recent+sap+press+release+s+4hana&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+sap+press+release+s+4hana"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent sap press release pdf",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Recent+sap+press+release+pdf&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+sap+press+release+pdf"
+    },
+    {
+      "block_position": 1,
+      "query": "SAP News today",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=SAP+News+today&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+News+today"
+    },
+    {
+      "block_position": 1,
+      "query": "SAP news layoffs",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=SAP+news+layoffs&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+news+layoffs"
+    },
+    {
+      "block_position": 1,
+      "query": "SAP News center",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=SAP+News+center&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+News+center"
+    },
+    {
+      "block_position": 1,
+      "query": "SAP Earnings press Release",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=SAP+Earnings+press+Release&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+Earnings+press+Release"
+    },
+    {
+      "block_position": 1,
+      "query": "SAP TechEd press release",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=SAP+TechEd+press+release&sa=X&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SAP+TechEd+press+release"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=10&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=10&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=20&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=30&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=40&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=50&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=60&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=70&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=80&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Recent+SAP+press+release&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=IdWMafavDfOVwbkPzOXQ6Ak&start=90&sa=N&sstk=Af77f_ekeVLESjf9sqrMh9jE4sFwRH8tuSooNME266qWe5fUP1HiD68Iox7bLZ_bUMsHRBFRjSq-L-xgWmRwhRtArpFqhWHX-M9lLQ&ved=2ahUKEwi2xOj4ktKSAxXzSjABHcwyFJ0Q8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+SAP+press+release&start=90"
+    }
+  }
+}

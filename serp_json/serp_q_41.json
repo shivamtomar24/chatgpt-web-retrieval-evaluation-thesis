@@ -1,0 +1,564 @@
+{
+  "search_metadata": {
+    "id": "698cd3f0bb48adb6389272f1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/P-WTSX8QwU0N1Pc0cWpPkQ/698cd3f0bb48adb6389272f1.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/P-WTSX8QwU0N1Pc0cWpPkQ/698cd3f0bb48adb6389272f1.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:36 UTC",
+    "processed_at": "2026-02-11 19:09:36 UTC",
+    "google_url": "https://www.google.com/search?q=Download+VLC+Media+Player&oq=Download+VLC+Media+Player&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/P-WTSX8QwU0N1Pc0cWpPkQ/698cd3f0bb48adb6389272f1.html",
+    "total_time_taken": 2.33
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Download VLC Media Player",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Download VLC Media Player",
+    "total_results": 26300000,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "How to Download and Install VLC Media Player in Windows ...",
+      "link": "https://www.youtube.com/watch?v=Tvh73iyuajY",
+      "thumbnail": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/saTAo_gea56SZinjBFRqFfxDVcqe_XrZ6yTAkQAZWeE.jpeg",
+      "channel": "United Top Tech",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "How To Install VLC (Quick & Easy)",
+      "link": "https://www.youtube.com/watch?v=vBd8hmZJMFE",
+      "thumbnail": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/GR7SoGGIvzU3oU8TEJvi6fnJL-_5F1LVDHbwBjMQEDE.jpeg",
+      "channel": "GEEKrar",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "How To DOWNLOAD & INSTALL VLC Media Player on ...",
+      "link": "https://www.youtube.com/watch?v=JaQufkw_kSU",
+      "thumbnail": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/bevoNrDFVOrlnoHkWrRrpMt0qxDICrMtFwFq0fnk8_Y.jpeg",
+      "channel": "Filip Delac",
+      "platform": "YouTube"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Official download of VLC media player, the best Open Source ...",
+      "link": "https://images.videolan.org/vlc/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://images.videolan.org/vlc/&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECAwQAQ",
+      "displayed_link": "https://images.videolan.org › vlc",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVw8sm7Vg4uGw7uypg1NGuHQY.png",
+      "snippet": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files, and various streaming protocols. Download VLC.",
+      "snippet_highlighted_words": [
+        "Download VLC"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files, and various streaming protocols. Download VLC.",
+          "source_info_link": "https://images.videolan.org/vlc/",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwxsZgYTP43zzCYxSYiMjb4ZIdek0k3i7ctdMFAFRhGgO.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://images.videolan.org/vlc/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fimages.videolan.org%2Fvlc%2F",
+      "source": "VideoLAN"
+    },
+    {
+      "position": 2,
+      "title": "Download official VLC media player for Windows - VideoLAN",
+      "link": "https://images.videolan.org/vlc/download-windows.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://images.videolan.org/vlc/download-windows.html&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECBkQAQ",
+      "displayed_link": "https://images.videolan.org › vlc › download-windows",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVw8EHYHfrasPgEmU581T1Zcg.png",
+      "snippet": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files, and various streaming protocols. Download VLC.",
+      "snippet_highlighted_words": [
+        "Download VLC"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files, and various streaming protocols. Download VLC.",
+          "source_info_link": "https://images.videolan.org/vlc/download-windows.html",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVw0HBZO1LdlbAE6VDN9Im4VD27PaJqTPy33C3wzkp7wzk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://images.videolan.org/vlc/download-windows.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fimages.videolan.org%2Fvlc%2Fdownload-windows.html",
+      "source": "VideoLAN"
+    },
+    {
+      "position": 3,
+      "title": "VLC for Android - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=org.videolan.vlc&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dorg.videolan.vlc%26hl%3Den_US&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECCQQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=org....",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwyfK8Z7FawjCCkRJToofYfc.png",
+      "snippet": "VLC media player is a free and open source cross-platform multimedia player that plays most multimedia files as well as discs, devices, and network ...",
+      "snippet_highlighted_words": [
+        "VLC media player"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.1,
+            "reviews": 1972925
+          },
+          "extensions": [
+            "4.1(1,972,925)",
+            "Free",
+            "Android",
+            "Entertainment"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "VLC media player is a free and open source cross-platform multimedia player that plays most multimedia files as well as discs, devices, and network ...",
+          "source_info_link": "https://play.google.com/store/apps/details?id=org.videolan.vlc&hl=en_US",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVw6DRgNtF_m3bhKxBLLBU_KPRAAnjxaKPYtvbnof1h7Tk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://play.google.com/store/apps/details?id=org.videolan.vlc&hl=en_US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dorg.videolan.vlc%26hl%3Den_US",
+      "source": "Google Play"
+    },
+    {
+      "position": 4,
+      "title": "VLC - Download and install on Windows",
+      "link": "https://apps.microsoft.com/detail/xpdm1zw6815mqm?hl=en-US&gl=US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.microsoft.com/detail/xpdm1zw6815mqm%3Fhl%3Den-US%26gl%3DUS&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECCcQAQ",
+      "displayed_link": "https://apps.microsoft.com › detail",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwxcmp39FQd6g-A_mXMEcHUg.png",
+      "snippet": "VLC is a free and open-source, portable, cross-platform media player software and streaming media server developed by the VideoLAN project.",
+      "snippet_highlighted_words": [
+        "VLC"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.7,
+            "reviews": 3651
+          },
+          "extensions": [
+            "4.7(3,651)",
+            "Free",
+            "Windows",
+            "Entertainment"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "VLC is a free and open-source, portable, cross-platform media player software and streaming media server developed by the VideoLAN project.",
+          "source_info_link": "https://apps.microsoft.com/detail/xpdm1zw6815mqm?hl=en-US&gl=US",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwzCUVaQN4_lchPxhfGax3poUor2u2lNctay37wBaNFva.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://apps.microsoft.com/detail/xpdm1zw6815mqm?hl=en-US&gl=US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fapps.microsoft.com%2Fdetail%2Fxpdm1zw6815mqm%3Fhl%3Den-US%26gl%3DUS",
+      "source": "Microsoft Store"
+    },
+    {
+      "position": 5,
+      "title": "VLC media player - App Store",
+      "link": "https://apps.apple.com/us/app/vlc-media-player/id650377962",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/us/app/vlc-media-player/id650377962&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECBwQAQ",
+      "displayed_link": "https://apps.apple.com › app › vlc-media-player",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwxGKNcxLCgtkEK0349Xid98.png",
+      "snippet": "VLC is a free and open source cross-platform multimedia player. It can play all your movies, shows and music in most formats directly without conversion.",
+      "snippet_highlighted_words": [
+        "VLC is a free and open source cross-platform multimedia player"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 3.7,
+            "reviews": 5270
+          },
+          "extensions": [
+            "3.7(5,270)",
+            "Free",
+            "iOS",
+            "Entertainment"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "VLC is a free and open source cross-platform multimedia player. It can play all your movies, shows and music in most formats directly without conversion.",
+          "source_info_link": "https://apps.apple.com/us/app/vlc-media-player/id650377962",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwzWq36kUaV0kHo0GCSkDeDQo6EvpAo6zNj5O0nTSGRrW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://apps.apple.com/us/app/vlc-media-player/id650377962&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fvlc-media-player%2Fid650377962",
+      "source": "Apple"
+    },
+    {
+      "position": 6,
+      "title": "Download VLC media player - Free - latest version",
+      "link": "https://vlc-media-player.en.softonic.com/download",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://vlc-media-player.en.softonic.com/download&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECCEQAQ",
+      "displayed_link": "https://vlc-media-player.en.softonic.com › download",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVw9vpP1HlhHvT-tJiT-PM0_I.jpeg",
+      "date": "Dec 28, 2025",
+      "snippet": "Download VLC media player for Windows now from Softonic: 100% safe and virus free. More than 559582 downloads this month. Download VLC media ...",
+      "snippet_highlighted_words": [
+        "Download VLC media player for Windows now from Softonic"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 8.1,
+            "reviews": 84607
+          },
+          "extensions": [
+            "8.1/10(84,607)",
+            "Free",
+            "Windows",
+            "Multimedia"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Download VLC media player for Windows now from Softonic: 100% safe and virus free. More than 559582 downloads this month. Download VLC media ...",
+          "source_info_link": "https://vlc-media-player.en.softonic.com/download",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwyzD2tBJLXCQB9els9O1p1ecqxARrARJdoCqkQilYQH8.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://vlc-media-player.en.softonic.com/download&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvlc-media-player.en.softonic.com%2Fdownload",
+      "source": "Softonic"
+    },
+    {
+      "position": 7,
+      "title": "Download VLC media player (free) for Windows, macOS ...",
+      "link": "https://gizmodo.com/download/vlc-media-player",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://gizmodo.com/download/vlc-media-player&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECDEQAQ",
+      "displayed_link": "https://gizmodo.com › Download › Audio",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwwgz9m4R1YBvJJGdrA98-Is.png",
+      "snippet": "VLC is a free and complete video player. You can download it for your Windows or Linux PC, your Mac, your mobile (smartphone or tablet Android or iOS), your ...",
+      "snippet_highlighted_words": [
+        "VLC is a free and complete video player"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 3.8,
+            "reviews": 1977810
+          },
+          "extensions": [
+            "3.8(1,977,810)",
+            "Free",
+            "Entertainment"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "VLC is a free and complete video player. You can download it for your Windows or Linux PC, your Mac, your mobile (smartphone or tablet Android or iOS), your ...",
+          "source_info_link": "https://gizmodo.com/download/vlc-media-player",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVw7Xp_9yp6SfBAinFqUO_cMKpRZhdqxFQPRhWknNm-2xm.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://gizmodo.com/download/vlc-media-player&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgizmodo.com%2Fdownload%2Fvlc-media-player",
+      "source": "Gizmodo"
+    },
+    {
+      "position": 8,
+      "title": "Download VLC 3.7.0 Beta 1 for Android | Uptodown.com",
+      "link": "https://vlc.en.uptodown.com/android/download",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://vlc.en.uptodown.com/android/download&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQFnoECC0QAQ",
+      "displayed_link": "https://vlc.en.uptodown.com › ... › Video › VLC",
+      "favicon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVw62PKz6M6PIYjmwmZrWHMqc.png",
+      "snippet": "Download the latest version of VLC for Android. One of the best ways to watch videos on Android. VLC is one of Android's most widely used media player...",
+      "snippet_highlighted_words": [
+        "Download the latest version of VLC for Android"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.6,
+            "reviews": 207
+          },
+          "extensions": [
+            "4.6(207)",
+            "Free",
+            "Android"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Download the latest version of VLC for Android. One of the best ways to watch videos on Android. VLC is one of Android's most widely used media player...",
+          "source_info_link": "https://vlc.en.uptodown.com/android/download",
+          "icon": "https://serpapi.com/searches/698cd3f0bb48adb6389272f1/images/RnuH7GPqqQJzG6Xk_GrVwzvvkEc8pVdQLy57ixck3XKrTKmJwzwPs-XXajs5Ub8u.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://vlc.en.uptodown.com/android/download&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvlc.en.uptodown.com%2Fandroid%2Fdownload",
+      "source": "Uptodown"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "United Top Tech",
+      "author_description": "Technology & programming",
+      "source": "YouTube",
+      "duration": "1:23",
+      "extensions": [
+        "70+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/Tvh73iyuajY/hqdefault.jpg"
+      ],
+      "title": "How to Download and Install VLC Media Player in Windows 10/11 Laptop or PC 2026",
+      "link": "https://www.youtube.com/watch?v=Tvh73iyuajY",
+      "date": "3 days ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcStHY-BSO4ZmlcPg1U54u9JSUd-P0pqVIZa3g"
+    },
+    {
+      "author": "Sbneo",
+      "author_description": "Tech tutorials & tips",
+      "source": "YouTube",
+      "duration": "2:38",
+      "extensions": [
+        "10+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/AWB3EW8mswE/hqdefault.jpg"
+      ],
+      "title": "How to Download & Install VLC Media Player in Windows 11 (Step by Step 2026)",
+      "link": "https://www.youtube.com/watch?v=AWB3EW8mswE",
+      "date": "5 days ago"
+    },
+    {
+      "author": "OSTechHelp",
+      "author_description": "Operating system solutions provider",
+      "source": "YouTube",
+      "duration": "2:21",
+      "extensions": [
+        "120+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/0JkDsn2eBvk/hqdefault.jpg"
+      ],
+      "title": "How to install VLC Media Player on Windows 11 [2026]",
+      "link": "https://www.youtube.com/watch?v=0JkDsn2eBvk&vl=en",
+      "date": "3 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT8uWe1HvsM4DF0YrfauFDY1jQeoEKP7Hzcbg"
+    },
+    {
+      "author": "MDTechVideos",
+      "author_description": "Computer tips & tutorials",
+      "source": "YouTube",
+      "duration": "1:58",
+      "extensions": [
+        "2.7K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/jX8hP-ZWsbM/hqdefault.jpg"
+      ],
+      "title": "How To Install VLC Media Player on Windows [Guide]",
+      "link": "https://www.youtube.com/watch?v=jX8hP-ZWsbM",
+      "date": "Nov 17, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTF3ww2Ox7kV52bGXCX809pNN0IZ7oO-6hlNw"
+    },
+    {
+      "author": "Er Karan Arora",
+      "author_description": "Data scientist & corporate trainer",
+      "source": "YouTube",
+      "duration": "1:51",
+      "extensions": [
+        "90+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/0yLIdvqGP_g/hqdefault.jpg"
+      ],
+      "title": "How To Download and Install VLC Media Player in Windows 11 | Play All Video Formats",
+      "link": "https://www.youtube.com/watch?v=0yLIdvqGP_g",
+      "date": "Dec 17, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRGj_JChThW_01HV2guKHOOO9kmxmEj20TB6w"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "VLC media player",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRUZGQqAFUQMu0foiQfVbhY0nIMdJN2AJGe8uu&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=VLC+media+player&stick=H4sIAAAAAAAAAOMwVOLUz9U3MEovqjT_xciwgYXhFQs3F0LsFQsPFxeIlxGfVJWeBpdMK87NNUMozTYosXjFwsXFAeIlxeciFKablZlYwE0xrSovTyl_xcLLxQ3iGhrlVeUYW8IVG6eVW5TDFRuZG5sWGi5iFQjzcVbITU3JTFQoyEmsTC26xSbJsFT5Nn9rT8hipZouhgzGLMeP0p0nP80_vncRh1hAan5BTqpCYk5xvkJxamJRcoZCWn7RCg5GANRHTSbuAAAA&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQs9oBKAB6BAguEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=VLC+media+player&stick=H4sIAAAAAAAAAOMwVOLUz9U3MEovqjT_xciwgYXhFQs3F0LsFQsPFxeIlxGfVJWeBpdMK87NNUMozTYosXjFwsXFAeIlxeciFKablZlYwE0xrSovTyl_xcLLxQ3iGhrlVeUYW8IVG6eVW5TDFRuZG5sWGi5iFQjzcVbITU3JTFQoyEmsTC26xSbJsFT5Nn9rT8hipZouhgzGLMeP0p0nP80_vncRh1hAan5BTqpCYk5xvkJxamJRcoZCWn7RCg5GANRHTSbuAAAA"
+        },
+        {
+          "name": "PotPlayer",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDq_NoEozYGb-9ThSA1B6q-5ZUAXKDlI31DaHr&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PotPlayer&stick=H4sIAAAAAAAAAOMwVOLSz9U3yIhPqkpP-8XIsIGF4RULNxcnSNAovajS_BULDxeSErhkWnFurhlCabZBicUrFi4uDhAvKT4XoTDdrMzEAm6KaVV5eUr5KxZeLm4Q19AoryrH2BKu2Dit3KIcrtjI3Ni00HARK2dAfklATmJlatEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS8wtyUhUSc4rzFYpTE4uSMxTS8otWcDACADflN4HoAAAA&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQs9oBKAB6BAguEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PotPlayer&stick=H4sIAAAAAAAAAOMwVOLSz9U3yIhPqkpP-8XIsIGF4RULNxcnSNAovajS_BULDxeSErhkWnFurhlCabZBicUrFi4uDhAvKT4XoTDdrMzEAm6KaVV5eUr5KxZeLm4Q19AoryrH2BKu2Dit3KIcrtjI3Ni00HARK2dAfklATmJlatEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS8wtyUhUSc4rzFYpTE4uSMxTS8otWcDACADflN4HoAAAA"
+        },
+        {
+          "name": "KMPlayer",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMWENNHJgK1rdsWXSIkWbOFLD2HLaNjXxlqrTz&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=KMPlayer&stick=H4sIAAAAAAAAAOMwVOLUz9U3SCvOzTX7xciwgYXhFQs3F1jMKL2o0vwVCw8XF4iXEZ9UlZ4GlwRrQCjNNiixeMXCxcUB4iXF5yIUppuVmVjATTGtKi9PKX_FwsvFDeIaGuVV5RhbwhUbp5VblMMVG5kbmxYaLmLl8PYNyEmsTC26xSbJsFT5Nn9rT8hipZouhgzGLMeP0p0nP80_vncRh1hAan5BTqpCYk5xvkJxamJRcoZCWn7RCg5GAFxvxTHmAAAA&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQs9oBKAB6BAguEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=KMPlayer&stick=H4sIAAAAAAAAAOMwVOLUz9U3SCvOzTX7xciwgYXhFQs3F1jMKL2o0vwVCw8XF4iXEZ9UlZ4GlwRrQCjNNiixeMXCxcUB4iXF5yIUppuVmVjATTGtKi9PKX_FwsvFDeIaGuVV5RhbwhUbp5VblMMVG5kbmxYaLmLl8PYNyEmsTC26xSbJsFT5Nn9rT8hipZouhgzGLMeP0p0nP80_vncRh1hAan5BTqpCYk5xvkJxamJRcoZCWn7RCg5GAFxvxTHmAAAA"
+        },
+        {
+          "name": "Media Player Classic",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXaR5088vFh_lpEnyEqSqz1NdUgAGevU2OxDv0&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Media+Player+Classic&stick=H4sIAAAAAAAAAOMwVOLUz9U3MMo2KLH4xciwgYXhFQs3F0QsvajS_BULDxcXiJcRn1SVngaXTCvOzTVDKAVpf8XCxcUB4iXF5yIUppuVmVjATTGtKi9PKX_FwsvFDeIaGuVV5RhbwhUbp5VblMMVG5kbmxYaLmIV8U1NyUxUCMhJrEwtUnDOSSwuzky-xSbJsFT5Nn9rT8hipZouhgzGLMeP0p0nP80_vncRh1hAan5BTqpCYk5xvkJxamJRcoZCWn7RCg5GAEtuw2ryAAAA&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQs9oBKAB6BAguEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Media+Player+Classic&stick=H4sIAAAAAAAAAOMwVOLUz9U3MMo2KLH4xciwgYXhFQs3F0QsvajS_BULDxcXiJcRn1SVngaXTCvOzTVDKAVpf8XCxcUB4iXF5yIUppuVmVjATTGtKi9PKX_FwsvFDeIaGuVV5RhbwhUbp5VblMMVG5kbmxYaLmIV8U1NyUxUCMhJrEwtUnDOSSwuzky-xSbJsFT5Nn9rT8hipZouhgzGLMeP0p0nP80_vncRh1hAan5BTqpCYk5xvkJxamJRcoZCWn7RCg5GAEtuw2ryAAAA"
+        },
+        {
+          "name": "Windows Media Player",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf4xEb8zSCEW4_o9dMsFi8lVPlyXuFdVMnu9Fu&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Windows+Media+Player&stick=H4sIAAAAAAAAAOMwVOLQz9U3SIrPTfvFyLCBheEVCzcXJ0jIKL2o0vwVCw8XF4iXEZ9UlZ4Gl0wrzs01QyjNNiixeMXCxQU3Cy6VblZmYgE3xbSqvDyl_BULLxc3iGtolFeVY2wJV2ycVm5RDldsZG5sWmi4iFUkPDMvJb-8WME3NSUzUSEgJ7EytegWmyTDUuXb_K09IYuVaroYMhizHD9Kd578NP_43kUcYgGp-QU5qQqJOcX5CsWpiUXJGQpp-UUrOBgBRWvK-vEAAAA&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQs9oBKAB6BAguEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Windows+Media+Player&stick=H4sIAAAAAAAAAOMwVOLQz9U3SIrPTfvFyLCBheEVCzcXJ0jIKL2o0vwVCw8XF4iXEZ9UlZ4Gl0wrzs01QyjNNiixeMXCxQU3Cy6VblZmYgE3xbSqvDyl_BULLxc3iGtolFeVY2wJV2ycVm5RDldsZG5sWmi4iFUkPDMvJb-8WME3NSUzUSEgJ7EytegWmyTDUuXb_K09IYuVaroYMhizHD9Kd578NP_43kUcYgGp-QU5qQqJOcX5CsWpiUXJGQpp-UUrOBgBRWvK-vEAAAA"
+        },
+        {
+          "name": "GOM Player",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5vzpv_GpMMixeNrSNv2o-xJFYqWXVBte5SQro&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=GOM+Player&stick=H4sIAAAAAAAAAOMwVOLUz9U3SDcrM7H4xciwgYXhFQs3F1jMKL2o0vwVCw8XF4iXEZ9UlZ4Gl0wrzs01QyjNNiixeMXCxcUB4iXF5yIUgk2Gm2JaVV6eUv6KhZeLG8Q1NMqryjG2hCs2Tiu3KIcrNjI3Ni00XMTK5e7vqxCQk1iZWnSLTZJhqfJt_taekMVKNV0MGYxZjh-lO09-mn987yIOsYDU_IKcVIXEnOJ8heLUxKLkDIW0_KIVHIwA_pngf-gAAAA&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQs9oBKAB6BAguECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GOM+Player&stick=H4sIAAAAAAAAAOMwVOLUz9U3SDcrM7H4xciwgYXhFQs3F1jMKL2o0vwVCw8XF4iXEZ9UlZ4Gl0wrzs01QyjNNiixeMXCxcUB4iXF5yIUgk2Gm2JaVV6eUv6KhZeLG8Q1NMqryjG2hCs2Tiu3KIcrNjI3Ni00XMTK5e7vqxCQk1iZWnSLTZJhqfJt_taekMVKNV0MGYxZjh-lO09-mn987yIOsYDU_IKcVIXEnOJ8heLUxKLkDIW0_KIVHIwA_pngf-gAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "VLC media player download 64 bit Windows 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=VLC+media+player+download+64+bit+Windows+10&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=VLC+media+player+download+64+bit+Windows+10"
+    },
+    {
+      "block_position": 1,
+      "query": "Download VLC media player Mac",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+VLC+media+player+Mac&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+media+player+Mac"
+    },
+    {
+      "block_position": 1,
+      "query": "Download VLC media player for Windows 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+VLC+media+player+for+Windows+10&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+media+player+for+Windows+10"
+    },
+    {
+      "block_position": 1,
+      "query": "VLC media player download 64-bit Windows 11",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=VLC+media+player+download+64-bit+Windows+11&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=VLC+media+player+download+64-bit+Windows+11"
+    },
+    {
+      "block_position": 1,
+      "query": "VLC media player download 64-bit Windows 7",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=VLC+media+player+download+64-bit+Windows+7&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=VLC+media+player+download+64-bit+Windows+7"
+    },
+    {
+      "block_position": 1,
+      "query": "Download VLC media player for PC",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+VLC+media+player+for+PC&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+media+player+for+PC"
+    },
+    {
+      "block_position": 1,
+      "query": "VLC media Player download 32-bit Windows 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=VLC+media+Player+download+32-bit+Windows+10&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=VLC+media+Player+download+32-bit+Windows+10"
+    },
+    {
+      "block_position": 1,
+      "query": "Download VLC media player for Windows 11",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+VLC+media+player+for+Windows+11&sa=X&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+media+player+for+Windows+11"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=10&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8NMDegQILBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=10&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAE",
+      "3": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=20&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAG",
+      "4": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=30&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAI",
+      "5": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=40&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAK",
+      "6": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=50&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAM",
+      "7": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=60&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAO",
+      "8": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=70&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAQ",
+      "9": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=80&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAS",
+      "10": "https://www.google.com/search?q=Download+VLC+Media+Player&sca_esv=5b6dfac1f9c325dc&ei=8dOMacefPLbQ2roPg6fLqQo&start=90&sa=N&sstk=Af77f_e4fyJ4tW-b0jJxTTaBhUl1JDpyV-kBzmP1ObBlykVQjrH_Cr-NSCEix3E4MwPWZFPMvgkQIBv8nLPiLFAZmYkczj4miZCR6g&ved=2ahUKEwiH3JzokdKSAxU2qFYBHYPTMqUQ8tMDegQILBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+VLC+Media+Player&start=90"
+    }
+  }
+}

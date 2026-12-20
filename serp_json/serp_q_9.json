@@ -1,0 +1,695 @@
+{
+  "search_metadata": {
+    "id": "698cd31050849c3766ed6f0d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/UgXZ4-i1qm_mLKl6QsP4YQ/698cd31050849c3766ed6f0d.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/UgXZ4-i1qm_mLKl6QsP4YQ/698cd31050849c3766ed6f0d.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:52 UTC",
+    "processed_at": "2026-02-11 19:05:52 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Volkswagen&oq=official+website+of+Volkswagen&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/UgXZ4-i1qm_mLKl6QsP4YQ/698cd31050849c3766ed6f0d.html",
+    "total_time_taken": 3.16
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Volkswagen",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Volkswagen",
+    "total_results": 21700000,
+    "time_taken_displayed": 0.41,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "Exclusively for Everyone | Drive a Car that Defines you",
+      "link": "https://www.vw.com/en/models/tiguan.html",
+      "displayed_link": "https://www.vw.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVlvX9kNKSAxVKLdQBHW3qM6wYACICCAEQABoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAAYASAAEgIuqfD_BwE&cid=CAASuwHkaPdECPdfuQ4lFy798m7wBV1FnuiTE_grutyYpaVF9sLGzMidCTZnRZI3KvZtcglKMsLuei8Bo1aa3HmFBqsgWYYji9KWTu7t9JIn_iJW4zxuGO5M1mPjoKt0q6gkmF_mOVTGUhNxBvr2rOKX3VM6T63rYw2NmZW2qyVBkbWO52f0LhAdCS3ZEIFrlXJB66JucNAZa1NoRJ8QOn1sjfMeZHI2dgGXYGOnYkjkicgRIqBDlazh3mWeZPhS&cce=2&category=acrcp_v1_71&sig=AOD64_0KF5FlYF8aQfS2QBVlLyoG0M-SXw&q&nis=4&adurl",
+      "description": "Get a Beautifully Designed SUV from VW® Packed with Power and Features. Experience The 2026 Tiguan: A Powerful, Stylish SUV with a Luxurious Interior. Horsepower Improvement.",
+      "source": "Volkswagen®",
+      "sitelinks": [
+        {
+          "title": "Models",
+          "link": "https://www.vw.com/en/models.html?sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQwgUoAXoECA4QEA"
+        },
+        {
+          "title": "The 2026 Volkswagen® Tiguan",
+          "link": "https://www.vw.com/en/models/tiguan.html%7Bignore%7D?campaign=20053103_ALWAYSONSEARCH&cpid=%7Bcampaignid%7D%7C%7Badgroupid%7D&country=US&adchan=SEAH&adplt=PSEAC&publisher=GOGL&adpl=20072658&adcr=Tiguan+GM+Retention+Google&format=NU&language=EN&adpay=pd&gclsrc=aw.ds&%7B_dsmrktparam%7D=&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQwgUoA3oECA4QEg"
+        },
+        {
+          "title": "Find a Dealer",
+          "link": "https://www.vw.com/app/dccsearch/vw-us/en/?sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQwgUoBXoECA4QFA"
+        },
+        {
+          "title": "View Specs and Features Today",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVlvX9kNKSAxVKLdQBHW3qM6wYACICCAEQCxoCb2E&ae=2&co=1&ase=2&gclid=EAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAAYASAFEgIL_fD_BwE&cid=CAASuwHkaPdECPdfuQ4lFy798m7wBV1FnuiTE_grutyYpaVF9sLGzMidCTZnRZI3KvZtcglKMsLuei8Bo1aa3HmFBqsgWYYji9KWTu7t9JIn_iJW4zxuGO5M1mPjoKt0q6gkmF_mOVTGUhNxBvr2rOKX3VM6T63rYw2NmZW2qyVBkbWO52f0LhAdCS3ZEIFrlXJB66JucNAZa1NoRJ8QOn1sjfMeZHI2dgGXYGOnYkjkicgRIqBDlazh3mWeZPhS&cce=2&category=acrcp_v1_71&sig=AOD64_0sVl-M3UnofPYTueCC7E7zk7DRxg&q=&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQwgUoB3oECA4QFg&adurl="
+        },
+        {
+          "title": "Contact a VW Dealer",
+          "link": "https://www.vw.com/en/dealers.html?sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQwgUoCXoECA4QGA"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "top",
+      "title": "Volkswagen Service Center | Take Advantage of VW Specials",
+      "link": "https://www.vwservicedeals.com/louisiana/lafayette/volkswagen/service_and_repair_volkswagen/Southwest_Volkswagen/",
+      "displayed_link": "http://www.vwservicedeals.com › volkswagen › service",
+      "tracking_link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjVlvX9kNKSAxVKLdQBHW3qM6wYACICCAEQARoCb2E&co=1&ase=2&gclid=EAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAAYAiAAEgIASfD_BwE&cid=CAASuwHkaPdECPdfuQ4lFy798m7wBV1FnuiTE_grutyYpaVF9sLGzMidCTZnRZI3KvZtcglKMsLuei8Bo1aa3HmFBqsgWYYji9KWTu7t9JIn_iJW4zxuGO5M1mPjoKt0q6gkmF_mOVTGUhNxBvr2rOKX3VM6T63rYw2NmZW2qyVBkbWO52f0LhAdCS3ZEIFrlXJB66JucNAZa1NoRJ8QOn1sjfMeZHI2dgGXYGOnYkjkicgRIqBDlazh3mWeZPhS&cce=2&category=acrcp_v1_32&sig=AOD64_35F9XGqzbXTcg2soYE42uRe8E9dA&q&nis=4&adurl=http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/service_and_repair_volkswagen/ppc/185672546/618969650334?gad_source%3D1%26gad_campaignid%3D325778674%26gbraid%3D0AAAAADhBy97J5hHP5lIReCWLW8-2ATVyP%26gclid%3DEAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAAYAiAAEgIASfD_BwE",
+      "description": "Find a Local Volkswagen Dealership & Book a Service Appointment Online. No one Knows Volkswagen Vehicles Better than Volkswagen-Certified Technicians.",
+      "source": "vwservicedeals.com",
+      "sitelinks": [
+        {
+          "title": "View Service Offers",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/brakes_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=7743346"
+        },
+        {
+          "title": "Find A Service Center",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/tires_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=8675056"
+        },
+        {
+          "title": "Get Directions Now",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/oil_change_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=3808727"
+        },
+        {
+          "title": "Book an Appointment",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/battery_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=7737571"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "block_position": "top",
+      "title": "Great Local VW Offers | Located In Louisiana | Sales, Parts & Service",
+      "link": "https://www.southpointvw.com/searchnew.aspx",
+      "displayed_link": "https://www.southpointvw.com › 2026 › new",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVlvX9kNKSAxVKLdQBHW3qM6wYACICCAEQAhoCb2E&co=1&ase=2&gclid=EAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAAYAyAAEgJNAfD_BwE&cid=CAASuwHkaPdECPdfuQ4lFy798m7wBV1FnuiTE_grutyYpaVF9sLGzMidCTZnRZI3KvZtcglKMsLuei8Bo1aa3HmFBqsgWYYji9KWTu7t9JIn_iJW4zxuGO5M1mPjoKt0q6gkmF_mOVTGUhNxBvr2rOKX3VM6T63rYw2NmZW2qyVBkbWO52f0LhAdCS3ZEIFrlXJB66JucNAZa1NoRJ8QOn1sjfMeZHI2dgGXYGOnYkjkicgRIqBDlazh3mWeZPhS&cce=2&category=acrcp_v1_32&sig=AOD64_2xrqDScXvnBotEvzNVX_1ec-lXOA&q&nis=4&adurl",
+      "description": "Proudly offering transparent pricing and competitive vehicle specials. Shop online today.",
+      "source": "southpointvw.com"
+    },
+    {
+      "position": 4,
+      "block_position": "bottom",
+      "title": "Volkswagen Service | Take Advantage of VW Specials",
+      "link": "https://www.vwservicedeals.com/louisiana/lafayette/volkswagen/service_and_repair_volkswagen/Southwest_Volkswagen/",
+      "displayed_link": "http://www.vwservicedeals.com › volkswagen › service",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVlvX9kNKSAxVKLdQBHW3qM6wYACICCAIQABoCb2E&co=1&ase=2&gclid=EAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAMYASAAEgJG_vD_BwE&cid=CAASuwHkaPdECPdfuQ4lFy798m7wBV1FnuiTE_grutyYpaVF9sLGzMidCTZnRZI3KvZtcglKMsLuei8Bo1aa3HmFBqsgWYYji9KWTu7t9JIn_iJW4zxuGO5M1mPjoKt0q6gkmF_mOVTGUhNxBvr2rOKX3VM6T63rYw2NmZW2qyVBkbWO52f0LhAdCS3ZEIFrlXJB66JucNAZa1NoRJ8QOn1sjfMeZHI2dgGXYGOnYkjkicgRIqBDlazh3mWeZPhS&cce=2&category=acrcp_v1_32&sig=AOD64_17iufPYSPMuGaNh04T93QcKOB_Pg&q&nis=4&adurl",
+      "description": "Book a Service Appointment Online: Find a Local VW Dealer & View Coupons. No one Knows Volkswagen Vehicles Better than Volkswagen-Certified Technicians.",
+      "source": "vwservicedeals.com",
+      "sitelinks": [
+        {
+          "title": "View Service Offers",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/brakes_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=7743346"
+        },
+        {
+          "title": "Find A Service Center",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/tires_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=8675056"
+        },
+        {
+          "title": "Get Directions Now",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/oil_change_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=3808727"
+        },
+        {
+          "title": "Book an Appointment",
+          "link": "http://www.vwservicedeals.com/louisiana/lafayette/volkswagen/battery_volkswagen/ppc/%7Bparam1%7D/%7Bcreative%7D/%7BMatchType%7D?FeedItemId=7737571"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "block_position": "bottom",
+      "title": "Great Local VW Offers | Shop The VW Lineup | Sales, Parts & Service",
+      "link": "https://www.southpointvw.com/searchnew.aspx",
+      "displayed_link": "https://www.southpointvw.com › 2026 › new",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVlvX9kNKSAxVKLdQBHW3qM6wYACICCAIQARoCb2E&co=1&ase=2&gclid=EAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAMYAiAAEgJu2vD_BwE&cid=CAASuwHkaPdECPdfuQ4lFy798m7wBV1FnuiTE_grutyYpaVF9sLGzMidCTZnRZI3KvZtcglKMsLuei8Bo1aa3HmFBqsgWYYji9KWTu7t9JIn_iJW4zxuGO5M1mPjoKt0q6gkmF_mOVTGUhNxBvr2rOKX3VM6T63rYw2NmZW2qyVBkbWO52f0LhAdCS3ZEIFrlXJB66JucNAZa1NoRJ8QOn1sjfMeZHI2dgGXYGOnYkjkicgRIqBDlazh3mWeZPhS&cce=2&category=acrcp_v1_32&sig=AOD64_0qaXDO9sxwvDZDTGMH_GOOxDF7sA&q&nis=4&adurl",
+      "description": "Proudly offering transparent pricing and competitive vehicle specials. Shop online today. Discover performance and style at your local VW dealership.",
+      "source": "southpointvw.com",
+      "sitelinks": [
+        {
+          "title": "Shop Online",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjVlvX9kNKSAxVKLdQBHW3qM6wYACICCAIQChoCb2E&co=1&ase=2&gclid=EAIaIQobChMI1Zb1_ZDSkgMVSi3UAR1t6jOsEAMYAiAFEgJTbPD_BwE&cid=CAASuwHkaPdECPdfuQ4lFy798m7wBV1FnuiTE_grutyYpaVF9sLGzMidCTZnRZI3KvZtcglKMsLuei8Bo1aa3HmFBqsgWYYji9KWTu7t9JIn_iJW4zxuGO5M1mPjoKt0q6gkmF_mOVTGUhNxBvr2rOKX3VM6T63rYw2NmZW2qyVBkbWO52f0LhAdCS3ZEIFrlXJB66JucNAZa1NoRJ8QOn1sjfMeZHI2dgGXYGOnYkjkicgRIqBDlazh3mWeZPhS&cce=2&category=acrcp_v1_32&sig=AOD64_3iqsrBo00W1tLHC0bVeMMNQFHSRQ&adurl=&q="
+        },
+        {
+          "title": "Volkswagen College Grad",
+          "link": "https://www.southpointvw.com/vw-college-grad.html"
+        },
+        {
+          "title": "Service",
+          "link": "https://www.southpointvw.com/service.aspx"
+        },
+        {
+          "title": "Located In Louisiana",
+          "link": "https://www.southpointvw.com/searchnew.aspx"
+        },
+        {
+          "title": "Used Vehicle Specials",
+          "link": "https://www.southpointvw.com/usedspecials.html"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the Volkswagen website?",
+      "type": "featured_snippet",
+      "snippet": "VW.com. | Official Home of Volkswagen Cars & SUVs.",
+      "title": "VW.com | Official Home of Volkswagen Cars & SUVs",
+      "link": "https://www.vw.com/en.html#:~:text=VW.com,Home%20of%20Volkswagen%20Cars%20%26%20SUVs",
+      "displayed_link": "https://www.vw.com › ...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIFZvbGtzd2FnZW4gd2Vic2l0ZT8iLCJsayI6IkdoNTNhR0YwSUdseklIUm9aU0IyYjJ4cmMzZGhaMlZ1SUhkbFluTnBkR1UiLCJicyI6ImMyM092UTZDUUJCRzBkaHVaVWt3eXBqWTJSRjdZbU5sWndUYkFRWjI0XzRRRnRuNERzWm5GbWdnWURuSnlmMkdYVmlRY0d4QVdHZzRRV3prMHpvc1NZT2oxSXFHSXU5clFfQjNicUxhaFdJUGRwcDJURkdJVEtBRWphcV81dkhNcUFyMU9fSS1kYmoxTndzLUxyQXJPMDdMS2RrR0xFa3BkQWtaMXIwZXcxRmZtN3czMTEzdGtIQ1JjWWdUVUNZbmFRRnJBb1U1Z2RERHd2MTI3djZxd3IwZnVJRzI3aDk5V1Z5dmZnIiwiaWQiOiJmY19FdE9NYWRmVEx2YW5xdHNQc0tfbHdRNF8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIFZvbGtzd2FnZW4gd2Vic2l0ZT8iLCJsayI6IkdoNTNhR0YwSUdseklIUm9aU0IyYjJ4cmMzZGhaMlZ1SUhkbFluTnBkR1UiLCJicyI6ImMyM092UTZDUUJCRzBkaHVaVWt3eXBqWTJSRjdZbU5sWndUYkFRWjI0XzRRRnRuNERzWm5GbWdnWURuSnlmMkdYVmlRY0d4QVdHZzRRV3prMHpvc1NZT2oxSXFHSXU5clFfQjNicUxhaFdJUGRwcDJURkdJVEtBRWphcV81dkhNcUFyMU9fSS1kYmoxTndzLUxyQXJPMDdMS2RrR0xFa3BkQWtaMXIwZXcxRmZtN3czMTEzdGtIQ1JjWWdUVUNZbmFRRnJBb1U1Z2RERHd2MTI3djZxd3IwZnVJRzI3aDk5V1Z5dmZnIiwiaWQiOiJmY19FdE9NYWRmVEx2YW5xdHNQc0tfbHdRNF8yIn0%3D"
+    },
+    {
+      "question": "What is the official name of the Volkswagen company?",
+      "type": "featured_snippet",
+      "snippet": "To reflect the company's increasing global diversification from its headquarters and main plant (the Volkswagenwerk in Wolfsburg), on 4 July 1985, the company name was changed again—to Volkswagen Aktiengesellschaft (Volkswagen AG).",
+      "title": "Volkswagen Aktiengesellschaft",
+      "link": "https://en.wikipedia.org/wiki/Volkswagen_Group#:~:text=To%20reflect%20the%20company's%20increasing,Volkswagen%20Aktiengesellschaft%20(Volkswagen%20AG).",
+      "displayed_link": "https://en.wikipedia.org › wiki › Volkswagen_Group",
+      "source_logo": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/pNQKpshWZnY8vMuc2oaQwpp8fqkFnMLht9BAQQgbATg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG9mZmljaWFsIG5hbWUgb2YgdGhlIFZvbGtzd2FnZW4gY29tcGFueT8iLCJsayI6IkdodHZabVpwWTJsaGJDQnVZVzFsSUc5bUlIWnZiR3R6ZDJGblpXNCIsImJzIjoiYzIzT3ZRNkNRQkJHMGRodVpVa3d5cGpZMlJGN1ltTmxad1RiQVFaMjRfNFFGdG40RHNabkZtZ2dZRG5KeWYyR1hWaVFjR3hBV0dnNFFXemswem9zU1lPajFJcUdJdTlyUV9CM2JxTGFoV0lQZHBwMlRGR0lUS0FFamFxXzV2SE1xQXIxT19JLWRiajFOd3MtTHJBck8wN0xLZGtHTEVrcGRBa1oxcjBldzFGZm03dzMxMTN0a0hDUmNZZ1RVQ1luYVFGckFvVTVnZEREd3YxMjd2NnF3cjBmdUlHMjdoOTlXVnl2ZmciLCJpZCI6ImZjX0V0T01hZGZUTHZhbnF0c1BzS19sd1E0XzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG9mZmljaWFsIG5hbWUgb2YgdGhlIFZvbGtzd2FnZW4gY29tcGFueT8iLCJsayI6IkdodHZabVpwWTJsaGJDQnVZVzFsSUc5bUlIWnZiR3R6ZDJGblpXNCIsImJzIjoiYzIzT3ZRNkNRQkJHMGRodVpVa3d5cGpZMlJGN1ltTmxad1RiQVFaMjRfNFFGdG40RHNabkZtZ2dZRG5KeWYyR1hWaVFjR3hBV0dnNFFXemswem9zU1lPajFJcUdJdTlyUV9CM2JxTGFoV0lQZHBwMlRGR0lUS0FFamFxXzV2SE1xQXIxT19JLWRiajFOd3MtTHJBck8wN0xLZGtHTEVrcGRBa1oxcjBldzFGZm03dzMxMTN0a0hDUmNZZ1RVQ1luYVFGckFvVTVnZEREd3YxMjd2NnF3cjBmdUlHMjdoOTlXVnl2ZmciLCJpZCI6ImZjX0V0T01hZGZUTHZhbnF0c1BzS19sd1E0XzIifQ%3D%3D"
+    },
+    {
+      "question": "What is the best selling car of Volkswagen?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Historically, the Volkswagen Golf is VW's all-time best-selling car, with over 35 million sold globally, known for versatility and practicality; however, the Tiguan has recently become VW's top seller in many markets, including the U.S. in 2025, reflecting a shift towards SUVs, while the popular Jetta remains a strong seller in the passenger car segment.",
+          "snippet_links": [
+            {
+              "text": "Volkswagen Golf",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Volkswagen+Golf&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQxccNegQIdRAB"
+            },
+            {
+              "text": "Tiguan",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tiguan&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQxccNegQIehAB"
+            },
+            {
+              "text": "Jetta",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Jetta&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQxccNegQIehAC"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "All-Time Best-Seller",
+          "reference_indexes": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Volkswagen Golf: With its launch in 1974, the Golf became a global phenomenon, praised for its compact size, performance (GTI, R models), and adaptable design, making it VW's most iconic and highest-selling vehicle ever."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Recent & Current Best-Sellers",
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Volkswagen Tiguan:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Volkswagen+Tiguan&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQxccNegUIgAEQAw",
+              "snippet": "This compact SUV has surpassed the Golf in recent years, becoming Volkswagen's top model worldwide, especially in markets like the U.S. and China, thanks to its SUV popularity."
+            },
+            {
+              "title": "Volkswagen Jetta:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Volkswagen+Jetta&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQxccNegUIhwEQAw",
+              "snippet": "While SUVs dominate, the Jetta remains the most popular passenger car for Volkswagen in the U.S."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Takeaway",
+          "reference_indexes": [
+            0,
+            5
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "The Golf is the historical giant, but the Tiguan is currently leading sales, demonstrating a market shift towards SUVs, though the traditional Golf and Jetta remain strong contenders."
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ21bA9iLhFaABVxf4wxI7g_oWZOe1ryiGVYkfwUqGCSfQXS1K8mAJPY5yN&s",
+      "references": [
+        {
+          "title": "2025 (Full Year) USA: Volkswagen US Car Sales by VW Model",
+          "link": "https://www.best-selling-cars.com/usa/2025-full-year-usa-volkswagen-us-car-sales-by-vw-model/#:~:text=%E2%86%92%E2%86%92%20Latest%20USA%20Car,passenger%20car%20in%20the%20US.",
+          "snippet": "Jan 6, 2026 — →→ Latest USA Car Sales by Brand in 2025, 2024-2018. 2025 (Full Year) USA: Volkswagen US Car Sales by VW Model. January...",
+          "source": "Car Sales Statistics",
+          "index": 0
+        },
+        {
+          "title": "Volkswagen Tiguan is the brand's current bestseller, breaking six ...",
+          "link": "https://media.vw.com/releases/1294#:~:text=The%20Tiguan%20is%20currently%20manufactured,in%20hybrid%20drivetrain%20for%20Europe.",
+          "snippet": "The Tiguan is currently manufactured at four Volkswagen plants spread across four time zones, thus ensuring almost around-the-cloc...",
+          "source": "VW.com",
+          "index": 1
+        },
+        {
+          "title": "Volkswagen Passenger Cars: global car sales by model - Statista",
+          "link": "https://www.statista.com/statistics/461115/most-popular-models-of-volkswagen-group-by-worldwide-delivery/#:~:text=Volkswagen%20Passenger%20Cars:%20car%20deliveries,in%20the%20future%20auto%20industry.",
+          "snippet": "Nov 29, 2025 — Volkswagen Passenger Cars: car deliveries by popular model worldwide 2024. Published by Statista Research Department,",
+          "source": "Statista",
+          "index": 2
+        },
+        {
+          "title": "The Volkswagen Golf is the German automaker’s Top-Selling ...",
+          "link": "https://www.southernteamvolkswagen.com/the-volkswagen-golf-is-the-german-automakers-top-selling-vehicle-of-all-time/",
+          "snippet": "Jul 7, 2024 — The Volkswagen Golf is the German automaker's Top-Selling Vehicle of All Time * The Volkswagen Golf is a staple in the...",
+          "source": "Southern Team Volkswagen",
+          "index": 3
+        },
+        {
+          "title": "Volkswagen Golf - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Volkswagen_Golf#:~:text=Historically%2C%20the%20Golf%20is%20Volkswagen's,units%20sold%20as%20of%202019.&text=The%20original%20Golf%20Mk1%20was,car%20in%20Europe%20in%202001.",
+          "snippet": "Historically, the Golf is Volkswagen's best-selling model and is among the world's top three best-selling nameplates, with more th...",
+          "source": "Wikipedia",
+          "index": 4
+        },
+        {
+          "title": "Which Volkswagen Cars Are Selling the Most? A Comprehensive ...",
+          "link": "https://www.vwofstreetsboro.com/blog/which-volkswagen-cars-are-selling-the-most-a-comprehensive-guide-for-streetsboro-drivers/#:~:text=for%20genuine%20components.-,Volkswagen's%20Best%2DSelling%20Vehicle%20of%20All%20Time,interest%20and%20sales%20over%20decades.",
+          "snippet": "Aug 31, 2025 — Volkswagen's Best-Selling Vehicle of All Time When discussing Volkswagen's all-time best-selling vehicle, the Volkswag...",
+          "source": "Volkswagen of Streetsboro",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGJlc3Qgc2VsbGluZyBjYXIgb2YgVm9sa3N3YWdlbj8iLCJsayI6IkdodDJiMnhyYzNkaFoyVnVJR0psYzNRZ2MyVnNiR2x1WnlCallYSSIsImJzIjoiYzIzT3ZRNkNRQkJHMGRodVpVa3d5cGpZMlJGN1ltTmxad1RiQVFaMjRfNFFGdG40RHNabkZtZ2dZRG5KeWYyR1hWaVFjR3hBV0dnNFFXemswem9zU1lPajFJcUdJdTlyUV9CM2JxTGFoV0lQZHBwMlRGR0lUS0FFamFxXzV2SE1xQXIxT19JLWRiajFOd3MtTHJBck8wN0xLZGtHTEVrcGRBa1oxcjBldzFGZm03dzMxMTN0a0hDUmNZZ1RVQ1luYVFGckFvVTVnZEREd3YxMjd2NnF3cjBmdUlHMjdoOTlXVnl2ZmciLCJpZCI6ImZjX0V0T01hZGZUTHZhbnF0c1BzS19sd1E0XzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGJlc3Qgc2VsbGluZyBjYXIgb2YgVm9sa3N3YWdlbj8iLCJsayI6IkdodDJiMnhyYzNkaFoyVnVJR0psYzNRZ2MyVnNiR2x1WnlCallYSSIsImJzIjoiYzIzT3ZRNkNRQkJHMGRodVpVa3d5cGpZMlJGN1ltTmxad1RiQVFaMjRfNFFGdG40RHNabkZtZ2dZRG5KeWYyR1hWaVFjR3hBV0dnNFFXemswem9zU1lPajFJcUdJdTlyUV9CM2JxTGFoV0lQZHBwMlRGR0lUS0FFamFxXzV2SE1xQXIxT19JLWRiajFOd3MtTHJBck8wN0xLZGtHTEVrcGRBa1oxcjBldzFGZm03dzMxMTN0a0hDUmNZZ1RVQ1luYVFGckFvVTVnZEREd3YxMjd2NnF3cjBmdUlHMjdoOTlXVnl2ZmciLCJpZCI6ImZjX0V0T01hZGZUTHZhbnF0c1BzS19sd1E0XzIifQ%3D%3D"
+    },
+    {
+      "question": "Which VW models are made in the USA?",
+      "type": "featured_snippet",
+      "title": "Which VW Models Are Made in America?",
+      "link": "https://www.volkswagenofgrandblanc.com/volkswagen-built-in-america.html",
+      "list": [
+        "Atlas.",
+        "Atlas Cross Sport.",
+        "ID.4."
+      ],
+      "displayed_link": "https://www.volkswagenofgrandblanc.com › volkswagen...",
+      "source_logo": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/pNQKpshWZnY8vMuc2oaQwjfm08af9JFz-rLts8KZ_Kg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoaWNoIFZXIG1vZGVscyBhcmUgbWFkZSBpbiB0aGUgVVNBPyIsImxrIjoiR2g5M2FHbGphQ0IyZHlCdGIyUmxiSE1nWVhKbElHMWhaR1VnYVc0Z2RYTmgiLCJicyI6ImMyM092UTZDUUJCRzBkaHVaVWt3eXBqWTJSRjdZbU5sWndUYkFRWjI0XzRRRnRuNERzWm5GbWdnWURuSnlmMkdYVmlRY0d4QVdHZzRRV3prMHpvc1NZT2oxSXFHSXU5clFfQjNicUxhaFdJUGRwcDJURkdJVEtBRWphcV81dkhNcUFyMU9fSS1kYmoxTndzLUxyQXJPMDdMS2RrR0xFa3BkQWtaMXIwZXcxRmZtN3czMTEzdGtIQ1JjWWdUVUNZbmFRRnJBb1U1Z2RERHd2MTI3djZxd3IwZnVJRzI3aDk5V1Z5dmZnIiwiaWQiOiJmY19FdE9NYWRmVEx2YW5xdHNQc0tfbHdRNF8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVuZDBaVEk0WkZBelowZFBlamgxVFV4a1dFRXdWV1pDWDFNM1JYTkdVRkZtVWkxUVlVUXhhVGg1Y0ZsRWNFMVNTazVJY2w5d2QxbExZMlZuVlRabVVWcDZlbE41WW5wUGNHUkVSUzB5WTFwYU9IRm9WMm80TFZCTFVSSVhSWFJQVFdGa1psUk1kbUZ1Y1hSelVITkxYMngzVVRRYUlrRktTMHhHYlVsc09FWmhRa0pvTFhoTlQybzRaak5aY21Sdk5HODRVa1pZTUdjIiwiZmN2IjoiMyIsImVpIjoiRXRPTWFkZlRMdmFucXRzUHNLX2x3UTQiLCJxYyI6IkNoNXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSFp2Ykd0emQyRm5aVzRRQUgwT2cxSV8iLCJxdWVzdGlvbiI6IldoaWNoIFZXIG1vZGVscyBhcmUgbWFkZSBpbiB0aGUgVVNBPyIsImxrIjoiR2g5M2FHbGphQ0IyZHlCdGIyUmxiSE1nWVhKbElHMWhaR1VnYVc0Z2RYTmgiLCJicyI6ImMyM092UTZDUUJCRzBkaHVaVWt3eXBqWTJSRjdZbU5sWndUYkFRWjI0XzRRRnRuNERzWm5GbWdnWURuSnlmMkdYVmlRY0d4QVdHZzRRV3prMHpvc1NZT2oxSXFHSXU5clFfQjNicUxhaFdJUGRwcDJURkdJVEtBRWphcV81dkhNcUFyMU9fSS1kYmoxTndzLUxyQXJPMDdMS2RrR0xFa3BkQWtaMXIwZXcxRmZtN3czMTEzdGtIQ1JjWWdUVUNZbmFRRnJBb1U1Z2RERHd2MTI3djZxd3IwZnVJRzI3aDk5V1Z5dmZnIiwiaWQiOiJmY19FdE9NYWRmVEx2YW5xdHNQc0tfbHdRNF8yIn0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "VW.com | Official Home of Volkswagen Cars & SUVs",
+      "link": "https://www.vw.com/en.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vw.com/en.html&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECA8QAQ",
+      "displayed_link": "https://www.vw.com › ...",
+      "thumbnail": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTJ9oyt5nVHrtE1F9ph-g6Aw.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTFTvReF1BXQeSqzKYpBwrUA.png",
+      "snippet": "Explore the latest Volkswagen vehicle models, discover exclusive offers, stay updated with the latest information, and check out pricing details.",
+      "snippet_highlighted_words": [
+        "Explore the latest Volkswagen vehicle models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore the latest Volkswagen vehicle models, discover exclusive offers, stay updated with the latest information, and check out pricing details.",
+          "source_info_link": "https://www.vw.com/en.html",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTPiDHDZhY9WT74zsEizsrHzJCRmfOJnuhN0XhfqTTV6d.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.vw.com/en.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.vw.com%2Fen.html",
+      "source": "VW.com"
+    },
+    {
+      "position": 2,
+      "title": "VW Models: SUVs, Sedans, Electric cars | Volkswagen",
+      "link": "https://www.vw.com/en/models.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vw.com/en/models.html&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECCkQAQ",
+      "displayed_link": "https://www.vw.com › models",
+      "thumbnail": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTDBPGOJa4wDrelkBI9w9oUg.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTPHCbKpmQi6MwgA2SV8U2So.png",
+      "snippet": "Explore Volkswagen's diverse lineup featuring sedans, electric cars and SUVs. Discover the complete VW model list and exclusive offers on our website.",
+      "snippet_highlighted_words": [
+        "Volkswagen's diverse lineup featuring sedans, electric cars and SUVs"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore Volkswagen's diverse lineup featuring sedans, electric cars and SUVs. Discover the complete VW model list and exclusive offers on our website.",
+          "source_info_link": "https://www.vw.com/en/models.html",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTLq7kMTJ2TbFfEhYdTr7ik4U7qPvVM6hXcMO460l0jH6.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.vw.com/en/models.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.vw.com%2Fen%2Fmodels.html",
+      "source": "VW.com"
+    },
+    {
+      "position": 3,
+      "title": "Volkswagen Group",
+      "link": "https://www.volkswagen-group.com/en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.volkswagen-group.com/en&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECB4QAQ",
+      "displayed_link": "https://www.volkswagen-group.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTH2N_GEcxFEBWh0SqmzcxK8.png",
+      "snippet": "Volkswagen is driving forward modern mobility – with new technologies, smart connectivity, and sustainable solutions for the future.",
+      "snippet_highlighted_words": [
+        "Volkswagen"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Volkswagen is driving forward modern mobility – with new technologies, smart connectivity, and sustainable solutions for the future.",
+          "source_info_link": "https://www.volkswagen-group.com/en",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTPT9doVsshACY5hRkCpLSNC6vsNyH_fuEBC3Gw2ENrK1.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.volkswagen-group.com/en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.volkswagen-group.com%2Fen",
+      "source": "volkswagen-group.com"
+    },
+    {
+      "position": 4,
+      "title": "VW Car Builder: Customize Your Vehicle | Volkswagen",
+      "link": "https://www.vw.com/en/builder.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vw.com/en/builder.html&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECCIQAQ",
+      "displayed_link": "https://www.vw.com › builder",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTGTrBCM6tTxO0g_zyLph5Iw.png",
+      "snippet": "Discover the power of customization with our car builder: personalize your Volkswagen to suit your unique preferences and lifestyle.",
+      "snippet_highlighted_words": [
+        "personalize your Volkswagen"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the power of customization with our car builder: personalize your Volkswagen to suit your unique preferences and lifestyle.",
+          "source_info_link": "https://www.vw.com/en/builder.html",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTGuVBiE-_n37SZ7UOIU11OX0XFeeolKUzEEfeM7_1nbA.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.vw.com/en/builder.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.vw.com%2Fen%2Fbuilder.html",
+      "source": "VW.com"
+    },
+    {
+      "position": 5,
+      "title": "Volkswagen Group of America",
+      "link": "https://www.volkswagengroupofamerica.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.volkswagengroupofamerica.com/&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECCgQAQ",
+      "displayed_link": "https://www.volkswagengroupofamerica.com",
+      "snippet": "Volkswagen Group of America.",
+      "snippet_highlighted_words": [
+        "Volkswagen"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Volkswagen Group of America.",
+          "source_info_link": "https://www.volkswagengroupofamerica.com/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.volkswagengroupofamerica.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.volkswagengroupofamerica.com%2F",
+      "source": "Volkswagen Group of America"
+    },
+    {
+      "position": 6,
+      "title": "Help and Support | Volkswagen",
+      "link": "https://www.vw.com/en/contact.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vw.com/en/contact.html&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECCMQAQ",
+      "displayed_link": "https://www.vw.com › contact",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTHw4qb7g7cUdOc7zoMatQtA.png",
+      "snippet": "We're here to support you. Access Volkswagen assistance in a single, convenient location, or connect with a skilled expert for personalized guidance.",
+      "snippet_highlighted_words": [
+        "Volkswagen assistance"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We're here to support you. Access Volkswagen assistance in a single, convenient location, or connect with a skilled expert for personalized guidance.",
+          "source_info_link": "https://www.vw.com/en/contact.html",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTISsAQHlKkwV1zVoDafzbO1O7ojYyQKeKg0VsWXhxzq1.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.vw.com/en/contact.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.vw.com%2Fen%2Fcontact.html",
+      "source": "VW.com"
+    },
+    {
+      "position": 7,
+      "title": "Volkswagen Newsroom",
+      "link": "https://www.volkswagen-newsroom.com/en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.volkswagen-newsroom.com/en&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECB0QAQ",
+      "displayed_link": "https://www.volkswagen-newsroom.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTAPP1nTgNtnlQpDznVMmnyM.png",
+      "snippet": "The Volkswagen Newsroom is a service of Volkswagen AG for journalists, bloggers, and multipliers. It offers the latest news for press and media.",
+      "snippet_highlighted_words": [
+        "Volkswagen Newsroom"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Volkswagen Newsroom is a service of Volkswagen AG for journalists, bloggers, and multipliers. It offers the latest news for press and media.",
+          "source_info_link": "https://www.volkswagen-newsroom.com/en",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTDU4SItTyjs9zG5IO9QN5EuEQihgr3gknhuVV2Bfq1Px.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.volkswagen-newsroom.com/en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.volkswagen-newsroom.com%2Fen",
+      "source": "Volkswagen Newsroom"
+    },
+    {
+      "position": 8,
+      "title": "VW Parts, Accessories, and DriverGear - The VW Online Store ...",
+      "link": "https://parts.vw.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://parts.vw.com/&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECD0QAQ",
+      "displayed_link": "https://parts.vw.com",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTGjyU2VjuMUihZKsbBvkx_Y.png",
+      "snippet": "Volkswagen Parts, Accessories and VW DriverGear online with The VW Online Store and Catalog. Trust our nationwide network of local VW Dealerships to help ...",
+      "snippet_highlighted_words": [
+        "Volkswagen Parts, Accessories and VW DriverGear"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Volkswagen Parts, Accessories and VW DriverGear online with The VW Online Store and Catalog. Trust our nationwide network of local VW Dealerships to help ...",
+          "source_info_link": "https://parts.vw.com/",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTNEh51ZBfNsQ4oBYSaUjIC3rWkGFCkOxbEHDoR25H5gD.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://parts.vw.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fparts.vw.com%2F",
+      "source": "VW Parts"
+    },
+    {
+      "position": 9,
+      "title": "Volkswagen UK | The official Volkswagen website",
+      "link": "https://www.volkswagen.co.uk/en.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.volkswagen.co.uk/en.html&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECEMQAQ",
+      "displayed_link": "https://www.volkswagen.co.uk › ...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRim-if_pBlY5CAWjHVpHlE3Gsm_M_Lj-C8D8hyOQz9LkNXvQqZx94y&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTDEvgnoBFhmfWTOfWaCUZEQ.png",
+      "snippet": "Welcome to Volkswagen UK. Explore all our offers on new, used, hybrid and electric cars, & find the model and financing options for your Volkswagen today.",
+      "snippet_highlighted_words": [
+        "Volkswagen UK"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Welcome to Volkswagen UK. Explore all our offers on new, used, hybrid and electric cars, & find the model and financing options for your Volkswagen today.",
+          "source_info_link": "https://www.volkswagen.co.uk/en.html",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTI5bqahYarfVFUiRR1XSiSEy3BGlU4m3HEs6nUWoyfIr.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.volkswagen.co.uk/en.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.volkswagen.co.uk%2Fen.html",
+      "source": "Volkswagen"
+    },
+    {
+      "position": 10,
+      "title": "Official Media Site NEWSROOM - Volkswagen",
+      "link": "https://media.vw.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://media.vw.com/&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQFnoECDwQAQ",
+      "displayed_link": "https://media.vw.com",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS66Vgr7PVh6dGo6USJnHTtxdlj5qgaku1syPbXcjdlA-lRPOdJHEG4&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTOJjNPiu7k8EuMl0gCpDcDA.png",
+      "snippet": "Volkswagen of America, Inc., is proud to announce that Car and Driver has named the 2026 Volkswagen Golf GTI, Golf R, and Tiguan to the 2026 Editors' Choice ...",
+      "snippet_highlighted_words": [
+        "Volkswagen of America, Inc"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Volkswagen of America, Inc., is proud to announce that Car and Driver has named the 2026 Volkswagen Golf GTI, Golf R, and Tiguan to the 2026 Editors' Choice ...",
+          "source_info_link": "https://media.vw.com/",
+          "icon": "https://serpapi.com/searches/698cd31050849c3766ed6f0d/images/n8lP4yiacYjHoo7W3XwfTOqovwj_MVt0bd0FUcOy4YjJuIi1-A0-y0nZPE1pO0bx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://media.vw.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmedia.vw.com%2F",
+      "source": "VW.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official website of volkswagen polo",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+volkswagen+polo&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+volkswagen+polo"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of volkswagen tiguan",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+volkswagen+tiguan&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+volkswagen+tiguan"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of volkswagen passat",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+volkswagen+passat&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+volkswagen+passat"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of volkswagen jetta",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+volkswagen+jetta&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+volkswagen+jetta"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of volkswagen suv",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+volkswagen+suv&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+volkswagen+suv"
+    },
+    {
+      "block_position": 1,
+      "query": "Volkswagen models list with pictures",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Volkswagen+models+list+with+pictures&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Volkswagen+models+list+with+pictures"
+    },
+    {
+      "block_position": 1,
+      "query": "Volkswagen SUV",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Volkswagen+SUV&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Volkswagen+SUV"
+    },
+    {
+      "block_position": 1,
+      "query": "Volkswagen car price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Volkswagen+car+price&sa=X&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Volkswagen+car+price"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=10&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8NMDegQIMBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=10&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAE",
+      "3": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=20&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAG",
+      "4": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=30&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAI",
+      "5": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=40&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAK",
+      "6": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=50&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAM",
+      "7": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=60&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAO",
+      "8": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=70&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAQ",
+      "9": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=80&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAS",
+      "10": "https://www.google.com/search?q=official+website+of+Volkswagen&sca_esv=5b6dfac1f9c325dc&ei=EtOMadfTLvanqtsPsK_lwQ4&start=90&sa=N&sstk=Af77f_fDpJoHfVZrH8VeX5rbE7eYmFy0Sxfr1DQ9oFTh84rZaMfZnTwhhYro5hCh9Zf2XpfHZcjKUud1qUz30OZzrijO_r74-_zltA&ved=2ahUKEwjXpOT9kNKSAxX2k2oFHbBXOegQ8tMDegQIMBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Volkswagen&start=90"
+    }
+  }
+}

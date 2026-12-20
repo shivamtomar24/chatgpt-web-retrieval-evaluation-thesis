@@ -1,0 +1,704 @@
+{
+  "search_metadata": {
+    "id": "698cd4424707f1e31a1a1e87",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6uCCVtfuR-Pfl7y6QDz6yw/698cd4424707f1e31a1a1e87.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/6uCCVtfuR-Pfl7y6QDz6yw/698cd4424707f1e31a1a1e87.json_with_pixel_position",
+    "created_at": "2026-02-11 19:10:58 UTC",
+    "processed_at": "2026-02-11 19:10:58 UTC",
+    "google_url": "https://www.google.com/search?q=Explain+machine+learning+basics&oq=Explain+machine+learning+basics&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/6uCCVtfuR-Pfl7y6QDz6yw/698cd4424707f1e31a1a1e87.html",
+    "total_time_taken": 10.3
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Explain machine learning basics",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Explain machine learning basics",
+    "total_results": 196000000,
+    "time_taken_displayed": 0.37,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "All Machine Learning Concepts Explained in 22 Minutes",
+      "link": "https://www.youtube.com/watch?v=Fa_V9fP2tpU",
+      "thumbnail": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/Ab7-9U3jrYJ5ihqueKvbDUjgoh6li0KFUtDoCY1Ro-s.jpeg",
+      "channel": "Infinite Codes",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Introduction to ML: What is Machine Learning? | ML for ...",
+      "link": "https://www.youtube.com/watch?v=bk12t0Xz5FM",
+      "thumbnail": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/B9cxed7M34MWUAT4lqZPKpjlUz1iU7bqXtvM7tPEzpo.jpeg",
+      "channel": "Kylie Ying",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Machine Learning Explained in 100 Seconds",
+      "link": "https://www.youtube.com/watch?v=PeMlggyqz0Y",
+      "thumbnail": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/6nSTZGtajoP9TMD7RWY_4OhxwXTZBqndVIGXO4FleUs.jpeg",
+      "channel": "Fireship",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What are the basics of machine learning?",
+      "type": "featured_snippet",
+      "snippet": "Machine learning is the subset of artificial intelligence (AI) focused on algorithms that can “learn” the patterns of training data and, subsequently, make accurate inferences about new data.",
+      "title": "What is Machine Learning? | IBM",
+      "link": "https://www.ibm.com/think/topics/machine-learning#:~:text=Machine%20learning%20is%20the%20subset,accurate%20inferences%20about%20new%20data.",
+      "displayed_link": "https://www.ibm.com › think › topics › machine-learning",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGJhc2ljcyBvZiBtYWNoaW5lIGxlYXJuaW5nPyIsImxrIjoiR2lKM2FHRjBJR2x6SUdKaGMybGpjeUJ2WmlCdFlXTm9hVzVsSUd4bFlYSnVhVzVuIiwiYnMiOiJjLU1LNXRJSXowZ3NVVWdzU2xVb3lVaFZTRW9zemt3dVZzaFBVOGhOVE03SXpFdFZ5RWxOTE1yTHpFdTNsOWlpYmFRaXBWUU9VcDVaakVjbGx3ZVhpa2QtdVVKS3ZrSmxmcWxDYWtWQlRtSm1IaFlEbndRWnlVcEpRLVdCSXBnbUJYSnBvempQUktFZ015Y25zUWlIQzU4N0djbEx5ZUpWeEJYSnBZVmlwTGxDY1VsaWVpcDJFNDIwcFRUTGlWVXR3QWdBIiwiaWQiOiJmY19UTlNNYVkyTkVZRGQxZThQMWRXc2lBY184In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGJhc2ljcyBvZiBtYWNoaW5lIGxlYXJuaW5nPyIsImxrIjoiR2lKM2FHRjBJR2x6SUdKaGMybGpjeUJ2WmlCdFlXTm9hVzVsSUd4bFlYSnVhVzVuIiwiYnMiOiJjLU1LNXRJSXowZ3NVVWdzU2xVb3lVaFZTRW9zemt3dVZzaFBVOGhOVE03SXpFdFZ5RWxOTE1yTHpFdTNsOWlpYmFRaXBWUU9VcDVaakVjbGx3ZVhpa2QtdVVKS3ZrSmxmcWxDYWtWQlRtSm1IaFlEbndRWnlVcEpRLVdCSXBnbUJYSnBvempQUktFZ015Y25zUWlIQzU4N0djbEx5ZUpWeEJYSnBZVmlwTGxDY1VsaWVpcDJFNDIwcFRUTGlWVXR3QWdBIiwiaWQiOiJmY19UTlNNYVkyTkVZRGQxZThQMWRXc2lBY184In0%3D"
+    },
+    {
+      "question": "How do you explain machine learning?",
+      "type": "featured_snippet",
+      "snippet": "ML is short for Machine Learning which is a branch of artificial intelligence (AI) and computer science that leverages data and algorithms to enable AI systems to learn and improve in a manner similar to humans, progressively enhancing their accuracy over time.",
+      "title": "What is Machine Learning? - ML Technology Explained - AWS",
+      "link": "https://aws.amazon.com/what-is/machine-learning/#:~:text=ML%20is%20short%20for%20Machine,enhancing%20their%20accuracy%20over%20time.",
+      "displayed_link": "https://aws.amazon.com › what-is › machine-learning",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiSG93IGRvIHlvdSBleHBsYWluIG1hY2hpbmUgbGVhcm5pbmc/IiwibGsiOiJHaHRsZUhCc1lXbHVhVzVuSUcxaFkyaHBibVVnYkdWaGNtNXBibWMiLCJicyI6ImMtTUs1dElJejBnc1VVZ3NTbFVveVVoVlNFb3N6a3d1VnNoUFU4aE5UTTdJekV0VnlFbE5MTXJMekV1M2w5aWliYVFpcFZRT1VwNVpqRWNsbHdlWGlrZC11VUpLdmtKbGZxbENha1ZCVG1KbUhoWURud1FaeVVwSlEtV0JJcGdtQlhKcG96alBSS0VnTXljbnNRaUhDNTg3R2NsTHllSlZ4QlhKcFlWaXBMbENjVWxpZWlwMkU0MjBwVFRMaVZVdHdBZ0EiLCJpZCI6ImZjX1ROU01hWTJORVlEZDFlOFAxZFdzaUFjXzgifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiSG93IGRvIHlvdSBleHBsYWluIG1hY2hpbmUgbGVhcm5pbmc%2FIiwibGsiOiJHaHRsZUhCc1lXbHVhVzVuSUcxaFkyaHBibVVnYkdWaGNtNXBibWMiLCJicyI6ImMtTUs1dElJejBnc1VVZ3NTbFVveVVoVlNFb3N6a3d1VnNoUFU4aE5UTTdJekV0VnlFbE5MTXJMekV1M2w5aWliYVFpcFZRT1VwNVpqRWNsbHdlWGlrZC11VUpLdmtKbGZxbENha1ZCVG1KbUhoWURud1FaeVVwSlEtV0JJcGdtQlhKcG96alBSS0VnTXljbnNRaUhDNTg3R2NsTHllSlZ4QlhKcFlWaXBMbENjVWxpZWlwMkU0MjBwVFRMaVZVdHdBZ0EiLCJpZCI6ImZjX1ROU01hWTJORVlEZDFlOFAxZFdzaUFjXzgifQ%3D%3D"
+    },
+    {
+      "question": "What are the 4 pillars of machine learning?",
+      "type": "featured_snippet",
+      "snippet": "I will present a unified perspective on the field of machine learning, following the structure of my recent book, “Probabilistic Machine Learning: Advanced Topics” which is centered on the “4 pillars of ML”: predictions, decisions, discovery and generation.",
+      "title": "The Four Pillars of Machine Learning - MBZUAI",
+      "date": "Jan 27, 2025",
+      "link": "https://mbzuai.ac.ae/news/the-four-pillars-of-machine-learning/#:~:text=I%20will%20present%20a%20unified,%2C%20decisions%2C%20discovery%20and%20generation.",
+      "displayed_link": "https://mbzuai.ac.ae › news › the-four-pillars-of-machine...",
+      "source_logo": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/Qjzvg3b-d1IvH4oQFKmcu9Eevq3lj3eOWI8bx5gcwa4.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDQgcGlsbGFycyBvZiBtYWNoaW5lIGxlYXJuaW5nPyIsImxrIjoiR2gwMElIQnBiR3hoY25NZ2IyWWdiV0ZqYUdsdVpTQnNaV0Z5Ym1sdVp3IiwiYnMiOiJjLU1LNXRJSXowZ3NVVWdzU2xVb3lVaFZTRW9zemt3dVZzaFBVOGhOVE03SXpFdFZ5RWxOTE1yTHpFdTNsOWlpYmFRaXBWUU9VcDVaakVjbGx3ZVhpa2QtdVVKS3ZrSmxmcWxDYWtWQlRtSm1IaFlEbndRWnlVcEpRLVdCSXBnbUJYSnBvempQUktFZ015Y25zUWlIQzU4N0djbEx5ZUpWeEJYSnBZVmlwTGxDY1VsaWVpcDJFNDIwcFRUTGlWVXR3QWdBIiwiaWQiOiJmY19UTlNNYVkyTkVZRGQxZThQMWRXc2lBY184In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDQgcGlsbGFycyBvZiBtYWNoaW5lIGxlYXJuaW5nPyIsImxrIjoiR2gwMElIQnBiR3hoY25NZ2IyWWdiV0ZqYUdsdVpTQnNaV0Z5Ym1sdVp3IiwiYnMiOiJjLU1LNXRJSXowZ3NVVWdzU2xVb3lVaFZTRW9zemt3dVZzaFBVOGhOVE03SXpFdFZ5RWxOTE1yTHpFdTNsOWlpYmFRaXBWUU9VcDVaakVjbGx3ZVhpa2QtdVVKS3ZrSmxmcWxDYWtWQlRtSm1IaFlEbndRWnlVcEpRLVdCSXBnbUJYSnBvempQUktFZ015Y25zUWlIQzU4N0djbEx5ZUpWeEJYSnBZVmlwTGxDY1VsaWVpcDJFNDIwcFRUTGlWVXR3QWdBIiwiaWQiOiJmY19UTlNNYVkyTkVZRGQxZThQMWRXc2lBY184In0%3D"
+    },
+    {
+      "question": "What are the 7 stages of machine learning?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The 7 steps of machine learning involve a lifecycle from understanding the problem to deploying the solution: Problem Definition, Data Collection, Data Preparation, Model Training/Selection, Model Evaluation, Hyperparameter Tuning/Improvement, and Deployment/Prediction, forming a continuous loop for creating predictive models, with key stages focusing on gathering, cleaning, training, and testing data to make accurate forecasts.",
+          "snippet_highlighted_words": [
+            "Problem Definition, Data Collection, Data Preparation, Model Training/Selection, Model Evaluation, Hyperparameter Tuning/Improvement, and Deployment/Prediction"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a summary of the 7 stages of machine learning:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=qbt27GAHb-Q&t=286",
+            "thumbnail": "https://i.ytimg.com/vi/qbt27GAHb-Q/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mysmwCBPxBfE2ewoFgS_vUvxl0Ew",
+            "source": "Data-Driven Science",
+            "date": "Feb 5, 2023"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Here's a breakdown of each step:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Problem Definition:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Problem+Definition&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQxccNegUIogEQAw",
+              "snippet": "Clearly define the business problem and what you want the model to achieve (e.g., predict sales, classify images).",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            },
+            {
+              "title": "Data Collection:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Data+Collection&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQxccNegUImgEQAw",
+              "snippet": "Gather relevant data from various sources, focusing on quantity and quality.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Data Preparation/Processing:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Data+Preparation/Processing&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQxccNegUIowEQAw",
+              "snippet": "Clean the data (handle missing values, errors) and transform it (normalize, encode) for the model.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            },
+            {
+              "title": "Model Selection & Training:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model+Selection+%26+Training&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQxccNegUIrwEQAw",
+              "snippet": "Choose an appropriate algorithm (like regression or decision trees) and train it on your prepared data to find patterns.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            },
+            {
+              "title": "Model Evaluation:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Model+Evaluation&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQxccNegUIqwEQAw",
+              "snippet": "Test the model's performance using metrics like accuracy or precision on unseen data to see how well it works.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Hyperparameter Tuning/Improvement:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Hyperparameter+Tuning/Improvement&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQxccNegUIrAEQAw",
+              "snippet": "Fine-tune the model's settings (hyperparameters) to boost performance, often involving experimentation.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Deployment & Prediction:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Deployment+%26+Prediction&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQxccNegUIrgEQAw",
+              "snippet": "Deploy the final model to make real-world predictions on new data, followed by ongoing monitoring.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can watch this video to see how to build a machine learning model:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=jwTaBztqTZ0&t=288",
+            "thumbnail": "https://i.ytimg.com/vi/jwTaBztqTZ0/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3l93g7mJa_LmZVYpimUepJ_DmXhLg",
+            "source": "Infinite Codes",
+            "date": "Jun 27, 2024"
+          }
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX9fB6MWaHdWhsRsIAPOlou2Jk6Mk-OeYFl-badUjLuzZu3jYjmnn8ir1O&s",
+      "references": [
+        {
+          "title": "7 Stages of Machine Learning — A Framework | by Data-Driven Science",
+          "link": "https://medium.com/@datadrivenscience/7-stages-of-machine-learning-a-framework-33d39065e2c9#:~:text=The%20goal%20of%20the%207,business%20impact%20is%20top%20priority.",
+          "snippet": "Jul 20, 2020 — The goal of the 7 Stages framework is to break down all necessary tasks in Machine Learning​ and organize them in a lo...",
+          "source": "DMedium · Data-Driven Science",
+          "index": 0
+        },
+        {
+          "title": "7 Steps of the Machine Learning Life Cycle every ML Engineer must ...",
+          "link": "https://medium.com/@chandanalohitha/do-not-go-for-a-machine-learning-interview-without-knowing-these-things-16063511c1df",
+          "snippet": "Nov 7, 2025 — 7 Steps of the Machine Learning Life Cycle every ML Engineer must know. * Problem Definition. * Data Collection. * Dat...",
+          "source": "Medium",
+          "index": 1
+        },
+        {
+          "title": "The 7 Stages of Machine Learning: A Complete Guide from Data to ...",
+          "link": "https://www.linkedin.com/pulse/7-stages-machine-learning-complete-guide-from-data-amit-kharche-h0vhf#:~:text=The%207%20stages%20of%20machine%20learning%20%2D%20Data%20Collection%2C%20Data%20Preparation,reliable%2C%20impactful%20machine%20learning%20solutions.",
+          "snippet": "Apr 9, 2025 — The 7 stages of machine learning - Data Collection, Data Preparation, Model Selection, Model Training, Evaluation, Impr...",
+          "source": "LinkedIn",
+          "index": 2
+        },
+        {
+          "title": "7 Steps of Machine Learning - LinkedIn",
+          "link": "https://www.linkedin.com/pulse/7-steps-machine-learning-md-sayed-ali-xe7sc",
+          "snippet": "Apr 29, 2025 — 7 Steps of Machine Learning * Gathering Data. Collect data from various sources (databases, sensors, web scraping, us...",
+          "source": "LinkedIn",
+          "index": 3
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDcgc3RhZ2VzIG9mIG1hY2hpbmUgbGVhcm5pbmc/IiwibGsiOiJHaWwzYUdGMElHRnlaU0IwYUdVZ055QnpkR0ZuWlhNZ2IyWWdiV0ZqYUdsdVpTQnNaV0Z5Ym1sdVp3IiwiYnMiOiJjLU1LNXRJSXowZ3NVVWdzU2xVb3lVaFZTRW9zemt3dVZzaFBVOGhOVE03SXpFdFZ5RWxOTE1yTHpFdTNsOWlpYmFRaXBWUU9VcDVaakVjbGx3ZVhpa2QtdVVKS3ZrSmxmcWxDYWtWQlRtSm1IaFlEbndRWnlVcEpRLVdCSXBnbUJYSnBvempQUktFZ015Y25zUWlIQzU4N0djbEx5ZUpWeEJYSnBZVmlwTGxDY1VsaWVpcDJFNDIwcFRUTGlWVXR3QWdBIiwiaWQiOiJmY19UTlNNYVkyTkVZRGQxZThQMWRXc2lBY184In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1pIUkRlVmN5ZEd3MFJtVjFNR0ZuUm5CRmNtMVNRVzlGUVdSdVJFZHZVWFJVUWxaNk5FRnpTRWx5YURkNFJtSmlWMU5xU1RRNWJVMVBPV3hFZGpkdE1GTndlVzUxTFVwS1RqQXlZMHREUm1wck1FeFVNWFJyZDNsQ2R4SVhWRTVUVFdGWk1rNUZXVVJrTVdVNFVERmtWM05wUVdNYUlrRktTMHhHYlVwWWFGRm9aRGxSY25rd2R6bGhRVE5DYzFKSlQyaExNRlJQVWxFIiwiZmN2IjoiMyIsImVpIjoiVE5TTWFZMk5FWURkMWU4UDFkV3NpQWMiLCJxYyI6IkNoOWxlSEJzWVdsdUlHMWhZMmhwYm1VZ2JHVmhjbTVwYm1jZ1ltRnphV056RUFCOUZ6b0RQdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDcgc3RhZ2VzIG9mIG1hY2hpbmUgbGVhcm5pbmc%2FIiwibGsiOiJHaWwzYUdGMElHRnlaU0IwYUdVZ055QnpkR0ZuWlhNZ2IyWWdiV0ZqYUdsdVpTQnNaV0Z5Ym1sdVp3IiwiYnMiOiJjLU1LNXRJSXowZ3NVVWdzU2xVb3lVaFZTRW9zemt3dVZzaFBVOGhOVE03SXpFdFZ5RWxOTE1yTHpFdTNsOWlpYmFRaXBWUU9VcDVaakVjbGx3ZVhpa2QtdVVKS3ZrSmxmcWxDYWtWQlRtSm1IaFlEbndRWnlVcEpRLVdCSXBnbUJYSnBvempQUktFZ015Y25zUWlIQzU4N0djbEx5ZUpWeEJYSnBZVmlwTGxDY1VsaWVpcDJFNDIwcFRUTGlWVXR3QWdBIiwiaWQiOiJmY19UTlNNYVkyTkVZRGQxZThQMWRXc2lBY184In0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Machine Learning Tutorial",
+      "link": "https://www.geeksforgeeks.org/machine-learning/machine-learning/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.geeksforgeeks.org/machine-learning/machine-learning/&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECBgQAQ",
+      "displayed_link": "https://www.geeksforgeeks.org › machine-learning › m...",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3deGhUNIOHbLWT4gZ2x-lKw.png",
+      "date": "Dec 26, 2025",
+      "snippet": "Machine learning is a branch of Artificial Intelligence that focuses on developing models and algorithms that let computers learn from data",
+      "snippet_highlighted_words": [
+        "Machine learning is a branch of Artificial Intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Machine learning is a branch of Artificial Intelligence that focuses on developing models and algorithms that let computers learn from data",
+          "source_info_link": "https://www.geeksforgeeks.org/machine-learning/machine-learning/",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3evvXy_rg5kiMjk-NUw21J5O6R5jV6aW_VXPqLWMLU5S.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.geeksforgeeks.org/machine-learning/machine-learning/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.geeksforgeeks.org%2Fmachine-learning%2Fmachine-learning%2F",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 2,
+      "title": "Machine Learning Basics",
+      "link": "https://builtin.com/machine-learning/machine-learning-basics",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://builtin.com/machine-learning/machine-learning-basics&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECBYQAQ",
+      "displayed_link": "https://builtin.com › machine-learning › machine-learnin...",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3Qa_en-ICkL8RBDW0VSfeio.png",
+      "snippet": "Machine learning is an application of artificial intelligence where a machine learns from past experiences (input data) and makes future predictions.",
+      "snippet_highlighted_words": [
+        "Machine learning",
+        "an application of artificial intelligence where a machine learns from past experiences (input data) and makes future predictions"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Machine learning is an application of artificial intelligence where a machine learns from past experiences (input data) and makes future predictions.",
+          "source_info_link": "https://builtin.com/machine-learning/machine-learning-basics",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3VV4QhDBQacqcj_rVdR6RTFQ2ciOwNGb4gY66kueHmyG.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://builtin.com/machine-learning/machine-learning-basics&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbuiltin.com%2Fmachine-learning%2Fmachine-learning-basics",
+      "source": "Built In"
+    },
+    {
+      "position": 3,
+      "title": "The Basic Concepts of Machine Learning",
+      "link": "https://www.domo.com/glossary/what-are-machine-learning-basics",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.domo.com/glossary/what-are-machine-learning-basics&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECBUQAQ",
+      "displayed_link": "https://www.domo.com › glossary › what-are-machine-l...",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3Z57et7P_eRe_K_0XOMsOg0.png",
+      "snippet": "Machine learning is when both data and output are run on a computer to create a program that can then be used in traditional programming. And traditional ...",
+      "snippet_highlighted_words": [
+        "Machine learning is when both data and output are run on a computer"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Machine learning is when both data and output are run on a computer to create a program that can then be used in traditional programming. And traditional ...",
+          "source_info_link": "https://www.domo.com/glossary/what-are-machine-learning-basics",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3TcmdwIEc-v7Tlcp94N4v9M2S2UUGFIDT_EtIc75UYK0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.domo.com/glossary/what-are-machine-learning-basics&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.domo.com%2Fglossary%2Fwhat-are-machine-learning-basics",
+      "source": "Domo"
+    },
+    {
+      "position": 4,
+      "title": "Machine learning, explained",
+      "link": "https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECBcQAQ",
+      "displayed_link": "https://mitsloan.mit.edu › ideas-made-to-matter › machi...",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3dWZxoPp28hMpiJnTsGvYFY.png",
+      "date": "Apr 21, 2021",
+      "snippet": "Machine learning is a subfield of artificial intelligence that gives computers the ability to learn without explicitly being programmed.",
+      "snippet_highlighted_words": [
+        "Machine learning is a subfield of artificial intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Machine learning is a subfield of artificial intelligence that gives computers the ability to learn without explicitly being programmed.",
+          "source_info_link": "https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3VL2AVPm2f_7J4_92c-p4-Uh6SQFAu6jsv0V-XOGbAXS.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmitsloan.mit.edu%2Fideas-made-to-matter%2Fmachine-learning-explained",
+      "source": "MIT Sloan"
+    },
+    {
+      "position": 5,
+      "title": "What is Machine Learning? | IBM",
+      "link": "https://www.ibm.com/think/topics/machine-learning",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/machine-learning&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECBwQAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › machine-learning",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3Wt0jI_TxXPPoID3q6tvMGs.png",
+      "snippet": "Machine learning is the subset of AI focused on algorithms that analyze and “learn” the patterns of training data in order to make accurate inferences about ...",
+      "snippet_highlighted_words": [
+        "Machine learning is the subset of AI"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is machine learning?",
+            "link": "https://www.ibm.com/think/topics/machine-learning#What+is+machine+learning%3F"
+          },
+          {
+            "title": "How machine learning works",
+            "link": "https://www.ibm.com/think/topics/machine-learning#How+machine+learning+works"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Machine learning is the subset of AI focused on algorithms that analyze and “learn” the patterns of training data in order to make accurate inferences about ...",
+          "source_info_link": "https://www.ibm.com/think/topics/machine-learning",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3eMOeOKCyqBKVNt4Mmu-MCIGLaRbGKdFTrDyr31HLgpP.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/machine-learning&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Fmachine-learning",
+      "source": "IBM"
+    },
+    {
+      "position": 6,
+      "title": "How Machine Learning Works: A Simple Explanation for ...",
+      "link": "https://medium.com/@clairedigitalogy/how-machine-learning-works-a-simple-explanation-for-beginners-dfeab856dab0",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://medium.com/%40clairedigitalogy/how-machine-learning-works-a-simple-explanation-for-beginners-dfeab856dab0&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECBoQAQ",
+      "displayed_link": "8 likes · 10 months ago",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3S5igY_L_LGUe_UL8RgnUsw.png",
+      "snippet": "At its heart, machine learning is about teaching computers to recognize patterns in data without explicitly programming them for every possible ...",
+      "snippet_highlighted_words": [
+        "machine learning"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At its heart, machine learning is about teaching computers to recognize patterns in data without explicitly programming them for every possible ...",
+          "source_info_link": "https://medium.com/@clairedigitalogy/how-machine-learning-works-a-simple-explanation-for-beginners-dfeab856dab0",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3fCEQEu4UNDzPIM-X0R8AjR4rZlRljKG3OC1NlhxCcpa.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://medium.com/@clairedigitalogy/how-machine-learning-works-a-simple-explanation-for-beginners-dfeab856dab0&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmedium.com%2F%40clairedigitalogy%2Fhow-machine-learning-works-a-simple-explanation-for-beginners-dfeab856dab0",
+      "source": "Medium · Claire D. Costa"
+    },
+    {
+      "position": 7,
+      "title": "Machine learning",
+      "link": "https://en.wikipedia.org/wiki/Machine_learning",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Machine_learning&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECEMQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Machine_learning",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3TkwjcF9h2zxrOkjhTop1P0.png",
+      "snippet": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data",
+      "snippet_highlighted_words": [
+        "Machine learning (ML"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data",
+          "source_info_link": "https://en.wikipedia.org/wiki/Machine_learning",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3YcZ697kWFHF1ky8YQHj3OAR6Rgd6d5amgJDJqhUSQ7h.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Machine_learning&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FMachine_learning",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 8,
+      "title": "What is Machine Learning? - ML Technology Explained",
+      "link": "https://aws.amazon.com/what-is/machine-learning/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aws.amazon.com/what-is/machine-learning/&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQFnoECEIQAQ",
+      "displayed_link": "https://aws.amazon.com › what-is › machine-learning",
+      "favicon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3ZaLz7iwwtZG51v4Z-zFGsk.png",
+      "snippet": "Machine learning is a type of artificial intelligence that performs data analysis tasks without explicit instructions.",
+      "snippet_highlighted_words": [
+        "Machine learning is a type of artificial intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Machine learning is a type of artificial intelligence that performs data analysis tasks without explicit instructions.",
+          "source_info_link": "https://aws.amazon.com/what-is/machine-learning/",
+          "icon": "https://serpapi.com/searches/698cd4424707f1e31a1a1e87/images/fYo0kTWHDWQ0_g_QTqTP3b1_8QVETsGWve0XyD4x1TFV6q3meF_ptSzJfeJJ-_th.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://aws.amazon.com/what-is/machine-learning/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Faws.amazon.com%2Fwhat-is%2Fmachine-learning%2F",
+      "source": "Amazon Web Services"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Sahil & Sarra",
+      "author_description": "Techies at Google & Microsoft",
+      "source": "YouTube",
+      "duration": "10:33",
+      "extensions": [
+        "246.7K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/2wTRQqoDM1A/hqdefault.jpg"
+      ],
+      "title": "Learn Machine Learning Like a GENIUS and Not Waste Time",
+      "link": "https://www.youtube.com/watch?v=2wTRQqoDM1A",
+      "date": "Nov 23, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQHN152GR2IxU3lG4V_KkJQaFnvsUSwH0oEqA"
+    },
+    {
+      "author": "Mahesh Mallikarjunaiah",
+      "author_description": "AI & ML leader",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvVhy3uJYZUpkEgwvaadhicHZteb50Oecb15kKgc1EN2ViApIcjik9DqQAQA&usqp=CAI&s"
+      ],
+      "title": "Since foundations are very important, I hope this post helps or inspires someone to spend more time focusing on them ensuring their foundations are sound. A simple explanation to machine learning. Machine learning (ML) is a field of artificial intelligence whe",
+      "link": "https://www.linkedin.com/posts/maheshma_ml-ai-activity-7422813628363403264-ESIu",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "HarperSCarroll",
+      "author_description": "AI/ML educator & engineer",
+      "source": "X",
+      "title": "AI Basics, Day 1: AI vs. Machine Learning — What’s the Difference? If you feel like \"AI\" and \"Machine Learning\" are being thrown around interchangeably, you’re not alone. But while they are related, they aren't the same. Think of it like this: AI is the destination; Machine Learning is the vehicle. The Umbrella: Artificial Intelligence (AI) AI is the broadest term. It refers to any software that mimics human-like intelligence. The \"Old School\" way: We used to build AI using Expert Systems. Humans wrote thousands of \"If/Then\" rules. It was smart, but rigid. If the computer encountered a situation the programmer didn't predict, it broke. The \"Modern\" way: We use Machine Learning. Machine Learning is a subset of AI in which we stop programming rules and start training the system. Instead of telling a computer how to recognize a cat, we show it 100,000 photos of cats and let it find the mathematical patterns itself. All ML is AI, but not all AI is ML. A simple calculator or a",
+      "link": "https://x.com/HarperSCarroll/status/2010717178530603471?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "1 month ago"
+    },
+    {
+      "author": "r/learnmachinelearning",
+      "source": "Reddit",
+      "extensions": [
+        "10+ comments "
+      ],
+      "title": "Starting Machine learning",
+      "snippet": "Popular comment · Start with Python basics first, then some simple math like linear algebra, probability, and a bit of calculus. For Python, any beginner course with hands on practice is fine. For math, focus only on concepts used in ML, not deep theory. Andrew Ng’s Coursera course is great for understanding fundamentals and intuition, so I’d recommend starting with that. Give 1 to 2 hours daily, stay consistent, and build small projects alongside the course so things actually stick.",
+      "link": "https://www.reddit.com/r/learnmachinelearning/comments/1qylwng/starting_machine_learning/",
+      "date": "4 days ago"
+    },
+    {
+      "author": "A.I Hub",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32_0U1JsQIjwJ1ZTYkmCIVQgiTP3Dvw9lF3KBHrNTzScO7beAdLdZmKyDqw&usqp=CAI&s"
+      ],
+      "title": "Learn Artificial Intelligence and Machine Learning from scratch | by A.I Hub | Feb, 2026",
+      "link": "https://medium.com/@yashvaantlakham73/learn-artificial-intelligence-and-machine-learning-from-scratch-98e80acb8506",
+      "date": "1 day ago"
+    },
+    {
+      "author": "freeCodeCamp",
+      "author_description": "Computer programming education organization",
+      "source": "LinkedIn",
+      "extensions": [
+        "720+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS4ObzrR-byNHeQ-vu6nEyclyiYYYJblPMeTJ9MrQk-lCmVP-kunywOmPvtQ&usqp=CAI&s"
+      ],
+      "title": "If you're curious about how AI systems work, this course will give you a great introduction. It starts out by covering Machine Learning basics and discusses how ML systems differ from traditional rule-based software. Then you'll learn how ML models, algorithms,",
+      "link": "https://www.linkedin.com/posts/free-code-camp_if-youre-curious-about-how-ai-systems-work-activity-7412236520671240192-72EK",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Questpond",
+      "author_description": "IT programming training firm",
+      "source": "YouTube",
+      "duration": "2:28",
+      "extensions": [
+        "15K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/UU50v6HDYnQ/hqdefault.jpg"
+      ],
+      "title": "Features and Labels in Machine Learning | AI/ML Tutorial for Beginners - Part 2",
+      "link": "https://www.youtube.com/shorts/UU50v6HDYnQ",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Craw Security",
+      "author_description": "Information security consulting firm",
+      "source": "LinkedIn",
+      "extensions": [
+        "1 reaction "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhUID4Z7_6QBIgFP_0G5hhkIL8QSh-_n5PNNVMumLMNVpYylQZj0CcHqmAHg&usqp=CAI&s"
+      ],
+      "title": "How to Learn Machine Learning: Roadmap for Complete Beginners",
+      "link": "https://www.linkedin.com/pulse/how-learn-machine-learning-roadmap-complete-beginners-crawsec-46z1c",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "r/explainlikeimfive",
+      "source": "Reddit",
+      "extensions": [
+        "20+ comments "
+      ],
+      "title": "ELI5: What is Machine Learning?",
+      "snippet": "Popular comment · You have a very general model with lots of parameters - enough parameters that it can describe all sorts of things. Now you’re given a specific data set and need to tune the parameters so it performs as well as possible on that data set. The simplest example is linear regression, but there are lots of more complicated models you can use. Also you should probably learn more than you’re going to get from a Reddit thread before choosing a specialty. Maybe take a course or go through a book.",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/1p6jpga/eli5_what_is_machine_learning/",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "author": "kertutenso",
+      "author_description": "Data science professional",
+      "source": "Instagram",
+      "duration": "1:04",
+      "extensions": [
+        "290+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxWJPfuXgf0gcRGYkK7fbPDCc2au9xaXxLcOCLOdqIL95y0eXpD6C9LQW_0w&usqp=CAI&s=10"
+      ],
+      "title": "We’re going back to basics! What does this mystical term “machine learning” even mean?? 🤔 #datascience101 #datascientist #datasciencejobs #datascienceeducation #dataanalytics #womenintech #womeninstem",
+      "link": "https://www.instagram.com/reel/DRSgvgQD0I8/",
+      "date": "Nov 20, 2025"
+    },
+    {
+      "author": "The Select Group",
+      "source": "LinkedIn",
+      "extensions": [
+        "10+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAHWtNUWb6_e1N5IMuba-r8S702d4jz8OqV1WtBqOelgVdreBggCP2iGyQOA&usqp=CAI&s"
+      ],
+      "title": "What is Machine Learning?",
+      "link": "https://www.linkedin.com/pulse/what-machine-learning-the-select-group-m8f9e",
+      "date": "Dec 9, 2025"
+    },
+    {
+      "author": "Programming For Beginners",
+      "author_description": "Programming content creator",
+      "source": "YouTube",
+      "duration": "11:05",
+      "extensions": [
+        "200+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/SDf1tkcczZo/hqdefault.jpg"
+      ],
+      "title": "AI Machine Learning #1 - What is Machine Learning?",
+      "link": "https://www.youtube.com/watch?v=SDf1tkcczZo",
+      "date": "Dec 8, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Explain machine learning basics with examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Explain+machine+learning+basics+with+examples&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics+with+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "Machine learning definition and examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Machine+learning+definition+and+examples&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Machine+learning+definition+and+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "Machine Learning basic concepts PDF",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Machine+Learning+basic+concepts+PDF&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Machine+Learning+basic+concepts+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "Types of machine learning",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Types+of+machine+learning&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Types+of+machine+learning"
+    },
+    {
+      "block_position": 1,
+      "query": "Machine learning meaning",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Machine+learning+meaning&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Machine+learning+meaning"
+    },
+    {
+      "block_position": 1,
+      "query": "Applications of machine learning",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Applications+of+machine+learning&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Applications+of+machine+learning"
+    },
+    {
+      "block_position": 1,
+      "query": "Machine learning process",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Machine+learning+process&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Machine+learning+process"
+    },
+    {
+      "block_position": 1,
+      "query": "Machine Learning handwritten notes pdf",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Machine+Learning+handwritten+notes+pdf&sa=X&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Machine+Learning+handwritten+notes+pdf"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=10&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8NMDegQICxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=10&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAE",
+      "3": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=20&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAG",
+      "4": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=30&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAI",
+      "5": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=40&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAK",
+      "6": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=50&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAM",
+      "7": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=60&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAO",
+      "8": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=70&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAQ",
+      "9": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=80&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAS",
+      "10": "https://www.google.com/search?q=Explain+machine+learning+basics&sca_esv=5b6dfac1f9c325dc&ei=TNSMaY2NEYDd1e8P1dWsiAc&start=90&sa=N&sstk=Af77f_cjdlnwIOhK-q3qUWvPGut031RmpF0FX3jQUjs-0bq5eCW_WaAbT87VXbHuhEMtp1L0YC-NmQ9V5hm-CvsHhhv5wx_Ww7PwFg&ved=2ahUKEwiN46OTktKSAxWAbvUHHdUqC3EQ8tMDegQICxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+machine+learning+basics&start=90"
+    }
+  }
+}

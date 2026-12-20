@@ -1,0 +1,522 @@
+{
+  "search_metadata": {
+    "id": "698cd2fd683863cbf967a38a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/dDzdRCERwyqtULtomTvajA/698cd2fd683863cbf967a38a.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/dDzdRCERwyqtULtomTvajA/698cd2fd683863cbf967a38a.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:33 UTC",
+    "processed_at": "2026-02-11 19:05:33 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Lufthansa&oq=official+website+of+Lufthansa&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/dDzdRCERwyqtULtomTvajA/698cd2fd683863cbf967a38a.html",
+    "total_time_taken": 2.17
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Lufthansa",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Lufthansa",
+    "total_results": 21200000,
+    "time_taken_displayed": 0.29,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I contact Lufthansa in the USA?",
+      "type": "featured_snippet",
+      "snippet": "When contacting us via telephone, you can reach us at +1 (516) 738-4422, please be sure to include the following information: Text telephone for customers with hearing impairments: First dial 711 and then ​+1 (516) 738-4422 for relaying to the TRS (within the US only).",
+      "title": "Customer Relations USA - Lufthansa",
+      "link": "https://www.lufthansa.com/us/en/local-page/customer_relations_usa_temp#:~:text=When%20contacting%20us%20via%20telephone,(within%20the%20US%20only).",
+      "displayed_link": "https://www.lufthansa.com › local-page › customer_relati...",
+      "source_logo": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/Ww8CFYHy-X6z_0ebujpQf3i_48xToPO2Vh4RfgymyaU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY29udGFjdCBMdWZ0aGFuc2EgaW4gdGhlIFVTQT8iLCJsayI6IkdpVm9iM2NnWkc4Z2FTQmpiMjUwWVdOMElHeDFablJvWVc1ellTQnBiaUIwYUdVZ2RYTmgiLCJicyI6ImMzV1B1d3JDUUJCRnNkM0tVcllhZktLaVFuNGcyUGhBT3hVYm15RnVuTUhOQnR3SndTX3dEX3hlWDZqQlIzX080VjYxVk0xSm1zTTJoU2xFcVJPTUJPWlpMSVRPSTdBRElRT3J4VENzbkVaQlN6Zm9BZk1MdHA5dzVsRnRWT2RkSlJQdElUa1dzckhsSFFsNFFjbDhXRG5yb0t2YjdfSlRzTDhGTlZPMU5hRmNhZU1MMWNTZ3U0MFltME9DTGd6cXVwcV9NUHVGN2U2WVF0VmZFMGQwUFFuSUI4dk9BQmV6R01kc0djVnNJV2VoTUJqb1huNDNNbDgwN0QtalhMb0EiLCJpZCI6ImZjX185S01hZGJLRmFxM3F0c1A2ZnF6aUEwXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY29udGFjdCBMdWZ0aGFuc2EgaW4gdGhlIFVTQT8iLCJsayI6IkdpVm9iM2NnWkc4Z2FTQmpiMjUwWVdOMElHeDFablJvWVc1ellTQnBiaUIwYUdVZ2RYTmgiLCJicyI6ImMzV1B1d3JDUUJCRnNkM0tVcllhZktLaVFuNGcyUGhBT3hVYm15RnVuTUhOQnR3SndTX3dEX3hlWDZqQlIzX080VjYxVk0xSm1zTTJoU2xFcVJPTUJPWlpMSVRPSTdBRElRT3J4VENzbkVaQlN6Zm9BZk1MdHA5dzVsRnRWT2RkSlJQdElUa1dzckhsSFFsNFFjbDhXRG5yb0t2YjdfSlRzTDhGTlZPMU5hRmNhZU1MMWNTZ3U0MFltME9DTGd6cXVwcV9NUHVGN2U2WVF0VmZFMGQwUFFuSUI4dk9BQmV6R01kc0djVnNJV2VoTUJqb1huNDNNbDgwN0QtalhMb0EiLCJpZCI6ImZjX185S01hZGJLRmFxM3F0c1A2ZnF6aUEwXzEifQ%3D%3D"
+    },
+    {
+      "question": "How do I check my Lufthansa flight status?",
+      "type": "featured_snippet",
+      "title": "Ways to Check Lufthansa Flight Status",
+      "link": "https://www.givemv.org/p2p/501342/lufthansa-airlines-flight-status-expert-guide",
+      "list": [
+        "Check Lufthansa Flight Status Online. The easiest method is through the official Lufthansa website 📞【+𝟏-𝟖𝟔𝟔-𝟕𝟑𝟖-𝟎𝟔𝟐𝟐】. ... ",
+        "Use the Lufthansa Mobile App. ... ",
+        "Call Lufthansa Customer Support. ... ",
+        "Check Airport Departure Boards."
+      ],
+      "displayed_link": "https://www.givemv.org › lufthansa-airlines-flight-status-...",
+      "source_logo": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/Ww8CFYHy-X6z_0ebujpQf8V7g7JspT5O3v9izxeUquM.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY2hlY2sgbXkgTHVmdGhhbnNhIGZsaWdodCBzdGF0dXM/IiwibGsiOiJHaWxvYjNjZ1pHOGdhU0JqYUdWamF5QnRlU0JzZFdaMGFHRnVjMkVnWm14cFoyaDBJSE4wWVhSMWN3IiwiYnMiOiJjM1dQdXdyQ1FCQkZzZDNLVXJZYWZLS2lRbjRnMlBoQU94VWJteUZ1bk1ITkJ0d0p3U193RF94ZVg2akJSM19PNFY2MVZNMUptc00yaFNsRXFST01CT1paTElUT0k3QURJUU9yeFRDc25FWkJTemZvQWZNTHRwOXc1bEZ0Vk9kZEpSUHRJVGtXc3JIbEhRbDRRY2w4V0Rucm9LdmI3X0pUc0w4Rk5WTzFOYUZjYWVNTDFjU2d1NDBZbTBPQ0xnenF1cHFfTVB1RjdlNllRdFZmRTBkMFBRbklCOHZPQUJlekdNZHNHY1ZzSVdlaE1Cam9YbjQzTWw4MDdELWpYTG9BIiwiaWQiOiJmY19fOUtNYWRiS0ZhcTNxdHNQNmZxemlBMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY2hlY2sgbXkgTHVmdGhhbnNhIGZsaWdodCBzdGF0dXM%2FIiwibGsiOiJHaWxvYjNjZ1pHOGdhU0JqYUdWamF5QnRlU0JzZFdaMGFHRnVjMkVnWm14cFoyaDBJSE4wWVhSMWN3IiwiYnMiOiJjM1dQdXdyQ1FCQkZzZDNLVXJZYWZLS2lRbjRnMlBoQU94VWJteUZ1bk1ITkJ0d0p3U193RF94ZVg2akJSM19PNFY2MVZNMUptc00yaFNsRXFST01CT1paTElUT0k3QURJUU9yeFRDc25FWkJTemZvQWZNTHRwOXc1bEZ0Vk9kZEpSUHRJVGtXc3JIbEhRbDRRY2w4V0Rucm9LdmI3X0pUc0w4Rk5WTzFOYUZjYWVNTDFjU2d1NDBZbTBPQ0xnenF1cHFfTVB1RjdlNllRdFZmRTBkMFBRbklCOHZPQUJlekdNZHNHY1ZzSVdlaE1Cam9YbjQzTWw4MDdELWpYTG9BIiwiaWQiOiJmY19fOUtNYWRiS0ZhcTNxdHNQNmZxemlBMF8xIn0%3D"
+    },
+    {
+      "question": "What does Lufthansa mean in German?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Lufthansa combines the German word \"Luft\" (air) and \"Hansa,\" referring to the medieval Hanseatic League, a powerful trading guild; the name essentially means \"Air Hanseatic League,\" symbolizing an \"air convoy\" or German air trade association. It signifies German air travel and connects to historical German trade dominance.",
+          "snippet_links": [
+            {
+              "text": "Hanseatic League",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Hanseatic+League&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQxccNegQIZRAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "\"Luft\" (air) and \"Hansa,\""
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Luft:",
+              "snippet": "Means \"air,\" as seen in German words like Luftballons (air balloons) or Luftwaffe (air force).",
+              "snippet_links": [
+                {
+                  "text": "Luftballons",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Luftballons&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQxccNegQIfxAB"
+                },
+                {
+                  "text": "Luftwaffe",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Luftwaffe&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQxccNegQIfxAC"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "title": "Hansa:",
+              "snippet": "From the Hanseatic League, a historic Northern European trade federation, representing a union or guild.",
+              "reference_indexes": [
+                0,
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Therefore, Lufthansa means \"Air Guild\" or \"Air Convoy,\" linking modern German aviation to historical trade power and community.",
+          "reference_indexes": [
+            0,
+            1,
+            4
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Deutsche Luft Hansa - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Deutsche_Luft_Hansa#:~:text=Deutsche%20Luft%20Hansa%20was%20founded,provided%20to%20the%20airline%20industry.",
+          "snippet": "Deutsche Luft Hansa was founded on 6 January 1926 in Berlin. The name of the company means \"German Hansa of the Air\". The Hansa or...",
+          "source": "Wikipedia",
+          "index": 0
+        },
+        {
+          "title": "What does \"Lufthansa\" mean in German?",
+          "link": "https://www.quora.com/What-does-Lufthansa-mean-in-German",
+          "snippet": "Mar 2, 2020",
+          "source": "Quora",
+          "index": 1
+        },
+        {
+          "title": "What does Lufthansa means? - Quora",
+          "link": "https://www.quora.com/What-does-Lufthansa-means",
+          "snippet": "May 11, 2016 — * Naive question but appreciated because it allows for some thought about how German creates words. * Luft means air.",
+          "source": "Quora",
+          "index": 2
+        },
+        {
+          "title": "Lufthansa Careers and Employment - PilotsGlobal",
+          "link": "https://pilotsglobal.com/airlines/lufthansa#:~:text=The%20name%20of%20the%20airline,airline%20alliance%2C%20formed%20in%201997.",
+          "snippet": "The name of the airline is derived from the German word \"Luft\" meaning \"air\" and \"Hansa\" for the Hanseatic League. Lufthansa is on...",
+          "source": "PilotsGlobal",
+          "index": 3
+        },
+        {
+          "title": "How to pronounce Lufthansa - Quora",
+          "link": "https://www.quora.com/How-do-you-pronounce-Lufthansa",
+          "snippet": "Jun 24, 2019 — * photographer, traveler, tourist, occasional \"touron\" Author has. · 6y. Looft-hansa. Or if you want to be less corre...",
+          "source": "Quora",
+          "index": 4
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiV2hhdCBkb2VzIEx1ZnRoYW5zYSBtZWFuIGluIEdlcm1hbj8iLCJsayI6IkdpSjNhR0YwSUdSdlpYTWdiSFZtZEdoaGJuTmhJRzFsWVc0Z2FXNGdaMlZ5YldGdSIsImJzIjoiYzNXUHV3ckNRQkJGc2QzS1VyWWFmS0tpUW40ZzJQaEFPeFVibXlGdW5NSE5CdHdKd1Nfd0RfeGVYNmpCUjNfTzRWNjFWTTFKbXNNMmhTbEVxUk9NQk9aWkxJVE9JN0FESVFPcnhUQ3NuRVpCU3pmb0FmTUx0cDl3NWxGdFZPZGRKUlB0SVRrV3NySGxIUWw0UWNsOFdEbnJvS3ZiN19KVHNMOEZOVk8xTmFGY2FlTUwxY1NndTQwWW0wT0NMZ3pxdXBxX01QdUY3ZTZZUXRWZkUwZDBQUW5JQjh2T0FCZXpHTWRzR2NWc0lXZWhNQmpvWG40M01sODA3RC1qWExvQSIsImlkIjoiZmNfXzlLTWFkYktGYXEzcXRzUDZmcXppQTBfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiV2hhdCBkb2VzIEx1ZnRoYW5zYSBtZWFuIGluIEdlcm1hbj8iLCJsayI6IkdpSjNhR0YwSUdSdlpYTWdiSFZtZEdoaGJuTmhJRzFsWVc0Z2FXNGdaMlZ5YldGdSIsImJzIjoiYzNXUHV3ckNRQkJGc2QzS1VyWWFmS0tpUW40ZzJQaEFPeFVibXlGdW5NSE5CdHdKd1Nfd0RfeGVYNmpCUjNfTzRWNjFWTTFKbXNNMmhTbEVxUk9NQk9aWkxJVE9JN0FESVFPcnhUQ3NuRVpCU3pmb0FmTUx0cDl3NWxGdFZPZGRKUlB0SVRrV3NySGxIUWw0UWNsOFdEbnJvS3ZiN19KVHNMOEZOVk8xTmFGY2FlTUwxY1NndTQwWW0wT0NMZ3pxdXBxX01QdUY3ZTZZUXRWZkUwZDBQUW5JQjh2T0FCZXpHTWRzR2NWc0lXZWhNQmpvWG40M01sODA3RC1qWExvQSIsImlkIjoiZmNfXzlLTWFkYktGYXEzcXRzUDZmcXppQTBfMSJ9"
+    },
+    {
+      "question": "Which US airline is Lufthansa affiliated with?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Lufthansa's main US airline partner is United Airlines, as they are both major members of the Star Alliance and operate a transatlantic joint venture, allowing for integrated networks and benefits like earning miles and lounge access. Other partners include Air Canada, plus various airlines within the Star Alliance network, providing extensive flight options and loyalty program integration.",
+          "snippet_links": [
+            {
+              "text": "Star Alliance",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Star+Alliance&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQxccNegQIYxAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "United Airlines"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key US Partner:",
+          "reference_indexes": [
+            0,
+            2
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "United Airlines: A cornerstone partner within the Star Alliance, offering extensive connectivity across North America and globally."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Star Alliance Network:",
+          "reference_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "As a founding member of the Star Alliance (Lufthansa Group's website), Lufthansa connects with almost 40 partner airlines, including US-based United."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Benefits of Partnership:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Network Expansion:",
+              "snippet": "Joint ventures, like the one with United Airlines and Air Canada, provide seamless travel and extended networks across the Atlantic.",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            },
+            {
+              "title": "Miles & More:",
+              "snippet": "You can earn and redeem Lufthansa Miles & More points on flights with partner airlines like United.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "title": "Lounge Access:",
+              "snippet": "American Express Platinum and Centurion members can access select Lufthansa lounges via their partnership.",
+              "snippet_links": [
+                {
+                  "text": "American Express",
+                  "link": "https://www.americanexpress.com/us/campaigns/lufthansa/"
+                }
+              ],
+              "reference_indexes": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Other Partners:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Air Canada: Another key transatlantic partner and Star Alliance member.",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            },
+            {
+              "snippet": "Other Star Alliance Members: Lufthansa partners with numerous other airlines, including Turkish Airlines, Singapore Airlines, and Air China.",
+              "snippet_links": [
+                {
+                  "text": "Turkish Airlines",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Turkish+Airlines&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQxccNegUIoQEQAQ"
+                },
+                {
+                  "text": "Singapore Airlines",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Singapore+Airlines&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQxccNegUIoQEQAg"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Alliances - Lufthansa Group",
+          "link": "https://www.lufthansagroup.com/en/company/alliances.html",
+          "source": "Lufthansa Group",
+          "index": 0
+        },
+        {
+          "title": "Lufthansa Miles & More Loyalty Program Guide - NerdWallet",
+          "link": "https://www.nerdwallet.com/travel/learn/a-points-collectors-guide-to-lufthansa-airlines#:~:text=Flying%20with%20Lufthansa%20partners,Airlines%2C%20Brussels%20Airlines%20and%20Egyptair.",
+          "snippet": "Sep 15, 2025 — Flying with Lufthansa partners You can also earn Lufthansa miles by flying any of its nearly 40 partner airlines, incl...",
+          "source": "NerdWallet",
+          "index": 1
+        },
+        {
+          "title": "Proud Member of the Star Alliance Network - United Airlines",
+          "link": "https://www.united.com/en/us/fly/mileageplus/partners/star-alliance.html#:~:text=Proud%20Member%20of%20the%20Star%20Alliance%20Network&text=United%20Airlines",
+          "snippet": "Proud Member of the Star Alliance Network. United Airlines.",
+          "source": "United Airlines",
+          "index": 2
+        },
+        {
+          "title": "Lufthansa Lounge - Card Member Access | American Express",
+          "link": "https://www.americanexpress.com/us/campaigns/lufthansa/#:~:text=Lufthansa%20Lounge%20Access,to%20select%20Lufthansa%20airport%20lounges.",
+          "snippet": "Lufthansa Lounge Access As part of The American Express Global Lounge Collection, we invite Platinum Card and Centurion Members to...",
+          "source": "American Express",
+          "index": 3
+        },
+        {
+          "title": "Lufthansa Group NXT: Insights from global partnerships",
+          "link": "https://www.youtube.com/watch?t=65&v=888ulFEbpUM",
+          "snippet": "Jul 3, 2025 — into this region connecting to over 300 destinations worldwide japan is one of the most important markets. and we conti...",
+          "source": "YouTube · Lufthansa Group",
+          "index": 4
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiV2hpY2ggVVMgYWlybGluZSBpcyBMdWZ0aGFuc2EgYWZmaWxpYXRlZCB3aXRoPyIsImxrIjoiR2kxM2FHbGphQ0IxY3lCaGFYSnNhVzVsSUdseklHeDFablJvWVc1ellTQmhabVpwYkdsaGRHVmtJSGRwZEdnIiwiYnMiOiJjM1dQdXdyQ1FCQkZzZDNLVXJZYWZLS2lRbjRnMlBoQU94VWJteUZ1bk1ITkJ0d0p3U193RF94ZVg2akJSM19PNFY2MVZNMUptc00yaFNsRXFST01CT1paTElUT0k3QURJUU9yeFRDc25FWkJTemZvQWZNTHRwOXc1bEZ0Vk9kZEpSUHRJVGtXc3JIbEhRbDRRY2w4V0Rucm9LdmI3X0pUc0w4Rk5WTzFOYUZjYWVNTDFjU2d1NDBZbTBPQ0xnenF1cHFfTVB1RjdlNllRdFZmRTBkMFBRbklCOHZPQUJlekdNZHNHY1ZzSVdlaE1Cam9YbjQzTWw4MDdELWpYTG9BIiwiaWQiOiJmY19fOUtNYWRiS0ZhcTNxdHNQNmZxemlBMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFkydHJTMjlyY1VaWmRFRkZUWGswTVdwd1IzcEtUV0Z3VVhRM1lWaDZjMHhQV1c0eGRscFFXbWx4VEZRMWRXUnZjMEZRWDNSdVVtdzBlWFZNUlRsTFlUbENObWg2V2s1YVlYWkJTRWhhTkhkbFh6WTVabnBRZFdkbVFSSVhYemxMVFdGa1lrdEdZWEV6Y1hSelVEWm1jWHBwUVRBYUlrRktTMHhHYlV0RWRVVnFZM1pqVG1kWGNsaGhRazVZTTNCRVdXTXllWGh6YVVFIiwiZmN2IjoiMyIsImVpIjoiXzlLTWFkYktGYXEzcXRzUDZmcXppQTAiLCJxYyI6IkNoMXZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JR3gxWm5Sb1lXNXpZUkFBZlpCRVJ6OCIsInF1ZXN0aW9uIjoiV2hpY2ggVVMgYWlybGluZSBpcyBMdWZ0aGFuc2EgYWZmaWxpYXRlZCB3aXRoPyIsImxrIjoiR2kxM2FHbGphQ0IxY3lCaGFYSnNhVzVsSUdseklHeDFablJvWVc1ellTQmhabVpwYkdsaGRHVmtJSGRwZEdnIiwiYnMiOiJjM1dQdXdyQ1FCQkZzZDNLVXJZYWZLS2lRbjRnMlBoQU94VWJteUZ1bk1ITkJ0d0p3U193RF94ZVg2akJSM19PNFY2MVZNMUptc00yaFNsRXFST01CT1paTElUT0k3QURJUU9yeFRDc25FWkJTemZvQWZNTHRwOXc1bEZ0Vk9kZEpSUHRJVGtXc3JIbEhRbDRRY2w4V0Rucm9LdmI3X0pUc0w4Rk5WTzFOYUZjYWVNTDFjU2d1NDBZbTBPQ0xnenF1cHFfTVB1RjdlNllRdFZmRTBkMFBRbklCOHZPQUJlekdNZHNHY1ZzSVdlaE1Cam9YbjQzTWw4MDdELWpYTG9BIiwiaWQiOiJmY19fOUtNYWRiS0ZhcTNxdHNQNmZxemlBMF8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "caZwL3icxZTdjqpIEMev90HWmzkKKM7RScimQVBU1BZHHW8INNCgKCL4eXeeZfep9mm2QVRwdDaTbLJlbJqu6n_1x4_69ZfnrhZ___anE0Xr8I2i9vt9Cfs-9qwS8peUHh5XiLJ9L9wg54_jjqsUUMjRBcvltHpH0U2jI-lBJYjCwasdnFxAF5IpnGbooTUniod5SGkUaRa_VxrkpRSWrFVJpvVRd7HV52KtVKaZeqlP6UsSAP5zE8lflkkjCUDIu3jyh0n7xKCYTOHl7KBwUb1YkyRIknTOUp1HSgLJFM9bYLAfaGX-BC8uDO9i1UwqPnaKbSd-kQGUwb09Wj1OWumxMxNxM_GyITYd-JzoFqukHT_Wb9TA9TT6Z-1z1gYGC1kE6XmRtoUV1OiLw_vtXo0XAd8Elto6CM9CEpMm0miMaSJJmZgwQ1PGhjwYykUOSjqbMEZJGNVpXxKCwdHFkh4F2w_I6DWDdflAoWH7J6CQQeI8XzctU3M0-kcCLQqv1IZZape1YnP9cWTH232pW-KZK7LJ5eePlOzkHrav7Nk9JSJtctBX9dY-bte3CBbwboZPMT3vB8he_KmdkQXZ28hCncxSc8ONe2rSHBB8gGbaV3K3K4BUn4BMfgsIxPQLb2Y2qcSnhwUSKcWpMFByChdLlLAMSexlVUmnenbjsyj50HosOMQjbaIrJKnjjSYL9AWQh79523RINiifkf22vf-LXwQXRu-Qy6LaDAx3MsbdscW24aYm9Vbdj_LJA0x3BFM0_aXxjYqK_g94M_VWED7DC7-CF4rCV_U2vZpbvR0m7x2QcaYGU3hv9XZ_caX19gaveoVXfVhvc_Dy4At4-Wfw4k_winl45efwisoVXpJ8nqu3yUcQLykD77fr7fQb9TZh2Do_8sV3O8fPi3BfGPLWwjcOO6m76813006f0dQGPZ3Bz0XYXkZvuun90FzzjS-3o6NZCDjftl3k6t7L3jJCN7JefPulu7UjR1-FemHpbXyO1n_KHafO9gaR5k1CD2ivLV59JVmVw3qqRpY-QZI3azcYfj1WjIOLToOe9CoBhzEOmrldqMF8JtNqvwKLR6boj6CgDGu1dx3uqkW0fC831ientZ013oPOBBvl9THYN-0D0-1uWX-IKtNKFZ6M4VBUHabq9WciTNYVcuNlRT92iiIwcWG5QZwAZHYBehA0MUAAFEKka1a446rGq2nriLHrqFKumqiwxNFxzbFMIVxtOOYf0LXB8Q",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=caZwL3icxZTdjqpIEMev90HWmzkKKM7RScimQVBU1BZHHW8INNCgKCL4eXeeZfep9mm2QVRwdDaTbLJlbJqu6n_1x4_69ZfnrhZ___anE0Xr8I2i9vt9Cfs-9qwS8peUHh5XiLJ9L9wg54_jjqsUUMjRBcvltHpH0U2jI-lBJYjCwasdnFxAF5IpnGbooTUniod5SGkUaRa_VxrkpRSWrFVJpvVRd7HV52KtVKaZeqlP6UsSAP5zE8lflkkjCUDIu3jyh0n7xKCYTOHl7KBwUb1YkyRIknTOUp1HSgLJFM9bYLAfaGX-BC8uDO9i1UwqPnaKbSd-kQGUwb09Wj1OWumxMxNxM_GyITYd-JzoFqukHT_Wb9TA9TT6Z-1z1gYGC1kE6XmRtoUV1OiLw_vtXo0XAd8Elto6CM9CEpMm0miMaSJJmZgwQ1PGhjwYykUOSjqbMEZJGNVpXxKCwdHFkh4F2w_I6DWDdflAoWH7J6CQQeI8XzctU3M0-kcCLQqv1IZZape1YnP9cWTH232pW-KZK7LJ5eePlOzkHrav7Nk9JSJtctBX9dY-bte3CBbwboZPMT3vB8he_KmdkQXZ28hCncxSc8ONe2rSHBB8gGbaV3K3K4BUn4BMfgsIxPQLb2Y2qcSnhwUSKcWpMFByChdLlLAMSexlVUmnenbjsyj50HosOMQjbaIrJKnjjSYL9AWQh79523RINiifkf22vf-LXwQXRu-Qy6LaDAx3MsbdscW24aYm9Vbdj_LJA0x3BFM0_aXxjYqK_g94M_VWED7DC7-CF4rCV_U2vZpbvR0m7x2QcaYGU3hv9XZ_caX19gaveoVXfVhvc_Dy4At4-Wfw4k_winl45efwisoVXpJ8nqu3yUcQLykD77fr7fQb9TZh2Do_8sV3O8fPi3BfGPLWwjcOO6m76813006f0dQGPZ3Bz0XYXkZvuun90FzzjS-3o6NZCDjftl3k6t7L3jJCN7JefPulu7UjR1-FemHpbXyO1n_KHafO9gaR5k1CD2ivLV59JVmVw3qqRpY-QZI3azcYfj1WjIOLToOe9CoBhzEOmrldqMF8JtNqvwKLR6boj6CgDGu1dx3uqkW0fC831ientZ013oPOBBvl9THYN-0D0-1uWX-IKtNKFZ6M4VBUHabq9WciTNYVcuNlRT92iiIwcWG5QZwAZHYBehA0MUAAFEKka1a446rGq2nriLHrqFKumqiwxNFxzbFMIVxtOOYf0LXB8Q"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "travel with Lufthansa to over 200 destinations",
+      "link": "https://www.lufthansa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lufthansa.com/&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQFnoECAUQAQ",
+      "displayed_link": "https://www.lufthansa.com",
+      "favicon": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/IO7A9GSR1PRxeGEN7G_v5Ld-RqglrAIuSCqdYHqKhtM.png",
+      "snippet": "Book flights online to worldwide destinations and enjoy a pleasant travel experience in comfort and safety. Look out for great offers and discounts.",
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "My bookings",
+            "link": "https://www.lufthansa.com/cz/en/my-bookings",
+            "snippet": "Privacy settings. We use cookies and similar technologies that ..."
+          },
+          {
+            "title": "Flight search",
+            "link": "https://www.lufthansa.com/pa/en/flight-search",
+            "snippet": "Privacy settings. We use cookies and similar technologies that ..."
+          },
+          {
+            "title": "Online check-in",
+            "link": "https://www.lufthansa.com/us/en/online-check-in",
+            "snippet": "Privacy settings. We use cookies and similar technologies that ..."
+          },
+          {
+            "title": "Book your flight now",
+            "link": "https://www.lufthansa.com/xx/en/homepage",
+            "snippet": "Lufthansa · Book & Prepare · My bookings · Discover Lufthansa ..."
+          },
+          {
+            "title": "Flight status",
+            "link": "https://www.lufthansa.com/si/en/timetable-and-flight-status",
+            "snippet": "Further details and the latest information about waiting times ..."
+          }
+        ]
+      },
+      "source": "Lufthansa"
+    },
+    {
+      "position": 2,
+      "title": "Lufthansa City Airlines",
+      "link": "https://www.lufthansa-city.com/en/home.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lufthansa-city.com/en/home.html&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQFnoECCIQAQ",
+      "displayed_link": "https://www.lufthansa-city.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/IO7A9GSR1PRxeGEN7G_v5KALSXhMjPZl7wa6Jr3_rOE.png",
+      "snippet": "As a new airline and the youngest member of the Lufthansa Group, we are thrilled to fly daily from our home base in Munich to major European cities and remote ...",
+      "snippet_highlighted_words": [
+        "fly daily from our home base in Munich to major European cities"
+      ],
+      "source": "Lufthansa City Airlines"
+    },
+    {
+      "position": 3,
+      "title": "Lufthansa Group: Home",
+      "link": "https://www.lufthansagroup.com/en/home.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lufthansagroup.com/en/home.html&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQFnoECD4QAQ",
+      "displayed_link": "https://www.lufthansagroup.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/IO7A9GSR1PRxeGEN7G_v5D-Mky_bXkNVgVgcF1nOzYs.png",
+      "snippet": "The Lufthansa Group is a global aviation group with a total of more than 300 subsidiaries and equity investments.",
+      "snippet_highlighted_words": [
+        "global aviation group"
+      ],
+      "source": "Lufthansa Group"
+    },
+    {
+      "position": 4,
+      "title": "Lufthansa Group Careers",
+      "link": "https://lufthansagroup.careers/en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://lufthansagroup.careers/en&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQFnoECEYQAQ",
+      "displayed_link": "https://lufthansagroup.careers › ...",
+      "favicon": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/IO7A9GSR1PRxeGEN7G_v5CSke_7C-l51cPkBOOiFeLo.png",
+      "snippet": "A variety of selected employers within Lufthansa Group. In our job portal you will of course find all jobs from all Lufthansa Group companies. Key word search ...",
+      "snippet_highlighted_words": [
+        "Lufthansa",
+        "portal",
+        "Lufthansa"
+      ],
+      "source": "Lufthansa Group Careers"
+    },
+    {
+      "position": 5,
+      "title": "Company - Lufthansa Group",
+      "link": "https://www.lufthansagroup.com/en/company.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lufthansagroup.com/en/company.html&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQFnoECEIQAQ",
+      "displayed_link": "https://www.lufthansagroup.com › company",
+      "favicon": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/IO7A9GSR1PRxeGEN7G_v5NEm63A4L8gCc5DYz2rpGCo.png",
+      "snippet": "The Lufthansa Group is an aviation group with operations worldwide. It plays a leading role in its European home market. With 101,709 employees, the ...",
+      "snippet_highlighted_words": [
+        "an aviation group with operations worldwide"
+      ],
+      "source": "Lufthansa Group"
+    },
+    {
+      "position": 6,
+      "title": "Lufthansa Cargo: Your expert for air freight",
+      "link": "https://www.lufthansa-cargo.com/en/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lufthansa-cargo.com/en/&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQFnoECEEQAQ",
+      "displayed_link": "https://www.lufthansa-cargo.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/IO7A9GSR1PRxeGEN7G_v5NUhw4wdP8OpCd7aWjQ-k_Q.png",
+      "snippet": "Put your trust in the professionals at Lufthansa Cargo, we fly your freight to destinations all over the world. Get information online now!",
+      "snippet_highlighted_words": [
+        "Lufthansa Cargo"
+      ],
+      "source": "Lufthansa Cargo"
+    },
+    {
+      "position": 7,
+      "title": "Lufthansa (@lufthansa) / Posts / X",
+      "link": "https://x.com/lufthansa?lang=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/lufthansa%3Flang%3Den&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQFnoECEUQAQ",
+      "displayed_link": "531.6K+ followers",
+      "favicon": "https://serpapi.com/searches/698cd2fd683863cbf967a38a/images/IO7A9GSR1PRxeGEN7G_v5K8iIEG7DL_4Z9TVjJVCzk0.png",
+      "snippet": "Welcome onboard! Looking for help? Use this link to check your flight status, report delayed baggage or rebook your flights.",
+      "source": "X · lufthansa"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official website of lufthansa check in",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+lufthansa+check+in&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+lufthansa+check+in"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of lufthansa boarding pass",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+lufthansa+boarding+pass&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+lufthansa+boarding+pass"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of lufthansa manage booking",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+lufthansa+manage+booking&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+lufthansa+manage+booking"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of lufthansa baggage",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+lufthansa+baggage&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+lufthansa+baggage"
+    },
+    {
+      "block_position": 1,
+      "query": "Lufthansa customer service 24 hours",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Lufthansa+customer+service+24+hours&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Lufthansa+customer+service+24+hours"
+    },
+    {
+      "block_position": 1,
+      "query": "Lufthansa flight tracker live map",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Lufthansa+flight+tracker+live+map&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Lufthansa+flight+tracker+live+map"
+    },
+    {
+      "block_position": 1,
+      "query": "Check-in Lufthansa",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Check-in+Lufthansa&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Check-in+Lufthansa"
+    },
+    {
+      "block_position": 1,
+      "query": "Lufthansa customer service phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Lufthansa+customer+service+phone+number&sa=X&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Lufthansa+customer+service+phone+number"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Lufthansa&sca_esv=5b6dfac1f9c325dc&ei=_9KMadbKFaq3qtsP6fqziA0&start=10&sa=N&sstk=Af77f_c2QyyT66ndzVxX9gL5dDB1FiBusRTdahFbqPk50E-AcQ-djVi2v12uUCyS_RsSMOILtmdU9h5F1uRlPVgnrwM2owsARqK5-w&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ8NMDegQIMhAQ",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Lufthansa&sca_esv=5b6dfac1f9c325dc&ei=_9KMadbKFaq3qtsP6fqziA0&start=10&sa=N&sstk=Af77f_c2QyyT66ndzVxX9gL5dDB1FiBusRTdahFbqPk50E-AcQ-djVi2v12uUCyS_RsSMOILtmdU9h5F1uRlPVgnrwM2owsARqK5-w&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ8tMDegQIMhAE",
+      "3": "https://www.google.com/search?q=official+website+of+Lufthansa&sca_esv=5b6dfac1f9c325dc&ei=_9KMadbKFaq3qtsP6fqziA0&start=20&sa=N&sstk=Af77f_c2QyyT66ndzVxX9gL5dDB1FiBusRTdahFbqPk50E-AcQ-djVi2v12uUCyS_RsSMOILtmdU9h5F1uRlPVgnrwM2owsARqK5-w&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ8tMDegQIMhAG",
+      "4": "https://www.google.com/search?q=official+website+of+Lufthansa&sca_esv=5b6dfac1f9c325dc&ei=_9KMadbKFaq3qtsP6fqziA0&start=30&sa=N&sstk=Af77f_c2QyyT66ndzVxX9gL5dDB1FiBusRTdahFbqPk50E-AcQ-djVi2v12uUCyS_RsSMOILtmdU9h5F1uRlPVgnrwM2owsARqK5-w&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ8tMDegQIMhAI",
+      "5": "https://www.google.com/search?q=official+website+of+Lufthansa&sca_esv=5b6dfac1f9c325dc&ei=_9KMadbKFaq3qtsP6fqziA0&start=40&sa=N&sstk=Af77f_c2QyyT66ndzVxX9gL5dDB1FiBusRTdahFbqPk50E-AcQ-djVi2v12uUCyS_RsSMOILtmdU9h5F1uRlPVgnrwM2owsARqK5-w&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ8tMDegQIMhAK",
+      "6": "https://www.google.com/search?q=official+website+of+Lufthansa&sca_esv=5b6dfac1f9c325dc&ei=_9KMadbKFaq3qtsP6fqziA0&start=50&sa=N&sstk=Af77f_c2QyyT66ndzVxX9gL5dDB1FiBusRTdahFbqPk50E-AcQ-djVi2v12uUCyS_RsSMOILtmdU9h5F1uRlPVgnrwM2owsARqK5-w&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ8tMDegQIMhAM",
+      "7": "https://www.google.com/search?q=official+website+of+Lufthansa&sca_esv=5b6dfac1f9c325dc&ei=_9KMadbKFaq3qtsP6fqziA0&start=60&sa=N&sstk=Af77f_c2QyyT66ndzVxX9gL5dDB1FiBusRTdahFbqPk50E-AcQ-djVi2v12uUCyS_RsSMOILtmdU9h5F1uRlPVgnrwM2owsARqK5-w&ved=2ahUKEwiWxsP0kNKSAxWqm2oFHWn9DNEQ8tMDegQIMhAO"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Lufthansa&start=60"
+    }
+  }
+}

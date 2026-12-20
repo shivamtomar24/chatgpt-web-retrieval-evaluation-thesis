@@ -1,0 +1,769 @@
+{
+  "search_metadata": {
+    "id": "698cd4cb80a0781700799a16",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/bk8Atle0K_ebykxCwygLzg/698cd4cb80a0781700799a16.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/bk8Atle0K_ebykxCwygLzg/698cd4cb80a0781700799a16.json_with_pixel_position",
+    "created_at": "2026-02-11 19:13:15 UTC",
+    "processed_at": "2026-02-11 19:13:15 UTC",
+    "google_url": "https://www.google.com/search?q=How+does+SERP+work%3F&oq=How+does+SERP+work%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/bk8Atle0K_ebykxCwygLzg/698cd4cb80a0781700799a16.html",
+    "total_time_taken": 4.36
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "How does SERP work?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "How does SERP work?",
+    "total_results": 5600000,
+    "time_taken_displayed": 0.32,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "What is a SERP? Search Engine Results Pages (SERPs ...",
+      "link": "https://www.youtube.com/watch?v=mKM--xpq8Xc",
+      "thumbnail": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/Hb1a8PS9LmfIlaFG25DGim7y4cr_WkGyBweGjjRXuZ8.png",
+      "channel": "Surfside PPC",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "How to Analyze SERP to Improve Your Rankings",
+      "link": "https://www.youtube.com/watch?v=KH7eGiiSxEU",
+      "thumbnail": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zzD-lFYFfjM1ju8JG69_oyZ-XzpDZWemOp3UuTOtEpc.jpeg",
+      "channel": "Rank Math SEO",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Supplemental Executive Retirement Plan (SERP) Explained ...",
+      "link": "https://www.youtube.com/watch?v=wC-rs9twtNk",
+      "thumbnail": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/aYF3x44_WPJuPxo0kuzKbcBj8wgZFms9IMxMk3A1dGw.jpeg",
+      "channel": "Financial Independence Group",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is a SERP and how does it work?",
+      "type": "featured_snippet",
+      "snippet": "A Supplemental Executive Retirement Plan (SERP) is a deferred compensation agreement between the company and the key executive whereby the company agrees to provide supplemental retirement income to the executive and his family if certain pre-agreed eligibility and vesting conditions are met by the executive.",
+      "title": "Supplemental Executive Retirement Plans (SERP)",
+      "link": "https://www.bolicoli.com/supplemental-executive-retirement-plan-serp/#:~:text=A%20Supplemental%20Executive%20Retirement%20Plan%20(SERP)%20is%20a%20deferred%20compensation,are%20met%20by%20the%20executive.",
+      "displayed_link": "https://www.bolicoli.com › supplemental-executive-retire...",
+      "source_logo": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/1XHaEbDk63kzgf6B4RUDxpSwcTA1wiI_BoIRhIDEZi4.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhIFNFUlAgYW5kIGhvdyBkb2VzIGl0IHdvcms/IiwibGsiOiJHaU4zYUdGMElHbHpJR0VnYzJWeWNDQmhibVFnYUc5M0lHUnZaWE1nYVhRZ2QyOXlhdyIsImJzIjoiYzIyUHNRckNNQlJGY1gwZ09JaVdUczlXZjZDRGF3Y1JMRGdVSFJ3bDJKU0UyaVkyQ2NHX2RQSXpfQWJUUUN1bzh6M3ZjQjdrc0R3eG9wRXJKSGpjSG5Ja1RZRk1XQ3dFVmNnMVd0RldhZkFZSjZzd3RnT3FhQ3Zfb3BCQnRDRU5acWhKUmJHLWU2czc2YTZ1cHBhb1RKMG1jYmk0T0lvUFZDZjhvbUFOODUzVGY5b2s0UVVLbzlQZ2RVNkNjTWI2MWVmMEstd2g4azh4SWlWdEZHclJkeUF2WGRuTmNLZDRUcnNLLXd0Nm1RTzVCeWVqTnciLCJpZCI6ImZjX3o5U01hZHF3QllPMXdONFBfS1dTa1FRXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhIFNFUlAgYW5kIGhvdyBkb2VzIGl0IHdvcms%2FIiwibGsiOiJHaU4zYUdGMElHbHpJR0VnYzJWeWNDQmhibVFnYUc5M0lHUnZaWE1nYVhRZ2QyOXlhdyIsImJzIjoiYzIyUHNRckNNQlJGY1gwZ09JaVdUczlXZjZDRGF3Y1JMRGdVSFJ3bDJKU0UyaVkyQ2NHX2RQSXpfQWJUUUN1bzh6M3ZjQjdrc0R3eG9wRXJKSGpjSG5Ja1RZRk1XQ3dFVmNnMVd0RldhZkFZSjZzd3RnT3FhQ3Zfb3BCQnRDRU5acWhKUmJHLWU2czc2YTZ1cHBhb1RKMG1jYmk0T0lvUFZDZjhvbUFOODUzVGY5b2s0UVVLbzlQZ2RVNkNjTWI2MWVmMEstd2g4azh4SWlWdEZHclJkeUF2WGRuTmNLZDRUcnNLLXd0Nm1RTzVCeWVqTnciLCJpZCI6ImZjX3o5U01hZHF3QllPMXdONFBfS1dTa1FRXzEifQ%3D%3D"
+    },
+    {
+      "question": "Can I take my SERPs as a lump sum?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Whether you can take your SERPS as a lump sum depends on if it's your actual UK State Second Pension (SERPS) or a contracted-out private pension pot (Protected Rights) that replaced it, as the state one pays as income, but the private pot can often be accessed with a 25% tax-free lump sum and taxable cash. For employer-sponsored SERPs (Supplemental Executive Retirement Plans), a lump sum is often an option, but it's usually taxed heavily, so professional advice is crucial.",
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "For UK State Pension (SERPS/S2P):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Original SERPS:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Original+SERPS&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQxccNegQIchAB",
+              "snippet": "You generally cannot cash in the actual SERPS (State Second Pension) – it's paid as taxable income with your basic State Pension.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Protected Rights (Contracted-Out Pensions):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Protected+Rights+(Contracted-Out+Pensions)&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQxccNegUImwEQAQ",
+              "snippet": "If you opted out of SERPS into a private pension, you have a \"protected rights\" pot, which you can access like other defined contribution pensions from age 55 (rising to 57).",
+              "list": [
+                {
+                  "snippet": "You can usually take 25% tax-free and the rest as taxable cash or income.",
+                  "reference_indexes": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "For Employer-Provided SERPs (Supplemental Executive Retirement Plans):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Yes, often possible:",
+              "snippet": "These non-qualified plans, common for executives, are frequently set up to pay out as a lump sum or installments.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "title": "Tax implications:",
+              "snippet": "A lump sum can significantly increase your taxable income for that year, potentially pushing you into a higher tax bracket.",
+              "reference_indexes": [
+                2,
+                5
+              ]
+            },
+            {
+              "title": "Funding:",
+              "snippet": "These might be funded via life insurance, with the employer transferring ownership or using the policy for payout.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Considerations:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Consult a Professional:",
+              "snippet": "Talk to a financial advisor to understand your specific plan and the tax consequences.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "title": "Type of SERP:",
+              "snippet": "Distinguish between your UK State Pension entitlement and private/executive plans.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "title": "Taxation:",
+              "snippet": "Be aware that large lump sums are taxed, with only a portion usually being tax-free.",
+              "reference_indexes": [
+                0,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "What is a SERPS Pension? | Blogs and Guides",
+          "link": "https://www.profilepensions.co.uk/blogs/what-is-serps#:~:text=If%20you%20did%20opt%20out,is%20disabled%20in%20your%20browser.",
+          "snippet": "Nov 1, 2023 — If you did opt out of SERPS and have a protected rights pension, you can access this pension from the age of 55 (rising...",
+          "source": "Profile Pensions",
+          "index": 0
+        },
+        {
+          "title": "What is a SERPS pension and can I cash it in? - Unbiased",
+          "link": "https://www.unbiased.co.uk/discover/pensions-retirement/managing-a-pension/what-is-a-serps-pension#:~:text=Can%20I%20cash%20in%20my,using%20our%20helpful%20pension%20calculator.",
+          "snippet": "Aug 4, 2025 — Can I cash in my SERPS? You can't 'cash in' your SERPS. The additional state pension is only ever paid along with your ...",
+          "source": "Unbiased",
+          "index": 1
+        },
+        {
+          "title": "Supplemental Executive Retirement Plans (SERPs) - Investopedia",
+          "link": "https://www.investopedia.com/terms/s/serp.asp#:~:text=Who%20Funds%20a%20SERP?,annuity%20is%20right%20for%20you.",
+          "snippet": "Who Funds a SERP? The employer funds the supplemental executive retirement plan (SERP). It is typically funded through a cash-valu...",
+          "source": "Investopedia",
+          "index": 2
+        },
+        {
+          "title": "SERPs: Pros and Cons for Employers and Executives - Porte Brown",
+          "link": "https://www.portebrown.com/newsblog-archive/serps-pros-and-cons-for-employers-and-executives#:~:text=Exclusive%20Club,to%20fund%20other%20SERP%20variations.",
+          "snippet": "Exclusive Club. A SERP is a kind of nonqualified deferred compensation plan that doesn't have to be offered to the entire rank-and...",
+          "source": "Porte Brown",
+          "index": 3
+        },
+        {
+          "title": "SERPS Pension Scheme Explained - Cameron James Finance",
+          "link": "https://www.cjfinance.co.uk/serps-pension-scheme-explained/#:~:text=Can%20I%20Cash%20in%20My,out%20at%20the%20same%20time.",
+          "snippet": "Aug 7, 2025 — Can I Cash in My SERPS? You cannot cash in your SERPS pension scheme. It is treated in the same way as the State Pensio...",
+          "source": "cjfinance.co.uk",
+          "index": 4
+        },
+        {
+          "title": "What tax will I pay on my pension pot? | L&G",
+          "link": "https://www.legalandgeneral.com/retirement/pensions/tax/what-tax-will-i-pay-on-my-pension-pot/#:~:text=You%20can%20withdraw%20money%20from,into%20a%20higher%20tax%20bracket.",
+          "snippet": "You can withdraw money from your pension pot as a lump sum. However only up to the first 25% is usually tax-free and doesn't affec...",
+          "source": "Legal & General",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiQ2FuIEkgdGFrZSBteSBTRVJQcyBhcyBhIGx1bXAgc3VtPyIsImxrIjoiR2lGallXNGdhU0IwWVd0bElHMTVJSE5sY25CeklHRnpJR0VnYkhWdGNDQnpkVzAiLCJicyI6ImMyMlBzUXJDTUJSRmNYMGdPSWlXVHM5V2Y2Q0Rhd2NSTERnVUhSd2wySlNFMmlZMkNjR19kUEl6X0FiVFFDdW84ejN2Y0I3a3NEd3hvcEVySkhqY0huSWtUWUZNV0N3RVZjZzFXdEZXYWZBWUo2c3d0Z09xYUN2X29wQkJ0Q0VOWnFoSlJiRy1lNnM3NmE2dXBwYW9USjBtY2JpNE9Jb1BWQ2Y4b21BTjg1M1RmOW9rNFFVS285UGdkVTZDY01iNjFlZjBLLXdoOGs4eElpVnRGR3JSZHlBdlhkbk5jS2Q0VHJzSy13dDZtUU81Qnllak53IiwiaWQiOiJmY196OVNNYWRxd0JZTzF3TjRQX0tXU2tRUV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiQ2FuIEkgdGFrZSBteSBTRVJQcyBhcyBhIGx1bXAgc3VtPyIsImxrIjoiR2lGallXNGdhU0IwWVd0bElHMTVJSE5sY25CeklHRnpJR0VnYkhWdGNDQnpkVzAiLCJicyI6ImMyMlBzUXJDTUJSRmNYMGdPSWlXVHM5V2Y2Q0Rhd2NSTERnVUhSd2wySlNFMmlZMkNjR19kUEl6X0FiVFFDdW84ejN2Y0I3a3NEd3hvcEVySkhqY0huSWtUWUZNV0N3RVZjZzFXdEZXYWZBWUo2c3d0Z09xYUN2X29wQkJ0Q0VOWnFoSlJiRy1lNnM3NmE2dXBwYW9USjBtY2JpNE9Jb1BWQ2Y4b21BTjg1M1RmOW9rNFFVS285UGdkVTZDY01iNjFlZjBLLXdoOGs4eElpVnRGR3JSZHlBdlhkbk5jS2Q0VHJzSy13dDZtUU81Qnllak53IiwiaWQiOiJmY196OVNNYWRxd0JZTzF3TjRQX0tXU2tRUV8xIn0%3D"
+    },
+    {
+      "question": "How is a SERP paid out?",
+      "type": "featured_snippet",
+      "snippet": "A supplemental executive retirement plan (SERP) is typically paid out either as a lump-sum payment or as an annuity. A lump sum arrives all at once, which may have the impact of raising your income into a higher tax bracket. An annuity is deposited over time periodically, in a set schedule.",
+      "title": "Supplemental Executive Retirement Plans (SERPs)",
+      "link": "https://www.investopedia.com/terms/s/serp.asp#:~:text=A%20supplemental%20executive%20retirement%20plan%20(SERP)%20is%20typically%20paid%20out,periodically%2C%20in%20a%20set%20schedule.",
+      "displayed_link": "https://www.investopedia.com › ... › Retirement Planning",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiSG93IGlzIGEgU0VSUCBwYWlkIG91dD8iLCJsayI6IkdoWm9iM2NnYVhNZ1lTQnpaWEp3SUhCaGFXUWdiM1YwIiwiYnMiOiJjMjJQc1FyQ01CUkZjWDBnT0lpV1RzOVdmNkNEYXdjUkxEZ1VIUndsMkpTRTJpWTJDY0dfZFBJel9BYlRRQ3VvOHozdmNCN2tzRHd4b3BFckpIamNIbklrVFlGTVdDd0VWY2cxV3RGV2FmQVlKNnN3dGdPcWFDdl9vcEJCdENFTlpxaEpSYkctZTZzNzZhNnVwcGFvVEowbWNiaTRPSW9QVkNmOG9tQU44NTNUZjlvazRRVUtvOVBnZFU2Q2NNYjYxZWYwSy13aDhrOHhJaVZ0RkdyUmR5QXZYZG5OY0tkNFRyc0std3Q2bVFPNUJ5ZWpOdyIsImlkIjoiZmNfejlTTWFkcXdCWU8xd040UF9LV1NrUVFfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiSG93IGlzIGEgU0VSUCBwYWlkIG91dD8iLCJsayI6IkdoWm9iM2NnYVhNZ1lTQnpaWEp3SUhCaGFXUWdiM1YwIiwiYnMiOiJjMjJQc1FyQ01CUkZjWDBnT0lpV1RzOVdmNkNEYXdjUkxEZ1VIUndsMkpTRTJpWTJDY0dfZFBJel9BYlRRQ3VvOHozdmNCN2tzRHd4b3BFckpIamNIbklrVFlGTVdDd0VWY2cxV3RGV2FmQVlKNnN3dGdPcWFDdl9vcEJCdENFTlpxaEpSYkctZTZzNzZhNnVwcGFvVEowbWNiaTRPSW9QVkNmOG9tQU44NTNUZjlvazRRVUtvOVBnZFU2Q2NNYjYxZWYwSy13aDhrOHhJaVZ0RkdyUmR5QXZYZG5OY0tkNFRyc0std3Q2bVFPNUJ5ZWpOdyIsImlkIjoiZmNfejlTTWFkcXdCWU8xd040UF9LV1NrUVFfMSJ9"
+    },
+    {
+      "question": "What happens to my SERP if I quit?",
+      "type": "featured_snippet",
+      "snippet": "So, if you leave the company before you retire or meet the eligibility conditions, your employer will retain control over the policy and access to its cash value. This basically comes down to the fact that if you quit before the conditions state, you may lose the SERP benefit altogether.",
+      "title": "Supplemental Executive Retirement Plan (SERP): All You Need to Know",
+      "date": "Jan 16, 2026",
+      "link": "https://www.wiseradvisor.com/blog/retirement-planning/supplemental-executive-retirement-plan-serp/#:~:text=So%2C%20if%20you%20leave%20the,lose%20the%20SERP%20benefit%20altogether.",
+      "displayed_link": "https://www.wiseradvisor.com › blog › supplemental-exe...",
+      "source_logo": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/1XHaEbDk63kzgf6B4RUDxrzWheMtmpw7n7e44xdxmdY.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiV2hhdCBoYXBwZW5zIHRvIG15IFNFUlAgaWYgSSBxdWl0PyIsImxrIjoiR2lGM2FHRjBJR2hoY0hCbGJuTWdkRzhnYlhrZ2MyVnljQ0JwWmlCcElIRjFhWFEiLCJicyI6ImMyMlBzUXJDTUJSRmNYMGdPSWlXVHM5V2Y2Q0Rhd2NSTERnVUhSd2wySlNFMmlZMkNjR19kUEl6X0FiVFFDdW84ejN2Y0I3a3NEd3hvcEVySkhqY0huSWtUWUZNV0N3RVZjZzFXdEZXYWZBWUo2c3d0Z09xYUN2X29wQkJ0Q0VOWnFoSlJiRy1lNnM3NmE2dXBwYW9USjBtY2JpNE9Jb1BWQ2Y4b21BTjg1M1RmOW9rNFFVS285UGdkVTZDY01iNjFlZjBLLXdoOGs4eElpVnRGR3JSZHlBdlhkbk5jS2Q0VHJzSy13dDZtUU81Qnllak53IiwiaWQiOiJmY196OVNNYWRxd0JZTzF3TjRQX0tXU2tRUV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVdFNTZYMUZzYzA0eFkyZEhkbmd5TmtSUFZGVmtaSFptWXpkaVgxVjNPRFJMU0dGU2NHaHFXblkyY2pNemRtTjRURk5KYm1wamVXcEhWbEE1TlZKR1dGY3dUMjU2WVcxTk1HZ3RXak5mVFdwcFdtcE5RMWcwZHpnd1VSSVhlamxUVFdGa2NYZENXVTh4ZDA0MFVGOUxWMU5yVVZFYUlrRktTMHhHYlVsSWRIZzRTMjVNYzFGclZXa3lWV05zWDJoUFZXbEVNWGhmVmtFIiwiZmN2IjoiMyIsImVpIjoiejlTTWFkcXdCWU8xd040UF9LV1NrUVEiLCJxYyI6IkNoSm9iM2NnWkc5bGN5QnpaWEp3SUhkdmNtc1FBSDM5MWh3XyIsInF1ZXN0aW9uIjoiV2hhdCBoYXBwZW5zIHRvIG15IFNFUlAgaWYgSSBxdWl0PyIsImxrIjoiR2lGM2FHRjBJR2hoY0hCbGJuTWdkRzhnYlhrZ2MyVnljQ0JwWmlCcElIRjFhWFEiLCJicyI6ImMyMlBzUXJDTUJSRmNYMGdPSWlXVHM5V2Y2Q0Rhd2NSTERnVUhSd2wySlNFMmlZMkNjR19kUEl6X0FiVFFDdW84ejN2Y0I3a3NEd3hvcEVySkhqY0huSWtUWUZNV0N3RVZjZzFXdEZXYWZBWUo2c3d0Z09xYUN2X29wQkJ0Q0VOWnFoSlJiRy1lNnM3NmE2dXBwYW9USjBtY2JpNE9Jb1BWQ2Y4b21BTjg1M1RmOW9rNFFVS285UGdkVTZDY01iNjFlZjBLLXdoOGs4eElpVnRGR3JSZHlBdlhkbk5jS2Q0VHJzSy13dDZtUU81Qnllak53IiwiaWQiOiJmY196OVNNYWRxd0JZTzF3TjRQX0tXU2tRUV8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "A Search Engine Results Page (SERP) is the page generated by search engines (like Google) in response to a user's query, displaying a mix of organic results, paid advertisements, and special features. It works by using algorithms to analyze user intent, location, and history to rank the most relevant websites, often featuring \"Featured Snippets,\" \"People Also Ask,\" maps, and images.",
+        "reference_indexes": [
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "How a SERP Works and Its Components"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Search Engine Processing: When a user enters a query, the search engine crawls its index to find relevant pages, then ranks them based on hundreds of factors to present the most useful content first."
+          },
+          {
+            "snippet": "Organic vs. Paid Results: The SERP consists of paid advertisements (usually at the top) and organic, non-paid results."
+          },
+          {
+            "snippet": "SERP Features: Modern SERPs are tailored to the query, providing instant answers through:",
+            "list": [
+              {
+                "snippet": "Featured Snippets: Direct answers at the top of the results."
+              },
+              {
+                "snippet": "Local Packs: Maps and business listings for location-based queries."
+              },
+              {
+                "snippet": "People Also Ask (PAA): A drop-down list of related questions."
+              },
+              {
+                "snippet": "Knowledge Panels: Information boxes about specific entities."
+              },
+              {
+                "snippet": "Image/Video Packs: Visual content relevant to the search."
+              }
+            ]
+          },
+          {
+            "snippet": "Personalization: Results can vary based on the user's location, browsing history, and device (mobile vs. desktop)."
+          }
+        ],
+        "reference_indexes": [
+          0,
+          3,
+          2,
+          1,
+          5
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Why SERPs Matter for SEOUnderstanding the SERP is crucial for Search Engine Optimization (SEO) because it dictates how content should be structured to appear in prominent, non-traditional spots like snippets or maps, rather than just traditional blue links.",
+        "reference_indexes": [
+          0,
+          1
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "What is a SERP? Search Engine Results Pages (SERPs) Explained ...",
+        "link": "https://www.youtube.com/watch?v=mKM--xpq8Xc",
+        "snippet": "so this is the search engine results page for me when I enter this search term now these can vary for each individual searcher bas...",
+        "source": "YouTube",
+        "index": 0
+      },
+      {
+        "title": "Understanding the Google Search Results Page (SERP Tutorial)",
+        "link": "https://www.youtube.com/watch?v=6PlK_d5rmX8",
+        "snippet": "what are copywriting examples and what is good copywriting. and if I expand any of these I get an answer with a link to the websit...",
+        "source": "YouTube",
+        "index": 1
+      },
+      {
+        "title": "What is SERP (Search Engine Results Pages) | SEO Basics Course",
+        "link": "https://www.youtube.com/watch?v=ykYkV81f1aE",
+        "snippet": "Mobile search results have distinct characteristics compared to desktop results. When the same query is entered, different website...",
+        "source": "YouTube",
+        "index": 2
+      },
+      {
+        "title": "Breaking Down a Google Search Results Page (SERP)",
+        "link": "https://www.youtube.com/watch?v=9mfPWTtD8_I",
+        "snippet": "If the search was a local search, the map will display businesses with a Google business profile that have many reviews and have o...",
+        "source": "YouTube",
+        "index": 3
+      },
+      {
+        "title": "SERP. What is a SERP in Google Searches or Bing Searches?",
+        "link": "https://www.forbin.com/blog/post/serp",
+        "snippet": "What dimensions are used by SERPs? * Where are you located: Google uses your physical location to understand what you mean by \"nea...",
+        "source": "VGM Forbin",
+        "index": 4
+      },
+      {
+        "title": "Google SERPs explained in 7 minutes",
+        "link": "https://www.youtube.com/watch?v=pR3x5IKjNeY#:~:text=An%20image%20pack%20is%20a%20SERP%20feature,that%20users%20will%20benefit%20from%20visual%20content.",
+        "snippet": "An image pack is a SERP feature that displays images relevant to the search query. Google shows this feature when its algorithms d...",
+        "source": "YouTube",
+        "index": 5
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Supplemental Executive Retirement Plans (SERPs)",
+      "link": "https://www.investopedia.com/terms/s/serp.asp",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.investopedia.com/terms/s/serp.asp&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECBkQAQ",
+      "displayed_link": "https://www.investopedia.com › ... › Retirement Planning",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgAe2Akb7BR21jzt1Q7nSRXw.png",
+      "snippet": "Supplemental Executive Retirement Plans (SERPs) offer a non-qualified retirement option to top-level employees, supplementing standard retirement savings.",
+      "snippet_highlighted_words": [
+        "offer a non-qualified retirement option to top-level employees"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Supplemental Executive Retirement Plans (SERPs) offer a non-qualified retirement option to top-level employees, supplementing standard retirement savings.",
+          "source_info_link": "https://www.investopedia.com/terms/s/serp.asp",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgNragPPqYPOrwa2BflpWsIPDtvE-n_KuYr6paLyM94mD.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.investopedia.com/terms/s/serp.asp&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.investopedia.com%2Fterms%2Fs%2Fserp.asp",
+      "source": "Investopedia"
+    },
+    {
+      "position": 2,
+      "title": "Supplemental Executive Retirement Plans (SERP)",
+      "link": "https://www.bolicoli.com/supplemental-executive-retirement-plan-serp/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bolicoli.com/supplemental-executive-retirement-plan-serp/&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECBoQAQ",
+      "displayed_link": "https://www.bolicoli.com › supplemental-executive-retire...",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgF1S2lKuBPTbtXXav-GLC2c.png",
+      "snippet": "A Supplemental Executive Retirement Plan (SERP) is a deferred compensation agreement between the company and the key executive.",
+      "snippet_highlighted_words": [
+        "deferred compensation agreement between the company and the key executive"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A Supplemental Executive Retirement Plan (SERP) is a deferred compensation agreement between the company and the key executive.",
+          "source_info_link": "https://www.bolicoli.com/supplemental-executive-retirement-plan-serp/",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgEmWQX3nd8N9AinVvgbx_hzrO1RFfNVFCp1Flm8cYHeB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bolicoli.com/supplemental-executive-retirement-plan-serp/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bolicoli.com%2Fsupplemental-executive-retirement-plan-serp%2F",
+      "source": "BoliColi.com"
+    },
+    {
+      "position": 3,
+      "title": "Supplemental Executive Retirement Plans (SERPs)",
+      "link": "https://smartasset.com/retirement/supplemental-retirement-plan",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://smartasset.com/retirement/supplemental-retirement-plan&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECDMQAQ",
+      "displayed_link": "https://smartasset.com › ... › Retirement Planning",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgHGYyWfmJt1YdAWIcPLjGaw.png",
+      "date": "Dec 29, 2025",
+      "snippet": "A SERP is a non-qualified deferred compensation plan offered to a company's key employees, including CEOs, CFOs and high-ranking officials.",
+      "snippet_highlighted_words": [
+        "non-qualified deferred compensation plan"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A SERP is a non-qualified deferred compensation plan offered to a company's key employees, including CEOs, CFOs and high-ranking officials.",
+          "source_info_link": "https://smartasset.com/retirement/supplemental-retirement-plan",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgASn9pbl-CedlbfdmAsj0uaw9ynSuNjO87ldfOGjzYsD.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://smartasset.com/retirement/supplemental-retirement-plan&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsmartasset.com%2Fretirement%2Fsupplemental-retirement-plan",
+      "source": "SmartAsset.com"
+    },
+    {
+      "position": 4,
+      "title": "Supplemental Employee Retirement Plan (SERP)",
+      "link": "https://ww2.keenan.com/serp",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ww2.keenan.com/serp&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECDgQAQ",
+      "displayed_link": "https://ww2.keenan.com › serp",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgHpLFO0J7tkmjEDu6u5L8qI.png",
+      "snippet": "SERP is a unique plan developed by Keenan to encourage employees to retire earlier than anticipated. The program provides an attractive incentive to valued long ...",
+      "snippet_highlighted_words": [
+        "SERP is a unique plan developed by Keenan"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SERP is a unique plan developed by Keenan to encourage employees to retire earlier than anticipated. The program provides an attractive incentive to valued long ...",
+          "source_info_link": "https://ww2.keenan.com/serp",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgKRWyjoGA6-aYJ2DR-6QhTwWSQe35FOpW3r9-fPBFMXm.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ww2.keenan.com/serp&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fww2.keenan.com%2Fserp",
+      "source": "Keenan & Associates"
+    },
+    {
+      "position": 5,
+      "title": "What is the SERP (Search Engine Results Page)?",
+      "link": "https://directiveconsulting.com/resources/glossary/serp/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://directiveconsulting.com/resources/glossary/serp/&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECDEQAQ",
+      "displayed_link": "https://directiveconsulting.com › resources › glossary",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgBsThin5dEqva9c9gYGYpxU.png",
+      "snippet": "SERP (search engine results page) is a list of webpages that appears after someone searches on Google and other search engines.",
+      "snippet_highlighted_words": [
+        "SERP"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SERP (search engine results page) is a list of webpages that appears after someone searches on Google and other search engines.",
+          "source_info_link": "https://directiveconsulting.com/resources/glossary/serp/",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgEMA__OnhPbHPknl9YAszVZPKLwO2_LWBiAND3cOdGfB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://directiveconsulting.com/resources/glossary/serp/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdirectiveconsulting.com%2Fresources%2Fglossary%2Fserp%2F",
+      "source": "Directive"
+    },
+    {
+      "position": 6,
+      "title": "What Is a SERP and Why Do Credit Union Executives ...",
+      "link": "https://www.dhilton.com/blog/what-is-a-serp-and-why-do-credit-union-executives-need-one-",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dhilton.com/blog/what-is-a-serp-and-why-do-credit-union-executives-need-one-&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECDUQAQ",
+      "displayed_link": "https://www.dhilton.com › blog › what-is-a-serp-and-w...",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgGF2Bid2DLkBTKtofcOXTxo.png",
+      "date": "Oct 22, 2025",
+      "snippet": "A Supplemental Executive Retirement Plan (SERP) is a tailored compensation tool designed to provide additional retirement benefits for senior ...",
+      "snippet_highlighted_words": [
+        "tailored compensation tool"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A Supplemental Executive Retirement Plan (SERP) is a tailored compensation tool designed to provide additional retirement benefits for senior ...",
+          "source_info_link": "https://www.dhilton.com/blog/what-is-a-serp-and-why-do-credit-union-executives-need-one-",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgFmLQi-9Z46Rs145mYe6iYivAKiizrLwNoHxhQIUS4V_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dhilton.com/blog/what-is-a-serp-and-why-do-credit-union-executives-need-one-&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dhilton.com%2Fblog%2Fwhat-is-a-serp-and-why-do-credit-union-executives-need-one-",
+      "missing": [
+        "work?"
+      ],
+      "must_include": {
+        "word": "work?",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+SERP+%22work?%22&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ5t4CegQISRAB"
+      },
+      "source": "D. Hilton Associates"
+    },
+    {
+      "position": 7,
+      "title": "Supplemental Executive Retirement Plan (SERP)",
+      "link": "https://www.lincolnfinancial.com/public/professionals/productsandinsights/individuallifeinsurance/growyourbusiness/solutionsforbusiness/supplementalexecutiveretirementplan",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lincolnfinancial.com/public/professionals/productsandinsights/individuallifeinsurance/growyourbusiness/solutionsforbusiness/supplementalexecutiveretirementplan&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECDYQAQ",
+      "displayed_link": "https://www.lincolnfinancial.com › solutionsforbusiness",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgAHGMCw53SoPu25L_z4JZcg.png",
+      "snippet": "A SERP is an employer paid deferred compensation agreement that provides supplemental retirement income to a key employee.",
+      "snippet_highlighted_words": [
+        "provides supplemental retirement income to a key employee"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A SERP is an employer paid deferred compensation agreement that provides supplemental retirement income to a key employee.",
+          "source_info_link": "https://www.lincolnfinancial.com/public/professionals/productsandinsights/individuallifeinsurance/growyourbusiness/solutionsforbusiness/supplementalexecutiveretirementplan",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgA6G6NJ7iukHXGivJgZecVkh_OXzM_T3dEkil9O2YYth.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lincolnfinancial.com/public/professionals/productsandinsights/individuallifeinsurance/growyourbusiness/solutionsforbusiness/supplementalexecutiveretirementplan&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lincolnfinancial.com%2Fpublic%2Fprofessionals%2Fproductsandinsights%2Findividuallifeinsurance%2Fgrowyourbusiness%2Fsolutionsforbusiness%2Fsupplementalexecutiveretirementplan",
+      "source": "Lincoln Financial"
+    },
+    {
+      "position": 8,
+      "title": "Performance-Based SERPs: Adapted for a Changing ...",
+      "link": "https://www.onedigital.com/blog/performance-based-serps-adapted-for-a-changing-landscape/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.onedigital.com/blog/performance-based-serps-adapted-for-a-changing-landscape/&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQFnoECDIQAQ",
+      "displayed_link": "https://www.onedigital.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgF2tRB5uLJoYZ1yqrHW2kGo.png",
+      "date": "May 6, 2024",
+      "snippet": "A performance-based SERP offers companies a flexible and market-aligned reward and retention strategy when it is combined with an equity-based, long-term ...",
+      "snippet_highlighted_words": [
+        "offers companies a flexible and market-aligned reward and retention strategy"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A performance-based SERP offers companies a flexible and market-aligned reward and retention strategy when it is combined with an equity-based, long-term ...",
+          "source_info_link": "https://www.onedigital.com/blog/performance-based-serps-adapted-for-a-changing-landscape/",
+          "icon": "https://serpapi.com/searches/698cd4cb80a0781700799a16/images/zO2obUUZT7xcfOOuL1vVgIgQ4n0zkw-N_gsO0TwtC_DqvHA6QBbH6zePKmvp5wL_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.onedigital.com/blog/performance-based-serps-adapted-for-a-changing-landscape/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.onedigital.com%2Fblog%2Fperformance-based-serps-adapted-for-a-changing-landscape%2F",
+      "source": "OneDigital"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "SERP retirement example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SERP+retirement+example&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SERP+retirement+example"
+    },
+    {
+      "block_position": 1,
+      "query": "What is a SERP retirement plan",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+a+SERP+retirement+plan&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+a+SERP+retirement+plan"
+    },
+    {
+      "block_position": 1,
+      "query": "SERP benefits",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SERP+benefits&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SERP+benefits"
+    },
+    {
+      "block_position": 1,
+      "query": "SERP payments reported on W2",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SERP+payments+reported+on+W2&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SERP+payments+reported+on+W2"
+    },
+    {
+      "block_position": 1,
+      "query": "SERP Account",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SERP+Account&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SERP+Account"
+    },
+    {
+      "block_position": 1,
+      "query": "SERP plan taxation",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SERP+plan+taxation&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SERP+plan+taxation"
+    },
+    {
+      "block_position": 1,
+      "query": "Is a serp a nonqualified plan",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Is+a+serp+a+nonqualified+plan&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Is+a+serp+a+nonqualified+plan"
+    },
+    {
+      "block_position": 1,
+      "query": "SERP life insurance",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SERP+life+insurance&sa=X&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SERP+life+insurance"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Anyone ever use a SERP retirement plan",
+      "link": "https://www.reddit.com/r/financialindependence/comments/7t8fbm/anyone_ever_use_a_serp_retirement_plan/",
+      "date": "8 years ago",
+      "extensions": [
+        "r/financialindependence",
+        "6 comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "“A supplemental executive retirement plan (SERP) is a nonqualified retirement plan for key company employees, such as executives, ...",
+          "link": "https://www.reddit.com/r/financialindependence/comments/7t8fbm/anyone_ever_use_a_serp_retirement_plan/"
+        }
+      ]
+    },
+    {
+      "title": "What is the meaning of SERP?",
+      "link": "https://www.quora.com/What-is-the-meaning-of-SERP-1",
+      "date": "9 years ago",
+      "extensions": [
+        "70+ answers"
+      ],
+      "source": "Quora",
+      "answers": [
+        {
+          "snippet": "SERP stands for Search Engine Results Page. When you enter a query into a search engine you ...",
+          "link": "https://www.quora.com/What-is-the-meaning-of-SERP-1?top_ans=41398537",
+          "extensions": [
+            "Top answer",
+            "8 votes",
+            "8 years ago"
+          ]
+        },
+        {
+          "snippet": "Search Engine Results Page (SERP) The page that a search engine returns after a user submits ...",
+          "link": "https://www.quora.com/What-is-the-meaning-of-SERP-1?top_ans=1477743744522183",
+          "extensions": [
+            "7 votes",
+            "a year ago"
+          ]
+        },
+        {
+          "snippet": "What is SERP and how does it work? A SERP is a Search engine results page and its served up ...",
+          "link": "https://www.quora.com/What-is-the-meaning-of-SERP-1?top_ans=123179638",
+          "extensions": [
+            "4 votes",
+            "6 years ago"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What is SERP, and why is it important?",
+      "link": "https://www.quora.com/What-is-SERP-and-why-is-it-important",
+      "date": "8 months ago",
+      "extensions": [
+        "2 answers"
+      ],
+      "source": "Quora",
+      "answers": [
+        {
+          "snippet": "SEO (Search Engine Optimization) is to optimize a website and content for your audience and ...",
+          "link": "https://www.quora.com/What-is-SERP-and-why-is-it-important?top_ans=271507712",
+          "extensions": [
+            "Top answer",
+            "21 votes",
+            "4 years ago"
+          ]
+        },
+        {
+          "snippet": "Search engine optimization(SEO) is the process of advancing your content. Increasing the quality ...",
+          "link": "https://www.quora.com/What-is-SERP-and-why-is-it-important?top_ans=170091501",
+          "extensions": [
+            "8 votes",
+            "6 years ago"
+          ]
+        },
+        {
+          "snippet": "Describe SEO. Without knowing what SEO is, you can't truly appreciate its benefits. Search ...",
+          "link": "https://www.quora.com/What-is-SERP-and-why-is-it-important?top_ans=391162497",
+          "extensions": [
+            "7 votes",
+            "3 years ago"
+          ]
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=10&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8NMDegQIThAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=10&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAE",
+      "3": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=20&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAG",
+      "4": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=30&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAI",
+      "5": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=40&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAK",
+      "6": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=50&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAM",
+      "7": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=60&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAO",
+      "8": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=70&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAQ",
+      "9": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=80&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAS",
+      "10": "https://www.google.com/search?q=How+does+SERP+work?&sca_esv=5b6dfac1f9c325dc&ei=z9SMadqwBYO1wN4P_KWSkQQ&start=90&sa=N&sstk=Af77f_c2v6CO-5FCitR9ld5m4s0qE-SVF9SC7vEammRcy_pPQj2GLXmzJ2ihF_j_LyJzA9HYtWhIJmut_GPmlc6Gzs0FLKk7fVWhkg&ved=2ahUKEwia1NPRktKSAxWDGtAFHfySJEIQ8tMDegQIThAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+SERP+work%3F&start=90"
+    }
+  }
+}

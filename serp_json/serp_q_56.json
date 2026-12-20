@@ -1,0 +1,638 @@
+{
+  "search_metadata": {
+    "id": "698cd456d2d740c865990e71",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ahGIZWk3f8VouWVCymIZEA/698cd456d2d740c865990e71.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ahGIZWk3f8VouWVCymIZEA/698cd456d2d740c865990e71.json_with_pixel_position",
+    "created_at": "2026-02-11 19:11:18 UTC",
+    "processed_at": "2026-02-11 19:11:18 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+semantic+search%3F&oq=What+is+semantic+search%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/ahGIZWk3f8VouWVCymIZEA/698cd456d2d740c865990e71.html",
+    "total_time_taken": 4.58
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is semantic search?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is semantic search?",
+    "total_results": 62000000,
+    "time_taken_displayed": 0.29,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "What is semantic search?",
+      "link": "https://www.youtube.com/watch?v=o3XN4dImESE",
+      "thumbnail": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Eo0ZkMDx_kYnVGUOY_H_NCdFJRmFmtyxms3xISqrbRY.jpeg",
+      "channel": "Redis",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "What is Semantic Searching? (NLP Concepts)",
+      "link": "https://www.youtube.com/watch?v=buFay8nCdnc",
+      "thumbnail": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/MSKKtgZ2NEoaNZ0PvrJFZfcO89UY2j5k4cnL0kSOg5E.jpeg",
+      "channel": "Python Tutorials for Digital Humanities",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "What is semantic search?",
+      "link": "https://www.youtube.com/shorts/xqY8txOthI4",
+      "thumbnail": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/1zXTy_cOyVvPqY2-1HhVguoccqDh5rLFeKgB3wBAAYY.jpeg",
+      "channel": "Google Cloud Tech",
+      "platform": "YouTube"
+    }
+  ],
+  "short_videos": [
+    {
+      "position": 1,
+      "title": "What is semantic search?",
+      "source": "YouTube",
+      "profile_name": "Google Cloud Tech",
+      "extensions": [
+        "Google Cloud Tech"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/LfoicsDYpJqs6bz7SV7W2kjfVST_nOAmFTmKiICGz8Y.png",
+      "duration": "0:46",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTN5eYJqbxy-oPkOjVEzlaUi6P_2w0Rwt1GXw",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd8lP2baRO6pbD5I9R8qZDG_HLCZ0L-zV5wwbHdEelMtBpJA&s",
+      "link": "https://www.youtube.com/shorts/xqY8txOthI4"
+    },
+    {
+      "position": 2,
+      "title": "What is Semantic search?",
+      "source": "YouTube",
+      "profile_name": "Virteva",
+      "extensions": [
+        "Virteva"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/1IjVgNPbj4x8WTpIdE6_TguPgUR1tK2BhhnGVwzGafk.png",
+      "duration": "0:57",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTuxSsFfilUVCyvMCnouEQA1wjggKtMKMqddg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5GfCwQUA3LXFby_9tzk6w0aPrCarwH61ZTyY2Bhr7JXQ-ug&s",
+      "link": "https://www.youtube.com/shorts/MEyhTvZwZq0"
+    },
+    {
+      "position": 3,
+      "title": "Semantic Search vs Vector Search (And Why You Should Care)",
+      "source": "YouTube",
+      "profile_name": "MongoDB",
+      "extensions": [
+        "MongoDB"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/MP7K32iRixXz6R54R_IF_zMalz7MtFBi584_YFJj-A0.png",
+      "duration": "1:33",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQaFifvJ9R0fuzKpCwSaA7o1cIDWHXBbu_anw",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb5ZYV-5kIzVK4BKp0X3ZkCtW26ptB-LnzUuq4a_uohDZ1Ag&s",
+      "link": "https://www.youtube.com/shorts/cscPxq3zzg0"
+    },
+    {
+      "position": 4,
+      "title": "AI 101: Semantic Search Explained in 2 Minutes!",
+      "source": "YouTube",
+      "profile_name": "Learn with Ben",
+      "extensions": [
+        "Learn with Ben"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/PGUBuHlxakaAs5F3ZZBuIHkWUz3N4ftD0L653KdmH8k.png",
+      "duration": "2:30",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQlxKl17DLbYOmXYRmdpRLxH7wl7F9RRSuIolHLcEXmi59w&s",
+      "link": "https://www.youtube.com/watch?v=NoDyduxJ4LA"
+    },
+    {
+      "position": 5,
+      "title": "#semanticsearch is a technique that understands the intent ...",
+      "source": "YouTube",
+      "profile_name": "Appsmith",
+      "extensions": [
+        "Appsmith"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/LW139HlVMlIxhDKHlgMEP4G9Xx_Ed9QuRSy2vxnVuOI.png",
+      "duration": "0:43",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRc4WTmwY3zX8zae6OcE_GsQCqPC4HSHJqSmg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVZV4KLXMxp8_LEcUqDEZ1At4vswvgzpvPcRHnVmzRd118PQ&s",
+      "link": "https://www.youtube.com/shorts/CZJtPqyi62c"
+    },
+    {
+      "position": 6,
+      "title": "Semantic Search - 60 Seconds Explanation",
+      "source": "YouTube",
+      "profile_name": "Tech With Ninjas",
+      "extensions": [
+        "Tech With Ninjas"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/nF0KDeK6lYcHpvx6P_neEK8EOesOlH8ZfFuMWm3DJTE.png",
+      "duration": "0:58",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh5NmUBZsnX7pgVCDDwLma1owoWfqmj4OTpQ5RMl44ZstMWJR19dHNTNg&s",
+      "link": "https://www.youtube.com/shorts/2yHLxEQPHus"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What do you mean by semantic search?",
+      "type": "featured_snippet",
+      "snippet": "Semantic search is a data searching technique that focuses on understanding the contextual meaning and intent behind a user's search query, rather than only matching keywords.",
+      "title": "What is semantic search, and how does it work? - Google Cloud",
+      "date": "Jan 14, 2026",
+      "link": "https://cloud.google.com/discover/what-is-semantic-search#:~:text=Semantic%20search%20is%20a%20data,rather%20than%20only%20matching%20keywords.",
+      "displayed_link": "https://cloud.google.com › discover › what-is-semantic-s...",
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/OF1qxS1eIdZPoy5Mdql6cunVZrqa8SRDFMikuS0G2cw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IldoYXQgZG8geW91IG1lYW4gYnkgc2VtYW50aWMgc2VhcmNoPyIsImxrIjoiR2gxbGVIQnNZV2x1SUdGaWIzVjBJSE5sYldGdWRHbGpJSE5sWVhKamFBIiwiYnMiOiJjM1hPc1E2Q01CQUc0RGk0ZEhKc2l1Z05UbzZkVFhBei1nTE9CeHpRQkZwQ2k4Q3o2Y3Y0RXM0U280YlV1RjN5ZjNmM3N4UGJuQXQwa0JvWVRBc1ZvWVo0QUVzVmFxZVNjY0FtS1NMLW1NdTFDS212UzFRYU1EYXQ4eEhicy1YUndzR1l2Q1RBM3h1M3JReEZvQ3prZndqYnNlRFZaalNUa0hxczZwSWlmczJsRUx4N0N6OW5HWXMtMjY0Z1NGV1dVVU02SVlqSmRVVGFfd2VvVTNEVXUyX0ZPNWNnVmo2NzJLbGF6SjQiLCJpZCI6ImZjX1d0U01hZHFQRnZTbXF0c1BzcW1jcVFnXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IldoYXQgZG8geW91IG1lYW4gYnkgc2VtYW50aWMgc2VhcmNoPyIsImxrIjoiR2gxbGVIQnNZV2x1SUdGaWIzVjBJSE5sYldGdWRHbGpJSE5sWVhKamFBIiwiYnMiOiJjM1hPc1E2Q01CQUc0RGk0ZEhKc2l1Z05UbzZkVFhBei1nTE9CeHpRQkZwQ2k4Q3o2Y3Y0RXM0U280YlV1RjN5ZjNmM3N4UGJuQXQwa0JvWVRBc1ZvWVo0QUVzVmFxZVNjY0FtS1NMLW1NdTFDS212UzFRYU1EYXQ4eEhicy1YUndzR1l2Q1RBM3h1M3JReEZvQ3prZndqYnNlRFZaalNUa0hxczZwSWlmczJsRUx4N0N6OW5HWXMtMjY0Z1NGV1dVVU02SVlqSmRVVGFfd2VvVTNEVXUyX0ZPNWNnVmo2NzJLbGF6SjQiLCJpZCI6ImZjX1d0U01hZHFQRnZTbXF0c1BzcW1jcVFnXzEifQ%3D%3D"
+    },
+    {
+      "question": "Is Google a semantic search?",
+      "type": "featured_snippet",
+      "snippet": "Yes, Google uses semantic search techniques to gain context, improve accuracy, and interpret context and user intent.",
+      "title": "Semantic Search Explained: How It Works, and Why It Matters - Slack",
+      "link": "https://slack.com/blog/productivity/semantic-search-explained-how-it-works-and-why-it-matters#:~:text=Yes%2C%20Google%20uses%20semantic%20search,interpret%20context%20and%20user%20intent.",
+      "displayed_link": "https://slack.com › blog › productivity › semantic-search...",
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/OF1qxS1eIdZPoy5Mdql6cj_30njGtZ3KUNBAappfgs8.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IklzIEdvb2dsZSBhIHNlbWFudGljIHNlYXJjaD8iLCJsayI6IkdodHBjeUJuYjI5bmJHVWdZU0J6WlcxaGJuUnBZeUJ6WldGeVkyZyIsImJzIjoiYzNYT3NRNkNNQkFHNERpNGRISnNpdWdOVG82ZFRYQXotZ0xPQnh6UUJGcENpOEN6NmN2NEVzNFNvNGJVdUYzeWYzZjNzeFBibkF0MGtCb1lUQXNWb1laNEFFc1ZhcWVTY2NBbUtTTC1tTXUxQ0ttdlMxUWFNRGF0OHhIYnMtWFJ3c0dZdkNUQTN4dTNyUXhGb0N6a2Z3amJzZURWWmpTVGtIcXM2cElpZnMybEVMeDdDejluR1lzLTI2NGdTRldXVVVNNklZakpkVVRhX3dlb1UzRFV1Ml9GTzVjZ1ZqNjcyS2xheko0IiwiaWQiOiJmY19XdFNNYWRxUEZ2U21xdHNQc3FtY3FRZ18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IklzIEdvb2dsZSBhIHNlbWFudGljIHNlYXJjaD8iLCJsayI6IkdodHBjeUJuYjI5bmJHVWdZU0J6WlcxaGJuUnBZeUJ6WldGeVkyZyIsImJzIjoiYzNYT3NRNkNNQkFHNERpNGRISnNpdWdOVG82ZFRYQXotZ0xPQnh6UUJGcENpOEN6NmN2NEVzNFNvNGJVdUYzeWYzZjNzeFBibkF0MGtCb1lUQXNWb1laNEFFc1ZhcWVTY2NBbUtTTC1tTXUxQ0ttdlMxUWFNRGF0OHhIYnMtWFJ3c0dZdkNUQTN4dTNyUXhGb0N6a2Z3amJzZURWWmpTVGtIcXM2cElpZnMybEVMeDdDejluR1lzLTI2NGdTRldXVVVNNklZakpkVVRhX3dlb1UzRFV1Ml9GTzVjZ1ZqNjcyS2xheko0IiwiaWQiOiJmY19XdFNNYWRxUEZ2U21xdHNQc3FtY3FRZ18xIn0%3D"
+    },
+    {
+      "question": "What is a semantic example?",
+      "type": "featured_snippet",
+      "snippet": "/sɪˈmæntɪks/ Semantics is the study of meaning in language. It can be applied to entire texts or to single words. For example, \"destination\" and \"last stop\" technically mean the same thing, but students of semantics analyze their subtle shades of meaning.",
+      "title": "Semantics - Definition, Meaning & Synonyms - Vocabulary.com",
+      "link": "https://www.vocabulary.com/dictionary/semantics#:~:text=%2Fs%C9%AA%CB%88m%C3%A6nt%C9%AAks%2F-,%2Fs%C9%AA%CB%88m%C3%A6nt%C9%AAks%2F,their%20subtle%20shades%20of%20meaning.",
+      "displayed_link": "https://www.vocabulary.com › dictionary › semantics",
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/OF1qxS1eIdZPoy5Mdql6cjqYEX3hsG9EFbj_EB8pmVs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgYSBzZW1hbnRpYyBleGFtcGxlPyIsImxrIjoiR2hoM2FHRjBJR2x6SUhObGJXRnVkR2xqSUdWNFlXMXdiR1UiLCJicyI6ImMzWE9zUTZDTUJBRzREaTRkSEpzaXVnTlRvNmRUWEF6LWdMT0J4elFCRnBDaThDejZjdjRFczRTbzRiVXVGM3lmM2Yzc3hQYm5BdDBrQm9ZVEFzVm9ZWjRBRXNWYXFlU2NjQW1LU0wtbU11MUNLbXZTMVFhTURhdDh4SGJzLVhSd3NHWXZDVEEzeHUzclF4Rm9Demtmd2pic2VEVlpqU1RrSHFzNnBJaWZzMmxFTHg3Q3o5bkdZcy0yNjRnU0ZXV1VVTTZJWWpKZFVUYV93ZW9VM0RVdTJfRk81Y2dWajY3MktsYXpKNCIsImlkIjoiZmNfV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWdfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgYSBzZW1hbnRpYyBleGFtcGxlPyIsImxrIjoiR2hoM2FHRjBJR2x6SUhObGJXRnVkR2xqSUdWNFlXMXdiR1UiLCJicyI6ImMzWE9zUTZDTUJBRzREaTRkSEpzaXVnTlRvNmRUWEF6LWdMT0J4elFCRnBDaThDejZjdjRFczRTbzRiVXVGM3lmM2Yzc3hQYm5BdDBrQm9ZVEFzVm9ZWjRBRXNWYXFlU2NjQW1LU0wtbU11MUNLbXZTMVFhTURhdDh4SGJzLVhSd3NHWXZDVEEzeHUzclF4Rm9Demtmd2pic2VEVlpqU1RrSHFzNnBJaWZzMmxFTHg3Q3o5bkdZcy0yNjRnU0ZXV1VVTTZJWWpKZFVUYV93ZW9VM0RVdTJfRk81Y2dWajY3MktsYXpKNCIsImlkIjoiZmNfV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWdfMSJ9"
+    },
+    {
+      "question": "What is the difference between semantic search and text search?",
+      "type": "featured_snippet",
+      "snippet": "Full-text search typically treats each keyword independently, without considering the relationships between them or the overall context. Semantic search, however, takes into account the context, synonyms, related terms and overall meaning of the query to retrieve more relevant results.",
+      "title": "Full-Text Search vs. Semantic Search - SingleStore",
+      "date": "Feb 18, 2025",
+      "link": "https://www.singlestore.com/blog/full-text-search-vs-semantic-search/#:~:text=Full%2Dtext%20search%20typically%20treats,to%20retrieve%20more%20relevant%20results.",
+      "displayed_link": "https://www.singlestore.com › blog › full-text-search-vs-...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn6XAUMEx3fiLWx9xG6xxfdoZOLXVO_Yu6ws71SofP&s",
+      "source_logo": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/OF1qxS1eIdZPoy5Mdql6chBjkeBem5uAuQpV_zKHrGE.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGRpZmZlcmVuY2UgYmV0d2VlbiBzZW1hbnRpYyBzZWFyY2ggYW5kIHRleHQgc2VhcmNoPyIsImxrIjoiYzVPU0swN05UY3dyeVV4V0tFNU5MRXJPVUNnclZpaEpyU2lCY2dFIiwiYnMiOiJjM1hPc1E2Q01CQUc0RGk0ZEhKc2l1Z05UbzZkVFhBei1nTE9CeHpRQkZwQ2k4Q3o2Y3Y0RXM0U280YlV1RjN5ZjNmM3N4UGJuQXQwa0JvWVRBc1ZvWVo0QUVzVmFxZVNjY0FtS1NMLW1NdTFDS212UzFRYU1EYXQ4eEhicy1YUndzR1l2Q1RBM3h1M3JReEZvQ3prZndqYnNlRFZaalNUa0hxczZwSWlmczJsRUx4N0N6OW5HWXMtMjY0Z1NGV1dVVU02SVlqSmRVVGFfd2VvVTNEVXUyX0ZPNWNnVmo2NzJLbGF6SjQiLCJpZCI6ImZjX1d0U01hZHFQRnZTbXF0c1BzcW1jcVFnXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlNXMUZlVUp1TTAweVpIZHdibEptU0dkRllUVk5SV3N5YVZadVptMDRVRU5mTkVKck9FVnNSRFZRTW5veE5DMXBiMjFDV0RsTVpqVllOWGQzYlhWU00yWXpXREpZV1VZNVptMVhSbFZhUVVkME5VRmpNR1prVEUwMFVSSVhWM1JUVFdGa2NWQkdkbE50Y1hSelVITnhiV054VVdjYUlrRktTMHhHYlV4UmNYQnhiMDFqVFRBdFEwTnpWbmRXVjI1aFltMVJOakIwYjBFIiwiZmN2IjoiMyIsImVpIjoiV3RTTWFkcVBGdlNtcXRzUHNxbWNxUWciLCJxYyI6IkNoZDNhR0YwSUdseklITmxiV0Z1ZEdsaklITmxZWEpqYUJBQWZmN2VLajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGRpZmZlcmVuY2UgYmV0d2VlbiBzZW1hbnRpYyBzZWFyY2ggYW5kIHRleHQgc2VhcmNoPyIsImxrIjoiYzVPU0swN05UY3dyeVV4V0tFNU5MRXJPVUNnclZpaEpyU2lCY2dFIiwiYnMiOiJjM1hPc1E2Q01CQUc0RGk0ZEhKc2l1Z05UbzZkVFhBei1nTE9CeHpRQkZwQ2k4Q3o2Y3Y0RXM0U280YlV1RjN5ZjNmM3N4UGJuQXQwa0JvWVRBc1ZvWVo0QUVzVmFxZVNjY0FtS1NMLW1NdTFDS212UzFRYU1EYXQ4eEhicy1YUndzR1l2Q1RBM3h1M3JReEZvQ3prZndqYnNlRFZaalNUa0hxczZwSWlmczJsRUx4N0N6OW5HWXMtMjY0Z1NGV1dVVU02SVlqSmRVVGFfd2VvVTNEVXUyX0ZPNWNnVmo2NzJLbGF6SjQiLCJpZCI6ImZjX1d0U01hZHFQRnZTbXF0c1BzcW1jcVFnXzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What is semantic search, and how does it work?",
+      "link": "https://cloud.google.com/discover/what-is-semantic-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cloud.google.com/discover/what-is-semantic-search&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQFnoECBoQAQ",
+      "displayed_link": "https://cloud.google.com › discover › what-is-semantic-s...",
+      "favicon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELNBUqGrS-Y1V3XuzQcHa7Xg.png",
+      "date": "Jan 14, 2026",
+      "snippet": "Semantic search is a data searching technique that focuses on understanding the contextual meaning and intent behind a user's search query.",
+      "snippet_highlighted_words": [
+        "Semantic search is a data searching technique"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semantic search is a data searching technique that focuses on understanding the contextual meaning and intent behind a user's search query.",
+          "source_info_link": "https://cloud.google.com/discover/what-is-semantic-search",
+          "icon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELKTd3-WIWAN5_eK0YvrttZHQCTKJq-IDoWHvYIFkEimt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cloud.google.com/discover/what-is-semantic-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcloud.google.com%2Fdiscover%2Fwhat-is-semantic-search",
+      "source": "Google Cloud"
+    },
+    {
+      "position": 2,
+      "title": "What is Semantic Search?",
+      "link": "https://www.elastic.co/what-is/semantic-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.elastic.co/what-is/semantic-search&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQFnoECBgQAQ",
+      "displayed_link": "https://www.elastic.co › what-is › semantic-search",
+      "favicon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELIydYjY9yqlDpMTm1FafB0g.png",
+      "snippet": "Semantic search is a search engine technology that interprets the meaning of words and phrases. The results of a semantic search will return content matching ...",
+      "snippet_highlighted_words": [
+        "Semantic search is a search engine technology that interprets the meaning of words and phrases"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How does semantic search...",
+            "link": "https://www.elastic.co/what-is/semantic-search#how-does-semantic-search-work"
+          },
+          {
+            "title": "Examples of semantic search",
+            "link": "https://www.elastic.co/what-is/semantic-search#examples-of-semantic-search"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Semantic search is a search engine technology that interprets the meaning of words and phrases. The results of a semantic search will return content matching ...",
+          "source_info_link": "https://www.elastic.co/what-is/semantic-search",
+          "icon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELFhStxuXp5THL3bzZ_1GbxITCA3bHqd51jvcAfrOEKvn.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.elastic.co/what-is/semantic-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.elastic.co%2Fwhat-is%2Fsemantic-search",
+      "source": "Elastic"
+    },
+    {
+      "position": 3,
+      "title": "What is Semantic Search?",
+      "link": "https://www.geeksforgeeks.org/nlp/what-is-semantic-search/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.geeksforgeeks.org/nlp/what-is-semantic-search/&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQFnoECDQQAQ",
+      "displayed_link": "https://www.geeksforgeeks.org › nlp › what-is-semantic...",
+      "favicon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELJFwEjfF8l0o4rn-asPFg1E.png",
+      "date": "Jul 23, 2025",
+      "snippet": "Semantic search is a technique that enhances traditional search by focusing on understanding the meaning and context behind a user's query ...",
+      "snippet_highlighted_words": [
+        "Semantic search is a technique that enhances traditional search"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semantic search is a technique that enhances traditional search by focusing on understanding the meaning and context behind a user's query ...",
+          "source_info_link": "https://www.geeksforgeeks.org/nlp/what-is-semantic-search/",
+          "icon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELHMVwDFef9lNS2lmi7yZcwpRh_7BjpkwqpoC5n7vMEsy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.geeksforgeeks.org/nlp/what-is-semantic-search/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.geeksforgeeks.org%2Fnlp%2Fwhat-is-semantic-search%2F",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 4,
+      "title": "Semantic Search: What Is It + How Does It Work?",
+      "link": "https://www.singlestore.com/blog/a-complete-guide-to-semantic-search-for-beginners/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.singlestore.com/blog/a-complete-guide-to-semantic-search-for-beginners/&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQFnoECDIQAQ",
+      "displayed_link": "https://www.singlestore.com › blog › a-complete-guide-...",
+      "favicon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELI-L_irIcNiHZLI7Mppiuvc.png",
+      "date": "Feb 18, 2025",
+      "snippet": "Semantic search refers to the system's ability to understand and process user queries based on the intent and contextual meaning rather than just relying on ...",
+      "snippet_highlighted_words": [
+        "Semantic search"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semantic search refers to the system's ability to understand and process user queries based on the intent and contextual meaning rather than just relying on ...",
+          "source_info_link": "https://www.singlestore.com/blog/a-complete-guide-to-semantic-search-for-beginners/",
+          "icon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELG-EWjqcVmsI3pLRuQKQueatXKfYptUifb1edS2SZt2x.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.singlestore.com/blog/a-complete-guide-to-semantic-search-for-beginners/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.singlestore.com%2Fblog%2Fa-complete-guide-to-semantic-search-for-beginners%2F",
+      "source": "SingleStore"
+    },
+    {
+      "position": 5,
+      "title": "What is Semantic Search?",
+      "link": "https://cohere.com/llmu/what-is-semantic-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cohere.com/llmu/what-is-semantic-search&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQFnoECDEQAQ",
+      "displayed_link": "https://cohere.com › llmu › what-is-semantic-search",
+      "favicon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELCbL7-RbcIzaaqE4FHwYQ5g.png",
+      "snippet": "In this LLM University chapter, you'll learn how to use embeddings and similarity in order to build a semantic search model.",
+      "snippet_highlighted_words": [
+        "semantic search"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In this LLM University chapter, you'll learn how to use embeddings and similarity in order to build a semantic search model.",
+          "source_info_link": "https://cohere.com/llmu/what-is-semantic-search",
+          "icon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELCgNahc7upESiGnNulv3oQZyfapTjXu_OWn5FuIIxh2A.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cohere.com/llmu/what-is-semantic-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcohere.com%2Fllmu%2Fwhat-is-semantic-search",
+      "source": "Cohere"
+    },
+    {
+      "position": 6,
+      "title": "Semantic search",
+      "link": "https://en.wikipedia.org/wiki/Semantic_search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Semantic_search&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQFnoECDMQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Semantic_search",
+      "favicon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELP9lG6vwx5KiuzaeKXpi5aA.png",
+      "snippet": "Semantic search is an approach to information retrieval that seeks to improve search accuracy by understanding the searcher's intent and the contextual meaning ...",
+      "snippet_highlighted_words": [
+        "Semantic search"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semantic search is an approach to information retrieval that seeks to improve search accuracy by understanding the searcher's intent and the contextual meaning ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Semantic_search",
+          "icon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELN9Ml9Wqtrub-vEGfGOuwuBAJG5rFYQe_fUGKWVMaYnl.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Semantic_search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FSemantic_search",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 7,
+      "title": "What is semantic search? How it works, use cases & more",
+      "link": "https://www.meilisearch.com/blog/semantic-search",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.meilisearch.com/blog/semantic-search&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQFnoECDcQAQ",
+      "displayed_link": "https://www.meilisearch.com › blog › semantic-search",
+      "favicon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELNIT86LOeJc1Zomu0DNnOeQ.png",
+      "date": "Mar 3, 2025",
+      "snippet": "Semantic search is a text search method that focuses on understanding the search intent and contextual meaning behind a user's query rather than simply ...",
+      "snippet_highlighted_words": [
+        "Semantic search is a text search method"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semantic search is a text search method that focuses on understanding the search intent and contextual meaning behind a user's query rather than simply ...",
+          "source_info_link": "https://www.meilisearch.com/blog/semantic-search",
+          "icon": "https://serpapi.com/searches/698cd456d2d740c865990e71/images/Qfrb5G9W4POYXhj2b1nELOcqo-wPByz7WR48YM011numfcoJThaxcnO7CuIg4DwL.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.meilisearch.com/blog/semantic-search&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.meilisearch.com%2Fblog%2Fsemantic-search",
+      "source": "Meilisearch"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Mark Burgess",
+      "author_description": "Computer science researcher & writer",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw67zmmlsJSvCXlFtHDUhExsvA1BCCvFyEQeO4BWyZ2qudIuPrnU0jRApJaA&usqp=CAI&s"
+      ],
+      "title": "What is semantic search?",
+      "link": "https://mark-burgess-oslo-mb.medium.com/what-is-semantic-search-4ed4d306ab07",
+      "date": "Nov 24, 2025"
+    },
+    {
+      "author": "MongoDB",
+      "author_description": "Modern database",
+      "source": "YouTube",
+      "duration": "28:30",
+      "extensions": [
+        "330+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/Y-ny2qfOn6E/hqdefault.jpg"
+      ],
+      "title": "The Next Era of Semantic Search: Auto Embedding in Vector Search",
+      "link": "https://www.youtube.com/watch?v=Y-ny2qfOn6E",
+      "date": "1 week ago"
+    },
+    {
+      "author": "evernote",
+      "author_description": "Note-taking & task management app",
+      "source": "X",
+      "duration": "0:19",
+      "extensions": [
+        "20+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbqNmZmlHm3y3vAt3S4SrayAu9M4RsnNTW3GiArZmkLdQu_B67n8F1ty2qZg&usqp=CAI&s=10"
+      ],
+      "title": "Did you know? Semantic Search was one of our most requested features...over the past decade! 🤯⚡🔍 In Evernote v11, Search no longer relies on exact keywords—it understands the meaning and intent behind your words, so you can find what you need faster. Here’s what Semantic Search can do: ❗Call out key details from your notes and files 🏹 Surface and rank content by relevance, even when titles and wording differ from your search 💭 Suggest related topics and seamlessly hand off to AI Assistant for deeper insights Semantic Search is available for all users on Evernote v11, simply start a new Search to see it in action. 🚀",
+      "link": "https://x.com/evernote/status/2019464293293641958?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "6 days ago"
+    },
+    {
+      "author": "Stefan Đokić",
+      "author_description": "Software engineer",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpFg_EJj-qXK3cKoXdaCOxph7MLW9FBD552r0pTLnN7VIOUHnWvDds9Z7yKA&usqp=CAI&s"
+      ],
+      "title": "Vector Search - what it actually is? + free source code in comments 👇 Everyone is talking about vector search, embeddings, and “semantic search”… But a lot of explanations still feel abstract. Let’s break it down in plain terms 👇 The core idea: Traditional searc",
+      "link": "https://www.linkedin.com/posts/djokic-stefan_vector-search-activity-7417928362200854528-qKLS",
+      "date": "4 weeks ago"
+    },
+    {
+      "author": "Javarevisited Newsletter",
+      "source": "Substack",
+      "extensions": [
+        "4 likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjpi1oXAlfbCV9g9jsIk4t_ornRbfzDjHOrthxAt5-TUF44XxAWHjjTMf-cQ&usqp=CAI&s"
+      ],
+      "title": "The Modern Search Stack: Implementing AI-Driven Semantic Search with Elasticsearch and Spring",
+      "link": "https://javarevisited.substack.com/p/the-modern-search-stack-implementing",
+      "date": "1 month ago"
+    },
+    {
+      "author": "r/webdev",
+      "source": "Reddit",
+      "extensions": [
+        "10+ comments "
+      ],
+      "title": "Why are most websites still using keyword search instead of semantic search ?",
+      "snippet": "Popular comment · one is easy, the other is hard",
+      "link": "https://www.reddit.com/r/webdev/comments/1pu429d/why_are_most_websites_still_using_keyword_search/",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Storyblok",
+      "author_description": "Headless CMS",
+      "source": "LinkedIn",
+      "extensions": [
+        "9 reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ18FDx3PkFW6pzrNbsqjmN-h1nbMgMoNB_tNApA_Y0lDHQvMuWgc0eo9loDg&usqp=CAI&s"
+      ],
+      "title": "Keyword search misses what your users actually mean? Semantic search fixes that! Our new tutorial \"Build a Semantic Search Engine from Scratch\" shows you how to set up Weaviate locally and create queries that search by meaning, not keyword matching.",
+      "link": "https://www.linkedin.com/posts/storyblok_keyword-search-misses-what-your-users-actually-activity-7424798971694329856-XL3S",
+      "date": "1 week ago"
+    },
+    {
+      "author": "Doug Turnbull",
+      "author_description": "Search technology expert",
+      "source": "LinkedIn",
+      "extensions": [
+        "100+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBqYsFWWy94SWvaKzC_6RqGdX4jNLMu4788v1qroCHSCYaKgrVcvo2ccSCqQ&usqp=CAI&s"
+      ],
+      "title": "Semantic Search Without Embeddings",
+      "link": "https://www.linkedin.com/posts/softwaredoug_semantic-search-without-embeddings-activity-7415119032355299328-NLpJ",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Tutorials by Mukesh Kala",
+      "author_description": "UiPath MVP & RPA developer",
+      "source": "YouTube",
+      "duration": "17:48",
+      "extensions": [
+        "130+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/NVJ6rfQuwAY/hqdefault.jpg"
+      ],
+      "title": "6. Semantic Search with ChromaDB - Go Beyond Keywords Using Embeddings",
+      "link": "https://www.youtube.com/watch?v=NVJ6rfQuwAY",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "Paolo Perrone",
+      "author_description": "AI content creator & writer",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9MJ7KbRIFWWH7nLr_OZt5AS7FAGFjaAXJn46ZEO4YdkLysglWtW0nK_Frvg&usqp=CAI&s"
+      ],
+      "title": "Keyword Search Can’t Scale to AI. Here’s What Replaces It.",
+      "link": "https://medium.com/data-science-collective/keyword-first-search-cant-scale-to-ai-here-s-what-replaces-it-bc6aee6a7ccf",
+      "date": "Nov 29, 2025"
+    },
+    {
+      "author": "The Codeholic",
+      "source": "YouTube",
+      "duration": "1:20",
+      "extensions": [
+        "2.4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/2R32AdMWfgY/hqdefault.jpg"
+      ],
+      "title": "How AI Based Semantic Search works | Part 2",
+      "link": "https://www.youtube.com/shorts/2R32AdMWfgY",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQGyHKSEmE9J5JPJLyBWew9QAXvc6hiL5qpHg"
+    },
+    {
+      "author": "Jon Bonso",
+      "author_description": "Co-founder of AWS training partner",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfztQXSJvdup0oBF1xHNhy2lNIO533C2tP0yKBbpjWJOUCDTkYdHa-rH7wBA&usqp=CAI&s"
+      ],
+      "title": "AWS Vector Databases Explained: Semantic Search and RAG Systems",
+      "link": "https://www.linkedin.com/pulse/aws-vector-databases-explained-semantic-search-rag-systems-jon-bonso-rgx0f",
+      "date": "1 month ago"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What is semantic search in SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+semantic+search+in+SEO&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search+in+SEO"
+    },
+    {
+      "block_position": 1,
+      "query": "What is semantic search in AI",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+semantic+search+in+AI&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search+in+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "Semantic search vs vector search",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Semantic+search+vs+vector+search&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Semantic+search+vs+vector+search"
+    },
+    {
+      "block_position": 1,
+      "query": "What is semantic search in RAG",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+semantic+search+in+RAG&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search+in+RAG"
+    },
+    {
+      "block_position": 1,
+      "query": "What is semantic search example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+semantic+search+example&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search+example"
+    },
+    {
+      "block_position": 1,
+      "query": "What is semantic search in computer",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+semantic+search+in+computer&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search+in+computer"
+    },
+    {
+      "block_position": 1,
+      "query": "What is semantic search in LLM",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+semantic+search+in+LLM&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search+in+LLM"
+    },
+    {
+      "block_position": 1,
+      "query": "How does semantic search work",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+does+semantic+search+work&sa=X&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+does+semantic+search+work"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=10&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=10&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=20&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=30&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=40&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=50&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=60&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=70&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=80&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=What+is+semantic+search?&sca_esv=5b6dfac1f9c325dc&ei=WtSMadqPFvSmqtsPsqmcqQg&start=90&sa=N&sstk=Af77f_ewDonJaEMfx-ymMNawUqrE4KSABKuDXlmrLRHFvulmTeD2_asZpWoqDsHv2JCnSer7psBFMVl2y-bDQkoCUeuk1mw_U31dbQ&ved=2ahUKEwjapP-ZktKSAxV0k2oFHbIUJ4UQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+semantic+search%3F&start=90"
+    }
+  }
+}

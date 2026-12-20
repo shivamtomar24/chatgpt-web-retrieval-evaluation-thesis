@@ -1,0 +1,671 @@
+{
+  "search_metadata": {
+    "id": "698cd33d73bf591c4927a36f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8hkrmD1f2Op5umOcSgVtZg/698cd33d73bf591c4927a36f.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/8hkrmD1f2Op5umOcSgVtZg/698cd33d73bf591c4927a36f.json_with_pixel_position",
+    "created_at": "2026-02-11 19:06:37 UTC",
+    "processed_at": "2026-02-11 19:06:37 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Nivea&oq=official+website+of+Nivea&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/8hkrmD1f2Op5umOcSgVtZg/698cd33d73bf591c4927a36f.html",
+    "total_time_taken": 0.78
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Nivea",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Nivea",
+    "total_results": 23700000,
+    "time_taken_displayed": 0.29,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Is NIVEA good for mature skin over 60?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Nivea is generally considered good for mature skin over 60, especially their specialized Q10 Power 60+ range, which is formulated with ingredients like Q10 and Argan Oil to deeply nourish, hydrate, and firm skin, addressing common concerns like dryness, wrinkles, and loss of elasticity. While classic Nivea products like the blue tin are popular for intense moisturization, the dedicated 60+ lines offer targeted benefits for aging skin, supporting its natural processes and reducing signs of aging.",
+          "snippet_links": [
+            {
+              "text": "Q10 and Argan Oil",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Q10+and+Argan+Oil&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegQIaBAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, Nivea is generally considered good for mature skin over 60"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key ingredients and benefits:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Q10:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Q10&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegQIdhAB",
+              "snippet": "A natural antioxidant that decreases with age; Nivea's formulas replenish it to help firm skin and fight aging signs.",
+              "reference_indexes": [
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Argan Oil:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Argan+Oil&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegUIngEQAQ",
+              "snippet": "Provides intensive moisture, leaving skin smoother and more supple, especially for dry skin.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Deep Hydration:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Deep+Hydration&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegUIvQEQAQ",
+              "snippet": "Combats dryness common in mature skin with long-lasting moisture.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            },
+            {
+              "title": "Firming & Wrinkle Reduction:",
+              "snippet": "Aims to improve elasticity and visibly reduce wrinkles, with some products showing results in as little as 10 days.",
+              "reference_indexes": [
+                4,
+                5,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Product lines to look for:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "NIVEA Q10 Power 60+:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=NIVEA+Q10+Power+60%2B&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegUIswEQAw",
+              "snippet": "Features day creams, night creams, and body lotions specifically designed for 60+ skin.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "title": "NIVEA VITAL:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=NIVEA+VITAL&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegUIygEQAw",
+              "snippet": "Another range formulated with high-quality oils to support mature skin's needs.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Considerations:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Patch Test: Always patch test if you have sensitive skin or breakouts.",
+              "snippet_links": [
+                {
+                  "text": "Patch Test",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Patch+Test&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegQIdxAB"
+                }
+              ],
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "snippet": "Consistency: Regular use is key, as with any skincare product, to see benefits like improved texture and firmness.",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Your grandma doesn't have great skin at 89 because she used X product…",
+          "link": "https://www.reddit.com/r/SkincareAddiction/comments/sdpcic/miscellaneous_i_have_a_theory_your_grandma_doesnt/#:~:text=So%20recently%20a%20lot%20of,actually%20taking%20care%20of%20it.",
+          "snippet": "Jan 27, 2022 — So recently a lot of holy grail products have been floating around, especially the Nivea Creme, with people commenting...",
+          "source": "RReddit · r/SkincareAddiction",
+          "index": 0
+        },
+        {
+          "title": "Mature Skin: Beautiful With Proper Care - NIVEA",
+          "link": "https://www.nivea.co.uk/advice/skin/mature-skin#:~:text=In%20mature%20skin%2C%20the%20skin,look%20brighter%20and%20fresher.",
+          "snippet": "In mature skin, the skin's barrier is increasingly lacking in fat and moisture. There are a number of substances that can specific...",
+          "source": "NIVEA",
+          "index": 1
+        },
+        {
+          "title": "What is Mature Skin and How to Care for It - NIVEA",
+          "link": "https://www.nivea.co.uk/advice/skin/what-is-mature-skin#:~:text=While%20NIVEA%20Cellular%20products%20focus,your%20skin's%20natural%20radiance.",
+          "snippet": "While NIVEA Cellular products focus on supporting skin's natural renewal and improving elasticity, the NIVEA Q10 Power 60+ range o...",
+          "source": "NIVEA",
+          "index": 2
+        },
+        {
+          "title": "NIVEA Q10 Power 60+ | Anti-Ageing Skin Care Over 60",
+          "link": "https://www.nivea.co.uk/products/face/q10-power-60-plus#:~:text=Specially%20designed%20with%20skin%20over,slow%20the%20ageing%20process%20down.",
+          "snippet": "Specially designed with skin over 60 in mind, the NIVEA Q10 Power 60+ range deeply hydrates to combat dry skin as you age and prov...",
+          "source": "NIVEA",
+          "index": 3
+        },
+        {
+          "title": "NIVEA Q10 60+ Mature Skin Body Lotion (400ml), Nourishing ...",
+          "link": "https://www.amazon.ae/NIVEA-Mature-Nourishing-Firming-Moisturising/dp/B08V82TD8J#:~:text=just%207%20days*-,Transform%20your%20dry%20skin%20into%20deeply%20moisturised%20and%20noticeably%20firmer,and%20slowing%20the%20ageing%20process.&text=nice%20and%20gentle-,Product%20Benefits:,400ml",
+          "snippet": "Transform your dry skin into deeply moisturised and noticeably firmer skin with our NIVEA Q10 firming body lotion enriched with Ar...",
+          "source": "Amazon.ae",
+          "index": 4
+        },
+        {
+          "title": "NIVEA Q10 Firming Body Lotion with Argan Oil for Mature 60+ Skin 400ml",
+          "link": "https://us.britishessentials.com/products/nivea-q10-firming-body-lotion-with-argan-oil-for-mature-60-skin-400ml#:~:text=Nivea%20Q10%2060+%20Firming%20Body,Pump%20format%20for%20convenient%20usage.",
+          "snippet": "Nivea Q10 60+ Firming Body Lotion with organic Argan Oil cares for mature and dry skin, intensively moisturizing and deeply nouris...",
+          "source": "British Essentials",
+          "index": 5
+        },
+        {
+          "title": "Nivea Full Face Massage That Visibly Reduces Wrinkles",
+          "link": "https://www.youtube.com/watch?t=179&v=62w8BrszYLg",
+          "snippet": "Apr 19, 2025 — and support lymphatic drainage it's especially effective for refining facial contours and addressing deeper sagging or...",
+          "source": "YouTube · Imi's Bigan Yoga",
+          "index": 6
+        },
+        {
+          "title": "Nivea Q10 Power Anti-Age 60+ Night Cream 50ml",
+          "link": "https://gordonsdirect.com/products/nivea-q10-power-60-night-cream-50ml",
+          "snippet": "It helps to visibly reduce the appearance of wrinkles in 4 weeks. 100% organic argan oil; Moisturises for 24h; Specially formulate...",
+          "source": "Gordons Direct",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJJcyBOSVZFQSBnb29kIGZvciBtYXR1cmUgc2tpbiBvdmVyIDYwPyIsImxrIjoiR2lWcGN5QnVhWFpsWVNCbmIyOWtJR1p2Y2lCdFlYUjFjbVVnYzJ0cGJpQnZkbVZ5SURZdyIsImJzIjoiYzMyT1BRdkNNQmlFY1RTVGl5aVpqb0k2LVVFSGNTc0ZCYnNJSXJyWEp0YlFOcThrcmVMdV85WnFwU2lJMnczUDNUMXN6ZnFCeFNyWUxYekVSQUlITXNqQ3ZEQVNObEVhZEpZRzA0bm5EbmhQV1doMWx1RmZrZ2syV3RJRmdoQWcwV1ZTQjJUWDk4ZkprQ2lpSE9VVUdSVXJIYVplOXhhNVl6NDhWaVgxV2FydWZwVFlqUEZhbkM1YUN1eXZ5SThTMjQzdmRlOU50OFBidFc4TkZEWmtTLWJNQ1VLYVVwNVNpcFhOTFl5TUtNdWtGdFdrNXpyOEtmTkZmVUN2MlZiakFRIiwiaWQiOiJmY19QdE9NYVpadzZLNklzd19rMXR2QURnXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJJcyBOSVZFQSBnb29kIGZvciBtYXR1cmUgc2tpbiBvdmVyIDYwPyIsImxrIjoiR2lWcGN5QnVhWFpsWVNCbmIyOWtJR1p2Y2lCdFlYUjFjbVVnYzJ0cGJpQnZkbVZ5SURZdyIsImJzIjoiYzMyT1BRdkNNQmlFY1RTVGl5aVpqb0k2LVVFSGNTc0ZCYnNJSXJyWEp0YlFOcThrcmVMdV85WnFwU2lJMnczUDNUMXN6ZnFCeFNyWUxYekVSQUlITXNqQ3ZEQVNObEVhZEpZRzA0bm5EbmhQV1doMWx1RmZrZ2syV3RJRmdoQWcwV1ZTQjJUWDk4ZkprQ2lpSE9VVUdSVXJIYVplOXhhNVl6NDhWaVgxV2FydWZwVFlqUEZhbkM1YUN1eXZ5SThTMjQzdmRlOU50OFBidFc4TkZEWmtTLWJNQ1VLYVVwNVNpcFhOTFl5TUtNdWtGdFdrNXpyOEtmTkZmVUN2MlZiakFRIiwiaWQiOiJmY19QdE9NYVpadzZLNklzd19rMXR2QURnXzEifQ%3D%3D"
+    },
+    {
+      "question": "How do I know if my NIVEA product is original?",
+      "type": "featured_snippet",
+      "snippet": "Authentic Nivea packaging features crisp designs, error-free labels, and secured seals. Counterfeits often display blurred text, misspelled words, or mismatched brand colors. Always verify batch codes and double-check the container's build quality before purchasing.",
+      "title": "Nivea Fake Vs Original: How To Tell The Difference - Zerun Cosmetic",
+      "link": "https://zrwcosmetic.com/private-label-body-care-products-manufacturer/nivea-fake-vs-original/#:~:text=Authentic%20Nivea%20packaging%20features%20crisp,container's%20build%20quality%20before%20purchasing.",
+      "displayed_link": "https://zrwcosmetic.com › nivea-fake-vs-original",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-TceGAT1GU3jZvZZrFkVdi10r-lRh1n6Fs46_vYaMHQ&s",
+      "source_logo": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/_c5UuSgnlqbGcAtC1z-0fTdvOijhjs_DcSmWIgyP9Gk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBrbm93IGlmIG15IE5JVkVBIHByb2R1Y3QgaXMgb3JpZ2luYWw/IiwibGsiOiJHaTFvYjNjZ1pHOGdhU0JyYm05M0lHbG1JRzE1SUc1cGRtVmhJSEJ5YjJSMVkzUWdhWE1nYjNKcFoybHVZV3ciLCJicyI6ImMzMk9QUXZDTUJpRWNUU1RpeWlaam9JNi1VRUhjU3NGQmJzSUlyclhKdGJRTnE4a3JlTHVfOVpxcFNpSTJ3M1AzVDFzemZxQnhTcllMWHpFUkFJSE1zakN2REFTTmxFYWRKWUcwNG5uRG5oUFdXaDFsdUZma2drMld0SUZnaEFnMFdWU0IyVFg5OGZKa0NpaUhPVVVHUlVySGFaZTl4YTVZejQ4VmlYMVdhcnVmcFRZalBGYW5DNWFDdXl2eUk4UzI0M3ZkZTlOdDhQYnRXOE5GRFprUy1iTUNVS2FVcDVTaXBYTkxZeU1LTXVrRnRXazV6cjhLZk5GZlVDdjJWYmpBUSIsImlkIjoiZmNfUHRPTWFaWnc2SzZJc3dfazF0dkFEZ18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBrbm93IGlmIG15IE5JVkVBIHByb2R1Y3QgaXMgb3JpZ2luYWw%2FIiwibGsiOiJHaTFvYjNjZ1pHOGdhU0JyYm05M0lHbG1JRzE1SUc1cGRtVmhJSEJ5YjJSMVkzUWdhWE1nYjNKcFoybHVZV3ciLCJicyI6ImMzMk9QUXZDTUJpRWNUU1RpeWlaam9JNi1VRUhjU3NGQmJzSUlyclhKdGJRTnE4a3JlTHVfOVpxcFNpSTJ3M1AzVDFzemZxQnhTcllMWHpFUkFJSE1zakN2REFTTmxFYWRKWUcwNG5uRG5oUFdXaDFsdUZma2drMld0SUZnaEFnMFdWU0IyVFg5OGZKa0NpaUhPVVVHUlVySGFaZTl4YTVZejQ4VmlYMVdhcnVmcFRZalBGYW5DNWFDdXl2eUk4UzI0M3ZkZTlOdDhQYnRXOE5GRFprUy1iTUNVS2FVcDVTaXBYTkxZeU1LTXVrRnRXazV6cjhLZk5GZlVDdjJWYmpBUSIsImlkIjoiZmNfUHRPTWFaWnc2SzZJc3dfazF0dkFEZ18xIn0%3D"
+    },
+    {
+      "question": "Is NIVEA owned by the USA?",
+      "type": "featured_snippet",
+      "snippet": "Nivea (German pronunciation: [niˈveːa], stylized as NIVEA) is a German personal care brand that specializes in skin and body care. It is owned by the Hamburg-based company Beiersdorf Global AG, who also makes the Eucerin brand. Nivea comes from the Latin adjective niveus meaning \"snow-white\".",
+      "title": "Nivea - Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Nivea#:~:text=Nivea%20(German%20pronunciation%3A%20%5Bni%CB%88ve%CB%90a,meaning%20%22snow%2Dwhite%22.",
+      "displayed_link": "https://en.wikipedia.org › wiki › Nivea",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMU7Snx64Vdr5cPN7OXYi8iN1drXZONpDz_sgzHDXt&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJJcyBOSVZFQSBvd25lZCBieSB0aGUgVVNBPyIsImxrIjoiR2hWcGN5QnVhWFpsWVNCdmQyNWxaQ0JpZVNCMWMyRSIsImJzIjoiYzMyT1BRdkNNQmlFY1RTVGl5aVpqb0k2LVVFSGNTc0ZCYnNJSXJyWEp0YlFOcThrcmVMdV85WnFwU2lJMnczUDNUMXN6ZnFCeFNyWUxYekVSQUlITXNqQ3ZEQVNObEVhZEpZRzA0bm5EbmhQV1doMWx1RmZrZ2syV3RJRmdoQWcwV1ZTQjJUWDk4ZkprQ2lpSE9VVUdSVXJIYVplOXhhNVl6NDhWaVgxV2FydWZwVFlqUEZhbkM1YUN1eXZ5SThTMjQzdmRlOU50OFBidFc4TkZEWmtTLWJNQ1VLYVVwNVNpcFhOTFl5TUtNdWtGdFdrNXpyOEtmTkZmVUN2MlZiakFRIiwiaWQiOiJmY19QdE9NYVpadzZLNklzd19rMXR2QURnXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJJcyBOSVZFQSBvd25lZCBieSB0aGUgVVNBPyIsImxrIjoiR2hWcGN5QnVhWFpsWVNCdmQyNWxaQ0JpZVNCMWMyRSIsImJzIjoiYzMyT1BRdkNNQmlFY1RTVGl5aVpqb0k2LVVFSGNTc0ZCYnNJSXJyWEp0YlFOcThrcmVMdV85WnFwU2lJMnczUDNUMXN6ZnFCeFNyWUxYekVSQUlITXNqQ3ZEQVNObEVhZEpZRzA0bm5EbmhQV1doMWx1RmZrZ2syV3RJRmdoQWcwV1ZTQjJUWDk4ZkprQ2lpSE9VVUdSVXJIYVplOXhhNVl6NDhWaVgxV2FydWZwVFlqUEZhbkM1YUN1eXZ5SThTMjQzdmRlOU50OFBidFc4TkZEWmtTLWJNQ1VLYVVwNVNpcFhOTFl5TUtNdWtGdFdrNXpyOEtmTkZmVUN2MlZiakFRIiwiaWQiOiJmY19QdE9NYVpadzZLNklzd19rMXR2QURnXzEifQ%3D%3D"
+    },
+    {
+      "question": "Do dermatologists recommend NIVEA?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Nivea products, particularly the classic Nivea Creme, are often recommended by dermatologists for basic, affordable, and effective hydration, especially for dry skin, but usually as a simple moisturizer, not a targeted treatment for issues like acne or deep wrinkles, and best used in conjunction with other products for comprehensive care. Dermatologists confirm their formulas are generally safe and skin-compatible, using ingredients like glycerin and shea butter, and are suitable for sensitive skin in many cases, though individual reactions vary.",
+          "snippet_highlighted_words": [
+            "Yes, Nivea products, particularly the classic Nivea Creme, are often recommended by dermatologists for basic, affordable, and effective hydration, especially for dry skin, but usually as a simple moisturizer, not a targeted treatment for issues like acne or deep wrinkles, and best used in conjunction with other products for comprehensive care"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "What Dermatologists Say About Nivea:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Great for Basic Hydration:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Great+for+Basic+Hydration&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegQIZxAB",
+              "snippet": "It's a solid, occlusive moisturizer that locks in moisture, making it excellent for dry, rough patches on the body, hands, and sometimes the face, especially in winter.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Not a Treatment Product:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Not+a+Treatment+Product&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegUIjgEQAQ",
+              "snippet": "It doesn't contain active ingredients to treat specific conditions like acne, dark spots, or significant signs of aging; it's a basic moisturizer.",
+              "reference_indexes": [
+                2,
+                5
+              ]
+            },
+            {
+              "title": "Best for Dry Skin:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Best+for+Dry+Skin&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegUIpgEQAQ",
+              "snippet": "Those with oily or blemish-prone skin should use it sparingly on drier areas only.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "Good for Sensitive Skin (with caveats):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Good+for+Sensitive+Skin+(with+caveats)&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQxccNegUIsgEQAQ",
+              "snippet": "Its simple, fragrance-free (in some formulations) and hypoallergenic-friendly ingredients can suit sensitive skin, but some individuals might still experience irritation or clogged pores.",
+              "reference_indexes": [
+                0,
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "How Dermatologists Recommend Using It:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Layering: Apply it as the final step in your skincare routine (after serums/actives) to seal everything in.",
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Targeted Use: Use it on very dry areas like elbows, knees, hands, or feet.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "snippet": "Combine with Other Products: Build a full routine with targeted treatments for your specific skin concerns.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In essence, Nivea is a trusted, budget-friendly staple for hydration that many professionals endorse for its effectiveness as a simple moisturizer, but it's part of a broader skincare strategy.",
+          "reference_indexes": [
+            1,
+            3,
+            5
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJy6Qmnqa_D4Wnamg-VPVykIoXdVmJmTdB3KjrZBLq1eEU--bEoiFpR2jQ&s",
+      "references": [
+        {
+          "title": "FAQ - ASK A DERMATOLOGIST - NIVEA",
+          "link": "https://www.nivea.com.au/highlights/anti-age-ask-a-dermatologist#:~:text=ALL%20OUR%20PRODUCTS%20ARE%20DERMATOLOGICALLY%20APPROVED&text=NIVEA%20only%20uses%20active%20ingredients,tone%20types%20including%20sensitive%20skin.",
+          "snippet": "ALL OUR PRODUCTS ARE DERMATOLOGICALLY APPROVED NIVEA only uses active ingredients that have undergone strict scientific testing. O...",
+          "source": "Nivea",
+          "index": 0
+        },
+        {
+          "title": "Nivea: 'I'm a dermatologist and here's my opinion on the famous £1.50 ...",
+          "link": "https://www.netmums.com/life/hair-and-beauty/nivea-im-a-dermatologist-and-heres-my-opinion-on-the-famous-1-50-blue-cream#:~:text=In%20brief,really%20worth%20for%20skin%20care?",
+          "snippet": "Oct 22, 2024 — In brief. 🗓️ Since 1911, Nivea's blue cream has been a staple in UK skincare, selling millions of jars in 2023. 💧 Derma...",
+          "source": "Netmums",
+          "index": 1
+        },
+        {
+          "title": "'I'm a dermatologist, here's what I really think about Nivea blue cream'",
+          "link": "https://www.netmums.com/life/hair-and-beauty/beauty/im-a-dermatologist-heres-what-i-really-think-about-nivea-blue-cream#:~:text=5%20FAQs%20on%20Nivea%20blue%20cream&text=Yes%2C%20dermatologists%20confirm%20that%20Nivea,blue%20cream%20and%20Nivea%20Soft?",
+          "snippet": "Oct 27, 2025 — 5 FAQs on Nivea blue cream ... Yes, dermatologists confirm that Nivea cream is suitable for all skin types, including ...",
+          "source": "Netmums",
+          "index": 2
+        },
+        {
+          "title": "Dermatologist: \"I Studied Nivea Blue Cream. Here's My Take.\" - Grazia",
+          "link": "https://graziamagazine.com/us/articles/i-studied-nivea-blue-cream-heres-my-take/#:~:text=The%20moisturizing%20effectiveness%20of%20Nivea's,address%20your%20skin's%20specific%20needs!",
+          "snippet": "The moisturizing effectiveness of Nivea's blue cream is well-established. Clinical studies only reinforce dermatologists' confiden...",
+          "source": "Grazia",
+          "index": 3
+        },
+        {
+          "title": "Has anyone tried nivea cream as a face moisturizer? Is it safe for dry ...",
+          "link": "https://www.reddit.com/r/EuroSkincare/comments/1ki1w1c/has_anyone_tried_nivea_cream_as_a_face/#:~:text=Yes.,%E2%80%A2%209mo%20ago",
+          "snippet": "May 8, 2025 — Yes. I use it as a last step on my tretinoin nights. I like it a lot. It's actually very suitable for dry skin , it's a...",
+          "source": "RReddit · r/EuroSkincare",
+          "index": 4
+        },
+        {
+          "title": "REAL TRUTH ABOUT NIVEA CREME - What Influencers Don't Tell You!!",
+          "link": "https://www.youtube.com/watch?v=X7B7acTLnHM",
+          "snippet": "Feb 24, 2025 — some of the ingredients in here will actually minimize the risk of any breakouts. and I would say this this is streets...",
+          "source": "YouTube · Mad About Skin",
+          "index": 5
+        },
+        {
+          "title": "Are there any side effects of using Nivea Creme? - Apollo Pharmacy",
+          "link": "https://www.apollopharmacy.in/nivea-cream-30ml/health-queries/are-there-any-side-effects-using-nivea-creme#:~:text=Nivea%20creme%20is%20a%20popular,clogged%20pores%2C%20or%20allergic%20reactions.",
+          "snippet": "Aug 24, 2025 — Nivea creme is a popular and trusted moisturizer, especially effective for dry skin. Most users find it safe and sooth...",
+          "source": "Apollo Pharmacy",
+          "index": 6
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJEbyBkZXJtYXRvbG9naXN0cyByZWNvbW1lbmQgTklWRUE/IiwibGsiOiJHaUJrYnlCa1pYSnRZWFJ2Ykc5bmFYTjBJSEpsWTI5dGJXVnVaQ0J1YVhabFlRIiwiYnMiOiJjMzJPUFF2Q01CaUVjVFNUaXlpWmpvSTYtVUVIY1NzRkJic0lJcnJYSnRiUU5xOGtyZUx1XzlacXBTaUkydzNQM1Qxc3pmcUJ4U3JZTFh6RVJBSUhNc2pDdkRBU05sRWFkSllHMDRubkRuaFBXV2gxbHVGZmtnazJXdElGZ2hBZzBXVlNCMlRYOThmSmtDaWlIT1VVR1JVckhhWmU5eGE1WXo0OFZpWDFXYXJ1ZnBUWWpQRmFuQzVhQ3V5dnlJOFMyNDN2ZGU5TnQ4UGJ0VzhORkRaa1MtYk1DVUthVXA1U2lwWE5MWXlNS011a0Z0V2s1enI4S2ZORmZVQ3YyVmJqQVEiLCJpZCI6ImZjX1B0T01hWlp3Nks2SXN3X2sxdHZBRGdfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVU4yNWtUMFp3VVU1bFpqVk9iMDVpZFU4eVRtWjVjbGRVTlZGT1puWlBNRVpXUkhCS01sOVlNRWx1T1c5aFJtUnFUMU5OWWt0a2FteGxTMk15TlU5UlUybEpNRnBMU2w4d1lVVlFhVm81YlhKNlNYTnROVVJFTkdKSWR4SVdVSFJQVFdGYVduYzJTelpKYzNkZmF6RjBka0ZFWnhvaVFVcExURVp0U1hZeWNGb3laRGRqVVZkbFZrRktja05MUkVFMGRtdGphalkxVVEiLCJmY3YiOiIzIiwiZWkiOiJQdE9NYVpadzZLNklzd19rMXR2QURnIiwicWMiOiJDaGx2Wm1acFkybGhiQ0IzWldKemFYUmxJRzltSUc1cGRtVmhFQUI5NGw1RVB3IiwicXVlc3Rpb24iOiJEbyBkZXJtYXRvbG9naXN0cyByZWNvbW1lbmQgTklWRUE%2FIiwibGsiOiJHaUJrYnlCa1pYSnRZWFJ2Ykc5bmFYTjBJSEpsWTI5dGJXVnVaQ0J1YVhabFlRIiwiYnMiOiJjMzJPUFF2Q01CaUVjVFNUaXlpWmpvSTYtVUVIY1NzRkJic0lJcnJYSnRiUU5xOGtyZUx1XzlacXBTaUkydzNQM1Qxc3pmcUJ4U3JZTFh6RVJBSUhNc2pDdkRBU05sRWFkSllHMDRubkRuaFBXV2gxbHVGZmtnazJXdElGZ2hBZzBXVlNCMlRYOThmSmtDaWlIT1VVR1JVckhhWmU5eGE1WXo0OFZpWDFXYXJ1ZnBUWWpQRmFuQzVhQ3V5dnlJOFMyNDN2ZGU5TnQ4UGJ0VzhORkRaa1MtYk1DVUthVXA1U2lwWE5MWXlNS011a0Z0V2s1enI4S2ZORmZVQ3YyVmJqQVEiLCJpZCI6ImZjX1B0T01hWlp3Nks2SXN3X2sxdHZBRGdfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "NIVEA",
+      "link": "https://www.niveausa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.niveausa.com/&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQFnoECCUQAQ",
+      "displayed_link": "https://www.niveausa.com",
+      "favicon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df0q-hBWEtnIoEypyMceI6-E.png",
+      "snippet": "Welcome to the NIVEA Website! We offer you great tips and exciting opportunities related to the loved skincare products by NIVEA.",
+      "snippet_highlighted_words": [
+        "NIVEA Website",
+        "NIVEA"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Products",
+            "link": "https://www.niveausa.com/products",
+            "snippet": "... website. You can object to this at any time here. With click on ..."
+          },
+          {
+            "title": "Men",
+            "link": "https://www.niveausa.com/products/men",
+            "snippet": "... website. You can object to this at any time here. With click on ..."
+          },
+          {
+            "title": "NIVEA® Creme",
+            "link": "https://www.niveausa.com/products/nivea-creme-721400054670079.html",
+            "snippet": "... website. You can object to this at any time here. With click on ..."
+          },
+          {
+            "title": "Body",
+            "link": "https://www.niveausa.com/products/body",
+            "snippet": "... website. You can object to this at any time here. With click on ..."
+          },
+          {
+            "title": "Body Care",
+            "link": "https://www.niveausa.com/products/body/care",
+            "snippet": "... website. You can object to this at any time here. With click on ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Welcome to the NIVEA Website! We offer you great tips and exciting opportunities related to the loved skincare products by NIVEA.",
+          "source_info_link": "https://www.niveausa.com/",
+          "icon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df_sroVpkvrsI0WUwcyCUqspzjpEwgvvpYPaXC9_GqbHW.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.niveausa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.niveausa.com%2F",
+      "source": "NIVEA"
+    },
+    {
+      "position": 2,
+      "title": "WELCOME TO NIVEA",
+      "link": "https://www.nivea.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nivea.com/&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQFnoECBgQAQ",
+      "displayed_link": "https://www.nivea.com",
+      "favicon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df57FB6sedb29nJBuHWksjds.png",
+      "snippet": "Overview of all NIVEA websites around the world. Please choose your country.",
+      "snippet_highlighted_words": [
+        "NIVEA"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Overview of all NIVEA websites around the world. Please choose your country.",
+          "source_info_link": "https://www.nivea.com/",
+          "icon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df9y0gUwdji2d_3YSdqXli09CIfhI4B-k6TU4oKAsWaYR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nivea.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nivea.com%2F",
+      "source": "NIVEA"
+    },
+    {
+      "position": 3,
+      "title": "Buy Products From NIVEA | Skin Care",
+      "link": "https://www.nivea-me.com/en-me/products",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nivea-me.com/en-me/products&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQFnoECBQQAQ",
+      "displayed_link": "https://www.nivea-me.com › en-me › products",
+      "favicon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df2dHNO5LMI4fsfqy6cQmcGs.png",
+      "snippet": "Shop NIVEA's diverse range of skincare products. Find trusted solutions for every skin type. Elevate your daily routine with NIVEA's quality skin care ...",
+      "snippet_highlighted_words": [
+        "NIVEA's diverse range of skincare products"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop NIVEA's diverse range of skincare products. Find trusted solutions for every skin type. Elevate your daily routine with NIVEA's quality skin care ...",
+          "source_info_link": "https://www.nivea-me.com/en-me/products",
+          "icon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df73MqcCjUDBkwaedKWy7Jfu_mdZuEY7a_o5NICNUIFJL.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nivea-me.com/en-me/products&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nivea-me.com%2Fen-me%2Fproducts",
+      "source": "nivea me"
+    },
+    {
+      "position": 4,
+      "title": "NIVEA | Our Brands",
+      "link": "https://www.beiersdorf.com/brands/nivea",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.beiersdorf.com/brands/nivea&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQFnoECBMQAQ",
+      "displayed_link": "https://www.beiersdorf.com › brands › nivea",
+      "favicon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df6rT3wNPjH92dywYeuQ3SOg.png",
+      "snippet": "NIVEA stands for skin care for over 110 years. Worldwide, the brand represents trust, care, innovation, and responsibility for skin and beyond.",
+      "snippet_highlighted_words": [
+        "NIVEA stands for skin care for over 110 years"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "NIVEA stands for skin care for over 110 years. Worldwide, the brand represents trust, care, innovation, and responsibility for skin and beyond.",
+          "source_info_link": "https://www.beiersdorf.com/brands/nivea",
+          "icon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df5iWB6zGsZJcoUSa4Pidbv20Brc_Cxyvoac2fBUY67NQ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.beiersdorf.com/brands/nivea&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.beiersdorf.com%2Fbrands%2Fnivea",
+      "source": "Beiersdorf"
+    },
+    {
+      "position": 5,
+      "title": "home",
+      "link": "https://www.nivea.com/home",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nivea.com/home&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQFnoECFMQAQ",
+      "displayed_link": "https://www.nivea.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df1LfgnjYEUK809ttyi2ogVc.png",
+      "snippet": "Welcome to the NIVEA Website! We offer you great tips and exciting opportunities related to the loved skincare products by NIVEA.",
+      "snippet_highlighted_words": [
+        "NIVEA Website"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Welcome to the NIVEA Website! We offer you great tips and exciting opportunities related to the loved skincare products by NIVEA.",
+          "source_info_link": "https://www.nivea.com/home",
+          "icon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df53BRqBZeKjtNzKufnCcQoi0ptfGOmglIogBn5uK-GJ-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nivea.com/home&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nivea.com%2Fhome",
+      "source": "NIVEA"
+    },
+    {
+      "position": 6,
+      "title": "NIVEA (@nivea) • Instagram photos and videos",
+      "link": "https://www.instagram.com/nivea/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/nivea/%3Fhl%3Den&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQFnoECFIQAQ",
+      "displayed_link": "815.4K+ followers",
+      "favicon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8Df2y8lXZTmES3L6WRhWkwFiE.png",
+      "snippet": "816K followers · 83 following · 1404 posts · @nivea: “Here for healthy and beautiful skin ✨ Skin is for being authentically you ”",
+      "snippet_highlighted_words": [
+        "nivea"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "816K followers · 83 following · 1404 posts · @nivea: “Here for healthy and beautiful skin ✨ Skin is for being authentically you ”",
+          "source_info_link": "https://www.instagram.com/nivea/?hl=en",
+          "icon": "https://serpapi.com/searches/698cd33d73bf591c4927a36f/images/H27RPqXJ9nmi7fpBkE8DfzA9InHfjZX6BTU-dnOPXoS4l-ixV8vFfTsEzJO1O3fg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/nivea/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fnivea%2F%3Fhl%3Den",
+      "source": "Instagram · nivea"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official website of nivea products",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+nivea+products&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+nivea+products"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of nivea in usa",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+nivea+in+usa&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+nivea+in+usa"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of nivea for face",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+nivea+for+face&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+nivea+for+face"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of nivea lotion",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+nivea+lotion&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+nivea+lotion"
+    },
+    {
+      "block_position": 1,
+      "query": "Nivea cream",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nivea+cream&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Nivea+cream"
+    },
+    {
+      "block_position": 1,
+      "query": "NIVEA products",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=NIVEA+products&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NIVEA+products"
+    },
+    {
+      "block_position": 1,
+      "query": "All NIVEA products with price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=All+NIVEA+products+with+price&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=All+NIVEA+products+with+price"
+    },
+    {
+      "block_position": 1,
+      "query": "NIVEA brand",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=NIVEA+brand&sa=X&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=NIVEA+brand"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Nivea&sca_esv=5b6dfac1f9c325dc&ei=PtOMaZZw6K6Isw_k1tvADg&start=10&sa=N&sstk=Af77f_djQ5B6Ybn-cVLKNvLHoM9vtUn8Ws2Cnn1Dpcex-P-dKCfJvxQXrVI4vVqoybWMOvNav9LqCGJ9pdPep8-Ou1KaDyGEa5fnBQ&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ8NMDegQIDRAQ",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Nivea&sca_esv=5b6dfac1f9c325dc&ei=PtOMaZZw6K6Isw_k1tvADg&start=10&sa=N&sstk=Af77f_djQ5B6Ybn-cVLKNvLHoM9vtUn8Ws2Cnn1Dpcex-P-dKCfJvxQXrVI4vVqoybWMOvNav9LqCGJ9pdPep8-Ou1KaDyGEa5fnBQ&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ8tMDegQIDRAE",
+      "3": "https://www.google.com/search?q=official+website+of+Nivea&sca_esv=5b6dfac1f9c325dc&ei=PtOMaZZw6K6Isw_k1tvADg&start=20&sa=N&sstk=Af77f_djQ5B6Ybn-cVLKNvLHoM9vtUn8Ws2Cnn1Dpcex-P-dKCfJvxQXrVI4vVqoybWMOvNav9LqCGJ9pdPep8-Ou1KaDyGEa5fnBQ&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ8tMDegQIDRAG",
+      "4": "https://www.google.com/search?q=official+website+of+Nivea&sca_esv=5b6dfac1f9c325dc&ei=PtOMaZZw6K6Isw_k1tvADg&start=30&sa=N&sstk=Af77f_djQ5B6Ybn-cVLKNvLHoM9vtUn8Ws2Cnn1Dpcex-P-dKCfJvxQXrVI4vVqoybWMOvNav9LqCGJ9pdPep8-Ou1KaDyGEa5fnBQ&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ8tMDegQIDRAI",
+      "5": "https://www.google.com/search?q=official+website+of+Nivea&sca_esv=5b6dfac1f9c325dc&ei=PtOMaZZw6K6Isw_k1tvADg&start=40&sa=N&sstk=Af77f_djQ5B6Ybn-cVLKNvLHoM9vtUn8Ws2Cnn1Dpcex-P-dKCfJvxQXrVI4vVqoybWMOvNav9LqCGJ9pdPep8-Ou1KaDyGEa5fnBQ&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ8tMDegQIDRAK",
+      "6": "https://www.google.com/search?q=official+website+of+Nivea&sca_esv=5b6dfac1f9c325dc&ei=PtOMaZZw6K6Isw_k1tvADg&start=50&sa=N&sstk=Af77f_djQ5B6Ybn-cVLKNvLHoM9vtUn8Ws2Cnn1Dpcex-P-dKCfJvxQXrVI4vVqoybWMOvNav9LqCGJ9pdPep8-Ou1KaDyGEa5fnBQ&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ8tMDegQIDRAM",
+      "7": "https://www.google.com/search?q=official+website+of+Nivea&sca_esv=5b6dfac1f9c325dc&ei=PtOMaZZw6K6Isw_k1tvADg&start=60&sa=N&sstk=Af77f_djQ5B6Ybn-cVLKNvLHoM9vtUn8Ws2Cnn1Dpcex-P-dKCfJvxQXrVI4vVqoybWMOvNav9LqCGJ9pdPep8-Ou1KaDyGEa5fnBQ&ved=2ahUKEwiWh7SSkdKSAxVoF2IAHWTrFugQ8tMDegQIDRAO"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Nivea&start=60"
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "search_metadata": {
+    "id": "698cd32bff3b7a13c6260b9c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/veSMQu_lJLOm1ksz6jM9Ng/698cd32bff3b7a13c6260b9c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/veSMQu_lJLOm1ksz6jM9Ng/698cd32bff3b7a13c6260b9c.json_with_pixel_position",
+    "created_at": "2026-02-11 19:06:19 UTC",
+    "processed_at": "2026-02-11 19:06:19 UTC",
+    "google_url": "https://www.google.com/search?q=official+website+of+Zalando&oq=official+website+of+Zalando&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/veSMQu_lJLOm1ksz6jM9Ng/698cd32bff3b7a13c6260b9c.html",
+    "total_time_taken": 8.77
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "official website of Zalando",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "official website of Zalando",
+    "total_results": 16300000,
+    "time_taken_displayed": 0.42,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Is Zalando an official website?",
+      "type": "featured_snippet",
+      "snippet": "Zalando SE is a publicly traded international online retailer based in Berlin which is active across Europe and specializes in shoes, fashion and beauty products.",
+      "title": "Zalando - Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Zalando#:~:text=Zalando%20SE%20is%20a%20publicly,shoes%2C%20fashion%20and%20beauty%20products.",
+      "displayed_link": "https://en.wikipedia.org › wiki › Zalando",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiSXMgWmFsYW5kbyBhbiBvZmZpY2lhbCB3ZWJzaXRlPyIsImxrIjoiR2g1cGN5QjZZV3hoYm1SdklHRnVJRzltWm1samFXRnNJSGRsWW5OcGRHVSIsImJzIjoiYy1OeTQ1TDNMRmFJU3N4SnpFdkpWMGpNVThoUFM4dE16a3pNVVNoUFRTck9MRW0xbDNpZlk2UWdKWmRackZDRld4V1hCNWVTTTFEY1V5R3B0RkloclNnX0YyNW1acDVDU1VhcVFtaXdvNzNFVVU4amVTblpaS0RDVElUQ0tvVEMwdUpFTG5zdXVmQ016T1FNaGVUODByeVNva3FGVElUN1FPcnRKVTU1R1VsSlNaU2pLNEthdy1YQ0pZZmtwZnpzeEVxRkVpQmRsSkphQkRYZ2x3WElHVWctd2xRa3dBZ0EiLCJpZCI6ImZjX005T01hZUxrRkozRzAta1BwN1NDMEFjXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiSXMgWmFsYW5kbyBhbiBvZmZpY2lhbCB3ZWJzaXRlPyIsImxrIjoiR2g1cGN5QjZZV3hoYm1SdklHRnVJRzltWm1samFXRnNJSGRsWW5OcGRHVSIsImJzIjoiYy1OeTQ1TDNMRmFJU3N4SnpFdkpWMGpNVThoUFM4dE16a3pNVVNoUFRTck9MRW0xbDNpZlk2UWdKWmRackZDRld4V1hCNWVTTTFEY1V5R3B0RkloclNnX0YyNW1acDVDU1VhcVFtaXdvNzNFVVU4amVTblpaS0RDVElUQ0tvVEMwdUpFTG5zdXVmQ016T1FNaGVUODByeVNva3FGVElUN1FPcnRKVTU1R1VsSlNaU2pLNEthdy1YQ0pZZmtwZnpzeEVxRkVpQmRsSkphQkRYZ2x3WElHVWctd2xRa3dBZ0EiLCJpZCI6ImZjX005T01hZUxrRkozRzAta1BwN1NDMEFjXzEifQ%3D%3D"
+    },
+    {
+      "question": "Can I buy from Zalando in the USA?",
+      "type": "featured_snippet",
+      "snippet": "Zalando makes shopping for the latest fashion trends a breeze, with an amazing selection and effortless returns. ShipGerman is the best way to get Zalando orders delivered to the United States. With shipping rates starting from just €47.47, your packages arrive fast and without breaking the bank.",
+      "title": "Zalando delivery to the United States - ShipGerman",
+      "link": "https://shipgerman.com/country/us-united-states/zalando#:~:text=Zalando%20makes%20shopping%20for%20the,and%20without%20breaking%20the%20bank.",
+      "displayed_link": "https://shipgerman.com › country › zalando",
+      "source_logo": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/hOCIDmznJ8aEj1hn1wswrOzLCjjPvhefBuYdpSVejGk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiQ2FuIEkgYnV5IGZyb20gWmFsYW5kbyBpbiB0aGUgVVNBPyIsImxrIjoiR2gxallXNGdhU0JpZFhrZ1puSnZiU0I2WVd4aGJtUnZJR2x1SUhWellRIiwiYnMiOiJjLU55NDVMM0xGYUlTc3hKekV2SlYwak1VOGhQUzh0TXprek1VU2hQVFNyT0xFbTFsM2lmWTZRZ0paZFpyRkNGV3hXWEI1ZVNNMURjVXlHcHRGSWhyU2dfRjI1bVpwNUNTVWFxUW1pd283M0VVVThqZVNuWlpLRENUSVRDS29UQzB1SkVMbnN1dWZDTXpPUU1oZVQ4MHJ5U29rcUZUSVQ3UU9ydEpVNTVHVWxKU1pTaks0S2F3LVhDSllma3BmenN4RXFGRWlCZGxKSmFCRFhnbHdYSUdVZy13bFFrd0FnQSIsImlkIjoiZmNfTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiQ2FuIEkgYnV5IGZyb20gWmFsYW5kbyBpbiB0aGUgVVNBPyIsImxrIjoiR2gxallXNGdhU0JpZFhrZ1puSnZiU0I2WVd4aGJtUnZJR2x1SUhWellRIiwiYnMiOiJjLU55NDVMM0xGYUlTc3hKekV2SlYwak1VOGhQUzh0TXprek1VU2hQVFNyT0xFbTFsM2lmWTZRZ0paZFpyRkNGV3hXWEI1ZVNNMURjVXlHcHRGSWhyU2dfRjI1bVpwNUNTVWFxUW1pd283M0VVVThqZVNuWlpLRENUSVRDS29UQzB1SkVMbnN1dWZDTXpPUU1oZVQ4MHJ5U29rcUZUSVQ3UU9ydEpVNTVHVWxKU1pTaks0S2F3LVhDSllma3BmenN4RXFGRWlCZGxKSmFCRFhnbHdYSUdVZy13bFFrd0FnQSIsImlkIjoiZmNfTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWNfMSJ9"
+    },
+    {
+      "question": "Which country is Zalando from?",
+      "type": "featured_snippet",
+      "snippet": "Founded in Germany in 2008, the Zalando platform has imposed itself throughout Europe as a true reference in the online sale of fashion items.",
+      "title": "Germany",
+      "link": "https://www.lengow.com/get-to-know-more/who-is-the-zalando-marketplace-aimed-at/#:~:text=Founded%20in%20Germany%20in%202008,online%20sale%20of%20fashion%20items.",
+      "displayed_link": "https://www.lengow.com › get-to-know-more › who-is-t...",
+      "source_logo": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/hOCIDmznJ8aEj1hn1wswrDlYeh-Lr4mYMY5wyKHuWhs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiV2hpY2ggY291bnRyeSBpcyBaYWxhbmRvIGZyb20/IiwibGsiOiJHaGgzYUdsamFDQmpiM1Z1ZEhKNUlHbHpJSHBoYkdGdVpHOCIsImJzIjoiYy1OeTQ1TDNMRmFJU3N4SnpFdkpWMGpNVThoUFM4dE16a3pNVVNoUFRTck9MRW0xbDNpZlk2UWdKWmRackZDRld4V1hCNWVTTTFEY1V5R3B0RkloclNnX0YyNW1acDVDU1VhcVFtaXdvNzNFVVU4amVTblpaS0RDVElUQ0tvVEMwdUpFTG5zdXVmQ016T1FNaGVUODByeVNva3FGVElUN1FPcnRKVTU1R1VsSlNaU2pLNEthdy1YQ0pZZmtwZnpzeEVxRkVpQmRsSkphQkRYZ2x3WElHVWctd2xRa3dBZ0EiLCJpZCI6ImZjX005T01hZUxrRkozRzAta1BwN1NDMEFjXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiV2hpY2ggY291bnRyeSBpcyBaYWxhbmRvIGZyb20%2FIiwibGsiOiJHaGgzYUdsamFDQmpiM1Z1ZEhKNUlHbHpJSHBoYkdGdVpHOCIsImJzIjoiYy1OeTQ1TDNMRmFJU3N4SnpFdkpWMGpNVThoUFM4dE16a3pNVVNoUFRTck9MRW0xbDNpZlk2UWdKWmRackZDRld4V1hCNWVTTTFEY1V5R3B0RkloclNnX0YyNW1acDVDU1VhcVFtaXdvNzNFVVU4amVTblpaS0RDVElUQ0tvVEMwdUpFTG5zdXVmQ016T1FNaGVUODByeVNva3FGVElUN1FPcnRKVTU1R1VsSlNaU2pLNEthdy1YQ0pZZmtwZnpzeEVxRkVpQmRsSkphQkRYZ2x3WElHVWctd2xRa3dBZ0EiLCJpZCI6ImZjX005T01hZUxrRkozRzAta1BwN1NDMEFjXzEifQ%3D%3D"
+    },
+    {
+      "question": "Is Zalando okay to order from?",
+      "type": "featured_snippet",
+      "snippet": "Zalando is a legitimate and successful website.",
+      "title": "Is Zalando legit? Online retail company explained - The Sun",
+      "link": "https://www.thesun.co.uk/money/25212920/zalando-legit-retail-website-safe/#:~:text=Zalando%20is%20a%20legitimate%20and%20successful%20website.",
+      "displayed_link": "https://www.thesun.co.uk › money › zalando-legit-retail-...",
+      "source_logo": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/hOCIDmznJ8aEj1hn1wswrE7zn1SoAjSWkxa36Ar9Ffc.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiSXMgWmFsYW5kbyBva2F5IHRvIG9yZGVyIGZyb20/IiwibGsiOiJHaDFwY3lCNllXeGhibVJ2SUc5cllYa2dkRzhnYjNKa1pYSWdabkp2YlEiLCJicyI6ImMtTnk0NUwzTEZhSVNzeEp6RXZKVjBqTVU4aFBTOHRNemt6TVVTaFBUU3JPTEVtMWwzaWZZNlFnSlpkWnJGQ0ZXeFdYQjVlU00xRGNVeUdwdEZJaHJTZ19GMjVtWnA1Q1NVYXFRbWl3bzczRVVVOGplU25aWktEQ1RJVENLb1RDMHVKRUxuc3V1ZkNNek9RTWhlVDgwcnlTb2txRlRJVDdRT3J0SlU1NUdVbEpTWlNqSzRLYXctWENKWWZrcGZ6c3hFcUZFaUJkbEpKYUJEWGdsd1hJR1VnLXdsUWt3QWdBIiwiaWQiOiJmY19NOU9NYWVMa0ZKM0cwLWtQcDdTQzBBY18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVVVsTmtiRGd0ZVdSNVlVTlRNREpsZWxsc2R6STFObUV0VkhwSU1HcENVRnBVTTBsYWFqbHVVa1JtZFMxYVFWcG9NSGt3YUhoUFJFTmplV056Y3pkdlZ6VkZaRlpyV21OWGIxSjFWVk4yWmpNemJXMW5hakZqVHpFd1VSSVhUVGxQVFdGbFRHdEdTak5ITUMxclVIQTNVME13UVdNYUlrRktTMHhHYlVvdGRXRmlUbGg0TkhKek5FaE1kRUYxYTFoMlRHWmljM2hpV21jIiwiZmN2IjoiMyIsImVpIjoiTTlPTWFlTGtGSjNHMC1rUHA3U0MwQWMiLCJxYyI6IkNodHZabVpwWTJsaGJDQjNaV0p6YVhSbElHOW1JSHBoYkdGdVpHOFFBSDFUNkRZXyIsInF1ZXN0aW9uIjoiSXMgWmFsYW5kbyBva2F5IHRvIG9yZGVyIGZyb20%2FIiwibGsiOiJHaDFwY3lCNllXeGhibVJ2SUc5cllYa2dkRzhnYjNKa1pYSWdabkp2YlEiLCJicyI6ImMtTnk0NUwzTEZhSVNzeEp6RXZKVjBqTVU4aFBTOHRNemt6TVVTaFBUU3JPTEVtMWwzaWZZNlFnSlpkWnJGQ0ZXeFdYQjVlU00xRGNVeUdwdEZJaHJTZ19GMjVtWnA1Q1NVYXFRbWl3bzczRVVVOGplU25aWktEQ1RJVENLb1RDMHVKRUxuc3V1ZkNNek9RTWhlVDgwcnlTb2txRlRJVDdRT3J0SlU1NUdVbEpTWlNqSzRLYXctWENKWWZrcGZ6c3hFcUZFaUJkbEpKYUJEWGdsd1hJR1VnLXdsUWt3QWdBIiwiaWQiOiJmY19NOU9NYWVMa0ZKM0cwLWtQcDdTQzBBY18xIn0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Zalando - Shoes and Fashion Online",
+      "link": "https://www.zalando.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.zalando.com/&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQFnoECCQQAQ",
+      "displayed_link": "https://www.zalando.com",
+      "favicon": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/W2W1WWmFuJdOmsjtjlseqT8LVW_rglxsf30iLTNPT3g.png",
+      "snippet": "Zalando | Buy shoes online: Shoes from top brands.",
+      "snippet_highlighted_words": [
+        "Zalando"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Zalando Partner",
+            "link": "https://partner.zalando.com/",
+            "snippet": "Introducing Zalando Partner, a unified grouping of our services ..."
+          },
+          {
+            "title": "Corporate Website",
+            "link": "https://corporate.zalando.com/en",
+            "snippet": "Visit all investment related topics, how to partner up with Zalando ..."
+          },
+          {
+            "title": "About us",
+            "link": "https://corporate.zalando.com/en/about-us",
+            "snippet": "As a leading European online platform for fashion and lifestyle ..."
+          },
+          {
+            "title": "Outlet by Zalando",
+            "link": "https://corporate.zalando.com/en/about-us/what-we-do/outlet-by-zalando",
+            "snippet": "Items that were previously offered in the Zalando online shop or in ..."
+          },
+          {
+            "title": "Zalando Brand",
+            "link": "https://brand.zalando.com/",
+            "snippet": "The Zalando journey has been remarkable, evolving from a ..."
+          }
+        ]
+      },
+      "source": "Zalando"
+    },
+    {
+      "position": 2,
+      "title": "Zalando (Wird in einem neuen Tab geöffnet) Zalando Logo ...",
+      "link": "https://en.zalando.de/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.zalando.de/&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQFnoECBcQAQ",
+      "displayed_link": "https://en.zalando.de",
+      "favicon": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/W2W1WWmFuJdOmsjtjlseqboNl-j3qmyZBA55-Vl3d2k.png",
+      "source": "Zalando"
+    },
+    {
+      "position": 3,
+      "title": "Lounge by Zalando - Online outlet for fashion & home",
+      "link": "https://www.zalando-lounge.com/selectcountry",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.zalando-lounge.com/selectcountry&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQFnoECEEQAQ",
+      "displayed_link": "https://www.zalando-lounge.com › selectcountry",
+      "favicon": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/W2W1WWmFuJdOmsjtjlseqcJ09U38QhaY7VzVmcmjsHY.png",
+      "snippet": "Your new favourite online outlet for fashion and home essentials. Premium brands at up to 75% off RRP. Quality is a given – returns are on us.",
+      "snippet_highlighted_words": [
+        "Your new favourite online outlet for fashion and home essentials"
+      ],
+      "source": "zalando-lounge.com"
+    },
+    {
+      "position": 4,
+      "title": "Zalando (@zalando) • Instagram photos and videos",
+      "link": "https://www.instagram.com/zalando/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/zalando/&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQFnoECEgQAQ",
+      "displayed_link": "2.8M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/W2W1WWmFuJdOmsjtjlseqfHCGjTQ6k2H7QpvkPAb-tY.png",
+      "snippet": "3M followers · 1.8K+ following · 1213 posts · @zalando: “Helping you find confidence in your style. Show us your style #zalandostyle Get inspired ⬇️”",
+      "snippet_highlighted_words": [
+        "zalando"
+      ],
+      "source": "Instagram · zalando"
+    },
+    {
+      "position": 5,
+      "title": "Zalando – Online fashion - App Store - Apple",
+      "link": "https://apps.apple.com/us/app/zalando-online-fashion/id585629514",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/us/app/zalando-online-fashion/id585629514&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQFnoECEYQAQ",
+      "displayed_link": "https://apps.apple.com › app › zalando-online-fashion",
+      "favicon": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/W2W1WWmFuJdOmsjtjlseqfxbO8s25-M23AO_WJThDcY.png",
+      "snippet": "Download Zalando – Online fashion by Zalando SE on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Zalando – Online ...",
+      "snippet_highlighted_words": [
+        "Download Zalando – Online fashion by Zalando SE on the App Store"
+      ],
+      "source": "Apple"
+    },
+    {
+      "position": 6,
+      "title": "Zalando",
+      "link": "https://en.wikipedia.org/wiki/Zalando",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Zalando&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQFnoECEQQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Zalando",
+      "favicon": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/W2W1WWmFuJdOmsjtjlseqXp0092VY6bwystUlt1oOVQ.png",
+      "snippet": "Zalando SE is a publicly traded international online retailer based in Berlin which is active across Europe and specializes in shoes, fashion and beauty ...",
+      "snippet_highlighted_words": [
+        "Zalando SE"
+      ],
+      "source": "Wikipedia"
+    },
+    {
+      "position": 7,
+      "title": "Women's Shoes, Fashion & Accessories Online",
+      "link": "https://www.zalando.ie/women-home/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.zalando.ie/women-home/&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQFnoECE0QAQ",
+      "displayed_link": "https://www.zalando.ie › women-home",
+      "favicon": "https://serpapi.com/searches/698cd32bff3b7a13c6260b9c/images/W2W1WWmFuJdOmsjtjlseqfuJJ4GwRBhiUwUkn2Da-ow.png",
+      "snippet": "Shop the latest women's fashion & shoes online | Free Delivery & Returns on ALL orders | Over 1900 high street to high end brands – new styles daily!",
+      "snippet_highlighted_words": [
+        "women's fashion & shoes online"
+      ],
+      "source": "Zalando IE"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official website of zalando shoes",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+zalando+shoes&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+zalando+shoes"
+    },
+    {
+      "block_position": 1,
+      "query": "Women official website of zalando",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Women+official+website+of+zalando&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Women+official+website+of+zalando"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of zalando outlet",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+zalando+outlet&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+zalando+outlet"
+    },
+    {
+      "block_position": 1,
+      "query": "Official website of zalando sale",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+website+of+zalando+sale&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+website+of+zalando+sale"
+    },
+    {
+      "block_position": 1,
+      "query": "Zalando outlet shop online",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zalando+outlet+shop+online&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zalando+outlet+shop+online"
+    },
+    {
+      "block_position": 1,
+      "query": "Zalando shop",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zalando+shop&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zalando+shop"
+    },
+    {
+      "block_position": 1,
+      "query": "ZALANDO de SALE",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=ZALANDO+de+SALE&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=ZALANDO+de+SALE"
+    },
+    {
+      "block_position": 1,
+      "query": "Zalando man",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Zalando+man&sa=X&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Zalando+man"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=10&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8NMDegQIDRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=10&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAE",
+      "3": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=20&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAG",
+      "4": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=30&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAI",
+      "5": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=40&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAK",
+      "6": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=50&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAM",
+      "7": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=60&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAO",
+      "8": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=70&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAQ",
+      "9": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=80&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAS",
+      "10": "https://www.google.com/search?q=official+website+of+Zalando&sca_esv=5b6dfac1f9c325dc&ei=M9OMaeLkFJ3G0-kPp7SC0Ac&start=90&sa=N&sstk=Af77f_dJ2etYt7r5ysfJPgLQXGFLzhvQyvVkQI9y6apRsWsVPK4C9jHY8s5omYrAqNmZUDOX_dSoSP3ok6tHOhwB2umF06jpYTnB3Q&ved=2ahUKEwiiyqiNkdKSAxUd4zQHHSeaAHoQ8tMDegQIDRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+website+of+Zalando&start=90"
+    }
+  }
+}

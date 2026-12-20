@@ -1,0 +1,1193 @@
+{
+  "search_metadata": {
+    "id": "698cd45c14537b9b804826b2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/QEMzh1yd44hAwoZUDN_UUw/698cd45c14537b9b804826b2.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/QEMzh1yd44hAwoZUDN_UUw/698cd45c14537b9b804826b2.json_with_pixel_position",
+    "created_at": "2026-02-11 19:11:24 UTC",
+    "processed_at": "2026-02-11 19:11:24 UTC",
+    "google_url": "https://www.google.com/search?q=How+does+ChatGPT+work%3F&oq=How+does+ChatGPT+work%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/QEMzh1yd44hAwoZUDN_UUw/698cd45c14537b9b804826b2.html",
+    "total_time_taken": 3.29
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "How does ChatGPT work?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "How does ChatGPT work?",
+    "total_results": 900000000,
+    "time_taken_displayed": 0.71,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "Official ChatGPT website - Go deep and learn with ChatGPT",
+      "link": "https://chatgpt.com/",
+      "displayed_link": "https://www.chatgpt.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAEQAhoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYASAAEgJkl_D_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_0IgPMx3Q2P5Q-T-uXUQj9cbijNhQ&q&nis=4&adurl=https://chatgpt.com?utm_source%3Dgoogle%26utm_medium%3Dpaid_search%26utm_campaign%3DGOOG_C_SEM_GBR_Core_CHT_BAU_ACQ_PER_MIX_ALL_NAMER_US_EN_091724%26c_id%3D21714513245%26c_agid%3D169187630602%26c_crid%3D713941893349%26c_kwid%3D%7Bkeywordid%7D%26c_ims%3D%26c_pms%3D9013263%26c_nw%3Dg%26c_dvc%3Dc%26gad_source%3D1%26gad_campaignid%3D21714513245%26gbraid%3D0AAAAA-I0E5fu6B4Z9X3x-OJlYtXBSNXmm%26gclid%3DEAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYASAAEgJkl_D_BwE",
+      "description": "The ultimate how-to guide for your unique interests. Ask the official ChatGPT today.",
+      "source": "ChatGPT",
+      "sitelinks": [
+        {
+          "title": "AI image generation for free",
+          "link": "https://chatgpt.com/images/%7Bignore%7D?utm_source=google&utm_medium=paid_search&utm_campaign=%7B_campaign%7D&c_id=%7Bcampaignid%7D&c_agid=%7Badgroupid%7D&c_crid=%7Bcreative%7D&c_kwid=%7Bkeywordid%7D&c_ims=%7Bloc_interest_ms%7D&c_pms=%7Bloc_physical_ms%7D&c_nw=%7Bnetwork%7D&c_dvc=%7Bdevice%7D"
+        },
+        {
+          "title": "Turn pics into fun cartoons",
+          "link": "https://chatgpt.com/images/%7Bignore%7D?utm_source=google&utm_medium=paid_search&utm_campaign=%7B_campaign%7D&c_id=%7Bcampaignid%7D&c_agid=%7Badgroupid%7D&c_crid=%7Bcreative%7D&c_kwid=%7Bkeywordid%7D&c_ims=%7Bloc_interest_ms%7D&c_pms=%7Bloc_physical_ms%7D&c_nw=%7Bnetwork%7D&c_dvc=%7Bdevice%7D"
+        },
+        {
+          "title": "Get the ChatGPT app",
+          "link": "https://chatgpt.com/download"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "top",
+      "title": "What Is ChatGPT and How Does It Work? (2024)",
+      "link": "https://www.shopify.com/ae/blog/ai-chatgpt",
+      "displayed_link": "https://www.shopify.com",
+      "thumbnail": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/gfoGJDLCPbWi2UpaeL3Zog.png",
+      "tracking_link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAEQBxoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAiADEgKTOPD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_0c6EGBTcP1TUhV_33lyMZ_aVPIWQ&q=&nis=4&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQh78CegQIDhAB&adurl=https://www.shopify.com/ae/blog/ai-chatgpt%3Fterm%3D%26adid%3D776409441547%26campaignid%3D15436644376%26utm_medium%3Dcpc%26utm_source%3Dgoogle%26gad_source%3D1%26gad_campaignid%3D15436644376%26gbraid%3D0AAAAADp4t0oIqGg4ZFTlg4k0A7ZSBw0eW%26gclid%3DEAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAiADEgKTOPD_BwE",
+      "description": "Everything you need to know about AI, ChatGPT, and the business case for...",
+      "source": "Shopify",
+      "sitelinks": [
+        {
+          "title": "How to Use ChatGPT",
+          "link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAEQChoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAiAEEgKYiPD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_2TDsCQ7ENXrP0_7s3wAmX1NrD0qw&adurl=https://www.shopify.com/ae/blog/ai-chatgpt%3Fterm%3D%26adid%3D776409441547%26campaignid%3D15436644376%26utm_medium%3Dcpc%26utm_source%3Dgoogle%26gad_source%3D1%26gad_campaignid%3D15436644376%26gbraid%3D0AAAAADp4t0oIqGg4ZFTlg4k0A7ZSBw0eW%26gclid%3DEAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAiAEEgKYiPD_BwE&q="
+        },
+        {
+          "title": "See Plans & Pricing",
+          "link": "https://www.shopify.com/pricing"
+        },
+        {
+          "title": "Learn about ChatGPT",
+          "link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAEQDBoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAiAFEgKXmvD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_0rcbTtzvHQMlEjv9cDZB4IxVDCCw&adurl=https://www.shopify.com/ae/blog/ai-chatgpt%3Fterm%3D%26adid%3D776409441547%26campaignid%3D15436644376%26utm_medium%3Dcpc%26utm_source%3Dgoogle%26gad_source%3D1%26gad_campaignid%3D15436644376%26gbraid%3D0AAAAADp4t0oIqGg4ZFTlg4k0A7ZSBw0eW%26gclid%3DEAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAiAFEgKXmvD_BwE&q="
+        },
+        {
+          "title": "Start a Free Trial",
+          "link": "https://www.shopify.com/free-trial"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "block_position": "top",
+      "title": "ChatGPT and AI: What you need to know - What you need to know",
+      "link": "https://www.denisonforum.org/current-events/chatgpt-artificial-intelligence-openai/",
+      "displayed_link": "https://www.denisonforum.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAEQARoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAyAAEgIF8_D_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_1MOja6abDT-8Fgg3_kaGAgtnznZg&q&nis=4&adurl",
+      "description": "With OpenAI's release of ChatGPT, artificial intelligence has reached the masses. Established In 2015. Download Our App. Donate Online.",
+      "source": "Denison Forum",
+      "sitelinks": [
+        {
+          "title": "Explore AI's pros and cons",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAEQDRoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAyADEgK9GfD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_3GQi8jsTQ4KiC3A0MN52TXLAIU3Q&adurl=&q="
+        },
+        {
+          "title": "OpenAI's release of ChatGPT",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAEQDhoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAAYAyAEEgIEZPD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_2cVDaAulsKouJjLt3dklj57xTrTg&adurl=&q="
+        },
+        {
+          "title": "Today's Headlines",
+          "link": "https://www.denisonforum.org/"
+        },
+        {
+          "title": "Newsletters",
+          "link": "https://www.denisonforum.org/newsletters/"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "block_position": "bottom",
+      "title": "ChatGPT: AI made simple - ChatGPT is free to try now",
+      "link": "https://chatgpt.com/",
+      "displayed_link": "https://www.chatgpt.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAIQBRoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAMYASAAEgLGV_D_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_3IstrZEbEYrl39X6fTr5x6KoUkVA&q&nis=4&adurl",
+      "description": "Explore what you can do with the world’s most popular AI assistant. Try ChatGPT for free. Try the official ChatGPT and see what AI can do. Available for everyone. Compare products easily. Join millions of users. ChatGPT fits your needs.",
+      "source": "ChatGPT",
+      "sitelinks": [
+        {
+          "title": "AI image generation for free",
+          "link": "https://chatgpt.com/images/%7Bignore%7D?utm_source=google&utm_medium=paid_search&utm_campaign=%7B_campaign%7D&c_id=%7Bcampaignid%7D&c_agid=%7Badgroupid%7D&c_crid=%7Bcreative%7D&c_kwid=%7Bkeywordid%7D&c_ims=%7Bloc_interest_ms%7D&c_pms=%7Bloc_physical_ms%7D&c_nw=%7Bnetwork%7D&c_dvc=%7Bdevice%7D"
+        },
+        {
+          "title": "Turn pics into fun cartoons",
+          "link": "https://chatgpt.com/images/%7Bignore%7D?utm_source=google&utm_medium=paid_search&utm_campaign=%7B_campaign%7D&c_id=%7Bcampaignid%7D&c_agid=%7Badgroupid%7D&c_crid=%7Bcreative%7D&c_kwid=%7Bkeywordid%7D&c_ims=%7Bloc_interest_ms%7D&c_pms=%7Bloc_physical_ms%7D&c_nw=%7Bnetwork%7D&c_dvc=%7Bdevice%7D"
+        },
+        {
+          "title": "Signup free for ChatGPT",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAIQCBoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAMYASADEgIFgfD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_2cBYBV8HNK13wmQ_rJjO3FEOvSUA&adurl=&q="
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "block_position": "bottom",
+      "title": "ChatGPT and AI: What you need to know - What you need to know",
+      "link": "https://www.denisonforum.org/current-events/chatgpt-artificial-intelligence-openai/",
+      "displayed_link": "https://www.denisonforum.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAIQABoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAMYAiAAEgLgZvD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_1cEX58gjH26Cf-w0QmbQ71dQwTOg&q&nis=4&adurl",
+      "description": "With OpenAI's release of ChatGPT, artificial intelligence has reached the masses. Established In 2015. Download Our App. Donate Online.",
+      "source": "Denison Forum",
+      "sitelinks": [
+        {
+          "title": "Explore AI's pros and cons",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAIQAxoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAMYAiADEgLjiPD_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_0XxB1Q4nuRIrQB0xcwabD9wGUp6g&adurl=&q="
+        },
+        {
+          "title": "OpenAI's release of ChatGPT",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwiAzfWbktKSAxWAqf0FHQIrO3kYACICCAIQBBoCd2Y&co=1&ase=2&gclid=EAIaIQobChMIgM31m5LSkgMVgKn9BR0CKzt5EAMYAiAEEgLtc_D_BwE&cid=CAASuwHkaARxa1cNHLF9YNKhs-A2kYrLMSHlo0gdSXWc8XfslFyzXtAGVk68nS-DpCxDQrzSYBox5N7BK257Yw1ZanemIFij_Olwpf3UKJxeyR4ihgFNKh1QKc6CbAlZanUtj2vFo-_iWeFU9x2Xt-xeLYD4mga5xq8tJ6F7_Bq5VzvbTgzRsY-IRRHTB_tFuAFUUhCLYd3rpmIGy_9W5Sgigzg0mF77upOELmKRYV4w_LdNbipNtndKEckV5ntn&cce=2&category=acrcp_v1_32&sig=AOD64_0RdOtLo_utC_AE-9hgiXPohy_TZw&adurl=&q="
+        },
+        {
+          "title": "Today's Headlines",
+          "link": "https://www.denisonforum.org/"
+        },
+        {
+          "title": "Newsletters",
+          "link": "https://www.denisonforum.org/newsletters/"
+        }
+      ]
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "How ChatGPT Works | LLMs Explained in 8 Minutes",
+      "link": "https://www.youtube.com/watch?v=dVQgcuh4uPU",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvVWPz4jzBiW3W_Zn56sIHWmfuSqXqxKiZ02j9N_9a5-qm6gUZO9Jq1w&s",
+      "channel": "Maven Analytics",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "How to Use ChatGPT",
+      "link": "https://www.youtube.com/watch?v=PDw3Uk9dN9k",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVFo1YeyNuMQq4h8znCzhUah5YiXz2z5G-joP87GM1Ix-GaDcJls14Mw&s",
+      "channel": "Kevin Stratvert",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "So How Does ChatGPT really work? Behind the screen!",
+      "link": "https://www.youtube.com/watch?v=WAiqNav2cRE",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0LRHvp1Nn-5QDRES058NfQjSeEDRd4kCwZyU7YYcz727_kszSEmbQ6w&s",
+      "channel": "Arvin Ash",
+      "platform": "YouTube"
+    }
+  ],
+  "short_videos": [
+    {
+      "position": 1,
+      "title": "How does ChatGPT work? What really happens when you talk ...",
+      "source": "YouTube",
+      "profile_name": "HelloPM",
+      "extensions": [
+        "HelloPM"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/OrDwI39--5uGhkIhN9o7rbURYeieHdUPpmNrboxdiAo.png",
+      "duration": "1:03",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVCflG9QVFJyvcTqiru4jn39oRCIOYisLfbgh2uY_1b7h3mDeErQyktNY&s",
+      "link": "https://www.youtube.com/shorts/NtKtQ_fLT0E"
+    },
+    {
+      "position": 2,
+      "title": "How does ChatGPT work? #technology #ai",
+      "source": "YouTube",
+      "profile_name": "Tom Shaw",
+      "extensions": [
+        "Tom Shaw"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/qQzGR-ncdhXbBn3BiQFpGLhgTBN_kVZUaVeZbz2PIxk.png",
+      "duration": "0:31",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSXYHcVtCZcKGBG_UhD54tUD1KXCpxYv_RyrA",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwtxhbnVlZJXHn9JGeHrVy3n8uXNQa4zFtng7qvAEGOb83-g&s",
+      "link": "https://www.youtube.com/shorts/6AVNn7FUfVk"
+    },
+    {
+      "position": 3,
+      "title": "So what is ChatGPT? How does it work? #ai #tech #chatgpt ... by Rider Harris on Instagram. Play on Instagram. 1:44",
+      "source": "Instagram",
+      "profile_name": "Rider Harris",
+      "extensions": [
+        "Rider Harris"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/JLiTAHxTvD_GfFugF9BCtqj_i0KFLXmiZ10wsmf42-Y.png",
+      "duration": "1:44",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTiZishGkVvL3gzytVXn_-hu6juuGL067tggg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtdJ2dUSU3eVtoskDpplI_wox68hAvW2SeRqCG1tGcD0YltA&s",
+      "link": "https://www.instagram.com/reel/DOIM0gvDiYR/"
+    },
+    {
+      "position": 4,
+      "title": "How does ChatGPT work? Or large language models in ... by professorcasey on TikTok. Play on TikTok. 1:27",
+      "source": "TikTok",
+      "profile_name": "professorcasey",
+      "extensions": [
+        "professorcasey"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/Kjb4yI0Yq17JLi8eFowWmJj-OZA6_vHDbfiX3tCW0n4.png",
+      "duration": "1:27",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSaCSU_pwVmsKNJz1LDCeP8aS1eg2HgSNi7ZA",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzmTH2c_I-vJMaTemo9OUUs7CjOXmQ5ORmfYMBsSoPHMYXxySDJ0x2ap0&s",
+      "link": "https://www.tiktok.com/@professorcasey/video/7361834665923071274?lang=en"
+    },
+    {
+      "position": 5,
+      "title": "How does ChatGPT Work? : r/ChatGPT by adesigne on Reddit. Play on Reddit. 0:31",
+      "source": "Reddit",
+      "profile_name": "adesigne",
+      "extensions": [
+        "adesigne"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/9lZfp1I99m-Hmoze8hBDXYmILdaMufty9WAvvOV3KTQ.png",
+      "duration": "0:31",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqClTcP3tVf4TXVeMShnMUQO1cd4A0i_cDb9DJxaHlR1WPIUWih2dG3Gs&s",
+      "link": "https://www.reddit.com/r/ChatGPT/comments/1d1aqnv/how_does_chatgpt_work/"
+    },
+    {
+      "position": 6,
+      "title": "What Is ChatGPT & How To Use It | Transformers Explained",
+      "source": "YouTube",
+      "profile_name": "Rinovate Academy",
+      "extensions": [
+        "Rinovate Academy"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/IM-RbYlyR2nACYOc0cjqV1gEWzA-aF4MEopx_pe4Ayc.png",
+      "duration": "0:41",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1E68rJzziqqcue9HUbNOugIlDSw2y4Tr5OkT35eSUdbc1CWVFgyMkzE&s",
+      "link": "https://www.youtube.com/shorts/fvtJkgGigKg"
+    },
+    {
+      "position": 7,
+      "title": "How ChatGPT Works – Explained in Simple Terms",
+      "source": "YouTube",
+      "profile_name": "AI Unveiled",
+      "extensions": [
+        "AI Unveiled"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/JS20Fr2wvLX22t-5e5vGSB7H3wRM9CMGdvfJDiwHyI8.png",
+      "duration": "0:35",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQRQgOmpm6rSoT1_TipwglNukfwkiOBQuPIWw",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3PvsY6PErXLkUSuxL-SxoJyJVg0tzO1xxzImKi24UHQ-hSA&s",
+      "link": "https://www.youtube.com/shorts/1WarLAelUvs"
+    },
+    {
+      "position": 8,
+      "title": "Fun (and surprisingly accurate) ChatGPT prompt to kick off the ... by Lee Siefken | Let’s Grow on Instagram. Play on Instagram. 0:09",
+      "source": "Instagram",
+      "profile_name": "Lee Siefken | Let’s Grow",
+      "extensions": [
+        "Lee Siefken | Let’s Grow"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/TlGTegYnZALN8CO80E21dtx5nJO5QCNyVKcKJK8_-JM.png",
+      "duration": "0:09",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYAM-g-3CVfHBryJvym_eDC_VAtuqyceEv1fqzZs8N1s4a2FtvTmek-ac&s",
+      "link": "https://www.instagram.com/reel/DUgjbZdEyYG/"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How does ChatGPT really work?",
+      "type": "featured_snippet",
+      "snippet": "ChatGPT is a chatbot powered by transformer neural networks, which are trained on massive amounts of text to learn patterns in language. After this pre-training, the models are fine-tuned with methods like reinforcement learning from human feedback (RLHF) so their responses are safer and more useful.",
+      "title": "How does ChatGPT work? - Zapier",
+      "date": "Nov 18, 2024",
+      "link": "https://zapier.com/blog/how-does-chatgpt-work/#:~:text=ChatGPT%20is%20a%20chatbot%20powered,are%20safer%20and%20more%20useful.",
+      "displayed_link": "https://zapier.com › Productivity › App tips",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIENoYXRHUFQgcmVhbGx5IHdvcms/IiwibGsiOiJHaHhvYjNjZ1pHOWxjeUJqYUdGMFozQjBJSEpsWVd4c2VTQjNiM0pyIiwiYnMiOiJjLU55NHBMMXlDOVhTTWxQTFZad3prZ3NjUThJVVNoS1RjekpxVlFvenlfS3RwZllZMk1rSnlXVEFWT1RERlNUWGxDQ3JJWXJnRXNGd3d5UWhFSmFmcEZDVW1wNlpsNWVhbEd4dlVSbnZKR3FsREtHVVpoS3VUeTVsSndUOHhRS1V2TUxjbElWaWxOVEZUTFRGQ3J6U3hWS2kxTmhWdGdiS1VzcEp1TlVCVFdkeTQxTEVjTngyWGxBa2RTeTFLTEtrb3pNdkhSN2lZbDVNRV9DSEFWU1VveWtSb0FSQUEiLCJpZCI6ImZjX1h0U01hYnFoQnRMdzdNOFBfZkd6dUFFXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIENoYXRHUFQgcmVhbGx5IHdvcms%2FIiwibGsiOiJHaHhvYjNjZ1pHOWxjeUJqYUdGMFozQjBJSEpsWVd4c2VTQjNiM0pyIiwiYnMiOiJjLU55NHBMMXlDOVhTTWxQTFZad3prZ3NjUThJVVNoS1RjekpxVlFvenlfS3RwZllZMk1rSnlXVEFWT1RERlNUWGxDQ3JJWXJnRXNGd3d5UWhFSmFmcEZDVW1wNlpsNWVhbEd4dlVSbnZKR3FsREtHVVpoS3VUeTVsSndUOHhRS1V2TUxjbElWaWxOVEZUTFRGQ3J6U3hWS2kxTmhWdGdiS1VzcEp1TlVCVFdkeTQxTEVjTngyWGxBa2RTeTFLTEtrb3pNdkhSN2lZbDVNRV9DSEFWU1VveWtSb0FSQUEiLCJpZCI6ImZjX1h0U01hYnFoQnRMdzdNOFBfZkd6dUFFXzEifQ%3D%3D"
+    },
+    {
+      "question": "How does ChatGPT work for beginners?",
+      "type": "featured_snippet",
+      "title": "Here's a summary of how to get started with ChatGPT:",
+      "link": "https://zapier.com/blog/how-to-use-chatgpt/",
+      "list": [
+        "Go to chat.com or the mobile app, and log in or sign up (it's free).",
+        "If you're on a paid plan, choose the AI model that you want to use.",
+        "Enter your text, image, or audio prompt on the ChatGPT home page.",
+        "Once ChatGPT spits out a response, you have a handful of options:"
+      ],
+      "displayed_link": "https://zapier.com › blog › how-to-use-chatgpt",
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/MPDGWT6usv5mtznk4BdUBNtfBGpTeT4lSUY4fc1jXPk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIENoYXRHUFQgd29yayBmb3IgYmVnaW5uZXJzPyIsImxrIjoiR2lOb2IzY2daRzlsY3lCamFHRjBaM0IwSUhkdmNtc2dabTl5SUdKbFoybHVibVZ5Y3ciLCJicyI6ImMtTnk0cEwxeUM5WFNNbFBMVlp3emtnc2NROElVU2hLVGN6SnFWUW96eV9LdHBmWVkyTWtKeVdUQVZPVERGU1RYbENDcklZcmdFc0Z3d3lRaEVKYWZwRkNVbXA2Wmw1ZWFsR3h2VVJudkpHcWxES0dVWmhLdVR5NWxKd1Q4eFFLVXZNTGNsSVZpbE5URlRMVEZDcnpTeFZLaTFOaFZ0Z2JLVXNwSnVOVUJUV2R5NDFMRWNOeDJYbEFrZFN5MUtMS2tvek12SFI3aVlsNU1FX0NIQVZTVW95a1JvQVJBQSIsImlkIjoiZmNfWHRTTWFicWhCdEx3N004UF9mR3p1QUVfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIENoYXRHUFQgd29yayBmb3IgYmVnaW5uZXJzPyIsImxrIjoiR2lOb2IzY2daRzlsY3lCamFHRjBaM0IwSUhkdmNtc2dabTl5SUdKbFoybHVibVZ5Y3ciLCJicyI6ImMtTnk0cEwxeUM5WFNNbFBMVlp3emtnc2NROElVU2hLVGN6SnFWUW96eV9LdHBmWVkyTWtKeVdUQVZPVERGU1RYbENDcklZcmdFc0Z3d3lRaEVKYWZwRkNVbXA2Wmw1ZWFsR3h2VVJudkpHcWxES0dVWmhLdVR5NWxKd1Q4eFFLVXZNTGNsSVZpbE5URlRMVEZDcnpTeFZLaTFOaFZ0Z2JLVXNwSnVOVUJUV2R5NDFMRWNOeDJYbEFrZFN5MUtMS2tvek12SFI3aVlsNU1FX0NIQVZTVW95a1JvQVJBQSIsImlkIjoiZmNfWHRTTWFicWhCdEx3N004UF9mR3p1QUVfMSJ9"
+    },
+    {
+      "question": "Can people see if you use ChatGPT?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, ChatGPT content can often be detected by AI detection tools, plagiarism checkers, and human reviewers, though no method is 100% foolproof, especially with human editing; detectors look for unnatural patterns, excessive coherence, and repetitive structures, while plagiarism tools flag copied text, and humans spot inconsistencies or lack of original voice, making a combination of methods the best approach. OpenAI discontinued its own classifier, but tools from companies like Turnitin, GPTZero, and Grammarly are used, though their accuracy varies, and AI can be hard to detect if heavily edited.",
+          "snippet_highlighted_words": [
+            "Yes, ChatGPT content can often be detected by AI detection tools, plagiarism checkers, and human reviewers"
+          ],
+          "reference_indexes": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video demonstrates how an AI detection tool can be used to identify AI-generated text:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=wlcoU3cjPpA&t=63",
+            "thumbnail": "https://i.ytimg.com/vi/wlcoU3cjPpA/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3ndqA9vUcnEm4pyUU-9njpmsw05yg",
+            "source": "Research and Analysis",
+            "date": "Jan 13, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "How detection works"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "AI Detectors:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=AI+Detectors&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQxccNegUIywEQAw",
+              "snippet": "Use machine learning to find patterns like consistent sentence rhythm, overly balanced structures, limited vocabulary, or repetitive phrases common in AI writing.",
+              "reference_indexes": [
+                3,
+                7
+              ]
+            },
+            {
+              "title": "Plagiarism Checkers:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Plagiarism+Checkers&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQxccNegUIrwEQAQ",
+              "snippet": "Can catch AI text if it closely mirrors existing online content, but often miss unique AI-generated content that isn't directly copied.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "title": "Human Review:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Human+Review&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQxccNegUI0gEQAw",
+              "snippet": "Teachers and editors look for changes in writing style, lack of depth, or inconsistencies with a person's known work, notes Reddit user and Quora user.",
+              "snippet_links": [
+                {
+                  "text": "Reddit user",
+                  "link": "https://www.reddit.com/r/explainlikeimfive/comments/1fyuhas/eli5_how_do_professors_detect_that_chatgpt_or/"
+                },
+                {
+                  "text": "Quora user",
+                  "link": "https://www.quora.com/Can-chatgpt-writing-be-detected"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Limitations of detection"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Human Editing:",
+              "snippet": "Editing AI text to sound more natural significantly reduces the chance of detection, says the Mozilla Foundation.",
+              "snippet_links": [
+                {
+                  "text": "the Mozilla Foundation",
+                  "link": "https://www.mozillafoundation.org/en/blog/how-to-tell-chat-gpt-generated-text/"
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "Evolving AI:",
+              "snippet": "As AI improves, detecting its output becomes harder, notes this Reddit thread.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "title": "False Positives:",
+              "snippet": "Detectors aren't perfect and can sometimes flag human-written text as AI-generated, according to this Reddit thread.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video shows an example of how to use an AI writing tool and then modify the text to bypass detection:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=1-CZNgFnfSE&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/1-CZNgFnfSE/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lNaKHI4DbOsEjfilPR2t13sxRC2w",
+            "source": "Yash Mittra - YMGrad",
+            "date": "Feb 28, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Best practices for detection"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Combine methods:",
+              "snippet": "Use AI detectors, plagiarism checkers, and human judgment together for the most reliable results, suggests Quetext.",
+              "snippet_links": [
+                {
+                  "text": "Quetext",
+                  "link": "https://www.quetext.com/blog/detect-chatgpt-generated-content"
+                }
+              ],
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Look at creation history:",
+              "snippet": "Tools like Grammarly that track writing history can be more effective than just analyzing the final text.",
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "To what extent does turnitin detect chat gpt : r/ChatGPT - Reddit",
+          "link": "https://www.reddit.com/r/ChatGPT/comments/13ibcnw/to_what_extent_does_turnitin_detect_chat_gpt/#:~:text=If%20you%20run%20your%20work,did%20a%20lot%20of%20editing.",
+          "snippet": "May 15, 2023 — If you run your work through all the free detectors publicly available and they don't detect anything, I guarantee you...",
+          "source": "RReddit · r/ChatGPT",
+          "index": 0
+        },
+        {
+          "title": "How do professors detect that ChatGPT or plagiarism has been used ...",
+          "link": "https://www.reddit.com/r/explainlikeimfive/comments/1fyuhas/eli5_how_do_professors_detect_that_chatgpt_or/",
+          "snippet": "Oct 8, 2024 — * ElCaminoInTheWest. • 1y ago. Certainly! Here are five stylistic elements that characterise ChatGPT responses. 5 more...",
+          "source": "Reddit",
+          "index": 1
+        },
+        {
+          "title": "Did ChatGPT Write This? Here's How To Tell. - Mozilla Foundation",
+          "link": "https://www.mozillafoundation.org/en/blog/how-to-tell-chat-gpt-generated-text/#:~:text=You%20can%20detect%20Chat%20GPT,so%20your%20mileage%20may%20vary.",
+          "snippet": "Apr 14, 2023 — You can detect Chat GPT-written text using online tools like OpenAI API Key. The tool comes from Open AI, itself, the ...",
+          "source": "Mozilla Foundation",
+          "index": 2
+        },
+        {
+          "title": "ChatGPT Detection: Everything You Need to Know | GPTZero",
+          "link": "https://gptzero.me/news/how-chatgpt-detection-works/",
+          "snippet": "Oct 30, 2025",
+          "source": "GPTZero",
+          "index": 3
+        },
+        {
+          "title": "Can ChatGPT Be Detected? Understanding AI Content Detection",
+          "link": "https://www.grammarly.com/blog/ai/can-chatgpt-be-detected/#:~:text=quality%20and%20accuracy.-,Methods%20for%20detecting%20ChatGPT%2Dgenerated%20text,text%20patterns%20in%20completed%20content.",
+          "snippet": "Mar 27, 2025 — Methods for detecting ChatGPT-generated text. Detecting AI-generated content isn't as straightforward as spotting plag...",
+          "source": "Grammarly",
+          "index": 4
+        },
+        {
+          "title": "Can Plagiarism Checkers Catch ChatGPT? | Real Examples",
+          "link": "https://honorlock.com/blog/chatgpt-plagiarism-detection/#:~:text=Can%20ChatGPT%20be%20detected%20as,on%20plagiarism%20tools%20catching%20ChatGPT.",
+          "snippet": "May 7, 2023 — Can ChatGPT be detected as plagiarism? ChatGPT can't be detected as plagiarism in most cases because it generates new t...",
+          "source": "Honorlock Online Proctoring",
+          "index": 5
+        },
+        {
+          "title": "Can Turnitin Detect ChatGPT? AI Detection in Academia - Paperpal",
+          "link": "https://paperpal.com/blog/news-updates/can-turnitin-detect-chatgpt#:~:text=To%20put%20it%20simply%2C%20yes,generated%20content%20to%20spot%20similarities.",
+          "snippet": "Aug 21, 2025 — To put it simply, yes! As per its website, AI-generated content from tools like ChatGPT can be traced by Turnitin's AI...",
+          "source": "Paperpal",
+          "index": 6
+        },
+        {
+          "title": "How to Detect ChatGPT Generated Content? Top Reliable Ways",
+          "link": "https://www.quetext.com/blog/detect-chatgpt-generated-content#:~:text=plagiarism%20detection%20tools.-,Can%20ChatGPT%2DGenerated%20Content%20Be%20Detected?,your%20AI%2Dprojects%20in%202025.",
+          "snippet": "Jan 8, 2026 — Can ChatGPT-Generated Content Be Detected? It is indeed possible to detect ChatGPT-generated content. However, the best...",
+          "source": "Quetext",
+          "index": 7
+        },
+        {
+          "title": "Can You Get Caught Using ChatGPT for Schoolwork? - Jenni AI",
+          "link": "https://jenni.ai/blog/will-i-get-caught-using-chat-gpt#:~:text=Yes%2C%20teachers%20can%20detect%20ChatGPT,inconsistencies%20may%20raise%20red%20flags.&text=ChatGPT%20is%20powerful%2C%20but%20risky%20if%20misused.",
+          "snippet": "Oct 31, 2025 — Yes, teachers can detect ChatGPT use. Tools like plagiarism checkers and AI detectors can often spot AI-generated cont...",
+          "source": "Jenni AI",
+          "index": 8
+        },
+        {
+          "title": "AI Checker Solutions: Ensure Academic Integrity - Turnitin",
+          "link": "https://www.turnitin.com/solutions/topics/ai-writing/#:~:text=AI%20checker%20provides%20insight%20into,been%20used%20in%20students'%20submissions.",
+          "snippet": "AI checker provides insight into writing as the learning process evolves. Turnitin's AI content checker helps educators, publisher...",
+          "source": "Turnitin",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkNhbiBwZW9wbGUgc2VlIGlmIHlvdSB1c2UgQ2hhdEdQVD8iLCJsayI6IkdpRmpZVzRnY0dWdmNHeGxJSE5sWlNCcFppQjViM1VnZFhObElHTm9ZWFJuY0hRIiwiYnMiOiJjLU55NHBMMXlDOVhTTWxQTFZad3prZ3NjUThJVVNoS1RjekpxVlFvenlfS3RwZllZMk1rSnlXVEFWT1RERlNUWGxDQ3JJWXJnRXNGd3d5UWhFSmFmcEZDVW1wNlpsNWVhbEd4dlVSbnZKR3FsREtHVVpoS3VUeTVsSndUOHhRS1V2TUxjbElWaWxOVEZUTFRGQ3J6U3hWS2kxTmhWdGdiS1VzcEp1TlVCVFdkeTQxTEVjTngyWGxBa2RTeTFLTEtrb3pNdkhSN2lZbDVNRV9DSEFWU1VveWtSb0FSQUEiLCJpZCI6ImZjX1h0U01hYnFoQnRMdzdNOFBfZkd6dUFFXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkNhbiBwZW9wbGUgc2VlIGlmIHlvdSB1c2UgQ2hhdEdQVD8iLCJsayI6IkdpRmpZVzRnY0dWdmNHeGxJSE5sWlNCcFppQjViM1VnZFhObElHTm9ZWFJuY0hRIiwiYnMiOiJjLU55NHBMMXlDOVhTTWxQTFZad3prZ3NjUThJVVNoS1RjekpxVlFvenlfS3RwZllZMk1rSnlXVEFWT1RERlNUWGxDQ3JJWXJnRXNGd3d5UWhFSmFmcEZDVW1wNlpsNWVhbEd4dlVSbnZKR3FsREtHVVpoS3VUeTVsSndUOHhRS1V2TUxjbElWaWxOVEZUTFRGQ3J6U3hWS2kxTmhWdGdiS1VzcEp1TlVCVFdkeTQxTEVjTngyWGxBa2RTeTFLTEtrb3pNdkhSN2lZbDVNRV9DSEFWU1VveWtSb0FSQUEiLCJpZCI6ImZjX1h0U01hYnFoQnRMdzdNOFBfZkd6dUFFXzEifQ%3D%3D"
+    },
+    {
+      "question": "How does ChatGPT know everything?",
+      "type": "featured_snippet",
+      "snippet": "So, training data is the foundation of what ChatGPT knows. But its answers are also shaped by what's known as reinforcement learning, which means it also learns from human feedback about what makes a helpful or accurate response.",
+      "title": "How does ChatGPT know so much about everything? Here's where AI ...",
+      "date": "Jun 7, 2025",
+      "link": "https://www.techradar.com/computing/artificial-intelligence/how-does-chatgpt-know-so-much-about-everything-heres-where-ai-gets-its-knowledge-from#:~:text=So%2C%20training%20data%20is%20the,a%20helpful%20or%20accurate%20response.",
+      "displayed_link": "https://www.techradar.com › artificial-intelligence › how...",
+      "source_logo": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/MPDGWT6usv5mtznk4BdUBOIWjoXytkE7WsSh0WwyKEA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIENoYXRHUFQga25vdyBldmVyeXRoaW5nPyIsImxrIjoiR2h4b2IzY2dZMmhoZEdkd2RDQnJibTkzY3lCbGRtVnllWFJvYVc1biIsImJzIjoiYy1OeTRwTDF5QzlYU01sUExWWnd6a2dzY1E4SVVTaEtUY3pKcVZRb3p5X0t0cGZZWTJNa0p5V1RBVk9UREZTVFhsQ0NySVlyZ0VzRnd3eVFoRUphZnBGQ1VtcDZabDVlYWxHeHZVUm52SkdxbERLR1VaaEt1VHk1bEp3VDh4UUtVdk1MY2xJVmlsTlRGVExURkNyelN4VktpMU5oVnRnYktVc3BKdU5VQlRXZHk0MUxFY054MlhsQWtkU3kxS0xLa296TXZIUjdpWWw1TUVfQ0hBVlNVb3lrUm9BUkFBIiwiaWQiOiJmY19YdFNNYWJxaEJ0THc3TThQX2ZHenVBRV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUk1uQkJURUZOY2xCcU9IZDBTVWhVVG04dGRscFRkemxUUjBKNkxUQjBOR051U1hBdFpWaHdPRFF0Y25jd1EyOUhORTVPUkdoYVlubE1WVkp2YUcweWNHZExiR0p1ZHpkSlQyUmpiWGN5VVRVNFpHbHZhbDlUVlRWMWR4SVhXSFJUVFdGaWNXaENkRXgzTjAwNFVGOW1SM3AxUVVVYUlrRktTMHhHYlVrMVUwTk9Zbms0ZG5SWmJ6WjRVbU0yVEVKV1V6VnZNbVpuYW5jIiwiZmN2IjoiMyIsImVpIjoiWHRTTWFicWhCdEx3N004UF9mR3p1QUUiLCJxYyI6IkNoVm9iM2NnWkc5bGN5QmphR0YwWjNCMElIZHZjbXNRQUgxVXhob18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIENoYXRHUFQga25vdyBldmVyeXRoaW5nPyIsImxrIjoiR2h4b2IzY2dZMmhoZEdkd2RDQnJibTkzY3lCbGRtVnllWFJvYVc1biIsImJzIjoiYy1OeTRwTDF5QzlYU01sUExWWnd6a2dzY1E4SVVTaEtUY3pKcVZRb3p5X0t0cGZZWTJNa0p5V1RBVk9UREZTVFhsQ0NySVlyZ0VzRnd3eVFoRUphZnBGQ1VtcDZabDVlYWxHeHZVUm52SkdxbERLR1VaaEt1VHk1bEp3VDh4UUtVdk1MY2xJVmlsTlRGVExURkNyelN4VktpMU5oVnRnYktVc3BKdU5VQlRXZHk0MUxFY054MlhsQWtkU3kxS0xLa296TXZIUjdpWWw1TUVfQ0hBVlNVb3lrUm9BUkFBIiwiaWQiOiJmY19YdFNNYWJxaEJ0THc3TThQX2ZHenVBRV8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "ChatGPT is an advanced AI chatbot that works as a large language model (LLM), using transformer neural networks trained on massive datasets to predict the most likely next word in a sequence. It acts as a highly advanced, context-aware predictive text generator, trained through pattern recognition from the internet, books, and articles.",
+        "reference_indexes": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Here is a detailed breakdown of how ChatGPT works:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Training Process (Pre-training): The model is trained on a massive volume of text data, allowing it to recognize patterns, grammar, relationships between words, and facts."
+          },
+          {
+            "snippet": "Transformer Architecture: ChatGPT uses transformer neural networks, a type of deep learning, to process input and predict the next token (part of a word) in a sequence."
+          },
+          {
+            "snippet": "Predictive Nature: It does not \"know\" information, but rather calculates the most logical,, or statistically likely, response based on the prompt."
+          },
+          {
+            "snippet": "Fine-Tuning (RLHF): After training, the model is refined using Reinforcement Learning from Human Feedback (RLHF). Humans rank different outputs to teach the AI how to be safer, more helpful, and more accurate."
+          },
+          {
+            "snippet": "Tokenization: When you enter a prompt, it breaks down text into smaller chunks called tokens to process them."
+          }
+        ],
+        "reference_indexes": [
+          3,
+          1,
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "This video explains how ChatGPT works, from its training process to generating responses:58sMaven AnalyticsYouTube • Jul 31, 2025",
+        "snippet_links": [
+          {
+            "text": "Maven AnalyticsYouTube • Jul 31, 2025",
+            "link": "https://www.youtube.com/watch?v=dVQgcuh4uPU&t=256"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Essentially, ChatGPT is a sophisticated form of predictive text that determines the best response to a query step-by-step.",
+        "reference_indexes": [
+          0
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "So How Does ChatGPT really work? Behind the screen!",
+        "link": "https://www.youtube.com/watch?v=WAiqNav2cRE",
+        "snippet": "ChatGPT is an AI-powered chatbot that uses natural language processing and machine learning algorithms to interact with users. It ...",
+        "source": "YouTube",
+        "index": 0
+      },
+      {
+        "title": "ELI5: how does chatGPT work? : r/explainlikeimfive - Reddit",
+        "link": "https://www.reddit.com/r/explainlikeimfive/comments/17qbstn/eli5_how_does_chatgpt_work/",
+        "snippet": "The_Lucky_7. • 2y ago. It's basically a very sophisticated form of your phone's predictive text. When you're working on a sentence...",
+        "source": "Reddit",
+        "index": 1
+      },
+      {
+        "title": "How does ChatGPT work? - Zapier",
+        "link": "https://zapier.com/blog/how-does-chatgpt-work/",
+        "snippet": "ChatGPT is a chatbot powered by transformer neural networks, which are trained on massive amounts of text to learn patterns in lan...",
+        "source": "Zapier",
+        "index": 2
+      },
+      {
+        "title": "How ChatGPT and our foundation models are developed",
+        "link": "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-language-models-are-developed",
+        "snippet": "ChatGPT is an artificial intelligence-based service that you can access via the internet. You can use ChatGPT for a wide range of ...",
+        "source": "OpenAI Help Center",
+        "index": 3
+      },
+      {
+        "title": "Caution: ChatGPT Doesn't Know What You Are Asking and Doesn't ... - NIH",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11472406/#:~:text=In%20human%20conversation%2C%20the%20meaning%20of%20individual,of%20mathematical%20values%20converted%20back%20into%20words.",
+        "snippet": "In human conversation, the meaning of individual words and their context in a sentence are interpreted by the brain. In ChatGPT, t...",
+        "source": "National Institutes of Health (NIH) | (.gov)",
+        "index": 4
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "How does ChatGPT work?",
+      "link": "https://zapier.com/blog/how-does-chatgpt-work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://zapier.com/blog/how-does-chatgpt-work/&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQFnoECCIQAQ",
+      "displayed_link": "https://zapier.com › Productivity › App tips",
+      "favicon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FKOZBz2S4GMVsDuOmTYYRgU.png",
+      "date": "Nov 18, 2024",
+      "snippet": "ChatGPT starts by taking your prompt, breaking it down into tokens, and then using its transformer-based neural network to try to understand ...",
+      "snippet_highlighted_words": [
+        "ChatGPT starts by taking your prompt, breaking it down into tokens"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "ChatGPT starts by taking your prompt, breaking it down into tokens, and then using its transformer-based neural network to try to understand ...",
+          "source_info_link": "https://zapier.com/blog/how-does-chatgpt-work/",
+          "icon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FCjK0d6rmNRSn76r5wjbeOq_jO9uJ2sMWnKtE9JXt6ZK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://zapier.com/blog/how-does-chatgpt-work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fzapier.com%2Fblog%2Fhow-does-chatgpt-work%2F",
+      "source": "Zapier"
+    },
+    {
+      "position": 2,
+      "title": "How ChatGPT and our foundation models are developed",
+      "link": "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-language-models-are-developed",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-language-models-are-developed&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQFnoECDUQAQ",
+      "displayed_link": "https://help.openai.com › articles › 7842364-how-chatg...",
+      "favicon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FO_zQNyiL5qM4FJRzphU0tI.png",
+      "snippet": "ChatGPT is designed to understand and respond to user questions and instructions by learning patterns from large amounts of information, including text, images, ...",
+      "snippet_highlighted_words": [
+        "ChatGPT is designed to understand and respond to user questions and instructions"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "ChatGPT is designed to understand and respond to user questions and instructions by learning patterns from large amounts of information, including text, images, ...",
+          "source_info_link": "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-language-models-are-developed",
+          "icon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FOdi7342Fji-kq3lpSkI5xIYxsT8EI2y1EOjTMPbhOjJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-language-models-are-developed&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhelp.openai.com%2Fen%2Farticles%2F7842364-how-chatgpt-and-our-language-models-are-developed",
+      "source": "OpenAI Help Center"
+    },
+    {
+      "position": 3,
+      "title": "ELI5: how does chatGPT work? : r/explainlikeimfive",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/17qbstn/eli5_how_does_chatgpt_work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/explainlikeimfive/comments/17qbstn/eli5_how_does_chatgpt_work/&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQFnoECDcQAQ",
+      "displayed_link": "10+ comments · 2 years ago",
+      "favicon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FKSFc6t5LY7sgJ2I9ObMS_M.png",
+      "snippet": "When you're working on a sentence in text message a word pops up as the next expected word ChatGPT does that with entire lines of text at a time ...",
+      "snippet_highlighted_words": [
+        "ChatGPT does that with entire lines of text at a time"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Many of y'all clearly don't know how ChatGPT works",
+            "link": "https://www.reddit.com/r/singularity/comments/13y4wf2/many_of_yall_clearly_dont_know_how_chatgpt_works/",
+            "answer_count": 45,
+            "date": "Jun 2, 2023"
+          },
+          {
+            "title": "How Does ChatGPT Work? : r/NoStupidQuestions",
+            "link": "https://www.reddit.com/r/NoStupidQuestions/comments/13dus8o/how_does_chatgpt_work/",
+            "answer_count": 10,
+            "date": "May 10, 2023"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "When you're working on a sentence in text message a word pops up as the next expected word ChatGPT does that with entire lines of text at a time ...",
+          "source_info_link": "https://www.reddit.com/r/explainlikeimfive/comments/17qbstn/eli5_how_does_chatgpt_work/",
+          "icon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FGo-Xd03uue_HGCem7byr4PF7OqTsgsXivHKcO9u3WXc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/explainlikeimfive/comments/17qbstn/eli5_how_does_chatgpt_work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fexplainlikeimfive%2Fcomments%2F17qbstn%2Feli5_how_does_chatgpt_work%2F",
+      "source": "Reddit · r/explainlikeimfive"
+    },
+    {
+      "position": 4,
+      "title": "What Is ChatGPT Doing … and Why Does It Work?",
+      "link": "https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQFnoECFIQAQ",
+      "displayed_link": "https://writings.stephenwolfram.com › 2023/02 › what-i...",
+      "favicon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FCzwNoTHhO1Un0z-BJmqEvY.png",
+      "date": "Feb 14, 2023",
+      "snippet": "It operates in three basic stages. First, it takes the sequence of tokens that corresponds to the text so far, and finds an embedding (i.e. an ...",
+      "snippet_highlighted_words": [
+        "It operates in three basic stages"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "It operates in three basic stages. First, it takes the sequence of tokens that corresponds to the text so far, and finds an embedding (i.e. an ...",
+          "source_info_link": "https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/",
+          "icon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FDQuEnLU1P1l7SPw7UfmZ2mVDFuVUI07y3gxVCED2Mvd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwritings.stephenwolfram.com%2F2023%2F02%2Fwhat-is-chatgpt-doing-and-why-does-it-work%2F",
+      "source": "Stephen Wolfram Writings"
+    },
+    {
+      "position": 5,
+      "title": "What Is ChatGPT? How It Works, How to Use It, and More",
+      "link": "https://www.coursera.org/articles/chatgpt",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.coursera.org/articles/chatgpt&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQFnoECDYQAQ",
+      "displayed_link": "https://www.coursera.org › ... › Data › Data Science",
+      "favicon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FBLZIQFbGd8pxbGw85DThwI.png",
+      "date": "Jan 26, 2026",
+      "snippet": "ChatGPT uses natural language processing (NLP), an AI technology that deals with understanding, analyzing, and generating human-like language.",
+      "snippet_highlighted_words": [
+        "ChatGPT"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "ChatGPT uses natural language processing (NLP), an AI technology that deals with understanding, analyzing, and generating human-like language.",
+          "source_info_link": "https://www.coursera.org/articles/chatgpt",
+          "icon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FPuS0rxsnY27htqqRRBCCBbe0UBC3vxyTj5Pi2ql9d25.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.coursera.org/articles/chatgpt&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.coursera.org%2Farticles%2Fchatgpt",
+      "source": "Coursera"
+    },
+    {
+      "position": 6,
+      "title": "How A.I. Tools like ChatGPT Work",
+      "link": "https://teaching.charlotte.edu/teaching-support/teaching-guides/overview-how-ai-tools-chatgpt-work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://teaching.charlotte.edu/teaching-support/teaching-guides/overview-how-ai-tools-chatgpt-work/&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQFnoECDQQAQ",
+      "displayed_link": "https://teaching.charlotte.edu › teaching-guides › overvi...",
+      "favicon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FAtZBMHDhmZF3QdYejMXSIU.png",
+      "snippet": "AI tools (like ChatGPT) are highly capable chatbots that produce a textual response to a wide range of worded prompts.",
+      "snippet_highlighted_words": [
+        "AI tools (like ChatGPT"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI tools (like ChatGPT) are highly capable chatbots that produce a textual response to a wide range of worded prompts.",
+          "source_info_link": "https://teaching.charlotte.edu/teaching-support/teaching-guides/overview-how-ai-tools-chatgpt-work/",
+          "icon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FJfkn-b9WqDbL_F6jJ5Zd20V5dWrvSsvFZDkTx-Uhp5r.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://teaching.charlotte.edu/teaching-support/teaching-guides/overview-how-ai-tools-chatgpt-work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fteaching.charlotte.edu%2Fteaching-support%2Fteaching-guides%2Foverview-how-ai-tools-chatgpt-work%2F",
+      "source": "University of North Carolina at Charlotte"
+    },
+    {
+      "position": 7,
+      "title": "How does ChatGPT work? What is AI, really?",
+      "link": "https://www.seangoedecke.com/what-is-chatgpt/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.seangoedecke.com/what-is-chatgpt/&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQFnoECDMQAQ",
+      "displayed_link": "https://www.seangoedecke.com › what-is-chatgpt",
+      "favicon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FJcThTJJF3WHF5wgOiTRNUA.png",
+      "date": "May 24, 2025",
+      "snippet": "An AI model is the thing you're talking to when you talk to ChatGPT. Like a human, it takes as an input some text (for instance, the message you send it), and ...",
+      "snippet_highlighted_words": [
+        "An AI model is the thing you're talking to when you talk to ChatGPT"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "An AI model is the thing you're talking to when you talk to ChatGPT. Like a human, it takes as an input some text (for instance, the message you send it), and ...",
+          "source_info_link": "https://www.seangoedecke.com/what-is-chatgpt/",
+          "icon": "https://serpapi.com/searches/698cd45c14537b9b804826b2/images/zD5ILJBb2hJKn1i7mC82FPOkcpJIIXZGQK_CUc9tdi2cxgeYR12air0qaMqz-qpG.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.seangoedecke.com/what-is-chatgpt/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.seangoedecke.com%2Fwhat-is-chatgpt%2F",
+      "source": "Sean Goedecke"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Ruben Circelli",
+      "author_description": "Consumer tech writer",
+      "source": "PCMag",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7xTN-w3FB01IY7C6k542og66dJBCHvSdJNM63GldvcA1YPGF_jd2bO9GN4A&usqp=CAI&s"
+      ],
+      "title": "ChatGPT Review: Still a Standout, But No Longer the Leader",
+      "link": "https://www.pcmag.com/reviews/chatgpt",
+      "date": "5 days ago"
+    },
+    {
+      "author": "Varun Mayya",
+      "author_description": "AI developer & investor",
+      "source": "YouTube",
+      "duration": "11:38",
+      "extensions": [
+        "48.9K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/Q3H4PE7-b3E/hqdefault.jpg"
+      ],
+      "title": "Here's How You Can Use ChatGPT To Get Smarter",
+      "link": "https://www.youtube.com/watch?v=Q3H4PE7-b3E",
+      "date": "2 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTUlola8PujkHkbcZEqe57jnAb7lc0jhlRYYg"
+    },
+    {
+      "author": "Mr. Harsh",
+      "source": "Medium",
+      "extensions": [
+        "50+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpQP59u96deEtivHma7RCtpbH_lPARmcSZ_KA3nsK4M5gtZJ6OxdjpiG2cKA&usqp=CAI&s"
+      ],
+      "title": "Do You Know this About ChatGPT?",
+      "link": "https://medium.com/coinmonks/do-you-know-this-about-chatgpt-2b216fb66c63",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Angela Collier",
+      "author_description": "Theoretical physicist",
+      "source": "YouTube",
+      "duration": "27:49",
+      "extensions": [
+        "336.3K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/7pqF90rstZQ/hqdefault.jpg"
+      ],
+      "title": "this is what 2 years of chatgpt does to your brain",
+      "link": "https://www.youtube.com/watch?v=7pqF90rstZQ",
+      "date": "2 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT2fUm9YtOV9EHHUlE8B_8YtCQkK-W_X_x4eg"
+    },
+    {
+      "author": "Center for Natural and Artificial Intelligence",
+      "author_description": "AI research center",
+      "source": "YouTube",
+      "duration": "12:58",
+      "extensions": [
+        "120+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/yaIlvdBZu24/hqdefault.jpg"
+      ],
+      "title": "Can AI Ever Think Like Humans? Turing, Gödel, and ChatGPT",
+      "link": "https://www.youtube.com/watch?v=yaIlvdBZu24",
+      "date": "3 days ago"
+    },
+    {
+      "author": "John Robert",
+      "source": "LinkedIn",
+      "extensions": [
+        "10+ reactions "
+      ],
+      "title": "If you’ve ever wondered “How does ChatGPT actually work under the hood?” this one’s for you. Let’s take a walk through the world inside a Transformer, the core technology behind tools like GPT, Claude, Gemini, Midjourney, and more. let’s decode the name:",
+      "link": "https://www.linkedin.com/posts/john-robert-587907103_if-youve-ever-wondered-how-does-chatgpt-activity-7396124963516203009-2Rnc",
+      "date": "Nov 17, 2025"
+    },
+    {
+      "author": "Skill Leap AI",
+      "author_description": "AI tools, models & tips",
+      "source": "YouTube",
+      "duration": "17:51",
+      "extensions": [
+        "43.1K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/I2h9ozrNvyY/hqdefault.jpg"
+      ],
+      "title": "12 Amazing Things ChatGPT Can Do That Most People Don't Know",
+      "link": "https://www.youtube.com/watch?v=I2h9ozrNvyY",
+      "date": "1 month ago"
+    },
+    {
+      "author": "KSR Datavizon",
+      "author_description": "Data visualization solutions provider",
+      "source": "YouTube",
+      "duration": "2:22",
+      "extensions": [
+        "40+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/iYnTdypdrp8/hqdefault.jpg"
+      ],
+      "title": "What's the Real Reason Behind ChatGPT's Success with LLMs?",
+      "link": "https://www.youtube.com/watch?v=iYnTdypdrp8",
+      "date": "3 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSNlyM49D-bf7D4OHlLgl8SEW2ts5_y0iuGAA"
+    },
+    {
+      "author": "Its Aman",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIHwqtDYN1fg47nAtDAz8hW2KvFU0ehhJPQOyjfIn7BmMeQ7aGcE0Uqgllbw&usqp=CAI&s"
+      ],
+      "title": "How ChatGPT and LLMs Actually Work Behind the Scenes | by Its Aman Yadav | Jan, 2026",
+      "link": "https://medium.com/@itsamanyadav/how-chatgpt-and-llms-actually-work-behind-the-scenes-77cd33b285ac",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Python Programmer",
+      "author_description": "Python instructor & former researcher",
+      "source": "YouTube",
+      "duration": "9:55",
+      "extensions": [
+        "42.7K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/KhBsHoiiorM/hqdefault.jpg"
+      ],
+      "title": "AI Is Killing Your Brain",
+      "link": "https://www.youtube.com/watch?v=KhBsHoiiorM",
+      "date": "Dec 7, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTejCf6-69XeSFrJBfFCf698s1sSyAkgB_Qfg"
+    },
+    {
+      "author": "@the.tracee",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCn9gwbe1sTXKJx5r9XhUBADymPdEa4LwOZOG-RzcibGLuGef4A6YkqpBdaQ&usqp=CAI&s"
+      ],
+      "title": "What is ChatGPT: Everything Millennials and Gen-X need to know",
+      "link": "https://medium.com/@adekolatracky18/what-is-chatgpt-everything-millennials-and-gen-x-need-to-know-6c213c5bdaed",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Sandip Banerjee",
+      "author_description": "AI commentator",
+      "source": "YouTube",
+      "duration": "19:23",
+      "extensions": [
+        "470+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/ukUFTIcJ4C0/hqdefault.jpg"
+      ],
+      "title": "How To Use ChatGPT Effectively (PRO Features ONLY Power Users Know)",
+      "link": "https://www.youtube.com/watch?v=ukUFTIcJ4C0",
+      "date": "Nov 25, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "How much does ChatGPT cost",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+much+does+ChatGPT+cost&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+much+does+ChatGPT+cost"
+    },
+    {
+      "block_position": 1,
+      "query": "How does ChatGPT work on iPhone",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+does+ChatGPT+work+on+iPhone&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhlEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work+on+iPhone"
+    },
+    {
+      "block_position": 1,
+      "query": "How does ChatGPT work for photos",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+does+ChatGPT+work+for+photos&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work+for+photos"
+    },
+    {
+      "block_position": 1,
+      "query": "How does ChatGPT work water",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+does+ChatGPT+work+water&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work+water"
+    },
+    {
+      "block_position": 1,
+      "query": "How does chatgpt work reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+does+chatgpt+work+reddit&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+chatgpt+work+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "How Does ChatGPT work for interior design",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+Does+ChatGPT+work+for+interior+design&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhXEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+Does+ChatGPT+work+for+interior+design"
+    },
+    {
+      "block_position": 1,
+      "query": "How does ChatGPT work Wikipedia",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+does+ChatGPT+work+Wikipedia&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhWEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work+Wikipedia"
+    },
+    {
+      "block_position": 1,
+      "query": "How does chatgpt work 2022",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=How+does+chatgpt+work+2022&sa=X&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+chatgpt+work+2022"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Many of y’all clearly don’t know how ChatGPT works",
+      "link": "https://www.reddit.com/r/singularity/comments/13y4wf2/many_of_yall_clearly_dont_know_how_chatgpt_works/",
+      "date": "2 years ago",
+      "extensions": [
+        "r/singularity",
+        "40+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "No, you have no idea how ChatGPT works. In fact no one knows how ChatGPT works because the internal algorithms deep learning models devise are ...",
+          "link": "https://www.reddit.com/r/singularity/comments/13y4wf2/many_of_yall_clearly_dont_know_how_chatgpt_works/"
+        }
+      ]
+    },
+    {
+      "title": "How does Chat-GPT work exactly? - ChatGPT",
+      "link": "https://community.openai.com/t/how-does-chat-gpt-work-exactly/1032889",
+      "date": "1 year ago",
+      "source": "OpenAI Developer Community",
+      "answers": [
+        {
+          "snippet": "ChatGPT is built on a machine learning model called a transformer neural network, specifically designed for natural language processing tasks.",
+          "link": "https://community.openai.com/t/how-does-chat-gpt-work-exactly/1032889"
+        }
+      ]
+    },
+    {
+      "title": "What is chat GPT? How does it work, and how is it useful for us?",
+      "link": "https://www.quora.com/What-is-chat-GPT-How-does-it-work-and-how-is-it-useful-for-us",
+      "date": "3 years ago",
+      "extensions": [
+        "2 answers"
+      ],
+      "source": "Quora",
+      "answers": [
+        {
+          "snippet": "ChatGPT is a natural language processing tool driven by AI technology that allows you ...",
+          "link": "https://www.quora.com/What-is-chat-GPT-How-does-it-work-and-how-is-it-useful-for-us?top_ans=1477743659963439",
+          "extensions": [
+            "Top answer",
+            "4 votes",
+            "2 years ago"
+          ]
+        },
+        {
+          "snippet": "ChatGPT [ https://searchenginekey.com/a-to-z-about-chatgpt-what-is-chatgpt/ ]: ChatGPT is a ...",
+          "link": "https://www.quora.com/What-is-chat-GPT-How-does-it-work-and-how-is-it-useful-for-us?top_ans=1477743631831661",
+          "extensions": [
+            "3 votes",
+            "3 years ago"
+          ]
+        },
+        {
+          "snippet": "ChatGPT is an artificial intelligence (AI)chatbot developed by OpenAI and launched in November ...",
+          "link": "https://www.quora.com/What-is-chat-GPT-How-does-it-work-and-how-is-it-useful-for-us?top_ans=1477743648479603",
+          "extensions": [
+            "3 votes",
+            "2 years ago"
+          ]
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=10&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8NMDegQIdhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=10&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAE",
+      "3": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=20&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAG",
+      "4": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=30&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAI",
+      "5": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=40&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAK",
+      "6": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=50&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAM",
+      "7": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=60&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAO",
+      "8": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=70&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAQ",
+      "9": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=80&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAS",
+      "10": "https://www.google.com/search?q=How+does+ChatGPT+work?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=XtSMabqhBtLw7M8P_fGzuAE&start=90&sa=N&sstk=Af77f_eGbuMTDuS-dj4GWO-agH8EqQZhsUXyFPNdlhmt9Eh_k-FaA8wR7OqApm6Vw0p85pJeErM4glOxKe_WNHZ1P-ZxbkjnjOOylw&ved=2ahUKEwi6yOObktKSAxVSOPsDHf34DBcQ8tMDegQIdhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=How+does+ChatGPT+work%3F&start=90"
+    }
+  }
+}

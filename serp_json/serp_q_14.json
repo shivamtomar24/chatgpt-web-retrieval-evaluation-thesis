@@ -1,0 +1,475 @@
+{
+  "search_metadata": {
+    "id": "698cd3408c8a7e05a8e63eb9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ijH5UlX9wynub96hHbY9Vw/698cd3408c8a7e05a8e63eb9.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ijH5UlX9wynub96hHbY9Vw/698cd3408c8a7e05a8e63eb9.json_with_pixel_position",
+    "created_at": "2026-02-11 19:06:40 UTC",
+    "processed_at": "2026-02-11 19:06:40 UTC",
+    "google_url": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&oq=about+page+of+Mercedes-Benz&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/ijH5UlX9wynub96hHbY9Vw/698cd3408c8a7e05a8e63eb9.html",
+    "total_time_taken": 9.45
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "about page of Mercedes-Benz",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "about page of Mercedes-Benz",
+    "total_results": 94900000,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is the basic information about Mercedes-Benz?",
+      "type": "featured_snippet",
+      "snippet": "Quick Facts Mercedes-Benz was founded in 1926 by Karl Benz, Gottlieb Daimler, Wilhelm Maybach and Emil Jellinek, whose daughter Mercedes is our original namesake. With offices in 93 locations worldwide and a corporate headquarters in Stuttgart, Germany, our global presence continues to grow.",
+      "title": "About Us - Mercedes-Benz USA",
+      "link": "https://www.mbusa.com/en/about-us#:~:text=Quick%20Facts,-For%20nearly%20a&text=Mercedes%2DBenz%20was%20founded%20in,Mercedes%20is%20our%20original%20namesake.&text=With%20offices%20in%2093%20locations,global%20presence%20continues%20to%20grow.",
+      "displayed_link": "https://www.mbusa.com › about-us",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpDnuk6M94P6xLge2F6-gEWgI837vvuk8UGNU2ZD2XNQ&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgYmFzaWMgaW5mb3JtYXRpb24gYWJvdXQgTWVyY2VkZXMtQmVuej8iLCJsayI6IkdpVmlZWE5wWXlCcGJtWnZjbTFoZEdsdmJpQmhZbTkxZENCdFpYSmpaV1JsY3lCaVpXNTYiLCJicyI6ImMtTks0RElLejBnc1VjZ3NWaWpKU0ZWSVNpek9URmJJekV2TEw4cE5MTW5NejFOSVRNb3ZMVkh3VFMxS1RrMUpMZFoxU3MycnNwYzRabVNrTHFXS1MzRXVWTEZDRWxBeGx4T1hva2QtdVVKdWFYSUd5SlpFQlNNREkxTjBBXzk0R1VsSlNhQm9oS2dyS01wTVR1Vnk0RklHdXpLeEtGV2hPRDgzVlNFdE1ibWtHTTF0OWhJZnFvekVwRVNRNVdBbWN2bEJURkF2VmlndVNFM09UTXpCN3JFenprWXFVa3JsMkZTaU9FNkFFUUEiLCJpZCI6ImZjX1NOT01hYkNVTGJpTXNlTVA4dExMNFFZXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgYmFzaWMgaW5mb3JtYXRpb24gYWJvdXQgTWVyY2VkZXMtQmVuej8iLCJsayI6IkdpVmlZWE5wWXlCcGJtWnZjbTFoZEdsdmJpQmhZbTkxZENCdFpYSmpaV1JsY3lCaVpXNTYiLCJicyI6ImMtTks0RElLejBnc1VjZ3NWaWpKU0ZWSVNpek9URmJJekV2TEw4cE5MTW5NejFOSVRNb3ZMVkh3VFMxS1RrMUpMZFoxU3MycnNwYzRabVNrTHFXS1MzRXVWTEZDRWxBeGx4T1hva2QtdVVKdWFYSUd5SlpFQlNNREkxTjBBXzk0R1VsSlNhQm9oS2dyS01wTVR1Vnk0RklHdXpLeEtGV2hPRDgzVlNFdE1ibWtHTTF0OWhJZnFvekVwRVNRNVdBbWN2bEJURkF2VmlndVNFM09UTXpCN3JFenprWXFVa3JsMkZTaU9FNkFFUUEiLCJpZCI6ImZjX1NOT01hYkNVTGJpTXNlTVA4dExMNFFZXzEifQ%3D%3D"
+    },
+    {
+      "question": "How much is a 2025 Mercedes-Benz?",
+      "type": "featured_snippet",
+      "snippet": "2025 Mercedes-Benz C-Class Sedan: Starting at $48,450 MSRP* 2025 Mercedes-Benz E-Class Sedan: Starting at $62,450 MSRP* 2025 Mercedes-Benz S-Class Sedan: Starting at $117,750 MSRP* 2025 Mercedes-Maybach S-Class Sedan: Starting at $203,500 MSRP*",
+      "title": "2025 Mercedes-Benz Prices by Model",
+      "link": "https://www.mbofhenderson.com/2025-mercedes-benz-prices-by-model/#:~:text=2025%20Mercedes%2DBenz%20C%2DClass,Sedan%3A%20Starting%20at%20%24203%2C500%20MSRP*",
+      "displayed_link": "https://www.mbofhenderson.com › 2025-mercedes-benz...",
+      "source_logo": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/ptUhTY_6B3MTehHGZ2GQ9UXXx4CU_lWRQvdvecemUow.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggaXMgYSAyMDI1IE1lcmNlZGVzLUJlbno/IiwibGsiOiJHaGh0WlhKalpXUmxjeUJpWlc1NklESXdNalVnY0hKcFkyVSIsImJzIjoiYy1OSzRESUt6MGdzVWNnc1ZpakpTRlZJU2l6T1RGYkl6RXZMTDhwTkxNbk16MU5JVE1vdkxWSHdUUzFLVGsxSkxkWjFTczJyc3BjNFptU2tMcVdLUzNFdVZMRkNFbEF4bHhPWG9rZC11VUp1YVhJR3lKWkVCU01ESTFOMEFfOTRHVWxKU2FCb2hLZ3JLTXBNVHVWeTRGSUd1ekt4S0ZXaE9EODNWU0V0TWJta0dNMXQ5aElmcW96RXBFU1E1V0FtY3ZsQlRGQXZWaWd1U0UzT1RNekI3ckV6emtZcVVrcmwyRlNpT0U2QUVRQSIsImlkIjoiZmNfU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggaXMgYSAyMDI1IE1lcmNlZGVzLUJlbno%2FIiwibGsiOiJHaGh0WlhKalpXUmxjeUJpWlc1NklESXdNalVnY0hKcFkyVSIsImJzIjoiYy1OSzRESUt6MGdzVWNnc1ZpakpTRlZJU2l6T1RGYkl6RXZMTDhwTkxNbk16MU5JVE1vdkxWSHdUUzFLVGsxSkxkWjFTczJyc3BjNFptU2tMcVdLUzNFdVZMRkNFbEF4bHhPWG9rZC11VUp1YVhJR3lKWkVCU01ESTFOMEFfOTRHVWxKU2FCb2hLZ3JLTXBNVHVWeTRGSUd1ekt4S0ZXaE9EODNWU0V0TWJta0dNMXQ5aElmcW96RXBFU1E1V0FtY3ZsQlRGQXZWaWd1U0UzT1RNekI3ckV6emtZcVVrcmwyRlNpT0U2QUVRQSIsImlkIjoiZmNfU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVlfMSJ9"
+    },
+    {
+      "question": "What are some facts about Mercedes?",
+      "type": "featured_snippet",
+      "snippet": "Mercedes was the 1st company to patent the automobile in 1885. Mercedes was light years ahead of the competition and produced the first hybrid car, gasoline and electric, in 1906. This was subsequently dropped in favour of entirely gasoline-fossil fuel-powered vehicles.",
+      "title": "10 Fun facts about Mercedes-Benz: You did not know. - Total Loss Gap",
+      "link": "https://totallossgap.co.uk/10-fun-facts-about-mercedes-benz-you-did-not-know/969#:~:text=Mercedes%20was%20the%201st%20company,%2Dfossil%20fuel%2Dpowered%20vehicles.",
+      "displayed_link": "https://totallossgap.co.uk › 10-fun-facts-about-mercedes-...",
+      "source_logo": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/ptUhTY_6B3MTehHGZ2GQ9S3i2znWp2TxXeo1WlPiKE8.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgc29tZSBmYWN0cyBhYm91dCBNZXJjZWRlcz8iLCJsayI6IkdoUm1ZV04wY3lCaFltOTFkQ0J0WlhKalpXUmxjdyIsImJzIjoiYy1OSzRESUt6MGdzVWNnc1ZpakpTRlZJU2l6T1RGYkl6RXZMTDhwTkxNbk16MU5JVE1vdkxWSHdUUzFLVGsxSkxkWjFTczJyc3BjNFptU2tMcVdLUzNFdVZMRkNFbEF4bHhPWG9rZC11VUp1YVhJR3lKWkVCU01ESTFOMEFfOTRHVWxKU2FCb2hLZ3JLTXBNVHVWeTRGSUd1ekt4S0ZXaE9EODNWU0V0TWJta0dNMXQ5aElmcW96RXBFU1E1V0FtY3ZsQlRGQXZWaWd1U0UzT1RNekI3ckV6emtZcVVrcmwyRlNpT0U2QUVRQSIsImlkIjoiZmNfU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgc29tZSBmYWN0cyBhYm91dCBNZXJjZWRlcz8iLCJsayI6IkdoUm1ZV04wY3lCaFltOTFkQ0J0WlhKalpXUmxjdyIsImJzIjoiYy1OSzRESUt6MGdzVWNnc1ZpakpTRlZJU2l6T1RGYkl6RXZMTDhwTkxNbk16MU5JVE1vdkxWSHdUUzFLVGsxSkxkWjFTczJyc3BjNFptU2tMcVdLUzNFdVZMRkNFbEF4bHhPWG9rZC11VUp1YVhJR3lKWkVCU01ESTFOMEFfOTRHVWxKU2FCb2hLZ3JLTXBNVHVWeTRGSUd1ekt4S0ZXaE9EODNWU0V0TWJta0dNMXQ5aElmcW96RXBFU1E1V0FtY3ZsQlRGQXZWaWd1U0UzT1RNekI3ckV6emtZcVVrcmwyRlNpT0U2QUVRQSIsImlkIjoiZmNfU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVlfMSJ9"
+    },
+    {
+      "question": "What's special about Mercedes-Benz?",
+      "type": "featured_snippet",
+      "snippet": "Mercedes-Benz has built a reputation as one of the world's premier luxury automakers, consistently delivering vehicles that blend cutting-edge technology, exceptional performance, and timeless design.",
+      "title": "5 Mercedes-Benz Models That Defined Automotive Excellence",
+      "date": "Aug 18, 2025",
+      "link": "https://www.mbgilbert.com/five-mercedes-benz-models-that-defined-automotive-excellence/#:~:text=Mercedes%2DBenz%20has%20built%20a,exceptional%20performance%2C%20and%20timeless%20design.",
+      "displayed_link": "https://www.mbgilbert.com › five-mercedes-benz-models...",
+      "source_logo": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/ptUhTY_6B3MTehHGZ2GQ9SB0cuK3xPuNLA1V5m4xL3c.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiV2hhdCdzIHNwZWNpYWwgYWJvdXQgTWVyY2VkZXMtQmVuej8iLCJsayI6IkdpSjNhR0YwSjNNZ2MzQmxZMmxoYkNCaFltOTFkQ0J0WlhKalpXUmxjeUJpWlc1NiIsImJzIjoiYy1OSzRESUt6MGdzVWNnc1ZpakpTRlZJU2l6T1RGYkl6RXZMTDhwTkxNbk16MU5JVE1vdkxWSHdUUzFLVGsxSkxkWjFTczJyc3BjNFptU2tMcVdLUzNFdVZMRkNFbEF4bHhPWG9rZC11VUp1YVhJR3lKWkVCU01ESTFOMEFfOTRHVWxKU2FCb2hLZ3JLTXBNVHVWeTRGSUd1ekt4S0ZXaE9EODNWU0V0TWJta0dNMXQ5aElmcW96RXBFU1E1V0FtY3ZsQlRGQXZWaWd1U0UzT1RNekI3ckV6emtZcVVrcmwyRlNpT0U2QUVRQSIsImlkIjoiZmNfU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFgyOWxWVWhIY0ZCTVNEY3dMWFptWVZWWFIxbFVhMnhvYURZME5taDNaamR5UWxsbmNEUlJVMjUzZGxOQ2IzWlVZaTFDYUZSSU56SXdaRTVsZFUweVNXMUJjVzAyYkVkbVZtUkRiVU5hTFVGSlFWYzFiRlZSTUdKQlFSSVhVMDVQVFdGaVExVk1ZbWxOYzJWTlVEaDBURXcwVVZrYUlrRktTMHhHYlV4VVF6SldjbE5QTUVzM1ZUTlFUa1pyYkhGMGVYZE9iSFJCZFZFIiwiZmN2IjoiMyIsImVpIjoiU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVkiLCJxYyI6IkNodGhZbTkxZENCd1lXZGxJRzltSUcxbGNtTmxaR1Z6SUdKbGJub1FBSDMweTFZXyIsInF1ZXN0aW9uIjoiV2hhdCdzIHNwZWNpYWwgYWJvdXQgTWVyY2VkZXMtQmVuej8iLCJsayI6IkdpSjNhR0YwSjNNZ2MzQmxZMmxoYkNCaFltOTFkQ0J0WlhKalpXUmxjeUJpWlc1NiIsImJzIjoiYy1OSzRESUt6MGdzVWNnc1ZpakpTRlZJU2l6T1RGYkl6RXZMTDhwTkxNbk16MU5JVE1vdkxWSHdUUzFLVGsxSkxkWjFTczJyc3BjNFptU2tMcVdLUzNFdVZMRkNFbEF4bHhPWG9rZC11VUp1YVhJR3lKWkVCU01ESTFOMEFfOTRHVWxKU2FCb2hLZ3JLTXBNVHVWeTRGSUd1ekt4S0ZXaE9EODNWU0V0TWJta0dNMXQ5aElmcW96RXBFU1E1V0FtY3ZsQlRGQXZWaWd1U0UzT1RNekI3ckV6emtZcVVrcmwyRlNpT0U2QUVRQSIsImlkIjoiZmNfU05PTWFiQ1VMYmlNc2VNUDh0TEw0UVlfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "About Us",
+      "link": "https://www.mbusa.com/en/about-us",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.mbusa.com/en/about-us&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECBYQAQ",
+      "displayed_link": "https://www.mbusa.com › about-us",
+      "snippet": "Mercedes-Benz was founded in 1926 by Karl Benz, Gottlieb Daimler, Wilhelm Maybach and Emil Jellinek, whose daughter Mercedes is our original namesake.",
+      "snippet_highlighted_words": [
+        "Mercedes-Benz was founded in 1926"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Mercedes-Benz was founded in 1926 by Karl Benz, Gottlieb Daimler, Wilhelm Maybach and Emil Jellinek, whose daughter Mercedes is our original namesake.",
+          "source_info_link": "https://www.mbusa.com/en/about-us"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mbusa.com/en/about-us&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mbusa.com%2Fen%2Fabout-us",
+      "source": "Mercedes-Benz USA"
+    },
+    {
+      "position": 2,
+      "title": "Mercedes-Benz Group: Home",
+      "link": "https://group.mercedes-benz.com/en/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://group.mercedes-benz.com/en/&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECBsQAQ",
+      "displayed_link": "https://group.mercedes-benz.com › ...",
+      "thumbnail": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52LjJuIT3HyjMe77kbF632Qg.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52FIBED2Yq25k1LoxBoTsOqw.png",
+      "snippet": "With our brands Mercedes-Benz, Mercedes-AMG and Mercedes-Maybach we are one of the leading global suppliers of high-end passenger cars and premium vans.",
+      "snippet_highlighted_words": [
+        "one of the leading global suppliers of high-end passenger cars and premium vans"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "With our brands Mercedes-Benz, Mercedes-AMG and Mercedes-Maybach we are one of the leading global suppliers of high-end passenger cars and premium vans.",
+          "source_info_link": "https://group.mercedes-benz.com/en/",
+          "icon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52KGtUHjFb1KaXchR-cw-ZYO1jETWFSPjq_cGCr1KjGtI.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://group.mercedes-benz.com/en/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgroup.mercedes-benz.com%2Fen%2F",
+      "source": "Mercedes-Benz"
+    },
+    {
+      "position": 3,
+      "title": "Mercedes-Benz USA: Luxury Cars",
+      "link": "https://www.mbusa.com/en/home",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.mbusa.com/en/home&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECBcQAQ",
+      "displayed_link": "https://www.mbusa.com › ...",
+      "thumbnail": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52LFnxj1vD0y3oZIOwfPgXKw.jpeg",
+      "snippet": "Mercedes-Benz combines luxury with performance across the full line of models including luxury sedans, SUVs, coupes, roadsters, convertibles & more.",
+      "snippet_highlighted_words": [
+        "Mercedes-Benz combines luxury with performance"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Mercedes-Benz combines luxury with performance across the full line of models including luxury sedans, SUVs, coupes, roadsters, convertibles & more.",
+          "source_info_link": "https://www.mbusa.com/en/home"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mbusa.com/en/home&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mbusa.com%2Fen%2Fhome",
+      "source": "Mercedes-Benz USA"
+    },
+    {
+      "position": 4,
+      "title": "Mercedes-Benz Brand Experience",
+      "link": "https://www.mercedes-benz.com/en/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.mercedes-benz.com/en/&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECBgQAQ",
+      "displayed_link": "https://www.mercedes-benz.com › ...",
+      "thumbnail": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52Kie0vRqRwOHJFYHnDHlSVI.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52Py4rqMkTlBvT6yD3KdQ36w.png",
+      "snippet": "Innovative concepts, exceptional collaborations, background stories. Be inspired.",
+      "about_this_result": {
+        "source": {
+          "description": "Innovative concepts, exceptional collaborations, background stories. Be inspired.",
+          "source_info_link": "https://www.mercedes-benz.com/en/",
+          "icon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52PCT-7E-kU_vEBZiLi-99McrSp26XBDyZ9TpVVAXKPRj.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mercedes-benz.com/en/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mercedes-benz.com%2Fen%2F",
+      "source": "Mercedes-Benz"
+    },
+    {
+      "position": 5,
+      "title": "Mercedes-Benz (@MercedesBenz)",
+      "link": "https://www.facebook.com/MercedesBenz/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.facebook.com/MercedesBenz/&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECBkQAQ",
+      "displayed_link": "23.3M+ followers",
+      "thumbnail": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52Bvd1z4Vn93sUjqIIY26NoU.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52HA156qE-VXcfiS-VGkQfEE.png",
+      "snippet": "Introducing the all-new electric Mercedes-Benz GLC. ✨ Glowing lines, comfort you can sink into, and tech that works in sync with your instincts.",
+      "snippet_highlighted_words": [
+        "Introducing the all-new electric Mercedes-Benz GLC"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Introducing the all-new electric Mercedes-Benz GLC. ✨ Glowing lines, comfort you can sink into, and tech that works in sync with your instincts.",
+          "source_info_link": "https://www.facebook.com/MercedesBenz/",
+          "icon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52IkC-KfFjwLZwTM_3N2a_3a2FzwGAnPk2AnvamNIZ-4Y.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.facebook.com/MercedesBenz/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.facebook.com%2FMercedesBenz%2F",
+      "source": "Facebook · Mercedes-Benz"
+    },
+    {
+      "position": 6,
+      "title": "All Vehicles",
+      "link": "https://www.mbusa.com/en/all-vehicles",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.mbusa.com/en/all-vehicles&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECBUQAQ",
+      "displayed_link": "https://www.mbusa.com › all-vehicles",
+      "snippet": "View the entire line of Mercedes-Benz luxury sedans, coupes, SUVs, and sports cars organized by class and style. Discover our award-winning luxury vehicles.",
+      "snippet_highlighted_words": [
+        "Mercedes-Benz luxury sedans, coupes, SUVs, and sports cars"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "View the entire line of Mercedes-Benz luxury sedans, coupes, SUVs, and sports cars organized by class and style. Discover our award-winning luxury vehicles.",
+          "source_info_link": "https://www.mbusa.com/en/all-vehicles"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mbusa.com/en/all-vehicles&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mbusa.com%2Fen%2Fall-vehicles",
+      "source": "Mercedes-Benz USA"
+    },
+    {
+      "position": 7,
+      "title": "Mercedes-Benz Group",
+      "link": "https://en.wikipedia.org/wiki/Mercedes-Benz_Group",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Mercedes-Benz_Group&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECFQQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Mercedes-Benz_Group",
+      "thumbnail": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52Bhxgw8iEsPs3rla1nXXQZE.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52IZ0z6Fwua6xKdVXdTUEajk.png",
+      "snippet": "Mercedes-Benz Group AG is a German multinational automotive company headquartered in Stuttgart, Baden-Württemberg, Germany. It is one of the world's leading ...",
+      "snippet_highlighted_words": [
+        "is a German multinational automotive company"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Mercedes-Benz Group AG is a German multinational automotive company headquartered in Stuttgart, Baden-Württemberg, Germany. It is one of the world's leading ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Mercedes-Benz_Group",
+          "icon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52MEBoPndYeBM3JsG-AQ6k2RwvveRblbNj8DHsdoW4ybo.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Mercedes-Benz_Group&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FMercedes-Benz_Group",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 8,
+      "title": "Mercedes-Benz (@mercedesbenz)",
+      "link": "https://www.instagram.com/mercedesbenz/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/mercedesbenz/%3Fhl%3Den&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECFUQAQ",
+      "displayed_link": "39.4M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52EuWdFkMb4J6KqkHbZtPZQY.png",
+      "snippet": "Celebrating 140 years of innovation & iconic design. This is the official Mercedes-Benz account. Share with #MBfanphoto ...",
+      "snippet_highlighted_words": [
+        "Celebrating 140 years of innovation & iconic design"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Celebrating 140 years of innovation & iconic design. This is the official Mercedes-Benz account. Share with #MBfanphoto ...",
+          "source_info_link": "https://www.instagram.com/mercedesbenz/?hl=en",
+          "icon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52HsVcABcjzGXVoZsTVL0mIITK5dMEpzgd8XyDU6e_ZTX.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/mercedesbenz/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fmercedesbenz%2F%3Fhl%3Den",
+      "source": "Instagram · mercedesbenz"
+    },
+    {
+      "position": 9,
+      "title": "Mercedes-Benz Group > Company",
+      "link": "https://group.mercedes-benz.com/company/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://group.mercedes-benz.com/company/&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECFEQAQ",
+      "displayed_link": "https://group.mercedes-benz.com › company",
+      "thumbnail": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52BPzQwy2HRDGIrVjMNzee-k.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52BTyVd_k_KO9yo8FEk22Rbk.png",
+      "snippet": "The Mercedes-Benz Group AG (former Daimler AG) is one of the world's most successful automotive companies. With Mercedes-Benz AG, the Group offers a wide range ...",
+      "snippet_highlighted_words": [
+        "one of the world's most successful automotive companies"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Mercedes-Benz Group AG (former Daimler AG) is one of the world's most successful automotive companies. With Mercedes-Benz AG, the Group offers a wide range ...",
+          "source_info_link": "https://group.mercedes-benz.com/company/",
+          "icon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52K2ecAs1UO71AC4xp5IhQOL1ZJ9DTAgnJllLOVtogvU2.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://group.mercedes-benz.com/company/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgroup.mercedes-benz.com%2Fcompany%2F",
+      "source": "Mercedes-Benz"
+    },
+    {
+      "position": 10,
+      "title": "Mercedes-Benz USA | Online Newsroom",
+      "link": "https://media.mbusa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://media.mbusa.com/&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQFnoECFMQAQ",
+      "displayed_link": "https://media.mbusa.com",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvVyggvvamWqIb4LEtefRo1KMuU2nteI4VwCIYBQ0au9rEVneLtG4f&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52M_0kXWyDzT6a9MkwjYaTRM.png",
+      "snippet": "Mercedes-Benz Sets Off on an Epic Trans-Continental Journey to Celebrate “140 Years of Innovation” Jan 29, 2026 Since Carl Benz filed the patent for the first ...",
+      "snippet_highlighted_words": [
+        "Mercedes-Benz Sets Off on an Epic Trans-Continental Journey"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Mercedes-Benz Sets Off on an Epic Trans-Continental Journey to Celebrate “140 Years of Innovation” Jan 29, 2026 Since Carl Benz filed the patent for the first ...",
+          "source_info_link": "https://media.mbusa.com/",
+          "icon": "https://serpapi.com/searches/698cd3408c8a7e05a8e63eb9/images/73HEU9W3iNaVH3fDSJs52CLmmeAJCWW9Bmla1JHdix1XzHFNf3F7byqaSPM1ENKZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://media.mbusa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmedia.mbusa.com%2F",
+      "source": "Mercedes-Benz USA"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Mercedes-AMG",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7ACU9kDYSs0_L9bq0x2MNxK6w2910y0FGemKy&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Mercedes-AMG&stick=H4sIAAAAAAAAAOMwVOLUz9U3MM7IKq78xciwgYXhFQs3F0LsFQsXFweIZ2qUW_GKhZOLHcTJNjWASxiaV2bAJSrLk-ESZkbFJnDDDI0qjE3gUkbx2SVwjmWyqcEiVh7f1KLk1JTUYl1HX_dbbJIMS5Vv87f2hCxWquliyGDMcvwo3Xny0_zjexdxiAWk5hfkpCok5hTnKxSnJhYlZyik5Ret4GAEAGoC0jzPAAAA&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQs9oBKAB6BAhPEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Mercedes-AMG&stick=H4sIAAAAAAAAAOMwVOLUz9U3MM7IKq78xciwgYXhFQs3F0LsFQsXFweIZ2qUW_GKhZOLHcTJNjWASxiaV2bAJSrLk-ESZkbFJnDDDI0qjE3gUkbx2SVwjmWyqcEiVh7f1KLk1JTUYl1HX_dbbJIMS5Vv87f2hCxWquliyGDMcvwo3Xny0_zjexdxiAWk5hfkpCok5hTnKxSnJhYlZyik5Ret4GAEAGoC0jzPAAAA"
+        },
+        {
+          "name": "Mercedes-Benz",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfMw-F5ZClaLHU87skElQok8L2g-TNzIj0UQwm&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Mercedes-Benz&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDXKrfjFyLCBheEVCzcXJ0jIOCOruPIVCxcXXMErFk4udhAn29QALmFoXpkBl6gsT4ZLmBkVm8ANMzSqMDaBSxnFZ5fAOZbJpgaLWHl9U4uSU1NSi3WdUvOqbrFJMixVvs3f2hOyWKmmiyGDMcvxo3TnyU_zj-9dxCEWkJpfkJOqkJhTnK9QnJpYlJyhkJZftIKDEQDe57v9zwAAAA&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQs9oBKAB6BAhPEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Mercedes-Benz&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDXKrfjFyLCBheEVCzcXJ0jIOCOruPIVCxcXXMErFk4udhAn29QALmFoXpkBl6gsT4ZLmBkVm8ANMzSqMDaBSxnFZ5fAOZbJpgaLWHl9U4uSU1NSi3WdUvOqbrFJMixVvs3f2hOyWKmmiyGDMcvxo3TnyU_zj-9dxCEWkJpfkJOqkJhTnK9QnJpYlJyhkJZftIKDEQDe57v9zwAAAA"
+        },
+        {
+          "name": "Audi",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFWFEjZJAgbZIwQh6rqcYtNB2F8uKEeORdU-ig&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Audi&stick=H4sIAAAAAAAAAOMwVGLXz9U3yDY1-MXIsIGF4RULNxcnSMQ4I6u48hULFxcHiGdqlFvxioWTC6YYLmFoXpkBl6gsT4ZLmBkVm8ANMzSqMDaBSxnFZ5fAOZbJpgaLWFkcS1Myb7FJMixVvs3f2hOyWKmmiyGDMcvxo3TnyU_zj-9dxCEWkJpfkJOqkJhTnK9QnJpYlJyhkJZftIKDEQD72CNexQAAAA&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQs9oBKAB6BAhPEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Audi&stick=H4sIAAAAAAAAAOMwVGLXz9U3yDY1-MXIsIGF4RULNxcnSMQ4I6u48hULFxcHiGdqlFvxioWTC6YYLmFoXpkBl6gsT4ZLmBkVm8ANMzSqMDaBSxnFZ5fAOZbJpgaLWFkcS1Myb7FJMixVvs3f2hOyWKmmiyGDMcvxo3TnyU_zj-9dxCEWkJpfkJOqkJhTnK9QnJpYlJyhkJZftIKDEQD72CNexQAAAA"
+        },
+        {
+          "name": "Bayerische Motoren Werke AG",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJCzIhcCGN8a3sXcfyINct_Rm-R2I1-lLTSdg&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=BMW&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDSvzPjFyLCBheEVCzcXJ0jIOCOruPIVCxcXWIGpUW7FKxZOLnYQJ9vUAC4B0gmXqCxPhkuYGRWbwA0zNKowNoFLGcVnl8A5lsmmBotYmZ18w2-xSTIsVb7N39oTslipposhgzHL8aN058lP84_vXcQhFpCaX5CTqpCYU5yvUJyaWJScoZCWX7SCgxEAQ838gsUAAAA&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQs9oBKAB6BAhPEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=BMW&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDSvzPjFyLCBheEVCzcXJ0jIOCOruPIVCxcXWIGpUW7FKxZOLnYQJ9vUAC4B0gmXqCxPhkuYGRWbwA0zNKowNoFLGcVnl8A5lsmmBotYmZ18w2-xSTIsVb7N39oTslipposhgzHL8aN058lP84_vXcQhFpCaX5CTqpCYU5yvUJyaWJScoZCWX7SCgxEAQ838gsUAAAA"
+        },
+        {
+          "name": "Aston Martin",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnf-UWeFeSnMe5NQSR4p5feKhTvp7QaN_DjumJ&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Aston+Martin&stick=H4sIAAAAAAAAAOMwVGLXz9U3qCxP_sXIsIGF4RULNxcnSMQ4I6u48hULFxcHiGdqlFvxioWTC6w429QALmFoXpkBlwCaApcwMyo2gRtmaFRhbAKXMorPLoFzLJNNDRax8jgWl-TnKfgmFpVk5t1ik2RYqnybv7UnZLFSTRdDBmOW40fpzpOf5h_fu4hDLCA1vyAnVSExpzhfoTg1sSg5QyEtv2gFByMAz3FyM80AAAA&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQs9oBKAB6BAhPEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Aston+Martin&stick=H4sIAAAAAAAAAOMwVGLXz9U3qCxP_sXIsIGF4RULNxcnSMQ4I6u48hULFxcHiGdqlFvxioWTC6w429QALmFoXpkBlwCaApcwMyo2gRtmaFRhbAKXMorPLoFzLJNNDRax8jgWl-TnKfgmFpVk5t1ik2RYqnybv7UnZLFSTRdDBmOW40fpzpOf5h_fu4hDLCA1vyAnVSExpzhfoTg1sSg5QyEtv2gFByMAz3FyM80AAAA"
+        },
+        {
+          "name": "Porsche",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4dCWvF8T19fwCyEegBKIXV0td66vKL22HdHHw&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Porsche&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDMqNvnFyLCBheEVCzcXJ0jIOCOruPIVCxcXWIGpUW7FKxZOLnYQJ9vUAC5haF6ZAZeoLE-GS4CMhBtmaFRhbAKXMorPLoFzLJNNDRaxsgfkFxUnZ6TeYpNkWKp8m7-1J2SxUk0XQwZjluNH6c6Tn-Yf37uIQywgNb8gJ1UhMac4X6E4NbEoOUMhLb9oBQcjAH-3NSbJAAAA&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQs9oBKAB6BAhPECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Porsche&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDMqNvnFyLCBheEVCzcXJ0jIOCOruPIVCxcXWIGpUW7FKxZOLnYQJ9vUAC5haF6ZAZeoLE-GS4CMhBtmaFRhbAKXMorPLoFzLJNNDRaxsgfkFxUnZ6TeYpNkWKp8m7-1J2SxUk0XQwZjluNH6c6Tn-Yf37uIQywgNb8gJ1UhMac4X6E4NbEoOUMhLb9oBQcjAH-3NSbJAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "About page of mercedes benz amg",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=About+page+of+mercedes+benz+amg&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=About+page+of+mercedes+benz+amg"
+    },
+    {
+      "block_position": 1,
+      "query": "Mercedes-Benz owner",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Mercedes-Benz+owner&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhnEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Mercedes-Benz+owner"
+    },
+    {
+      "block_position": 1,
+      "query": "About Mercedes-Benz",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=About+Mercedes-Benz&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=About+Mercedes-Benz"
+    },
+    {
+      "block_position": 1,
+      "query": "When was Mercedes-Benz founded",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=When+was+Mercedes-Benz+founded&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhjEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=When+was+Mercedes-Benz+founded"
+    },
+    {
+      "block_position": 1,
+      "query": "Mercedes-Benz history timeline",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Mercedes-Benz+history+timeline&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhhEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Mercedes-Benz+history+timeline"
+    },
+    {
+      "block_position": 1,
+      "query": "Mercedes Benz information in english",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Mercedes+Benz+information+in+english&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhlEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Mercedes+Benz+information+in+english"
+    },
+    {
+      "block_position": 1,
+      "query": "Mercedes-Benz mission statement",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Mercedes-Benz+mission+statement&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhmEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Mercedes-Benz+mission+statement"
+    },
+    {
+      "block_position": 1,
+      "query": "Mercedes-Benz company profile PDF",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Mercedes-Benz+company+profile+PDF&sa=X&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ1QJ6BAhiEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Mercedes-Benz+company+profile+PDF"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=10&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8NMDegQIBxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=10&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAE",
+      "3": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=20&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAG",
+      "4": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=30&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAI",
+      "5": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=40&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAK",
+      "6": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=50&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAM",
+      "7": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=60&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAO",
+      "8": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=70&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAQ",
+      "9": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=80&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAS",
+      "10": "https://www.google.com/search?q=about+page+of+Mercedes-Benz&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=SNOMabCULbiMseMP8tLL4QY&start=90&sa=N&sstk=Af77f_dN2EBBLhrvSW3YLnQaffJPoIgU7NW5cfvcuDKyaXuhwaQY_-E6qHD3tFceZuuSJHKsXGS342G_LpJcvu8fMSKwQw6sAgwdzg&ved=2ahUKEwiw2MKXkdKSAxU4RmwGHXLpMmwQ8tMDegQIBxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=about+page+of+Mercedes-Benz&start=90"
+    }
+  }
+}

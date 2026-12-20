@@ -1,0 +1,2021 @@
+{
+  "search_metadata": {
+    "id": "698cd3e9d868ddae41ed215a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/4hDiNgtjVjRYDOVTaS4TaQ/698cd3e9d868ddae41ed215a.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/4hDiNgtjVjRYDOVTaS4TaQ/698cd3e9d868ddae41ed215a.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:29 UTC",
+    "processed_at": "2026-02-11 19:09:29 UTC",
+    "google_url": "https://www.google.com/search?q=Buy+Dell+XPS+13&oq=Buy+Dell+XPS+13&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/4hDiNgtjVjRYDOVTaS4TaQ/698cd3e9d868ddae41ed215a.html",
+    "total_time_taken": 1.86
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Buy Dell XPS 13",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Buy Dell XPS 13",
+    "total_results": 10500000,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling",
+    "results_for": "Whiteriver, AZ 85941"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "Dell.com - Official Site | Dell XPS | XPS Built For You",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=xps-product-line",
+      "displayed_link": "https://www.dell.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjBydfkkdKSAxUUBnsHHYIHCD0YACICCAEQABoCdG0&ae=2&co=1&ase=2&gclid=EAIaIQobChMIwcnX5JHSkgMVFAZ7Bx2CBwg9EAAYASAAEgIBgvD_BwE&cid=CAASuwHkaOs7v_edmou6cf8TRg9zDKMhPYqASk2i2IBby7Yv_IesZGf2YgdqhC8XqHCAnzM4KHDlfZI2hs5jE4cdCeFMqw52xzHaqbbDpjXBkzNPDhmu_ZS4j5cKVwLukqU4Px3cKXZpzK6BslnwvAukgQQKz0WVZk4eWRbP_zeksUqZ666S3FHW9pM6L2PdyngSiG4hjInwscmeCd8U5BLwAjVCCUnaJTaWLJKQxB3o1rv_bBxt3WQnVg1ytu4i&cce=2&category=acrcp_v1_71&sig=AOD64_275SRRrQMDuMelCzv-NV0_Ev0KmQ&q&nis=4&adurl",
+      "description": "Dell Tower Plus Delivers Incredible Performance With Intel Core Ultra! Shop XPS Desktops. Looking for XPS Desktop? Make Room for Every Idea w/ Dell Tower Plus Desktops Today! Exclusions Apply. Up To $800 Off Top Tech. Free Shipping.",
+      "source": "Dell",
+      "sitelinks": [
+        {
+          "title": "Dell Laptop Accessories",
+          "link": "https://www.dell.com/en-us/shop/deals/pc-accessories-deals",
+          "snippets": [
+            "Boost Performance with Essential Add-Ons & Free Shipping"
+          ]
+        },
+        {
+          "title": "Shop Dell Tech Days",
+          "link": "https://www.dell.com/en-us/shop/deals/top-pc-deals",
+          "snippets": [
+            "Explore Top Deals on PCs and More! Up to $800 Off + Free Shipping."
+          ]
+        },
+        {
+          "title": "Dell Monitors Tech Days",
+          "link": "https://www.dell.com/en-us/shop/deals/computer-monitor-deals",
+          "snippets": [
+            "Buy a Dell Laptop or Desktop & Get 30% Off Dell 24\" Monitor (SE2425HM)"
+          ]
+        },
+        {
+          "title": "Dell Gaming PC Tech Days",
+          "link": "https://www.dell.com/en-us/shop/deals/pc-gaming-deals",
+          "snippets": [
+            "Your One-Stop Shop for Gaming Deals Shop and Save Up to $800 Off PCs!"
+          ]
+        }
+      ]
+    }
+  ],
+  "local_map": {
+    "link": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=6tOMaZrAGoXc2roP9vzBmQU&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQtgN6BQiAARAD",
+    "image": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/aww9jak1iXmHilZ5inKCKA.gif"
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "description": "\"Plenty of employees, good stock and prices.\"",
+        "lsig": "AB86z5W5VUdhtWEDfWD2qv1sTnGQ",
+        "links": {
+          "website": "https://www.walmart.com/store/1230-show-low-az/?veh=seo_loc",
+          "directions": "https://www.google.com/maps/dir//Walmart+Supercenter,+5401+S+White+Mountain+Rd,+Show+Low,+AZ+85901/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8728cb0c15ce9f91:0x3aee6590577b2e6c?sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ48ADegQISxAA"
+        },
+        "place_id": "4246443169274343020",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=4246443169274343020&num=10&q=Buy+Dell+XPS+13",
+        "gps_coordinates": {
+          "latitude": 34.200394,
+          "longitude": -110.01557
+        },
+        "title": "Walmart Supercenter",
+        "address": "21.4 mi · Show Low, AZ",
+        "type": "Electronics store",
+        "phone": "(928) 537-3141",
+        "hours": "Open · Closes 11 PM"
+      },
+      {
+        "position": 2,
+        "lsig": "AB86z5X-HPnKJFmV1F1RHVatRvg9",
+        "links": {
+          "website": "https://stores.bestbuy.com/az/tempe/1900-e-rio-salado-pkwy-1002.html/?ref=NS&loc=ns100",
+          "directions": "https://www.google.com/maps/dir//Best+Buy,+1900+E+Rio+Salado+Pkwy+Suite+180,+Tempe,+AZ+85288/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x872b085581aff39b:0x2a366a6a86220f18?sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ48ADegQIURAA"
+        },
+        "place_id": "3041735604084805400",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&ludocid=3041735604084805400&num=10&q=Buy+Dell+XPS+13",
+        "gps_coordinates": {
+          "latitude": 33.43002,
+          "longitude": -111.90432
+        },
+        "title": "Best Buy",
+        "address": "101.2 mi · Tempe, AZ",
+        "type": "Computer store",
+        "phone": "(480) 303-7251",
+        "hours": "Open · Closes 9 PM",
+        "extensions": [
+          "In stock: Dell XPS 13 laptops · Updated today"
+        ]
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&udm=1&lsack=6tOMaZrAGoXc2roP9vzBmQU&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQjGp6BQiGARAB"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Dell XPS 13 (2025): Stunning Design, But Is It Worth It?",
+      "link": "https://www.youtube.com/watch?v=854Fh6P0ZvM",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLhP8C6BVOeoLoEuBG7-XYkT7xk92c9kBHhdr0_JC-1tg_mbi_df9Vg&s",
+      "channel": "Real Hardware Reviews",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Dell XPS 13 Review - The Best Laptop",
+      "link": "https://www.youtube.com/watch?v=rLIbkmma6JM",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFHTe4PwRNbDphF1VkaFt_yfXZ4vOuoaXNoz1_TBux-aqHn4m9vNsxhw&s",
+      "channel": "Thomas Tech",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Dell XPS 13 (9345) Review: What A Beautiful Mess!",
+      "link": "https://www.youtube.com/watch?v=8gs37VXZpTM",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8gQFxu3fJEcrzao1TyLmB41Py4A_cOSpPgOPB_Dlfo8ji-f9a52m1nw&s",
+      "channel": "SoulOfTech",
+      "platform": "YouTube"
+    }
+  ],
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1BHMWdtfVb6TaHNHGCzq3Qk.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1NcWlPLJ4Zk4Qm0OTKSJ8gL_SV8PqdRyrLtIZCWv0yC0.png",
+      "source": "Dell",
+      "title": "Dell XPS 13 Laptop",
+      "rating": 4.0,
+      "reviews": 664,
+      "price": "$999.99",
+      "extracted_price": 999.99,
+      "original_price": "$1,100",
+      "extracted_original_price": 1100,
+      "delivery": "Free delivery by Tue",
+      "extensions": [
+        "9% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTM3NjEzMTY5MDU3NjE0MjA4NjQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTUyNDIxOTYyMTc1NTg0NTExNSIsImltYWdlRG9jaWQiOiIxMjUxNDQ5MjA0MDI3NTg0MzM4MSIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJtaWQiOiI1NzY0NjI4Mjk4NTcxMzIyNjEiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTM3NjEzMTY5MDU3NjE0MjA4NjQiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTUyNDIxOTYyMTc1NTg0NTExNSIsImltYWdlRG9jaWQiOiIxMjUxNDQ5MjA0MDI3NTg0MzM4MSIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJtaWQiOiI1NzY0NjI4Mjk4NTcxMzIyNjEiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1GSw1o87KkzvVoRutWgkt5w.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1L2SPEOUbZL0RaDiMA4bZxcOcrwS4aUzR3XVYv4XKW-x.png",
+      "source": "Dell",
+      "title": "Dell XPS 9350 Core SSD",
+      "rating": 4.0,
+      "reviews": 1000,
+      "price": "$1,199.99",
+      "extracted_price": 1199.99,
+      "original_price": "$1,500",
+      "extracted_original_price": 1500,
+      "delivery": "Free delivery",
+      "extensions": [
+        "20% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU2ODc0NTM1ODYzMDEzNzEzOTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0MDI5Nzk0MzQxMTAzNDc4ODI1IiwiaW1hZ2VEb2NpZCI6IjEyMzI0OTMyMTE3MzQ1NzMwMjc5IiwicmRzIjoiUENfMTMzMDY3ODQzNjU5NTEzNjQyOHxQUk9EX1BDXzEzMzA2Nzg0MzY1OTUxMzY0MjgiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTMzMDY3ODQzNjU5NTEzNjQyOCIsIm1pZCI6IjU3NjQ2MjgyNjMwODk1NTk4MiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTU2ODc0NTM1ODYzMDEzNzEzOTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0MDI5Nzk0MzQxMTAzNDc4ODI1IiwiaW1hZ2VEb2NpZCI6IjEyMzI0OTMyMTE3MzQ1NzMwMjc5IiwicmRzIjoiUENfMTMzMDY3ODQzNjU5NTEzNjQyOHxQUk9EX1BDXzEzMzA2Nzg0MzY1OTUxMzY0MjgiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTMzMDY3ODQzNjU5NTEzNjQyOCIsIm1pZCI6IjU3NjQ2MjgyNjMwODk1NTk4MiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1H8NzdifrSzvWveIpOncvII.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1It3tdkOkmq-dp3s4hWPj4Paspm0kcw8MI8CeH-AGsHr.png",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 9345 13.4\" FHD Screen Laptop - Snapdragon X Plus 8 core - 16GB RAM- 256G SSD Windows 11 - Graphite",
+      "rating": 4.0,
+      "reviews": 664,
+      "price": "$999.00",
+      "extracted_price": 999.0,
+      "original_price": "$1,240",
+      "extracted_original_price": 1240,
+      "extensions": [
+        "19% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNzk4NTczOTM0MDI4Mzk2MTQ3MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc5ODU3MzkzNDAyODM5NjE0NzEiLCJpbWFnZURvY2lkIjoiNDkxODc5ODg2MDY4NTIwNTIxMCIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNzk4NTczOTM0MDI4Mzk2MTQ3MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijc5ODU3MzkzNDAyODM5NjE0NzEiLCJpbWFnZURvY2lkIjoiNDkxODc5ODg2MDY4NTIwNTIxMCIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1HbHMsiDen24vyeC3GCHVOA.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1H4EQgkPqkFeHvAr_U24C3qWJjzsGi8HNki1Od9C3v4I.png",
+      "source": "Walmart - Reliant Cellular",
+      "title": "Dell XPS 9300 13.4 inch SSD",
+      "rating": 4.6,
+      "reviews": 168,
+      "price": "$1,049.97",
+      "extracted_price": 1049.97,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTM5MzU1MzQzMTUyMTcxNzI2OCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE1MDU1NjYyOTA0MDQ1MTUzOTcyIiwiaW1hZ2VEb2NpZCI6IjI1MzM3MzYxMTAwODc4NzM2MjMiLCJyZHMiOiJQQ181NTAxOTczMzU3NzI1MTQwMTg0fFBST0RfUENfNTUwMTk3MzM1NzcyNTE0MDE4NCIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiI1NTAxOTczMzU3NzI1MTQwMTg0IiwibWlkIjoiNTc2NDYyNTExNjg5Mjg2OTY5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTM5MzU1MzQzMTUyMTcxNzI2OCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE1MDU1NjYyOTA0MDQ1MTUzOTcyIiwiaW1hZ2VEb2NpZCI6IjI1MzM3MzYxMTAwODc4NzM2MjMiLCJyZHMiOiJQQ181NTAxOTczMzU3NzI1MTQwMTg0fFBST0RfUENfNTUwMTk3MzM1NzcyNTE0MDE4NCIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiI1NTAxOTczMzU3NzI1MTQwMTg0IiwibWlkIjoiNTc2NDYyNTExNjg5Mjg2OTY5IiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1JgYP3eTVAZ43PldL3EvYHo.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1D-Z9tD9OvbY71olp9VETYAzhw6PsD7Bk3u1-OMeJvWh.png",
+      "source": "bkstr.com",
+      "title": "Dell XPS 9315 Laptop 13.4\" Fhd+ i7-1250U 512gb SSD",
+      "rating": 4.0,
+      "reviews": 2800,
+      "price": "$1,479.00",
+      "extracted_price": 1479.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTE5MTkwMjA4NTA4MjIwMjMxNTMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjA1ODE1NzU3NzMzODg3MzM3NCIsImltYWdlRG9jaWQiOiIxMzM4MTA1MzE2OTgzNTcwMTUxNCIsInJkcyI6IlBDXzE3NjIyOTI4Mzg2NDYxNjMyMjI0fFBST0RfUENfMTc2MjI5MjgzODY0NjE2MzIyMjQiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTc2MjI5MjgzODY0NjE2MzIyMjQiLCJtaWQiOiI1NzY0NjI4MDE2MTU5NzI3NzYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTE5MTkwMjA4NTA4MjIwMjMxNTMiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjA1ODE1NzU3NzMzODg3MzM3NCIsImltYWdlRG9jaWQiOiIxMzM4MTA1MzE2OTgzNTcwMTUxNCIsInJkcyI6IlBDXzE3NjIyOTI4Mzg2NDYxNjMyMjI0fFBST0RfUENfMTc2MjI5MjgzODY0NjE2MzIyMjQiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTc2MjI5MjgzODY0NjE2MzIyMjQiLCJtaWQiOiI1NzY0NjI4MDE2MTU5NzI3NzYiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1BwKcX9h5Y5YePiH_TqyQxk.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1OO_O3IxAzO948fuNuL_YMf0pCVPNAxTzrt6H7g5ruqp.png",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 9345 13.4\" WUXGA 120Hz Laptop - Qualcomm Snapdragon X Elite with 16GB RAM - 512GB SSD - Win 11 - Graphite",
+      "rating": 4.0,
+      "reviews": 664,
+      "price": "$1,099.99",
+      "extracted_price": 1099.99,
+      "original_price": "$1,200",
+      "extracted_original_price": 1200,
+      "extensions": [
+        "8% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNjM3NTkzNTc3ODg0MDEyNTY4OSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjYzNzU5MzU3Nzg4NDAxMjU2ODkiLCJpbWFnZURvY2lkIjoiMTMwOTI3NTIwNjEzNDM5MDA5OTAiLCJyZHMiOiJQQ18xMjE2NDA0MzM5MzcxNzczNzcwN3xQUk9EX1BDXzEyMTY0MDQzMzkzNzE3NzM3NzA3IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNjM3NTkzNTc3ODg0MDEyNTY4OSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjYzNzU5MzU3Nzg4NDAxMjU2ODkiLCJpbWFnZURvY2lkIjoiMTMwOTI3NTIwNjEzNDM5MDA5OTAiLCJyZHMiOiJQQ18xMjE2NDA0MzM5MzcxNzczNzcwN3xQUk9EX1BDXzEyMTY0MDQzMzkzNzE3NzM3NzA3IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1FiZUQfpb2m85iNcCax0coo.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1OB-RlOZpxK8BqSZPQ1fkhFT-MefBzfZdUKM3k-dWyhP.png",
+      "source": "ExcelDisc",
+      "title": "Dell XPS 13 Plus 9320",
+      "rating": 3.8,
+      "reviews": 2100,
+      "price": "$1,540.00",
+      "extracted_price": 1540.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQzMDg4NDYxNDUwODczMDk4OTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0MjA5MzM0MTkyNzM4MDYzNDUiLCJpbWFnZURvY2lkIjoiNzU5ODA2NjExMDQzNzIxMjY0NCIsInJkcyI6IlBDXzg5ODE3Njg4NzIxMDgyODcxNjF8UFJPRF9QQ184OTgxNzY4ODcyMTA4Mjg3MTYxIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6Ijg5ODE3Njg4NzIxMDgyODcxNjEiLCJtaWQiOiI1NzY0NjI1MTA4MDQ4Nzc3MDAiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTQzMDg4NDYxNDUwODczMDk4OTkiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI0MjA5MzM0MTkyNzM4MDYzNDUiLCJpbWFnZURvY2lkIjoiNzU5ODA2NjExMDQzNzIxMjY0NCIsInJkcyI6IlBDXzg5ODE3Njg4NzIxMDgyODcxNjF8UFJPRF9QQ184OTgxNzY4ODcyMTA4Mjg3MTYxIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6Ijg5ODE3Njg4NzIxMDgyODcxNjEiLCJtaWQiOiI1NzY0NjI1MTA4MDQ4Nzc3MDAiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1OTSSW-lgb0Js64PneoKNTc.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1I9OOuwtWE0UHnQyczyssmwapTIqdArL757ceW44NWBu.png",
+      "source": "Cavalier Computers",
+      "title": "Dell XPS 13 2-in-1 Laptop",
+      "rating": 3.9,
+      "reviews": 408,
+      "price": "$2,099.00",
+      "extracted_price": 2099.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTgwNTAzMTAyMDQzNzA1NjY1OCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEzMjQwNjk1NzIzOTEyMjQzNzkzIiwiaW1hZ2VEb2NpZCI6IjE3NDI3NDI1NTgxMTIxNTM2MzU4IiwicmRzIjoiUENfOTUxMzU5MzM1ODY3OTIyNjg0M3xQUk9EX1BDXzk1MTM1OTMzNTg2NzkyMjY4NDMiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiOTUxMzU5MzM1ODY3OTIyNjg0MyIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiOTgwNTAzMTAyMDQzNzA1NjY1OCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEzMjQwNjk1NzIzOTEyMjQzNzkzIiwiaW1hZ2VEb2NpZCI6IjE3NDI3NDI1NTgxMTIxNTM2MzU4IiwicmRzIjoiUENfOTUxMzU5MzM1ODY3OTIyNjg0M3xQUk9EX1BDXzk1MTM1OTMzNTg2NzkyMjY4NDMiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiOTUxMzU5MzM1ODY3OTIyNjg0MyIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1B1WmWGe0jJiRWzaxsBr8pk.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1EYiAZwhQunjT6gEhh8K_hmQouhlCbepbsQlzTh6NEYN.png",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 9345 13.4\" WUXGA 120Hz Laptop - Qualcomm Snapdragon X Plus with 16GB RAM - 512GB SSD - Win 11 - Graphite",
+      "rating": 4.0,
+      "reviews": 664,
+      "price": "$1,099.99",
+      "extracted_price": 1099.99,
+      "original_price": "$1,300",
+      "extracted_original_price": 1300,
+      "extensions": [
+        "15% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTQzMTExOTQwODIwNzM1MzQ3MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE0MzExMTk0MDgyMDczNTM0NzEiLCJpbWFnZURvY2lkIjoiOTQ1MDI2MzMyMzI4NjU3NzIyNyIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTQzMTExOTQwODIwNzM1MzQ3MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE0MzExMTk0MDgyMDczNTM0NzEiLCJpbWFnZURvY2lkIjoiOTQ1MDI2MzMyMzI4NjU3NzIyNyIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1JXPoat398LrRH5NB9_qaPc.webp",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/twNBLmfBOgIKWN15fQAc1AhClf8bLEAy_yb6lBy_lIUzfgtIKYs37vvm5vUpY4lM.png",
+      "source": "Walmart - DemProductSales",
+      "title": "Dell XPS 13 Laptop Intel Core Ultra 7",
+      "rating": 4.3,
+      "reviews": 865,
+      "price": "$2,299.99",
+      "extracted_price": 2299.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzgyNjIwMzc2MjQyOTQzMTgwOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyNjAyNDU4OTk4NDI5MDc4MjM0IiwiaW1hZ2VEb2NpZCI6IjI0Njg0Njg4NzY1OTUwODEyMyIsInJkcyI6IlBDXzE3NjM3NjE2MTk3MjkxMzMwNzg4fFBST0RfUENfMTc2Mzc2MTYxOTcyOTEzMzA3ODgiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTc2Mzc2MTYxOTcyOTEzMzA3ODgiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzgyNjIwMzc2MjQyOTQzMTgwOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEyNjAyNDU4OTk4NDI5MDc4MjM0IiwiaW1hZ2VEb2NpZCI6IjI0Njg0Njg4NzY1OTUwODEyMyIsInJkcyI6IlBDXzE3NjM3NjE2MTk3MjkxMzMwNzg4fFBST0RfUENfMTc2Mzc2MTYxOTcyOTEzMzA3ODgiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiMTc2Mzc2MTYxOTcyOTEzMzA3ODgiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRk8xbdjYVM0WA36wK9CoHUMONPwvMlwtmOpa79x6ifJ4SLifdXiK669Wb0FzlmcMsGu5fzn_ESP5_u2RiWAyvDNsRUEUti96zwDS2XeSr-57fWkKT0oC8",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTvP2LMNxAeI1iIn-mBzeJi2_vH4QIczSjbXlpEzF_ZrL1PrBQnvecHztGkheVlaOOH_g2EhH4-mY1y8pWQh92DxrnFyvGK",
+      "source": "UCLA Store",
+      "title": "13.4-inch Dell XPS 9310 Touch i3 8GB 256GB",
+      "rating": 3.9,
+      "reviews": 5300,
+      "price": "$599.00",
+      "extracted_price": 599.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNTQ3MTMwOTExNDQ4NTEzOTk4NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU0NzEzMDkxMTQ0ODUxMzk5ODYiLCJpbWFnZURvY2lkIjoiMTM3MTgwMDQyMDYxMTk0ODE4OTQiLCJyZHMiOiJQQ18zNzE5MjYxNjUzODA2Mjg5MjA5fFBST0RfUENfMzcxOTI2MTY1MzgwNjI4OTIwOSIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNTQ3MTMwOTExNDQ4NTEzOTk4NiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU0NzEzMDkxMTQ0ODUxMzk5ODYiLCJpbWFnZURvY2lkIjoiMTM3MTgwMDQyMDYxMTk0ODE4OTQiLCJyZHMiOiJQQ18zNzE5MjYxNjUzODA2Mjg5MjA5fFBST0RfUENfMzcxOTI2MTY1MzgwNjI4OTIwOSIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTNaQU4QVvQlnkHj8DRJDLGQ5pIblBUWdCz1afC4sFDIc4vmlnN1E84hc-83o-AwlOsSEAgFvdENYJ6oY7FBV554QsqyBBjWQemL53f9v2G",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQ6dKnXkbfrby2b3NJJe94cuK2s_j_wejcq9KXvmLHYzCUEpp3RR19fkLlVcdgwaHcbHDVh2nPaKhPoG0f13CTSz77AXieb",
+      "source": "ExcelDisc",
+      "title": "Dell XPS 13 9305 13.3\" FHD Intel i7-1165G7",
+      "price": "$1,700.00",
+      "extracted_price": 1700.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzMyMDgwOTEyMzY4NDI0NTQ3MyIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEwMDI0NDEyMTkzNzcwNjIwOTEyIiwiaW1hZ2VEb2NpZCI6IjEyMjc5MDEwMzM3NDIzNzAwNTkyIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IjE2NTkxMjUyNDQwNzM0MTEwMzczIiwibWlkIjoiNTc2NDYyODYxODc4MzY0MjMwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzMyMDgwOTEyMzY4NDI0NTQ3MyIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEwMDI0NDEyMTkzNzcwNjIwOTEyIiwiaW1hZ2VEb2NpZCI6IjEyMjc5MDEwMzM3NDIzNzAwNTkyIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IjE2NTkxMjUyNDQwNzM0MTEwMzczIiwibWlkIjoiNTc2NDYyODYxODc4MzY0MjMwIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRrJ1_tvAupnDD0Sw5s2CZKW1Hp7kf_4CpqVY7s4M_-AQPgLt2nk741RtndUxp7gjUHPP2W1JJz6bTs8ooXDhodnN_2wKAXRLYJgBOiCUmcNmF5uGfka_jv7A",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 9345 13.4\" 3K OLED Touch Laptop - Copilot+ PC - Snapdragon X Elite with 16GB LPDDR5X Memory - 1TB SSD - Win 11Pro - Graphite",
+      "rating": 4.0,
+      "reviews": 664,
+      "price": "$1,399.99",
+      "extracted_price": 1399.99,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTI4NjA0OTQ5NzEyNTQ5MTY5NzEiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjg2MDQ5NDk3MTI1NDkxNjk3MSIsImltYWdlRG9jaWQiOiI1MDc5NDM0Mjg1NzE0MzQ1MjIiLCJyZHMiOiJQQ18xMjE2NDA0MzM5MzcxNzczNzcwN3xQUk9EX1BDXzEyMTY0MDQzMzkzNzE3NzM3NzA3IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTI4NjA0OTQ5NzEyNTQ5MTY5NzEiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjg2MDQ5NDk3MTI1NDkxNjk3MSIsImltYWdlRG9jaWQiOiI1MDc5NDM0Mjg1NzE0MzQ1MjIiLCJyZHMiOiJQQ18xMjE2NDA0MzM5MzcxNzczNzcwN3xQUk9EX1BDXzEyMTY0MDQzMzkzNzE3NzM3NzA3IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTQNuE9zpn1za8pRVMjFaQldW0bLOCxgWgACKkX1IAznZ57EKaJ_AONOtafSLvYYJ1JX7dsOStZQiaXHUqOnemCEDzqN0ekhucGoIxXCaS8LmIqpK2ZQU9w",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSk9vqTmzfl8OFTPcJfqw00VXuoo_NjnUyuPOPwmoP0V7GVNvYkG9qjeY7Wa0GZ0o_dTsTjYAEEeycnu0MbF8OiAtgR-Lp22diIqN9X",
+      "source": "Astringo Rugged",
+      "title": "DELL XPS 13 9310 2-in-1 i7 Quad Core UHD+ Touch",
+      "price": "$1,684.63",
+      "extracted_price": 1684.63,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNzU2ODk4MTQ0NDc2NTA2MDc5IiwiY2F0YWxvZ2lkIjoiIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNzU2ODk4MTQ0NDc2NTA2MDc5IiwiaW1hZ2VEb2NpZCI6IjE0MTEwNzM5MjYwNDM4MDY4MjI0IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNzU2ODk4MTQ0NDc2NTA2MDc5IiwiY2F0YWxvZ2lkIjoiIiwiaGVhZGxpbmVPZmZlckRvY2lkIjoiNzU2ODk4MTQ0NDc2NTA2MDc5IiwiaW1hZ2VEb2NpZCI6IjE0MTEwNzM5MjYwNDM4MDY4MjI0IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQGc4pWb1jIsHbspRRhmDPKWQ0Q2AFKN6mb4xLXWFYE_Nr-V4q716ZqbCsMxyck5iWJmZWFKjlsNTj_fDILb6TtmVpiTiCdx0i7lntL0mc88sKye-ZJQq-6lw",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 13.4” 2K LCD Laptop,Intel Ultra 7 256V,16GB RAM,512GB SSD+1TB Dock Station,Backlit Keyboard,Win 11 - Gray",
+      "price": "$1,579.00",
+      "extracted_price": 1579.0,
+      "original_price": "$2,259",
+      "extracted_original_price": 2259,
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNTQyODY5OTMwNzQ4NzcxOTk1NyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU0Mjg2OTkzMDc0ODc3MTk5NTciLCJpbWFnZURvY2lkIjoiMTQyNjk5MDYxNjcxMzUzMTg4NTQiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNTQyODY5OTMwNzQ4NzcxOTk1NyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU0Mjg2OTkzMDc0ODc3MTk5NTciLCJpbWFnZURvY2lkIjoiMTQyNjk5MDYxNjcxMzUzMTg4NTQiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRF4ocuUso82X6JVfHLhYnHUHWHf-ckCMd36aXa0FrnDyBqKYP9HITfwp6rGcHRqwGzk1Q0GhJzYPXDZURWKxR0YUbLIcvFG_RDKCSg4Ce9qiv_sngfzb--iw",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRdnx70MZYWg6_tGjAMCuyPSrvYarm3BpKZj3UxzFGq_8pxIkG-Scl7HJw-g3RR61uEzSiSMWT8NsPUkC6tNxWsOz3Q3Q",
+      "source": "mystrom.com",
+      "title": "Dell Laptops Xps 13 16gb Dell XPS 13 9315 Laptop, 12th Gen Intel Evo Core i7-1250U,",
+      "price": "$76.96",
+      "extracted_price": 76.96,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTczNTM0NTEzMTQ4NzEyMzA2MzMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzM1MzQ1MTMxNDg3MTIzMDYzMyIsImltYWdlRG9jaWQiOiIxMjg0MjQ2NDU0ODMzOTgxMDc1NiIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTczNTM0NTEzMTQ4NzEyMzA2MzMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNzM1MzQ1MTMxNDg3MTIzMDYzMyIsImltYWdlRG9jaWQiOiIxMjg0MjQ2NDU0ODMzOTgxMDc1NiIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS9ta1GcVYUJGkvuGqTs2sDfEyF6dDqTyKZ6Ix-zk4JqD2kzoQtCljLK5p1gQRUJf8-peoCOdlmEzT12P8TL0_plXHYZROGz2QGkLHTXk-f",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 Laptop - W/ Windows 11 OS & Snapdragon X Elite (12 Core Dual-Core Boost up to 4GHz - 32GB - 1T) - Graphite",
+      "rating": 4.0,
+      "reviews": 664,
+      "price": "$1,599.00",
+      "extracted_price": 1599.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTI5NDU4MTY4MzAxNzAzNzEyNTciLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjk0NTgxNjgzMDE3MDM3MTI1NyIsImltYWdlRG9jaWQiOiIxMDU4NDI1MjQ1MDEwMDI5MTU4NiIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTI5NDU4MTY4MzAxNzAzNzEyNTciLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjk0NTgxNjgzMDE3MDM3MTI1NyIsImltYWdlRG9jaWQiOiIxMDU4NDI1MjQ1MDEwMDI5MTU4NiIsInJkcyI6IlBDXzEyMTY0MDQzMzkzNzE3NzM3NzA3fFBST0RfUENfMTIxNjQwNDMzOTM3MTc3Mzc3MDciLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQXUyKuSF8mb_ZnbOdEedSCtd3x24PlZFCwVPG_9l91bTJxYXePrPcqI6ZucGDEQu4rye_ML6ltmWB6j5ceiO7VNQdQlJDJnG22B0dhNWFLmL1UQirHH_0R",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13.4\" 3K Touchscreen Laptop,Snapdragon X Elite X1E-80-100,16GB RAM,512GB SSD,Fingerprint,Win 11 - Graphite",
+      "price": "$1,499.00",
+      "extracted_price": 1499.0,
+      "original_price": "$2,149",
+      "extracted_original_price": 2149,
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiODczNTUwMzQ0NzU0NTYwNjE0MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijg3MzU1MDM0NDc1NDU2MDYxNDIiLCJpbWFnZURvY2lkIjoiNzE3NjcyMDQwMDI3NjgzNDU0NSIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiODczNTUwMzQ0NzU0NTYwNjE0MiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6Ijg3MzU1MDM0NDc1NDU2MDYxNDIiLCJpbWFnZURvY2lkIjoiNzE3NjcyMDQwMDI3NjgzNDU0NSIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTTNVJQn5yasMW7p6xyi0vU4pRld3U76OXNCx-pq1M6C4qfzMq1NPdj3-4l3cpNaA6-kx_8Am1yIh3Yuzf-j43vkFrulUDjHI-Y6gylKy8MMJ3dX6I094Lz",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 9345 13.4\" WUXGA 120Hz Laptop - Qualcomm Snapdragon X Elite with 32GB Memory - 2TB SSD - Win 11 Pro - Graphite",
+      "rating": 4.0,
+      "reviews": 664,
+      "price": "$1,699.99",
+      "extracted_price": 1699.99,
+      "original_price": "$1,800",
+      "extracted_original_price": 1800,
+      "extensions": [
+        "5% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNTY2MjEwNTI0NDUzMjAxMTAyNiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU2NjIxMDUyNDQ1MzIwMTEwMjYiLCJpbWFnZURvY2lkIjoiMTEwNDQxNjU4MjkyNDQ0MTQzNjUiLCJyZHMiOiJQQ18xMjE2NDA0MzM5MzcxNzczNzcwN3xQUk9EX1BDXzEyMTY0MDQzMzkzNzE3NzM3NzA3IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiNTY2MjEwNTI0NDUzMjAxMTAyNiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjU2NjIxMDUyNDQ1MzIwMTEwMjYiLCJpbWFnZURvY2lkIjoiMTEwNDQxNjU4MjkyNDQ0MTQzNjUiLCJyZHMiOiJQQ18xMjE2NDA0MzM5MzcxNzczNzcwN3xQUk9EX1BDXzEyMTY0MDQzMzkzNzE3NzM3NzA3IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQc-FPyYM66VCd7bkzId_XuFQ4nt_VeZvewM6lIbNuHeSKPejecleSVkXq3skh3HCd80UF85V7td-ZGZkkXl0dZjYBW4cj0WGu6bB6u3SjqrED3rBLxUcFY",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQJsi-n3k9gEVTNAMvED78dLVCepMp_DGEKEZK1myWIZtK79FZOVrg9izaFzTzRDSWEWxzzHr1RPtBZ5IlQs1FxOZxLfoB5e5g",
+      "source": "techrestore.com",
+      "title": "XPS 13 9360",
+      "rating": 4.5,
+      "reviews": 196,
+      "price": "$180.00",
+      "extracted_price": 180.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMjA4MzMyNzk4ODgyNTA5NzIxNCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjIwODMzMjc5ODg4MjUwOTcyMTQiLCJpbWFnZURvY2lkIjoiNDAyMDY3MzQyNjQxNjQ3OTMzNSIsInJkcyI6IlBDXzgwNTIxODk1MDkwMjg1NTcwMHxQUk9EX1BDXzgwNTIxODk1MDkwMjg1NTcwMCIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMjA4MzMyNzk4ODgyNTA5NzIxNCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjIwODMzMjc5ODg4MjUwOTcyMTQiLCJpbWFnZURvY2lkIjoiNDAyMDY3MzQyNjQxNjQ3OTMzNSIsInJkcyI6IlBDXzgwNTIxODk1MDkwMjg1NTcwMHxQUk9EX1BDXzgwNTIxODk1MDkwMjg1NTcwMCIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQjE2jcOJjLBEfFUxcafNJqtHqgZQVrFC38xezioxPoEFuFvUx5UGz2-cXCkg1s3LX8TM7oOUWNM564dcy9au8kvrOEaSNv6APf2frzWpFM_5o_nx8syI6p",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13.4\" 3K Touch Laptop,Snapdragon X Elite X1E-80-100,16GB RAM,512GB SSD+1TB Dock Set,Backlit,Win 11 - Graphite",
+      "price": "$1,529.00",
+      "extracted_price": 1529.0,
+      "original_price": "$2,189",
+      "extracted_original_price": 2189,
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTE5Nzk1NTYxMDEyMDc4MTA4MDMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTk3OTU1NjEwMTIwNzgxMDgwMyIsImltYWdlRG9jaWQiOiI1NDY4Mjk1NjY0NDA5NTk0OTU0IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTE5Nzk1NTYxMDEyMDc4MTA4MDMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMTk3OTU1NjEwMTIwNzgxMDgwMyIsImltYWdlRG9jaWQiOiI1NDY4Mjk1NjY0NDA5NTk0OTU0IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT9_ivj-8o1WDUu8yEzxHdaxFIHRRc8Ksjf___WyAg1Sp9BfN78Docfzv5zw-jx9LO1amJ4NYEi7o0Im1CHVPnJqhAdJWNN-MCUtd3DE-Dp0d9m1-N694un",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13.4\" 3K Touch Laptop,Snapdragon X Elite X1E-80-100,16GB RAM,512GB SSD+1TB Dock Set,Backlit,Win 11 Pro - Graphite",
+      "price": "$1,529.00",
+      "extracted_price": 1529.0,
+      "original_price": "$2,189",
+      "extracted_original_price": 2189,
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTY1NzgwNDQzNTM4NTY0OTg3MyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE2NTc4MDQ0MzUzODU2NDk4NzMiLCJpbWFnZURvY2lkIjoiNzg4MDU2NjIwNTc5ODAzNDA3NyIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTY1NzgwNDQzNTM4NTY0OTg3MyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjE2NTc4MDQ0MzUzODU2NDk4NzMiLCJpbWFnZURvY2lkIjoiNzg4MDU2NjIwNTc5ODAzNDA3NyIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSw0r9CeXPEVQyRYnIv_juhGVVMRp2YoD4T0e4pRltTkKmhBSLIvEnVDWG4QAIQWCqNf2ta4h_i6LSiyJZ3vojrBWV3z5W_WEsx0YAu6_bwoKwoHaUZk0SO",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcS36kEERcb40b89r5mZ9nd4IGkY7mddas1Z8mH0p7DGoh-1ZbqCv0MAooGjOeMwKBZfuwnAweu15e1oLKCpS4ZdIabiapnkKHcgYi1_eXMAWg",
+      "source": "Uvation",
+      "title": "Dell XPS 13 9240 Laptop with 13.4\", InfinityEdge, Intel Arc graphics with Up to 18 hours Battery",
+      "rating": 4.3,
+      "reviews": 865,
+      "price": "$999.99",
+      "extracted_price": 999.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMjYxOTk0MTI2NjE1Mjk2MDg4NSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjI2MTk5NDEyNjYxNTI5NjA4ODUiLCJpbWFnZURvY2lkIjoiMjU4Mjg1MzcwMjQ0NjUxMjc0IiwicmRzIjoiUENfMTc2Mzc2MTYxOTcyOTEzMzA3ODh8UFJPRF9QQ18xNzYzNzYxNjE5NzI5MTMzMDc4OCIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMjYxOTk0MTI2NjE1Mjk2MDg4NSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjI2MTk5NDEyNjYxNTI5NjA4ODUiLCJpbWFnZURvY2lkIjoiMjU4Mjg1MzcwMjQ0NjUxMjc0IiwicmRzIjoiUENfMTc2Mzc2MTYxOTcyOTEzMzA3ODh8UFJPRF9QQ18xNzYzNzYxNjE5NzI5MTMzMDc4OCIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQkvYnyALSdCZvUecjwnQ3NDiYXeeD9LqMTxu9vCgrUeupb-sbFEZymqB4FZGbGz3Wp-66Q4-GB3F3EPa5WHsU2l1upgR6mP-zaeZ0gPx-znhB5zizYBbI3XA",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTT0Tmy1Tfrj2gTx9YogV9JASOlx23rpuvmGNx4Bq5y8RSu8-Z0lLHF-bSjuIKJIIqtvp6tbLoEo8gc01Ho4x7nq1feVYguWCY",
+      "source": "Best Buy",
+      "title": "Dell - XPS 13 13.4” 2K LCD Laptop,Intel Ultra 7 256V,16GB RAM,512GB SSD+1TB Dock Station,Backlit Keyboard,Win 11 Pro - Gray",
+      "price": "$1,599.00",
+      "extracted_price": 1599.0,
+      "original_price": "$2,289",
+      "extracted_original_price": 2289,
+      "extensions": [
+        "30% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMzQxODE0NjE1NTI3OTQ3NDU0MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM0MTgxNDYxNTUyNzk0NzQ1NDEiLCJpbWFnZURvY2lkIjoiNjM5OTM3NzkxNjQ5MDk1ODA4IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMzQxODE0NjE1NTI3OTQ3NDU0MSIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM0MTgxNDYxNTUyNzk0NzQ1NDEiLCJpbWFnZURvY2lkIjoiNjM5OTM3NzkxNjQ5MDk1ODA4IiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSo6z0bVwKXPI9MtVOVqSHG4f1E6YYkwMdVW84eRy67wYvLRjxFOdpueVxpAtxStmtSQQJHav8zW-zoKOwZ7vgDtiY4_y3a_DXa0CRxK25TKrghcPQcUC_k",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQ_56vjrqRElnZb1JfwlFpjZnBwwNzqqscLptMqTxCLX5JkXd7o8J_UkbztVeuyAgKKvrUa4wQv6eRUZuPI2tt42KdIY1ldwcrb6UJp",
+      "source": "mo and joe electronics",
+      "title": "Dell XPS 13 9343 4th/5th Gen",
+      "price": "$399.99",
+      "extracted_price": 399.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTUyNDQxOTUxNjExNDMwMzMxNzYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTI0NDE5NTE2MTE0MzAzMzE3NiIsImltYWdlRG9jaWQiOiIxMzA3MDYwMzUwMjc5MDAzMTUxMCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTUyNDQxOTUxNjExNDMwMzMxNzYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNTI0NDE5NTE2MTE0MzAzMzE3NiIsImltYWdlRG9jaWQiOiIxMzA3MDYwMzUwMjc5MDAzMTUxMCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQl0MUpGg9lG5WeCsVYGsT8A-bAA_9u1_4MzLvR81sUhTgv5MT5RwwHie0RGHKTf257j9XATXOj0Qjw4PLhGhxzLqDe-Rz_yM8lDE2JsMh3aHxIoXrvL0Fh",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSITgrS2qLjWSiKRBAywdJTlJaSseHHU3qsEpoJYVuwE3ru-heix5wgexial-FdGOHQU8Uk0-Gtv0RZMUAiIUtq026ylpvH3g",
+      "source": "Glocalzone",
+      "title": "Dell XPS 13 (9310), 13.4 inch UHD+ Touch Laptop",
+      "price": "$1,850.65",
+      "extracted_price": 1850.65,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMzg0ODExNTIwNDMwNjYyNDQyNiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM4NDgxMTUyMDQzMDY2MjQ0MjYiLCJpbWFnZURvY2lkIjoiMTQ3NDkxMTkwMDc3ODk1NTkwMDMiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMzg0ODExNTIwNDMwNjYyNDQyNiIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM4NDgxMTUyMDQzMDY2MjQ0MjYiLCJpbWFnZURvY2lkIjoiMTQ3NDkxMTkwMDc3ODk1NTkwMDMiLCJyZHMiOiIiLCJxdWVyeSI6IkJ1eStEZWxsK1hQUysxMyIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQA1hQZo_EuK3ufPTbkVP1ozYXgiM2Ak-HJoDUFzhT7MqIspoHF6vs58PLbgYF11POibahhJwJyg24lkudXHhwnfO49fuJcu0RO77XS8xs",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSmi3Axx5j3bDDmI0bx0YDmMm45hiw8Uasg9CjqJsxeLVEP3G8SYlWLj-8loHsg1WL5ayR_0T6hiN1dJnKptCTTDmgbiI8e",
+      "source": "cusnation.com",
+      "title": "12th Generation Dell Xps 13 512gb ️ Dell XPS 9315 Laptop Core i7, 512GB SSD, 16GB RAM",
+      "rating": 4.1,
+      "reviews": 8500,
+      "price": "$78.47",
+      "extracted_price": 78.47,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTIwOTExMjAyNzY3NjUzMzU3NTAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjA5MTEyMDI3Njc2NTMzNTc1MCIsImltYWdlRG9jaWQiOiIxMzcxOTg3Mjc3Mzk4Njg2Nzg5NyIsInJkcyI6IlBDXzg5ODE3Njg4NzIxMDgyODcxNjF8UFJPRF9QQ184OTgxNzY4ODcyMTA4Mjg3MTYxIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTIwOTExMjAyNzY3NjUzMzU3NTAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMjA5MTEyMDI3Njc2NTMzNTc1MCIsImltYWdlRG9jaWQiOiIxMzcxOTg3Mjc3Mzk4Njg2Nzg5NyIsInJkcyI6IlBDXzg5ODE3Njg4NzIxMDgyODcxNjF8UFJPRF9QQ184OTgxNzY4ODcyMTA4Mjg3MTYxIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQcxpYTzIgaYzc3kl2pL7M8POGW-8_sVl5w6Wh1K1rN7L4zo0zEvfr9VzCb6MpkaY3OcENlbZ2xS3TlEMLK1-bbbLZZOWs_Ch_y3AzEIwS_",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSEqbmM0lgib_xF___5FkeBaOqmyxMPJbKXuo9lZJTagvp8x0wg5LFDp01gESvO1MJtyia8IeDOf4TmTLQ86-cixAgYf9g",
+      "source": "Bigwig PC",
+      "title": "Dell XPS 13 7390 2-in-1 l Laptop - Core i5-1035G1, 8GB RAM, 256GB PCIe SSD, 13.4\" FHD Touch",
+      "rating": 3.8,
+      "reviews": 784,
+      "price": "$1,659.00",
+      "extracted_price": 1659.0,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMzk3NDA4NTczNjI0NjkxNjAwMyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM5NzQwODU3MzYyNDY5MTYwMDMiLCJpbWFnZURvY2lkIjoiMTQyMTUyNzM1NTY0MTcxNDIyOTYiLCJyZHMiOiJQQ18xMTY2NjA3NDk4MTQyNzY4NTQ5NHxQUk9EX1BDXzExNjY2MDc0OTgxNDI3Njg1NDk0IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMzk3NDA4NTczNjI0NjkxNjAwMyIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM5NzQwODU3MzYyNDY5MTYwMDMiLCJpbWFnZURvY2lkIjoiMTQyMTUyNzM1NTY0MTcxNDIyOTYiLCJyZHMiOiJQQ18xMTY2NjA3NDk4MTQyNzY4NTQ5NHxQUk9EX1BDXzExNjY2MDc0OTgxNDI3Njg1NDk0IiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS8ZzWF4ZEByolHbnJ7X2mXRL4CL9WYR55MQCVtRvXDfXz2PFv5vBWt7OJLaT5ptaTJm_VI9Ek8NF_XmlucPUZYtqk-q_hwWDrIirSc9IxPw2kC9RQ0rdwK",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSnu_Re3tLg6TJKv8Tga0QKJNw0Rtd6P_m3ohPtwXfdnSUGWQZ6nW6jiy5jy3gkfGNDPwgb8vx_p8OwF4N2cYzmqyh642corw",
+      "source": "Alamo Geeks",
+      "title": "Buy Dell XPS 13 Laptop - Intel Core i5 7th Gen 2.5GHz | 8GB | 256GB NVMe SSD | WIN 11 @ $174.98",
+      "price": "$174.98",
+      "extracted_price": 174.98,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTAyNjYzNzQ4MzQwMDE2MDAxODQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDI2NjM3NDgzNDAwMTYwMDE4NCIsImltYWdlRG9jaWQiOiIxMDI3NjI3MTI5MDkwOTY3MTkyOCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTAyNjYzNzQ4MzQwMDE2MDAxODQiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDI2NjM3NDgzNDAwMTYwMDE4NCIsImltYWdlRG9jaWQiOiIxMDI3NjI3MTI5MDkwOTY3MTkyOCIsInJkcyI6IiIsInF1ZXJ5IjoiQnV5K0RlbGwrWFBTKzEzIiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "More products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSAXIQEgaETR6Dghh03IJEpzpE4-i9sAaTtBN8uawm16Pfva-oboq02RqAZ9Z9CUdvuv2AtuvT1lhRhbXKpyVSDmNqqfWQAIStoCd2oDRYtAaHbQtJsbXi0",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSk9vqTmzfl8OFTPcJfqw00VXuoo_NjnUyuPOPwmoP0V7GVNvYkG9qjeY7Wa0GZ0o_dTsTjYAEEeycnu0MbF8OiAtgR-Lp22diIqN9X",
+      "source": "Astringo Rugged",
+      "title": "DELL XPS 13 9310 i7 Quad Core FHD+",
+      "price": "$1,581.75",
+      "extracted_price": 1581.75,
+      "immersive_product_page_token": "eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTM3MzgzNzEwNjY3Njg3MzQzMTYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMzczODM3MTA2Njc2ODczNDMxNiIsImltYWdlRG9jaWQiOiI4OTkxMjE0NzE5NTU1Nzc4NjAwIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjZ0T01hWnJBR29YYzJyb1A5dnpCbVFVIiwicHJvZHVjdGlkIjoiMTM3MzgzNzEwNjY3Njg3MzQzMTYiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMzczODM3MTA2Njc2ODczNDMxNiIsImltYWdlRG9jaWQiOiI4OTkxMjE0NzE5NTU1Nzc4NjAwIiwicmRzIjoiIiwicXVlcnkiOiJCdXkrRGVsbCtYUFMrMTMiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is the Dell XPS 13 a good laptop?",
+      "type": "featured_snippet",
+      "snippet": "The Dell XPS 13 was once the best thin-and-light Windows laptop you could get, with amazing build quality, good battery life, and decent port selection (and eventually, a serviceable webcam).",
+      "title": "Dell XPS 13 review: out with a whimper - The Verge",
+      "date": "Feb 13, 2025",
+      "link": "https://www.theverge.com/reviews/611176/dell-xps-13-laptop-review-9350-intel-lunar-lake#:~:text=The%20Dell%20XPS%2013%20was,eventually%2C%20a%20serviceable%20webcam).",
+      "displayed_link": "https://www.theverge.com › reviews › dell-xps-13-laptop...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr-H_sRCu77v04wFmWV6_zICYyKKlGnP-ll8IjPUv5Cw&s",
+      "source_logo": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/lI-lIjKhPRDUEJUY-4oyO1ktBS7AFOYq6exz7T7AJIs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJJcyB0aGUgRGVsbCBYUFMgMTMgYSBnb29kIGxhcHRvcD8iLCJsayI6IkdoTmtaV3hzSUhod2N5QXhNeUJwY3lCbmIyOWsiLCJicyI6ImM0V1B2UXJDTUJTRmNiMlRJSUlFd2RzSDhLZFJCd1hKb29PYjRLQnJTdE0yRUpxUVJLdlA3RXZZcUVNRXdmbDgzN25ud2dhU3ZVTmZDZHdLcGZCOE9HSTZSNDZsMWprcWJydzJiUEJZMFQ3cDVRRzRHUmNBNlY0RTdBQl82TnBpdXNCTWVDOHNvd2taeVRjVE44UU1yR0hZMWdTNzBkWlhtRjN1c2k1UjFraG5kTWtvSVlPMklwaGZlUWlCdy1SVWNZLWZHX3dxTEM4Rktsa0laM2lOdW1qZmlkWXhPaVhqNXE4UmJlMTJuZyIsImlkIjoiZmNfNnRPTWFackFHb1hjMnJvUDl2ekJtUVVfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJJcyB0aGUgRGVsbCBYUFMgMTMgYSBnb29kIGxhcHRvcD8iLCJsayI6IkdoTmtaV3hzSUhod2N5QXhNeUJwY3lCbmIyOWsiLCJicyI6ImM0V1B2UXJDTUJTRmNiMlRJSUlFd2RzSDhLZFJCd1hKb29PYjRLQnJTdE0yRUpxUVJLdlA3RXZZcUVNRXdmbDgzN25ud2dhU3ZVTmZDZHdLcGZCOE9HSTZSNDZsMWprcWJydzJiUEJZMFQ3cDVRRzRHUmNBNlY0RTdBQl82TnBpdXNCTWVDOHNvd2taeVRjVE44UU1yR0hZMWdTNzBkWlhtRjN1c2k1UjFraG5kTWtvSVlPMklwaGZlUWlCdy1SVWNZLWZHX3dxTEM4Rktsa0laM2lOdW1qZmlkWXhPaVhqNXE4UmJlMTJuZyIsImlkIjoiZmNfNnRPTWFackFHb1hjMnJvUDl2ekJtUVVfNSJ9"
+    },
+    {
+      "question": "Is the Dell XPS 13 or 14 better?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The Dell XPS 13 is the ultimate ultraportable for basic tasks (browsing, office work) with superior portability, while the XPS 14 offers a significant performance leap for creators and power users, featuring larger screen, better cooling, optional NVIDIA GPU (RTX 4050), and extra ports (MicroSD, headphone jack), making it a true powerhouse in a relatively compact form, though heavier and pricier. Your choice depends on prioritizing extreme portability (XPS 13) versus demanding workloads (XPS 14).",
+          "snippet_highlighted_words": [
+            "The Dell XPS 13 is the ultimate ultraportable for basic tasks (browsing, office work) with superior portability, while the XPS 14 offers a significant performance leap for creators and power users"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Dell XPS 13 (e.g., 9340 model)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Best For: Maximum portability, everyday productivity, web browsing, streaming."
+            },
+            {
+              "snippet": "Pros: Lighter (about 1 lb less), smaller footprint, excellent for travel."
+            },
+            {
+              "snippet": "Cons: Weaker cooling, no dedicated GPU option, generally less powerful for sustained tasks."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a first look at the 2024 Dell XPS 13:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=ZPR9bVkjhpY&t=497",
+            "thumbnail": "https://i.ytimg.com/vi/ZPR9bVkjhpY/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3m2ODw_MPjHANBjsTvf0cv_hi2ABw",
+            "source": "Microsoft ExpertZone ANZ",
+            "date": "Apr 5, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Dell XPS 14 (e.g., 9440 model)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Best For: Content creation (video editing, coding, AI), demanding multitasking, creative professionals."
+            },
+            {
+              "snippet": "Pros: Optional NVIDIA RTX 4050 GPU, superior cooling, larger 14.5\" display, better speakers (up-firing), MicroSD reader, headphone jack, great performance."
+            },
+            {
+              "snippet": "Cons: Heavier, more expensive, still compact but less portable than XPS 13."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this video for a hands-on review of the new Dell XPS 14:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=PIQVLbl1J2g&t=139",
+            "thumbnail": "https://i.ytimg.com/vi/PIQVLbl1J2g/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kQmzjZTYjGBC7gVcob6GV1qNQMCQ",
+            "source": "Engadget",
+            "date": "Jan 4, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Deciding Factors:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Performance:",
+              "snippet": "XPS 14 wins easily with optional dedicated graphics and better thermal management for sustained loads."
+            },
+            {
+              "title": "Portability:",
+              "snippet": "XPS 13 is significantly lighter and more compact."
+            },
+            {
+              "title": "Ports:",
+              "snippet": "XPS 14 includes a MicroSD card reader and headphone jack, missing on the XPS 13."
+            },
+            {
+              "title": "Price:",
+              "snippet": "XPS 13 is generally the more budget-friendly option for basic use, while the XPS 14 commands a premium for its power."
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPAKEhgsOGBOppqR1BW7na5hhg7GlUCjBdlHXoZImk8IMFrxCnyIo93_n5&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJJcyB0aGUgRGVsbCBYUFMgMTMgb3IgMTQgYmV0dGVyPyIsImxrIjoiR2g5cGN5QjBhR1VnWkdWc2JDQjRjSE1nTVRNZ2IzSWdNVFFnWW1WMGRHVnkiLCJicyI6ImM0V1B2UXJDTUJTRmNiMlRJSUlFd2RzSDhLZFJCd1hKb29PYjRLQnJTdE0yRUpxUVJLdlA3RXZZcUVNRXdmbDgzN25ud2dhU3ZVTmZDZHdLcGZCOE9HSTZSNDZsMWprcWJydzJiUEJZMFQ3cDVRRzRHUmNBNlY0RTdBQl82TnBpdXNCTWVDOHNvd2taeVRjVE44UU1yR0hZMWdTNzBkWlhtRjN1c2k1UjFraG5kTWtvSVlPMklwaGZlUWlCdy1SVWNZLWZHX3dxTEM4Rktsa0laM2lOdW1qZmlkWXhPaVhqNXE4UmJlMTJuZyIsImlkIjoiZmNfNnRPTWFackFHb1hjMnJvUDl2ekJtUVVfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJJcyB0aGUgRGVsbCBYUFMgMTMgb3IgMTQgYmV0dGVyPyIsImxrIjoiR2g5cGN5QjBhR1VnWkdWc2JDQjRjSE1nTVRNZ2IzSWdNVFFnWW1WMGRHVnkiLCJicyI6ImM0V1B2UXJDTUJTRmNiMlRJSUlFd2RzSDhLZFJCd1hKb29PYjRLQnJTdE0yRUpxUVJLdlA3RXZZcUVNRXdmbDgzN25ud2dhU3ZVTmZDZHdLcGZCOE9HSTZSNDZsMWprcWJydzJiUEJZMFQ3cDVRRzRHUmNBNlY0RTdBQl82TnBpdXNCTWVDOHNvd2taeVRjVE44UU1yR0hZMWdTNzBkWlhtRjN1c2k1UjFraG5kTWtvSVlPMklwaGZlUWlCdy1SVWNZLWZHX3dxTEM4Rktsa0laM2lOdW1qZmlkWXhPaVhqNXE4UmJlMTJuZyIsImlkIjoiZmNfNnRPTWFackFHb1hjMnJvUDl2ekJtUVVfNSJ9"
+    },
+    {
+      "question": "Is XPS worth buying in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Dell XPS laptops are generally worth buying in 2025 for users who prioritize premium design, stunning displays, strong performance for productivity, and excellent battery life, especially the newer models with Intel Core Ultra processors, but they might not be the best value for budget-conscious buyers or hardcore gamers seeking maximum GPU power for high-end games. The latest iterations (XPS 13, 14, 16) offer significant improvements in efficiency and AI capabilities, making them excellent for professionals, creators, and students, though some design choices (like the capacitive function row) involve trade-offs.",
+          "snippet_links": [
+            {
+              "text": "Intel Core Ultra",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Intel+Core+Ultra&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQxccNegUIrAEQAg"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, Dell XPS laptops are generally worth buying in 2025 for users who prioritize premium design, stunning displays, strong performance for productivity, and excellent battery life"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Pros"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Stunning Displays & Premium Build:",
+              "snippet": "Known for gorgeous designs, high-resolution screens, and high-quality materials.",
+              "reference_indexes": [
+                2,
+                8
+              ]
+            },
+            {
+              "title": "Excellent Battery Life:",
+              "snippet": "Newer models with Arrow Lake processors offer all-day performance for typical use.",
+              "snippet_links": [
+                {
+                  "text": "Arrow Lake",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Arrow+Lake&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQxccNegUItAIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Strong Performance:",
+              "snippet": "Great for multitasking, content creation, and running professional software like AutoCAD.",
+              "snippet_links": [
+                {
+                  "text": "AutoCAD",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AutoCAD&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQxccNegUI2QIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "title": "AI Features:",
+              "snippet": "New Copilot+ PC models excel with AI-powered features.",
+              "snippet_links": [
+                {
+                  "text": "Copilot+ PC",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Copilot%2B+PC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQxccNegUIzQIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0
+              ]
+            },
+            {
+              "title": "Portability:",
+              "snippet": "The XPS 13 is a top ultraportable choice, while the XPS 14/16 balance power and portability.",
+              "reference_indexes": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Cons"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Graphics Performance:",
+              "snippet": "Not ideal for demanding AAA gaming at high settings compared to dedicated gaming laptops.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Price:",
+              "snippet": "Premium price means budget users should consider alternatives or older models.",
+              "reference_indexes": [
+                3,
+                7
+              ]
+            },
+            {
+              "title": "Design Trade-offs:",
+              "snippet": "Some users dislike the capacitive function row and may need time to adjust to the keyboard layout.",
+              "reference_indexes": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who should buy one?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Professionals & Digital Nomads: Value portability, premium feel, and productivity.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "snippet": "Creators: Benefit from great screens and strong CPU performance for editing (but watch GPU needs).",
+              "reference_indexes": [
+                4,
+                7
+              ]
+            },
+            {
+              "snippet": "Students: Especially those needing a stylish, long-lasting device for general and academic work.",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who should skip it?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Hardcore Gamers: Dedicated gaming laptops offer better cooling and GPU power.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "snippet": "Budget Buyers: Older or used XPS models, or other brands, can offer better value.",
+              "reference_indexes": [
+                3,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Verdict: If you want a top-tier Windows laptop with premium features and a gorgeous design, the 2025 XPS lineup is a strong contender, but ensure your workflow aligns with its strengths (productivity/portability over max gaming).",
+          "reference_indexes": [
+            2,
+            7,
+            8
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "2025 Dell XPS 13 9345 Review – Unbiased Laptop Review - Reddit",
+          "link": "https://www.reddit.com/r/DellXPS/comments/1lct0tm/2025_dell_xps_13_9345_review_unbiased_laptop/#:~:text=Overall:,for%20general%20and%20productive%20use.",
+          "snippet": "Jun 16, 2025 — Overall: The 2025 Dell XPS 13 9345 Copilot+ PC is honestly the best AI-powered business laptop right now. Compared to ...",
+          "source": "Reddit",
+          "index": 0
+        },
+        {
+          "title": "Is it worth buying the Dell XPS 16 for college, or are there better options?",
+          "link": "https://www.reddit.com/r/DellXPS/comments/1lfjz05/is_it_worth_buying_the_dell_xps_16_for_college_or/#:~:text=I%20would%20get%20either%20the,I%20ever%20need%20something%20fixed.",
+          "snippet": "Jun 19, 2025 — I would get either the XPS 16 or the zephyrus g16. I was deciding between the two and got the XPS because I didn't rea...",
+          "source": "RReddit · r/DellXPS",
+          "index": 1
+        },
+        {
+          "title": "Dell XPS 13 (2025): Stunning Design, But Is It Worth It? - YouTube",
+          "link": "https://www.youtube.com/watch?v=854Fh6P0ZvM",
+          "snippet": "Jan 13, 2025 — now here's the bottom line if you value portability a somewhat stunning display. and a premium build the XPS13. is a s...",
+          "source": "YouTube · Real Hardware Reviews",
+          "index": 2
+        },
+        {
+          "title": "2019 Dell XPS in 2025!",
+          "link": "https://www.youtube.com/watch?t=383&v=fBqbSUCckkA",
+          "snippet": "Sep 4, 2025 — so in conclusion the smart ultrabook choice of 2025. let's wrap this up in 2025. does a 5-year-old Dell XPS 137390 make...",
+          "source": "YouTube · Handheld gaming!",
+          "index": 3
+        },
+        {
+          "title": "Dell XPS 15 (2025) Review | Power, Portability & One Big Trade-Off",
+          "link": "https://www.youtube.com/watch?t=353&v=FjjMVI7E0Ys",
+          "snippet": "Sep 20, 2025 — preference. also if you push the GPU hard for long periods there are gaming or workstation laptop alternatives with be...",
+          "source": "YouTube · Golf Sky",
+          "index": 4
+        },
+        {
+          "title": "Are premium Windows laptops worth it in 2025? This Dell settled ... - ZDNET",
+          "link": "https://www.zdnet.com/article/dell-14-premium-review/#:~:text=All%20in%20all%2C%20it's%20a,I've%20acclimated%20to%20it.",
+          "snippet": "Dec 11, 2025 — All in all, it's a gorgeous laptop. The keyboard looks fantastic, but there are some usability trade-offs associated w...",
+          "source": "ZDNET",
+          "index": 5
+        },
+        {
+          "title": "2025 Dell 16 Premium and 14 Premium Review: RIP XPS - Techaeris",
+          "link": "https://techaeris.com/2025/07/28/2025-dell-16-premium-14-premium-review/#:~:text=Battery%20life%20is%20better%20than,that%20run%20Arrow%20Lake%20inside.",
+          "snippet": "Jul 28, 2025 — Battery life is better than the previous year's Meteor Lake XPS versions. The Dell 16 Premium and Dell 14 Premium are ...",
+          "source": "Techaeris",
+          "index": 6
+        },
+        {
+          "title": "Review of the Dell XPS 14 Plus (2025) - Digital Nomad World",
+          "link": "https://digitalnomads.world/tips/review-of-the-dell-xps-14-plus/#:~:text=The%20Dell%20XPS%2014%20Plus%20(2025)%20is%20ideal%20for%20digital,or%20performance%2Dfocused%20options%20available.",
+          "snippet": "Jun 21, 2025 — The Dell XPS 14 Plus (2025) is ideal for digital nomads, professionals, and creatives who need a powerful yet portable...",
+          "source": "Digital Nomad World",
+          "index": 7
+        },
+        {
+          "title": "The stunning Dell XPS 13 is the best Ultrabook of 2025 - TechRadar",
+          "link": "https://www.techradar.com/computing/windows-laptops/the-stunning-dell-xps-13-is-the-best-ultrabook-of-2025-and-right-now-you-can-get-usd350-off-for-labor-day#:~:text=The%20stunning%20Dell%20XPS%2013,off%20for%20Labor%20Day%20%7C%20TechRadar",
+          "snippet": "Sep 1, 2025 — The stunning Dell XPS 13 is the best Ultrabook of 2025 – and right now you can get $350 off for Labor Day | TechRadar.",
+          "source": "TechRadar",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJJcyBYUFMgd29ydGggYnV5aW5nIGluIDIwMjU/IiwibGsiOiJHaGhwY3lCNGNITWdkMjl5ZEdnZ1luVjVhVzVuSURJd01qVSIsImJzIjoiYzRXUHZRckNNQlNGY2IyVElJSUV3ZHNIOEtkUkJ3WEpvb09iNEtCclN0TTJFSnFRUkt2UDdFdllxRU1Fd2ZsODM3bm53Z2FTdlVOZkNkd0twZkI4T0dJNlI0NmwxamtxYnJ3MmJQQlkwVDdwNVFHNEdSY0E2VjRFN0FCXzZOcGl1c0JNZUM4c293a1p5VGNUTjhRTXJHSFkxZ1M3MGRaWG1GM3VzaTVSMWtobmRNa29JWU8ySXBoZmVRaUJ3LVJVY1ktZkdfd3FMQzhGS2xrSVozaU51bWpmaWRZeE9pWGo1cThSYmUxMm5nIiwiaWQiOiJmY182dE9NYVpyQUdvWGMycm9QOXZ6Qm1RVV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJJcyBYUFMgd29ydGggYnV5aW5nIGluIDIwMjU%2FIiwibGsiOiJHaGhwY3lCNGNITWdkMjl5ZEdnZ1luVjVhVzVuSURJd01qVSIsImJzIjoiYzRXUHZRckNNQlNGY2IyVElJSUV3ZHNIOEtkUkJ3WEpvb09iNEtCclN0TTJFSnFRUkt2UDdFdllxRU1Fd2ZsODM3bm53Z2FTdlVOZkNkd0twZkI4T0dJNlI0NmwxamtxYnJ3MmJQQlkwVDdwNVFHNEdSY0E2VjRFN0FCXzZOcGl1c0JNZUM4c293a1p5VGNUTjhRTXJHSFkxZ1M3MGRaWG1GM3VzaTVSMWtobmRNa29JWU8ySXBoZmVRaUJ3LVJVY1ktZkdfd3FMQzhGS2xrSVozaU51bWpmaWRZeE9pWGo1cThSYmUxMm5nIiwiaWQiOiJmY182dE9NYVpyQUdvWGMycm9QOXZ6Qm1RVV81In0%3D"
+    },
+    {
+      "question": "What is the average lifespan of a Dell XPS 13?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "A Dell XPS 13 generally lasts 4 to 7 years, with many users reporting 5-6 years of solid performance, though its lifespan depends heavily on usage, maintenance, and component upgrades like SSD or RAM. With proper care, battery replacements, and dusting, some XPS 13 models can even serve well past the 5-year mark, making them a durable premium choice.",
+          "snippet_highlighted_words": [
+            "4 to 7 years"
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Factors Influencing Lifespan:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Usage:",
+              "snippet": "Heavy users running demanding applications might see shorter lifespans (3-5 years)."
+            },
+            {
+              "title": "Maintenance:",
+              "snippet": "Regular cleaning (dust), thermal paste replacement, and battery swaps significantly extend life."
+            },
+            {
+              "title": "Upgrades:",
+              "snippet": "Replacing the battery, SSD, or RAM can make an older model feel new again."
+            },
+            {
+              "title": "Model Year:",
+              "snippet": "Newer models might benefit from more efficient processors, but overall quality varies slightly by production batch."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Typical Experience:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "4-5 Years:",
+              "snippet": "Performance may start to feel sluggish, especially with heavy multitasking."
+            },
+            {
+              "title": "5-7 Years:",
+              "snippet": "A well-maintained XPS 13 can still be functional, potentially requiring a battery or SSD upgrade to stay relevant."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Tips for Longevity:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Replace the Battery: Batteries are consumables; replacing them (often around the 2-4 year mark) revitalizes the laptop."
+            },
+            {
+              "snippet": "Keep it Cool: Clean fans and repaste the CPU to prevent overheating, which degrades components."
+            },
+            {
+              "snippet": "Upgrade Storage: An SSD upgrade makes a huge difference in speed."
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEitH1nbfZO9R8FjTmw1VLusjtBgOAl1FpV8avA9_wi6iz3DgVcB1-YLmO&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBhdmVyYWdlIGxpZmVzcGFuIG9mIGEgRGVsbCBYUFMgMTM/IiwibGsiOiJHaTEzYUdGMElHbHpJSFJvWlNCaGRtVnlZV2RsSUd4cFptVnpjR0Z1SUc5bUlHRWdaR1ZzYkNCNGNITWdNVE0iLCJicyI6ImM0V1B2UXJDTUJTRmNiMlRJSUlFd2RzSDhLZFJCd1hKb29PYjRLQnJTdE0yRUpxUVJLdlA3RXZZcUVNRXdmbDgzN25ud2dhU3ZVTmZDZHdLcGZCOE9HSTZSNDZsMWprcWJydzJiUEJZMFQ3cDVRRzRHUmNBNlY0RTdBQl82TnBpdXNCTWVDOHNvd2taeVRjVE44UU1yR0hZMWdTNzBkWlhtRjN1c2k1UjFraG5kTWtvSVlPMklwaGZlUWlCdy1SVWNZLWZHX3dxTEM4Rktsa0laM2lOdW1qZmlkWXhPaVhqNXE4UmJlMTJuZyIsImlkIjoiZmNfNnRPTWFackFHb1hjMnJvUDl2ekJtUVVfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU2VYTXhVemR2T0cwNU16bDJVRXhPTWtobllsRkNjM1pRY21ZNFNYbFVhVk5DYTBzdFVUSlphVUZsZEZsU1lXUmljVEoxYm5wNFJrdGtNVWRWYlY5YVRWQXlkVTB4YzJObVdIbFlMV1p1Y1ZsNVpGZGpSM0JPY1dSU2R4SVhOblJQVFdGYWNrRkhiMWhqTW5KdlVEbDJla0p0VVZVYUlrRktTMHhHYlVsek1rVkJRWEpKVkVGUFprcHNaMHRqUm1STlZUWnFiRlJLUjJjIiwiZmN2IjoiMyIsImVpIjoiNnRPTWFackFHb1hjMnJvUDl2ekJtUVUiLCJxYyI6IkNnOWlkWGtnWkdWc2JDQjRjSE1nTVRNUUFIMUdVa01fIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBhdmVyYWdlIGxpZmVzcGFuIG9mIGEgRGVsbCBYUFMgMTM%2FIiwibGsiOiJHaTEzYUdGMElHbHpJSFJvWlNCaGRtVnlZV2RsSUd4cFptVnpjR0Z1SUc5bUlHRWdaR1ZzYkNCNGNITWdNVE0iLCJicyI6ImM0V1B2UXJDTUJTRmNiMlRJSUlFd2RzSDhLZFJCd1hKb29PYjRLQnJTdE0yRUpxUVJLdlA3RXZZcUVNRXdmbDgzN25ud2dhU3ZVTmZDZHdLcGZCOE9HSTZSNDZsMWprcWJydzJiUEJZMFQ3cDVRRzRHUmNBNlY0RTdBQl82TnBpdXNCTWVDOHNvd2taeVRjVE44UU1yR0hZMWdTNzBkWlhtRjN1c2k1UjFraG5kTWtvSVlPMklwaGZlUWlCdy1SVWNZLWZHX3dxTEM4Rktsa0laM2lOdW1qZmlkWXhPaVhqNXE4UmJlMTJuZyIsImlkIjoiZmNfNnRPTWFackFHb1hjMnJvUDl2ekJtUVVfNSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Dell XPS 13 Laptop - Thin Laptops | Dell USA",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECBgQAQ",
+      "displayed_link": "https://www.dell.com › ... › XPS Laptops › XPS 13",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB66oImvzN7oNBdyK79nAyLw.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB1teufnX8QzFQTCGbz4TmNw.png",
+      "snippet": "Shop the Dell XPS 13 Laptop featuring Copilot+, Snapdragon X Elite CPU, Windows 11 ARM, and Dolby Vision & Dolby Atmos.",
+      "snippet_highlighted_words": [
+        "Shop the Dell XPS 13 Laptop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Shop the Dell XPS 13 Laptop featuring Copilot+, Snapdragon X Elite CPU, Windows 11 ARM, and Dolby Vision & Dolby Atmos.",
+          "source_info_link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB8gH_CwwuEQkbn5Diwtz39WIk6OKrQlQr68VGxAmvu4i.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9345-laptop&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dell.com%2Fen-us%2Fshop%2Fdell-laptops%2Fxps-13-laptop%2Fspd%2Fxps-13-9345-laptop",
+      "source": "Dell"
+    },
+    {
+      "position": 2,
+      "title": "Dell XPS 13 Laptop - Thin and Lightweight Laptop | Dell USA",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECBoQAQ",
+      "displayed_link": "https://www.dell.com › ... › XPS Laptops › XPS 13",
+      "thumbnail": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeBywYhUUkq8akIzzGrurfShM.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB5KuJHDWFhNzUeHh-OJdtu0.png",
+      "snippet": "Shop the Dell XPS 13 thin laptop at Dell.com. Explore its AI features, iconic design, and Intel Core Ultra processors.",
+      "snippet_highlighted_words": [
+        "Shop the Dell XPS 13 thin laptop at Dell.com"
+      ],
+      "images": [
+        "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB0-7q_iU04b4Krbtea04tU4.jpeg"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 2049.99,
+            "price_to": 2109.99,
+            "currency": "$",
+            "rating": 4.1,
+            "reviews": 634
+          },
+          "extensions": [
+            "$2,049.99 to $2,109.99",
+            "In stock",
+            "4.1(634)",
+            "Free delivery",
+            "Free 30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop the Dell XPS 13 thin laptop at Dell.com. Explore its AI features, iconic design, and Intel Core Ultra processors.",
+          "source_info_link": "https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB2YkrkHOYO6z6rnukWGnWTfT27k6azMbQ1Mmr30Y4R1q.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9350-intel-laptop&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dell.com%2Fen-us%2Fshop%2Fdell-laptops%2Fxps-13-laptop%2Fspd%2Fxps-13-9350-intel-laptop",
+      "source": "Dell"
+    },
+    {
+      "position": 3,
+      "title": "Dell XPS 13 (9310), 13.4- inch FHD+ Touch Laptop",
+      "link": "https://www.amazon.com/Dell-13-4-inch-Touch-Laptop/dp/B08ML2PW6W",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amazon.com/Dell-13-4-inch-Touch-Laptop/dp/B08ML2PW6W&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECGgQAQ",
+      "displayed_link": "https://www.amazon.com › Dell-13-4-inch-Touch-Laptop",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxjYf2vQWvlKDfrov6u7DXE0B6SFiuGgJxFRLkIanwhrtpxnfWQ84T&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeBzxJTDcqCiP1aTLxpVFTbus.png",
+      "snippet": "13.4- inch FHD+ Touch Laptop - Intel Core i7-1185G7, 16GB 4267MHz LPDDR4x RAM, 512GB SSD, Iris Xe Graphics, Windows 10 Pro - Platinum Silver with Black Palmrest",
+      "snippet_highlighted_words": [
+        "13.4- inch FHD+ Touch Laptop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "13.4- inch FHD+ Touch Laptop - Intel Core i7-1185G7, 16GB 4267MHz LPDDR4x RAM, 512GB SSD, Iris Xe Graphics, Windows 10 Pro - Platinum Silver with Black Palmrest",
+          "source_info_link": "https://www.amazon.com/Dell-13-4-inch-Touch-Laptop/dp/B08ML2PW6W",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB_Ev7-cuf2l5SGKCtXnXFdh7-zzhhJSIpafAr03aMWEd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amazon.com/Dell-13-4-inch-Touch-Laptop/dp/B08ML2PW6W&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amazon.com%2FDell-13-4-inch-Touch-Laptop%2Fdp%2FB08ML2PW6W",
+      "source": "Amazon.com"
+    },
+    {
+      "position": 4,
+      "title": "Dell XPS Copilot+ PC 13.4\" 3K OLED Touchscreen Laptop ...",
+      "link": "https://www.bestbuy.com/product/dell-xps-copilot-pc-13-4-3k-oled-touchscreen-laptop-snapdragon-x-elite-x1e-80-16gb-memory-512gb-storage-graphite/J3K4L6J9TG",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bestbuy.com/product/dell-xps-copilot-pc-13-4-3k-oled-touchscreen-laptop-snapdragon-x-elite-x1e-80-16gb-memory-512gb-storage-graphite/J3K4L6J9TG&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECHoQAQ",
+      "displayed_link": "https://www.bestbuy.com › product › dell-xps-copilot-pc...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi4Je-vxSfOYVIP8dpLdLS3HECGyrFVNVGW84Boy9lGjuiCxvVPJHb&usqp=CAE&s=0",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB8AHVIQwzD3t5gYEJAYCwAQ.png",
+      "snippet": "Shop Dell XPS Copilot+ PC 13.4\" 3K OLED Touchscreen Laptop Snapdragon X Elite X1E 80 16GB Memory 512GB Storage Graphite products at Best Buy.",
+      "snippet_highlighted_words": [
+        "Dell XPS Copilot+ PC 13.4\" 3K OLED Touchscreen Laptop"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 1499.99,
+            "currency": "$",
+            "rating": 4.4,
+            "reviews": 200
+          },
+          "extensions": [
+            "$1,499.99",
+            "In stock",
+            "4.4(200)",
+            "Free delivery",
+            "15-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop Dell XPS Copilot+ PC 13.4\" 3K OLED Touchscreen Laptop Snapdragon X Elite X1E 80 16GB Memory 512GB Storage Graphite products at Best Buy.",
+          "source_info_link": "https://www.bestbuy.com/product/dell-xps-copilot-pc-13-4-3k-oled-touchscreen-laptop-snapdragon-x-elite-x1e-80-16gb-memory-512gb-storage-graphite/J3K4L6J9TG",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeBwFXiEBjnGpmb5YFa84RSpabgdIQnQQh-RWIkXwTHt0Y.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bestbuy.com/product/dell-xps-copilot-pc-13-4-3k-oled-touchscreen-laptop-snapdragon-x-elite-x1e-80-16gb-memory-512gb-storage-graphite/J3K4L6J9TG&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bestbuy.com%2Fproduct%2Fdell-xps-copilot-pc-13-4-3k-oled-touchscreen-laptop-snapdragon-x-elite-x1e-80-16gb-memory-512gb-storage-graphite%2FJ3K4L6J9TG",
+      "source": "Best Buy"
+    },
+    {
+      "position": 5,
+      "title": "XPS 9315 Laptop | Dell USA",
+      "link": "https://www.dell.com/en-us/shop/dell-laptops/xps-9315-laptop/spd/xps-13-9315-laptop",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dell.com/en-us/shop/dell-laptops/xps-9315-laptop/spd/xps-13-9315-laptop&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECE0QAQ",
+      "displayed_link": "https://www.dell.com › ... › XPS Laptops › XPS 13",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtVvwy0K_H8ufbUvUeGh9zJyoELqBpMU37t6-TRSFoeaKsrdczeJv&s",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB_7ZdnDqiMpGfUog6CPvC7I.png",
+      "snippet": "Shop the thinnest & lightest 13-inch XPS laptop featuring a vibrant display & everyday performance, or view all XPS laptops at Dell.com.",
+      "snippet_highlighted_words": [
+        "thinnest & lightest 13-inch XPS laptop"
+      ],
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtVvwy0K_H8ufbUvUeGh9zJyoELqBpMU37t6-TRSFoeaKsrdczeJv&s"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "rating": 4.3,
+            "reviews": 4371
+          },
+          "extensions": [
+            "4.3(4,371)"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Shop the thinnest & lightest 13-inch XPS laptop featuring a vibrant display & everyday performance, or view all XPS laptops at Dell.com.",
+          "source_info_link": "https://www.dell.com/en-us/shop/dell-laptops/xps-9315-laptop/spd/xps-13-9315-laptop",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB-yWOgWcxFWqvkLrLxwHlvPs2zmBBu64qg0yYOd8tVQY.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.dell.com/en-us/shop/dell-laptops/xps-9315-laptop/spd/xps-13-9315-laptop&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.dell.com%2Fen-us%2Fshop%2Fdell-laptops%2Fxps-9315-laptop%2Fspd%2Fxps-13-9315-laptop",
+      "source": "Dell"
+    },
+    {
+      "position": 6,
+      "title": "5 epic Dell deals to shop right now — including an XPS 13 ...",
+      "link": "https://www.tomsguide.com/computing/laptops/5-epic-dell-deals-to-shop-right-now-including-an-xps-13-price-drop-earbuds-and-monitors",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tomsguide.com/computing/laptops/5-epic-dell-deals-to-shop-right-now-including-an-xps-13-price-drop-earbuds-and-monitors&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECEUQAQ",
+      "displayed_link": "https://www.tomsguide.com › Computing › Laptops",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB54wZQVWgiZcZ4Dv3L62OZQ.png",
+      "date": "7 hours ago",
+      "snippet": "The XPS 13 series has long been one of our computing team's favourite models, and this one is a steal with £200 off. You get solid specs and ...",
+      "snippet_highlighted_words": [
+        "XP"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The XPS 13 series has long been one of our computing team's favourite models, and this one is a steal with £200 off. You get solid specs and ...",
+          "source_info_link": "https://www.tomsguide.com/computing/laptops/5-epic-dell-deals-to-shop-right-now-including-an-xps-13-price-drop-earbuds-and-monitors",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeBzlAraE25OBXay2_Vu7XPqhASi5upVrtEyU8Cj-3uPcq.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tomsguide.com/computing/laptops/5-epic-dell-deals-to-shop-right-now-including-an-xps-13-price-drop-earbuds-and-monitors&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tomsguide.com%2Fcomputing%2Flaptops%2F5-epic-dell-deals-to-shop-right-now-including-an-xps-13-price-drop-earbuds-and-monitors",
+      "source": "Tom's Guide"
+    },
+    {
+      "position": 7,
+      "title": "Dell XPS 13 9340 13.4\" Laptop Computer - Silver; Intel ...",
+      "link": "https://www.microcenter.com/product/681559/dell-xps-13-9340-134-laptop-computer-silver",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microcenter.com/product/681559/dell-xps-13-9340-134-laptop-computer-silver&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECGYQAQ",
+      "displayed_link": "https://www.microcenter.com › ... › Laptops/Notebooks",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQraeKJRqm1jBwDwQWsv5FFE8QUwE5nYbS7wWL24MC0P4ra0gV1Ko0j&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeBx_rxzUDLhFmqJE6M7IBOAk.png",
+      "snippet": "Dell XPS 13 9340 13.4\" Laptop Computer - Silver Intel Core Ultra 7 155H 1.4GHz Processor; 16GB LPDDR5X-7467 RAM; 512GB Solid State Drive; Intel Arc Graphics.",
+      "snippet_highlighted_words": [
+        "Dell XPS 13 9340 13.4\" Laptop Computer"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Dell XPS 13 9340 13.4\" Laptop Computer - Silver Intel Core Ultra 7 155H 1.4GHz Processor; 16GB LPDDR5X-7467 RAM; 512GB Solid State Drive; Intel Arc Graphics.",
+          "source_info_link": "https://www.microcenter.com/product/681559/dell-xps-13-9340-134-laptop-computer-silver",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB1bIf0pQ_0BR08fGpoiHnzEJFZN2cXLHvL0kFSZIGHrt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.microcenter.com/product/681559/dell-xps-13-9340-134-laptop-computer-silver&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.microcenter.com%2Fproduct%2F681559%2Fdell-xps-13-9340-134-laptop-computer-silver",
+      "source": "Micro Center"
+    },
+    {
+      "position": 8,
+      "title": "Dell - XPS 13 13.4 LCD FHD+ Laptop - Intel Core Ultra 7 ...",
+      "link": "https://www.newegg.com/dell-13-4/p/1TS-000A-141S6?srsltid=AfmBOopoTkqEpGXPJ0d2MZnSnYgSpTU9ygGhDjMpOA8eBMXlTSYX4ZrF",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.newegg.com/dell-13-4/p/1TS-000A-141S6%3Fsrsltid%3DAfmBOopoTkqEpGXPJ0d2MZnSnYgSpTU9ygGhDjMpOA8eBMXlTSYX4ZrF&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQFnoECEYQAQ",
+      "displayed_link": "https://www.newegg.com › ... › All Laptop › DELL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP58pC3Q0FT8NUac1Ov3U64_j1c3z4194kx1UA4U8&usqp=CAE&s=10",
+      "favicon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeBxce2CZ1K0JOlWcEHLFp1S4.jpeg",
+      "date": "Jun 1, 2025",
+      "snippet": "Dell - XPS 13 13.4 LCD FHD+ Laptop - Intel Core Ultra 7 Copilot+ PC with 16GB Memory 512GB SSD - Graphite Notebook ; Free 30-day ; Protection Plan ...",
+      "snippet_highlighted_words": [
+        "Dell - XPS 13 13.4 LCD FHD+ Laptop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Dell - XPS 13 13.4 LCD FHD+ Laptop - Intel Core Ultra 7 Copilot+ PC with 16GB Memory 512GB SSD - Graphite Notebook ; Free 30-day ; Protection Plan ...",
+          "source_info_link": "https://www.newegg.com/dell-13-4/p/1TS-000A-141S6?srsltid=AfmBOopoTkqEpGXPJ0d2MZnSnYgSpTU9ygGhDjMpOA8eBMXlTSYX4ZrF",
+          "icon": "https://serpapi.com/searches/698cd3e9d868ddae41ed215a/images/2xqaX0L-rVPrJ-V1XzyeB1JPJ5kFyq-L80mKdgbr-GJ6UabzSmynGjuMcBeBply7.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.newegg.com/dell-13-4/p/1TS-000A-141S6?srsltid=AfmBOopoTkqEpGXPJ0d2MZnSnYgSpTU9ygGhDjMpOA8eBMXlTSYX4ZrF&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.newegg.com%2Fdell-13-4%2Fp%2F1TS-000A-141S6%3Fsrsltid%3DAfmBOopoTkqEpGXPJ0d2MZnSnYgSpTU9ygGhDjMpOA8eBMXlTSYX4ZrF",
+      "source": "Newegg"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Dell 14.5\" XPS 14 9440 Intel Core Ultra 7 155H Laptop",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeBDzV-f9_5RXwVW6yxzv_yHQnb_I3vLmGD_LGG0IwT0Qw8RbBVFiq&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=dell+xps+14+9440&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExd2dnNHBwYnb6AQCwBACiBRBkZWxsIHhwcyAxNCA5NDQw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEhA4aUYgAAAA&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQs9oBKAB6BAhiEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=dell+xps+14+9440&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExd2dnNHBwYnb6AQCwBACiBRBkZWxsIHhwcyAxNCA5NDQw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAEhA4aUYgAAAA"
+        },
+        {
+          "name": "Dell XPS 13 Laptop",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMANGv0xbPLTnW0IJHSUVEk4QDGUS2uArc2NsikTKKExcSgBgctohy&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+Laptop&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExeGd3eW1tcjX6AQCwBACiBRJEZWxsIFhQUyAxMyBMYXB0b3DaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAfyAvzlkAAAA&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQs9oBKAB6BAhiEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+Laptop&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExeGd3eW1tcjX6AQCwBACiBRJEZWxsIFhQUyAxMyBMYXB0b3DaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAfyAvzlkAAAA"
+        },
+        {
+          "name": "Dell XPS 13 9350 Refurbished w/ Windows 11",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDeVnkykkhvQLyLtlfFvWBj_upCTHRYqtEU28m&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=dell+xps+13+9350&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExeGNsNXR3dmf6AQCwBACiBRBkZWxsIHhwcyAxMyA5MzUw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAHWubJnYgAAAA&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQs9oBKAB6BAhiEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=dell+xps+13+9350&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExeGNsNXR3dmf6AQCwBACiBRBkZWxsIHhwcyAxMyA5MzUw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAHWubJnYgAAAA"
+        },
+        {
+          "name": "Aluminiowy ultrabook Dell Xps 9320 i7-1260P 16 Ssd 3K Oled W11 kl.A",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNUqNSVvacgwpg_FhENfE3XYgWMpX5Jt0frG2OeIfQ4Aq_sQmwZv1K&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+Plus+9320&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExbTVyZnBqZDT6AQCwBACiBRVEZWxsIFhQUyAxMyBQbHVzIDkzMjDaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUoKzwlnAAAA&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQs9oBKAB6BAhiEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+Plus+9320&stick=H4sIAAAAAAAAAAFnAJj_CDEiDS9nLzExbTVyZnBqZDT6AQCwBACiBRVEZWxsIFhQUyAxMyBQbHVzIDkzMjDaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAUoKzwlnAAAA"
+        },
+        {
+          "name": "Dell XPS 13 9310 FHD+ PCIe Gen 4.0x4 NVMe",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9qe0A786OaAHSIA1y_5ht9QH7lEduhgkFNcmeWlD-cHtgr4tkqr5p&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+9310&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExc2QwejFtcTP6AQCwBACiBRBEZWxsIFhQUyAxMyA5MzEw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFCY-GnYgAAAA&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQs9oBKAB6BAhiEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+9310&stick=H4sIAAAAAAAAAAFiAJ3_CDEiDS9nLzExc2QwejFtcTP6AQCwBACiBRBEZWxsIFhQUyAxMyA5MzEw2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAFCY-GnYgAAAA"
+        },
+        {
+          "name": "Dell XPS 16 9640 16.3\" Laptop Intel Core Ultra 9 185H",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0AkvEdsyylbwQR7vDUsWTe100fxgPMoUj4QDi&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+16+9640+16.3%22+Laptop+Intel+Core+Ultra+9+185H&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzPys0yjDcs-MXIsIGFYRGrqUtqTo5CRECwgqGZgqWZiQGQ1jNWUvBJLCjJL1DwzCtJzVFwzi9KVQjNKSlKVLBUMLQw9bjFJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYALAu2KocAAAA&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQs9oBKAB6BAhiECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+16+9640+16.3%22+Laptop+Intel+Core+Ultra+9+185H&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzPys0yjDcs-MXIsIGFYRGrqUtqTo5CRECwgqGZgqWZiQGQ1jNWUvBJLCjJL1DwzCtJzVFwzi9KVQjNKSlKVLBUMLQw9bjFJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYALAu2KocAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 9350",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+9350&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiXARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+9350"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 Plus",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+Plus&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiWARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+Plus"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 12th Gen",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+12th+Gen&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiSARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+12th+Gen"
+    },
+    {
+      "block_position": 1,
+      "query": "Buy dell xps 13 amazon",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Buy+dell+xps+13+amazon&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiQARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+dell+xps+13+amazon"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 9315",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+9315&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiNARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+9315"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 9350 i7",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+9350+i7&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiKARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+9350+i7"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+10&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiIARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+10"
+    },
+    {
+      "block_position": 1,
+      "query": "Dell XPS 13 release date",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dell+XPS+13+release+date&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ1QJ6BQiDARAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dell+XPS+13+release+date"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+sale&shoprs=CAESBEoCGAEYBioPYnV5IGRlbGwgeHBzIDEzMhMIBhIHT24gc2FsZRgCIgRKAhgBWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAF6BAghEH8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+sale"
+    },
+    {
+      "query": "Nearby",
+      "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+nearby&shoprs=CAEYAyoPYnV5IGRlbGwgeHBzIDEzMgwIAxIGTmVhcmJ5GAJYi6ogYAE&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAJ6BQghEIAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+nearby"
+    },
+    {
+      "query": "Laptops",
+      "link": "https://www.google.com/search?q=laptops+buy+dell+xps+13&shoprs=CAEYCSoPYnV5IGRlbGwgeHBzIDEzMgsICRIHTGFwdG9wc2AB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAN6BQghEIEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=laptops+buy+dell+xps+13"
+    },
+    {
+      "query": "Under $200",
+      "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+under+$200&shoprs=CAESDRILEQAAAACE16dBGAEYBSoPYnV5IGRlbGwgeHBzIDEzMiMIBRIKVW5kZXIgJDIwMBgCIg0SCxEAAAAAhNenQRgBKgIYAViLqiBgAQ&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAR6BQghEIIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+under+%24200"
+    },
+    {
+      "query": "New",
+      "link": "https://www.google.com/search?q=new+Buy+Dell+XPS+13&shoprs=CAEYCioPYnV5IGRlbGwgeHBzIDEzMgcIChIDTmV3WIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAV6BQghEIMB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+Buy+Dell+XPS+13"
+    },
+    {
+      "query": "Used",
+      "link": "https://www.google.com/search?q=used+Buy+Dell+XPS+13&shoprs=CAEYCioPYnV5IGRlbGwgeHBzIDEzMggIChIEVXNlZFiLqiBgAQ&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAZ6BQghEIQB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=used+Buy+Dell+XPS+13"
+    },
+    {
+      "query": "16 GB RAM",
+      "link": "https://www.google.com/search?q=16+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAADBAEQAAAAAAADBAGAEqD2J1eSBkZWxsIHhwcyAxMzI3CAESCTE2IEdCIFJBTSIaKhgIsKY-EhIJAAAAAAAAMEARAAAAAAAAMEAqAhgBOggIsKY-EAAwBliLqiBgAQ&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAd6BQghEIUB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=16+gb+ram+buy+dell+xps+13"
+    },
+    {
+      "query": "Touchscreen",
+      "link": "https://www.google.com/search?q=touchscreen+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILVG91Y2hzY3JlZW46CgicljcQnZY3MANYi6ogYAE&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAh6BQghEIYB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=touchscreen+buy+dell+xps+13"
+    },
+    {
+      "query": "8 GB RAM",
+      "link": "https://www.google.com/search?q=8+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAACBAEQAAAAAAACBAGAEqD2J1eSBkZWxsIHhwcyAxMzI2CAESCDggR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAAgQBEAAAAAAAAgQCoCGAE6CAiwpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAl6BQghEIcB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=8+gb+ram+buy+dell+xps+13"
+    },
+    {
+      "query": "Usa",
+      "link": "https://www.google.com/search?q=usa+buy+dell+xps+13&shoprs=CAEYEioPYnV5IGRlbGwgeHBzIDEzMgcIEhIDVXNhYAE&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAp6BQghEIgB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=usa+buy+dell+xps+13"
+    },
+    {
+      "query": "Solid State Drive",
+      "link": "https://www.google.com/search?q=solid+state+drive+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMiEIARIRU29saWQgU3RhdGUgRHJpdmU6CgiR0zoQk9M6MAJYi6ogYAE&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAt6BQghEIkB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=solid+state+drive+buy+dell+xps+13"
+    },
+    {
+      "query": "32 GB RAM",
+      "link": "https://www.google.com/search?q=32+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAAEBAEQAAAAAAAEBAGAEqD2J1eSBkZWxsIHhwcyAxMzI3CAESCTMyIEdCIFJBTSIaKhgIsKY-EhIJAAAAAAAAQEARAAAAAAAAQEAqAhgBOggIsKY-EAAwBliLqiBgAQ&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKAx6BQghEIoB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=32+gb+ram+buy+dell+xps+13"
+    },
+    {
+      "query": "Convertible",
+      "link": "https://www.google.com/search?q=convertible+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILQ29udmVydGlibGU6CgjjkTcQ5JE3MANYi6ogYAE&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKA16BQghEIsB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=convertible+buy+dell+xps+13"
+    },
+    {
+      "query": "4 GB RAM",
+      "link": "https://www.google.com/search?q=4+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAABBAEQAAAAAAABBAGAEqD2J1eSBkZWxsIHhwcyAxMzI2CAESCDQgR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAAQQBEAAAAAAAAQQCoCGAE6CAiwpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKA56BQghEIwB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=4+gb+ram+buy+dell+xps+13"
+    },
+    {
+      "query": "6 GB RAM",
+      "link": "https://www.google.com/search?q=6+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAABhAEQAAAAAAABhAGAEqD2J1eSBkZWxsIHhwcyAxMzI2CAESCDYgR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAAYQBEAAAAAAAAYQCoCGAE6CAiwpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKA96BQghEI0B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=6+gb+ram+buy+dell+xps+13"
+    },
+    {
+      "query": "Intel CPU",
+      "link": "https://www.google.com/search?q=intel+cpu+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhkIARIJSW50ZWwgQ1BVOgoI_fsqEP77KjAAWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBB6BQghEI4B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=intel+cpu+buy+dell+xps+13"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+buy+dell+xps+13&shoprs=CAEYEioPYnV5IGRlbGwgeHBzIDEzMgoIEhIGT25saW5lYAE&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBF6BQghEI8B",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=online+buy+dell+xps+13"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+buy+dell+xps+13&shoprs=CAEYEioPYnV5IGRlbGwgeHBzIDEzMgkIEhIFUHJpY2VgAQ&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBJ6BQghEJAB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=price+buy+dell+xps+13"
+    },
+    {
+      "query": "Intel GPU",
+      "link": "https://www.google.com/search?q=intel+gpu+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhkIARIJSW50ZWwgR1BVOgoIkt8sEPnfLDAAWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBN6BQghEJEB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=intel+gpu+buy+dell+xps+13"
+    },
+    {
+      "query": "Store",
+      "link": "https://www.google.com/search?q=store+buy+dell+xps+13&shoprs=CAEYEioPYnV5IGRlbGwgeHBzIDEzMgkIEhIFU3RvcmVgAQ&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBR6BQghEJIB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=store+buy+dell+xps+13"
+    },
+    {
+      "query": "1.8 – 2.8 GHz CPU",
+      "link": "https://www.google.com/search?q=1.8+ghz+cpu+to+2.8+ghz+cpu+buy+dell+xps+13&shoprs=CAESGioYCLGmPhISCQAAAMDMzPw_EQAAAGBmZgZAGAEqD2J1eSBkZWxsIHhwcyAxMzJdCAESEzEuOCDigJMgMi44IEdIeiBDUFUiGioYCLGmPhISCQAAAMDMzPw_EQAAAGBmZgZAKh4KGjEuOCBHSHogQ1BVIHRvIDIuOCBHSHogQ1BVGAE6CAixpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBV6BQghEJMB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1.8+ghz+cpu+to+2.8+ghz+cpu+buy+dell+xps+13"
+    },
+    {
+      "query": "2.8 – 4 GHz CPU",
+      "link": "https://www.google.com/search?q=2.8+ghz+cpu+to+4+ghz+cpu+buy+dell+xps+13&shoprs=CAESGioYCLGmPhISCQAAAGBmZgZAEQAAAAAAABBAGAEqD2J1eSBkZWxsIHhwcyAxMzJZCAESETIuOCDigJMgNCBHSHogQ1BVIhoqGAixpj4SEgkAAABgZmYGQBEAAAAAAAAQQCocChgyLjggR0h6IENQVSB0byA0IEdIeiBDUFUYAToICLGmPhAAMAZYi6ogYAE&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBZ6BQghEJQB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=2.8+ghz+cpu+to+4+ghz+cpu+buy+dell+xps+13"
+    },
+    {
+      "query": "Over 4 GHz CPU",
+      "link": "https://www.google.com/search?q=over+4+ghz+cpu+buy+dell+xps+13&shoprs=CAESESoPCLGmPhIJCQAAAAAAABBAGAEqD2J1eSBkZWxsIHhwcyAxMzIzCAESDk92ZXIgNCBHSHogQ1BVIhEqDwixpj4SCQkAAAAAAAAQQCoCGAE6CAixpj4QADAGWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBd6BQghEJUB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+4+ghz+cpu+buy+dell+xps+13"
+    },
+    {
+      "query": "Silver",
+      "link": "https://www.google.com/search?q=silver+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhYIARIGU2lsdmVyOgoIl99oEJrfaDAAWIuqIGAB&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQip4GKBh6BQghEJYB",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=silver+buy+dell+xps+13"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Stores",
+      "options": [
+        {
+          "title": "Best Buy",
+          "link": "https://www.google.com/search?q=best+buy+dell+xps+13&shoprs=CAEYAioPYnV5IGRlbGwgeHBzIDEzMgwIAhIIQmVzdCBCdXlYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=best+buy+dell+xps+13"
+        },
+        {
+          "title": "eBay",
+          "link": "https://www.google.com/search?q=ebay+buy+dell+xps+13&shoprs=CAEYAioPYnV5IGRlbGwgeHBzIDEzMggIAhIEZUJheViLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEAg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=ebay+buy+dell+xps+13"
+        },
+        {
+          "title": "Walmart",
+          "link": "https://www.google.com/search?q=walmart+buy+dell+xps+13&shoprs=CAEYAioPYnV5IGRlbGwgeHBzIDEzMgsIAhIHV2FsbWFydFiLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEAk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=walmart+buy+dell+xps+13"
+        },
+        {
+          "title": "Back Market",
+          "link": "https://www.google.com/search?q=back+market+buy+dell+xps+13&shoprs=CAEYAioPYnV5IGRlbGwgeHBzIDEzMg8IAhILQmFjayBNYXJrZXRYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=back+market+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Price",
+      "options": [
+        {
+          "title": "Under $200",
+          "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+under+$200&shoprs=CAESDRILEQAAAACE16dBGAEYBSoPYnV5IGRlbGwgeHBzIDEzMiMIBRIKVW5kZXIgJDIwMBgCIg0SCxEAAAAAhNenQRgBKgIYAViLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEBA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+under+%24200"
+        },
+        {
+          "title": "$200 - $500",
+          "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+between+$200+and+$500&shoprs=CAESFhIUCQAAAACE16dBEQAAAABlzb1BGAEYBSoPYnV5IGRlbGwgeHBzIDEzMi0IBRILJDIwMCAtICQ1MDAYAiIWEhQJAAAAAITXp0ERAAAAAGXNvUEYASoCGAFYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEBE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+between+%24200+and+%24500"
+        },
+        {
+          "title": "$500 - $1,000",
+          "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+between+$500+and+$1,000&shoprs=CAESFhIUCQAAAABlzb1BEQAAAABlzc1BGAEYBSoPYnV5IGRlbGwgeHBzIDEzMi8IBRINJDUwMCAtICQxLDAwMBgCIhYSFAkAAAAAZc29QREAAAAAZc3NQRgBKgIYAViLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEBI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+between+%24500+and+%241%2C000"
+        },
+        {
+          "title": "Over $1,000",
+          "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+over+$1,000&shoprs=CAESDRILCQAAAABlzc1BGAEYBSoPYnV5IGRlbGwgeHBzIDEzMiQIBRILT3ZlciAkMSwwMDAYAiINEgsJAAAAAGXNzUEYASoCGAFYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEBM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+over+%241%2C000"
+        }
+      ]
+    },
+    {
+      "type": "Sort by",
+      "options": [
+        {
+          "title": "Price: low to high",
+          "link": "https://www.google.com/search?q=buy+dell+xps+13&shoprs=CAEYFyoPYnV5IGRlbGwgeHBzIDEzMhwIFxISUHJpY2U6IGxvdyB0byBoaWdoKgQQARgBYAKIAQE&udm=3&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEBo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+dell+xps+13"
+        },
+        {
+          "title": "Price: high to low",
+          "link": "https://www.google.com/search?q=buy+dell+xps+13&shoprs=CAEYFyoPYnV5IGRlbGwgeHBzIDEzMhwIFxISUHJpY2U6IGhpZ2ggdG8gbG93KgQQARgBYAKIAQI&udm=3&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEBs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Installed Memory",
+      "options": [
+        {
+          "title": "4 GB RAM",
+          "link": "https://www.google.com/search?q=4+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAABBAEQAAAAAAABBAGAEqD2J1eSBkZWxsIHhwcyAxMzI2CAESCDQgR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAAQQBEAAAAAAAAQQCoCGAE6CAiwpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEB8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=4+gb+ram+buy+dell+xps+13"
+        },
+        {
+          "title": "6 GB RAM",
+          "link": "https://www.google.com/search?q=6+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAABhAEQAAAAAAABhAGAEqD2J1eSBkZWxsIHhwcyAxMzI2CAESCDYgR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAAYQBEAAAAAAAAYQCoCGAE6CAiwpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghECA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=6+gb+ram+buy+dell+xps+13"
+        },
+        {
+          "title": "8 GB RAM",
+          "link": "https://www.google.com/search?q=8+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAACBAEQAAAAAAACBAGAEqD2J1eSBkZWxsIHhwcyAxMzI2CAESCDggR0IgUkFNIhoqGAiwpj4SEgkAAAAAAAAgQBEAAAAAAAAgQCoCGAE6CAiwpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghECE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=8+gb+ram+buy+dell+xps+13"
+        },
+        {
+          "title": "16 GB RAM",
+          "link": "https://www.google.com/search?q=16+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAADBAEQAAAAAAADBAGAEqD2J1eSBkZWxsIHhwcyAxMzI3CAESCTE2IEdCIFJBTSIaKhgIsKY-EhIJAAAAAAAAMEARAAAAAAAAMEAqAhgBOggIsKY-EAAwBliLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghECI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=16+gb+ram+buy+dell+xps+13"
+        },
+        {
+          "title": "32 GB RAM",
+          "link": "https://www.google.com/search?q=32+gb+ram+buy+dell+xps+13&shoprs=CAESGioYCLCmPhISCQAAAAAAAEBAEQAAAAAAAEBAGAEqD2J1eSBkZWxsIHhwcyAxMzI3CAESCTMyIEdCIFJBTSIaKhgIsKY-EhIJAAAAAAAAQEARAAAAAAAAQEAqAhgBOggIsKY-EAAwBliLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAR6BAghECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=32+gb+ram+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Features",
+      "options": [
+        {
+          "title": "Touchscreen",
+          "link": "https://www.google.com/search?q=touchscreen+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILVG91Y2hzY3JlZW46CgicljcQnZY3MANYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghECc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=touchscreen+buy+dell+xps+13"
+        },
+        {
+          "title": "Convertible",
+          "link": "https://www.google.com/search?q=convertible+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILQ29udmVydGlibGU6CgjjkTcQ5JE3MANYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghECg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=convertible+buy+dell+xps+13"
+        },
+        {
+          "title": "With Backlit Keyboard",
+          "link": "https://www.google.com/search?q=buy+dell+xps+13+with+backlit+keyboard&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMikIARIVV2l0aCBCYWNrbGl0IEtleWJvYXJkGAI6DAiK2M4BEIvYzgEwA1iLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghECk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+dell+xps+13+with+backlit+keyboard"
+        },
+        {
+          "title": "With No-glare Screen",
+          "link": "https://www.google.com/search?q=buy+dell+xps+13+with+no-glare+screen&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMigIARIUV2l0aCBOby1nbGFyZSBTY3JlZW4YAjoMCO6C-QEQ74L5ATADWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghECo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+dell+xps+13+with+no-glare+screen"
+        },
+        {
+          "title": "Energy Star",
+          "link": "https://www.google.com/search?q=energy+star+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMh0IARILRW5lcmd5IFN0YXI6DAj23IcCEPfchwIwA1iLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAR6BAghECs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=energy+star+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=Buy+Dell+XPS+13&shoprs=CAESBWIDCJADGB4qD2J1eSBkZWxsIHhwcyAxMzIVCB4SCDQgYW5kIHVwIgViAwiQA0AEYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEC8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13"
+        }
+      ]
+    },
+    {
+      "type": "Processor Speed",
+      "options": [
+        {
+          "title": "Under 1.3 GHz CPU",
+          "link": "https://www.google.com/search?q=under+1.3+ghz+cpu+buy+dell+xps+13&shoprs=CAESESoPCLGmPhIJEQAAAMDMzPQ_GAEqD2J1eSBkZWxsIHhwcyAxMzI2CAESEVVuZGVyIDEuMyBHSHogQ1BVIhEqDwixpj4SCREAAADAzMz0PyoCGAE6CAixpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEDQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=under+1.3+ghz+cpu+buy+dell+xps+13"
+        },
+        {
+          "title": "1.3 – 1.8 GHz CPU",
+          "link": "https://www.google.com/search?q=1.3+ghz+cpu+to+1.8+ghz+cpu+buy+dell+xps+13&shoprs=CAESGioYCLGmPhISCQAAAMDMzPQ_EQAAAMDMzPw_GAEqD2J1eSBkZWxsIHhwcyAxMzJdCAESEzEuMyDigJMgMS44IEdIeiBDUFUiGioYCLGmPhISCQAAAMDMzPQ_EQAAAMDMzPw_Kh4KGjEuMyBHSHogQ1BVIHRvIDEuOCBHSHogQ1BVGAE6CAixpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEDU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1.3+ghz+cpu+to+1.8+ghz+cpu+buy+dell+xps+13"
+        },
+        {
+          "title": "1.8 – 2.8 GHz CPU",
+          "link": "https://www.google.com/search?q=1.8+ghz+cpu+to+2.8+ghz+cpu+buy+dell+xps+13&shoprs=CAESGioYCLGmPhISCQAAAMDMzPw_EQAAAGBmZgZAGAEqD2J1eSBkZWxsIHhwcyAxMzJdCAESEzEuOCDigJMgMi44IEdIeiBDUFUiGioYCLGmPhISCQAAAMDMzPw_EQAAAGBmZgZAKh4KGjEuOCBHSHogQ1BVIHRvIDIuOCBHSHogQ1BVGAE6CAixpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEDY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1.8+ghz+cpu+to+2.8+ghz+cpu+buy+dell+xps+13"
+        },
+        {
+          "title": "2.8 – 4 GHz CPU",
+          "link": "https://www.google.com/search?q=2.8+ghz+cpu+to+4+ghz+cpu+buy+dell+xps+13&shoprs=CAESGioYCLGmPhISCQAAAGBmZgZAEQAAAAAAABBAGAEqD2J1eSBkZWxsIHhwcyAxMzJZCAESETIuOCDigJMgNCBHSHogQ1BVIhoqGAixpj4SEgkAAABgZmYGQBEAAAAAAAAQQCocChgyLjggR0h6IENQVSB0byA0IEdIeiBDUFUYAToICLGmPhAAMAZYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEDc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=2.8+ghz+cpu+to+4+ghz+cpu+buy+dell+xps+13"
+        },
+        {
+          "title": "Over 4 GHz CPU",
+          "link": "https://www.google.com/search?q=over+4+ghz+cpu+buy+dell+xps+13&shoprs=CAESESoPCLGmPhIJCQAAAAAAABBAGAEqD2J1eSBkZWxsIHhwcyAxMzIzCAESDk92ZXIgNCBHSHogQ1BVIhEqDwixpj4SCQkAAAAAAAAQQCoCGAE6CAixpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAR6BAghEDg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+4+ghz+cpu+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "Silver",
+          "link": "https://www.google.com/search?q=silver+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhYIARIGU2lsdmVyOgoIl99oEJrfaDAAWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEDw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=silver+buy+dell+xps+13"
+        },
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhUIARIFQmxhY2s6CgiX32gQmd9oMABYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghED0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+buy+dell+xps+13"
+        },
+        {
+          "title": "White",
+          "link": "https://www.google.com/search?q=white+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhUIARIFV2hpdGU6CgiX32gQo99oMABYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghED4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=white+buy+dell+xps+13"
+        },
+        {
+          "title": "Gray",
+          "link": "https://www.google.com/search?q=gray+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhQIARIER3JheToKCJffaBCc32gwAFiLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghED8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=gray+buy+dell+xps+13"
+        },
+        {
+          "title": "Blue",
+          "link": "https://www.google.com/search?q=blue+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhQIARIEQmx1ZToKCJffaBCh32gwAFiLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAR6BAghEEA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=blue+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Weight",
+      "options": [
+        {
+          "title": "Under 2.6 lb",
+          "link": "https://www.google.com/search?q=under+2.6+lb+buy+dell+xps+13&shoprs=CAESESoPCOKjPhIJEQAAAKBH4fI_GAEqD2J1eSBkZWxsIHhwcyAxMzIxCAESDFVuZGVyIDIuNiBsYiIRKg8I4qM-EgkRAAAAoEfh8j8qAhgBOggI4qM-EAAwBliLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEEQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=under+2.6+lb+buy+dell+xps+13"
+        },
+        {
+          "title": "2.6 – 2.7 lb",
+          "link": "https://www.google.com/search?q=2.6+lb+to+2.7+lb+buy+dell+xps+13&shoprs=CAESGioYCOKjPhISCQAAAKBH4fI_EQAAAKDyqvM_GAEqD2J1eSBkZWxsIHhwcyAxMzJOCAESDjIuNiDigJMgMi43IGxiIhoqGAjioz4SEgkAAACgR-HyPxEAAACg8qrzPyoUChAyLjYgbGIgdG8gMi43IGxiGAE6CAjioz4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEEU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=2.6+lb+to+2.7+lb+buy+dell+xps+13"
+        },
+        {
+          "title": "2.7 – 2.9 lb",
+          "link": "https://www.google.com/search?q=2.7+lb+to+2.9+lb+buy+dell+xps+13&shoprs=CAESGioYCOKjPhISCQAAAKDyqvM_EQAAAACB3fQ_GAEqD2J1eSBkZWxsIHhwcyAxMzJOCAESDjIuNyDigJMgMi45IGxiIhoqGAjioz4SEgkAAACg8qrzPxEAAAAAgd30PyoUChAyLjcgbGIgdG8gMi45IGxiGAE6CAjioz4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEEY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=2.7+lb+to+2.9+lb+buy+dell+xps+13"
+        },
+        {
+          "title": "Over 2.9 lb",
+          "link": "https://www.google.com/search?q=over+2.9+lb+buy+dell+xps+13&shoprs=CAESESoPCOKjPhIJCQAAAACB3fQ_GAEqD2J1eSBkZWxsIHhwcyAxMzIwCAESC092ZXIgMi45IGxiIhEqDwjioz4SCQkAAAAAgd30PyoCGAE6CAjioz4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEEc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+2.9+lb+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Available Ports",
+      "options": [
+        {
+          "title": "USB-C",
+          "link": "https://www.google.com/search?q=usb-c+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhcIARIFVVNCLUM6DAiM9fkBEI71-QEwAFiLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEEs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=usb-c+buy+dell+xps+13"
+        },
+        {
+          "title": "HDMI",
+          "link": "https://www.google.com/search?q=hdmi+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhYIARIESERNSToMCIz1-QEQj_X5ATAAWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEEw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=hdmi+buy+dell+xps+13"
+        },
+        {
+          "title": "Ethernet",
+          "link": "https://www.google.com/search?q=ethernet+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhoIARIIRXRoZXJuZXQ6DAiM9fkBEJD1-QEwAFiLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEE0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=ethernet+buy+dell+xps+13"
+        },
+        {
+          "title": "3.5 mm Jack",
+          "link": "https://www.google.com/search?q=3.5+mm+jack+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMh0IARILMy41IG1tIEphY2s6DAiM9fkBEJL1-QEwAFiLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEE4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=3.5+mm+jack+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Resolution",
+      "options": [
+        {
+          "title": "3840 x 2160",
+          "link": "https://www.google.com/search?q=3840+x+2160+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhwIARILMzg0MCB4IDIxNjA6CwjA-yoQ9-f3ATAAWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEFI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=3840+x+2160+buy+dell+xps+13"
+        },
+        {
+          "title": "1920 x 1080",
+          "link": "https://www.google.com/search?q=1920+x+1080+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILMTkyMCB4IDEwODA6CgjA-yoQzPsqMABYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEFM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1920+x+1080+buy+dell+xps+13"
+        },
+        {
+          "title": "1920 x 1200",
+          "link": "https://www.google.com/search?q=1920+x+1200+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILMTkyMCB4IDEyMDA6CgjA-yoQwfsqMABYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEFQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=1920+x+1200+buy+dell+xps+13"
+        },
+        {
+          "title": "3200 x 1800",
+          "link": "https://www.google.com/search?q=3200+x+1800+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILMzIwMCB4IDE4MDA6CgjA-yoQxp85MABYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEFU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=3200+x+1800+buy+dell+xps+13"
+        },
+        {
+          "title": "2880 x 1800",
+          "link": "https://www.google.com/search?q=2880+x+1800+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhsIARILMjg4MCB4IDE4MDA6CgjA-yoQ8tQuMABYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAR6BAghEFY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=2880+x+1800+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Battery Life",
+      "options": [
+        {
+          "title": "Under 12 hours battery life",
+          "link": "https://www.google.com/search?q=under+12+hours+battery+life+buy+dell+xps+13&shoprs=CAESESoPCLOmPhIJEQAAAAAAAChAGAEqD2J1eSBkZWxsIHhwcyAxMzJACAESG1VuZGVyIDEyIGhvdXJzIGJhdHRlcnkgbGlmZSIRKg8Is6Y-EgkRAAAAAAAAKEAqAhgBOggIs6Y-EAAwBliLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEFo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=under+12+hours+battery+life+buy+dell+xps+13"
+        },
+        {
+          "title": "12 – 18 hours battery life",
+          "link": "https://www.google.com/search?q=12+hours+battery+life+to+18+hours+battery+life+buy+dell+xps+13&shoprs=CAESGioYCLOmPhISCQAAAAAAAChAEQAAAAAAADJAGAEqD2J1eSBkZWxsIHhwcyAxMzJ6CAESHDEyIOKAkyAxOCBob3VycyBiYXR0ZXJ5IGxpZmUiGioYCLOmPhISCQAAAAAAAChAEQAAAAAAADJAKjIKLjEyIGhvdXJzIGJhdHRlcnkgbGlmZSB0byAxOCBob3VycyBiYXR0ZXJ5IGxpZmUYAToICLOmPhAAMAZYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEFs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=12+hours+battery+life+to+18+hours+battery+life+buy+dell+xps+13"
+        },
+        {
+          "title": "18 – 22 hours battery life",
+          "link": "https://www.google.com/search?q=18+hours+battery+life+to+22+hours+battery+life+buy+dell+xps+13&shoprs=CAESGioYCLOmPhISCQAAAAAAADJAEQAAAAAAADZAGAEqD2J1eSBkZWxsIHhwcyAxMzJ6CAESHDE4IOKAkyAyMiBob3VycyBiYXR0ZXJ5IGxpZmUiGioYCLOmPhISCQAAAAAAADJAEQAAAAAAADZAKjIKLjE4IGhvdXJzIGJhdHRlcnkgbGlmZSB0byAyMiBob3VycyBiYXR0ZXJ5IGxpZmUYAToICLOmPhAAMAZYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEFw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=18+hours+battery+life+to+22+hours+battery+life+buy+dell+xps+13"
+        },
+        {
+          "title": "Over 22 hours battery life",
+          "link": "https://www.google.com/search?q=over+22+hours+battery+life+buy+dell+xps+13&shoprs=CAESESoPCLOmPhIJCQAAAAAAADZAGAEqD2J1eSBkZWxsIHhwcyAxMzI_CAESGk92ZXIgMjIgaG91cnMgYmF0dGVyeSBsaWZlIhEqDwizpj4SCQkAAAAAAAA2QCoCGAE6CAizpj4QADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEF0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=over+22+hours+battery+life+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Biometric Security",
+      "options": [
+        {
+          "title": "Fingerprint Scan",
+          "link": "https://www.google.com/search?q=fingerprint+scan+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMiIIARIQRmluZ2VycHJpbnQgU2NhbjoMCPnn9wEQ--f3ATAAWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEGE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=fingerprint+scan+buy+dell+xps+13"
+        },
+        {
+          "title": "Facial Recognition",
+          "link": "https://www.google.com/search?q=facial+recognition+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMiQIARISRmFjaWFsIFJlY29nbml0aW9uOgwI-ef3ARD65_cBMABYi6ogYAI&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEGI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=facial+recognition+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Free shipping",
+      "options": [
+        {
+          "title": "Free shipping",
+          "link": "https://www.google.com/search?q=Buy+Dell+XPS+13+free+shipping&shoprs=CAESBFICEAEYGSoPYnV5IGRlbGwgeHBzIDEzMhcIGRINRnJlZSBzaGlwcGluZyIEUgIQAWAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEGY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13+free+shipping"
+        }
+      ]
+    },
+    {
+      "type": "Number of Cores",
+      "options": [
+        {
+          "title": "Quad Core",
+          "link": "https://www.google.com/search?q=quad+core+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhkIARIJUXVhZCBDb3JlOgoIodRREKTUUTAAWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEGo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=quad+core+buy+dell+xps+13"
+        },
+        {
+          "title": "Dual Core",
+          "link": "https://www.google.com/search?q=dual+core+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhkIARIJRHVhbCBDb3JlOgoIodRREKLUUTAAWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEGs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=dual+core+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Max Supported RAM",
+      "options": [
+        {
+          "title": "4 GB Supported",
+          "link": "https://www.google.com/search?q=4+gb+supported+buy+dell+xps+13&shoprs=CAESGioYCLTUURISCQAAAAAAABBAEQAAAAAAABBAGAEqD2J1eSBkZWxsIHhwcyAxMzI8CAESDjQgR0IgU3VwcG9ydGVkIhoqGAi01FESEgkAAAAAAAAQQBEAAAAAAAAQQCoCGAE6CAi01FEQADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEG8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=4+gb+supported+buy+dell+xps+13"
+        },
+        {
+          "title": "8 GB Supported",
+          "link": "https://www.google.com/search?q=8+gb+supported+buy+dell+xps+13&shoprs=CAESGioYCLTUURISCQAAAAAAACBAEQAAAAAAACBAGAEqD2J1eSBkZWxsIHhwcyAxMzI8CAESDjggR0IgU3VwcG9ydGVkIhoqGAi01FESEgkAAAAAAAAgQBEAAAAAAAAgQCoCGAE6CAi01FEQADAGWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEHA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=8+gb+supported+buy+dell+xps+13"
+        },
+        {
+          "title": "16 GB Supported",
+          "link": "https://www.google.com/search?q=16+gb+supported+buy+dell+xps+13&shoprs=CAESGioYCLTUURISCQAAAAAAADBAEQAAAAAAADBAGAEqD2J1eSBkZWxsIHhwcyAxMzI9CAESDzE2IEdCIFN1cHBvcnRlZCIaKhgItNRREhIJAAAAAAAAMEARAAAAAAAAMEAqAhgBOggItNRREAAwBliLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAJ6BAghEHE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=16+gb+supported+buy+dell+xps+13"
+        },
+        {
+          "title": "32 GB Supported",
+          "link": "https://www.google.com/search?q=32+gb+supported+buy+dell+xps+13&shoprs=CAESGioYCLTUURISCQAAAAAAAEBAEQAAAAAAAEBAGAEqD2J1eSBkZWxsIHhwcyAxMzI9CAESDzMyIEdCIFN1cHBvcnRlZCIaKhgItNRREhIJAAAAAAAAQEARAAAAAAAAQEAqAhgBOggItNRREAAwBliLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAN6BAghEHI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=32+gb+supported+buy+dell+xps+13"
+        }
+      ]
+    },
+    {
+      "type": "Refresh Rate",
+      "options": [
+        {
+          "title": "60Hz",
+          "link": "https://www.google.com/search?q=60hz+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhYIARIENjBIejoMCOv0-QEQlPX5ATAAWIuqIGAC&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAB6BAghEHg",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=60hz+buy+dell+xps+13"
+        },
+        {
+          "title": "120Hz",
+          "link": "https://www.google.com/search?q=120hz+buy+dell+xps+13&shoprs=CAEYASoPYnV5IGRlbGwgeHBzIDEzMhcIARIFMTIwSHo6DAjr9PkBEJX1-QEwAFiLqiBgAg&sa=X&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ268JKAF6BAghEHk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=120hz+buy+dell+xps+13"
+        }
+      ]
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "XPS 13 - buy or not?",
+      "link": "https://www.reddit.com/r/DellXPS/comments/1et1h8z/xps_13_buy_or_not/",
+      "date": "1 year ago",
+      "extensions": [
+        "r/DellXPS",
+        "20+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "I have no experience with the new/current XPS 13 (formerly known as XPS 13 Plus) - but have ...",
+          "link": "https://www.reddit.com/r/DellXPS/comments/1et1h8z/xps_13_buy_or_not/lia0ztx/",
+          "extensions": [
+            "Top answer",
+            "6 votes",
+            "a year ago"
+          ]
+        },
+        {
+          "snippet": "It's a quality device that oozes style. IF you can get past the stylish but less functional ...",
+          "link": "https://www.reddit.com/r/DellXPS/comments/1et1h8z/xps_13_buy_or_not/lic9wei/",
+          "extensions": [
+            "2 votes",
+            "a year ago"
+          ]
+        },
+        {
+          "snippet": "Ive got an old 9343. Lucky for the touch screen as my touch pad for the mouse doesnt ...",
+          "link": "https://www.reddit.com/r/DellXPS/comments/1et1h8z/xps_13_buy_or_not/liceobg/",
+          "extensions": [
+            "2 votes",
+            "a year ago"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Which xps 13 should I get",
+      "link": "https://www.reddit.com/r/Dell/comments/1hlmhpk/which_xps_13_should_i_get/",
+      "date": "1 year ago",
+      "extensions": [
+        "r/Dell",
+        "10+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "Dell XPS 13 Lunar Lake. Excellent battery life, quick CPU performance, and good for ...",
+          "link": "https://www.reddit.com/r/Dell/comments/1hlmhpk/which_xps_13_should_i_get/m3nguy3/",
+          "extensions": [
+            "Top answer",
+            "a year ago"
+          ]
+        },
+        {
+          "snippet": "Why would you wanna go from MBA to XPS? I own both and use both. Apple is superior ...",
+          "link": "https://www.reddit.com/r/Dell/comments/1hlmhpk/which_xps_13_should_i_get/m3pntn2/",
+          "extensions": [
+            "a year ago"
+          ]
+        },
+        {
+          "snippet": "I am the IT guy in a small company and we have a number of different XPS 13 Laptops. Unless ...",
+          "link": "https://www.reddit.com/r/Dell/comments/1hlmhpk/which_xps_13_should_i_get/mghiek8/",
+          "extensions": [
+            "11 months ago"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Should I buy a Dell XPS 13 on Amazon, best Buy, or on Dell's online store?",
+      "link": "https://www.quora.com/Should-I-buy-a-Dell-XPS-13-on-Amazon-best-Buy-or-on-Dells-online-store",
+      "date": "4 years ago",
+      "extensions": [
+        "5 answers"
+      ],
+      "source": "Quora",
+      "answers": [
+        {
+          "snippet": "I’d go for Dell online, but if there’s a physical store nearby, I would also recommend going there. I hope this helps.",
+          "link": "https://www.quora.com/Should-I-buy-a-Dell-XPS-13-on-Amazon-best-Buy-or-on-Dells-online-store?top_ans=311281319",
+          "extensions": [
+            "Top answer",
+            "2 votes",
+            "4 years ago"
+          ]
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=10&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8NMDegQIEhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=10&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAE",
+      "3": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=20&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAG",
+      "4": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=30&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAI",
+      "5": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=40&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAK",
+      "6": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=50&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAM",
+      "7": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=60&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAO",
+      "8": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=70&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAQ",
+      "9": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=80&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAS",
+      "10": "https://www.google.com/search?q=Buy+Dell+XPS+13&sca_esv=5b6dfac1f9c325dc&ei=6tOMaZrAGoXc2roP9vzBmQU&start=90&sa=N&sstk=Af77f_eI2UW4gdQl7OsGYaXXdeHesUOyoZjZ5zmWhUC2P-S7xXqHE9KCJgRqdabYjhRVzSNKspGKgC8elnz8nyA20PflLf-sJfI7_w&ved=2ahUKEwia3c_kkdKSAxUFrlYBHXZ-MFMQ8tMDegQIEhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Buy+Dell+XPS+13&start=90"
+    }
+  }
+}

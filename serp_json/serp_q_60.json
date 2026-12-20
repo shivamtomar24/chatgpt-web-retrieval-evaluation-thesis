@@ -1,0 +1,935 @@
+{
+  "search_metadata": {
+    "id": "698cd46ea68855cdef19e300",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tOTcBnOXr0cXTAJbrM4elg/698cd46ea68855cdef19e300.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/tOTcBnOXr0cXTAJbrM4elg/698cd46ea68855cdef19e300.json_with_pixel_position",
+    "created_at": "2026-02-11 19:11:42 UTC",
+    "processed_at": "2026-02-11 19:11:42 UTC",
+    "google_url": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&oq=Difference+between+SEO+and+AEO&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/tOTcBnOXr0cXTAJbrM4elg/698cd46ea68855cdef19e300.html",
+    "total_time_taken": 10.2
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Difference between SEO and AEO",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Difference between SEO and AEO",
+    "total_results": 3920000,
+    "time_taken_displayed": 0.8,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is AEO and SEO?",
+      "type": "featured_snippet",
+      "snippet": "AEO (Answer Engine Optimization) focuses on providing direct, concise answers for AI-powered search engines and voice assistants, while SEO (Search Engine Optimization) aims to improve search rankings and drive organic traffic to websites through traditional search engines like Google and Bing.",
+      "title": "AEO vs. SEO: Key Differences and Importance in Digital ...",
+      "date": "Jan 5, 2026",
+      "link": "https://www.seo.com/ai/aeo-vs-seo/#:~:text=AEO%20(Answer%20Engine%20Optimization)%20focuses,engines%20like%20Google%20and%20Bing.",
+      "displayed_link": "https://www.seo.com › AI and SEO",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IldoYXQgaXMgQUVPIGFuZCBTRU8/IiwibGsiOiJHaE56Wlc4Z1lXNWtJR0ZsYnlCdFpXRnVhVzVuIiwiYnMiOiJjLU15NEJJSnowZ3NVY2dzVm5CMDlWZEl6RXRSQ0hiMXQ1ZlltMmdrS2lWY25Kb1BGa29FMHJtcGlYbVplZWxjWmx6aW5zVWdSUXBKcVNVbHFVVUtKUm1KZVNETjloSkh2SXdrcE1TQVJvSDBJY3NDOVhORmNXbDY1SmNycE9TblFxeEt5VXhMQThxbkZlWG5LcFFVSmFaa2xtVG01eVhtUUt6X1cyeWtKYVdSQVZNUHNoLVhlcUJkWFBwY291R1pPVGxnYzR0U0MzSVNrMVBCNWhpSlNZbVVneVJBQnNBa2dCb0VHQUUiLCJpZCI6ImZjX2Q5U01hWnFFQS1XVnhjOFB3WnpnNlFJXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IldoYXQgaXMgQUVPIGFuZCBTRU8%2FIiwibGsiOiJHaE56Wlc4Z1lXNWtJR0ZsYnlCdFpXRnVhVzVuIiwiYnMiOiJjLU15NEJJSnowZ3NVY2dzVm5CMDlWZEl6RXRSQ0hiMXQ1ZlltMmdrS2lWY25Kb1BGa29FMHJtcGlYbVplZWxjWmx6aW5zVWdSUXBKcVNVbHFVVUtKUm1KZVNETjloSkh2SXdrcE1TQVJvSDBJY3NDOVhORmNXbDY1SmNycE9TblFxeEt5VXhMQThxbkZlWG5LcFFVSmFaa2xtVG01eVhtUUt6X1cyeWtKYVdSQVZNUHNoLVhlcUJkWFBwY291R1pPVGxnYzR0U0MzSVNrMVBCNWhpSlNZbVVneVJBQnNBa2dCb0VHQUUiLCJpZCI6ImZjX2Q5U01hWnFFQS1XVnhjOFB3WnpnNlFJXzEifQ%3D%3D"
+    },
+    {
+      "question": "Is SEO better than AEO?",
+      "type": "featured_snippet",
+      "snippet": "The rise of AI search tools means content marketers need to optimize for two distinct but related discovery paths. SEO still drives valuable organic traffic, while AEO ensures your brand appears in AI-generated answers that increasingly intercept traditional search traffic.",
+      "title": "SEO vs. AEO: A field guide for B2B SaaS content marketers",
+      "date": "Aug 24, 2025",
+      "link": "https://www.animalz.co/blog/seo-vs-aeo#:~:text=The%20rise%20of%20AI%20search,increasingly%20intercept%20traditional%20search%20traffic.",
+      "displayed_link": "https://www.animalz.co › blog › seo-vs-aeo",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp3r5mCIAMn-qQyeNJU7y-D3fDPc2mXowMbIq2nOYH&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IklzIFNFTyBiZXR0ZXIgdGhhbiBBRU8/IiwibGsiOiJHaFpwY3lCelpXOGdZbVYwZEdWeUlIUm9ZVzRnWVdWdiIsImJzIjoiYy1NeTRCSUp6MGdzVWNnc1ZuQjA5VmRJekV0UkNIYjF0NWZZbTJna0tpVmNuSm9QRmtvRTBybXBpWG1aZWVsY1psemluc1VnUlFwSnFTVWxxVVVLSlJtSmVTRE45aEpIdkl3a3BNU0FSb0gwSWNzQzlYTkZjV2w2NUpjcnBPU25RcXhLeVV4TEE4cW5GZVhuS3BRVUphWmtsbVRtNXlYbVFLel9XMnlrSmFXUkFWTVBzaC1YZXFCZFhQcGNvdUdaT1RsZ2M0dFNDM0lTazFQQjVoaUpTWW1VZ3lSQUJzQWtnQm9FR0FFIiwiaWQiOiJmY19kOVNNYVpxRUEtV1Z4YzhQd1p6ZzZRSV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IklzIFNFTyBiZXR0ZXIgdGhhbiBBRU8%2FIiwibGsiOiJHaFpwY3lCelpXOGdZbVYwZEdWeUlIUm9ZVzRnWVdWdiIsImJzIjoiYy1NeTRCSUp6MGdzVWNnc1ZuQjA5VmRJekV0UkNIYjF0NWZZbTJna0tpVmNuSm9QRmtvRTBybXBpWG1aZWVsY1psemluc1VnUlFwSnFTVWxxVVVLSlJtSmVTRE45aEpIdkl3a3BNU0FSb0gwSWNzQzlYTkZjV2w2NUpjcnBPU25RcXhLeVV4TEE4cW5GZVhuS3BRVUphWmtsbVRtNXlYbVFLel9XMnlrSmFXUkFWTVBzaC1YZXFCZFhQcGNvdUdaT1RsZ2M0dFNDM0lTazFQQjVoaUpTWW1VZ3lSQUJzQWtnQm9FR0FFIiwiaWQiOiJmY19kOVNNYVpxRUEtV1Z4YzhQd1p6ZzZRSV8xIn0%3D"
+    },
+    {
+      "question": "How does AEO differ from traditional SEO?",
+      "type": "featured_snippet",
+      "snippet": "In essence, SEO helps search engines find your content, whilst AEO helps AI understand and utilize your content. Both are crucial for visibility in 2025 and beyond.",
+      "title": "SEO vs AEO: What's the difference and why it matters",
+      "date": "Oct 14, 2025",
+      "link": "https://www.optimizely.com/insights/blog/seo-vs-aeo/#:~:text=In%20essence%2C%20SEO%20helps%20search,visibility%20in%202025%20and%20beyond.",
+      "displayed_link": "https://www.optimizely.com › Insights › Blog › 2025 › 10",
+      "source_logo": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/RexS2bkun7R8foeork55gr4kiUUL7EHdjtECRjKUGBc.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIEFFTyBkaWZmZXIgZnJvbSB0cmFkaXRpb25hbCBTRU8/IiwibGsiOiJHaWhvYjNjZ1pHOWxjeUJoWlc4Z1pHbG1abVZ5SUdaeWIyMGdkSEpoWkdsMGFXOXVZV3dnYzJWdiIsImJzIjoiYy1NeTRCSUp6MGdzVWNnc1ZuQjA5VmRJekV0UkNIYjF0NWZZbTJna0tpVmNuSm9QRmtvRTBybXBpWG1aZWVsY1psemluc1VnUlFwSnFTVWxxVVVLSlJtSmVTRE45aEpIdkl3a3BNU0FSb0gwSWNzQzlYTkZjV2w2NUpjcnBPU25RcXhLeVV4TEE4cW5GZVhuS3BRVUphWmtsbVRtNXlYbVFLel9XMnlrSmFXUkFWTVBzaC1YZXFCZFhQcGNvdUdaT1RsZ2M0dFNDM0lTazFQQjVoaUpTWW1VZ3lSQUJzQWtnQm9FR0FFIiwiaWQiOiJmY19kOVNNYVpxRUEtV1Z4YzhQd1p6ZzZRSV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IkhvdyBkb2VzIEFFTyBkaWZmZXIgZnJvbSB0cmFkaXRpb25hbCBTRU8%2FIiwibGsiOiJHaWhvYjNjZ1pHOWxjeUJoWlc4Z1pHbG1abVZ5SUdaeWIyMGdkSEpoWkdsMGFXOXVZV3dnYzJWdiIsImJzIjoiYy1NeTRCSUp6MGdzVWNnc1ZuQjA5VmRJekV0UkNIYjF0NWZZbTJna0tpVmNuSm9QRmtvRTBybXBpWG1aZWVsY1psemluc1VnUlFwSnFTVWxxVVVLSlJtSmVTRE45aEpIdkl3a3BNU0FSb0gwSWNzQzlYTkZjV2w2NUpjcnBPU25RcXhLeVV4TEE4cW5GZVhuS3BRVUphWmtsbVRtNXlYbVFLel9XMnlrSmFXUkFWTVBzaC1YZXFCZFhQcGNvdUdaT1RsZ2M0dFNDM0lTazFQQjVoaUpTWW1VZ3lSQUJzQWtnQm9FR0FFIiwiaWQiOiJmY19kOVNNYVpxRUEtV1Z4YzhQd1p6ZzZRSV8xIn0%3D"
+    },
+    {
+      "question": "Will AEO replace SEO?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "AEO (Answer Engine Optimization) isn't replacing SEO but evolving it for AI, focusing on getting content cited in direct AI answers (like Google's AI Overviews or voice assistants) by providing clear, structured answers, while SEO still targets traditional keyword rankings and driving traffic to a website. Think of SEO as the foundation for site visibility and AEO as the specific tactic to be the trusted source within conversational AI responses, both working together for comprehensive online presence, often using similar tactics like structured data and entity optimization.",
+          "snippet_highlighted_words": [
+            "AEO (Answer Engine Optimization) isn't replacing SEO but evolving it for AI"
+          ],
+          "reference_indexes": [
+            3,
+            4,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "SEO (Search Engine Optimization)",
+          "snippet_links": [
+            {
+              "text": "SEO (Search Engine Optimization)",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SEO+(Search+Engine+Optimization)&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QxccNegUIiAEQAg"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Goal: Rank high on traditional search engine results pages (SERPs) for broad keywords."
+            },
+            {
+              "snippet": "Focus: Driving traffic to your website."
+            },
+            {
+              "snippet": "Tactics: Keyword research, link building, technical SEO, user experience."
+            },
+            {
+              "snippet": "Metrics: Keyword rankings, organic traffic, conversions.",
+              "reference_indexes": [
+                4,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "AEO (Answer Engine Optimization)",
+          "snippet_links": [
+            {
+              "text": "AEO (Answer Engine Optimization)",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AEO+(Answer+Engine+Optimization)&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QxccNegUIjgEQAg"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Goal:",
+              "snippet": "Be the cited, definitive answer within AI-generated responses, voice search, and featured snippets.",
+              "reference_indexes": [
+                7,
+                10
+              ]
+            },
+            {
+              "title": "Focus:",
+              "snippet": "Providing direct, concise answers to user questions.",
+              "reference_indexes": [
+                4,
+                7
+              ]
+            },
+            {
+              "title": "Tactics:",
+              "snippet": "FAQ content, structured data (schema markup), conversational phrasing, building trust signals, entity optimization.",
+              "reference_indexes": [
+                6,
+                7,
+                9
+              ]
+            },
+            {
+              "title": "Metrics:",
+              "snippet": "Mentions in AI Overviews, citations in AI answers, voice search placements.",
+              "reference_indexes": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Why you need both"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Evolution, not replacement:",
+              "snippet": "AEO builds on SEO's foundation; if your site isn't well-optimized (SEO), AI tools won't see it as a reliable source for answers (AEO).",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "title": "Different user behavior:",
+              "snippet": "SEO targets users looking to browse; AEO targets users seeking immediate, direct answers from AI or voice assistants.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Combined strategy:",
+              "snippet": "Successful modern strategies use SEO to draw visitors in and AEO to get your content featured in the new AI-driven answer landscape, ensuring visibility everywhere.",
+              "reference_indexes": [
+                0,
+                3,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "GEO vs AEO vs AI — Which one is shaping the real future of SEO?",
+          "link": "https://www.reddit.com/r/seogrowth/comments/1npa1i3/geo_vs_aeo_vs_ai_which_one_is_shaping_the_real/#:~:text=GEO%20isn't%20going%20away,%E2%80%A2%205mo%20ago",
+          "snippet": "Sep 24, 2025 — GEO isn't going away anytime soon — Google search is still king for most traffic. But AEO is already critical for voic...",
+          "source": "RReddit · r/seogrowth",
+          "index": 0
+        },
+        {
+          "title": "SEO vs AEO: What's the difference and why it matters - Optimizely",
+          "link": "https://www.optimizely.com/insights/blog/seo-vs-aeo/#:~:text=But%20let's%20be%20real%2C%20more,is%20the%20next%20big%20step.",
+          "snippet": "Oct 14, 2025 — But let's be real, more and more people are using AI chat tools, and that's where AEO steps in to keep your content vi...",
+          "source": "Optimizely",
+          "index": 1
+        },
+        {
+          "title": "AEO vs. SEO: Key Differences and Importance in Digital Marketing",
+          "link": "https://www.seo.com/ai/aeo-vs-seo/#:~:text=Different%20goals:%20AEO%20focuses%20on,%2C%20and%20click%2Dthrough%20rates.",
+          "snippet": "Jan 5, 2026 — Different goals: AEO focuses on delivering clear, direct answers, while SEO aims to improve rankings and drive organic ...",
+          "source": "SEO.com",
+          "index": 2
+        },
+        {
+          "title": "SEO vs AEO: The Future of Search, Answers, and Visibility",
+          "link": "https://launchcatapult.com/seo-vs-aeo-the-future-of-search-answers-and-visibility/#:~:text=How%20Does%20SEO%20&%20AEO%20Work,answer%20engines%20to%20maintain%20visibility.",
+          "snippet": "Oct 8, 2025 — How Does SEO & AEO Work Together? Think of SEO as the foundation. If your site isn't optimized for search engines, it's...",
+          "source": "Catapult Creative",
+          "index": 3
+        },
+        {
+          "title": "AEO vs SEO: Why Your Business Needs Both",
+          "link": "https://www.primeview.com/blog/aeo-vs-seo-why-your-business-needs-both/",
+          "snippet": "Mar 30, 2024 — Answer Engine Optimization (AEO) is a subtype of SEO. Both SEO and AEO aim to provide helpful responses to user questi...",
+          "source": "primeview.com",
+          "index": 4
+        },
+        {
+          "title": "Is AI-focused AEO is the new SEO? - The Hustle",
+          "link": "https://thehustle.co/news/is-ai-focused-aeo-is-the-new-seo#:~:text=The%20good%20news:%20Marketing%20expert,not%20much%20reinventing%20the%20wheel.",
+          "snippet": "May 13, 2025 — The good news: Marketing expert Neil Patel suggests that many people, himself included, regard AEO as a subset of SEO.",
+          "source": "thehustle.co",
+          "index": 5
+        },
+        {
+          "title": "SEO vs. AEO in 2025: How Marketers Stay Discoverable",
+          "link": "https://ligermarketing.com/seo-vs-aeo-what-smart-marketers-are-doing-to-stay-discoverable-in-2025/",
+          "snippet": "Sep 2, 2025 — Key tactics for AEO include: * FAQ-style content: Anticipate and answer customer questions in plain, natural language.",
+          "source": "Liger Marketing",
+          "index": 6
+        },
+        {
+          "title": "AEO vs. GEO vs. SEO: Why Your Organic Growth Needs to Evolve",
+          "link": "https://pbjmarketing.com/blog/aeo-vs-geo-vs-seo#:~:text=Optimizing%20for%20AEO,Just%20the%20answer.",
+          "snippet": "Jul 7, 2025 — Optimizing for AEO. If SEO is about visibility, AEO is about authority. It is not just about showing up in results. It ...",
+          "source": "PBJ Marketing",
+          "index": 7
+        },
+        {
+          "title": "AEO vs SEO: What Modern Marketers Must Know to Maximize ...",
+          "link": "https://roiamplified.com/insights/aeo-vs-seo/#:~:text=At%20ROI%20Amplified%2C%20we%20advise,guides%20users%20to%20take%20action.",
+          "snippet": "May 28, 2025 — At ROI Amplified, we advise clients to use AEO as a top-of-funnel awareness strategy, and SEO as the funnel that guide...",
+          "source": "ROI Amplified",
+          "index": 8
+        },
+        {
+          "title": "AEO vs. SEO: What’s Changing in Search Optimization - ClickGuard",
+          "link": "https://www.clickguard.com/blog/aeo-vs-seo/#:~:text=Semantic%20Search%20and%20Entity%20Optimization,rankings%2C%20but%20for%20its%20answers.",
+          "snippet": "Sep 10, 2025 — Semantic Search and Entity Optimization The core of AEO lies in understanding entities, not just keywords. An entity i...",
+          "source": "ClickGuard",
+          "index": 9
+        },
+        {
+          "title": "AEO vs. SEO: Key Differences, Benefits & Strategies for 2026",
+          "link": "https://seoprofy.com/blog/aeo-vs-seo/#:~:text=Metrics%20of%20Success,tools%20like%20ChatGPT%20or%20Perplexity.",
+          "snippet": "Jan 1, 2026 — Metrics of Success SEO performance is commonly measured through keyword rankings, traffic, leads, and conversions. Thes...",
+          "source": "SeoProfy",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IldpbGwgQUVPIHJlcGxhY2UgU0VPPyIsImxrIjoiR2hSM2FXeHNJR0ZsYnlCeVpYQnNZV05sSUhObGJ3IiwiYnMiOiJjLU15NEJJSnowZ3NVY2dzVm5CMDlWZEl6RXRSQ0hiMXQ1ZlltMmdrS2lWY25Kb1BGa29FMHJtcGlYbVplZWxjWmx6aW5zVWdSUXBKcVNVbHFVVUtKUm1KZVNETjloSkh2SXdrcE1TQVJvSDBJY3NDOVhORmNXbDY1SmNycE9TblFxeEt5VXhMQThxbkZlWG5LcFFVSmFaa2xtVG01eVhtUUt6X1cyeWtKYVdSQVZNUHNoLVhlcUJkWFBwY291R1pPVGxnYzR0U0MzSVNrMVBCNWhpSlNZbVVneVJBQnNBa2dCb0VHQUUiLCJpZCI6ImZjX2Q5U01hWnFFQS1XVnhjOFB3WnpnNlFJXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGRqVjNWMTl5UVd0a1FsSTJVMnBYYURGU1kxWmpSRzlMWWxSeE1VOHRlRTFSVG05TU1tVXRlWE5YTFUxa2NYcHNhbTh3UlhwUlQwSmlkVEYxWTFGVFJ6aGxUekpFYzFwWWVEVlJhMW8yVERJNFNHWldkMFpmYkhFd1VSSVhaRGxUVFdGYWNVVkJMVmRXZUdNNFVIZGFlbWMyVVVrYUlrRktTMHhHYlV4T01rdHFXbUpmVjBVMk9FZHlNVXBaUjNkNVUzaHViMVJrVTBFIiwiZmN2IjoiMyIsImVpIjoiZDlTTWFacUVBLVdWeGM4UHdaemc2UUkiLCJxYyI6IkNoNWthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdjMlZ2SUdGdVpDQmhaVzhRQUgzNVpRZ18iLCJxdWVzdGlvbiI6IldpbGwgQUVPIHJlcGxhY2UgU0VPPyIsImxrIjoiR2hSM2FXeHNJR0ZsYnlCeVpYQnNZV05sSUhObGJ3IiwiYnMiOiJjLU15NEJJSnowZ3NVY2dzVm5CMDlWZEl6RXRSQ0hiMXQ1ZlltMmdrS2lWY25Kb1BGa29FMHJtcGlYbVplZWxjWmx6aW5zVWdSUXBKcVNVbHFVVUtKUm1KZVNETjloSkh2SXdrcE1TQVJvSDBJY3NDOVhORmNXbDY1SmNycE9TblFxeEt5VXhMQThxbkZlWG5LcFFVSmFaa2xtVG01eVhtUUt6X1cyeWtKYVdSQVZNUHNoLVhlcUJkWFBwY291R1pPVGxnYzR0U0MzSVNrMVBCNWhpSlNZbVVneVJBQnNBa2dCb0VHQUUiLCJpZCI6ImZjX2Q5U01hWnFFQS1XVnhjOFB3WnpnNlFJXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "SEO (Search Engine Optimization) focuses on ranking websites higher in traditional search engine results (blue links) to drive traffic. AEO (Answer Engine Optimization) structures content to provide direct, concise answers for AI tools (ChatGPT, Google AI Overviews) and voice assistants, often bypassing clicks to websites. AEO complements SEO by prioritizing direct, query-driven answers.",
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Differences Between SEO and AEO"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Goal: SEO aims to increase organic traffic and visibility via ranking. AEO aims to be the cited source in AI-generated answers, increasing brand authority."
+          },
+          {
+            "snippet": "Platform Focus: SEO focuses on SERPs (Google, Bing). AEO focuses on AI tools (ChatGPT, Gemini, Perplexity), voice searches, and AI Overviews."
+          },
+          {
+            "snippet": "Content Approach: SEO uses comprehensive, keyword-rich, and long-form content. AEO uses concise, structured data, schema markup, and FAQ formats to provide direct, fast answers."
+          },
+          {
+            "snippet": "Success Metrics: SEO is measured by keyword rankings, organic traffic, and click-through rates. AEO is measured by brand mentions, citations in AI responses, and AI visibility."
+          },
+          {
+            "snippet": "User Intent: SEO targets users browsing or comparing information. AEO targets users seeking immediate, precise answers."
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "How They Work TogetherAEO does not replace SEO; it builds upon it. Strong, foundational SEO (e.g., high-quality content, fast site speed) is required for AEO to be effective. While SEO helps search engines find your content, AEO helps AI understand and use your content to answer user queries directly.",
+        "reference_indexes": [
+          0,
+          3,
+          5,
+          4
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "SEO vs AEO: The Future of Search, Answers, and Visibility",
+        "link": "https://launchcatapult.com/seo-vs-aeo-the-future-of-search-answers-and-visibility/",
+        "snippet": "FAQ's * What is the difference between SEO and AEO? SEO (Search Engine Optimization) focuses on ranking your website in traditiona...",
+        "source": "Catapult Creative",
+        "index": 0
+      },
+      {
+        "title": "AEO vs. SEO: Key Differences and Importance in Digital Marketing",
+        "link": "https://www.seo.com/ai/aeo-vs-seo/",
+        "snippet": "What is the main difference between AEO and SEO? AEO (Answer Engine Optimization) focuses on providing direct, concise answers for...",
+        "source": "SEO.com",
+        "index": 1
+      },
+      {
+        "title": "AEO vs SEO: Why Your Business Needs Both",
+        "link": "https://www.primeview.com/blog/aeo-vs-seo-why-your-business-needs-both/",
+        "snippet": "Answer Engine Optimization (AEO) is a subtype of SEO. Both SEO and AEO aim to provide helpful responses to user questions. However...",
+        "source": "www.primeview.com",
+        "index": 2
+      },
+      {
+        "title": "SEO vs. AEO: The Content Optimization Shift You Can't Ignore",
+        "link": "https://mavencollectivemarketing.com/insights/seo-vs-aeo/",
+        "snippet": "What is AEO? As artificial intelligence (AI) and natural language processing (NLP) evolve, more B2B companies are leveraging AI in...",
+        "source": "Maven Collective Marketing",
+        "index": 3
+      },
+      {
+        "title": "SEO vs AEO: What's the difference and why it matters - Optimizely",
+        "link": "https://www.optimizely.com/insights/blog/seo-vs-aeo/#:~:text=In%20essence%2C%20SEO%20helps%20search%20engines%20find,crucial%20for%20visibility%20in%202025%20and%20beyond.",
+        "snippet": "In essence, SEO helps search engines find your content, whilst AEO helps AI understand and utilize your content. Both are crucial ...",
+        "source": "Optimizely",
+        "index": 4
+      },
+      {
+        "title": "AEO vs. SEO: Why It Matters for Large and Small Businesses",
+        "link": "https://brownbagmarketing.com/aeo-versus-seo/",
+        "snippet": "What are the differences between AEO and SEO? When you look at the table below, you'll notice that the optimization techniques for...",
+        "source": "Brown Bag Marketing",
+        "index": 5
+      },
+      {
+        "title": "AEO vs SEO: What's the Difference & Why It Matters for Your Business",
+        "link": "https://riverworksmarketing.com/digital-marketing-chattanooga/aeo-vs-seo/",
+        "snippet": "1. Search Intent vs. Answer Intent. SEO is about meeting searchers who want to browse, compare, and explore options. AEO is about ...",
+        "source": "Riverworks Marketing",
+        "index": 6
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "SEO vs AEO: What's the difference and why it matters",
+      "link": "https://www.optimizely.com/insights/blog/seo-vs-aeo/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.optimizely.com/insights/blog/seo-vs-aeo/&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECB0QAQ",
+      "displayed_link": "https://www.optimizely.com › Insights › Blog › 2025 › 10",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKOD90b02zRxJnABA3XN1d74.png",
+      "date": "Oct 14, 2025",
+      "snippet": "In essence, SEO helps search engines find your content, whilst AEO helps AI understand and utilize your content. Both are crucial for visibility ...",
+      "snippet_highlighted_words": [
+        "SEO helps search engines find your content"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Is AEO replacing SEO?",
+            "link": "https://www.optimizely.com/insights/blog/seo-vs-aeo/#toc-item-0"
+          },
+          {
+            "title": "Do I need both AEO and SEO?",
+            "link": "https://www.optimizely.com/insights/blog/seo-vs-aeo/#toc-item-1"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "In essence, SEO helps search engines find your content, whilst AEO helps AI understand and utilize your content. Both are crucial for visibility ...",
+          "source_info_link": "https://www.optimizely.com/insights/blog/seo-vs-aeo/",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKBLlBmp8pvFGCpb5hPtOYJQ4VvzRdXCkNqyMx_OzN1Gm.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.optimizely.com/insights/blog/seo-vs-aeo/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.optimizely.com%2Finsights%2Fblog%2Fseo-vs-aeo%2F",
+      "source": "Optimizely"
+    },
+    {
+      "position": 2,
+      "title": "AEO vs. SEO: Key Differences and Importance in Digital ...",
+      "link": "https://www.seo.com/ai/aeo-vs-seo/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.seo.com/ai/aeo-vs-seo/&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECBoQAQ",
+      "displayed_link": "https://www.seo.com › AI and SEO",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKOhMNIjJtvmf5jOnVvtUrPw.png",
+      "date": "Jan 5, 2026",
+      "snippet": "Different content approach: AEO favors structured, concise answers, whereas SEO emphasizes detailed, keyword-driven content.",
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is AEO?",
+            "link": "https://www.seo.com/ai/aeo-vs-seo/#164-1"
+          },
+          {
+            "title": "What are the key differences...",
+            "link": "https://www.seo.com/ai/aeo-vs-seo/#164-3"
+          },
+          {
+            "title": "AEO and SEO trends in 2026",
+            "link": "https://www.seo.com/ai/aeo-vs-seo/#164-8"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Different content approach: AEO favors structured, concise answers, whereas SEO emphasizes detailed, keyword-driven content.",
+          "source_info_link": "https://www.seo.com/ai/aeo-vs-seo/",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKENdeGW5PKKHayKU_QJJUMWijoe29o1_JLUNBnxzbxAv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.seo.com/ai/aeo-vs-seo/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.seo.com%2Fai%2Faeo-vs-seo%2F",
+      "source": "SEO.com"
+    },
+    {
+      "position": 3,
+      "title": "GEO vs AEO vs AI — Which one is shaping the real future ...",
+      "link": "https://www.reddit.com/r/seogrowth/comments/1npa1i3/geo_vs_aeo_vs_ai_which_one_is_shaping_the_real/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/seogrowth/comments/1npa1i3/geo_vs_aeo_vs_ai_which_one_is_shaping_the_real/&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECEQQAQ",
+      "displayed_link": "50+ comments · 4 months ago",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKPTU568ayMMiPi_tVP9tJz0.png",
+      "snippet": "GEO emphasizes how AI interprets content, AEO focuses on optimizing for answer engines, and traditional SEO still underpins visibility. for ...",
+      "snippet_highlighted_words": [
+        "AEO",
+        "SEO"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "AEO Vs SEO? - Reddit",
+            "link": "https://www.reddit.com/r/SEO/comments/1j23q0t/aeo_vs_seo/",
+            "answer_count": 30,
+            "date": "Mar 3, 2025"
+          },
+          {
+            "title": "SEO vs. AEO : r/seogrowth - Reddit",
+            "link": "https://www.reddit.com/r/seogrowth/comments/1op08b0/seo_vs_aeo/",
+            "answer_count": 15,
+            "date": "Nov 5, 2025"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "GEO emphasizes how AI interprets content, AEO focuses on optimizing for answer engines, and traditional SEO still underpins visibility. for ...",
+          "source_info_link": "https://www.reddit.com/r/seogrowth/comments/1npa1i3/geo_vs_aeo_vs_ai_which_one_is_shaping_the_real/",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKIBJCTbV7-yqx9b_JEzfivAZJqqBV3aA067sfj4_ac_p.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/seogrowth/comments/1npa1i3/geo_vs_aeo_vs_ai_which_one_is_shaping_the_real/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fseogrowth%2Fcomments%2F1npa1i3%2Fgeo_vs_aeo_vs_ai_which_one_is_shaping_the_real%2F",
+      "source": "Reddit · r/seogrowth"
+    },
+    {
+      "position": 4,
+      "title": "SEO vs. AEO vs. GEO: Definitions, Key Differences, and ...",
+      "link": "https://www.yext.com/blog/2025/09/seo-vs-aeo-vs-geo",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yext.com/blog/2025/09/seo-vs-aeo-vs-geo&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECDYQAQ",
+      "displayed_link": "https://www.yext.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKO9pUeS23o2VgaBFuOSrXh0.png",
+      "date": "Sep 22, 2025",
+      "snippet": "SEO focuses on ranking first in search results to drive clicks, while AEO structures content to be the direct answer in AI overviews and voice ...",
+      "snippet_highlighted_words": [
+        "SEO focuses on ranking first in search results"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SEO focuses on ranking first in search results to drive clicks, while AEO structures content to be the direct answer in AI overviews and voice ...",
+          "source_info_link": "https://www.yext.com/blog/2025/09/seo-vs-aeo-vs-geo",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKM4rvEkkYZskNBxZIGWLfhChy_-rALjx0_Kyopbnw6gb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yext.com/blog/2025/09/seo-vs-aeo-vs-geo&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yext.com%2Fblog%2F2025%2F09%2Fseo-vs-aeo-vs-geo",
+      "source": "Yext"
+    },
+    {
+      "position": 5,
+      "title": "SEO vs. AEO: A field guide for B2B SaaS content marketers",
+      "link": "https://www.animalz.co/blog/seo-vs-aeo",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.animalz.co/blog/seo-vs-aeo&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECEcQAQ",
+      "displayed_link": "https://www.animalz.co › blog › seo-vs-aeo",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKNdadRE2N4BmZrThOxVCdJo.png",
+      "date": "Aug 24, 2025",
+      "snippet": "Differences Between SEO and AEO · SEO: Focuses on keyword optimization and reader engagement · AEO: Prioritizes extractable answers and machine- ...",
+      "snippet_highlighted_words": [
+        "SEO: Focuses on keyword optimization and reader engagement"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Differences Between SEO and...",
+            "link": "https://www.animalz.co/blog/seo-vs-aeo#differences-between-seo-and-aeo"
+          },
+          {
+            "title": "Similarities Between SEO and...",
+            "link": "https://www.animalz.co/blog/seo-vs-aeo#similarities-between-seo-and-aeo"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Differences Between SEO and AEO · SEO: Focuses on keyword optimization and reader engagement · AEO: Prioritizes extractable answers and machine- ...",
+          "source_info_link": "https://www.animalz.co/blog/seo-vs-aeo",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKP5zmH1fVdn3f1HYTGZBfq-h64QyvLLsNnF9AsAUegav.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.animalz.co/blog/seo-vs-aeo&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.animalz.co%2Fblog%2Fseo-vs-aeo",
+      "source": "Animalz | Content Marketing"
+    },
+    {
+      "position": 6,
+      "title": "AEO vs SEO: Core Differences & How to Win Visibility in Both",
+      "link": "https://www.semrush.com/blog/aeo-vs-seo/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.semrush.com/blog/aeo-vs-seo/&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECDsQAQ",
+      "displayed_link": "https://www.semrush.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKAEfuq1090uTq3n3aNztnR0.png",
+      "date": "Sep 29, 2025",
+      "snippet": "At the simplest level, SEO is about ranking in traditional search engines, while AEO is about being included in AI-generated answers. But the ...",
+      "snippet_highlighted_words": [
+        "SEO is about ranking in traditional search engines"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At the simplest level, SEO is about ranking in traditional search engines, while AEO is about being included in AI-generated answers. But the ...",
+          "source_info_link": "https://www.semrush.com/blog/aeo-vs-seo/",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKPTHdXqXvWr25ogax-PsVPkOXdTCVmPbgWY_Jt9g6i0p.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.semrush.com/blog/aeo-vs-seo/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.semrush.com%2Fblog%2Faeo-vs-seo%2F",
+      "source": "Semrush"
+    },
+    {
+      "position": 7,
+      "title": "SEO vs AEO vs GEO vs AIO – What's the Difference?",
+      "link": "https://www.linkedin.com/pulse/seo-vs-aeo-geo-aio-whats-difference-aryan-ahmed-adil-d8gmc",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.linkedin.com/pulse/seo-vs-aeo-geo-aio-whats-difference-aryan-ahmed-adil-d8gmc&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECD4QAQ",
+      "displayed_link": "30+ reactions · 8 months ago",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKD__2jYqDEe6jCL-d4QxxrY.png",
+      "snippet": "While SEO, AEO, and GEO are about how you optimize content, AIO is about how you use AI to create and improve that content.",
+      "snippet_highlighted_words": [
+        "SEO, AEO, and GEO are about how you optimize content"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "While SEO, AEO, and GEO are about how you optimize content, AIO is about how you use AI to create and improve that content.",
+          "source_info_link": "https://www.linkedin.com/pulse/seo-vs-aeo-geo-aio-whats-difference-aryan-ahmed-adil-d8gmc",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKDMtiayMz9gZPV35u2AabHVIMXx9NvRwo_JJgppl52Nd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.linkedin.com/pulse/seo-vs-aeo-geo-aio-whats-difference-aryan-ahmed-adil-d8gmc&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.linkedin.com%2Fpulse%2Fseo-vs-aeo-geo-aio-whats-difference-aryan-ahmed-adil-d8gmc",
+      "source": "LinkedIn · Aryan Ahmed Adil"
+    },
+    {
+      "position": 8,
+      "title": "Search Everywhere Optimization: What Is SEO, GEO, and ...",
+      "link": "https://digitalmarketinginstitute.com/blog/what-is-seo-geo-and-aeo",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://digitalmarketinginstitute.com/blog/what-is-seo-geo-and-aeo&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECD8QAQ",
+      "displayed_link": "https://digitalmarketinginstitute.com › blog › what-is-seo...",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKCWa0RvSHfchiwm2kahtH_I.png",
+      "date": "Nov 12, 2025",
+      "snippet": "Unlike traditional SEO, which aims to attract clicks, AEO focuses on structuring content so it can be cited directly within AI-generated answers ...",
+      "snippet_highlighted_words": [
+        "AEO focuses on structuring content"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What Is Seo?",
+            "link": "https://digitalmarketinginstitute.com/blog/what-is-seo-geo-and-aeo#:~:text=What%20is%20SEO%3F,-SEO%20is%20the%20original%20and"
+          },
+          {
+            "title": "What Is Aeo?",
+            "link": "https://digitalmarketinginstitute.com/blog/what-is-seo-geo-and-aeo#:~:text=What%20is%20AEO%3F,-Unlike%20traditional%20SEO%2C%20which"
+          },
+          {
+            "title": "Seo Vs. Geo Vs. Aeo: How Do...",
+            "link": "https://digitalmarketinginstitute.com/blog/what-is-seo-geo-and-aeo#:~:text=SEO%20vs.%20GEO%20vs.%20AEO%3A%20How%20do%20they%20compare%3F,-While%20traditional%20SEO%20focuses%20on"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Unlike traditional SEO, which aims to attract clicks, AEO focuses on structuring content so it can be cited directly within AI-generated answers ...",
+          "source_info_link": "https://digitalmarketinginstitute.com/blog/what-is-seo-geo-and-aeo",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKKwwZTIYsdHJfBvmiNgM-N7ZeqeclMYLAbZuJv5dAM4D.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://digitalmarketinginstitute.com/blog/what-is-seo-geo-and-aeo&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdigitalmarketinginstitute.com%2Fblog%2Fwhat-is-seo-geo-and-aeo",
+      "source": "Digital Marketing Institute"
+    },
+    {
+      "position": 9,
+      "title": "AEO vs. SEO: Optimizing for the Next Era of Search",
+      "link": "https://www.bounteous.com/insights/2025/09/11/aeo-vs-seo-optimizing-next-era-search/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bounteous.com/insights/2025/09/11/aeo-vs-seo-optimizing-next-era-search/&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0QFnoECDoQAQ",
+      "displayed_link": "https://www.bounteous.com › insights › 2025/09/11 › ae...",
+      "favicon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKC-WfV1AogKBmrNDcgi8oUs.png",
+      "date": "Sep 11, 2025",
+      "snippet": "Unlike traditional SEO, which focuses on rankings, AEO focuses on answer inclusion. The goal is to have your content cited by AI systems as the ...",
+      "snippet_highlighted_words": [
+        "AEO focuses on answer inclusion"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Unlike traditional SEO, which focuses on rankings, AEO focuses on answer inclusion. The goal is to have your content cited by AI systems as the ...",
+          "source_info_link": "https://www.bounteous.com/insights/2025/09/11/aeo-vs-seo-optimizing-next-era-search/",
+          "icon": "https://serpapi.com/searches/698cd46ea68855cdef19e300/images/v_c4J5Dx3XkU9V1k2osvKOU_TFvHLlqGpsXV-BxhBMKbGis4mAqHxUofodTt9lcS.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bounteous.com/insights/2025/09/11/aeo-vs-seo-optimizing-next-era-search/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bounteous.com%2Finsights%2F2025%2F09%2F11%2Faeo-vs-seo-optimizing-next-era-search%2F",
+      "source": "Bounteous"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Kieran Gilmurray",
+      "author_description": "Intelligent automation consultant",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJyrBIb8Zb56yl34henw-btFWeYIPy5nqHsMOLn0vTSl5e8QLJOenmV6J1LQ&usqp=CAI&s"
+      ],
+      "title": "AEO vs SEO: Optimising for Answers, Not Just Rankings",
+      "link": "https://www.linkedin.com/pulse/aeo-vs-seo-optimising-answers-just-rankings-kieran-gilmurray-xq9me",
+      "date": "Dec 2, 2025"
+    },
+    {
+      "author": "Gagan Sokhey",
+      "author_description": "Digital growth strategist",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVU7K3IAcp0V7Gjm-AaRqFmp6iKr6ZFH8OucLtjwbrtF1676kFifn0l1Qd9A&usqp=CAI&s"
+      ],
+      "title": "SEO Got You Traffic. AEO and GEO Decide Who Gets Remembered.",
+      "link": "https://medium.com/write-a-catalyst/seo-got-you-traffic-aeo-and-geo-decide-who-gets-remembered-bc77fb4f7268",
+      "date": "9 hours ago"
+    },
+    {
+      "author": "Hook Agency",
+      "author_description": "Home service marketing & SEO",
+      "source": "YouTube",
+      "duration": "10:08",
+      "extensions": [
+        "340+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/dmXdZJUDuYs/hqdefault.jpg"
+      ],
+      "title": "AEO vs. SEO: Are They Different? Where to Focus",
+      "link": "https://www.youtube.com/watch?v=dmXdZJUDuYs",
+      "date": "Dec 12, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQgdAfNE7vfrArG9BQYwL7IPo-hcMd9WkUF0g"
+    },
+    {
+      "author": "r/DigitalMarketing",
+      "source": "Reddit",
+      "extensions": [
+        "30+ comments "
+      ],
+      "title": "What is Answer Engine Optimization (AEO)?",
+      "snippet": "Popular comment · its mostly extra files. but it bleeds into SEO cuz it must be prefect for llm to trust and cite you.",
+      "link": "https://www.reddit.com/r/DigitalMarketing/comments/1qf50ei/what_is_answer_engine_optimization_aeo/",
+      "date": "3 weeks ago"
+    },
+    {
+      "author": "Gaurav Sharma",
+      "author_description": "Digital marketing consultant",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsBlvof0TekbP0IEdmWJf_E1DcRbZZbt_iiaO9U96aLoX1-39FZKiADzfG8g&usqp=CAI&s"
+      ],
+      "title": "AEO vs SEO: How Search Behavior Is Shifting in 2025",
+      "link": "https://www.linkedin.com/pulse/aeo-vs-seo-how-search-behavior-shifting-2025-gaurav-sharma-wouac",
+      "date": "Dec 16, 2025"
+    },
+    {
+      "author": "chrisdonnellyofficial",
+      "author_description": "Business creator",
+      "source": "Instagram",
+      "extensions": [
+        "10.8K+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvxpWoa0unjBVE99yh6inYUidIEADMlPmM2R72_ghooY50u-z3G_PSt3fSgA&usqp=CAI&s"
+      ],
+      "title": "SEO vs AEO vs GEO… what’s the actual difference? 👇 If you want to stay visible in 2025, you need to rank in three places, here’s what you need to know about each one… SEO = ranking on Google, bing etc by helping search engines understand, crawl and trust your wesite. AEO = winning zero-click and voice results by giving clear, structured answers that engines can lift instantly and use. GEO = getting cited by AI models like ChatGPT by publishing content they can read, reference and surface in responses. Organic traffic still matters. But combining SEO + AEO + GEO is where the real advantage is. If you’re struggling to win at each or both I’ve launched Searchable, an autonomous SEO & AEO growth engineer that audits, fixes and scales your site for you. If you want access, drop “SEARCH” in the comments and I’ll send you a link to try it out!",
+      "link": "https://www.instagram.com/p/DRKGRajiPNi/",
+      "date": "Nov 17, 2025"
+    },
+    {
+      "author": "Abhinav Puri",
+      "author_description": "Data analytics & MarTech solutions",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHmICSgmP6eZGJE60PuDi4v4k5cbIs3A9tw7cBTU6Ci71nwuZ3luoWwVoE-g&usqp=CAI&s"
+      ],
+      "title": "This is what 90% of marketers get wrong about AEO vs SEO. SEO is old news. Not because it doesn’t work. But because it’s changing. Enter AEO Answer Engine Optimization. It’s not just about keywords anymore. It’s about what Google wants to answer. Rem",
+      "link": "https://www.linkedin.com/posts/abhinav-puri-_this-is-what-90-of-marketers-get-wrong-about-activity-7426497580819243008-OyCY",
+      "date": "2 days ago"
+    },
+    {
+      "author": "donnellycss",
+      "author_description": "Co-founder of Searchable & Lottie",
+      "source": "X",
+      "title": "SEO vs AEO vs GEO… what’s the difference? 👇 If you want to stay visible in 2026, you need to rank across three places. If you’re new to this, here’s what you need to know: SEO = Ranking on Google, Bing, etc by helping search engines understand, crawl and trust your website. AEO = Winning zero-click and voice results by giving clear, structured answers that engines can lift instantly and use. Think Alexa, or getting cited as a quick fact. GEO = Getting cited by AI models like ChatGPT by publishing content they can read, reference and surface in responses. Organic traffic still matters. But combining SEO + AEO + GEO is where the real advantage is. If you’re struggling to win at each or both I’ve launched Searchable.com, an autonomous SEO, AEO & GEO growth engineer that audits, fixes and scales your site for you. Want to see how you compare to your competitors? I’m giving away a free visibility report. Click the link below to access: bit.ly/VisibilityRepo…",
+      "link": "https://x.com/donnellycss/status/1999082737651655062?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "Dec 11, 2025"
+    },
+    {
+      "author": "Ann Smarty",
+      "author_description": "SEO expert",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Ca3hSxz4qdHJg2AGoAvJ8b8OGHVUa_UHVXEBGrOpCFnNDIPlXraEDQzMUg&usqp=CAI&s"
+      ],
+      "title": "SEO vs GEO vs AEO + Optimizing for All, According to Microsoft",
+      "link": "https://www.linkedin.com/pulse/seo-vs-geo-aeo-optimizing-all-according-microsoft-ann-smarty-hx3se",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "r/DigitalMarketingHack",
+      "source": "Reddit",
+      "extensions": [
+        "20+ comments "
+      ],
+      "title": "What’s the real difference between SEO, AEO, and GEO in 2026? And how are your strategies different?",
+      "snippet": "Popular comment · Lol it's all a guess just like before Google analytics came out. Until these LLM's drop an analytics portal I literally don't care about it.",
+      "link": "https://www.reddit.com/r/DigitalMarketingHack/comments/1qvn3ni/whats_the_real_difference_between_seo_aeo_and_geo/",
+      "date": "1 week ago"
+    },
+    {
+      "author": "Jeel Patel",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUNlKgTaNUKR003W6le6VOjreU3PvEcW8YHqCLR0vNB8usILUhb-EOoYWU3g&usqp=CAI&s"
+      ],
+      "title": "SEO vs. AEO vs. GEO: The New Triple Threat of Digital Visibility | by Jeel Patel | Digital Marketer | Dec, 2025",
+      "link": "https://medium.com/@jeelpateldigital/seo-vs-aeo-vs-geo-the-new-triple-threat-of-digital-visibility-1116aab3aacf",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Web Trainings Academy",
+      "author_description": "Hyderabad-based SEO training institute",
+      "source": "YouTube",
+      "duration": "21:07",
+      "extensions": [
+        "80+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/NsqTY2vPfy0/hqdefault.jpg"
+      ],
+      "title": "SEO Is NOT Enough Anymore | AEO & GEO Strategy Explained (Hindi)",
+      "link": "https://www.youtube.com/watch?v=NsqTY2vPfy0",
+      "date": "1 week ago"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Difference between seo and aeo reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Difference+between+seo+and+aeo+reddit&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+seo+and+aeo+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "AEO vs SEO vs GEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AEO+vs+SEO+vs+GEO&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AEO+vs+SEO+vs+GEO"
+    },
+    {
+      "block_position": 1,
+      "query": "Difference between seo and aeo and ai",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Difference+between+seo+and+aeo+and+ai&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+seo+and+aeo+and+ai"
+    },
+    {
+      "block_position": 1,
+      "query": "Difference between AEO and GEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Difference+between+AEO+and+GEO&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+AEO+and+GEO"
+    },
+    {
+      "block_position": 1,
+      "query": "AEO and GEO in digital marketing",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AEO+and+GEO+in+digital+marketing&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AEO+and+GEO+in+digital+marketing"
+    },
+    {
+      "block_position": 1,
+      "query": "AEO instead of SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AEO+instead+of+SEO&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AEO+instead+of+SEO"
+    },
+    {
+      "block_position": 1,
+      "query": "SEO and AEO course",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SEO+and+AEO+course&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SEO+and+AEO+course"
+    },
+    {
+      "block_position": 1,
+      "query": "GEO in SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=GEO+in+SEO&sa=X&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=GEO+in+SEO"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=10&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8NMDegQIUxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=10&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAE",
+      "3": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=20&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAG",
+      "4": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=30&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAI",
+      "5": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=40&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAK",
+      "6": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=50&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAM",
+      "7": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=60&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAO",
+      "8": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=70&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAQ",
+      "9": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=80&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAS",
+      "10": "https://www.google.com/search?q=Difference+between+SEO+and+AEO&sca_esv=5b6dfac1f9c325dc&ei=d9SMaZqEA-WVxc8PwZzg6QI&start=90&sa=N&sstk=Af77f_d41s3kd9wjCbjMcJL8gdfD4rmF_9XLJAA4mc3sWakh2NOwyCZgEFm_t2jzlZ4qQRa0eJ3StJc3A3Do-QfReVGf6a5GetDKHQ&ved=2ahUKEwjam9anktKSAxXlSvEDHUEOOC0Q8tMDegQIUxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Difference+between+SEO+and+AEO&start=90"
+    }
+  }
+}

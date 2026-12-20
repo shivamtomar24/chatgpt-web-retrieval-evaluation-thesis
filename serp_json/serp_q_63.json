@@ -1,0 +1,638 @@
+{
+  "search_metadata": {
+    "id": "698cd48ea8dce69d3dccd356",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/FclJcwHeqck8nq10kC3Z_w/698cd48ea8dce69d3dccd356.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/FclJcwHeqck8nq10kC3Z_w/698cd48ea8dce69d3dccd356.json_with_pixel_position",
+    "created_at": "2026-02-11 19:12:14 UTC",
+    "processed_at": "2026-02-11 19:12:14 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+generative+AI%3F&oq=What+is+generative+AI%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/FclJcwHeqck8nq10kC3Z_w/698cd48ea8dce69d3dccd356.html",
+    "total_time_taken": 8.26
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is generative AI?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is generative AI?",
+    "total_results": 159000000,
+    "time_taken_displayed": 0.57,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Generative AI Explained In 5 Minutes | What Is GenAI ...",
+      "link": "https://www.youtube.com/watch?v=NRmAXDWJVnU",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_yqxz-7kANu3gD2br6l5-izqczBBlI38BANF0o8KUmW6kVVnUZwiyHg&s",
+      "channel": "Simplilearn",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "What Is Generative AI?",
+      "link": "https://www.youtube.com/watch?v=zMfiV0RhrCA",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVVTuF9jPJDh8E9nhz1VYRVVBojoSLfOfOH8buFFZFh9JE_ocvnyZH1g&s",
+      "channel": "InterSystems Learning Services",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Generative AI explained in 2 minutes",
+      "link": "https://www.youtube.com/watch?v=rwF-X5STYks",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYfxSOnalQO9Z6ibcaavWxvrP38FnFHMha8zvrHXnxGIsV_Fe9Dlt43Q&s",
+      "channel": "KI-Campus",
+      "platform": "YouTube"
+    }
+  ],
+  "short_videos": [
+    {
+      "position": 1,
+      "title": "What Is Generative AI? Explained in 60 Seconds!",
+      "source": "YouTube",
+      "profile_name": "edureka!",
+      "extensions": [
+        "edureka!"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/nObydVB9VerACRZ9syyev5xok1PACvKlA-53HhJy9fk.png",
+      "duration": "1:14",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSZfsAuyEyMH3eZ_dEvh2gvcqx3DKWJ_7GuxA",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwRyr_QpaR9geQktFITiMwjbJvq3nF2o6V0RRRx3FQzhi2DE5LnuJGo8&s",
+      "link": "https://www.youtube.com/shorts/zthzc1f21uc"
+    },
+    {
+      "position": 2,
+      "title": "Generative Models Explained | AI That Creates Data from ...",
+      "source": "YouTube",
+      "profile_name": "SystemDR - Scalable System Design",
+      "extensions": [
+        "SystemDR - Scalable System Design"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/y_Ajc6MCCEDi4zOR9p9ym0tb4MfnfOucx7Rq3Iw-r_c.png",
+      "duration": "1:40",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-O_71-bWZafjW0b9iwlDdvQ1_jxPwF8DPndcDfV4YMeQ9QA&s",
+      "link": "https://www.youtube.com/shorts/ZLeMaDm6zH4"
+    },
+    {
+      "position": 3,
+      "title": "Ella Dawson | If you use generative AI to create books, you ... by Ella Dawson on Instagram. Play on Instagram. 0:48",
+      "source": "Instagram",
+      "profile_name": "Ella Dawson",
+      "extensions": [
+        "Ella Dawson"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/EOdRvmqFcayAuSyhn7w-FSVwHBTZV2TOU5WgW9XI1qg.png",
+      "duration": "0:48",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHFLt_NIlsMa89vKJJmhQwIa2sT_qG81wKkh9T29py67TVD-qoT-8wqYk&s",
+      "link": "https://www.instagram.com/reel/DUj3UwhDnTV/"
+    },
+    {
+      "position": 4,
+      "title": "generative ai sucks!!!!",
+      "source": "YouTube",
+      "profile_name": "candycourn",
+      "extensions": [
+        "candycourn"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/tT1bPwVIILQqE-qwvkHnTzarhdzM2b0Vo1G7YkqmA_g.png",
+      "duration": "1:29",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx3fQNp19uawLA8D7Ajsh0ldeYegMJpGx52YbUlja7FLKpC--YNR2DqDM&s",
+      "link": "https://www.youtube.com/shorts/Bfj8KBjUIj0"
+    },
+    {
+      "position": 5,
+      "title": "Generative AI: Models & Benefits | Episode 1",
+      "source": "YouTube",
+      "profile_name": "CrossML Private Limited",
+      "extensions": [
+        "CrossML Private Limited"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/TE8EkZ_peLJJVQ-JzRm6d6T004Oo3VFlpcY1CjdtTAg.png",
+      "duration": "1:14",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdlHe4UTqUiCnzVKhBgBxWWfSHDFzINRBIp8hkTvxsR6dPlg&s",
+      "link": "https://www.youtube.com/watch?v=iSGUsZegp88"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is generative AI in simple terms?",
+      "type": "featured_snippet",
+      "snippet": "Generative artificial intelligence (generative AI) is a type of AI that can create new content and ideas, including conversations, stories, images, videos, and music. It can learn human language, programming languages, art, chemistry, biology, or any complex subject matter.",
+      "title": "What is Generative AI? - Gen AI Explained - AWS",
+      "link": "https://aws.amazon.com/what-is/generative-ai/#:~:text=Generative%20artificial%20intelligence%20(generative%20AI,or%20any%20complex%20subject%20matter.",
+      "displayed_link": "https://aws.amazon.com › ... › Generative AI",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgZ2VuZXJhdGl2ZSBBSSBpbiBzaW1wbGUgdGVybXM/IiwibGsiOiJHaVYzYUdGMElHbHpJR2RsYm1WeVlYUnBkbVVnWVdrZ2FXNGdjMmx0Y0d4bElIUmxjbTF6IiwiYnMiOiJjLU1LNFZJTHowZ3NVY2dzVmtoUHpVc3RTaXpKTEV0VmNQUlV5TXhUS003TUxjaEpWU2hKTGNvdHRwYzR4MjZrTHFWYWpxazRNUk5kTVpjZGw3Um5zWUl6VUsxN1FJaENJcXJSOWhKcnJZMWtwS1NBcGlRRFZhUVhsS0NxU016a0N1QlNnYmtxTVU4aHRTSVJiSFotR3JwQmU0eU1WS1dVeXdrcEJab1l3NlVGTmpHeENPakdEQkF1U2dXU2xRV3B4VmpNWGVscXBDMmxXVTZjaHNSTUFVWUEiLCJpZCI6ImZjX2xOU01hWmVKTmJpc2hiSVBfYWFtd1FzXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgZ2VuZXJhdGl2ZSBBSSBpbiBzaW1wbGUgdGVybXM%2FIiwibGsiOiJHaVYzYUdGMElHbHpJR2RsYm1WeVlYUnBkbVVnWVdrZ2FXNGdjMmx0Y0d4bElIUmxjbTF6IiwiYnMiOiJjLU1LNFZJTHowZ3NVY2dzVmtoUHpVc3RTaXpKTEV0VmNQUlV5TXhUS003TUxjaEpWU2hKTGNvdHRwYzR4MjZrTHFWYWpxazRNUk5kTVpjZGw3Um5zWUl6VUsxN1FJaENJcXJSOWhKcnJZMWtwS1NBcGlRRFZhUVhsS0NxU016a0N1QlNnYmtxTVU4aHRTSVJiSFotR3JwQmU0eU1WS1dVeXdrcEJab1l3NlVGTmpHeENPakdEQkF1U2dXU2xRV3B4VmpNWGVscXBDMmxXVTZjaHNSTUFVWUEiLCJpZCI6ImZjX2xOU01hWmVKTmJpc2hiSVBfYWFtd1FzXzIifQ%3D%3D"
+    },
+    {
+      "question": "Is ChatGPT a generative AI?",
+      "type": "featured_snippet",
+      "snippet": "ChatGPT is a prime example of generative AI, developed by OpenAI. It employs a type of machine learning model known as a large language model. ChatGPT excels in generating human-like text based on the prompts it receives.",
+      "title": "The Difference Between ChatGPT And Generative AI | Bernard Marr",
+      "date": "Jul 5, 2024",
+      "link": "https://bernardmarr.com/the-difference-between-chatgpt-and-generative-ai/#:~:text=ChatGPT%20is%20a%20prime%20example,on%20the%20prompts%20it%20receives.",
+      "displayed_link": "https://bernardmarr.com › the-difference-between-chatgp...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgag_KNhVw6WurpkiA6O62xIrZv5XDYrOl3zaTzowu&s",
+      "source_logo": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/BctTGc9N9ECYFFXfvfdc0tTuJ0MIjVexV-u9gZDslRc.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IklzIENoYXRHUFQgYSBnZW5lcmF0aXZlIEFJPyIsImxrIjoiR2hwcGN5QmphR0YwWjNCMElHRWdaMlZ1WlhKaGRHbDJaU0JoYVEiLCJicyI6ImMtTUs0VklMejBnc1VjZ3NWa2hQelVzdFNpekpMRXRWY1BSVXlNeFRLTTdNTGNoSlZTaEpMY290dHBjNHgyNmtMcVZhanFrNE1STmRNWmNkbDdSbnNZSXpVSzE3UUloQ0lxclI5aEpyclkxa3BLU0FwaVFEVmFRWGxLQ3FTTXprQ3VCU2dia3FNVThodFNJUmJIWi1HcnBCZTR5TVZLV1V5d2twQlpvWXc2VUZOakd4Q09qR0RCQXVTZ1dTbFFXcHhWak1YZWxxcEMybFdVNmNoc1JNQVVZQSIsImlkIjoiZmNfbE5TTWFaZUpOYmlzaGJJUF9hYW13UXNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IklzIENoYXRHUFQgYSBnZW5lcmF0aXZlIEFJPyIsImxrIjoiR2hwcGN5QmphR0YwWjNCMElHRWdaMlZ1WlhKaGRHbDJaU0JoYVEiLCJicyI6ImMtTUs0VklMejBnc1VjZ3NWa2hQelVzdFNpekpMRXRWY1BSVXlNeFRLTTdNTGNoSlZTaEpMY290dHBjNHgyNmtMcVZhanFrNE1STmRNWmNkbDdSbnNZSXpVSzE3UUloQ0lxclI5aEpyclkxa3BLU0FwaVFEVmFRWGxLQ3FTTXprQ3VCU2dia3FNVThodFNJUmJIWi1HcnBCZTR5TVZLV1V5d2twQlpvWXc2VUZOakd4Q09qR0RCQXVTZ1dTbFFXcHhWak1YZWxxcEMybFdVNmNoc1JNQVVZQSIsImlkIjoiZmNfbE5TTWFaZUpOYmlzaGJJUF9hYW13UXNfMiJ9"
+    },
+    {
+      "question": "What is an example of generative AI?",
+      "type": "featured_snippet",
+      "snippet": "Generative AI can be used to create visual art. Such systems are trained on sets of images along with their text captions. Examples of text-to-image models include Stable Diffusion, DALL-E, Midjourney, Imagen, Recraft, Adobe Firefly, and Flux. They can also be used for neural style transfer.",
+      "title": "Generative artificial intelligence - Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence#:~:text=Generative%20AI%20can%20be%20used,used%20for%20neural%20style%20transfer.",
+      "displayed_link": "https://en.wikipedia.org › wiki › Generative_artificial_i...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgYW4gZXhhbXBsZSBvZiBnZW5lcmF0aXZlIEFJPyIsImxrIjoiR2lOM2FHRjBJR2x6SUdGdUlHVjRZVzF3YkdVZ2IyWWdaMlZ1WlhKaGRHbDJaU0JoYVEiLCJicyI6ImMtTUs0VklMejBnc1VjZ3NWa2hQelVzdFNpekpMRXRWY1BSVXlNeFRLTTdNTGNoSlZTaEpMY290dHBjNHgyNmtMcVZhanFrNE1STmRNWmNkbDdSbnNZSXpVSzE3UUloQ0lxclI5aEpyclkxa3BLU0FwaVFEVmFRWGxLQ3FTTXprQ3VCU2dia3FNVThodFNJUmJIWi1HcnBCZTR5TVZLV1V5d2twQlpvWXc2VUZOakd4Q09qR0RCQXVTZ1dTbFFXcHhWak1YZWxxcEMybFdVNmNoc1JNQVVZQSIsImlkIjoiZmNfbE5TTWFaZUpOYmlzaGJJUF9hYW13UXNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgYW4gZXhhbXBsZSBvZiBnZW5lcmF0aXZlIEFJPyIsImxrIjoiR2lOM2FHRjBJR2x6SUdGdUlHVjRZVzF3YkdVZ2IyWWdaMlZ1WlhKaGRHbDJaU0JoYVEiLCJicyI6ImMtTUs0VklMejBnc1VjZ3NWa2hQelVzdFNpekpMRXRWY1BSVXlNeFRLTTdNTGNoSlZTaEpMY290dHBjNHgyNmtMcVZhanFrNE1STmRNWmNkbDdSbnNZSXpVSzE3UUloQ0lxclI5aEpyclkxa3BLU0FwaVFEVmFRWGxLQ3FTTXprQ3VCU2dia3FNVThodFNJUmJIWi1HcnBCZTR5TVZLV1V5d2twQlpvWXc2VUZOakd4Q09qR0RCQXVTZ1dTbFFXcHhWak1YZWxxcEMybFdVNmNoc1JNQVVZQSIsImlkIjoiZmNfbE5TTWFaZUpOYmlzaGJJUF9hYW13UXNfMiJ9"
+    },
+    {
+      "question": "What are the three types of generative AI?",
+      "type": "featured_snippet",
+      "title": "Types of Generative AI models",
+      "date": "Feb 11, 2025",
+      "link": "https://www.xenonstack.com/blog/generative-ai-models",
+      "list": [
+        "Generative Adversarial Networks (GANs) GAN, which stands for Generative Adversarial Network, is an advanced deep learning architecture consisting of two essential components: a generator and a discriminator. ... ",
+        "Diffusion model. ... ",
+        "Variational Autoencoders (VAEs) ... ",
+        "Flow model."
+      ],
+      "displayed_link": "https://www.xenonstack.com › blog › generative-ai-models",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtIn4pmRFVcANhEJn3wGsf7nszbUOMnRtT_KLj0RMn&s",
+      "source_logo": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/BctTGc9N9ECYFFXfvfdc0n5x-FAzxf5RwudLl2KVIrU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSB0aHJlZSB0eXBlcyBvZiBnZW5lcmF0aXZlIEFJPyIsImxrIjoiYzVQU0xNOUlMRkZJTEVwVktNa0E0YUpVSUZsWmtGcXNrSi1ta0o2YWwxcVVXSkpabHFxUW1Ba0EiLCJicyI6ImMtTUs0VklMejBnc1VjZ3NWa2hQelVzdFNpekpMRXRWY1BSVXlNeFRLTTdNTGNoSlZTaEpMY290dHBjNHgyNmtMcVZhanFrNE1STmRNWmNkbDdSbnNZSXpVSzE3UUloQ0lxclI5aEpyclkxa3BLU0FwaVFEVmFRWGxLQ3FTTXprQ3VCU2dia3FNVThodFNJUmJIWi1HcnBCZTR5TVZLV1V5d2twQlpvWXc2VUZOakd4Q09qR0RCQXVTZ1dTbFFXcHhWak1YZWxxcEMybFdVNmNoc1JNQVVZQSIsImlkIjoiZmNfbE5TTWFaZUpOYmlzaGJJUF9hYW13UXNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmEySnpWbXhhVGw5UlZraHZUSE4wZEU5ck0weFNTV0ZTWVZoc1ZubHNTVzlaU25SMFQwczRlQzE2VWxGV1dUWktSelU0Y0c5RFN6RTJTak0zVGsxblRXTkpZMEZRTWpsYU9IUTFUbUpLVm1VdE9WVnRRM0poYWxsa2R4SVhiRTVUVFdGYVpVcE9ZbWx6YUdKSlVGOWhZVzEzVVhNYUlrRktTMHhHYlVwS2JIcE9iUzFvZG00elQxaENkM05XTFdWSk9XOUxSVkpTTTNjIiwiZmN2IjoiMyIsImVpIjoibE5TTWFaZUpOYmlzaGJJUF9hYW13UXMiLCJxYyI6IkNoVjNhR0YwSUdseklHZGxibVZ5WVhScGRtVWdZV2tRQUgyNGZFSV8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSB0aHJlZSB0eXBlcyBvZiBnZW5lcmF0aXZlIEFJPyIsImxrIjoiYzVQU0xNOUlMRkZJTEVwVktNa0E0YUpVSUZsWmtGcXNrSi1ta0o2YWwxcVVXSkpabHFxUW1Ba0EiLCJicyI6ImMtTUs0VklMejBnc1VjZ3NWa2hQelVzdFNpekpMRXRWY1BSVXlNeFRLTTdNTGNoSlZTaEpMY290dHBjNHgyNmtMcVZhanFrNE1STmRNWmNkbDdSbnNZSXpVSzE3UUloQ0lxclI5aEpyclkxa3BLU0FwaVFEVmFRWGxLQ3FTTXprQ3VCU2dia3FNVThodFNJUmJIWi1HcnBCZTR5TVZLV1V5d2twQlpvWXc2VUZOakd4Q09qR0RCQXVTZ1dTbFFXcHhWak1YZWxxcEMybFdVNmNoc1JNQVVZQSIsImlkIjoiZmNfbE5TTWFaZUpOYmlzaGJJUF9hYW13UXNfMiJ9"
+    }
+  ],
+  "answer_box": {
+    "type": "dictionary_results",
+    "syllables": "generative AI",
+    "pronunciation_audio": "https://ssl.gstatic.com/dictionary/static/sounds/20250617/generative_ai--1_us_1.mp3",
+    "phonetic": "/ˌjen(ə)rədiv ˌāˈī,ˌjenəˌrādiv ˌāˈī/",
+    "definitions": [
+      "artificial intelligence designed to produce output, especially text or images, normally requiring human intelligence, typically by applying machine learning techniques to large collections of data.",
+      "a program or other piece of software designed to produce output, especially text or images, normally requiring human intelligence."
+    ],
+    "examples": [
+      "there are an endless number of applications for generative AI",
+      "you can have a generative AI create something to take its place"
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What is Generative AI? | IBM",
+      "link": "https://www.ibm.com/think/topics/generative-ai",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/generative-ai&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQFnoECC8QAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › generative-ai",
+      "favicon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKCjCcLLaFliWODMnJt7tbdU.png",
+      "snippet": "Generative AI, sometimes called gen AI, is artificial intelligence (AI) that can create original content such as text, images, video, audio or software code ...",
+      "snippet_highlighted_words": [
+        "artificial intelligence (AI) that can create original content"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is generative AI?",
+            "link": "https://www.ibm.com/think/topics/generative-ai#What+is+generative+AI%3F"
+          },
+          {
+            "title": "How generative AI works",
+            "link": "https://www.ibm.com/think/topics/generative-ai#How+generative+AI+works"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Generative AI, sometimes called gen AI, is artificial intelligence (AI) that can create original content such as text, images, video, audio or software code ...",
+          "source_info_link": "https://www.ibm.com/think/topics/generative-ai",
+          "icon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKItM8EXrdt-h7mDMglvg6-MdvOjIaMfeCpYopp0I6siT.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/generative-ai&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Fgenerative-ai",
+      "source": "IBM"
+    },
+    {
+      "position": 2,
+      "title": "What is generative AI?",
+      "link": "https://research.ibm.com/blog/what-is-generative-AI",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://research.ibm.com/blog/what-is-generative-AI&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQFnoECC0QAQ",
+      "displayed_link": "https://research.ibm.com › blog › what-is-generative-AI",
+      "favicon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKLmWtesQFHTfMyZpErORT74.png",
+      "date": "Apr 20, 2023",
+      "snippet": "Generative AI refers to deep-learning models that can generate high-quality text, images, and other content based on the data they were trained on.",
+      "snippet_highlighted_words": [
+        "deep-learning models that can generate high-quality text, images, and other content"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Generative AI refers to deep-learning models that can generate high-quality text, images, and other content based on the data they were trained on.",
+          "source_info_link": "https://research.ibm.com/blog/what-is-generative-AI",
+          "icon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKDyTv7SCtWGKpVLM2APvEmOI0so2Ff9uJ8sw_D8I5Qq9.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://research.ibm.com/blog/what-is-generative-AI&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fresearch.ibm.com%2Fblog%2Fwhat-is-generative-AI",
+      "source": "IBM Research"
+    },
+    {
+      "position": 3,
+      "title": "What is Generative AI? - Gen AI Explained",
+      "link": "https://aws.amazon.com/what-is/generative-ai/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aws.amazon.com/what-is/generative-ai/&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQFnoECCoQAQ",
+      "displayed_link": "https://aws.amazon.com › ... › Generative AI",
+      "favicon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKK15Y9Ce5ndnYQ70BgZx104.png",
+      "snippet": "Generative artificial intelligence (generative AI) is a type of AI that can create new content and ideas, including conversations, stories, images, videos, and ...",
+      "snippet_highlighted_words": [
+        "a type of AI that can create new content and ideas"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Generative artificial intelligence (generative AI) is a type of AI that can create new content and ideas, including conversations, stories, images, videos, and ...",
+          "source_info_link": "https://aws.amazon.com/what-is/generative-ai/",
+          "icon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKEm8n7qTs-cbJ1FrYPb4B4HXH0EzmIAM_IHl8RrRTL5E.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://aws.amazon.com/what-is/generative-ai/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Faws.amazon.com%2Fwhat-is%2Fgenerative-ai%2F",
+      "source": "Amazon Web Services"
+    },
+    {
+      "position": 4,
+      "title": "Generative Artificial Intelligence",
+      "link": "https://www.nnlm.gov/guides/data-thesaurus/generative-artificial-intelligence",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nnlm.gov/guides/data-thesaurus/generative-artificial-intelligence&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQFnoECCwQAQ",
+      "displayed_link": "https://www.nnlm.gov › guides › data-thesaurus › genera...",
+      "favicon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKOXSLaRB4dTt5m_nTVjDUuw.png",
+      "date": "Feb 26, 2024",
+      "snippet": "Generative Artificial Intelligence (AI) is a system of algorithms or computer processes that can create novel output in text, images or other media based on ...",
+      "snippet_highlighted_words": [
+        "a system of algorithms or computer processes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Generative Artificial Intelligence (AI) is a system of algorithms or computer processes that can create novel output in text, images or other media based on ...",
+          "source_info_link": "https://www.nnlm.gov/guides/data-thesaurus/generative-artificial-intelligence",
+          "icon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKITZ28bwC4v2aWPhRDoBRIpgZDcF-cD2r8caw8Q8jZ3L.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nnlm.gov/guides/data-thesaurus/generative-artificial-intelligence&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nnlm.gov%2Fguides%2Fdata-thesaurus%2Fgenerative-artificial-intelligence",
+      "source": "NNLM (.gov)"
+    },
+    {
+      "position": 5,
+      "title": "Traditional AI vs. Generative AI: What's the Difference? | Illinois",
+      "link": "https://education.illinois.edu/about/news-events/news/article/2024/11/11/what-is-generative-ai-vs-ai",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://education.illinois.edu/about/news-events/news/article/2024/11/11/what-is-generative-ai-vs-ai&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQFnoECFEQAQ",
+      "displayed_link": "https://education.illinois.edu › article › 2024/11/11 › w...",
+      "favicon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKEYC_Vq9x80rNzZ4GarCpYc.png",
+      "date": "Nov 11, 2024",
+      "snippet": "Generative AI is used to generate information—thus, it is used in content creation and design and in scientific research, where scientists are ...",
+      "snippet_highlighted_words": [
+        "is used to generate information"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Generative AI is used to generate information—thus, it is used in content creation and design and in scientific research, where scientists are ...",
+          "source_info_link": "https://education.illinois.edu/about/news-events/news/article/2024/11/11/what-is-generative-ai-vs-ai",
+          "icon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKE0hmCqHLX6GBbMvpuC9_AIwRy2udBx1ncJdfVxaTr-I.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://education.illinois.edu/about/news-events/news/article/2024/11/11/what-is-generative-ai-vs-ai&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Feducation.illinois.edu%2Fabout%2Fnews-events%2Fnews%2Farticle%2F2024%2F11%2F11%2Fwhat-is-generative-ai-vs-ai",
+      "source": "College of Education | Illinois"
+    },
+    {
+      "position": 6,
+      "title": "Generative artificial intelligence",
+      "link": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Generative_artificial_intelligence&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQFnoECCsQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Generative_artificial_i...",
+      "favicon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKDZ10C4G8KbklegmhcvCGE8.png",
+      "snippet": "Generative artificial intelligence, also known as generative AI or GenAI, is a subfield of artificial intelligence that uses generative models to generate text, ...",
+      "snippet_highlighted_words": [
+        "Generative artificial intelligence",
+        "generative AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Generative artificial intelligence, also known as generative AI or GenAI, is a subfield of artificial intelligence that uses generative models to generate text, ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "icon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKOY6f8_CO2brairc_U1A6qGqUYKYkdOzEO_kXGjlIURl.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Generative_artificial_intelligence&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGenerative_artificial_intelligence",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 7,
+      "title": "What is generative AI and how does it work? : r/generativeAI",
+      "link": "https://www.reddit.com/r/generativeAI/comments/176kis5/what_is_generative_ai_and_how_does_it_work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/generativeAI/comments/176kis5/what_is_generative_ai_and_how_does_it_work/&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQFnoECDwQAQ",
+      "displayed_link": "10+ comments · 2 years ago",
+      "favicon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKLA7ofgaiDw8wZlFcTDr_B0.png",
+      "snippet": "Generative AI is a type of artificial intelligence that can create new content, such as text, images, music, audio, and videos, using generative models.",
+      "snippet_highlighted_words": [
+        "Generative AI"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "What is Generative AI? : r/aiwars - Reddit",
+            "link": "https://www.reddit.com/r/aiwars/comments/1prj99h/what_is_generative_ai/",
+            "answer_count": 17,
+            "date": "Dec 20, 2025"
+          },
+          {
+            "title": "We need to encourage people to use the term ...",
+            "link": "https://www.reddit.com/r/gamedev/comments/1qu4703/we_need_to_encourage_people_to_use_the_term/",
+            "answer_count": 314,
+            "date": "Feb 2, 2026"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Generative AI is a type of artificial intelligence that can create new content, such as text, images, music, audio, and videos, using generative models.",
+          "source_info_link": "https://www.reddit.com/r/generativeAI/comments/176kis5/what_is_generative_ai_and_how_does_it_work/",
+          "icon": "https://serpapi.com/searches/698cd48ea8dce69d3dccd356/images/GO03b3FiI1tu57LGdmXkKP7a0TIYDSf5AEIj-4jK40s_awI1DwEqr94BDJsCXgnP.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/generativeAI/comments/176kis5/what_is_generative_ai_and_how_does_it_work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FgenerativeAI%2Fcomments%2F176kis5%2Fwhat_is_generative_ai_and_how_does_it_work%2F",
+      "source": "Reddit · r/generativeAI"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Google Cloud Tech",
+      "author_description": "Computer application",
+      "source": "YouTube",
+      "duration": "7:26",
+      "extensions": [
+        "2.2K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/Lov1pI6kNxA/hqdefault.jpg"
+      ],
+      "title": "How to use generative AI to make data science better",
+      "link": "https://www.youtube.com/watch?v=Lov1pI6kNxA",
+      "date": "2 days ago"
+    },
+    {
+      "author": "Soma",
+      "source": "Medium",
+      "extensions": [
+        "2 likes "
+      ],
+      "title": "I Tried 15+ Generative AI Courses on Udemy, Here Are My Top 7 Recommendations for 2026",
+      "snippet": "Hello friends, ever since ChatGPT took the world by storm a couple of years ago, Generative AI has become the hottest skill in tech.",
+      "link": "https://medium.com/javarevisited/i-tried-15-generative-ai-courses-on-udemy-here-are-my-top-7-recommendations-for-2026-f4723b7b216c",
+      "date": "4 hours ago"
+    },
+    {
+      "author": "GuidesJava",
+      "author_description": "Java blog & tutorials",
+      "source": "X",
+      "extensions": [
+        "10+ likes "
+      ],
+      "title": "What is Generative AI? | Gen AI Explained for Beginners (Diagrams + Examples) youtu.be/lftWH2BFU3A?si… via @YouTube",
+      "link": "https://x.com/GuidesJava/status/2020136272065433705?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "4 days ago"
+    },
+    {
+      "author": "Altiam Kabir",
+      "author_description": "AI educator & lead generation specialist",
+      "source": "LinkedIn",
+      "title": "Microsoft, Google, Harvard, Amazon have all released free courses on AI. Here are the top 8 free courses I'd recommend to learn AI in 2025: -- 1. Microsoft - Career Essentials in Generative AI • Develop an understanding of generative AI models • Learn the ethi",
+      "link": "https://www.linkedin.com/posts/altiamkabir_freelearning-onlinecourses-careergrowth-activity-7427242528598331392-9PWS",
+      "date": "12 hours ago"
+    },
+    {
+      "author": "r/wizardposting",
+      "source": "Reddit",
+      "extensions": [
+        "530+ comments "
+      ],
+      "title": "Rule Update Regarding Generative AI:",
+      "snippet": "Popular comment · the premise of pretending to be wizards on the internet Pretending?",
+      "link": "https://www.reddit.com/r/wizardposting/comments/1r03pyl/rule_update_regarding_generative_ai/",
+      "date": "2 days ago"
+    },
+    {
+      "author": "TEDx Talks",
+      "author_description": "Conference",
+      "source": "YouTube",
+      "duration": "7:43",
+      "extensions": [
+        "26.8K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/_G5PG19QtNE/hqdefault.jpg"
+      ],
+      "title": "How Generative AI Fits into Everyday Life | Pritam Sahoo | TEDxVCOE",
+      "link": "https://www.youtube.com/watch?v=_G5PG19QtNE",
+      "date": "3 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTWxhKeHr3ihtB2wMAwSX6W4NqZM0bbn4qNCQ"
+    },
+    {
+      "author": "worldeconomicforum",
+      "author_description": "International organization",
+      "source": "Facebook",
+      "extensions": [
+        "3 reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc6YZsAXj0HGZytVL0koCDivrBw2mrE-1hTvZ9S02MrYb3mxnd7TQteVcTrg&usqp=CAI&s"
+      ],
+      "title": "Training generative #AI consumes huge amounts of #data. One chip - the NVIDIA H100 - has cornered the market with its impressive processing capabilities. Here's how it has powered the AI boom - and what its successors are hoping to achieve:",
+      "link": "https://www.facebook.com/worldeconomicforum/posts/training-generative-ai-consumes-huge-amounts-of-data-one-chip-the-nvidia-h100-ha/1343711504463751/",
+      "date": "6 hours ago"
+    },
+    {
+      "author": "KylePlantEmoji",
+      "source": "X",
+      "extensions": [
+        "220+ likes "
+      ],
+      "title": "The thing about Generative AI is that no one using it actually cares about what they're making. They *necessarily* lack the passion for the medium required to even imagine something good, because if they cared that much, they would have started making it before AI came around",
+      "link": "https://x.com/KylePlantEmoji/status/2021405006117863689?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "17 hours ago"
+    },
+    {
+      "author": "mashable",
+      "author_description": "Entertainment & tech company",
+      "source": "Instagram",
+      "duration": "0:54",
+      "extensions": [
+        "1.5K+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTA13LST4fO_SlP_Hwb_5Iq2nnOPuHoFf53bjVUV1k_pDLJF2U5HKMIn48g&usqp=CAI&s=10"
+      ],
+      "title": "If you want a glimpse at how far AI video generation has come since 2023, look no further than the \"Will Smith eating spaghetti\" test, which has basically become the Hello World of generative AI.⁠ ⁠ ⁠ ⁠ In a video from a Reddit user on the r/OpenAI subreddit, the post shows the evolution of the test — from its humble beginnings as a monstrous, pixelated mess to something far more cinematic, even if you can still tell it’s AI. This version was made using the Kling 3.0 video generator, developed by Chinese tech company Kuaishou Technology. In it, Will Smith is seen at a dinner table not just eating spaghetti, but actually talking with a younger man seated across from him.⁠ ⁠ ⁠ ⁠ As the kids say these days, we are officially cooked.⁠ ⁠ ⁠ ⁠ ⁠ CREDIT: MetaKnowing on Reddit ⁠ #chatgpt #claud #anthropic #clawdbot #macmini",
+      "link": "https://www.instagram.com/reel/DUl-qtWE3my/",
+      "date": "21 hours ago"
+    },
+    {
+      "author": "Eduardo Ordax",
+      "author_description": "Generative AI Lead at AWS",
+      "source": "LinkedIn",
+      "title": "𝗧𝗼𝗽 𝟭𝟱 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 𝗩𝗶𝗱𝗲𝗼𝘀 𝘁𝗼 𝗠𝗮𝘀𝘁𝗲𝗿 𝗟𝗟𝗠𝘀, 𝗚𝗲𝗻𝗔𝗜 & 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗔𝗜 🎥 I’ve curated the highest-viewed, top-rated educational videos ranked by number of views. Whether you’re just starting your GenAI journey or already deep into agents and agen",
+      "link": "https://www.linkedin.com/posts/eordax_ai-learning-activity-7427330815086329856-vKfH",
+      "date": "7 hours ago"
+    },
+    {
+      "author": "r/army",
+      "source": "Reddit",
+      "extensions": [
+        "70+ comments "
+      ],
+      "title": "Military warns EOD techs against uploading ‘highly sensitive’ bomb disposal data into generative AI systems",
+      "snippet": "Popular comment · Hey quick reminder for everyone, don’t actually just start putting everything you can think of into the AI systems. Take a breath and make sure you’re not putting something that’s not supposed to be there.",
+      "link": "https://www.reddit.com/r/army/comments/1r1dhav/military_warns_eod_techs_against_uploading_highly/",
+      "date": "22 hours ago"
+    },
+    {
+      "author": "David Linthicum",
+      "author_description": "AI thought leader",
+      "source": "LinkedIn",
+      "title": "Understanding Generative AI in Cloud Computing: Services and Use Cases Online Class | LinkedIn Learning, formerly Lynda.com",
+      "link": "https://www.linkedin.com/posts/davidlinthicum_understanding-generative-ai-in-cloud-computing-activity-7427357089083109376-7rzD",
+      "date": "5 hours ago"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What is generative ai examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+generative+ai+examples&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+ai+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "What is generative ai in education",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+generative+ai+in+education&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+ai+in+education"
+    },
+    {
+      "block_position": 1,
+      "query": "What is generative ai vs gen ai",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+generative+ai+vs+gen+ai&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhZEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+ai+vs+gen+ai"
+    },
+    {
+      "block_position": 1,
+      "query": "What is generative AI IBM",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+generative+AI+IBM&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI+IBM"
+    },
+    {
+      "block_position": 1,
+      "query": "Is ChatGPT generative AI",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Is+ChatGPT+generative+AI&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Is+ChatGPT+generative+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "What is generative ai used for",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+generative+ai+used+for&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+ai+used+for"
+    },
+    {
+      "block_position": 1,
+      "query": "What is generative ai reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+generative+ai+reddit&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+ai+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "What is generative ai and how does it work",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=What+is+generative+ai+and+how+does+it+work&sa=X&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+ai+and+how+does+it+work"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=10&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=10&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=20&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=30&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=40&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=50&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=60&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=70&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=80&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=What+is+generative+AI?&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=lNSMaZeJNbishbIP_aamwQs&start=90&sa=N&sstk=Af77f_ffQQF_F4Fsc0L4M7ZlpjmO4SbZ80qxFUxX7-DeN_FIKUs7VgOYuVkU8RYrbafhRN7dC3ivTRZMrth6QH2dPHUvWylHomiEUA&ved=2ahUKEwiXo_K1ktKSAxU4VkEAHX2TKbgQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=What+is+generative+AI%3F&start=90"
+    }
+  }
+}

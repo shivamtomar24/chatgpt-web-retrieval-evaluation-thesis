@@ -1,0 +1,444 @@
+{
+  "search_metadata": {
+    "id": "698cd3f9eeabd3518597f80f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/h0BuKkqKhCGNfZNkiLHtzQ/698cd3f9eeabd3518597f80f.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/h0BuKkqKhCGNfZNkiLHtzQ/698cd3f9eeabd3518597f80f.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:45 UTC",
+    "processed_at": "2026-02-11 19:09:45 UTC",
+    "google_url": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&oq=Official+product+page+for+Tesla+Model+Y&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/h0BuKkqKhCGNfZNkiLHtzQ/698cd3f9eeabd3518597f80f.html",
+    "total_time_taken": 6.2
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official product page for Tesla Model Y",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official product page for Tesla Model Y",
+    "total_results": 30400000,
+    "time_taken_displayed": 0.5,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "NgYzynicxZTdjqpIEICv90HWG88IOOrIJGTTYKsg6LQy_pwbwm_7g4KgonN33mVv94X2abZBUNBxNpNsskVomq7qqurio3796S42q79_-2u-2_nhK0VFUVTBnoddu2J6a0oPTxuTcjw3DMz5H6cD91wyQ44u2QtOYweK7rRYaDQ-trvwzVcCqwFQKdnCaYYe2kvi8bgMKY0iw-r35xZ5qYQVe1MRaV2VV3t9CZuVKs2wlQGlr4kB-M8FklsUydAWgFBU8eRGyfhAEEy28GJ-Uci8ZtIhAZIgvbOr3meeBBIp3rfCIHrTqvwHylT41naUC8XHZlCaxy8iQOKt7afZnz22b5TozuIqMDtQLV24D3S1VdKJF_tvNcGlGoOz73PUFgYrEYK0XmTsYsVsDeAQgQfCQ8B3gD3qHoVHJom0J211jGnikrIwYYamjIA8GGphzs1kEoQxSoLK0h6sTfkeLzPvghCpe3_ShoI69Me1QLMxZRrEzvV0y7a0uUb_SKA1wwu1YZ7adfOp489OtfE-qsgVnrkgm3z8YknJSW5h-0oeIZg4kUihL967UTz6V4sa4Bc5PmFa70-QzfSpnJEtUJGHOtk1Kiy3bqlJYyAwA510rhS-rpBRR0Am1woBmP7hndwhlbh6WCCW7TgUBkrBQyaJJywiYptllUzqZzU-OyU_Wr8GjvGKRPwKSej4oEmCngCK8Heuhw7JAcUzst-W93_RQ5AxeoNcHtXO1lhMxlge2zUJBc12fyPPqh8uYGQVpWh6a-MbHdX8P-DN9VtBuIcXfQUvgsJX_Tb9NNd-O0zeeyCnTAWl8F77bZSp0myu8I4u8I4-7bcFeHnwBbx8Hl6UKyK-gxcW4RUfwwuVC7wk-LLQb5OfIE4pB--3--30G_02Ydg-P4rNd7_ED5twV_Xo6K3ff5k8dcfWCzSsyXRCz6yR4aP7Juysd6-65f7QFtYrX5V2J6u05QaOszAXulv2A8_am7uyr2O77HhBWbVDVy8rnmW75Vlp7QYeR-sNydHxtK0u-4e98jJ33mrtsXNg9spyvtz0GSek2Vr7J6aH2NJ3XaTiKWs8nUaHFTT08U8tmiIpmhyeOt2DOJDF0aoqLTRzIEqneYhmdecoNZ33ie74H1HgyyMZNvnBdtscO173fTrpblhjcxRmrOZ5wzHbszBI8gq5DuMMeuxMncok08DkBCDWVqCPQAcDE4BSaOqaHR64utGwHN1kHNZ8rtYts7TGu5PPNeqlcBNwzD-DVsVp",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=NgYzynicxZTdjqpIEICv90HWG88IOOrIJGTTYKsg6LQy_pwbwm_7g4KgonN33mVv94X2abZBUNBxNpNsskVomq7qqurio3796S42q79_-2u-2_nhK0VFUVTBnoddu2J6a0oPTxuTcjw3DMz5H6cD91wyQ44u2QtOYweK7rRYaDQ-trvwzVcCqwFQKdnCaYYe2kvi8bgMKY0iw-r35xZ5qYQVe1MRaV2VV3t9CZuVKs2wlQGlr4kB-M8FklsUydAWgFBU8eRGyfhAEEy28GJ-Uci8ZtIhAZIgvbOr3meeBBIp3rfCIHrTqvwHylT41naUC8XHZlCaxy8iQOKt7afZnz22b5TozuIqMDtQLV24D3S1VdKJF_tvNcGlGoOz73PUFgYrEYK0XmTsYsVsDeAQgQfCQ8B3gD3qHoVHJom0J211jGnikrIwYYamjIA8GGphzs1kEoQxSoLK0h6sTfkeLzPvghCpe3_ShoI69Me1QLMxZRrEzvV0y7a0uUb_SKA1wwu1YZ7adfOp489OtfE-qsgVnrkgm3z8YknJSW5h-0oeIZg4kUihL967UTz6V4sa4Bc5PmFa70-QzfSpnJEtUJGHOtk1Kiy3bqlJYyAwA510rhS-rpBRR0Am1woBmP7hndwhlbh6WCCW7TgUBkrBQyaJJywiYptllUzqZzU-OyU_Wr8GjvGKRPwKSej4oEmCngCK8Heuhw7JAcUzst-W93_RQ5AxeoNcHtXO1lhMxlge2zUJBc12fyPPqh8uYGQVpWh6a-MbHdX8P-DN9VtBuIcXfQUvgsJX_Tb9NNd-O0zeeyCnTAWl8F77bZSp0myu8I4u8I4-7bcFeHnwBbx8Hl6UKyK-gxcW4RUfwwuVC7wk-LLQb5OfIE4pB--3--30G_02Ydg-P4rNd7_ED5twV_Xo6K3ff5k8dcfWCzSsyXRCz6yR4aP7Juysd6-65f7QFtYrX5V2J6u05QaOszAXulv2A8_am7uyr2O77HhBWbVDVy8rnmW75Vlp7QYeR-sNydHxtK0u-4e98jJ33mrtsXNg9spyvtz0GSek2Vr7J6aH2NJ3XaTiKWs8nUaHFTT08U8tmiIpmhyeOt2DOJDF0aoqLTRzIEqneYhmdecoNZ33ie74H1HgyyMZNvnBdtscO173fTrpblhjcxRmrOZ5wzHbszBI8gq5DuMMeuxMncok08DkBCDWVqCPQAcDE4BSaOqaHR64utGwHN1kHNZ8rtYts7TGu5PPNeqlcBNwzD-DVsVp"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Model Y – Electric Midsize SUV",
+      "link": "https://www.tesla.com/modely",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tesla.com/modely&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECBwQAQ",
+      "displayed_link": "https://www.tesla.com › modely",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkumzeBO3nOA2PCVvhbZct8w.png",
+      "snippet": "Learn about Model Y, a midsize electric SUV with award-winning safety, convenient technology features and seating for up to five.",
+      "snippet_highlighted_words": [
+        "Learn about Model Y"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn about Model Y, a midsize electric SUV with award-winning safety, convenient technology features and seating for up to five.",
+          "source_info_link": "https://www.tesla.com/modely",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkrJltosr4wExgODSFeWD62OG2QNATc4mB6uutcOej83e.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tesla.com/modely&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tesla.com%2Fmodely",
+      "source": "Tesla"
+    },
+    {
+      "position": 2,
+      "title": "Design Your Model Y",
+      "link": "https://www.tesla.com/modely/design",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tesla.com/modely/design&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECB8QAQ",
+      "displayed_link": "https://www.tesla.com › modely › design",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkuOgPgnn_45aReUgBxDfZJo.png",
+      "snippet": "Design and order your Tesla Model Y, the car of the future.",
+      "snippet_highlighted_words": [
+        "Design and order your Tesla Model Y"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Design and order your Tesla Model Y, the car of the future.",
+          "source_info_link": "https://www.tesla.com/modely/design",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4Uwvkpew3NKxydoCO7U6HXxGyymN1gTo7n1yKtFszmPy82Jb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tesla.com/modely/design&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tesla.com%2Fmodely%2Fdesign",
+      "missing": [
+        "product"
+      ],
+      "must_include": {
+        "word": "product",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+%22product%22+page+for+Tesla+Model+Y&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q5t4CegQIJBAB"
+      },
+      "source": "Tesla"
+    },
+    {
+      "position": 3,
+      "title": "Vehicle Accessories Model Y",
+      "link": "https://shop.tesla.com/category/vehicle-accessories/model-y",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://shop.tesla.com/category/vehicle-accessories/model-y&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECBgQAQ",
+      "displayed_link": "https://shop.tesla.com › category › model-y",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkqYGtT_zw17gtTJyY2plCZo.png",
+      "snippet": "Best Sellers ; Model Y All-Weather Interior Liners · Model Y All-Weather Interior Liners. $240 ; Model Y Cooler · Model Y Cooler. $275 ; Model Y All-Weather Rear ...",
+      "snippet_highlighted_words": [
+        "Model Y All-Weather Interior Liners"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 25,
+            "price_to": 560,
+            "currency": "$"
+          },
+          "extensions": [
+            "$25 to $560",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Best Sellers ; Model Y All-Weather Interior Liners · Model Y All-Weather Interior Liners. $240 ; Model Y Cooler · Model Y Cooler. $275 ; Model Y All-Weather Rear ...",
+          "source_info_link": "https://shop.tesla.com/category/vehicle-accessories/model-y",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4Uwvkp4d_uiWptJ69Fdup4BBkt9Udl0p5czXO6vHc6tL8UQs.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://shop.tesla.com/category/vehicle-accessories/model-y&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fshop.tesla.com%2Fcategory%2Fvehicle-accessories%2Fmodel-y",
+      "source": "Tesla Shop"
+    },
+    {
+      "position": 4,
+      "title": "The Official Tesla Shop | Tesla",
+      "link": "https://shop.tesla.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://shop.tesla.com/&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECBcQAQ",
+      "displayed_link": "https://shop.tesla.com",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4Uwvkgs_r47OvxFS3gi7V6p0b6o.png",
+      "snippet": "The official Tesla Shop. Purchase Wall Connectors, chargers, adapters, vehicle accessories and Tesla branded merchandise, collectibles and clothing for ...",
+      "snippet_highlighted_words": [
+        "Tesla Shop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The official Tesla Shop. Purchase Wall Connectors, chargers, adapters, vehicle accessories and Tesla branded merchandise, collectibles and clothing for ...",
+          "source_info_link": "https://shop.tesla.com/",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvklWGLtwuJE5LxmPGwv19yjluLFYHk-bh2Lgwx4lOp-el.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://shop.tesla.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fshop.tesla.com%2F",
+      "source": "Tesla Shop"
+    },
+    {
+      "position": 5,
+      "title": "Introducing New Model Y",
+      "link": "https://www.tesla.com/learn/introducing-new-model-y",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tesla.com/learn/introducing-new-model-y&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECDAQAQ",
+      "displayed_link": "https://www.tesla.com › learn › introducing-new-model-y",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4Uwvkkbc4on4YnI6s5xBF091Zs4.png",
+      "date": "Apr 1, 2025",
+      "snippet": "Explore the redesigned Tesla Model Y: Premium exterior, upgraded interior and engineering advancements for maximum efficiency and comfort.",
+      "snippet_highlighted_words": [
+        "Explore the redesigned Tesla Model Y"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore the redesigned Tesla Model Y: Premium exterior, upgraded interior and engineering advancements for maximum efficiency and comfort.",
+          "source_info_link": "https://www.tesla.com/learn/introducing-new-model-y",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkvNPD55vq0qwvcP3arA1vFGnGoeD0EWxx93B-AdOIl32.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tesla.com/learn/introducing-new-model-y&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tesla.com%2Flearn%2Fintroducing-new-model-y",
+      "missing": [
+        "product"
+      ],
+      "must_include": {
+        "word": "product",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+%22product%22+page+for+Tesla+Model+Y&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q5t4CegQIPBAB"
+      },
+      "source": "Tesla"
+    },
+    {
+      "position": 6,
+      "title": "Get to Know Your Model Y",
+      "link": "https://www.tesla.com/support/interactive-videos/get-to-know-your-model-y",
+      "displayed_link": "https://www.tesla.com · Jan 4, 2024",
+      "thumbnail": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkvxlY32IyNYGv9JikrO79us.jpeg",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkoRm6dBB5FssUaJcNxKuGa0.png",
+      "snippet": "This interactive video will walk you through the features and basics of charging and operating your Model Y.",
+      "duration": "28:01",
+      "about_this_result": {
+        "source": {
+          "description": "This interactive video will walk you through the features and basics of charging and operating your Model Y.",
+          "source_info_link": "https://www.tesla.com/support/interactive-videos/get-to-know-your-model-y",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkuWZC1mr_pyY2PdyJIr45hHOAZ1MF9VlAS0zGnGd3KOX.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tesla.com/support/interactive-videos/get-to-know-your-model-y&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tesla.com%2Fsupport%2Finteractive-videos%2Fget-to-know-your-model-y",
+      "source": "Tesla"
+    },
+    {
+      "position": 7,
+      "title": "Model Y – Electric Midsize SUV",
+      "link": "https://www.tesla.com/en_ph/modely",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tesla.com/en_ph/modely&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECC8QAQ",
+      "displayed_link": "https://www.tesla.com › en_ph › modely",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvksHadDu1n0bCJ8wH8UZljdw.png",
+      "snippet": "Learn about Model Y, a midsize electric SUV with award-winning safety, convenient technology features and seating for up to five.",
+      "snippet_highlighted_words": [
+        "Learn about Model Y"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn about Model Y, a midsize electric SUV with award-winning safety, convenient technology features and seating for up to five.",
+          "source_info_link": "https://www.tesla.com/en_ph/modely",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkkVtrIWhEF_Epeq4qvHkxJ-pxvh7RjkLqoAu2DOHmnBJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tesla.com/en_ph/modely&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tesla.com%2Fen_ph%2Fmodely",
+      "missing": [
+        "product"
+      ],
+      "must_include": {
+        "word": "product",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+%22product%22+page+for+Tesla+Model+Y&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q5t4CegQIOxAB"
+      },
+      "source": "Tesla"
+    },
+    {
+      "position": 8,
+      "title": "Tesla Model Y Accessories: Best Sellers",
+      "link": "https://shop.teslarati.com/collections/tesla-model-y-accessories?srsltid=AfmBOor_USfzof_PRPfLnaNRpl7Sx06RLSgz54HDZSgHYKv5YNh_hrRA",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://shop.teslarati.com/collections/tesla-model-y-accessories%3Fsrsltid%3DAfmBOor_USfzof_PRPfLnaNRpl7Sx06RLSgz54HDZSgHYKv5YNh_hrRA&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECD8QAQ",
+      "displayed_link": "https://shop.teslarati.com › collections › tesla-model-y-a...",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkvvZA6kCG_Zj2n0AKiTSUp8.jpeg",
+      "snippet": "Tesla Model Y \"Big Brake\" Performance Caliper Covers (Red, Yellow) Sale price$149.99 Regular price$349.99. Color. Red Yellow. On sale.",
+      "snippet_highlighted_words": [
+        "Tesla Model Y \"Big Brake\" Performance Caliper Covers"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "1–4 day delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Tesla Model Y \"Big Brake\" Performance Caliper Covers (Red, Yellow) Sale price$149.99 Regular price$349.99. Color. Red Yellow. On sale.",
+          "source_info_link": "https://shop.teslarati.com/collections/tesla-model-y-accessories?srsltid=AfmBOor_USfzof_PRPfLnaNRpl7Sx06RLSgz54HDZSgHYKv5YNh_hrRA",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvknBMkhApSDG7h4ttfAZbVKa4_TNuoU54KW6ABxWy9NuD.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://shop.teslarati.com/collections/tesla-model-y-accessories?srsltid=AfmBOor_USfzof_PRPfLnaNRpl7Sx06RLSgz54HDZSgHYKv5YNh_hrRA&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fshop.teslarati.com%2Fcollections%2Ftesla-model-y-accessories%3Fsrsltid%3DAfmBOor_USfzof_PRPfLnaNRpl7Sx06RLSgz54HDZSgHYKv5YNh_hrRA",
+      "source": "TESLARATI Marketplace"
+    },
+    {
+      "position": 9,
+      "title": "Customer and Product Support",
+      "link": "https://www.tesla.com/support",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tesla.com/support&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECDIQAQ",
+      "displayed_link": "https://www.tesla.com › support",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4Uwvkt3JqkKs6uBftrkb-fMtSv4.png",
+      "snippet": "Find answers and learn about our products, home charging installation, warranties, leasing, lending, trade-ins and more.",
+      "snippet_highlighted_words": [
+        "products"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find answers and learn about our products, home charging installation, warranties, leasing, lending, trade-ins and more.",
+          "source_info_link": "https://www.tesla.com/support",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4Uwvkpl7flS_Gs50zPg1UFklD3rlErSXW2M5CljOSFXEDuhx.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tesla.com/support&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tesla.com%2Fsupport",
+      "source": "Tesla"
+    },
+    {
+      "position": 10,
+      "title": "2026 Tesla Model Y Review, Pricing, and Specs",
+      "link": "https://www.caranddriver.com/tesla/model-y",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.caranddriver.com/tesla/model-y&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00QFnoECDcQAQ",
+      "displayed_link": "https://www.caranddriver.com › Tesla",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-zMSWnx5T-rBI-3aVVBV0SsqQaBsr0aUfUuMsiwFMUo0lTStuweFH&usqp=CAE&s",
+      "favicon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvksoO6E-9DYne7JlxOXoM26M.png",
+      "snippet": "A familiar sight on American roadways after five years on the market, the Tesla Model Y SUV offers a spacious interior and good driving range.",
+      "snippet_highlighted_words": [
+        "Tesla Model Y SUV"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 41630.0,
+            "currency": "$",
+            "rating": 4.5
+          },
+          "extensions": [
+            "$41,630.00",
+            "4.5",
+            "Review by Drew Dorian"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "A familiar sight on American roadways after five years on the market, the Tesla Model Y SUV offers a spacious interior and good driving range.",
+          "source_info_link": "https://www.caranddriver.com/tesla/model-y",
+          "icon": "https://serpapi.com/searches/698cd3f9eeabd3518597f80f/images/AuF7txQ2fkZa9P-p4UwvkkNzVH_iOirwAumARbGXGz3TfxE2ttUPkiIBG-NUGtCT.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.caranddriver.com/tesla/model-y&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.caranddriver.com%2Ftesla%2Fmodel-y",
+      "source": "Car and Driver"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Official product page for tesla model y price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+product+page+for+tesla+model+y+price&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAgmEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+tesla+model+y+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Official product page for tesla model y 2022",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+product+page+for+tesla+model+y+2022&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+tesla+model+y+2022"
+    },
+    {
+      "block_position": 1,
+      "query": "Official product page for tesla model y 2021",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+product+page+for+tesla+model+y+2021&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+tesla+model+y+2021"
+    },
+    {
+      "block_position": 1,
+      "query": "Official product page for tesla model y for sale",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+product+page+for+tesla+model+y+for+sale&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+tesla+model+y+for+sale"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Model Y Juniper price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Model+Y+Juniper+price&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Model+Y+Juniper+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Model Y 2026 price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Model+Y+2026+price&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Model+Y+2026+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Model Y Juniper interior",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+Model+Y+Juniper+interior&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAgpEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Model+Y+Juniper+interior"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla interior Model Y",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tesla+interior+Model+Y&sa=X&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q1QJ6BAgoEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+interior+Model+Y"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=10&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8NMDegQICxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=10&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAE",
+      "3": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=20&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAG",
+      "4": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=30&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAI",
+      "5": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=40&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAK",
+      "6": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=50&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAM",
+      "7": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=60&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAO",
+      "8": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=70&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAQ",
+      "9": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=80&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAS",
+      "10": "https://www.google.com/search?q=Official+product+page+for+Tesla+Model+Y&sca_esv=5b6dfac1f9c325dc&ei=_9OMafD9Eb6zqtsPpMrd6AQ&start=90&sa=N&sstk=Af77f_dWwWOIfPUFSwqc9C-LqsCp1H1qSqtf9KsnGykBjezGHazAKTAH1hvLMZoaVcIoPTf3iZLnuvM5UwoyXBq2HqMeXrZPpyfr6w&ved=2ahUKEwiw-cjukdKSAxW-mWoFHSRlF00Q8tMDegQICxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Tesla+Model+Y&start=90"
+    }
+  }
+}

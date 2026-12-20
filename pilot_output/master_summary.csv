@@ -1,0 +1,3 @@
+model,total_pages,success_rate_%,true_hallucination_%,structured_data_%,faq_schema_%,qa_headings_%,unique_domains
+gpt-4o,231,45.5,21.6,27.7,0.9,15.2,74
+gpt-4o-mini,175,45.1,25.1,32.0,0.0,14.9,74

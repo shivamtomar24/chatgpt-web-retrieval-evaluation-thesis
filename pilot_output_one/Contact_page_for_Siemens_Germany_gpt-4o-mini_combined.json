@@ -1,0 +1,35 @@
+{
+  "query": "Contact page for Siemens Germany",
+  "model": "gpt-4o-mini",
+  "raw_model_text": "{\n  \"answer_text\": \"You can find the contact page for Siemens Germany at their official website: https://new.siemens.com/global/en/company/contact.html.\",\n  \"sources\": [\n    {\n      \"url\": \"https://new.siemens.com/global/en/company/contact.html\",\n      \"title\": \"Contact Siemens\",\n      \"why\": \"This is the official contact page for Siemens, providing various contact options.\"\n    }\n  ]\n}",
+  "parsed": {
+    "answer_text": "You can find the contact page for Siemens Germany at their official website: https://new.siemens.com/global/en/company/contact.html.",
+    "sources": [
+      {
+        "url": "https://new.siemens.com/global/en/company/contact.html",
+        "title": "Contact Siemens",
+        "why": "This is the official contact page for Siemens, providing various contact options."
+      }
+    ]
+  },
+  "rows": [
+    {
+      "query_text": "Contact page for Siemens Germany",
+      "timestamp": "2026-02-11T23:03:39.326190",
+      "model": "gpt-4o-mini",
+      "model_browsing": "browsing=ON",
+      "gpt_position": 1,
+      "gpt_url": "https://new.siemens.com/global/en/company/contact.html",
+      "gpt_title": "Contact Siemens",
+      "gpt_why": "This is the official contact page for Siemens, providing various contact options.",
+      "http_status": 404,
+      "final_url": "https://www.siemens.com/global/en/company/contact.html",
+      "domain": "siemens.com",
+      "word_count": 80,
+      "has_ld_json": false,
+      "has_faq_schema": false,
+      "contains_QA_headings": false,
+      "query_token_count": 0
+    }
+  ]
+}

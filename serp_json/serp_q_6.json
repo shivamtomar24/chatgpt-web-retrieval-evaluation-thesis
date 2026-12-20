@@ -1,0 +1,979 @@
+{
+  "search_metadata": {
+    "id": "698cd301cc56d3e1f17f3e16",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8Xlvp0lkq4szjCehow-z9Q/698cd301cc56d3e1f17f3e16.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/8Xlvp0lkq4szjCehow-z9Q/698cd301cc56d3e1f17f3e16.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:37 UTC",
+    "processed_at": "2026-02-11 19:05:37 UTC",
+    "google_url": "https://www.google.com/search?q=support+page+for+Bosch&oq=support+page+for+Bosch&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/8Xlvp0lkq4szjCehow-z9Q/698cd301cc56d3e1f17f3e16.html",
+    "total_time_taken": 5.81
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "support page for Bosch",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "support page for Bosch",
+    "total_results": 58900000,
+    "time_taken_displayed": 0.51,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How do I contact Bosch support?",
+      "type": "featured_snippet",
+      "title": "Contact Customer Service",
+      "link": "https://www.bosch-homecomfort.com/us/en/residential/service/contact-customer-service/",
+      "list": [
+        "Customer Support Phone Number and Operating Hours. Monday – Thursday, 8AM – 6 PM EST, Friday 8AM to 5PM. Residential Tel: 800-283-3787. ... ",
+        "Customer Service E-mail Addresses. Parts only: Parts.SalesSupport@us.bosch.com. ... ",
+        "Technical Support E-mail Addresses. AC: ac.techsupport@us.bosch.com."
+      ],
+      "displayed_link": "https://www.bosch-homecomfort.com › residential › co...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY29udGFjdCBCb3NjaCBzdXBwb3J0PyIsImxrIjoiR2g1b2IzY2daRzhnYVNCamIyNTBZV04wSUdKdmMyTm9JSE4xY0hCdmNuUSIsImJzIjoiYzVXUE1RckNRQkJGc2QzS1VsTG9YRUNGTkNxb0FRdlJFMWhQTmlHN2tOMEptWWxiZWh2UGFVU1JFRUZNTmMxN184OVhSelU3VVlDTTRBeWF2S0FXT0JCckE5eFVGZFdTVE83WEdLS3BlVkgyUTZWZFNqVnFmVEVvWUJuRTVPQ0lwU1dkSXc5VlRXbVpPd2hXRE9BN1BiTnNBckxKNnlUZVJLdnduNXYyWEhWVHUwRzFUODM2QWh6cTl1Wkp2SS0yZzdwN0FRclZvdnRBaVlFYks0QUZXc195TlphVGVCbk53dy1qUDVISG93YyIsImlkIjoiZmNfQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUVfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgY29udGFjdCBCb3NjaCBzdXBwb3J0PyIsImxrIjoiR2g1b2IzY2daRzhnYVNCamIyNTBZV04wSUdKdmMyTm9JSE4xY0hCdmNuUSIsImJzIjoiYzVXUE1RckNRQkJGc2QzS1VsTG9YRUNGTkNxb0FRdlJFMWhQTmlHN2tOMEptWWxiZWh2UGFVU1JFRUZNTmMxN184OVhSelU3VVlDTTRBeWF2S0FXT0JCckE5eFVGZFdTVE83WEdLS3BlVkgyUTZWZFNqVnFmVEVvWUJuRTVPQ0lwU1dkSXc5VlRXbVpPd2hXRE9BN1BiTnNBckxKNnlUZVJLdnduNXYyWEhWVHUwRzFUODM2QWh6cTl1Wkp2SS0yZzdwN0FRclZvdnRBaVlFYks0QUZXc195TlphVGVCbk53dy1qUDVISG93YyIsImlkIjoiZmNfQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUVfMiJ9"
+    },
+    {
+      "question": "What is the most common problem with a Bosch dishwasher?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The most common problems with Bosch dishwashers often relate to poor cleaning performance, often due to clogged filters or spray arms, and leaks or odors caused by door seal issues or food debris in the sump area, especially with hard water, alongside potential user-interface issues like a stubborn door latch or rinse aid residue. While known for quietness, issues like the \"water tap error\" (E21/E24) from debris under the door seal or general poor drying are frequent user complaints, often fixable with regular cleaning of the filter and seals.",
+          "snippet_links": [
+            {
+              "text": "clogged filters",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=clogged+filters&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUI2AEQAg"
+            },
+            {
+              "text": "door seal issues",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=door+seal+issues&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUI2AEQAw"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "poor cleaning performance"
+          ],
+          "reference_indexes": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains how to troubleshoot some common Bosch dishwasher problems:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=FgN1SYNng88&t=44",
+            "thumbnail": "https://i.ytimg.com/vi/FgN1SYNng88/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3ly0veDNLfRYgVqIUXyoGFcqugpcA",
+            "source": "Press To Cook",
+            "date": "Oct 26, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Top Common Problems & Solutions:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Poor Cleaning/Drying:",
+              "list": [
+                {
+                  "snippet": "Cause: Clogged filter, blocked spray arms, low water temp, or hard water minerals.",
+                  "reference_indexes": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "snippet": "Fix: Clean the filter and spray arms, use a vinegar rinse, ensure adequate water temp, and don't overcrowd.",
+                  "reference_indexes": [
+                    3,
+                    6
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                3,
+                6
+              ]
+            },
+            {
+              "title": "Leaks & Odors:",
+              "list": [
+                {
+                  "snippet": "Cause: Debris under the door seal (triggering the \"water tap error\"), a damaged check valve, or water left in the sump.",
+                  "reference_indexes": [
+                    2,
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "snippet": "Fix: Clean the door seals, check the sump area for debris, and ensure proper installation and drain hookups.",
+                  "reference_indexes": [
+                    2,
+                    5,
+                    7
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                2,
+                5,
+                7
+              ]
+            },
+            {
+              "title": "Water Inlet Issues:",
+              "list": [
+                {
+                  "snippet": "Cause: The water inlet valve gets stuck open (dishwasher fills constantly) or the check valve fails (dirty water backs up).",
+                  "reference_indexes": [
+                    2
+                  ]
+                },
+                {
+                  "snippet": "Fix: May require replacing the faulty inlet or check valve, often due to hard water buildup.",
+                  "reference_indexes": [
+                    2
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "Soap Pods Not Dissolving:",
+              "list": [
+                {
+                  "snippet": "Cause: Insufficient water temperature or poor water flow.",
+                  "reference_indexes": [
+                    1
+                  ]
+                },
+                {
+                  "snippet": "Fix: Ensure hot water runs first, check filters/spray arms, and use quality detergent.",
+                  "reference_indexes": [
+                    1,
+                    6
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "title": "Loading/Rack Issues:",
+              "list": [
+                {
+                  "snippet": "Cause: Some users find the rack design awkward for certain items.",
+                  "reference_indexes": [
+                    9
+                  ]
+                },
+                {
+                  "snippet": "Fix: Adjust loading; newer models may have better designs, or use rinse aid if residue is the issue.",
+                  "reference_indexes": [
+                    0,
+                    5,
+                    9
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                9,
+                0,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can also watch this video to see a demonstration of potential Bosch dishwasher issues:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=LZWP-_WoNtc&t=77",
+            "thumbnail": "https://i.ytimg.com/vi/LZWP-_WoNtc/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lSjIUNnpukA1uHU4y6ldo6s2YY0Q",
+            "source": "Poodle Dad",
+            "date": "Apr 20, 2023"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Takeaway: Many common Bosch dishwasher problems are maintenance-related, focusing on keeping the filters, spray arms, and door seals clean to prevent performance issues, leaks, and errors.",
+          "reference_indexes": [
+            4,
+            5,
+            6,
+            8
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwWak58h_sioYCvdnE7Sn0fTf4hNoDBcZz9Vq67a9BiO1e-FtKdEIZRNMg&s",
+      "references": [
+        {
+          "title": "Four Problems with Bosch 800 Series Dishwasher - YouTube",
+          "link": "https://www.youtube.com/watch?v=LZWP-_WoNtc",
+          "snippet": "Apr 20, 2023 — so if I have plates right here they're all covered with rinaid. when it tells me that it is done you know this is a bi...",
+          "source": "YouTube · Poodle Dad",
+          "index": 0
+        },
+        {
+          "title": "Bosch Dishwasher Troubleshooting: Fix Common Problems - iFixit",
+          "link": "https://www.ifixit.com/Troubleshooting/Bosch_Dishwasher#:~:text=Dishwasher%20Soap%20Pods%20Not%20Dissolving,hole%20to%20plug%20the%20leak.",
+          "snippet": "Dishwasher Soap Pods Not Dissolving. When dishwasher soap pods don't dissolve, the dishes inside will remain dirty. Let's figure o...",
+          "source": "iFixit",
+          "index": 1
+        },
+        {
+          "title": "5 Common Bosch Dishwasher Problems | Appliance Wizards",
+          "link": "https://appliancewizards.ca/5-common-bosch-dishwasher-problems/#:~:text=In%20this%20article%2C%20we're,to%20replace%20the%20check%20valve.",
+          "snippet": "In this article, we're going to explore the 5 most common Bosch dishwasher repair problems, ensuring that you have the information...",
+          "source": "Appliance Wizards",
+          "index": 2
+        },
+        {
+          "title": "Dishwasher Troubleshooting: Easy Solutions To Common Problems",
+          "link": "https://queencityonline.com/blog/dishwasher-troubleshooting-easy-solutions-to-common-problems#:~:text=Hard%20Water%20Spots%20and%20Mineral,which%20can%20prevent%20proper%20rinsing",
+          "snippet": "Jan 16, 2026 — Hard Water Spots and Mineral Buildup If your glasses have white spots or a cloudy film that can be wiped away, hard wa...",
+          "source": "Queen City Homestore",
+          "index": 3
+        },
+        {
+          "title": "Common Bosch Dishwasher Problems and Solutions | Expert Q&A",
+          "link": "https://www.justanswer.com/appliance/ngvp4-bosch-dishwasher-i-ve-frequent-problems.html#:~:text=Regular%20maintenance%20includes%20cleaning%20filters,function%20to%20prevent%20recurring%20errors.",
+          "snippet": "Nov 20, 2023 — Regular maintenance includes cleaning filters and verifying sensor function to prevent recurring errors.",
+          "source": "JustAnswer",
+          "index": 4
+        },
+        {
+          "title": "Has Bosch Fixed the 800 Series Dishwasher - Best New Dishwasher?",
+          "link": "https://www.youtube.com/watch?t=5&v=q_2bkx3UaCQ",
+          "snippet": "May 12, 2024 — now if you've caught any of my other videos about a Bosch 800 this is a brand new one but mine which is 5 years old ha...",
+          "source": "YouTube · Poodle Dad",
+          "index": 5
+        },
+        {
+          "title": "Bosch Dishwasher Troubleshooting Guide for Quick Repairs",
+          "link": "https://smartapplianceservices.com/bosch-dishwasher-troubleshooting/#:~:text=One%20of%20the%20common%20Bosch,need%20for%20extensive%20dishwasher%20repair.",
+          "snippet": "Feb 10, 2025 — One of the common Bosch dishwasher problems users encounter is poor cleaning performance. If your dishes aren't coming...",
+          "source": "Smart Appliance Services",
+          "index": 6
+        },
+        {
+          "title": "I've heard there are odor issue with Bosch dishwashers ... - Best Buy",
+          "link": "https://www.bestbuy.com/site/questions/bosch-500-series-24-top-control-built-in-tub-dishwasher-with-3rd-rack-and-autoair-44-dba-stainless-steel/6360648/question/2cc365a3-e794-3f7b-9ea1-8f9f82ec6212#:~:text=There%20appears%20to%20be%20a,hours%20begins%20to%20become%20putrid.",
+          "snippet": "Nov 18, 2019 — There appears to be a design flaw in Bosch dishwashers. The smell problem is common. At the end of the dry cycle water...",
+          "source": "Best Buy",
+          "index": 7
+        },
+        {
+          "title": "The most common problems of Bosch and Siemens dishwashers - Coolblue",
+          "link": "https://www.coolblue.be/en/advice/how-do-i-solve-errors-bosch-siemens-dishwashers.html#:~:text=doesn't%20work-,Error%20E27%20or%20E90,Clean%20the%20pump%20if%20needed.",
+          "snippet": "Sep 13, 2024 — Error E27 or E90. In case of error E27 or E90, there's a problem with the power voltage instead of your dishwasher. Ch...",
+          "source": "Coolblue",
+          "index": 8
+        },
+        {
+          "title": "I've read some complaints about Bosch dishwashers having a strange configuration on bottom rack (tines in a weird direction) making it difficult to load. This is a newer model. Was that rectified or is it still a problem? null",
+          "link": "https://www.bestbuy.com/site/questions/bosch-800-series-24-pocket-handle-dishwasher-with-stainless-steel-tub/5710298/question/73cc74af-8d7e-39e9-aaf2-354501af78de",
+          "snippet": "Apr 23, 2017 — There are some complaints about Bosch dishwashers: * **Racks** Some say the racks are poorly designed and configured.",
+          "source": "Best Buy",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbW9zdCBjb21tb24gcHJvYmxlbSB3aXRoIGEgQm9zY2ggZGlzaHdhc2hlcj8iLCJsayI6ImN3WEIwUW5BTUFnRndEMzY5YmJvUENZVm5oQmppWUxyNS01NW0xS3dSRkhoa1lVWjdySHhueGhMSFcxRkNFYmtKRDVMdGlUMVhBIiwiYnMiOiJjNVdQTVFyQ1FCQkZzZDNLVWxMb1hFQ0ZOQ3FvQVF2UkUxaFBOaUc3a04wSm1ZbGJlaHZQYVVTUkVFRk1OYzE3Xzg5WFJ6VTdVWUNNNEF5YXZLQVdPQkJyQTl4VUZkV1NUTzdYR0tLcGVWSDJRNlZkU2pWcWZURW9ZQm5FNU9DSXBTV2RJdzlWVFdtWk93aFdET0E3UGJOc0FyTEo2eVRlUkt2d241djJYSFZUdTBHMVQ4MzZBaHpxOXVaSnZJLTJnN3A3QVFyVm92dEFpWUViSzRBRldzX3lOWmFUZUJuTnd3LWpQNUhIb3djIiwiaWQiOiJmY19CdE9NYWNuTkRwYWR2cjBQbFBhVTBRRV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbW9zdCBjb21tb24gcHJvYmxlbSB3aXRoIGEgQm9zY2ggZGlzaHdhc2hlcj8iLCJsayI6ImN3WEIwUW5BTUFnRndEMzY5YmJvUENZVm5oQmppWUxyNS01NW0xS3dSRkhoa1lVWjdySHhueGhMSFcxRkNFYmtKRDVMdGlUMVhBIiwiYnMiOiJjNVdQTVFyQ1FCQkZzZDNLVWxMb1hFQ0ZOQ3FvQVF2UkUxaFBOaUc3a04wSm1ZbGJlaHZQYVVTUkVFRk1OYzE3Xzg5WFJ6VTdVWUNNNEF5YXZLQVdPQkJyQTl4VUZkV1NUTzdYR0tLcGVWSDJRNlZkU2pWcWZURW9ZQm5FNU9DSXBTV2RJdzlWVFdtWk93aFdET0E3UGJOc0FyTEo2eVRlUkt2d241djJYSFZUdTBHMVQ4MzZBaHpxOXVaSnZJLTJnN3A3QVFyVm92dEFpWUViSzRBRldzX3lOWmFUZUJuTnd3LWpQNUhIb3djIiwiaWQiOiJmY19CdE9NYWNuTkRwYWR2cjBQbFBhVTBRRV8yIn0%3D"
+    },
+    {
+      "question": "What is the most common problem with a Bosch washing machine?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The most common problems with Bosch washing machines often involve loud noises (banging/clunking) due to unbalanced loads or overloading, and failure to spin, which is also frequently caused by unbalanced loads but can signal a snapped drive belt or worn motor brushes, requiring professional help. Other frequent issues include the machine not starting (possibly a faulty door lock or control board), or not draining (often a clogged pump filter).",
+          "snippet_highlighted_words": [
+            "loud noises (banging/clunking) due to unbalanced loads or overloading, and failure to spin"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video demonstrates how to fix a common washing machine fault by clearing the pump filter:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=jyzEd9niAu0&t=31",
+            "thumbnail": "https://i.ytimg.com/vi/jyzEd9niAu0/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3l_e-fhPk5EYC_Fs92bFeEph-a7jg",
+            "source": "EnthuseYOU",
+            "date": "Jun 27, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Common Issues & Solutions:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Loud Noises / Not Spinning:",
+              "list": [
+                {
+                  "snippet": "Cause: Unevenly distributed laundry (especially heavy items like bedding), or an overloaded drum.",
+                  "reference_indexes": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "snippet": "Fix: Pause the cycle, redistribute clothes evenly, remove some items, and restart.",
+                  "reference_indexes": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "snippet": "Cause: Snapped drive belt or worn motor brushes (may show E23 error code).",
+                  "reference_indexes": [
+                    2
+                  ]
+                },
+                {
+                  "snippet": "Fix: Requires a qualified technician.",
+                  "reference_indexes": [
+                    2
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                1,
+                3,
+                2
+              ]
+            },
+            {
+              "title": "Not Starting / Not Working:",
+              "list": [
+                {
+                  "snippet": "Cause: Door not closing properly, faulty door lock.",
+                  "reference_indexes": [
+                    4
+                  ]
+                },
+                {
+                  "snippet": "Fix: Ensure the door is fully shut and nothing blocks it; listen for a click.",
+                  "reference_indexes": [
+                    4
+                  ]
+                },
+                {
+                  "snippet": "Cause: Damaged control board (the \"brain\").",
+                  "reference_indexes": [
+                    7
+                  ]
+                },
+                {
+                  "snippet": "Fix: A technician usually needs to inspect and replace it.",
+                  "reference_indexes": [
+                    7
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                4,
+                7
+              ]
+            },
+            {
+              "title": "Not Draining / Poor Washing:",
+              "list": [
+                {
+                  "snippet": "Cause: Clogged pump filter (often due to coins, lint, socks).",
+                  "snippet_links": [
+                    {
+                      "text": "pump filter",
+                      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=pump+filter&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUItgIQAQ"
+                    }
+                  ],
+                  "reference_indexes": [
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "snippet": "Fix: Clean the filter regularly; check and clear the small drain pipe at the bottom.",
+                  "reference_indexes": [
+                    0,
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "snippet": "Cause: Clogged jets or pipes in the detergent dispenser (less common).",
+                  "reference_indexes": [
+                    5
+                  ]
+                },
+                {
+                  "snippet": "Fix: Clean with a brush and bleach/cleaner.",
+                  "reference_indexes": [
+                    5
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                0,
+                5,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Prevention:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Balance Loads: Mix heavy and light items.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "snippet": "Don't Overload: Leave a hand's width of space at the top.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "Regular Cleaning: Clean the pump filter every 5-6 washes.",
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "snippet": "Check Installation: Ensure the machine is level on a hard, stable surface.",
+              "reference_indexes": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "THE MOST COMMON WASHING MACHINE FAULT - YouTube",
+          "link": "https://www.youtube.com/watch?v=jyzEd9niAu0",
+          "snippet": "Jun 27, 2024 — and there we go back in place time to tip it up back the right way and check it all works they were the culprits plus ...",
+          "source": "YouTube · EnthuseYOU",
+          "index": 0
+        },
+        {
+          "title": "Bosch Washing Machine Troubleshooting & Repair Guide",
+          "link": "https://www.bosch-home.com/us/owner-support/washing-machines/troubleshooting#:~:text=Washing%20Machine%20Not%20Spinning,not%20spinning%2C%20read%20this%20guide.",
+          "snippet": "Washing Machine Not Spinning. When your Bosch washing machine stops spinning, it can leave your clothes wet and the washing cycle ...",
+          "source": "Bosch Home",
+          "index": 1
+        },
+        {
+          "title": "How to Troubleshoot Bosch Washing Machine Problems & Error Codes",
+          "link": "https://www.domex-uk.co.uk/help-advice/how-to-troubleshoot-bosch-washing-machine-problems-error-codes/#:~:text=Drum%20not%20spinning-,Possible%20causes%20and%20solutions:,out%20by%20a%20qualified%20engineer.",
+          "snippet": "Possible causes and solutions: Unbalanced load: Uneven distribution of clothes can prevent the drum from spinning. Pause the cycle...",
+          "source": "Domex Ltd",
+          "index": 2
+        },
+        {
+          "title": "Why is My Bosch Washing Machine Making Loud Noises?",
+          "link": "https://www.bosch-home.com/us/owner-support/washers#:~:text=Common%20Causes%20of%20Bosch%20Washing%20Machine%20Noises&text=An%20unbalanced%20laundry%20load%20is,more%20smoothly%2C%20with%20minimal%20noise.",
+          "snippet": "Common Causes of Bosch Washing Machine Noises ... An unbalanced laundry load is one of the most common causes of loud banging, cli...",
+          "source": "Bosch Home",
+          "index": 3
+        },
+        {
+          "title": "Troubleshooting a Bosch Washing Machine Not Spinning",
+          "link": "https://kerenza.com/blog/bosch-washing-machine-not-spinning-2/#:~:text=Faulty%20Lid%20Switch,a%20job%20for%20a%20technician.",
+          "snippet": "Aug 1, 2023 — Faulty Lid Switch A machine that won't start? You might be wrestling with a faulty lid switch. It's the part that gives...",
+          "source": "Kerenza Appliance Repair",
+          "index": 4
+        },
+        {
+          "title": "Anyone with ideas or experience as to why my Bosch series 6 washing ...",
+          "link": "https://www.reddit.com/r/DIYUK/comments/17prro2/anyone_with_ideas_or_experience_as_to_why_my/#:~:text=Unfortunately%20no%20seal%20on%20the,of%20that%20was%20the%20case.",
+          "snippet": "Nov 7, 2023 — Unfortunately no seal on the drawer. 🦭 daz101224. • 2y ago. Have you tried cleaning the jets at the top? Sometimes they...",
+          "source": "Reddit · r/DIYUK",
+          "index": 5
+        },
+        {
+          "title": "Washing machine makes strong noise - Bosch",
+          "link": "https://www.bosch-home.in.th/en/service/get-support/washing-machine-makes-noise#:~:text=Extra%2DTip:%20Check%20the%20placement,room%20on%20a%20hard%20surface.",
+          "snippet": "Extra-Tip: Check the placement of your washing machine. The washing machine should be installed on suitable surface. Wooden floors...",
+          "source": "bosch-home.in.th",
+          "index": 6
+        },
+        {
+          "title": "Why Is My Bosch Washer Not Working? - Appliance Service Station",
+          "link": "https://www.assinc.com/blog/bosch-washer-not-working/#:~:text=Washer%20Control%20Board%20Issue,may%20need%20to%20be%20replaced.",
+          "snippet": "Washer Control Board Issue The control board is the brains of your Bosch washing machine. It controls all the functions and cycles...",
+          "source": "Appliance Service Station",
+          "index": 7
+        },
+        {
+          "title": "Repair and maintenance for a Bosch Siemens Constructa washing machine - CSB service",
+          "link": "https://csb.co.il/en/Washing-machine-repair/#:~:text=It's%20important%20to%20check%20the%20filter%20regularly%2C,amount%20of%20washing%20recommended%20by%20the%20manufacturer",
+          "snippet": "It's important to check the filter regularly, every 5-6 sessions of the machine. A clogged filter can cause unclean and odorless l...",
+          "source": "שירות סי.אס.בי",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbW9zdCBjb21tb24gcHJvYmxlbSB3aXRoIGEgQm9zY2ggd2FzaGluZyBtYWNoaW5lPyIsImxrIjoiY3czRndRMkFRQWdFd0Q1OGJTRTJ3eEVpSk81aGhJVDJkVDV6bk9QU2lFSzdnVmtOVFRJM25qZlhiY1JFT3dRclN4MGo1YkV2VVBUZlBnIiwiYnMiOiJjNVdQTVFyQ1FCQkZzZDNLVWxMb1hFQ0ZOQ3FvQVF2UkUxaFBOaUc3a04wSm1ZbGJlaHZQYVVTUkVFRk1OYzE3Xzg5WFJ6VTdVWUNNNEF5YXZLQVdPQkJyQTl4VUZkV1NUTzdYR0tLcGVWSDJRNlZkU2pWcWZURW9ZQm5FNU9DSXBTV2RJdzlWVFdtWk93aFdET0E3UGJOc0FyTEo2eVRlUkt2d241djJYSFZUdTBHMVQ4MzZBaHpxOXVaSnZJLTJnN3A3QVFyVm92dEFpWUViSzRBRldzX3lOWmFUZUJuTnd3LWpQNUhIb3djIiwiaWQiOiJmY19CdE9NYWNuTkRwYWR2cjBQbFBhVTBRRV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbW9zdCBjb21tb24gcHJvYmxlbSB3aXRoIGEgQm9zY2ggd2FzaGluZyBtYWNoaW5lPyIsImxrIjoiY3czRndRMkFRQWdFd0Q1OGJTRTJ3eEVpSk81aGhJVDJkVDV6bk9QU2lFSzdnVmtOVFRJM25qZlhiY1JFT3dRclN4MGo1YkV2VVBUZlBnIiwiYnMiOiJjNVdQTVFyQ1FCQkZzZDNLVWxMb1hFQ0ZOQ3FvQVF2UkUxaFBOaUc3a04wSm1ZbGJlaHZQYVVTUkVFRk1OYzE3Xzg5WFJ6VTdVWUNNNEF5YXZLQVdPQkJyQTl4VUZkV1NUTzdYR0tLcGVWSDJRNlZkU2pWcWZURW9ZQm5FNU9DSXBTV2RJdzlWVFdtWk93aFdET0E3UGJOc0FyTEo2eVRlUkt2d241djJYSFZUdTBHMVQ4MzZBaHpxOXVaSnZJLTJnN3A3QVFyVm92dEFpWUViSzRBRldzX3lOWmFUZUJuTnd3LWpQNUhIb3djIiwiaWQiOiJmY19CdE9NYWNuTkRwYWR2cjBQbFBhVTBRRV8yIn0%3D"
+    },
+    {
+      "question": "What is the lawsuit against Bosch dishwashers?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Recent Bosch dishwasher lawsuits focus on defective control panels where lettering fades, making them unusable, with a major 2024 class action settlement resolving claims for certain ovens and microwaves but leaving dishwasher issues for further investigation or separate actions. While some specific dishwasher models have seen class actions, others involve potential warranty law violations concerning third-party repairs, and a separate investigation into fire risks prompted older lawsuits.",
+          "snippet_highlighted_words": [
+            "focus on defective control panels where lettering fades, making them unusable"
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Lawsuit Themes"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Fading Control Panels:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fading+Control+Panels&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUIpQEQAQ",
+              "snippet": "A common complaint across Bosch appliances is that control panel lettering fades, making buttons unreadable and rendering the appliance difficult or impossible to use, particularly on 100, 300, 500, and 800 series dishwashers.",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "title": "Warranty & Repair Issues:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Warranty+%26+Repair+Issues&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUIxQEQAQ",
+              "snippet": "Lawsuits also target BSH (Bosch's parent company) for voiding warranties when consumers use unauthorized third-party repair services, potentially violating federal warranty laws.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "title": "Fire Risks:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fire+Risks&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUI1wEQAQ",
+              "snippet": "Earlier legal actions and investigations have addressed potential fire hazards in Bosch dishwashers, leading to separate recalls and lawsuits.",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Recent Settlement (Ovens/Microwaves)",
+          "reference_indexes": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "A $2 million settlement in 2024 addressed defective VFD control panels in specific Bosch microwave/oven models (e.g., HBL5751UC, HMC80151UC) where panels faded or failed, offering reimbursements and extended service plans."
+            },
+            {
+              "snippet": "This settlement did not cover dishwashers but highlights the common control panel defect across Bosch products."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses a different company's lawsuit related to mobile app features:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=QqL39FRmB5Y&t=32",
+            "thumbnail": "https://i.ytimg.com/vi/QqL39FRmB5Y/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kM4ycwO3Tnss3ZOc9QyOAMtqG2xQ",
+            "source": "Michael I. Z.",
+            "date": "Apr 23, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "What to Do If You Have Issues"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Check for Open Cases:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Check+for+Open+Cases&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUIvQEQAw",
+              "snippet": "Visit classaction.org or law firm sites like TopClassActions.com to see if new class actions for dishwashers have opened or if current ones are active.",
+              "snippet_links": [
+                {
+                  "text": "classaction.org",
+                  "link": "https://www.classaction.org/"
+                },
+                {
+                  "text": "TopClassActions.com",
+                  "link": "https://topclassactions.com/lawsuit-settlements/closed-settlements/bosch-home-appliances-2m-class-action-settlement/"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "title": "Contact a Lawyer:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Contact+a+Lawyer&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUI8AEQAw",
+              "snippet": "For specific issues like fire damage or potential warranty violations, contact a law firm handling consumer class actions for free case evaluation.",
+              "reference_indexes": [
+                0,
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Look for Recalls:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Look+for+Recalls&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQxccNegUInAIQAw",
+              "snippet": "Check for official recalls related to fire hazards on the Consumer Product Safety Commission (CPSC) website.",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "You can watch this video to learn about a different company's customer service issues:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=FG-HwaohohE&t=4",
+            "thumbnail": "https://i.ytimg.com/vi/FG-HwaohohE/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3m46vyKSvdCK8-sHjV8jgS0E01n9Q",
+            "source": "Krishnaraj Rao (Urban Naxal)",
+            "date": "Nov 23, 2024"
+          }
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbomaoY8jmUSgI3NTgg51Sbu05xwLkPYOPoXWrxmUG7Mub-nC9XSbBuzAu&s",
+      "references": [
+        {
+          "title": "Bosch Dishwasher Recall | Fire Risk Class Action",
+          "link": "https://www.classaction.org/bosch-dishwasher-fire#:~:text=Investigation%20Complete,is%20now%20for%20reference%20only.",
+          "snippet": "Investigation Complete. Attorneys working with ClassAction.org have finished their investigation into this matter. Check back for ...",
+          "source": "ClassAction.org",
+          "index": 0
+        },
+        {
+          "title": "BSH Home Appliances Corp. | The ClassAction.org Legal News Wire",
+          "link": "https://www.classaction.org/news/category/bsh-home-appliances-corp#:~:text=Bosch%20Dishwasher%20Lawsuit%20Says%20Control,fades%20relatively%20soon%20after%20purchase.",
+          "snippet": "Bosch Dishwasher Lawsuit Says Control Panel Label Fading Renders Appliances Unusable. May 23, 2024 A class action lawsuit alleges ...",
+          "source": "ClassAction.org",
+          "index": 1
+        },
+        {
+          "title": "You Could Be Eligible for up to $400 in a New Bosch Class Action Lawsuit",
+          "link": "https://www.allrecipes.com/bosch-microwave-oven-class-action-lawsuit-2024-8648755#:~:text=Bosch%20has%20agreed%20to%20a%20$2%20million,model%20as%20part%20of%20a%20home%20purchase",
+          "snippet": "May 15, 2024 — Bosch has agreed to a $2 million settlement in a class action lawsuit. The lawsuit alleges that certain Bosch applianc...",
+          "source": "Allrecipes",
+          "index": 2
+        },
+        {
+          "title": "Bosch home appliances $2M class action settlement",
+          "link": "https://topclassactions.com/lawsuit-settlements/closed-settlements/bosch-home-appliances-2m-class-action-settlement/#:~:text=This%20settlement%20is%20closed!,b)%20or%20Tier%202%20benefits.",
+          "snippet": "This settlement is closed! Please see what other class action settlements you might qualify to claim cash from in our Open Settlem...",
+          "source": "Class Action Lawsuits",
+          "index": 3
+        },
+        {
+          "title": "Reports of Fires and Property Damage Prompts Dishwasher Recall",
+          "link": "https://www.lawyersandsettlements.com/lawsuit/bosch-siemens-dishwashers-recalled-dishwasher-recall.html#:~:text=Legal%20Help,at%20no%20cost%20or%20obligation.",
+          "snippet": "Legal Help If you or a loved one has suffered injury or damages related to the use of this product, please click the link below an...",
+          "source": "LawyersandSettlements.com",
+          "index": 4
+        },
+        {
+          "title": "BSH Home Appliances Corporation (d/b/a Bosch) Faces Investigation ...",
+          "link": "https://www.classactionlawyers.com/blog/bsh#:~:text=a%20Class%20Action-,BSH%20Home%20Appliances%20Corporation%20(d/b/a%20Bosch),for%20the%20products%20they%20own.",
+          "snippet": "Oct 22, 2023 — BSH Home Appliances Corporation (d/b/a Bosch) Faces Investigation for Potential Violations of Warranty Laws. Schubert ...",
+          "source": "Schubert Jonckheer & Kolbe",
+          "index": 5
+        },
+        {
+          "title": "Peterson et al. v. BSH Home Appliances Corporation: Home Page",
+          "link": "https://www.bsh-vfdsettlement.com/#:~:text=What%20is%20the%20Lawsuit%20About,What%20Does%20the%20Settlement%20Provide?",
+          "snippet": "What is the Lawsuit About? The Lawsuits claim that Class Products are equipped with defective VFD control panels, in that the desi...",
+          "source": "Peterson et al. v. BSH Home Appliances Corporation",
+          "index": 6
+        },
+        {
+          "title": "Revitch v. BSH Home Appliances Corp. - 3:24-cv-02963",
+          "link": "https://www.classaction.org/media/revitch-v-bsh-home-appliances-corp.pdf",
+          "snippet": "May 16, 2024 — NATURE OF THE ACTION ... 2. However, despite their high price, Bosch-brand dishwashers suffer from a common defect whi...",
+          "source": "ClassAction.org",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF3c3VpdCBhZ2FpbnN0IEJvc2NoIGRpc2h3YXNoZXJzPyIsImxrIjoiR2kxM2FHRjBJR2x6SUhSb1pTQnNZWGR6ZFdsMElHRm5ZV2x1YzNRZ1ltOXpZMmdnWkdsemFIZGhjMmhsY25NIiwiYnMiOiJjNVdQTVFyQ1FCQkZzZDNLVWxMb1hFQ0ZOQ3FvQVF2UkUxaFBOaUc3a04wSm1ZbGJlaHZQYVVTUkVFRk1OYzE3Xzg5WFJ6VTdVWUNNNEF5YXZLQVdPQkJyQTl4VUZkV1NUTzdYR0tLcGVWSDJRNlZkU2pWcWZURW9ZQm5FNU9DSXBTV2RJdzlWVFdtWk93aFdET0E3UGJOc0FyTEo2eVRlUkt2d241djJYSFZUdTBHMVQ4MzZBaHpxOXVaSnZJLTJnN3A3QVFyVm92dEFpWUViSzRBRldzX3lOWmFUZUJuTnd3LWpQNUhIb3djIiwiaWQiOiJmY19CdE9NYWNuTkRwYWR2cjBQbFBhVTBRRV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVGVVcFdlVXBMZFZkbWFFNDNRWEJUTUU5b1JuUkljVWhzZVhFd1FreGlYMWRKUmpWcFptMUpPRTlrZWw4eFVHWlBRbU0xTlU5VFNVdHZOMlV5VlhGcU9GcHdNekY1Ym5JeU1HdFVPRkJwTVhCaWRrWlBPVkkzT0hwNFp4SVhRblJQVFdGamJrNUVjR0ZrZG5Jd1VHeFFZVlV3VVVVYUlrRktTMHhHYlV0Q1pVTnJiRk5RYVVGQ2FEUnFOVVIxZUdscVZsazJXRmhhVDBFIiwiZmN2IjoiMyIsImVpIjoiQnRPTWFjbk5EcGFkdnIwUGxQYVUwUUUiLCJxYyI6IkNoWnpkWEJ3YjNKMElIQmhaMlVnWm05eUlHSnZjMk5vRUFCOVh1dEhQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgbGF3c3VpdCBhZ2FpbnN0IEJvc2NoIGRpc2h3YXNoZXJzPyIsImxrIjoiR2kxM2FHRjBJR2x6SUhSb1pTQnNZWGR6ZFdsMElHRm5ZV2x1YzNRZ1ltOXpZMmdnWkdsemFIZGhjMmhsY25NIiwiYnMiOiJjNVdQTVFyQ1FCQkZzZDNLVWxMb1hFQ0ZOQ3FvQVF2UkUxaFBOaUc3a04wSm1ZbGJlaHZQYVVTUkVFRk1OYzE3Xzg5WFJ6VTdVWUNNNEF5YXZLQVdPQkJyQTl4VUZkV1NUTzdYR0tLcGVWSDJRNlZkU2pWcWZURW9ZQm5FNU9DSXBTV2RJdzlWVFdtWk93aFdET0E3UGJOc0FyTEo2eVRlUkt2d241djJYSFZUdTBHMVQ4MzZBaHpxOXVaSnZJLTJnN3A3QVFyVm92dEFpWUViSzRBRldzX3lOWmFUZUJuTnd3LWpQNUhIb3djIiwiaWQiOiJmY19CdE9NYWNuTkRwYWR2cjBQbFBhVTBRRV8yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "Fkdc_nicxZTbjqpIFIav50GGm94KKPbWTsikQEQ8V3tq-8ZAgYgcmxJR7_arTOap5mmmQFSwtSedTDLLWBS1Vv2rDh_r11-O5dl___bnersN8AtNx3FcNn3fdIwy8l1axQcP0SvfwSFa_3HY8VUKYZ6hDIsXtsO-irxBM1D1XciMnJE6ZaBEpVP4paZiY0MU9xtML2nS2L9Xm-SljMuGV1YYddKzI3Uj1csVhm2Uh7TqkgDwn5tE_opCmpYIxKJLIH-Ytg8MSukUQckPimfVs8kkQZqke5Lq3lMSSaZknm2CeLSsCEd4dpm3seNcKiEJkzrr5EUBULmNvbv6k2LrvvNuTum8IS4b-JzoGtvPOn6i36yDy2kMT9qnrE0T2IoEsvMibdvso-ZQeoXggQkSEGRgjNt78VFIaq15azIzGSJJ6yZhhqG1kDxY2kJrlHZCnKAkThqML-HpTPOhNxwZUw9uD7X1IprYeKk_q5BGGolzfFU39OV6yfxIoUX4Qi3OU-vWS3KwOHCzKC73ygJ7QTa9_OKRkp3cwvaVPbqnVKRDDvqi3o6TNrhGcECwcnxK2XnfQfbsz-yELMjfRh7qdNa4MNy8pSbLAcECyFm_X7hdEWT6BGTysyGQsi9czm2yn5yeKZLIVpLKBP2CwtlSJVOBJPa8qrRTO7nNkyj50AYc2CcjHaIrpqmTjaYL9EVQhF--bhqTDSonZL9t03_xS-DM6A1yeVTlD82az8zezOA6MKy3Bl5vUTk6gO1NYIam72rfqKjo_4A3V29F8TO88Ct4oSR-VW-zq7nW29f0vQtyzsxgBu-13sZnV7aaK7zjC7zju_W2AK8AvoBXeASv-QleqQiv8hheqX-BlyTfFOpt-hEkS8rB--16-_aNepsybJwexeIbbcyHRbj1tostZJeGh9rOEUN2jjelQckIGzsPfC7CK3f7ourOj6WlvwiVzvagUx88joLAD7dPgWoaTys_fBJ8jNaU64Q-z6ikqtfHRxl0uDo3dGbSzj02rVI0h_uDVY0GnViTnvWdwx0XJVs3ut39-2ACQufn3tZ6-82mJLMaM3bbVg8PR83V3MDzkt178ybt6fG9Ux83AyTt2DB6dVbxx1pvK2qDC5T67GC8rybMuj40HLEqRz9hP_L1hZauCvPBrDG3424E0IJyVR0bPEu5IeLJaXMmGEAwNwECgMJIXRp4x9e0Z32lInbVQNVKTUeUa24PAc-xFPZCnv0HGqLD2A",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Fkdc_nicxZTbjqpIFIav50GGm94KKPbWTsikQEQ8V3tq-8ZAgYgcmxJR7_arTOap5mmmQFSwtSedTDLLWBS1Vv2rDh_r11-O5dl___bnersN8AtNx3FcNn3fdIwy8l1axQcP0SvfwSFa_3HY8VUKYZ6hDIsXtsO-irxBM1D1XciMnJE6ZaBEpVP4paZiY0MU9xtML2nS2L9Xm-SljMuGV1YYddKzI3Uj1csVhm2Uh7TqkgDwn5tE_opCmpYIxKJLIH-Ytg8MSukUQckPimfVs8kkQZqke5Lq3lMSSaZknm2CeLSsCEd4dpm3seNcKiEJkzrr5EUBULmNvbv6k2LrvvNuTum8IS4b-JzoGtvPOn6i36yDy2kMT9qnrE0T2IoEsvMibdvso-ZQeoXggQkSEGRgjNt78VFIaq15azIzGSJJ6yZhhqG1kDxY2kJrlHZCnKAkThqML-HpTPOhNxwZUw9uD7X1IprYeKk_q5BGGolzfFU39OV6yfxIoUX4Qi3OU-vWS3KwOHCzKC73ygJ7QTa9_OKRkp3cwvaVPbqnVKRDDvqi3o6TNrhGcECwcnxK2XnfQfbsz-yELMjfRh7qdNa4MNy8pSbLAcECyFm_X7hdEWT6BGTysyGQsi9czm2yn5yeKZLIVpLKBP2CwtlSJVOBJPa8qrRTO7nNkyj50AYc2CcjHaIrpqmTjaYL9EVQhF--bhqTDSonZL9t03_xS-DM6A1yeVTlD82az8zezOA6MKy3Bl5vUTk6gO1NYIam72rfqKjo_4A3V29F8TO88Ct4oSR-VW-zq7nW29f0vQtyzsxgBu-13sZnV7aaK7zjC7zju_W2AK8AvoBXeASv-QleqQiv8hheqX-BlyTfFOpt-hEkS8rB--16-_aNepsybJwexeIbbcyHRbj1tostZJeGh9rOEUN2jjelQckIGzsPfC7CK3f7ourOj6WlvwiVzvagUx88joLAD7dPgWoaTys_fBJ8jNaU64Q-z6ikqtfHRxl0uDo3dGbSzj02rVI0h_uDVY0GnViTnvWdwx0XJVs3ut39-2ACQufn3tZ6-82mJLMaM3bbVg8PR83V3MDzkt178ybt6fG9Ux83AyTt2DB6dVbxx1pvK2qDC5T67GC8rybMuj40HLEqRz9hP_L1hZauCvPBrDG3424E0IJyVR0bPEu5IeLJaXMmGEAwNwECgMJIXRp4x9e0Z32lInbVQNVKTUeUa24PAc-xFPZCnv0HGqLD2A"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Bosch Customer Service",
+      "link": "https://www.bosch-home.com/us/en/services",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bosch-home.com/us/en/services&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECBkQAQ",
+      "displayed_link": "https://www.bosch-home.com › services",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFL1XcW-PWg1kB5vu5cbYfSF0.png",
+      "snippet": "Connect with the Official Bosch Customer Service - Your trusted resource for professional support. Find repair services, spare parts, manuals, ...",
+      "snippet_highlighted_words": [
+        "Connect with the Official Bosch Customer Service"
+      ],
+      "source": "Bosch Home"
+    },
+    {
+      "position": 2,
+      "title": "Contact Us | Bosch Home Appliances",
+      "link": "https://www.bosch-home.com/us/owner-support/contact-us",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bosch-home.com/us/owner-support/contact-us&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECBoQAQ",
+      "displayed_link": "https://www.bosch-home.com › Home › Owner Support",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFLwumsen6f2IdL41ub_3RKDY.png",
+      "snippet": "Text Support to 21432 for quick access to online resources such as manuals, servicer finder, FAQs and more.",
+      "snippet_highlighted_words": [
+        "Text Support to 21432"
+      ],
+      "source": "Bosch Home"
+    },
+    {
+      "position": 3,
+      "title": "Welcome to Bosch Customer Support",
+      "link": "https://www.bosch-home.com/us/owner-support/get-support/services",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bosch-home.com/us/owner-support/get-support/services&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECBgQAQ",
+      "displayed_link": "https://www.bosch-home.com › ... › Self Help & FAQs",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFLyhD8zFpWzHR8yZAb4P9hlI.png",
+      "snippet": "Get relevant information on Bosch customer service related issues such as warranty claims, user manuals, repair visits, selfhelp articles.",
+      "snippet_highlighted_words": [
+        "Bosch customer service related issues"
+      ],
+      "source": "Bosch Home"
+    },
+    {
+      "position": 4,
+      "title": "Contact Customer Service",
+      "link": "https://www.bosch-homecomfort.com/us/en/residential/service/contact-customer-service/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bosch-homecomfort.com/us/en/residential/service/contact-customer-service/&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECBwQAQ",
+      "displayed_link": "https://www.bosch-homecomfort.com › residential › co...",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFL_N8YzE91hNhCY1EmwW9xI0.png",
+      "snippet": "Contact Customer Service · Customer Support Phone Number and Operating Hours. Monday – Thursday, 8AM – 6 PM EST, Friday 8AM to 5PM Residential Tel: 800-283-3787",
+      "snippet_highlighted_words": [
+        "Customer Support Phone Number and Operating Hours"
+      ],
+      "source": "Bosch Home Comfort"
+    },
+    {
+      "position": 5,
+      "title": "Contact Us",
+      "link": "https://www.boschdiagnostics.com/tech-support",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.boschdiagnostics.com/tech-support&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECBsQAQ",
+      "displayed_link": "https://www.boschdiagnostics.com › tech-support",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFL-412_sg_nYjVNiJCgyy38k.png",
+      "snippet": "If you need help purchasing products, have warranty questions, or any other non-technical issues please contact our Customer Service team. Phone: 1-800-228-7667",
+      "snippet_highlighted_words": [
+        "help",
+        "Service"
+      ],
+      "source": "Bosch Diagnostics"
+    },
+    {
+      "position": 6,
+      "title": "Contact us",
+      "link": "https://www.bosch.us/contact/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bosch.us/contact/&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECEMQAQ",
+      "displayed_link": "https://www.bosch.us › contact",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFL_w7MtBFtxwuQa65pjOCXXM.png",
+      "snippet": "Contact us · Our customer service for private customers · Our customer service for business customers · General questions about Bosch · (917) 421-7209.",
+      "snippet_highlighted_words": [
+        "service",
+        "service",
+        "Bosch"
+      ],
+      "source": "Bosch in the USA"
+    },
+    {
+      "position": 7,
+      "title": "Bosch Dishwasher Owner Support",
+      "link": "https://www.bosch-home.com/us/owner-support/get-support/support-dishwashers",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bosch-home.com/us/owner-support/get-support/support-dishwashers&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECEEQAQ",
+      "displayed_link": "https://www.bosch-home.com › ... › Self Help & FAQs",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFLydj4ooebOqWglRMu2dKZvE.png",
+      "snippet": "Access our handy support content below. For further assistance, contact Bosch Customer Support at 1-800-944-2904.",
+      "snippet_highlighted_words": [
+        "contact Bosch Customer Support at 1-800-944-2904"
+      ],
+      "source": "Bosch Home"
+    },
+    {
+      "position": 8,
+      "title": "Support",
+      "link": "https://activation.boschsecurity.com/Support.aspx",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://activation.boschsecurity.com/Support.aspx&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECEIQAQ",
+      "displayed_link": "https://activation.boschsecurity.com › Support",
+      "snippet": "You can find your support contact data under www.boschsecurity.com. Please use the same email address as mentioned in your SLMS account while contacting support ...",
+      "snippet_highlighted_words": [
+        "You can find your support contact data under www.boschsecurity.com"
+      ],
+      "source": "Bosch Security Systems"
+    },
+    {
+      "position": 9,
+      "title": "Service and Support Programs",
+      "link": "https://www.boschtools.com/us/en/service/service-and-support-programs/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.boschtools.com/us/en/service/service-and-support-programs/&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECEYQAQ",
+      "displayed_link": "https://www.boschtools.com › service › service-and-supp...",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFL8DelAwTklncqM2LrijsjR0.png",
+      "snippet": "Ask for a MVP repair at your Bosch Factory Service Center Call 1-800-346-4103 or find the nearest location. *Excludes abuse, non-intended use or normal wear ...",
+      "snippet_highlighted_words": [
+        "1-800-346-4103"
+      ],
+      "source": "Bosch Power Tools"
+    },
+    {
+      "position": 10,
+      "title": "Bosch Service Assistant",
+      "link": "https://www.bosch-home.com/us/owner-support/get-support/service-assistant",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bosch-home.com/us/owner-support/get-support/service-assistant&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQFnoECEQQAQ",
+      "displayed_link": "https://www.bosch-home.com › ... › Self Help & FAQs",
+      "favicon": "https://serpapi.com/searches/698cd301cc56d3e1f17f3e16/images/-y-OOoFgocDLP4djCTQFLwV7oXXvUmkedpAU58MgfSc.png",
+      "snippet": "All the support information you need – in one place. Search for usage tips, cleaning information, troubleshooting and more.",
+      "snippet_highlighted_words": [
+        "All the support information you need – in one place"
+      ],
+      "source": "Bosch Home"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Support page for bosch washing machine",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+for+bosch+washing+machine&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+for+bosch+washing+machine"
+    },
+    {
+      "block_position": 1,
+      "query": "Support page for bosch customer service",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+for+bosch+customer+service&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+for+bosch+customer+service"
+    },
+    {
+      "block_position": 1,
+      "query": "Support page for bosch near me",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+for+bosch+near+me&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+for+bosch+near+me"
+    },
+    {
+      "block_position": 1,
+      "query": "Support page for bosch phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+for+bosch+phone+number&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+for+bosch+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Support page for bosch appliances",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Support+page+for+bosch+appliances&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Support+page+for+bosch+appliances"
+    },
+    {
+      "block_position": 1,
+      "query": "Bosch Customer Service telephone Number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bosch+Customer+Service+telephone+Number&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bosch+Customer+Service+telephone+Number"
+    },
+    {
+      "block_position": 1,
+      "query": "Bosch customer service Chat",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bosch+customer+service+Chat&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bosch+customer+service+Chat"
+    },
+    {
+      "block_position": 1,
+      "query": "Bosch customer service hours",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Bosch+customer+service+hours&sa=X&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Bosch+customer+service+hours"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=10&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=10&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=20&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=30&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=40&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=50&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=60&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=70&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=80&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=support+page+for+Bosch&sca_esv=5b6dfac1f9c325dc&ei=BtOMacnNDpadvr0PlPaU0QE&start=90&sa=N&sstk=Af77f_cdZQeOnnrBhCXh1PKLJhH2YPdojR0MPemuHiN7NNJH1SjVMu_OOEpePxhheElA6fkGyg1cpsj3G9bGWqFdyWM02_2p55DA_A&ved=2ahUKEwjJ6Of3kNKSAxWWjq8BHRQ7JRoQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=support+page+for+Bosch&start=90"
+    }
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "search_metadata": {
+    "id": "698cd47a3d365674ffefdf4c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/sisIfb7ppshEUrJzeBLI9Q/698cd47a3d365674ffefdf4c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/sisIfb7ppshEUrJzeBLI9Q/698cd47a3d365674ffefdf4c.json_with_pixel_position",
+    "created_at": "2026-02-11 19:11:54 UTC",
+    "processed_at": "2026-02-11 19:11:54 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+domain+authority%3F&oq=What+is+domain+authority%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/sisIfb7ppshEUrJzeBLI9Q/698cd47a3d365674ffefdf4c.html",
+    "total_time_taken": 12.35
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is domain authority?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is domain authority?",
+    "total_results": 368000000,
+    "time_taken_displayed": 0.37,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "bottom",
+      "title": "Domain Authority Score",
+      "link": "https://www.semrush.com/lp/metrics-for-sites-quality-check/en/",
+      "displayed_link": "https://www.semrush.com › authority_score › checker",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi8vNWuktKSAxXJc38AHZEYBycYACICCAIQAhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIvLzVrpLSkgMVyXN_AB2RGAcnEAMYASAAEgJsZfD_BwE&cid=CAASuwHkaO7ir6lx1sv6Umo8GXeAgfDLSUJYcOVTNsrabN1_vp2Rjxxx5pgGGdP3dPox_3ZSjwouq9wEVcK9hNxTPJzvuLFyCjg7wz8QUoX6jOQd-oPuDSQhdm1LVEOb06NJhWiCJNwHqO_K6bR5aeOf7z32vAgsDxu85ITHiyybuV7tyan9ooIcUonRBY39h-CzfzyWCgnU_8zxoplewKHG6DZFdAqdWRF1ueoVjU0lmd6CWSHbUrdVbsuZmrnP&cce=2&category=acrcp_v1_32&sig=AOD64_3osvTBa7U-VIYyqEhxK1jxYQ6Xeg&q&nis=4&adurl",
+      "description": "And Why It's Importand — Run a free site audit now and get your SEO score. The most...",
+      "source": "Semrush",
+      "sitelinks": [
+        {
+          "title": "Website Authority Checker",
+          "link": "https://www.semrush.com/lp/metrics-for-sites-quality-check/en/%7Bignore%7D?g_acctid=851-605-1869&g_adid=%7Bcreative%7D&g_adgroupid=%7Badgroupid%7D&g_campaign=US_SRCH_Authority_Score_EN&g_network=%7Bnetwork%7D&g_adtype=search&g_keyword=%7Bkeyword%7D&g_keywordid=%7Btargetid%7D&g_campaignid=%7Bcampaignid%7D"
+        },
+        {
+          "title": "Authority Score Explained",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi8vNWuktKSAxXJc38AHZEYBycYACICCAIQBxoCb2E&co=1&ase=2&gclid=EAIaIQobChMIvLzVrpLSkgMVyXN_AB2RGAcnEAMYASAFEgIMWfD_BwE&cid=CAASuwHkaO7ir6lx1sv6Umo8GXeAgfDLSUJYcOVTNsrabN1_vp2Rjxxx5pgGGdP3dPox_3ZSjwouq9wEVcK9hNxTPJzvuLFyCjg7wz8QUoX6jOQd-oPuDSQhdm1LVEOb06NJhWiCJNwHqO_K6bR5aeOf7z32vAgsDxu85ITHiyybuV7tyan9ooIcUonRBY39h-CzfzyWCgnU_8zxoplewKHG6DZFdAqdWRF1ueoVjU0lmd6CWSHbUrdVbsuZmrnP&cce=2&category=acrcp_v1_32&sig=AOD64_2sCrFO63C7O0H1LLdPv4I3bvoaMg&adurl=&q="
+        },
+        {
+          "title": "Plans & Pricing",
+          "link": "https://www.semrush.com/pricing/"
+        },
+        {
+          "title": "Free SEO Tools",
+          "link": "https://www.semrush.com/free-tools/?"
+        },
+        {
+          "title": "Site Audit",
+          "link": "https://www.semrush.com/lp/website-audit-1/en/"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "bottom",
+      "title": "What is domain authority and how to check it",
+      "link": "https://www.wix.com/blog/what-is-domain-authority",
+      "displayed_link": "https://www.wix.com",
+      "thumbnail": "https://tpc.googlesyndication.com/simgad/14792053963180985521?sqp=-oaymwEKCFwQXCABUAFYAQ&rs=AOga4qkAOmZweOe5T-5BJjreVJ8NWAL-ng",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwi8vNWuktKSAxXJc38AHZEYBycYACICCAIQARoCb2E&co=1&ase=2&gclid=EAIaIQobChMIvLzVrpLSkgMVyXN_AB2RGAcnEAMYAiABEgIiqvD_BwE&cid=CAASuwHkaO7ir6lx1sv6Umo8GXeAgfDLSUJYcOVTNsrabN1_vp2Rjxxx5pgGGdP3dPox_3ZSjwouq9wEVcK9hNxTPJzvuLFyCjg7wz8QUoX6jOQd-oPuDSQhdm1LVEOb06NJhWiCJNwHqO_K6bR5aeOf7z32vAgsDxu85ITHiyybuV7tyan9ooIcUonRBY39h-CzfzyWCgnU_8zxoplewKHG6DZFdAqdWRF1ueoVjU0lmd6CWSHbUrdVbsuZmrnP&cce=2&category=acrcp_v1_32&sig=AOD64_25PjWMml5zmagypNhh4j5JHtBwXA&q=&nis=4&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQh78CegQIYxAB&adurl=",
+      "description": "Learn how to check domain authority, what DA means, and how to compare your...",
+      "source": "Wix.com"
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "What Is Domain Authority And Why Is It Important - Phil Pallen",
+      "link": "https://www.youtube.com/watch?v=dmJM5tJhtf8",
+      "thumbnail": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/2lZPiZYL_jEf9f0HgmmjrB1HDUQ3gdRs_pHZG2nQdY4.jpeg",
+      "channel": "Phil Pallen",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Website Domain Authority Explained: Check Your Domain ...",
+      "link": "https://www.youtube.com/watch?v=qnziH7WqnY4",
+      "thumbnail": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/nKpca36nVyJBIMP_CTLKiix4B-gC9MohmfImNKoFB3c.jpeg",
+      "channel": "Mariah Magazine",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Beginner's Guide to Domain Authority",
+      "link": "https://www.youtube.com/watch?v=soufDWy5M5o",
+      "thumbnail": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/udWqtId11Gi0Gn1FWozDkmoZ0oIw6qH-kqPdShRGEtU.jpeg",
+      "channel": "Hike",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is 20 domain authority good?",
+      "type": "featured_snippet",
+      "snippet": "A good domain authority DA score varies depending on your industry, niche, and competition. However, in general, a score of 50 or above is considered strong, while scores below 20 are typically seen as weak.",
+      "title": "What is My Domain Authority? A Brief Guide - Webinars",
+      "link": "https://www.livewebinar.com/blog/education/what-is-my-domain-authority#:~:text=A%20good%20domain%20authority%20DA,are%20typically%20seen%20as%20weak.",
+      "displayed_link": "https://www.livewebinar.com › blog › education › what-i...",
+      "source_logo": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/qDMITVszDXUhOYPF-3eKXvuuT-WSP1r6F09PbCfYAJU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiSXMgMjAgZG9tYWluIGF1dGhvcml0eSBnb29kPyIsImxrIjoiR2h0cGN5QXlNQ0JrYjIxaGFXNGdZWFYwYUc5eWFYUjVJR2R2YjJRIiwiYnMiOiJjLU55NEpMeExGWXdNbEJJeWM5TnpNeFRTQ3d0eWNndnlpeXBWRWpQejAteGxfaVdaaVFySloySld3bVhEcGRRZUVaaWlRSlFUYUtDaTZPQ21rS0FvNzNFSWtrallTbkJjcmhFU2lKUW9pQ1J5NHRMRTY0NlR5RzFJakczSUNkVklUOE5wQVROZUh1SmxnZ2pLU2tKREd1aHVyajh1SlJoWmlYbjV4Vm5wcVFXcGFZQURjcklUTThBdWFRNE9iOG8xVjdpczZxUmlwUlNPVTZWUUtlQlZRb3dBZ0EiLCJpZCI6ImZjX2hkU01hYjZWRzh1NHF0c1BrYnZQQVFfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiSXMgMjAgZG9tYWluIGF1dGhvcml0eSBnb29kPyIsImxrIjoiR2h0cGN5QXlNQ0JrYjIxaGFXNGdZWFYwYUc5eWFYUjVJR2R2YjJRIiwiYnMiOiJjLU55NEpMeExGWXdNbEJJeWM5TnpNeFRTQ3d0eWNndnlpeXBWRWpQejAteGxfaVdaaVFySloySld3bVhEcGRRZUVaaWlRSlFUYUtDaTZPQ21rS0FvNzNFSWtrallTbkJjcmhFU2lKUW9pQ1J5NHRMRTY0NlR5RzFJakczSUNkVklUOE5wQVROZUh1SmxnZ2pLU2tKREd1aHVyajh1SlJoWmlYbjV4Vm5wcVFXcGFZQURjcklUTThBdWFRNE9iOG8xVjdpczZxUmlwUlNPVTZWUUtlQlZRb3dBZ0EiLCJpZCI6ImZjX2hkU01hYjZWRzh1NHF0c1BrYnZQQVFfMSJ9"
+    },
+    {
+      "question": "What is a DA & PA?",
+      "type": "featured_snippet",
+      "snippet": "Domain Authority vs. Page Authority. DA and PA are nearly identical metrics. However, a DA score predicts how well a domain as a whole will rank in the SERPs, while a PA score predicts how well a specific webpage will rank in the SERPs.",
+      "title": "What are Domain Authority and Page Authority? - Soda Web Media",
+      "link": "https://www.sodawebmedia.com/insights/what-are-domain-authority-and-page-authority/#:~:text=Domain%20Authority%20vs.,will%20rank%20in%20the%20SERPs.",
+      "displayed_link": "https://www.sodawebmedia.com › insights › what-are-do...",
+      "source_logo": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/qDMITVszDXUhOYPF-3eKXn4GqTI_eqCfLuDixaW-6mQ.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhIERBIFx1MDAyNiBQQT8iLCJsayI6IkdoRjNhR0YwSUdseklHRWdaR0VnSmlCd1lRIiwiYnMiOiJjLU55NEpMeExGWXdNbEJJeWM5TnpNeFRTQ3d0eWNndnlpeXBWRWpQejAteGxfaVdaaVFySloySld3bVhEcGRRZUVaaWlRSlFUYUtDaTZPQ21rS0FvNzNFSWtrallTbkJjcmhFU2lKUW9pQ1J5NHRMRTY0NlR5RzFJakczSUNkVklUOE5wQVROZUh1SmxnZ2pLU2tKREd1aHVyajh1SlJoWmlYbjV4Vm5wcVFXcGFZQURjcklUTThBdWFRNE9iOG8xVjdpczZxUmlwUlNPVTZWUUtlQlZRb3dBZ0EiLCJpZCI6ImZjX2hkU01hYjZWRzh1NHF0c1BrYnZQQVFfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhIERBIFx1MDAyNiBQQT8iLCJsayI6IkdoRjNhR0YwSUdseklHRWdaR0VnSmlCd1lRIiwiYnMiOiJjLU55NEpMeExGWXdNbEJJeWM5TnpNeFRTQ3d0eWNndnlpeXBWRWpQejAteGxfaVdaaVFySloySld3bVhEcGRRZUVaaWlRSlFUYUtDaTZPQ21rS0FvNzNFSWtrallTbkJjcmhFU2lKUW9pQ1J5NHRMRTY0NlR5RzFJakczSUNkVklUOE5wQVROZUh1SmxnZ2pLU2tKREd1aHVyajh1SlJoWmlYbjV4Vm5wcVFXcGFZQURjcklUTThBdWFRNE9iOG8xVjdpczZxUmlwUlNPVTZWUUtlQlZRb3dBZ0EiLCJpZCI6ImZjX2hkU01hYjZWRzh1NHF0c1BrYnZQQVFfMSJ9"
+    },
+    {
+      "question": "What is an example of a domain authority?",
+      "type": "featured_snippet",
+      "snippet": "To give an example of a really good domain authority score: Google and Facebook have a score of 99. As your domain authority score gets higher, it'll get increasingly harder to continue climbing the ladder and increasing the score further.",
+      "title": "What is domain authority, and how do you increase yours? - One.com",
+      "link": "https://www.one.com/en-gb/online-marketing/what-is-domain-authority/#:~:text=To%20give%20an%20example%20of,and%20increasing%20the%20score%20further.",
+      "displayed_link": "https://www.one.com › en-gb › online-marketing › what...",
+      "source_logo": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/qDMITVszDXUhOYPF-3eKXivWeDPmgmtlG2b_UE2HWdA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhbiBleGFtcGxlIG9mIGEgZG9tYWluIGF1dGhvcml0eT8iLCJsayI6IkdoaGtiMjFoYVc0Z1lYVjBhRzl5YVhSNUlHVjRZVzF3YkdVIiwiYnMiOiJjLU55NEpMeExGWXdNbEJJeWM5TnpNeFRTQ3d0eWNndnlpeXBWRWpQejAteGxfaVdaaVFySloySld3bVhEcGRRZUVaaWlRSlFUYUtDaTZPQ21rS0FvNzNFSWtrallTbkJjcmhFU2lKUW9pQ1J5NHRMRTY0NlR5RzFJakczSUNkVklUOE5wQVROZUh1SmxnZ2pLU2tKREd1aHVyajh1SlJoWmlYbjV4Vm5wcVFXcGFZQURjcklUTThBdWFRNE9iOG8xVjdpczZxUmlwUlNPVTZWUUtlQlZRb3dBZ0EiLCJpZCI6ImZjX2hkU01hYjZWRzh1NHF0c1BrYnZQQVFfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBhbiBleGFtcGxlIG9mIGEgZG9tYWluIGF1dGhvcml0eT8iLCJsayI6IkdoaGtiMjFoYVc0Z1lYVjBhRzl5YVhSNUlHVjRZVzF3YkdVIiwiYnMiOiJjLU55NEpMeExGWXdNbEJJeWM5TnpNeFRTQ3d0eWNndnlpeXBWRWpQejAteGxfaVdaaVFySloySld3bVhEcGRRZUVaaWlRSlFUYUtDaTZPQ21rS0FvNzNFSWtrallTbkJjcmhFU2lKUW9pQ1J5NHRMRTY0NlR5RzFJakczSUNkVklUOE5wQVROZUh1SmxnZ2pLU2tKREd1aHVyajh1SlJoWmlYbjV4Vm5wcVFXcGFZQURjcklUTThBdWFRNE9iOG8xVjdpczZxUmlwUlNPVTZWUUtlQlZRb3dBZ0EiLCJpZCI6ImZjX2hkU01hYjZWRzh1NHF0c1BrYnZQQVFfMSJ9"
+    },
+    {
+      "question": "What is considered a high DA score?",
+      "type": "featured_snippet",
+      "snippet": "A higher DA score indicates that a domain is considered more authoritative and trustworthy, and is more likely to appear higher on SERPs. Typically, a DA of 30-100 is considered excellent and should provide good visibility for an optimized website.",
+      "title": "Domain Authority & Authority Score for Your Website - Brillity Digital",
+      "date": "Mar 26, 2025",
+      "link": "https://brillitydigital.com/blog/domain-authority/#:~:text=A%20higher%20DA%20score%20indicates,visibility%20for%20an%20optimized%20website.",
+      "displayed_link": "https://brillitydigital.com › blog › domain-authority",
+      "source_logo": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/qDMITVszDXUhOYPF-3eKXqX-5v-tufqLH6vGMKISAbo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBjb25zaWRlcmVkIGEgaGlnaCBEQSBzY29yZT8iLCJsayI6IkdpSjNhR0YwSUdseklHTnZibk5wWkdWeVpXUWdZU0JvYVdkb0lHUmhJSE5qYjNKbCIsImJzIjoiYy1OeTRKTHhMRll3TWxCSXljOU56TXhUU0N3dHljZ3Z5aXlwVkVqUHowLXhsX2lXWmlRckpaMkpXd21YRHBkUWVFWmlpUUpRVGFLQ2k2T0Nta0tBbzczRUlra2pZU25CY3JoRVNpSlFvaUNSeTR0TEU2NDZUeUcxSWpHM0lDZFZJVDhOcEFUTmVIdUpsZ2dqS1NrSkRHdWh1cmo4dUpSaFppWG41eFZucHFRV3BhWUFEY3JJVE04QXVhUTRPYjhvMVY3aXM2cVJpcFJTT1U2VlFLZUJWUW93QWdBIiwiaWQiOiJmY19oZFNNYWI2Vkc4dTRxdHNQa2J2UEFRXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsUmFEWllhRjgwTnpSTWNFdEJZMFpLUWtSaVNrNWtUWFZpT1ZaMlkySkVUR0ZmVlRoYU9VWXlka05wVmpORk1VdGZVVXR4Y1VneE1qaDRiMjB5Y2xwU2VrdGFSbWhQT1dkVUxWZGZNMUUwZDBOUFJXUkRiMjAxZUMxTFp4SVdhR1JUVFdGaU5sWkhPSFUwY1hSelVHdGlkbEJCVVJvaVFVcExURVp0VEVWTFltVkRVbWRNTWxCS05XUm1lWEJQVG5oeFdIWkVUVU13ZHciLCJmY3YiOiIzIiwiZWkiOiJoZFNNYWI2Vkc4dTRxdHNQa2J2UEFRIiwicWMiOiJDaGgzYUdGMElHbHpJR1J2YldGcGJpQmhkWFJvYjNKcGRIa1FBSDJCdEFrXyIsInF1ZXN0aW9uIjoiV2hhdCBpcyBjb25zaWRlcmVkIGEgaGlnaCBEQSBzY29yZT8iLCJsayI6IkdpSjNhR0YwSUdseklHTnZibk5wWkdWeVpXUWdZU0JvYVdkb0lHUmhJSE5qYjNKbCIsImJzIjoiYy1OeTRKTHhMRll3TWxCSXljOU56TXhUU0N3dHljZ3Z5aXlwVkVqUHowLXhsX2lXWmlRckpaMkpXd21YRHBkUWVFWmlpUUpRVGFLQ2k2T0Nta0tBbzczRUlra2pZU25CY3JoRVNpSlFvaUNSeTR0TEU2NDZUeUcxSWpHM0lDZFZJVDhOcEFUTmVIdUpsZ2dqS1NrSkRHdWh1cmo4dUpSaFppWG41eFZucHFRV3BhWUFEY3JJVE04QXVhUTRPYjhvMVY3aXM2cVJpcFJTT1U2VlFLZUJWUW93QWdBIiwiaWQiOiJmY19oZFNNYWI2Vkc4dTRxdHNQa2J2UEFRXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Domain Authority (DA) is a search engine ranking score developed by Moz that predicts how likely a website is to rank in search engine results pages (SERPs). Ranging from 1 to 100, a higher DA score indicates a greater ability to rank, primarily based on the quality and quantity of a website's inbound links.",
+        "snippet_links": [
+          {
+            "text": "Moz",
+            "link": "https://moz.com/learn/seo/domain-authority"
+          }
+        ],
+        "reference_indexes": [
+          5,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Aspects of Domain Authority"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Predictive Metric: DA is not a direct Google ranking factor but a comparative tool to measure a site's strength against competitors."
+          },
+          {
+            "snippet": "Calculation: It is calculated using Moz's Link Explorer data, factoring in linking root domains, total links, and other SEO elements.",
+            "snippet_links": [
+              {
+                "text": "Moz's Link Explorer data",
+                "link": "https://moz.com/link-explorer"
+              }
+            ]
+          },
+          {
+            "snippet": "Logarithmic Scale: Moving from a DA of 10 to 20 is easier than moving from 70 to 80, as the scale is logarithmic."
+          },
+          {
+            "snippet": "Contextual Use: It is most effective for comparing websites, benchmarking performance within an industry, or assessing potential SEO opportunities."
+          }
+        ],
+        "reference_indexes": [
+          1,
+          2,
+          0,
+          3,
+          6,
+          8
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Why Domain Authority Matters"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Competitive Analysis: Helps businesses understand how they stack up against competitors in search results."
+          },
+          {
+            "snippet": "SEO Progress Tracking: Acts as a metric to gauge the success of link-building and overall SEO efforts."
+          },
+          {
+            "snippet": "Trust Indicator: A higher DA often correlates with greater search engine trust, allowing new content to rank faster."
+          }
+        ],
+        "reference_indexes": [
+          0,
+          3,
+          7
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Note: Domain Authority is not the only authority metric; similar, specialized metrics exist, such as Ahrefs' Domain Rating (DR).",
+        "reference_indexes": [
+          4
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "The Ultimate Guide | What is Domain Authority? - Resolve",
+        "link": "https://growresolve.com/grow-your-domain-authority/",
+        "snippet": "What is Domain Authority? * Domain Authority is a metric developed by Moz, a leader in the SEO tools landscape. DA is a holistic m...",
+        "source": "growresolve.com",
+        "index": 0
+      },
+      {
+        "title": "Domain Authority: What is it and how is it calculated - Moz",
+        "link": "https://moz.com/learn/seo/domain-authority",
+        "snippet": "What is Domain Authority? Domain Authority® (DA) is a search engine ranking score developed by Moz. It predicts how likely a websi...",
+        "source": "moz.com",
+        "index": 1
+      },
+      {
+        "title": "What Is Authority Score, and What Is Domain Authority? - Intero Digital",
+        "link": "https://www.interodigital.com/blog/authority-score-and-domain-authority-what-you-need-to-know/",
+        "snippet": "Domain Authority (DA) is a predictive metric developed by Moz that estimates how well a domain is likely to perform in search engi...",
+        "source": "Intero Digital",
+        "index": 2
+      },
+      {
+        "title": "Learn How To Increase Your Domain Authority Score - BrightEdge",
+        "link": "https://www.brightedge.com/glossary/domain-authority",
+        "snippet": "What is Domain Authority? Domain Authority is a score (on a 100-point scale) that predicts how well a website will rank on search ...",
+        "source": "BrightEdge",
+        "index": 3
+      },
+      {
+        "title": "What Is Website Domain Authority Score In SEO?",
+        "link": "https://www.youtube.com/watch?v=LM73Hb9ha7k",
+        "snippet": "what is domain authority drda. all these different things that you hear when you're doing SEO. in this video. I'm going to explain...",
+        "source": "YouTube",
+        "index": 4
+      },
+      {
+        "title": "What Is Domain Authority and How to Improve It - Network Solutions",
+        "link": "https://www.networksolutions.com/blog/what-is-domain-authority/",
+        "snippet": "Domain authority (DA) is a ranking score developed by Moz that predicts how likely a website is to show up in search engine result...",
+        "source": "Network Solutions",
+        "index": 5
+      },
+      {
+        "title": "What is domain authority? | Web glossary - Helios Design",
+        "link": "https://www.heliosdesign.com/glossary/what-is-domain-authority.html#:~:text=Domain%20authority%20is%20a%20metric%20developed%20by,scores%20representing%20higher%20probabilities%20of%20ranking%20well.",
+        "snippet": "Domain authority is a metric developed by Moz that predicts a site's ranking potential based on its link profile. Domain authority...",
+        "source": "Helios Design",
+        "index": 6
+      },
+      {
+        "title": "What Is Domain Authority (DA)? How To Use DA To Improve Your Site",
+        "link": "https://www.seo.com/basics/glossary/domain-authority/",
+        "snippet": "DA pros and cons DA is a complicated tool for tracking your website's performance. On the one hand, your DA score is a valuable me...",
+        "source": "SEO.com",
+        "index": 7
+      },
+      {
+        "title": "Domain Authority: A Beginner’s Guide - Hike SEO",
+        "link": "https://www.hikeseo.co/learn/technical/domain-authority",
+        "snippet": "Benchmarking. When you have the DA scores of multiple domains, you can use it as a valuable benchmarking tool to compare the relat...",
+        "source": "Hike SEO",
+        "index": 8
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Domain Authority: What is it and how is it calculated - Moz",
+      "link": "https://moz.com/learn/seo/domain-authority",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://moz.com/learn/seo/domain-authority&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECBwQAQ",
+      "displayed_link": "https://moz.com › SEO Learning Center",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhSmLc54bKgZZ4lSE2PCaGHE.png",
+      "date": "Mar 18, 2025",
+      "snippet": "Domain Authority (DA) is a search engine ranking score developed by Moz. It predicts how likely a website is to rank on search engine results pages (SERPs) ...",
+      "snippet_highlighted_words": [
+        "a search engine ranking score developed by Moz"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Moz Link Explorer",
+            "link": "https://moz.com/learn/seo/domain-authority#:~:text=Moz%20Link%20Explorer,-If%20you%27re%20just%20starting"
+          },
+          {
+            "title": "Mozbar",
+            "link": "https://moz.com/learn/seo/domain-authority#:~:text=MozBar,-If%20you%20want%20to%20see"
+          },
+          {
+            "title": "Domain Overview",
+            "link": "https://moz.com/learn/seo/domain-authority#:~:text=Domain%20Overview,-You%27ll%20also%20find%20Domain"
+          }
+        ]
+      },
+      "source": "moz.com"
+    },
+    {
+      "position": 2,
+      "title": "Domain authority",
+      "link": "https://en.wikipedia.org/wiki/Domain_authority",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Domain_authority&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECBkQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Domain_authority",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhZfVR35Dy-S6gzchAzPSFfU.png",
+      "snippet": "The domain authority (also referred to as thought leadership) of a website describes its relevance for a specific subject area or industry.",
+      "snippet_highlighted_words": [
+        "describes its relevance for a specific subject area or industry"
+      ],
+      "source": "Wikipedia"
+    },
+    {
+      "position": 3,
+      "title": "Can someone explain domain authority ? : r/SEO",
+      "link": "https://www.reddit.com/r/SEO/comments/1il3d63/can_someone_explain_domain_authority/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/SEO/comments/1il3d63/can_someone_explain_domain_authority/&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECDoQAQ",
+      "displayed_link": "50+ comments · 1 year ago",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhai9Ws8oMchO5v6dNm8rIxI.png",
+      "snippet": "Domain authority assumes that just because a page is on a domain it has some sort of value. Orphaned pages would have value under domain ...",
+      "snippet_highlighted_words": [
+        "assumes that just because a page is on a domain it has some sort of value"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "How important is domain authority, how it can be built ...",
+            "link": "https://www.reddit.com/r/SEO/comments/o6mn8u/how_important_is_domain_authority_how_it_can_be/",
+            "answer_count": 37,
+            "date": "Jun 23, 2021"
+          },
+          {
+            "title": "Is Domain Authority (DA) A Good Metric To Track ...",
+            "link": "https://www.reddit.com/r/SEO/comments/xwabo4/is_domain_authority_da_a_good_metric_to_track/",
+            "answer_count": 33,
+            "date": "Oct 5, 2022"
+          }
+        ]
+      },
+      "source": "Reddit · r/SEO"
+    },
+    {
+      "position": 4,
+      "title": "Domain Authority vs Page Authority: What's the Difference",
+      "link": "https://sureoak.com/insights/what-is-domain-authority",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sureoak.com/insights/what-is-domain-authority&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECDMQAQ",
+      "displayed_link": "https://sureoak.com › insights › what-is-domain-authority",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhZK7FbBl-O8k4vpgu9uGw5A.png",
+      "snippet": "In short, DA reflects the reputation of your whole house (website), while PA shows how one specific room performs (single page). Read on!",
+      "source": "Sure Oak"
+    },
+    {
+      "position": 5,
+      "title": "What Is Domain Authority and How to Improve It",
+      "link": "https://www.networksolutions.com/blog/what-is-domain-authority/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.networksolutions.com/blog/what-is-domain-authority/&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECDAQAQ",
+      "displayed_link": "https://www.networksolutions.com › ... › Website Design​",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhdOSU9nhpAB1k0wodj3zpyA.png",
+      "date": "May 20, 2025",
+      "snippet": "Domain authority (DA) is a ranking score developed by Moz that predicts how likely a website is to show up in search engine results.",
+      "snippet_highlighted_words": [
+        "Domain authority"
+      ],
+      "source": "Network Solutions"
+    },
+    {
+      "position": 6,
+      "title": "Authority in SEO: domains, pages and links - does it matter?",
+      "link": "https://www.conductor.com/academy/authority/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.conductor.com/academy/authority/&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECDQQAQ",
+      "displayed_link": "https://www.conductor.com › ... › SEO Fundamentals",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhdNxKPrrKWuRcZkvEZfqsnk.png",
+      "date": "Jan 15, 2025",
+      "snippet": "Domain authority is an indicator of a domain's ability to rank, comprising of a variety of signals that indicate that a website is of high ...",
+      "snippet_highlighted_words": [
+        "an indicator of a domain's ability to rank"
+      ],
+      "source": "conductor.com"
+    },
+    {
+      "position": 7,
+      "title": "What is Domain Authority?",
+      "link": "https://help.coveragebook.com/en/articles/63617-what-is-domain-authority",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://help.coveragebook.com/en/articles/63617-what-is-domain-authority&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECDEQAQ",
+      "displayed_link": "https://help.coveragebook.com › articles › 63617-what-is...",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhbwEEmO1exZZa41COzqVDl0.png",
+      "snippet": "Domain Authority is scored from 1-100 (with 100 being the best), and indicates how influential a website is in search engines, with higher scoring sites ...",
+      "snippet_highlighted_words": [
+        "indicates how influential a website is in search engines"
+      ],
+      "source": "CoverageBook"
+    },
+    {
+      "position": 8,
+      "title": "What is domain authority and how can you improve it?",
+      "link": "https://woocommerce.com/posts/domain-authority/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://woocommerce.com/posts/domain-authority/&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECDUQAQ",
+      "displayed_link": "https://woocommerce.com › posts › domain-authority",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhQuOa1AA7KSJTnu-XP21MZM.png",
+      "date": "Feb 7, 2025",
+      "snippet": "Domain authority is a measurement that predicts the likelihood of a website's search engine ranking against similar sites.",
+      "snippet_highlighted_words": [
+        "Domain authority"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Backlinks",
+            "link": "https://woocommerce.com/posts/domain-authority/#:~:text=Backlinks,-Backlinks"
+          },
+          {
+            "title": "Content Quality",
+            "link": "https://woocommerce.com/posts/domain-authority/#:~:text=Content%20quality,-Domain%20authority%20relies%20on%20your"
+          },
+          {
+            "title": "Website Structure",
+            "link": "https://woocommerce.com/posts/domain-authority/#:~:text=Website%20structure,-Just%20like%20a%20well%2D"
+          }
+        ]
+      },
+      "source": "WooCommerce"
+    },
+    {
+      "position": 9,
+      "title": "What is domain authority and how does it impact SEO?",
+      "link": "https://www.semrush.com/blog/what-is-domain-authority-and-how-does-it-impact-seo/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.semrush.com/blog/what-is-domain-authority-and-how-does-it-impact-seo/&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQFnoECDgQAQ",
+      "displayed_link": "https://www.semrush.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd47a3d365674ffefdf4c/images/j1IkyOIDgrMiZta1BFPDhRWaDzadmKovomtl1-XuGX8.png",
+      "date": "Sep 16, 2025",
+      "snippet": "Domain authority is a metric predicting website ranking potential. Higher scores correlate with better rankings overall.",
+      "snippet_highlighted_words": [
+        "a metric predicting website ranking potential"
+      ],
+      "source": "Semrush"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What is domain authority example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+domain+authority+example&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority+example"
+    },
+    {
+      "block_position": 1,
+      "query": "Domain Authority checker",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Domain+Authority+checker&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Domain+Authority+checker"
+    },
+    {
+      "block_position": 1,
+      "query": "What is Domain Authority in SEO",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+Domain+Authority+in+SEO&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+Domain+Authority+in+SEO"
+    },
+    {
+      "block_position": 1,
+      "query": "What is domain authority reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+domain+authority+reddit&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "What is domain authority in digital marketing",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+domain+authority+in+digital+marketing&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority+in+digital+marketing"
+    },
+    {
+      "block_position": 1,
+      "query": "How to increase domain authority",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+to+increase+domain+authority&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+to+increase+domain+authority"
+    },
+    {
+      "block_position": 1,
+      "query": "What is Domain Authority and page Authority",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+Domain+Authority+and+page+Authority&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+Domain+Authority+and+page+Authority"
+    },
+    {
+      "block_position": 1,
+      "query": "What is domain authority and Why is it important",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+domain+authority+and+Why+is+it+important&sa=X&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority+and+Why+is+it+important"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=10&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8NMDegQITxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=10&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAE",
+      "3": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=20&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAG",
+      "4": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=30&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAI",
+      "5": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=40&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAK",
+      "6": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=50&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAM",
+      "7": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=60&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAO",
+      "8": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=70&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAQ",
+      "9": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=80&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAS",
+      "10": "https://www.google.com/search?q=What+is+domain+authority?&sca_esv=5b6dfac1f9c325dc&ei=hdSMab6VG8u4qtsPkbvPAQ&start=90&sa=N&sstk=Af77f_d4vsNKcjNGnEG1ygHu0nkao8448I9ZPXMWVp81Zmiea_x-ybQaAnt_El_0GYXxAzmBeolgXmic3Kjuk7sfQm28rrPMBfGYag&ved=2ahUKEwj-68SuktKSAxVLnGoFHZHdMwAQ8tMDegQITxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+domain+authority%3F&start=90"
+    }
+  }
+}

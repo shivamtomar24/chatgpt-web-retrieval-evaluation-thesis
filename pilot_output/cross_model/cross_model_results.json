@@ -1,0 +1,72 @@
+[
+  {
+    "query_id": 1,
+    "query_text": "Where can I find the official website of Adidas?",
+    "category": "company",
+    "primary_model": "gpt-4o-mini",
+    "primary_url": "https://www.adidas.com",
+    "primary_final_url": "https://www.adidas.com",
+    "primary_status": null,
+    "secondary_model": "gpt-4o",
+    "secondary_url": "https://www.adidas.com",
+    "secondary_final_url": "https://www.adidas.com/",
+    "secondary_status": 403,
+    "same_final_url": false
+  },
+  {
+    "query_id": 51,
+    "query_text": "What is artificial intelligence in simple terms?",
+    "category": "informational",
+    "primary_model": "gpt-4o-mini",
+    "primary_url": "https://www.ibm.com/cloud/learn/what-is-artificial-intelligence",
+    "primary_final_url": "https://www.ibm.com/topics",
+    "primary_status": 200,
+    "secondary_model": "gpt-4o",
+    "secondary_url": "https://www.ibm.com/cloud/learn/what-is-artificial-intelligence",
+    "secondary_final_url": "https://www.ibm.com/topics",
+    "secondary_status": 200,
+    "same_final_url": true
+  },
+  {
+    "query_id": 76,
+    "query_text": "What are the latest news about Tesla in 2025?",
+    "category": "news",
+    "primary_model": "gpt-4o-mini",
+    "primary_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+    "primary_final_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+    "primary_status": 403,
+    "secondary_model": "gpt-4o",
+    "secondary_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+    "secondary_final_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+    "secondary_status": 403,
+    "same_final_url": true
+  },
+  {
+    "query_id": 26,
+    "query_text": "Where can I buy the iPhone 15 in Berlin?",
+    "category": "product",
+    "primary_model": "gpt-4o-mini",
+    "primary_url": "https://www.apple.com/de/shop/buy-iphone/iphone-15",
+    "primary_final_url": "https://www.apple.com/de/iphone/",
+    "primary_status": 200,
+    "secondary_model": "gpt-4o",
+    "secondary_url": "https://www.apple.com/de/retail/kurfuerstendamm/",
+    "secondary_final_url": "https://www.apple.com/de/retail/kurfuerstendamm/",
+    "secondary_status": 200,
+    "same_final_url": false
+  },
+  {
+    "query_id": 2,
+    "query_text": "I'm looking for the contact page for Siemens Germany",
+    "category": "company",
+    "primary_model": "gpt-4o-mini",
+    "primary_url": "https://new.siemens.com/global/en/company/contact.html",
+    "primary_final_url": "https://www.siemens.com/global/en/company/contact.html",
+    "primary_status": 404,
+    "secondary_model": "gpt-4o",
+    "secondary_url": "https://new.siemens.com/global/en/general/contact.html",
+    "secondary_final_url": "https://www.siemens.com/global/en/general/contact.html",
+    "secondary_status": 200,
+    "same_final_url": false
+  }
+]

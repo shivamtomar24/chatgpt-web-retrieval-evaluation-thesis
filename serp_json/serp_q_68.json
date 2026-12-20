@@ -1,0 +1,580 @@
+{
+  "search_metadata": {
+    "id": "698cd4ae529e4ba712b1af63",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/HU_KQl7dJP2fc3kZbXcMGA/698cd4ae529e4ba712b1af63.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/HU_KQl7dJP2fc3kZbXcMGA/698cd4ae529e4ba712b1af63.json_with_pixel_position",
+    "created_at": "2026-02-11 19:12:46 UTC",
+    "processed_at": "2026-02-11 19:12:46 UTC",
+    "google_url": "https://www.google.com/search?q=Explain+web+crawling+process&oq=Explain+web+crawling+process&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/HU_KQl7dJP2fc3kZbXcMGA/698cd4ae529e4ba712b1af63.html",
+    "total_time_taken": 1.61
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Explain web crawling process",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Explain web crawling process",
+    "total_results": 10400000,
+    "time_taken_displayed": 0.46,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Web Crawler For RAG | What Is Web Crawling? | How Web ...",
+      "link": "https://www.youtube.com/watch?v=y1kEoKh-HxM",
+      "thumbnail": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/0jShQFkzTy1CEj6f0cHOlnov7gZ7jKJDnzIOs2KyqGE.jpeg",
+      "channel": "Simplilearn",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "What is Web Crawling? | Proxies & Web Scraping Explained",
+      "link": "https://www.youtube.com/watch?v=ygAsbBQoY5I",
+      "thumbnail": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/bWhUZS3R9RYAZp7VNqKybQ1iiBIMDbNiG6o-axHf4yI.jpeg",
+      "channel": "Decodo (formerly Smartproxy)",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Web Scraping Vs Web Crawling Explained",
+      "link": "https://www.youtube.com/watch?v=rcaCxMXKysY",
+      "thumbnail": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/txuJRwwb9pBZVQ76JBbx2vp-iyHUkCE2bHG350EMXJE.jpeg",
+      "channel": "ScrapeOps",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is a web crawler and how does it work?",
+      "type": "featured_snippet",
+      "snippet": "A web crawler is an automated program or bot that systematically searches websites and indexes the content on them. Primarily used to index pages for search engines, web crawlers are also used for coupon and comparison shopping apps, and SEO and RSS aggregation, among other tasks.",
+      "title": "What Is a Web Crawler? | How Do Crawlers Work? - Akamai",
+      "link": "https://www.akamai.com/glossary/what-is-a-web-crawler#:~:text=A%20web%20crawler%20is%20an,RSS%20aggregation%2C%20among%20other%20tasks.",
+      "displayed_link": "https://www.akamai.com › Glossary",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGNx1YQAHdgczjaXhBQTT7sAWIXoonmo39SIAJloDR&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIGEgd2ViIGNyYXdsZXIgYW5kIGhvdyBkb2VzIGl0IHdvcms/IiwibGsiOiJHaWgzYUdGMElHbHpJSGRsWWlCamNtRjNiR1Z5SUdGdVpDQm9iM2NnWkc5bGN5QnBkQ0IzYjNKciIsImJzIjoiYzRYT3NRckNNQmdFWUZ6X3liR2t0dDRvdWhVSHQxaTN6ZzR1TG1rVDJ0RFFINUpLbnNMSnBfS3RIT3FnSUhVOC1PNDR1dEx1MHFrUk5rQWhtaHFOVjlFWkR6Vm9kQnloMlFUWUVaRjlMNVBIdnRpS1RYdzNfbms2MHVyYzhjMXBWS2dkTl8xbkpjamtlU2d5a1lhSjJCLUVTc3FyTUVVN3ROUEhZRWNENjV4cGxaUEZXbVIyVHRDSnN0S2JyMW0wekJyc1VTc3RrM3RhNUdLbFpzeHk4UUkiLCJpZCI6ImZjX3I5U01hY0dCSTZLcXF0c1B0OGVGb0FzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIGEgd2ViIGNyYXdsZXIgYW5kIGhvdyBkb2VzIGl0IHdvcms%2FIiwibGsiOiJHaWgzYUdGMElHbHpJSGRsWWlCamNtRjNiR1Z5SUdGdVpDQm9iM2NnWkc5bGN5QnBkQ0IzYjNKciIsImJzIjoiYzRYT3NRckNNQmdFWUZ6X3liR2t0dDRvdWhVSHQxaTN6ZzR1TG1rVDJ0RFFINUpLbnNMSnBfS3RIT3FnSUhVOC1PNDR1dEx1MHFrUk5rQWhtaHFOVjlFWkR6Vm9kQnloMlFUWUVaRjlMNVBIdnRpS1RYdzNfbms2MHVyYzhjMXBWS2dkTl8xbkpjamtlU2d5a1lhSjJCLUVTc3FyTUVVN3ROUEhZRWNENjV4cGxaUEZXbVIyVHRDSnN0S2JyMW0wekJyc1VTc3RrM3RhNUdLbFpzeHk4UUkiLCJpZCI6ImZjX3I5U01hY0dCSTZLcXF0c1B0OGVGb0FzXzEifQ%3D%3D"
+    },
+    {
+      "question": "Should I block web crawlers?",
+      "type": "featured_snippet",
+      "snippet": "Blocking or allowing really depends on your goals. If you care about controlling content use and don't want AI companies training on it, block. But if visibility and citations matter more, letting them crawl could help your brand surface in AI answers over time.",
+      "title": "Should You Block AI Bots That Crawl To Train Their Model Or ... - Reddit",
+      "date": "Sep 12, 2025",
+      "link": "https://www.reddit.com/r/Blogging/comments/1nf3pnz/should_you_block_ai_bots_that_crawl_to_train/#:~:text=Blocking%20or%20allowing%20really%20depends,in%20AI%20answers%20over%20time.",
+      "displayed_link": "https://www.reddit.com › Blogging › comments › should...",
+      "source_logo": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/74eyAwGWozpXhir7zr25tABKpTJrHxq6rpEFSkNZNTs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJTaG91bGQgSSBibG9jayB3ZWIgY3Jhd2xlcnM/IiwibGsiOiJHaHR6YUc5MWJHUWdhU0JpYkc5amF5QjNaV0lnWTNKaGQyeGxjbk0iLCJicyI6ImM0WE9zUXJDTUJnRVlGel95YkdrdHQ0b3VoVUh0MWkzemc0dUxta1QydERRSDVKS25zTEpwX0t0SE9xZ0lIVTgtTzQ0dXRMdTBxa1JOa0FobWhxTlY5RVpEelZvZEJ5aDJRVFlFWkY5TDVQSHZ0aUtUWHczX25rNjB1cmM4YzFwVktnZE5fMW5KY2prZVNneWtZYUoyQi1FU3Nxck1FVTd0TlBIWUVjRDY1eHBsWlBGV21SMlR0Q0pzdEticjFtMHpCcnNVU3N0azN0YTVHS2xac3h5OFFJIiwiaWQiOiJmY19yOVNNYWNHQkk2S3FxdHNQdDhlRm9Bc18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJTaG91bGQgSSBibG9jayB3ZWIgY3Jhd2xlcnM%2FIiwibGsiOiJHaHR6YUc5MWJHUWdhU0JpYkc5amF5QjNaV0lnWTNKaGQyeGxjbk0iLCJicyI6ImM0WE9zUXJDTUJnRVlGel95YkdrdHQ0b3VoVUh0MWkzemc0dUxta1QydERRSDVKS25zTEpwX0t0SE9xZ0lIVTgtTzQ0dXRMdTBxa1JOa0FobWhxTlY5RVpEelZvZEJ5aDJRVFlFWkY5TDVQSHZ0aUtUWHczX25rNjB1cmM4YzFwVktnZE5fMW5KY2prZVNneWtZYUoyQi1FU3Nxck1FVTd0TlBIWUVjRDY1eHBsWlBGV21SMlR0Q0pzdEticjFtMHpCcnNVU3N0azN0YTVHS2xac3h5OFFJIiwiaWQiOiJmY19yOVNNYWNHQkk2S3FxdHNQdDhlRm9Bc18xIn0%3D"
+    },
+    {
+      "question": "Is crawling a website illegal?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Web crawling isn't inherently illegal, but its legality depends heavily on what you crawl, how you do it, and where you're doing it, with issues arising from violating websites' Terms of Service, bypassing security, scraping personal data, or infringing on copyrights, potentially leading to lawsuits under laws like the CFAA in the US. Scraping public data respectfully is generally fine, but issues arise with authenticated content, personal info (GDPR/CCPA), and ignoring robots.txt, as shown in landmark cases like hiQ Labs v. LinkedIn.",
+          "snippet_links": [
+            {
+              "text": "GDPR",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=GDPR&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQxccNegQIdxAB"
+            },
+            {
+              "text": "CCPA",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=CCPA&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQxccNegQIdxAC"
+            },
+            {
+              "text": "hiQ Labs v.",
+              "link": "https://en.wikipedia.org/wiki/HiQ_Labs_v._LinkedIn"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "When it's likely legal:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Publicly available data: Scraping non-sensitive, publicly accessible information is often considered legal."
+            },
+            {
+              "snippet": "Fair use: For personal or academic research, it might fall under fair use."
+            },
+            {
+              "snippet": "Respectful crawling: Following robots.txt and not overwhelming servers is key."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "When it's likely illegal or risky:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Violating Terms of Service (ToS): If a site explicitly forbids scraping in its ToS, you risk legal action."
+            },
+            {
+              "snippet": "Bypassing authentication: Accessing data behind logins (like private profiles) is generally not allowed."
+            },
+            {
+              "snippet": "Scraping personal data: Collecting private user info without consent violates privacy laws (GDPR, CCPA).",
+              "snippet_links": [
+                {
+                  "text": "GDPR",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=GDPR&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQxccNegUImgEQAQ"
+                },
+                {
+                  "text": "CCPA",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=CCPA&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQxccNegUImgEQAg"
+                }
+              ]
+            },
+            {
+              "snippet": "Copyright infringement: Copying and republishing copyrighted content without permission is illegal."
+            },
+            {
+              "snippet": "Overloading servers: Aggressive crawling can be seen as a form of \"trespass to chattels\"."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Legal Considerations:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "CFAA (Computer Fraud and Abuse Act): Concerns unauthorized computer access.",
+              "snippet_links": [
+                {
+                  "text": "CFAA",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=CFAA&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQxccNegQIcxAB"
+                }
+              ]
+            },
+            {
+              "snippet": "DMCA (Digital Millennium Copyright Act): Relevant for copyrighted material.",
+              "snippet_links": [
+                {
+                  "text": "DMCA",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DMCA&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQxccNegQIfxAB"
+                }
+              ]
+            },
+            {
+              "snippet": "GDPR/CCPA: Apply to personal data."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In summary: Crawling is a tool; its legality hinges on ethical use and compliance with laws and website rules, with scraping public data often fine, but scraping private or copyrighted data without permission often not."
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJJcyBjcmF3bGluZyBhIHdlYnNpdGUgaWxsZWdhbD8iLCJsayI6IkdoMXBjeUJqY21GM2JHbHVaeUJoSUhkbFluTnBkR1VnYVd4c1pXZGhiQSIsImJzIjoiYzRYT3NRckNNQmdFWUZ6X3liR2t0dDRvdWhVSHQxaTN6ZzR1TG1rVDJ0RFFINUpLbnNMSnBfS3RIT3FnSUhVOC1PNDR1dEx1MHFrUk5rQWhtaHFOVjlFWkR6Vm9kQnloMlFUWUVaRjlMNVBIdnRpS1RYdzNfbms2MHVyYzhjMXBWS2dkTl8xbkpjamtlU2d5a1lhSjJCLUVTc3FyTUVVN3ROUEhZRWNENjV4cGxaUEZXbVIyVHRDSnN0S2JyMW0wekJyc1VTc3RrM3RhNUdLbFpzeHk4UUkiLCJpZCI6ImZjX3I5U01hY0dCSTZLcXF0c1B0OGVGb0FzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJJcyBjcmF3bGluZyBhIHdlYnNpdGUgaWxsZWdhbD8iLCJsayI6IkdoMXBjeUJqY21GM2JHbHVaeUJoSUhkbFluTnBkR1VnYVd4c1pXZGhiQSIsImJzIjoiYzRYT3NRckNNQmdFWUZ6X3liR2t0dDRvdWhVSHQxaTN6ZzR1TG1rVDJ0RFFINUpLbnNMSnBfS3RIT3FnSUhVOC1PNDR1dEx1MHFrUk5rQWhtaHFOVjlFWkR6Vm9kQnloMlFUWUVaRjlMNVBIdnRpS1RYdzNfbms2MHVyYzhjMXBWS2dkTl8xbkpjamtlU2d5a1lhSjJCLUVTc3FyTUVVN3ROUEhZRWNENjV4cGxaUEZXbVIyVHRDSnN0S2JyMW0wekJyc1VTc3RrM3RhNUdLbFpzeHk4UUkiLCJpZCI6ImZjX3I5U01hY0dCSTZLcXF0c1B0OGVGb0FzXzEifQ%3D%3D"
+    },
+    {
+      "question": "Are web crawlers good or bad?",
+      "type": "featured_snippet",
+      "snippet": "Search engine spiders are accepted as a necessary evil and a reasonable utility to websites however private crawlers not affiliated with recognized search engines often raise eyebrows due to the potential for a malicious user to be using a crawler to identify any vulnerabilities to exploit.",
+      "title": "crawl rate - What do I need to be aware of when running a web crawler? - Webmasters Stack Exchange",
+      "date": "May 4, 2016",
+      "link": "https://webmasters.stackexchange.com/questions/93048/what-do-i-need-to-be-aware-of-when-running-a-web-crawler",
+      "displayed_link": "https://webmasters.stackexchange.com › questions › what...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJBcmUgd2ViIGNyYXdsZXJzIGdvb2Qgb3IgYmFkPyIsImxrIjoiR2h4aGNtVWdkMlZpSUdOeVlYZHNaWEp6SUdkdmIyUWdiM0lnWW1GayIsImJzIjoiYzRYT3NRckNNQmdFWUZ6X3liR2t0dDRvdWhVSHQxaTN6ZzR1TG1rVDJ0RFFINUpLbnNMSnBfS3RIT3FnSUhVOC1PNDR1dEx1MHFrUk5rQWhtaHFOVjlFWkR6Vm9kQnloMlFUWUVaRjlMNVBIdnRpS1RYdzNfbms2MHVyYzhjMXBWS2dkTl8xbkpjamtlU2d5a1lhSjJCLUVTc3FyTUVVN3ROUEhZRWNENjV4cGxaUEZXbVIyVHRDSnN0S2JyMW0wekJyc1VTc3RrM3RhNUdLbFpzeHk4UUkiLCJpZCI6ImZjX3I5U01hY0dCSTZLcXF0c1B0OGVGb0FzXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFNFdEZkbmhHY0VKbVYzbFhkV1ZwWlVoMVJIRjBRMmhDWDNaTFEweFJXV1pFY2pOUU9VcGZOMUo2YjI5RlpHNTJWV1pTWkhwMU5sbEVVRWxzWkZORk5qbHlVMHR5YzFWME5XaFhkelZrYUY5UWVWUTROa1ZXZVhKclp4SVhjamxUVFdGalIwSkpOa3R4Y1hSelVIUTRaVVp2UVhNYUlrRktTMHhHYlVwU1prUkxlRE4yTURZeGNsTnZjalkxTjBacFRGWlNNM0UxVEhjIiwiZmN2IjoiMyIsImVpIjoicjlTTWFjR0JJNktxcXRzUHQ4ZUZvQXMiLCJxYyI6IkNoeGxlSEJzWVdsdUlIZGxZaUJqY21GM2JHbHVaeUJ3Y205alpYTnpFQUI5eXM4YVB3IiwicXVlc3Rpb24iOiJBcmUgd2ViIGNyYXdsZXJzIGdvb2Qgb3IgYmFkPyIsImxrIjoiR2h4aGNtVWdkMlZpSUdOeVlYZHNaWEp6SUdkdmIyUWdiM0lnWW1GayIsImJzIjoiYzRYT3NRckNNQmdFWUZ6X3liR2t0dDRvdWhVSHQxaTN6ZzR1TG1rVDJ0RFFINUpLbnNMSnBfS3RIT3FnSUhVOC1PNDR1dEx1MHFrUk5rQWhtaHFOVjlFWkR6Vm9kQnloMlFUWUVaRjlMNVBIdnRpS1RYdzNfbms2MHVyYzhjMXBWS2dkTl8xbkpjamtlU2d5a1lhSjJCLUVTc3FyTUVVN3ROUEhZRWNENjV4cGxaUEZXbVIyVHRDSnN0S2JyMW0wekJyc1VTc3RrM3RhNUdLbFpzeHk4UUkiLCJpZCI6ImZjX3I5U01hY0dCSTZLcXF0c1B0OGVGb0FzXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "rsuf8HicxZbdkqo4EICv90HWmzmKf-PgVFFbAYODioqgjueGgoARBUGionN33mVv9pX2aTYgKjg6W1O1VdsWIaQ73Unno-XXn66zXv3921-L7TYgrwwTRVEJ-z527RLyPcYgxzVi5r5LQrT447jnagVEuHLBdriwqcoGavNSo7vZbMlwy9qiD0ghmcLppkHsJfV4WBJGZ2iz-r3Wog8lUrLXJalsaL3VzlhCtlQtV5qlAWN41AD85wLpJUm0EQUg5FU8vZSkfSAKTKbwUnZQOHs9S5sGSIJ0T6669zwJNFI8b4VBNNSr_IdyVuFbWzUTio_NYGcRP0hAkW5t767-5FG8r7wbE543VE8HPge62sppx4_9t1hwycbg5PsUtYXBSoIgzRdt37CMWgM4UsAD4SHg28BW3w7CI5NExKmoTXCZumQsTJkpM2ZIbxXGQQuUdEISoyRozbIPyXhi-sp6MLTHa2V7fF7MdtqK6FbDUBhkUjvXNyzb0hd6-UcCLSIXakmWWo8ttoPZsT7ZRaVeia9ckE0OP59SupNb2L6SR-eUOOnQRF-8v0VxG1wt6oB3MnzCNN93kD3rUzkhC7KnkYU6maXmhlu31KQxFDAD7bQv505XAKl_CjL9rRQA0ze8ndmkHGcPC9RSjENhIOc8nCXxhCWF2p5XlXSeT2p8ckpftH4dHOKRDvUrJKHjjSYL9AWQh7993TShG5ROyH5bxv-ih-DM6A1yWVTbG9OZTnBvYtc7SsiK_XVvVv1wQaWnKSmavmd-o6Ki_wPeTL0VhM_wKl_Bq0Dhq3qbHs213o6S5y7IKFNRUniv9TY6q9LVXOFVL_Cqd-ttDl4efAEv_whe_AlemIdXegwvlC_w0uDLXL1NXoJ4SRl4v11v379RbxOG7dMtX3x3S_ywCIvv-8hBq-Lg-Lx3hbAyJctiv2iHzf0afC7Cc2_7aljuD92xXvlqZ3u0ChsOHgLXcNZPkW0-odCI6GcLfgpCH9mEFDw39Lmy8VIbkq4hal3I15eo789HB5GHRBVZCcjHQ0_SvQi9wYZX-7nR9Gl99P7i9ZE0NLWf8-bHeDRzBFubeajnsJrasYLOcRSom4aqBhugeKwVvpM-_eNevfC9wQjP9cWo13AtNFHbY_qBFJha1W8XB7sDrBNXdgZRsi7CzQN2UvXs8kGmKzUsYnOVghcijma9jkFfAVMMEAAFggzdJnvu2WxYcwNV5k1Uqz5bqODh7THg2AJZh1zlHyLDxoU",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=rsuf8HicxZbdkqo4EICv90HWmzmKf-PgVFFbAYODioqgjueGgoARBUGionN33mVv9pX2aTYgKjg6W1O1VdsWIaQ73Unno-XXn66zXv3921-L7TYgrwwTRVEJ-z527RLyPcYgxzVi5r5LQrT447jnagVEuHLBdriwqcoGavNSo7vZbMlwy9qiD0ghmcLppkHsJfV4WBJGZ2iz-r3Wog8lUrLXJalsaL3VzlhCtlQtV5qlAWN41AD85wLpJUm0EQUg5FU8vZSkfSAKTKbwUnZQOHs9S5sGSIJ0T6669zwJNFI8b4VBNNSr_IdyVuFbWzUTio_NYGcRP0hAkW5t767-5FG8r7wbE543VE8HPge62sppx4_9t1hwycbg5PsUtYXBSoIgzRdt37CMWgM4UsAD4SHg28BW3w7CI5NExKmoTXCZumQsTJkpM2ZIbxXGQQuUdEISoyRozbIPyXhi-sp6MLTHa2V7fF7MdtqK6FbDUBhkUjvXNyzb0hd6-UcCLSIXakmWWo8ttoPZsT7ZRaVeia9ckE0OP59SupNb2L6SR-eUOOnQRF-8v0VxG1wt6oB3MnzCNN93kD3rUzkhC7KnkYU6maXmhlu31KQxFDAD7bQv505XAKl_CjL9rRQA0ze8ndmkHGcPC9RSjENhIOc8nCXxhCWF2p5XlXSeT2p8ckpftH4dHOKRDvUrJKHjjSYL9AWQh7993TShG5ROyH5bxv-ih-DM6A1yWVTbG9OZTnBvYtc7SsiK_XVvVv1wQaWnKSmavmd-o6Ki_wPeTL0VhM_wKl_Bq0Dhq3qbHs213o6S5y7IKFNRUniv9TY6q9LVXOFVL_Cqd-ttDl4efAEv_whe_AlemIdXegwvlC_w0uDLXL1NXoJ4SRl4v11v379RbxOG7dMtX3x3S_ywCIvv-8hBq-Lg-Lx3hbAyJctiv2iHzf0afC7Cc2_7aljuD92xXvlqZ3u0ChsOHgLXcNZPkW0-odCI6GcLfgpCH9mEFDw39Lmy8VIbkq4hal3I15eo789HB5GHRBVZCcjHQ0_SvQi9wYZX-7nR9Gl99P7i9ZE0NLWf8-bHeDRzBFubeajnsJrasYLOcRSom4aqBhugeKwVvpM-_eNevfC9wQjP9cWo13AtNFHbY_qBFJha1W8XB7sDrBNXdgZRsi7CzQN2UvXs8kGmKzUsYnOVghcijma9jkFfAVMMEAAFggzdJnvu2WxYcwNV5k1Uqz5bqODh7THg2AJZh1zlHyLDxoU"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What is a web crawler? | How web spiders work",
+      "link": "https://www.cloudflare.com/learning/bots/what-is-a-web-crawler/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cloudflare.com/learning/bots/what-is-a-web-crawler/&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECB0QAQ",
+      "displayed_link": "https://www.cloudflare.com › learning › bots › what-is-...",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxQdBeSzwtI9JgFMeMyb98Sc.png",
+      "snippet": "Web crawlers begin their journey from a predefined list of known website addresses, or URLs. As they process these initial pages, they identify and add new ...",
+      "snippet_highlighted_words": [
+        "Web crawlers begin their journey from a predefined list of known website addresses, or URLs"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Web crawlers begin their journey from a predefined list of known website addresses, or URLs. As they process these initial pages, they identify and add new ...",
+          "source_info_link": "https://www.cloudflare.com/learning/bots/what-is-a-web-crawler/",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxXg70wqR1gaAlID2Jg7P_AW7ImYXhI-pV_11iiapRk4D.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cloudflare.com/learning/bots/what-is-a-web-crawler/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cloudflare.com%2Flearning%2Fbots%2Fwhat-is-a-web-crawler%2F",
+      "source": "Cloudflare"
+    },
+    {
+      "position": 2,
+      "title": "What is a Web Crawler?",
+      "link": "https://www.elastic.co/what-is/web-crawler",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.elastic.co/what-is/web-crawler&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECB4QAQ",
+      "displayed_link": "https://www.elastic.co › what-is › web-crawler",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxWzqTLAIM9JzooFBpxqKVfM.png",
+      "snippet": "A web crawler is a digital search engine bot that uses copy and metadata to discover and index site pages. Also referred to as a spider bot.",
+      "snippet_highlighted_words": [
+        "uses copy and metadata to discover and index site pages"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A web crawler is a digital search engine bot that uses copy and metadata to discover and index site pages. Also referred to as a spider bot.",
+          "source_info_link": "https://www.elastic.co/what-is/web-crawler",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxWulNXyZexXROjYqBb9xdGD51KU31JVhvjfH-eOoh6K8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.elastic.co/what-is/web-crawler&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.elastic.co%2Fwhat-is%2Fweb-crawler",
+      "source": "Elastic"
+    },
+    {
+      "position": 3,
+      "title": "Web crawler",
+      "link": "https://en.wikipedia.org/wiki/Web_crawler",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Web_crawler&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECBsQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Web_crawler",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxXB6n9EvS1WX5tivY-N4K1g.png",
+      "snippet": "Web crawlers copy pages for processing by a search engine, which indexes the downloaded pages so that users can search more efficiently.",
+      "snippet_highlighted_words": [
+        "Web crawlers copy pages for processing by a search engine"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Web crawlers copy pages for processing by a search engine, which indexes the downloaded pages so that users can search more efficiently.",
+          "source_info_link": "https://en.wikipedia.org/wiki/Web_crawler",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxQAw9Dm5QIC3hcY5c6oxQI3H0KQlUUrfnobTsvlyVRDD.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Web_crawler&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FWeb_crawler",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 4,
+      "title": "What Is a Web Crawler? | How Do Crawlers Work?",
+      "link": "https://www.akamai.com/glossary/what-is-a-web-crawler",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.akamai.com/glossary/what-is-a-web-crawler&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECBwQAQ",
+      "displayed_link": "https://www.akamai.com › Glossary",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxdraKfzAmZsTMDRGpM3vgSM.png",
+      "snippet": "Web crawlers start by crawling a set of known pages and following hyperlinks to new pages. Before crawling a site, web crawlers review the site's robots.txt ...",
+      "snippet_highlighted_words": [
+        "Web crawlers start by crawling a set of known pages and following hyperlinks to new pages"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Web crawlers start by crawling a set of known pages and following hyperlinks to new pages. Before crawling a site, web crawlers review the site's robots.txt ...",
+          "source_info_link": "https://www.akamai.com/glossary/what-is-a-web-crawler",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxRCBrfCeCicK3LG5sV9HG3PQTAPhGN9bkOouPtn9A4c_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.akamai.com/glossary/what-is-a-web-crawler&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.akamai.com%2Fglossary%2Fwhat-is-a-web-crawler",
+      "source": "Akamai"
+    },
+    {
+      "position": 5,
+      "title": "Website Crawling: A Beginners Guide",
+      "link": "https://www.hikeseo.co/learn/technical/crawling",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.hikeseo.co/learn/technical/crawling&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECEYQAQ",
+      "displayed_link": "https://www.hikeseo.co › learn › technical › crawling",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxRB3pinMCCB1gIm36YX-z50.png",
+      "snippet": "Website crawling is the automated process of systematically browsing and downloading content from website pages, typically for indexing and analyzing the ...",
+      "snippet_highlighted_words": [
+        "Website crawling",
+        "process"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Website crawling is the automated process of systematically browsing and downloading content from website pages, typically for indexing and analyzing the ...",
+          "source_info_link": "https://www.hikeseo.co/learn/technical/crawling",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxb1ZH4GpxCyub7COyLSXkCA511PTu8mRC9PErtNltZIU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.hikeseo.co/learn/technical/crawling&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.hikeseo.co%2Flearn%2Ftechnical%2Fcrawling",
+      "source": "Hike SEO"
+    },
+    {
+      "position": 6,
+      "title": "ELI5- What are web crawlers and what are they used for",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/1cj58cl/eli5_what_are_web_crawlers_and_what_are_they_used/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/explainlikeimfive/comments/1cj58cl/eli5_what_are_web_crawlers_and_what_are_they_used/&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECE0QAQ",
+      "displayed_link": "20+ comments · 1 year ago",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxRgTbauWMXSLL10-v1WgOYs.png",
+      "snippet": "as others have said, a web crawler merely reads the web pages and follows the links. The data it reads (the web page, the images, the links, and ...",
+      "snippet_highlighted_words": [
+        "reads the web pages and follows the links"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "as others have said, a web crawler merely reads the web pages and follows the links. The data it reads (the web page, the images, the links, and ...",
+          "source_info_link": "https://www.reddit.com/r/explainlikeimfive/comments/1cj58cl/eli5_what_are_web_crawlers_and_what_are_they_used/",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxVvXw-Ez_-ZmzkF40jKSIkIoIeVAQfZbme9wneJlCMAN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/explainlikeimfive/comments/1cj58cl/eli5_what_are_web_crawlers_and_what_are_they_used/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fexplainlikeimfive%2Fcomments%2F1cj58cl%2Feli5_what_are_web_crawlers_and_what_are_they_used%2F",
+      "source": "Reddit · r/explainlikeimfive"
+    },
+    {
+      "position": 7,
+      "title": "What is a Webcrawler and where is it used?",
+      "link": "https://www.geeksforgeeks.org/java/what-is-a-webcrawler-and-where-is-it-used/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.geeksforgeeks.org/java/what-is-a-webcrawler-and-where-is-it-used/&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECEcQAQ",
+      "displayed_link": "https://www.geeksforgeeks.org › java › what-is-a-webcr...",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxSyywt4xzhyuZLC_rydVw0c.png",
+      "date": "Jul 12, 2025",
+      "snippet": "Web Crawler is a bot that downloads the content from the internet and indexes it. The main purpose of this bot is to learn about the ...",
+      "snippet_highlighted_words": [
+        "Web Crawler is a bot that downloads the content from the internet and indexes it"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Web Crawler is a bot that downloads the content from the internet and indexes it. The main purpose of this bot is to learn about the ...",
+          "source_info_link": "https://www.geeksforgeeks.org/java/what-is-a-webcrawler-and-where-is-it-used/",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxdgBB3B-sAk1kWi-93UWIwkrwihFgQA5GKjV6kLfl0TN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.geeksforgeeks.org/java/what-is-a-webcrawler-and-where-is-it-used/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.geeksforgeeks.org%2Fjava%2Fwhat-is-a-webcrawler-and-where-is-it-used%2F",
+      "source": "GeeksforGeeks"
+    },
+    {
+      "position": 8,
+      "title": "What is a web crawler?",
+      "link": "https://www.fastly.com/learning/bots/what-is-a-web-crawler",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.fastly.com/learning/bots/what-is-a-web-crawler&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECFUQAQ",
+      "displayed_link": "https://www.fastly.com › learning › bots › what-is-a-web...",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxT3xNc73WTnEHXBEelxURmc.png",
+      "snippet": "Web crawler is an automated program, script, or bot that helps search engines and other programs keep up with the constantly changing content on the internet.",
+      "snippet_highlighted_words": [
+        "an automated program, script, or bot"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How do web crawlers work?",
+            "link": "https://www.fastly.com/learning/bots/what-is-a-web-crawler#how-do-web-crawlers-work"
+          },
+          {
+            "title": "Types of web crawlers",
+            "link": "https://www.fastly.com/learning/bots/what-is-a-web-crawler#types-of-web-crawlers"
+          },
+          {
+            "title": "Challenges and...",
+            "link": "https://www.fastly.com/learning/bots/what-is-a-web-crawler#challenges-and-considerations-of-web-crawling"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Web crawler is an automated program, script, or bot that helps search engines and other programs keep up with the constantly changing content on the internet.",
+          "source_info_link": "https://www.fastly.com/learning/bots/what-is-a-web-crawler",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxcDeU5Nd4KjpE8IbvgCAKrCkSSZO73Zk-XeXtNKxYlp4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.fastly.com/learning/bots/what-is-a-web-crawler&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.fastly.com%2Flearning%2Fbots%2Fwhat-is-a-web-crawler",
+      "missing": [
+        "Explain"
+      ],
+      "must_include": {
+        "word": "Explain",
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=%22Explain%22+web+crawling+process&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ5t4CegQIZRAB"
+      },
+      "source": "Fastly"
+    },
+    {
+      "position": 9,
+      "title": "In-Depth Guide to How Google Search Works",
+      "link": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://developers.google.com/search/docs/fundamentals/how-search-works&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQFnoECFQQAQ",
+      "displayed_link": "https://developers.google.com › ... › Documentation",
+      "favicon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxYCXxF2JzBWkDgICQaOaI-Q.png",
+      "snippet": "Crawling: Google downloads text, images, and videos from pages it found on the internet with automated programs called crawlers. · Indexing: Google analyzes the ...",
+      "snippet_highlighted_words": [
+        "Google downloads text, images, and videos from pages it found on the internet"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Introducing the three stages of...",
+            "link": "https://developers.google.com/search/docs/fundamentals/how-search-works#introducing-the-three-stages-of-google-search"
+          },
+          {
+            "title": "Crawling",
+            "link": "https://developers.google.com/search/docs/fundamentals/how-search-works#crawling"
+          },
+          {
+            "title": "Indexing",
+            "link": "https://developers.google.com/search/docs/fundamentals/how-search-works#indexing"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Crawling: Google downloads text, images, and videos from pages it found on the internet with automated programs called crawlers. · Indexing: Google analyzes the ...",
+          "source_info_link": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+          "icon": "https://serpapi.com/searches/698cd4ae529e4ba712b1af63/images/-bjm4RWa5uV6D8DZ4PFMxRZOcyOkh7DApNAv_ySnwjqj-bxd6IKTTfZQpoTZ5Dtg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://developers.google.com/search/docs/fundamentals/how-search-works&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevelopers.google.com%2Fsearch%2Fdocs%2Ffundamentals%2Fhow-search-works",
+      "source": "Google for Developers"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Web crawler example",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Web+crawler+example&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Web+crawler+example"
+    },
+    {
+      "block_position": 1,
+      "query": "Web crawling vs web scraping",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Web+crawling+vs+web+scraping&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhYEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Web+crawling+vs+web+scraping"
+    },
+    {
+      "block_position": 1,
+      "query": "Web crawler tool",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Web+crawler+tool&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhWEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Web+crawler+tool"
+    },
+    {
+      "block_position": 1,
+      "query": "Types of web crawlers",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Types+of+web+crawlers&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Types+of+web+crawlers"
+    },
+    {
+      "block_position": 1,
+      "query": "Web crawler Python",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Web+crawler+Python&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Web+crawler+Python"
+    },
+    {
+      "block_position": 1,
+      "query": "Web crawler GitHub",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Web+crawler+GitHub&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Web+crawler+GitHub"
+    },
+    {
+      "block_position": 1,
+      "query": "Web crawler architecture",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Web+crawler+architecture&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Web+crawler+architecture"
+    },
+    {
+      "block_position": 1,
+      "query": "How to create a web crawler",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+to+create+a+web+crawler&sa=X&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+to+create+a+web+crawler"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=10&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8NMDegQIExAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=10&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAE",
+      "3": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=20&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAG",
+      "4": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=30&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAI",
+      "5": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=40&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAK",
+      "6": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=50&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAM",
+      "7": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=60&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAO",
+      "8": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=70&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAQ",
+      "9": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=80&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAS",
+      "10": "https://www.google.com/search?q=Explain+web+crawling+process&sca_esv=5b6dfac1f9c325dc&ei=r9SMacGBI6KqqtsPt8eFoAs&start=90&sa=N&sstk=Af77f_eIJ1qbKCQI83PtIbS09vv6tGfhEyLPckJZNcCzJgTxe0V1U1X2Qwhmd-ac5ny8nsUBkOO40StNY6UAHAZOO6NuV6ZajvkSxw&ved=2ahUKEwiBldDCktKSAxUilWoFHbdjAbQQ8tMDegQIExAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Explain+web+crawling+process&start=90"
+    }
+  }
+}

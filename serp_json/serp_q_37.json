@@ -1,0 +1,438 @@
+{
+  "search_metadata": {
+    "id": "698cd3e2895d90f2b098c531",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/srMmgjh3mlG8ufcu-X_nBQ/698cd3e2895d90f2b098c531.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/srMmgjh3mlG8ufcu-X_nBQ/698cd3e2895d90f2b098c531.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:22 UTC",
+    "processed_at": "2026-02-11 19:09:22 UTC",
+    "google_url": "https://www.google.com/search?q=Download+WhatsApp+desktop&oq=Download+WhatsApp+desktop&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/srMmgjh3mlG8ufcu-X_nBQ/698cd3e2895d90f2b098c531.html",
+    "total_time_taken": 1.41
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Download WhatsApp desktop",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Download WhatsApp desktop",
+    "total_results": 2490000000,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "How to Download and Install WhatsApp in Laptop or PC ...",
+      "link": "https://www.youtube.com/watch?v=yvOFKS3u6Os",
+      "thumbnail": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/es3Rebt-lJmYq-lK0imR8HgWOfNb2a0r7_FO12xSe7c.jpeg",
+      "channel": "United Top Tech",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "How To Download and Install WhatsApp On Laptop or PC ...",
+      "link": "https://www.youtube.com/watch?v=mT0q5R9YI0U",
+      "thumbnail": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/SiLDF_ekpc-GkZQa4gekplp1qog04rFd-Prdc-fk1JE.jpeg",
+      "channel": "GuideRealm",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "How to Download, Install & Use WhatsApp on Windows PC ...",
+      "link": "https://www.youtube.com/watch?v=1p1ScOZoK_g",
+      "thumbnail": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/_i8Bo255hzJvLJCGgCEFeWZN93TDTx-QMHDCJCL927Q.jpeg",
+      "channel": "CygnaTech",
+      "platform": "YouTube"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Download WhatsApp",
+      "link": "https://www.whatsapp.com/download",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.whatsapp.com/download&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQFnoECAwQAQ",
+      "displayed_link": "https://www.whatsapp.com › download",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VACt-vfmLGuReIhBNv8MUtVE.png",
+      "snippet": "Download WhatsApp on your mobile device, tablet or desktop and stay connected with reliable private messaging and calling. Available on Android, iOS, ...",
+      "snippet_highlighted_words": [
+        "Download WhatsApp",
+        "desktop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Download WhatsApp on your mobile device, tablet or desktop and stay connected with reliable private messaging and calling. Available on Android, iOS, ...",
+          "source_info_link": "https://www.whatsapp.com/download",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VACFYVcSffolgi29ry1CDIM_JsthfZW4dC6hnAlFIAtmJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.whatsapp.com/download&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.whatsapp.com%2Fdownload",
+      "source": "WhatsApp.com"
+    },
+    {
+      "position": 2,
+      "title": "WhatsApp - Free download and install on Windows",
+      "link": "https://apps.microsoft.com/detail/9nksqgp7f2nh?hl=en-US&gl=US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.microsoft.com/detail/9nksqgp7f2nh%3Fhl%3Den-US%26gl%3DUS&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQFnoECB0QAQ",
+      "displayed_link": "https://apps.microsoft.com › detail",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAC174EVUoRgnb0GSUKM3B1w.png",
+      "date": "6 days ago",
+      "snippet": "WhatsApp from Meta is a 100% free messaging app. It's used by over 2B people in more than 180 countries. It's simple, reliable, and private.",
+      "snippet_highlighted_words": [
+        "WhatsApp"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "WhatsApp from Meta is a 100% free messaging app. It's used by over 2B people in more than 180 countries. It's simple, reliable, and private.",
+          "source_info_link": "https://apps.microsoft.com/detail/9nksqgp7f2nh?hl=en-US&gl=US",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VALwi3np_ZVJXrtteK-efurGsu7HZl_sJgyCD9cF4D11o.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://apps.microsoft.com/detail/9nksqgp7f2nh?hl=en-US&gl=US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fapps.microsoft.com%2Fdetail%2F9nksqgp7f2nh%3Fhl%3Den-US%26gl%3DUS",
+      "source": "Microsoft Store"
+    },
+    {
+      "position": 3,
+      "title": "How to download WhatsApp Desktop",
+      "link": "https://faq.whatsapp.com/1513589699119080",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://faq.whatsapp.com/1513589699119080&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQFnoECDkQAQ",
+      "displayed_link": "https://faq.whatsapp.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAP4LOhWO-XAY5yQIbb4pYLQ.png",
+      "snippet": "Download WhatsApp Desktop for Windows · Go to the Microsoft App Store. · Download the app and follow the prompts to complete the installation. System ...",
+      "snippet_highlighted_words": [
+        "Download WhatsApp Desktop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Download WhatsApp Desktop for Windows · Go to the Microsoft App Store. · Download the app and follow the prompts to complete the installation. System ...",
+          "source_info_link": "https://faq.whatsapp.com/1513589699119080",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAOBCqrqq_DPtnPAD7F_UxGwm4EPRqUsFC0wvBgdVr_25.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://faq.whatsapp.com/1513589699119080&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffaq.whatsapp.com%2F1513589699119080",
+      "source": "WhatsApp Help Center"
+    },
+    {
+      "position": 4,
+      "title": "Download WhatsApp Desktop 2.2546.3.0 for Windows",
+      "link": "https://whatsapp-desktop.en.uptodown.com/windows/download",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://whatsapp-desktop.en.uptodown.com/windows/download&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQFnoECDsQAQ",
+      "displayed_link": "https://whatsapp-desktop.en.uptodown.com › windows",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAN8Zrla6jSUCYQTQL0cvzNA.png",
+      "snippet": "Download the latest version of WhatsApp Desktop for Windows. The official WhatsApp app for Windows. WhatsApp Desktop is the official WhatsApp client for...",
+      "snippet_highlighted_words": [
+        "Download",
+        "WhatsApp Desktop",
+        "WhatsApp",
+        "WhatsApp Desktop",
+        "WhatsApp"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Download the latest version of WhatsApp Desktop for Windows. The official WhatsApp app for Windows. WhatsApp Desktop is the official WhatsApp client for...",
+          "source_info_link": "https://whatsapp-desktop.en.uptodown.com/windows/download",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAGYIIXLePAeyiebjCo3BZADlMuFabJWhnlYrT8Ig7uqA.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://whatsapp-desktop.en.uptodown.com/windows/download&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwhatsapp-desktop.en.uptodown.com%2Fwindows%2Fdownload",
+      "source": "Uptodown"
+    },
+    {
+      "position": 5,
+      "title": "WhatsApp | Secure and Reliable Free Private Messaging and ...",
+      "link": "https://www.whatsapp.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.whatsapp.com/&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQFnoECDUQAQ",
+      "displayed_link": "https://www.whatsapp.com",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAArRcmJ9j0zvnP3MkLeRIYo.png",
+      "snippet": "Use WhatsApp Messenger to stay in touch with friends and family. WhatsApp is free and offers simple, secure, reliable messaging and calling, available on ...",
+      "snippet_highlighted_words": [
+        "WhatsApp",
+        "WhatsApp"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Use WhatsApp Messenger to stay in touch with friends and family. WhatsApp is free and offers simple, secure, reliable messaging and calling, available on ...",
+          "source_info_link": "https://www.whatsapp.com/",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAJrL8LWPsBO-Q7tVjSk5uoQhtTzbu9OQSQAlSzwzWwZq.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.whatsapp.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.whatsapp.com%2F",
+      "source": "WhatsApp.com"
+    },
+    {
+      "position": 6,
+      "title": "WhatsApp Messenger - Apps on Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.whatsapp&hl=en_US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dcom.whatsapp%26hl%3Den_US&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQFnoECDcQAQ",
+      "displayed_link": "https://play.google.com › store › apps › details › id=com...",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAIDxBaMPIyvopjvZQgFm72Y.png",
+      "snippet": "WhatsApp works across mobile and desktop even on slow connections, with no subscription fees*. Private messaging across the world. Your personal messages and ...",
+      "snippet_highlighted_words": [
+        "WhatsApp",
+        "desktop"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "WhatsApp works across mobile and desktop even on slow connections, with no subscription fees*. Private messaging across the world. Your personal messages and ...",
+          "source_info_link": "https://play.google.com/store/apps/details?id=com.whatsapp&hl=en_US",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAEdhkhkK7-gyy3h6v99pOfujHuipCi238vUyKfX7HRlV.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://play.google.com/store/apps/details?id=com.whatsapp&hl=en_US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.whatsapp%26hl%3Den_US",
+      "source": "Google Play"
+    },
+    {
+      "position": 7,
+      "title": "How to Download and Install WhatsApp on Your PC (Step-by ...",
+      "link": "https://www.youtube.com/watch?v=7TrKlDzlwCU",
+      "displayed_link": "10.6K+ views · 7 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkCzf_vsF41BS8noSCPKBUa4r-PQGm2wglaRa8sHRLfad-9f7YeLFo6Q&s",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAHIt8fF4zJA5Kh-f8vdWrgs.png",
+      "snippet": "Want to use WhatsApp directly on your computer? In this step-by-step tutorial, I'll show you how to download and install WhatsApp on your PC ...",
+      "duration": "1:21",
+      "about_this_result": {
+        "source": {
+          "description": "Want to use WhatsApp directly on your computer? In this step-by-step tutorial, I'll show you how to download and install WhatsApp on your PC ...",
+          "source_info_link": "https://www.youtube.com/watch?v=7TrKlDzlwCU",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAOMtqCyMAOzGZEfkvPQOF9K_tMJt8df6BdPj-oFpTuTk.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=7TrKlDzlwCU&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7TrKlDzlwCU",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT2_SSML9HbRMCGlEP_ccplzql0hTSMbNntWw",
+      "source": "YouTube · EPIC Mentorship"
+    },
+    {
+      "position": 8,
+      "title": "WhatsApp for PC Windows - Download",
+      "link": "https://whatsapp-desktop.en.softmany.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://whatsapp-desktop.en.softmany.com/&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQFnoECDoQAQ",
+      "displayed_link": "https://whatsapp-desktop.en.softmany.com",
+      "favicon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VANwjTFJsTjnvJC5uUPrnCWI.jpeg",
+      "snippet": "How to Download & Install Whatsapp Desktop on PC · Step 1: Download · Step 2: Install · Step 3: Sign-in · Step 4: Launch · Step 5: Update.",
+      "snippet_highlighted_words": [
+        "Download",
+        "Whatsapp Desktop",
+        "PC",
+        "Download"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "How to Download & Install Whatsapp Desktop on PC · Step 1: Download · Step 2: Install · Step 3: Sign-in · Step 4: Launch · Step 5: Update.",
+          "source_info_link": "https://whatsapp-desktop.en.softmany.com/",
+          "icon": "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/PU9FrWmstD250CX2Bo1VAIR29sirPYRpQiovCvzPDjHbRGADdusAZ9Xy-F1AveUM.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://whatsapp-desktop.en.softmany.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwhatsapp-desktop.en.softmany.com%2F",
+      "source": "SoftMany.com"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "United Top Tech",
+      "author_description": "Technology & programming",
+      "source": "YouTube",
+      "duration": "1:27",
+      "extensions": [
+        "840+ views "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/gzunjoymFgG6sfGJ-5aXHkJHMV6o-hL_gSVbq4qYn58.jpeg"
+      ],
+      "title": "How to Download and Install WhatsApp in Laptop or PC Windows 10/11 2026",
+      "link": "https://www.youtube.com/watch?v=yvOFKS3u6Os",
+      "date": "1 week ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRLAwv-jDqDklrGXHH4rxQjp5vWk3pFTKy8Cw"
+    },
+    {
+      "author": "r/whatsapp",
+      "source": "Reddit",
+      "extensions": [
+        "30+ comments "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/stVNXWXTBZs3YdUflQddFm2eppI_SYGfZIhcDncEt7M.png"
+      ],
+      "title": "the new whatsapp desktop takes forever to open, and is laggy (powerful Legion btw)",
+      "link": "https://www.reddit.com/r/whatsapp/comments/1pma85a/the_new_whatsapp_desktop_takes_forever_to_open/",
+      "date": "Dec 14, 2025"
+    },
+    {
+      "author": "Technology Town",
+      "source": "YouTube",
+      "duration": "8:22",
+      "extensions": [
+        "20+ views "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698cd3e2895d90f2b098c531/images/_oWvu0EzfVK9v8ryh00XCU93uZ4wL7WnUFwf4-HjRWo.jpeg"
+      ],
+      "title": "WhatsApp Download In PC | How To Install WhatsApp In Windows 11 | Laptop Me WhatsApp Install Kare",
+      "link": "https://www.youtube.com/watch?v=HwrFPgaGIEs",
+      "date": "1 week ago"
+    },
+    {
+      "author": "Happy HDB 1k views • 2 hours ago",
+      "author_description": "Tech tutorials & tips",
+      "source": "YouTube",
+      "duration": "2:54",
+      "extensions": [
+        "10+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/EZR9oKJxFX8/hqdefault.jpg"
+      ],
+      "title": "How to Download WhatsApp Application in Laptop | Laptop Me WhatsApp Kaise Download Kare",
+      "link": "https://www.youtube.com/watch?v=EZR9oKJxFX8",
+      "date": "1 week ago"
+    },
+    {
+      "author": "Devity Works",
+      "author_description": "Technology & software tutorials",
+      "source": "YouTube",
+      "duration": "1:29",
+      "extensions": [
+        "1.3K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/bVmWH4GYK7k/hqdefault.jpg"
+      ],
+      "title": "How to Install WhatsApp Desktop on Windows 11 — Quick & Easy",
+      "link": "https://www.youtube.com/watch?v=bVmWH4GYK7k",
+      "date": "Dec 2, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "WhatsApp download for PC Windows 10",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=WhatsApp+download+for+PC+Windows+10&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=WhatsApp+download+for+PC+Windows+10"
+    },
+    {
+      "block_position": 1,
+      "query": "WhatsApp update download",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=WhatsApp+update+download&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=WhatsApp+update+download"
+    },
+    {
+      "block_position": 1,
+      "query": "WhatsApp download for PC Windows 7",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=WhatsApp+download+for+PC+Windows+7&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=WhatsApp+download+for+PC+Windows+7"
+    },
+    {
+      "block_position": 1,
+      "query": "WhatsApp download for PC Windows 10 64 bit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=WhatsApp+download+for+PC+Windows+10+64+bit&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=WhatsApp+download+for+PC+Windows+10+64+bit"
+    },
+    {
+      "block_position": 1,
+      "query": "Download WhatsApp for Windows",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Download+WhatsApp+for+Windows&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+for+Windows"
+    },
+    {
+      "block_position": 1,
+      "query": "WhatsApp Business",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=WhatsApp+Business&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=WhatsApp+Business"
+    },
+    {
+      "block_position": 1,
+      "query": "WhatsApp Business download",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=WhatsApp+Business+download&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=WhatsApp+Business+download"
+    },
+    {
+      "block_position": 1,
+      "query": "WhatsApp open",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=WhatsApp+open&sa=X&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=WhatsApp+open"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=10&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8NMDegQILBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=10&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAE",
+      "3": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=20&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAG",
+      "4": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=30&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAI",
+      "5": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=40&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAK",
+      "6": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=50&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAM",
+      "7": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=60&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAO",
+      "8": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=70&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAQ",
+      "9": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=80&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAS",
+      "10": "https://www.google.com/search?q=Download+WhatsApp+desktop&sca_esv=5b6dfac1f9c325dc&ei=4tOMaa-iFdizmtkPzKzUmQc&start=90&sa=N&sstk=Af77f_dkqgvrvwY9lCqOPWGceX8Ly7QlxJ8nzDAvKa6sNE1ZDT8UCWBFlMik6ABJyuFhHwj1gt_AqgyqLNd70RMvL5yIKyPvlf8Gtw&ved=2ahUKEwivm-LgkdKSAxXYmSYFHUwWNXMQ8tMDegQILBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+WhatsApp+desktop&start=90"
+    }
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "search_metadata": {
+    "id": "698cd556d6eb72473c1856b8",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/J6GE7z8apggtb5i0NfVHqQ/698cd556d6eb72473c1856b8.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/J6GE7z8apggtb5i0NfVHqQ/698cd556d6eb72473c1856b8.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:34 UTC",
+    "processed_at": "2026-02-11 19:15:34 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+digital+marketing+news&oq=Latest+digital+marketing+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/J6GE7z8apggtb5i0NfVHqQ/698cd556d6eb72473c1856b8.html",
+    "total_time_taken": 9.93
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest digital marketing news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest digital marketing news",
+    "total_results": 1820000000,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Marketing Dive: Digital Marketing News",
+      "link": "https://www.marketingdive.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.marketingdive.com/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECBYQAQ",
+      "displayed_link": "https://www.marketingdive.com",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtaMZvKsCCj3Vxa2R4Hc1Fgo.png",
+      "snippet": "Marketing Dive provides in-depth journalism covering the most impactful news shaping the marketing industry. We cover topics like social media, ...",
+      "snippet_highlighted_words": [
+        "Marketing",
+        "news",
+        "marketing"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Marketing Dive provides in-depth journalism covering the most impactful news shaping the marketing industry. We cover topics like social media, ...",
+          "source_info_link": "https://www.marketingdive.com/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8Fmtf6-3BcOt8FcfX-T7EtIAq7bl7mN18vu_GuHar8KcfiY.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.marketingdive.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.marketingdive.com%2F",
+      "source": "Marketing Dive"
+    },
+    {
+      "position": 2,
+      "title": "Marketing Tech News | Digital Marketing News",
+      "link": "https://www.marketingtechnews.net/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.marketingtechnews.net/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECBkQAQ",
+      "displayed_link": "https://www.marketingtechnews.net",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtUwzpuJWBF82A-tmjHTovG8.png",
+      "snippet": "Marketing Tech News provides marketing strategy & technology news and trends through industry research and reports.",
+      "snippet_highlighted_words": [
+        "provides marketing strategy & technology news and trends"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "News",
+            "link": "https://www.marketingtechnews.net/news/"
+          },
+          {
+            "title": "DMWF Marketing Solutions",
+            "link": "https://www.marketingtechnews.net/dmwf-online-powered-by-marketing-tech/"
+          },
+          {
+            "title": "Categories",
+            "link": "https://www.marketingtechnews.net/categories/ai-intelligent-marketing/"
+          },
+          {
+            "title": "Resources",
+            "link": "https://www.marketingtechnews.net/resources/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Marketing Tech News provides marketing strategy & technology news and trends through industry research and reports.",
+          "source_info_link": "https://www.marketingtechnews.net/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtdAexBgLYOnqiSKiQEeu-b0pPDr_N8v3YajH1CzaOir8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.marketingtechnews.net/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.marketingtechnews.net%2F",
+      "source": "Marketing Tech News"
+    },
+    {
+      "position": 3,
+      "title": "Digiday — The home of modern media and marketing",
+      "link": "https://digiday.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://digiday.com/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECBgQAQ",
+      "displayed_link": "https://digiday.com",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtVTLPMh88kzrOXmn0EBdYtQ.png",
+      "snippet": "Digiday is the leading voice of the media and marketing industry and how they are being disrupted by technology.",
+      "snippet_highlighted_words": [
+        "Digiday is the leading voice of the media and marketing industry"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Digiday is the leading voice of the media and marketing industry and how they are being disrupted by technology.",
+          "source_info_link": "https://digiday.com/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtWlvCV4vBHVctLR0GCTzH1kTlavFN_XjpeEBLrARwx3N.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://digiday.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdigiday.com%2F",
+      "source": "Digiday"
+    },
+    {
+      "position": 4,
+      "title": "Today's Trending Articles on Digital Marketing and Media",
+      "link": "https://www.emarketer.com/articles",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.emarketer.com/articles&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECB4QAQ",
+      "displayed_link": "https://www.emarketer.com › articles",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtUG2FXLkI_seRNHThWL0Xl8.png",
+      "snippet": "Browse articles featuring EMARKETER's latest data and insights on digital marketing. Topics include mobile, video, search, ecommerce, social, ad spend and ...",
+      "snippet_highlighted_words": [
+        "EMARKETER's latest data and insights on digital marketing"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Browse articles featuring EMARKETER's latest data and insights on digital marketing. Topics include mobile, video, search, ecommerce, social, ad spend and ...",
+          "source_info_link": "https://www.emarketer.com/articles",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtbG6s-J5i02an8ghDjTKJfKks3LX8iDF5KPNcsbRkXvO.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.emarketer.com/articles&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.emarketer.com%2Farticles",
+      "source": "eMarketer"
+    },
+    {
+      "position": 5,
+      "title": "The Drum: The latest Marketing, Advertising, Digital & Media ...",
+      "link": "http://www.thedrum.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=http://www.thedrum.com/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECCMQAQ",
+      "displayed_link": "http://www.thedrum.com",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtTbXjv46hzk7FyaflmAFBhk.png",
+      "snippet": "The Drum brings you the latest news and events for the marketing and media industries. Discover the trends and challenges facing the industries, ...",
+      "snippet_highlighted_words": [
+        "The Drum brings you the latest news and events for the marketing and media industries"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Drum brings you the latest news and events for the marketing and media industries. Discover the trends and challenges facing the industries, ...",
+          "source_info_link": "http://www.thedrum.com/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtZcQaF6FX30O8da-YR3dzhQYxyyrnI9Z7VkvpytTrPvc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+http://www.thedrum.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+http%3A%2F%2Fwww.thedrum.com%2F",
+      "source": "The Drum"
+    },
+    {
+      "position": 6,
+      "title": "Digital Marketing Industry News (Updated Each Friday!)",
+      "link": "https://ignitevisibility.com/digital-marketing-news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ignitevisibility.com/digital-marketing-news/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECBsQAQ",
+      "displayed_link": "https://ignitevisibility.com › digital-marketing-news",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtdaJiMsMY0qhqaI3iFVZoMQ.jpeg",
+      "snippet": "This week: Firefox handed users full control over browser AI, Google cracked down on SEO shortcut listicles, and ChatGPT revealed a high-stakes, invite-only ...",
+      "snippet_highlighted_words": [
+        "Firefox handed users full control over browser AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This week: Firefox handed users full control over browser AI, Google cracked down on SEO shortcut listicles, and ChatGPT revealed a high-stakes, invite-only ...",
+          "source_info_link": "https://ignitevisibility.com/digital-marketing-news/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtXkb8RNZVREPuNKsRaERqs-DaxQcIswaCw7BjePcK-Rr.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ignitevisibility.com/digital-marketing-news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fignitevisibility.com%2Fdigital-marketing-news%2F",
+      "source": "Ignite Visibility"
+    },
+    {
+      "position": 7,
+      "title": "MarTech - Marketing Technology News and Community for ...",
+      "link": "https://martech.org/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://martech.org/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECCIQAQ",
+      "displayed_link": "https://martech.org",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtUh-OxoEfT9Puqpf7QzaVMo.png",
+      "snippet": "55% of U.S. B2B marketers reported budget increases in 2026, while 37% were asked to make cuts — most of them under 10%. Constantine von Hoffman | Feb 6, ...",
+      "about_this_result": {
+        "source": {
+          "description": "55% of U.S. B2B marketers reported budget increases in 2026, while 37% were asked to make cuts — most of them under 10%. Constantine von Hoffman | Feb 6, ...",
+          "source_info_link": "https://martech.org/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtZ2YTDvJgX0DYgyu4sJX9IOQOba6GpqSebOGgd_iB6G4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://martech.org/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmartech.org%2F",
+      "source": "MarTech"
+    },
+    {
+      "position": 8,
+      "title": "Ad Age: Advertising, Marketing, Media and Tech News",
+      "link": "https://adage.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://adage.com/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECC8QAQ",
+      "displayed_link": "https://adage.com",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtZq4veV4vZG9llDnx0slIHk.png",
+      "snippet": "Advertising, Marketing, Media and Tech News - Ad Age. Gatorade Chief Brand Officer Anuj Bhasin on reviving “Is It In You,” becoming moment-centric and ...",
+      "snippet_highlighted_words": [
+        "Advertising, Marketing, Media and Tech News"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Advertising, Marketing, Media and Tech News - Ad Age. Gatorade Chief Brand Officer Anuj Bhasin on reviving “Is It In You,” becoming moment-centric and ...",
+          "source_info_link": "https://adage.com/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtQ1qQhvubBetUb5SKfSXe1a3xNCZzRJ38HYjY2dZd2Iu.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://adage.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fadage.com%2F",
+      "source": "Ad Age"
+    },
+    {
+      "position": 9,
+      "title": "Marketing Brew | Marketing News and Trends",
+      "link": "https://www.marketingbrew.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.marketingbrew.com/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECCwQAQ",
+      "displayed_link": "https://www.marketingbrew.com",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtZzJQR57Zvr6noJrBDEUbnQ.png",
+      "snippet": "Marketing Brew informs marketing pros of the latest on brand strategy, social media, and ad tech via our weekday newsletter, virtual events, marketing ...",
+      "snippet_highlighted_words": [
+        "Marketing",
+        "marketing",
+        "latest",
+        "marketing"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Marketing Brew informs marketing pros of the latest on brand strategy, social media, and ad tech via our weekday newsletter, virtual events, marketing ...",
+          "source_info_link": "https://www.marketingbrew.com/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtdHBqV2drMKLls5cwEmei92-E3qyEycYuRcJIZ6IcJ5s.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.marketingbrew.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.marketingbrew.com%2F",
+      "source": "Marketing Brew"
+    },
+    {
+      "position": 10,
+      "title": "Breaking News & Updates About SEO, PPC ...",
+      "link": "https://www.searchenginejournal.com/category/news/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.searchenginejournal.com/category/news/&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQFnoECDoQAQ",
+      "displayed_link": "https://www.searchenginejournal.com › category › news",
+      "favicon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtSU-58yJ43KqYq_wHzzcg1k.png",
+      "snippet": "Breaking news, updates, trends, and the latest info you need to know about SEO, Google and other search engines, PPC marketing, and social media networks.",
+      "snippet_highlighted_words": [
+        "SEO, Google and other search engines, PPC marketing, and social media networks"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Breaking news, updates, trends, and the latest info you need to know about SEO, Google and other search engines, PPC marketing, and social media networks.",
+          "source_info_link": "https://www.searchenginejournal.com/category/news/",
+          "icon": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/Ux6DEPBK71EZsLnCx8FmtXgKqgZzpxqOg_ODMU3HYF8n7xVSAK2aPCbDq34I_Mo9.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.searchenginejournal.com/category/news/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.searchenginejournal.com%2Fcategory%2Fnews%2F",
+      "source": "Search Engine Journal"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Social Media",
+          "image": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/8KEtajtErHqe8qUh34qRoSd2wN9i7cbX2mJqrzI5fqOXFTAS8rFf5-5fRgzSesGw.png",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Social+Media&stick=H4sIAAAAAAAAAOMwVOLUz9U3SEvOMCj4xciwgYXhFQs3F0LsFQsXFweIZ2hYbPCKhZeLWz9d39DIKCM5r6AYLplukl4E12doWZgUD-cZladUWsAVWpilpME5RrmWZnB1SXlGxSUIXYbFKemLWHmC85MzE3MUfFNTMhNvsUkyLFW-zd_aE7JYqaaLIYMxy_GjdOfJT_OP713EIRaQml-Qk6qQmFOcr1CcmliUnKGQll-0goMRAJkTdprkAAAA&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQs9oBKAB6BAgyEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Social+Media&stick=H4sIAAAAAAAAAOMwVOLUz9U3SEvOMCj4xciwgYXhFQs3F0LsFQsXFweIZ2hYbPCKhZeLWz9d39DIKCM5r6AYLplukl4E12doWZgUD-cZladUWsAVWpilpME5RrmWZnB1SXlGxSUIXYbFKemLWHmC85MzE3MUfFNTMhNvsUkyLFW-zd_aE7JYqaaLIYMxy_GjdOfJT_OP713EIRaQml-Qk6qQmFOcr1CcmliUnKGQll-0goMRAJkTdprkAAAA"
+        },
+        {
+          "name": "Advertising",
+          "image": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/8KEtajtErHqe8qUh34qRoQQh45Kz4lBwvtwQJeJycYTkq9SOOKIt4IDYw6rV9azr.jpeg",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Advertising&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDQsNvjFyLCBheEVCzcXJ0goLTnDoOAVCxcXXMErFl4ubv10fUMjo4zkvIJiuGS6SXoRXJ-hZWFSPJxnVJ5SaQFXaGGWkgbnGOVamsHVJeUZFZcgdBkWp6QvYuV2TClLLSrJLM7MS7_FJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYAqmtvb-IAAAA&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQs9oBKAB6BAgyEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Advertising&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDQsNvjFyLCBheEVCzcXJ0goLTnDoOAVCxcXXMErFl4ubv10fUMjo4zkvIJiuGS6SXoRXJ-hZWFSPJxnVJ5SaQFXaGGWkgbnGOVamsHVJeUZFZcgdBkWp6QvYuV2TClLLSrJLM7MS7_FJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYAqmtvb-IAAAA"
+        },
+        {
+          "name": "Digital marketing",
+          "image": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/8KEtajtErHqe8qUh34qRoQqF9auknwXAHta5T7lki4sNQ8zgEGDuQo2buaj6BLeD.png",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Digital+marketing&stick=H4sIAAAAAAAAAOMwVOLWT9c3NDLKSM4rKP7FyLCBheEVCzcXp36uvkFacoZBwSsWLi4OEM_QsNjgFQsvF7IGuGS6SXoRXJ-hZWFSPJxnVJ5SaQFXaGGWkgbnGOVamsHVJeUZFZcgdBkWp6QvYhV0yUzPLEnMUchNLMpOLcnMS7_FJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYAl0W0FOsAAAA&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQs9oBKAB6BAgyEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Digital+marketing&stick=H4sIAAAAAAAAAOMwVOLWT9c3NDLKSM4rKP7FyLCBheEVCzcXp36uvkFacoZBwSsWLi4OEM_QsNjgFQsvF7IGuGS6SXoRXJ-hZWFSPJxnVJ5SaQFXaGGWkgbnGOVamsHVJeUZFZcgdBkWp6QvYhV0yUzPLEnMUchNLMpOLcnMS7_FJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYAl0W0FOsAAAA"
+        },
+        {
+          "name": "Marketing",
+          "image": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/8KEtajtErHqe8qUh34qRoUuIeKA1JGbeldhssyDfaYy3cqzkKQhl-d6tdA0KFuEu.jpeg",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Marketing&stick=H4sIAAAAAAAAAOMwVOLQz9U3SDdJL_rFyLCBheEVCzcXJ0goLTnDoOAVCxcXWIGhYbHBKxZeLm79dH1DI6OM5LyCYrgkSDdcn6FlYVI8nGdUnlJpAVdoYZaSBucY5VqawdUl5RkVlyB0GRanpC9i5fRNLMpOLcnMS7_FJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYAXtbe9eAAAAA&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQs9oBKAB6BAgyEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Marketing&stick=H4sIAAAAAAAAAOMwVOLQz9U3SDdJL_rFyLCBheEVCzcXJ0goLTnDoOAVCxcXWIGhYbHBKxZeLm79dH1DI6OM5LyCYrgkSDdcn6FlYVI8nGdUnlJpAVdoYZaSBucY5VqawdUl5RkVlyB0GRanpC9i5fRNLMpOLcnMS7_FJsmwVPk2f2tPyGKlmi6GDMYsx4_SnSc_zT--dxGHWEBqfkFOqkJiTnG-QnFqYlFyhkJaftEKDkYAXtbe9eAAAAA"
+        },
+        {
+          "name": "Search engine optimization",
+          "image": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/8KEtajtErHqe8qUh34qRoQawe-1_MuN7zj3VeuOiVEm5CH2PAUa_BmbFD6NyXwJd.png",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=SEO&stick=H4sIAAAAAAAAAOMwVOLUz9U3MLQsTIr_xciwgYXhFQs3F1gsLTnDoOAVCxcXB1iFYbHBKxZeLm79dH1DI6OM5LyCYrhkukl6EVwf2Cw4z6g8pdICrtDCLCUNzjHKtTSDq0vKMyouQegyLE5JX8TKHOzqf4tNkmGp8m3-1p6QxUo1XQwZjFmOH6U7T36af3zvIg6xgNT8gpxUhcSc4nyF4tTEouQMhbT8ohUcjACqRuVB2wAAAA&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQs9oBKAB6BAgyEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=SEO&stick=H4sIAAAAAAAAAOMwVOLUz9U3MLQsTIr_xciwgYXhFQs3F1gsLTnDoOAVCxcXB1iFYbHBKxZeLm79dH1DI6OM5LyCYrhkukl6EVwf2Cw4z6g8pdICrtDCLCUNzjHKtTSDq0vKMyouQegyLE5JX8TKHOzqf4tNkmGp8m3-1p6QxUo1XQwZjFmOH6U7T36af3zvIg6xgNT8gpxUhcSc4nyF4tTEouQMhbT8ohUcjACqRuVB2wAAAA"
+        },
+        {
+          "name": "web development",
+          "image": "https://serpapi.com/searches/698cd556d6eb72473c1856b8/images/8KEtajtErHqe8qUh34qRoWc94KqGk9Uo49mAnu3YxQAvQWasIx0gR6HFx_DIHtaJ.jpeg",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=web+development&stick=H4sIAAAAAAAAAOMwVOLUz9U3MCpPqbT4xciwgYXhFQs3F1gsLTnDoOAVCxcXB4hnaFhs8IqFl4tbP13f0MgoIzmvoBgumW6SXgTXZ2hZmBQP54FNhiu0MEtJg3OMci3N4OqS8oyKSxC6DItT0hex8penJimkpJal5uQX5Kbmldxik2RYqnybv7UnZLFSTRdDBmOW40fpzpOf5h_fu4hDLCA1vyAnVSExpzhfoTg1sSg5QyEtv2gFByMAb5MIe-cAAAA&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQs9oBKAB6BAgyECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=web+development&stick=H4sIAAAAAAAAAOMwVOLUz9U3MCpPqbT4xciwgYXhFQs3F1gsLTnDoOAVCxcXB4hnaFhs8IqFl4tbP13f0MgoIzmvoBgumW6SXgTXZ2hZmBQP54FNhiu0MEtJg3OMci3N4OqS8oyKSxC6DItT0hex8penJimkpJal5uQX5Kbmldxik2RYqnybv7UnZLFSTRdDBmOW40fpzpOf5h_fu4hDLCA1vyAnVSExpzhfoTg1sSg5QyEtv2gFByMAb5MIe-cAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Latest digital marketing news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+digital+marketing+news+today&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Digital marketing news this week",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Digital+marketing+news+this+week&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Digital+marketing+news+this+week"
+    },
+    {
+      "block_position": 1,
+      "query": "Trending marketing news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Trending+marketing+news+today&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Trending+marketing+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Digital marketing news and trends",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Digital+marketing+news+and+trends&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Digital+marketing+news+and+trends"
+    },
+    {
+      "block_position": 1,
+      "query": "Digital marketing news 2025",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Digital+marketing+news+2025&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Digital+marketing+news+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Brand marketing news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Brand+marketing+news&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Brand+marketing+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Social media marketing news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Social+media+marketing+news&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Social+media+marketing+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Digital marketing news websites",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Digital+marketing+news+websites&sa=X&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Digital+marketing+news+websites"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=10&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8NMDegQIBxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=10&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAE",
+      "3": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=20&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAG",
+      "4": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=30&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAI",
+      "5": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=40&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAK",
+      "6": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=50&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAM",
+      "7": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=60&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAO",
+      "8": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=70&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAQ",
+      "9": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=80&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAS",
+      "10": "https://www.google.com/search?q=Latest+digital+marketing+news&sca_esv=5b6dfac1f9c325dc&ei=YNWMaZuRGuy1qtsPkpH1sAg&start=90&sa=N&sstk=Af77f_dSePsvxwz76iJJmUF6VZVu11HrromLwQ1TR7aYZf7CtNlqXyq4tAtn-Ql3nx0qZ-Ni6gmNWmfLXg2g4fKsu4MB-h3H9Rp5Hg&ved=2ahUKEwibwfqWk9KSAxXsmmoFHZJIHYYQ8tMDegQIBxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+digital+marketing+news&start=90"
+    }
+  }
+}

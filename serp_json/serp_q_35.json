@@ -1,0 +1,1373 @@
+{
+  "search_metadata": {
+    "id": "698cd3d119c5f68b62e53502",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/RhoLNtrFkBJys9bmuxaR3A/698cd3d119c5f68b62e53502.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/RhoLNtrFkBJys9bmuxaR3A/698cd3d119c5f68b62e53502.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:05 UTC",
+    "processed_at": "2026-02-11 19:09:05 UTC",
+    "google_url": "https://www.google.com/search?q=Official+page+for+Dyson+V15&oq=Official+page+for+Dyson+V15&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/RhoLNtrFkBJys9bmuxaR3A/698cd3d119c5f68b62e53502.html",
+    "total_time_taken": 9.89
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official page for Dyson V15",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official page for Dyson V15",
+    "total_results": 721000,
+    "time_taken_displayed": 0.44,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQundKgTsFVUeBCgWIX3WJU9vr8GdeNiS34o3mYtHzrDCHT4UJq5gF7kXWRWZBAefQssqfLqvN3LGq9QiYTCyd5IJLGs5KCXQo_3bkY9eE5xfEGKGGA487_",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRiMCrw6g0Rz3iHIplB3PnJpeszXNUsTmQAijeDQIG3gLZaUHirMa_fKwriWT5yprVuFtsB4iTsRjohR_ulY8_YO46TgtNl",
+      "source": "Dyson Official",
+      "title": "Dyson V15 Detect Absolute Cordless Vacuum",
+      "rating": 4.6,
+      "reviews": 26000,
+      "price": "$849.99",
+      "extracted_price": 849.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTY5NzE2MTk1MDA0MTg4OTY0OTAiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIzMjM2MTU1MjQyMzc4NTQ2NzU1IiwiaW1hZ2VEb2NpZCI6IjEyMzk2MjE1MTY4NTM2MTI1MzQzIiwicmRzIjoiUENfMzE3OTU5MTA3NDI3NjIzODE1MnxQUk9EX1BDXzMxNzk1OTEwNzQyNzYyMzgxNTIiLCJxdWVyeSI6Ik9mZmljaWFsK3BhZ2UrZm9yK0R5c29uK1YxNSIsImdwY2lkIjoiMzE3OTU5MTA3NDI3NjIzODE1MiIsIm1pZCI6IjU3NjQ2Mjg1Mjk0ODYyNjM0NiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTY5NzE2MTk1MDA0MTg4OTY0OTAiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIzMjM2MTU1MjQyMzc4NTQ2NzU1IiwiaW1hZ2VEb2NpZCI6IjEyMzk2MjE1MTY4NTM2MTI1MzQzIiwicmRzIjoiUENfMzE3OTU5MTA3NDI3NjIzODE1MnxQUk9EX1BDXzMxNzk1OTEwNzQyNzYyMzgxNTIiLCJxdWVyeSI6Ik9mZmljaWFsK3BhZ2UrZm9yK0R5c29uK1YxNSIsImdwY2lkIjoiMzE3OTU5MTA3NDI3NjIzODE1MiIsIm1pZCI6IjU3NjQ2Mjg1Mjk0ODYyNjM0NiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRPPFbQXn0ZdewcXoDlHR6Qr48r0SDw5nCo8N0I-u8LOPIcG0YCwu9CAnihPBk-fOr3FONKp_F8STJ_uggOx2FG8WERHC0lJvj5rNohoViA",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRiMCrw6g0Rz3iHIplB3PnJpeszXNUsTmQAijeDQIG3gLZaUHirMa_fKwriWT5yprVuFtsB4iTsRjohR_ulY8_YO46TgtNl",
+      "source": "Dyson Official",
+      "title": "Dyson V15 Detect Cordless Vacuum",
+      "rating": 4.5,
+      "reviews": 24000,
+      "price": "$849.99",
+      "extracted_price": 849.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTU2MDA2NjU2MjI3NjQzNjkwMSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM4NTAwOTU0NjI5NzQ3MDA1MjIiLCJpbWFnZURvY2lkIjoiMTQ2NzU3MTExNzAyNzI4MDI5MTciLCJyZHMiOiJQQ180Mjg4NDI4MDU3MjA2NzgyMDU5fFBST0RfUENfNDI4ODQyODA1NzIwNjc4MjA1OSIsInF1ZXJ5IjoiT2ZmaWNpYWwrcGFnZStmb3IrRHlzb24rVjE1IiwiZ3BjaWQiOiI0Mjg4NDI4MDU3MjA2NzgyMDU5IiwibWlkIjoiNTc2NDYyODA4MzAxNDI3MDQzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTU2MDA2NjU2MjI3NjQzNjkwMSIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjM4NTAwOTU0NjI5NzQ3MDA1MjIiLCJpbWFnZURvY2lkIjoiMTQ2NzU3MTExNzAyNzI4MDI5MTciLCJyZHMiOiJQQ180Mjg4NDI4MDU3MjA2NzgyMDU5fFBST0RfUENfNDI4ODQyODA1NzIwNjc4MjA1OSIsInF1ZXJ5IjoiT2ZmaWNpYWwrcGFnZStmb3IrRHlzb24rVjE1IiwiZ3BjaWQiOiI0Mjg4NDI4MDU3MjA2NzgyMDU5IiwibWlkIjoiNTc2NDYyODA4MzAxNDI3MDQzIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRK5tffiysS-EOEsEG7nyseEYVWP-pNyPduShxtpwgI7eNJwdL6LumJtVQVneQ0dsROtcwsF3lvPa7YSDRd4n3HU4TBq8jqwn2LeYowrSSe2RLS_nvskP3j",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRiMCrw6g0Rz3iHIplB3PnJpeszXNUsTmQAijeDQIG3gLZaUHirMa_fKwriWT5yprVuFtsB4iTsRjohR_ulY8_YO46TgtNl",
+      "source": "Dyson Official",
+      "title": "Dyson V15s Detect Submarine Cordless Vacuum",
+      "rating": 4.3,
+      "reviews": 7700,
+      "price": "$1,049.99",
+      "extracted_price": 1049.99,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzIzMzI4OTIxMDAwODQ1MTI4NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjYyNDA1MDk4MDk4MDcwMzk0NTAiLCJpbWFnZURvY2lkIjoiMTAyNTI1NjIzODUwMjA5MTM3OTMiLCJyZHMiOiJQQ18xMjUyNDk3ODE5Mzk4MjU1NzYzNXxQUk9EX1BDXzEyNTI0OTc4MTkzOTgyNTU3NjM1IiwicXVlcnkiOiJPZmZpY2lhbCtwYWdlK2ZvcitEeXNvbitWMTUiLCJncGNpZCI6IjEyNTI0OTc4MTkzOTgyNTU3NjM1IiwibWlkIjoiNTc2NDYyNzU4NDM3MTc4NzExIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNzIzMzI4OTIxMDAwODQ1MTI4NiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjYyNDA1MDk4MDk4MDcwMzk0NTAiLCJpbWFnZURvY2lkIjoiMTAyNTI1NjIzODUwMjA5MTM3OTMiLCJyZHMiOiJQQ18xMjUyNDk3ODE5Mzk4MjU1NzYzNXxQUk9EX1BDXzEyNTI0OTc4MTkzOTgyNTU3NjM1IiwicXVlcnkiOiJPZmZpY2lhbCtwYWdlK2ZvcitEeXNvbitWMTUiLCJncGNpZCI6IjEyNTI0OTc4MTkzOTgyNTU3NjM1IiwibWlkIjoiNTc2NDYyNzU4NDM3MTc4NzExIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRXKxloVt80CuRn1hcAdkxXPkmjcUTr-7TrGzPGU3hCSxJ8IQwq6JGb7hWFK75bv48u9iFEADNCM8cKnK098fGl-pgjHaJ3iyzst2hbilFbN1CVusUx-SJ4",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRJLrYt8ApvztGsW8TSy6-5HL7LwDNwH2emYmRabMUepMDXWE3LqD_Jltucg6NfE5z5MV57q9G1n_VVMyiUtZCVGXOuFlVA6g",
+      "source": "Best Buy",
+      "title": "Dyson V15 Detect Extra Cordless Vacuum 448709-01",
+      "rating": 4.7,
+      "reviews": 4600,
+      "price": "$649.99",
+      "extracted_price": 649.99,
+      "original_price": "$850",
+      "extracted_original_price": 850,
+      "delivery": "Free delivery by Fri",
+      "extensions": [
+        "23% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTIwNTA2ODQ0ODgxNzYxNTMzOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEzODk5NjMxODYyMzU3NzE1NDYwIiwiaW1hZ2VEb2NpZCI6IjEyNzQ0NTE2NzkzNDk5Mjk1MjU0IiwicmRzIjoiUENfNDExNDE5MzkxOTg4MjI5MTAxOXxQUk9EX1BDXzQxMTQxOTM5MTk4ODIyOTEwMTkiLCJxdWVyeSI6Ik9mZmljaWFsK3BhZ2UrZm9yK0R5c29uK1YxNSIsImdwY2lkIjoiNDExNDE5MzkxOTg4MjI5MTAxOSIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiNTIwNTA2ODQ0ODgxNzYxNTMzOCIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjEzODk5NjMxODYyMzU3NzE1NDYwIiwiaW1hZ2VEb2NpZCI6IjEyNzQ0NTE2NzkzNDk5Mjk1MjU0IiwicmRzIjoiUENfNDExNDE5MzkxOTg4MjI5MTAxOXxQUk9EX1BDXzQxMTQxOTM5MTk4ODIyOTEwMTkiLCJxdWVyeSI6Ik9mZmljaWFsK3BhZ2UrZm9yK0R5c29uK1YxNSIsImdwY2lkIjoiNDExNDE5MzkxOTg4MjI5MTAxOSIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ65foJGV8N36ANpCw8rzlTuk17wpYuuKaKMUeuAtVjTiQos8ivFV7-ALW6PaRf7CIB2dGQsj064u6BtEmXFhQxU9kOqCj5-YlkfH7zJfPCTsL2y0Vhzy1ZEw",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTwZM8gkHZZS875g93hB_nwZ9cTkB3GuYMVY900gHE8FcUd3ZPIMyHawcUz9KKosF70FGEKN6tlKrX7R0rzcEYfn17SZuKA",
+      "source": "Verdi.com",
+      "title": "Dyson V15 Detect Pro Cordless Vacuum Cleaner",
+      "rating": 3.9,
+      "reviews": 342,
+      "price": "$599.99",
+      "extracted_price": 599.99,
+      "original_price": "$650",
+      "extracted_original_price": 650,
+      "delivery": "Free delivery",
+      "extensions": [
+        "7% OFF"
+      ],
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA0NDMzMDgxNTk4NzkzNDQxNzYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI5MTM5MzY2NjMyMTcyMTUwMzg0IiwiaW1hZ2VEb2NpZCI6IjQ1NjY3OTY3NjY3OTcxODQwNDciLCJyZHMiOiJQQ18xNzc1ODA2NjUzODY4ODQ1MTkwMXxQUk9EX1BDXzE3NzU4MDY2NTM4Njg4NDUxOTAxIiwicXVlcnkiOiJPZmZpY2lhbCtwYWdlK2ZvcitEeXNvbitWMTUiLCJncGNpZCI6IjE3NzU4MDY2NTM4Njg4NDUxOTAxIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiIiwiY2F0YWxvZ2lkIjoiMTA0NDMzMDgxNTk4NzkzNDQxNzYiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiI5MTM5MzY2NjMyMTcyMTUwMzg0IiwiaW1hZ2VEb2NpZCI6IjQ1NjY3OTY3NjY3OTcxODQwNDciLCJyZHMiOiJQQ18xNzc1ODA2NjUzODY4ODQ1MTkwMXxQUk9EX1BDXzE3NzU4MDY2NTM4Njg4NDUxOTAxIiwicXVlcnkiOiJPZmZpY2lhbCtwYWdlK2ZvcitEeXNvbitWMTUiLCJncGNpZCI6IjE3NzU4MDY2NTM4Njg4NDUxOTAxIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSZEdXMPoJy8b3U56ymaRd0Fm0P5kIsIygzrma_ynNz1NhaSfSy-7QggCydJlScI99pzXCGXLFZU-BlZ9afoEAcbIfnr-MkJQ",
+      "source_logo": "https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn%3AANd9GcREmkRUzA4FrIry6NT9CScnNLP4bLJsYLSTWQijG-3PVRNeJgLWpXHZu0i26gt8vFMtLipU1EfEcwMsTka71NLErg",
+      "source": "i4al.com",
+      "title": "Dyson V15 Detect Absolute",
+      "price": "$484.00",
+      "extracted_price": 484.0,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiNjk5MzU3NTExMzYzMTY4MjEyMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5OTM1NzUxMTM2MzE2ODIxMjAiLCJpbWFnZURvY2lkIjoiNjQxMTY4Njc0MDg1MzQwMTI2NSIsInJkcyI6IiIsInF1ZXJ5IjoiT2ZmaWNpYWwrcGFnZStmb3IrRHlzb24rVjE1IiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0=",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiNjk5MzU3NTExMzYzMTY4MjEyMCIsImNhdGFsb2dpZCI6IiIsImhlYWRsaW5lT2ZmZXJEb2NpZCI6IjY5OTM1NzUxMTM2MzE2ODIxMjAiLCJpbWFnZURvY2lkIjoiNjQxMTY4Njc0MDg1MzQwMTI2NSIsInJkcyI6IiIsInF1ZXJ5IjoiT2ZmaWNpYWwrcGFnZStmb3IrRHlzb24rVjE1IiwiZ3BjaWQiOiIiLCJtaWQiOiIiLCJwdnQiOiJoZyIsInV1bGUiOm51bGwsImdsIjpudWxsLCJobCI6bnVsbH0%3D"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR7l6Iau9mdP76Bw5YqV6BoCJy6k_SX0LUTXAWu_Nk_uDNTqHmHThpRZYvIYyDbFePEz_fvlBnF4eJ5RlqSrhZXZNhlPPfrbGeAXSnDyn89uLxWzRarMWfM",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQhC_fn2wAjQ4Mgsth-tNkqrU4FMCA4W3esWARJ9jFoJJJebQYHNIuLlx_H0nJTl_9tfgMiwFrKZNUfyY5LCBHmldrhMLQ",
+      "source": "McGrocer",
+      "title": "Dyson V15 Detect Absolute Cordless Vacuum Cleaner, Yellow/Nickel",
+      "price": "$1,062.89",
+      "extracted_price": 1062.89,
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiMTA1NzgzNjQwNTUyNzI5MjY3ODAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDU3ODM2NDA1NTI3MjkyNjc4MCIsImltYWdlRG9jaWQiOiI1MTYzMzE4NjAxMTIzNzgwMDMiLCJyZHMiOiIiLCJxdWVyeSI6Ik9mZmljaWFsK3BhZ2UrZm9yK0R5c29uK1YxNSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiMTA1NzgzNjQwNTUyNzI5MjY3ODAiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxMDU3ODM2NDA1NTI3MjkyNjc4MCIsImltYWdlRG9jaWQiOiI1MTYzMzE4NjAxMTIzNzgwMDMiLCJyZHMiOiIiLCJxdWVyeSI6Ik9mZmljaWFsK3BhZ2UrZm9yK0R5c29uK1YxNSIsImdwY2lkIjoiIiwibWlkIjoiIiwicHZ0IjoiaGciLCJ1dWxlIjpudWxsLCJnbCI6bnVsbCwiaGwiOm51bGx9"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQlm0sC7b4QN2_N8_T1ykBCwhQP9FEmxbHblCBPhHsvWm00TQ4RLXd36ozhkn0gEUHiCxAK3PMvfpHTDqV-yHWxV4QGcdgyxDkU1LqnNjD5aR_G59rZHrDmqg",
+      "source_logo": "https://encrypted-tbn2.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQhC_fn2wAjQ4Mgsth-tNkqrU4FMCA4W3esWARJ9jFoJJJebQYHNIuLlx_H0nJTl_9tfgMiwFrKZNUfyY5LCBHmldrhMLQ",
+      "source": "McGrocer",
+      "title": "Dyson V15 Detect Total Clean Cordless Vacuum Cleaner, Nickel/Black",
+      "price": "$1,144.78",
+      "extracted_price": 1144.78,
+      "immersive_product_page_token": "eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiMTYzMTQ1MjI0MTM5MTA0ODgwNjMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjMxNDUyMjQxMzkxMDQ4ODA2MyIsImltYWdlRG9jaWQiOiI4MDM1MzcyNDgwNDA4MTczNTM0IiwicmRzIjoiIiwicXVlcnkiOiJPZmZpY2lhbCtwYWdlK2ZvcitEeXNvbitWMTUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ==",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=eyJlaSI6IjJkT01hWnJvTzZhc210a1AtNm1YMEF3IiwicHJvZHVjdGlkIjoiMTYzMTQ1MjI0MTM5MTA0ODgwNjMiLCJjYXRhbG9naWQiOiIiLCJoZWFkbGluZU9mZmVyRG9jaWQiOiIxNjMxNDUyMjQxMzkxMDQ4ODA2MyIsImltYWdlRG9jaWQiOiI4MDM1MzcyNDgwNDA4MTczNTM0IiwicmRzIjoiIiwicXVlcnkiOiJPZmZpY2lhbCtwYWdlK2ZvcitEeXNvbitWMTUiLCJncGNpZCI6IiIsIm1pZCI6IiIsInB2dCI6ImhnIiwidXVsZSI6bnVsbCwiZ2wiOm51bGwsImhsIjpudWxsfQ%3D%3D"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is Dyson coming out with a new vacuum in 2025?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Dyson launched several new vacuums and cleaning innovations in 2025, including the powerful Dyson V16 Piston Animal with intelligent floor sensing and a self-emptying bin feature (CleanCompaktor™), the ultra-slim PencilVac, and new robotic cleaners, with global rollouts expanding into 2026. These releases focus on smaller but more powerful motors, anti-tangle technology, and advanced AI for automatic cleaning adjustments.",
+          "snippet_links": [
+            {
+              "text": "Dyson V16 Piston Animal",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V16+Piston+Animal&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUIwQEQAg"
+            },
+            {
+              "text": "PencilVac",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PencilVac&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUIwQEQAw"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, Dyson launched several new vacuums and cleaning innovations in 2025"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Dyson 2025 Vacuum Innovations:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Dyson V16 Piston Animal:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V16+Piston+Animal&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUIlQEQAQ",
+              "snippet": "Features include the CleanCompaktor™ bin (compresses dust for up to 30 days) and the All Floor Cones™ cleaner head, which ejects tangled hair.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "Dyson PencilVac:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+PencilVac&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUIqAEQAQ",
+              "snippet": "The world's slimmest vacuum (38mm), using a new Hyperdymium™ motor and conical Fluffycones™ for powerful suction and anti-tangle performance.",
+              "reference_indexes": [
+                0,
+                1,
+                8
+              ]
+            },
+            {
+              "title": "AI & Automation:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+%26+Automation&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUI7AEQAw",
+              "snippet": "New robotic vacuums and smart features were introduced, focusing on self-learning and adapting to home environments.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Wet & Dry Cleaning:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Wet+%26+Dry+Cleaning&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUIigIQAw",
+              "snippet": "The V16 also came in a Submarine™ version for wet and dry floor care.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Availability:",
+          "reference_indexes": [
+            3,
+            7
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Many of these products, like the V16 and PencilVac, were released in markets like Korea and Europe in mid-to-late 2025, with official US launches extending into early 2026."
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnkKFECKb_4mGg4um3vK-PuBXg29kjm7fX3ckFFS_VyA&s",
+      "references": [
+        {
+          "title": "Dyson. Unveiled. Change. Again.",
+          "link": "https://www.dyson.com/events/unveiled-2025",
+          "snippet": "Frequently asked questions * What is Dyson Unveiled? What is Dyson Unveiled? Dyson Unveiled celebrates the launch of our latest i...",
+          "source": "Dyson",
+          "index": 0
+        },
+        {
+          "title": "Introducing the slimmest vacuum cleaner – the 38mm Dyson PencilVac",
+          "link": "https://www.dyson.com/discover/innovation/new-machines/pencilvac-launch#:~:text=Published:%2021%20May%202025,as%20small%20as%200.3%20microns2",
+          "snippet": "May 21, 2025 — Published: 21 May 2025. The Dyson PencilVac in brief: The slimmest vacuum cleaner in the world at 38mm in diameter. Th...",
+          "source": "Dyson",
+          "index": 1
+        },
+        {
+          "title": "Introducing the Dyson V16 Piston Animal cordless vacuum",
+          "link": "https://www.dyson.com/discover/innovation/new-machines/v16-piston-animal-cordless-vacuum#:~:text=CleanCompaktor%E2%84%A2%20bin%20compresses%20dust,lives%2C%20without%20compromising%20on%20performance.",
+          "snippet": "Sep 4, 2025 — CleanCompaktor™ bin compresses dust and debris to hold up to 30 days of dust, with a new hygienic wipe-clean bin emptyi...",
+          "source": "Dyson",
+          "index": 2
+        },
+        {
+          "title": "Is this the future? Dyson PencilVac [review]",
+          "link": "https://www.youtube.com/watch?t=17&v=rYE6O_cLgew",
+          "snippet": "Jul 31, 2025 — yes it is and it sounds crazy. but why and how. and aren't there any downsides to it how is the suction. power. here i...",
+          "source": "YouTube · ORBIT",
+          "index": 3
+        },
+        {
+          "title": "James Dyson unveils Dyson’s latest problem-solving products in Berlin",
+          "link": "https://www.dyson.com/discover/news/latest/james-dyson-unveils-problem-solving-products-in-berlin#:~:text=Published:%204%20September%202025,for%20smart%20control%20and%20maintenance.",
+          "snippet": "Sep 4, 2025 — Published: 4 September 2025 The Dyson Unveiled event in brief: James Dyson unveiled 11 new and upgraded products in Ber...",
+          "source": "Dyson",
+          "index": 4
+        },
+        {
+          "title": "Dyson launches suite of new Dyson technology for healthier homes",
+          "link": "https://www.dyson.com/discover/innovation/new-machines/dyson-launches-healthier-homes-tech#:~:text=Our%20engineers%20have%2C%20and%20continue,and%20where%20you%20need%20it.&text=In%20the%20last%20year%2C%20there,the%20task%20at%20hand%2C%20properly.",
+          "snippet": "Our engineers have, and continue, to employ these technologies to reduce the cognitive burden on our owners, saving time, energy a...",
+          "source": "Dyson",
+          "index": 5
+        },
+        {
+          "title": "Dyson Unveils New Vacuums, Robotics, and Purifiers in Berlin",
+          "link": "https://vacuumwars.com/dyson-unveiled-2025/#:~:text=At%20a%20special%20Dyson%20Unveiled,systems%2C%20and%20expanded%20app%20connectivity.",
+          "snippet": "7 days ago — At a special Dyson Unveiled event in Berlin timed with IFA 2025, James Dyson revealed 11 new and upgraded products. The ...",
+          "source": "Vacuum Wars",
+          "index": 6
+        },
+        {
+          "title": "New Dyson Products for 2026: Vacuums, Robots, and More",
+          "link": "https://vacuumwars.com/dyson-2026-lineup/#:~:text=Dyson%20Self%2DEmpty%20Dock,its%20bin%20into%20the%20station.&text=The%20V16%20Piston%20Animal%20launched,be%20in%20the%20$900+%20range.",
+          "snippet": "Dec 22, 2025 — Dyson Self-Empty Dock Another major Dyson vacuum news is that the manufacturer plans to release a self-empty docking s...",
+          "source": "Vacuum Wars",
+          "index": 7
+        },
+        {
+          "title": "Dyson PencilVac: The Slimmest Vacuum Ever (Coming in 2026!)",
+          "link": "https://www.apartmenttherapy.com/dyson-pencilvac-announcement-37487558#:~:text=But%20it's%20still%20a%20super,live%20in%20a%20smaller%20space.",
+          "snippet": "May 31, 2025 — But it's still a super powerful vacuum cleaner in spite of its size. It spins at 140,000 revolutions per minute (RPM)",
+          "source": "Apartment Therapy",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiSXMgRHlzb24gY29taW5nIG91dCB3aXRoIGEgbmV3IHZhY3V1bSBpbiAyMDI1PyIsImxrIjoiR2kxcGN5QmtlWE52YmlCamIyMXBibWNnYjNWMElIZHBkR2dnWVNCdVpYY2dkbUZqZFhWdElHbHVJREl3TWpVIiwiYnMiOiJjNDJQdXc3Q0lCaUY0X3BQYnRiR212OEZ2SlNFbWNRNDZPcWdNMVlVWWd1bVFFbWZ5TmNVYjNYbzRueS1MLWNjNEREZldseTMxbWdzVEtYMEJZMTNHSlNUeUZHTGdBMHZ2SzlRYVNSTFFobFpwRE5sOGZTM0FTdklOaWFnTTJodnhrWG16S19pVTduUEtVdnVPekpOSjdMUHZFdWFuQUtGNUNCVklYOGF4aEZIWVIwajQzUVVYbG1IZnpOZ2tIWHZuazR0ZUZtMkdFd2R4NnJveHQ3dVROTUhob01IIiwiaWQiOiJmY18yZE9NYVpyb082YXNtdGtQLTZtWDBBd18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiSXMgRHlzb24gY29taW5nIG91dCB3aXRoIGEgbmV3IHZhY3V1bSBpbiAyMDI1PyIsImxrIjoiR2kxcGN5QmtlWE52YmlCamIyMXBibWNnYjNWMElIZHBkR2dnWVNCdVpYY2dkbUZqZFhWdElHbHVJREl3TWpVIiwiYnMiOiJjNDJQdXc3Q0lCaUY0X3BQYnRiR212OEZ2SlNFbWNRNDZPcWdNMVlVWWd1bVFFbWZ5TmNVYjNYbzRueS1MLWNjNEREZldseTMxbWdzVEtYMEJZMTNHSlNUeUZHTGdBMHZ2SzlRYVNSTFFobFpwRE5sOGZTM0FTdklOaWFnTTJodnhrWG16S19pVTduUEtVdnVPekpOSjdMUHZFdWFuQUtGNUNCVklYOGF4aEZIWVIwajQzUVVYbG1IZnpOZ2tIWHZuazR0ZUZtMkdFd2R4NnJveHQ3dVROTUhob01IIiwiaWQiOiJmY18yZE9NYVpyb082YXNtdGtQLTZtWDBBd18xIn0%3D"
+    },
+    {
+      "question": "How to spot a fake Dyson V15?",
+      "type": "featured_snippet",
+      "title": "Fake Dyson examples",
+      "date": "Oct 13, 2025",
+      "link": "https://www.reddit.com/r/dyson/comments/1o5mt08/fake_dyson_examples/",
+      "list": [
+        "Packaging cuts visuals too early.",
+        "Warning label is usually something less professional looking.",
+        "The serial no.",
+        "Heat markets for red & blue are not perfectly round and look like marked with colour markers."
+      ],
+      "displayed_link": "https://www.reddit.com › dyson › comments › fake_dys...",
+      "source_logo": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/2wXbyv_59kiMgaoMNcx0nOR9rOyb-uag09ADCh64-PM.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiSG93IHRvIHNwb3QgYSBmYWtlIER5c29uIFYxNT8iLCJsayI6IkdoeG9iM2NnZEc4Z2MzQnZkQ0JoSUdaaGEyVWdaSGx6YjI0Z2RqRTEiLCJicyI6ImM0MlB1dzdDSUJpRjRfcFBidGJHbXY4RnZKU0VtY1E0Nk9xZ00xWVVZZ3VtUUVtZnlOY1ViM1hvNG55LUwtY2M0RERmV2x5MzFtZ3NUS1gwQlkxM0dKU1R5RkdMZ0EwdnZLOVFhU1JMUWhsWnBETmw4ZlMzQVN2SU5pYWdNMmh2eGtYbXpLX2lVN25QS1V2dU96Sk5KN0xQdkV1YW5BS0Y1Q0JWSVg4YXhoRkhZUjBqNDNRVVhsbUhmek5na0hYdm5rNHRlRm0yR0V3ZHg2cm94dDd1VE5NSGhvTUgiLCJpZCI6ImZjXzJkT01hWnJvTzZhc210a1AtNm1YMEF3XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiSG93IHRvIHNwb3QgYSBmYWtlIER5c29uIFYxNT8iLCJsayI6IkdoeG9iM2NnZEc4Z2MzQnZkQ0JoSUdaaGEyVWdaSGx6YjI0Z2RqRTEiLCJicyI6ImM0MlB1dzdDSUJpRjRfcFBidGJHbXY4RnZKU0VtY1E0Nk9xZ00xWVVZZ3VtUUVtZnlOY1ViM1hvNG55LUwtY2M0RERmV2x5MzFtZ3NUS1gwQlkxM0dKU1R5RkdMZ0EwdnZLOVFhU1JMUWhsWnBETmw4ZlMzQVN2SU5pYWdNMmh2eGtYbXpLX2lVN25QS1V2dU96Sk5KN0xQdkV1YW5BS0Y1Q0JWSVg4YXhoRkhZUjBqNDNRVVhsbUhmek5na0hYdm5rNHRlRm0yR0V3ZHg2cm94dDd1VE5NSGhvTUgiLCJpZCI6ImZjXzJkT01hWnJvTzZhc210a1AtNm1YMEF3XzEifQ%3D%3D"
+    },
+    {
+      "question": "Which Dyson V15 is best?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The best Dyson V15 is the Dyson V15 Detect itself, considered a top-tier cordless vacuum for its powerful suction (230AW), long battery life (up to 60 mins), and smart features like the laser fluffy head for hard floors and dust sensing technology for auto-adjusting power, making it excellent for mixed flooring and deep cleaning, though newer, more powerful (and pricier) options like the Gen5 Detect exist for those wanting the absolute most power.",
+          "snippet_links": [
+            {
+              "text": "Dyson V15 Detect",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Detect&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUIoQEQAQ"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a detailed review of the Dyson V15 Detect:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=QQZBw47cD5w&t=333",
+            "thumbnail": "https://i.ytimg.com/vi/QQZBw47cD5w/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lwfy__SDhc6wACGl7W1yfd2VjoUw",
+            "source": "Consumer Analysis",
+            "date": "Feb 9, 2024"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Strengths of the Dyson V15 Detect:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Superior Cleaning:",
+              "snippet": "Excellent pickup on both hard floors (with the Laser Slim Fluffy head) and carpets, deep cleaning effectively.",
+              "reference_indexes": [
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Smart Features:",
+              "snippet": "An LCD screen shows particle count, and an onboard sensor automatically adjusts suction power for optimal cleaning and battery life.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Laser Dust Detection:",
+              "snippet": "The Fluffy Optic head reveals microscopic dust on hard floors, making it easier to spot unseen dirt.",
+              "reference_indexes": [
+                2,
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Strong Performance:",
+              "snippet": "Delivers high suction (230AW) and extended runtime, often outperforming older Dyson models.",
+              "reference_indexes": [
+                1,
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Anti-Tangle Tech:",
+              "snippet": "Includes tools with conical brush rolls and polycarbonate teeth to prevent hair from wrapping.",
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this comparison to see the Dyson V15 Detect in action against other models:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=Nyz41a6TpXQ&t=310",
+            "thumbnail": "https://i.ytimg.com/vi/Nyz41a6TpXQ/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mu1fFJCC_XUfEx6SrSLlegKMGvtQ",
+            "source": "Cordless Vacuum Guide",
+            "date": "Jan 24, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who is it for?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Best Value for High Performance:",
+              "snippet": "Offers a great balance of power, features, and price, making it a strong contender.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            },
+            {
+              "title": "Hard Floor & Carpet Homes:",
+              "snippet": "Ideal for households with both surface types due to its versatile cleaning heads.",
+              "reference_indexes": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Considerations:",
+          "reference_indexes": [
+            0,
+            3,
+            7
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Gen5 Detect:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Gen5+Detect&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUImQIQAQ",
+              "snippet": "The newer Gen5 Detect offers even more power and filtration but is heavier and more expensive; the V15 remains a fantastic value for most users."
+            },
+            {
+              "title": "Trigger vs. Button:",
+              "snippet": "The V15 uses a trigger you must hold, while the Gen5 has a simple on/off button."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In summary, the Dyson V15 Detect is widely praised as one of the best cordless vacuums available, delivering exceptional cleaning power and smart features that justify its premium status.",
+          "reference_indexes": [
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "I Tested Every DYSON Vacuum So You Don't Have To (2026 Review)",
+          "link": "https://www.youtube.com/watch?t=246&v=YPjzCwgDNSc",
+          "snippet": "Nov 5, 2025 — size all three of them will come with a 0.76 L bin if you're talking about overall battery life your Dyson. V15. will c...",
+          "source": "YouTube · The French Glow",
+          "index": 0
+        },
+        {
+          "title": "Which Dyson Vacuum is the BEST Value - Don't Overpay!",
+          "link": "https://www.youtube.com/watch?t=65&v=yrq-4Htw9g0",
+          "snippet": "Nov 17, 2024 — V10 is going to be 5.9 lb the V11 is going to be 6.7 lb the Digital Slim is going to be 4.4 lb so much lighter than th...",
+          "source": "YouTube · The French Glow",
+          "index": 1
+        },
+        {
+          "title": "Dyson V15 Detect REVIEW - WOW",
+          "link": "https://www.youtube.com/watch?v=7B3pfS6fqHo",
+          "snippet": "Apr 2, 2021 — hey everybody welcome to Vacuum Wars. this week I've been testing the brand new Dyson V-15 Detect cordless vacuum there...",
+          "source": "YouTube · Vacuum Wars",
+          "index": 2
+        },
+        {
+          "title": "Dyson V15 Detect vs Gen5detect Vacuum Comparison",
+          "link": "https://www.youtube.com/watch?v=R6vXFDW9QuA",
+          "snippet": "May 25, 2025 — so in this video I wanted to do a comparison of the Dyson V15. and the Dyson Gen 5 Detect. basically if you're in the ...",
+          "source": "YouTube · Unsharpen",
+          "index": 3
+        },
+        {
+          "title": "Best Dyson Vacuum Cleaners of 2026: I Tested the Best-Known ... - CNET",
+          "link": "https://www.cnet.com/home/kitchen-and-household/best-dyson-vacuum-cleaners/",
+          "snippet": "Oct 24, 2025 — Dyson V15 Detect * Gets 97% sand pickup from hardwood floor. * Did great at carpet with 95% low-pile pickup and 88% m...",
+          "source": "CNET",
+          "index": 4
+        },
+        {
+          "title": "Dyson V15 Detect Review - 12+ Tests and Analysis",
+          "link": "https://www.youtube.com/watch?t=419&v=QQZBw47cD5w",
+          "snippet": "Feb 9, 2024 — now have a power switch that you only have to press once to power the vacuum on. and keep it powered on moving on to ge...",
+          "source": "YouTube · Consumer Analysis",
+          "index": 5
+        },
+        {
+          "title": "Dyson V15 Detect Vacuum Review - RTINGS.com",
+          "link": "https://www.rtings.com/vacuum/reviews/dyson/v15-detect#:~:text=The%20Dyson%20V15%20Detect%20is,brush%20for%20furniture%20or%20cars.",
+          "snippet": "The Dyson V15 Detect is a premium cordless stick/handheld vacuum. The V15 features a powerful motor that generates up to 230AW of ...",
+          "source": "RTINGS.com",
+          "index": 6
+        },
+        {
+          "title": "Dyson Gen5 Detect vs V15: The Dusti Repair Technician's Verdict",
+          "link": "https://www.dusti.au/blog/dyson-gen5-detect-vs-v15-the-dusti-repair-technicians-verdict#:~:text=If%20you're%20someone%20who,Detect%20remains%20a%20top%20performer.",
+          "snippet": "Aug 4, 2025 — If you're someone who values bleeding-edge features and the best filtration available, the Dyson Gen5 Detect is a fanta...",
+          "source": "Dusti.au",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiV2hpY2ggRHlzb24gVjE1IGlzIGJlc3Q/IiwibGsiOiJHaGQzYUdsamFDQmtlWE52YmlCMk1UVWdhWE1nWW1WemRBIiwiYnMiOiJjNDJQdXc3Q0lCaUY0X3BQYnRiR212OEZ2SlNFbWNRNDZPcWdNMVlVWWd1bVFFbWZ5TmNVYjNYbzRueS1MLWNjNEREZldseTMxbWdzVEtYMEJZMTNHSlNUeUZHTGdBMHZ2SzlRYVNSTFFobFpwRE5sOGZTM0FTdklOaWFnTTJodnhrWG16S19pVTduUEtVdnVPekpOSjdMUHZFdWFuQUtGNUNCVklYOGF4aEZIWVIwajQzUVVYbG1IZnpOZ2tIWHZuazR0ZUZtMkdFd2R4NnJveHQ3dVROTUhob01IIiwiaWQiOiJmY18yZE9NYVpyb082YXNtdGtQLTZtWDBBd18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiV2hpY2ggRHlzb24gVjE1IGlzIGJlc3Q%2FIiwibGsiOiJHaGQzYUdsamFDQmtlWE52YmlCMk1UVWdhWE1nWW1WemRBIiwiYnMiOiJjNDJQdXc3Q0lCaUY0X3BQYnRiR212OEZ2SlNFbWNRNDZPcWdNMVlVWWd1bVFFbWZ5TmNVYjNYbzRueS1MLWNjNEREZldseTMxbWdzVEtYMEJZMTNHSlNUeUZHTGdBMHZ2SzlRYVNSTFFobFpwRE5sOGZTM0FTdklOaWFnTTJodnhrWG16S19pVTduUEtVdnVPekpOSjdMUHZFdWFuQUtGNUNCVklYOGF4aEZIWVIwajQzUVVYbG1IZnpOZ2tIWHZuazR0ZUZtMkdFd2R4NnJveHQ3dVROTUhob01IIiwiaWQiOiJmY18yZE9NYVpyb082YXNtdGtQLTZtWDBBd18xIn0%3D"
+    },
+    {
+      "question": "Is Dyson V15 really worth it?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, the Dyson V15 is generally considered worth it for its powerful suction, excellent performance on all floor types (especially with its laser head for hard floors and anti-tangle comb for hair), and useful LCD screen, making it great for frequent or thorough cleaning, but it's expensive, requires holding the trigger, and emptying can create dust, with newer models like the Gen 5 offering some upgrades like push-button start and HEPA.",
+          "snippet_links": [
+            {
+              "text": "Gen 5",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Gen+5&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegQIfxAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, the Dyson V15 is generally considered worth it"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            10
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a comprehensive review of the Dyson V15:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=xmOGupS9YmU&t=859",
+            "thumbnail": "https://i.ytimg.com/vi/xmOGupS9YmU/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mDtP5ValXplnX0KRFrr8OMiCwOkQ",
+            "source": "AuthenTech - Ben Schmanke",
+            "date": "Jun 5, 2021"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Pros (Why it's worth it)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Powerful & Versatile: Excellent suction for carpets and hard floors, effective on pet hair.",
+              "reference_indexes": [
+                5,
+                6,
+                10
+              ]
+            },
+            {
+              "snippet": "Laser Head: The green laser on the Fluffy Optic™ head reveals hidden dust, making cleaning satisfying and thorough on hard floors.",
+              "snippet_links": [
+                {
+                  "text": "Fluffy Optic™ head",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Fluffy+Optic%E2%84%A2+head&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQxccNegUIzgEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "snippet": "LCD Screen: Shows particle count and adapts power automatically, with useful battery life display.",
+              "reference_indexes": [
+                1,
+                2,
+                9
+              ]
+            },
+            {
+              "snippet": "Anti-Tangle: The Digital Motorbar™ head features an anti-tangle comb, preventing hair wrap.",
+              "reference_indexes": [
+                0,
+                1
+              ]
+            },
+            {
+              "snippet": "Good Filtration: Excellent at trapping fine dust, improving air quality.",
+              "reference_indexes": [
+                2,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this video to see the Dyson V15 in action and its features:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=QQZBw47cD5w&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/QQZBw47cD5w/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lwfy__SDhc6wACGl7W1yfd2VjoUw",
+            "source": "Consumer Analysis",
+            "date": "Feb 9, 2024"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Cons (Potential drawbacks)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Price: It's a significant investment.",
+              "reference_indexes": [
+                0,
+                8,
+                9
+              ]
+            },
+            {
+              "snippet": "Trigger: Requires constant finger pressure, which can cause hand fatigue.",
+              "reference_indexes": [
+                6,
+                9
+              ]
+            },
+            {
+              "snippet": "Dust Cloud: Emptying the bin can release dust, best done outdoors.",
+              "reference_indexes": [
+                5,
+                9
+              ]
+            },
+            {
+              "snippet": "Battery Life: High power modes drain battery quickly; requires extra battery for large homes.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Who should buy it?"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Hard Floor Owners: The laser and fluffy head are game-changers.",
+              "reference_indexes": [
+                4,
+                7
+              ]
+            },
+            {
+              "snippet": "Pet Owners: The anti-tangle head and strong suction excel at hair removal.",
+              "reference_indexes": [
+                5,
+                6
+              ]
+            },
+            {
+              "snippet": "Frequent Cleaners: Its power and convenience make daily cleaning easy.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Here's a two-year review of the Dyson V15 Detect from a user's perspective:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=UfTmTMKKVfU&t=943",
+            "thumbnail": "https://i.ytimg.com/vi/UfTmTMKKVfU/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3m6Kt_xt42WHAYFs6mYJSOxZJDW_g",
+            "source": "Clean My Space",
+            "date": "Jul 28, 2023"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Alternatives"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "For Mostly Carpet: A V11 might suffice and save money.",
+              "reference_indexes": [
+                4,
+                7
+              ]
+            },
+            {
+              "snippet": "For More Features: Look at the newer Dyson Gen 5 for push-button start and HEPA filtration.",
+              "reference_indexes": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Verdict: The V15 is a top-tier cordless vacuum that offers excellent performance and features, making it a worthwhile purchase for many, especially if hard floors and pet hair are primary concerns, but budget and hand strength are key considerations.",
+          "reference_indexes": [
+            3,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbfq5O_z1dUgViOLDf4eir9xHynrPyQBuGgL_frhn-Ug&s",
+      "references": [
+        {
+          "title": "Dyson v15 worth it - Reddit",
+          "link": "https://www.reddit.com/r/dyson/comments/r4e2y3/dyson_v15_worth_it/#:~:text=If%20you%20want%2C%20you%20can,22",
+          "snippet": "Nov 28, 2021 — If you want, you can buy some extra v15 heads like the laser one if you want that vibe because from what I heard, they...",
+          "source": "RReddit · r/dyson",
+          "index": 0
+        },
+        {
+          "title": "Is the $700 Dyson V15 Worth It? (Non-sponsored)",
+          "link": "https://www.youtube.com/watch?v=xmOGupS9YmU",
+          "snippet": "Jun 5, 2021 — what's up guys this is the new Dyson V15 that I purchased for 700 bucks that's a lot of money and today I want to find ...",
+          "source": "YouTube · AuthenTech - Ben Schmanke",
+          "index": 1
+        },
+        {
+          "title": "A Two-Year Review of the Dyson V15 Detect: Melissa Maker's Honest Take",
+          "link": "https://www.youtube.com/watch?t=943&v=UfTmTMKKVfU",
+          "snippet": "Jul 28, 2023 — they do it. again. so if you thought what I talked about with the V15. suits you and is awesome and exciting the V15 i...",
+          "source": "YouTube · Clean My Space",
+          "index": 2
+        },
+        {
+          "title": "A Two-Year Review of the Dyson V15 Detect: Melissa Maker's Honest Take",
+          "link": "https://cleanmyspace.com/a-two-year-review-of-the-dyson-v15-detect-melissa-makers-honest-take/#:~:text=The%20bin%20size%20is%20a,offer%20the%20features%20you%20desire.",
+          "snippet": "Sep 8, 2023 — The bin size is a matter of personal preference, but both models offer excellent cleaning performance. Dyson's Constant...",
+          "source": "Clean My Space",
+          "index": 3
+        },
+        {
+          "title": "Dyson V11 vs. V15: Is the V15 worth the upgrade? - Power Moves",
+          "link": "https://powermoves.blog/home-gear/v11-vs-v15/#:~:text=Cam%20Secore,An%20error%20occurred.",
+          "snippet": "Jun 29, 2021 — Cam Secore. Jun 29, 2021 — 7 min read. After a month of testing, I determined the Dyson V15 Detect is the best stick v...",
+          "source": "Power Moves",
+          "index": 4
+        },
+        {
+          "title": "Dyson V15 Detect Vacuum Review - RTINGS.com",
+          "link": "https://www.rtings.com/vacuum/reviews/dyson/v15-detect#:~:text=The%20Dyson%20V15%20is%20a,outdoors%20or%20in%20the%20garage.",
+          "snippet": "The Dyson V15 is a decent option for cleaning a house. It offers very good performance on both bare floors and carpet, and is part...",
+          "source": "RTINGS.com",
+          "index": 5
+        },
+        {
+          "title": "Dyson V15 Detect review - Mumsnet",
+          "link": "https://www.mumsnet.com/reviews/dyson-v15-detect-review#:~:text=Warranty:%20Two%20years-,Our%20verdict,well%20in%20the%20car%2C%20however.",
+          "snippet": "Our verdict. Crowned the best vacuum cleaner 2024 by Mumsnet users and MNHQ reviewers, the Dyson V15 Detect really is a cut above.",
+          "source": "Mumsnet",
+          "index": 6
+        },
+        {
+          "title": "Dyson V15 Detect Review - 12+ Tests and Analysis",
+          "link": "https://www.youtube.com/watch?t=419&v=QQZBw47cD5w",
+          "snippet": "Feb 9, 2024 — now have a power switch that you only have to press once to power the vacuum on. and keep it powered on moving on to ge...",
+          "source": "YouTube · Consumer Analysis",
+          "index": 7
+        },
+        {
+          "title": "Dyson V15 Detect vacuum cleaner review",
+          "link": "https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/articles/dyson-v15-detect-review#:~:text=The%20new%20Dyson%20stick%20vac%20is%20great,to%20operate%20due%20to%20its%20top%2Dheavy%20design.",
+          "snippet": "Jun 16, 2021 — The new Dyson stick vac is great as a vacuum in its own right and has a genuinely useful anti-tangle cleaner head, but...",
+          "source": "CHOICE",
+          "index": 8
+        },
+        {
+          "title": "Customer Reviews: Dyson V15 Detect Extra Cordless Vacuum with 10 accessories Yellow/Nickel 448709-01 - Best Buy",
+          "link": "https://www.bestbuy.com/site/reviews/dyson-v15-detect-extra-cordless-vacuum-with-10-accessories-yellow-nickel/6539472",
+          "snippet": "The Dyson V15 Detect Extra Cordless Vacuum has a 4.7 rating based on 2,607 reviews. Reviews say it has great suction power, a ligh...",
+          "source": "Best Buy",
+          "index": 9
+        },
+        {
+          "title": "Dyson V15 Detect vs Dyson V11: Which cordless vacuum is best for ...",
+          "link": "https://www.techradar.com/news/dyson-v15-detect-vs-dyson-v11-which-cordless-vacuum-is-best-for-you#:~:text=On%20test%2C%20we%20found%20both%20the%20Dyson,suction%2C%20compared%20to%20186AW%20for%20the%20V11.",
+          "snippet": "Aug 21, 2024 — On test, we found both the Dyson V11 and V15 Detect performed extremely well, having no issues sucking up spillages of...",
+          "source": "TechRadar",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiSXMgRHlzb24gVjE1IHJlYWxseSB3b3J0aCBpdD8iLCJsayI6IkdoeHBjeUJrZVhOdmJpQjJNVFVnY21WaGJHeDVJSGR2Y25Sb0lHbDAiLCJicyI6ImM0MlB1dzdDSUJpRjRfcFBidGJHbXY4RnZKU0VtY1E0Nk9xZ00xWVVZZ3VtUUVtZnlOY1ViM1hvNG55LUwtY2M0RERmV2x5MzFtZ3NUS1gwQlkxM0dKU1R5RkdMZ0EwdnZLOVFhU1JMUWhsWnBETmw4ZlMzQVN2SU5pYWdNMmh2eGtYbXpLX2lVN25QS1V2dU96Sk5KN0xQdkV1YW5BS0Y1Q0JWSVg4YXhoRkhZUjBqNDNRVVhsbUhmek5na0hYdm5rNHRlRm0yR0V3ZHg2cm94dDd1VE5NSGhvTUgiLCJpZCI6ImZjXzJkT01hWnJvTzZhc210a1AtNm1YMEF3XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUldEWkNXbXBoWDB0WlRITXRRV2RXU2tOU1FtVTRMVk5UT0RGb1JURnpkRkZUY2toSU5rWTFabUUxTkhKbGJrdFpNRUZEUzBwSmNFNVpUemh6Y0ZsUFRUWk5VRU5zYUdsaU1WQjVNalEzYmpGSFp6VTJkVXcwUmtGalp4SVhNbVJQVFdGYWNtOVBObUZ6YlhSclVDMDJiVmd3UVhjYUlrRktTMHhHYlVvMlJFcFpYemRRUzFobFRVUlVaWEJ1TjNkSVJHMDROa2xpWTJjIiwiZmN2IjoiMyIsImVpIjoiMmRPTWFacm9PNmFzbXRrUC02bVgwQXciLCJxYyI6IkNodHZabVpwWTJsaGJDQndZV2RsSUdadmNpQmtlWE52YmlCMk1UVVFBSDIwQmxZXyIsInF1ZXN0aW9uIjoiSXMgRHlzb24gVjE1IHJlYWxseSB3b3J0aCBpdD8iLCJsayI6IkdoeHBjeUJrZVhOdmJpQjJNVFVnY21WaGJHeDVJSGR2Y25Sb0lHbDAiLCJicyI6ImM0MlB1dzdDSUJpRjRfcFBidGJHbXY4RnZKU0VtY1E0Nk9xZ00xWVVZZ3VtUUVtZnlOY1ViM1hvNG55LUwtY2M0RERmV2x5MzFtZ3NUS1gwQlkxM0dKU1R5RkdMZ0EwdnZLOVFhU1JMUWhsWnBETmw4ZlMzQVN2SU5pYWdNMmh2eGtYbXpLX2lVN25QS1V2dU96Sk5KN0xQdkV1YW5BS0Y1Q0JWSVg4YXhoRkhZUjBqNDNRVVhsbUhmek5na0hYdm5rNHRlRm0yR0V3ZHg2cm94dDd1VE5NSGhvTUgiLCJpZCI6ImZjXzJkT01hWnJvTzZhc210a1AtNm1YMEF3XzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Dyson V15 Detect™ vacuums",
+      "link": "https://www.dyson.com/vacuum-cleaners/cordless/v15",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/vacuum-cleaners/cordless/v15&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECBgQAQ",
+      "displayed_link": "https://www.dyson.com › vacuum-cleaners › cordless",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmPde5BcDGqf4tcDN7_ljMCo.png",
+      "snippet": "Powerful and intelligent for whole-home deep cleaning. Reveals invisible dust. Intelligently adapts suction based on floor type and picked-up dust volume.",
+      "snippet_highlighted_words": [
+        "Powerful and intelligent for whole-home deep cleaning"
+      ],
+      "source": "Dyson"
+    },
+    {
+      "position": 2,
+      "title": "Shop all Dyson V15 Detect™ cordless vacuums",
+      "link": "https://www.dyson.com/vacuum-cleaners/cordless/v15/shop-all",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/vacuum-cleaners/cordless/v15/shop-all&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECBkQAQ",
+      "displayed_link": "https://www.dyson.com › ... › Cordless vacuums",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmCTevYg2gJP5yd7SblZXtQE.png",
+      "snippet": "Powerful and intelligent for whole-home deep cleaning. Reveals invisible dust. Intelligently adapts suction based on floor type and picked-up dust volume.",
+      "snippet_highlighted_words": [
+        "Powerful and intelligent for whole-home deep cleaning"
+      ],
+      "source": "Dyson"
+    },
+    {
+      "position": 3,
+      "title": "Dyson V15 Detect Absolute HEPA vacuum (Gold)",
+      "link": "https://www.dyson.com/vacuum-cleaners/cordless/v15/detect-absolute-hepa-gold",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/vacuum-cleaners/cordless/v15/detect-absolute-hepa-gold&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECCEQAQ",
+      "displayed_link": "https://www.dyson.com › ... › Cordless vacuums",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmPvke90PKw8w58ykRjWl0MQ.png",
+      "snippet": "The Dyson V15 Detect Absolute offers powerful whole-home deep cleaning with a Hyperdymium motor and 240W suction in max mode. It features a 60-minute runtime ...",
+      "snippet_highlighted_words": [
+        "offers powerful whole-home deep cleaning"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 849.99,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 22702
+          },
+          "extensions": [
+            "$849.99",
+            "In stock",
+            "4.5(22,702)",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "Dyson"
+    },
+    {
+      "position": 4,
+      "title": "Vacuum Cleaners | Dyson® Official Website",
+      "link": "https://www.dyson.com/vacuum-cleaners",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/vacuum-cleaners&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECBcQAQ",
+      "displayed_link": "https://www.dyson.com › vacuum-cleaners",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmEZKlS8ZiKhH9QaKzL2TgDs.png",
+      "snippet": "Yes, Dyson offers several models of handheld vacuums, including the Dyson Outsize™, Dyson V15 Detect™, Dyson V12™, Dyson V11™, Dyson Cyclone V10™, Dyson V8™, ...",
+      "snippet_highlighted_words": [
+        "Dyson V15"
+      ],
+      "source": "Dyson"
+    },
+    {
+      "position": 5,
+      "title": "Support | Dyson V15 Detect™ vacuum",
+      "link": "https://www.dyson.com/support/vacuum-cleaners/cordless/v15-detect",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/support/vacuum-cleaners/cordless/v15-detect&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECEsQAQ",
+      "displayed_link": "https://www.dyson.com › ... › Cordless vacuum cleaners",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmCofSwpcgtM4TFPtT1m9nf4.png",
+      "snippet": "Support for your Dyson V15 Detect™ vacuum. Find product manuals, guides, tips and maintenance advice for your Dyson machine, including available spares and ...",
+      "snippet_highlighted_words": [
+        "Dyson V15"
+      ],
+      "source": "Dyson"
+    },
+    {
+      "position": 6,
+      "title": "Dyson V15 Detect™ vacuum parts",
+      "link": "https://www.dyson.com/spare-parts/vacuum-cleaners/cordless/v15-detect",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/spare-parts/vacuum-cleaners/cordless/v15-detect&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECEgQAQ",
+      "displayed_link": "https://www.dyson.com › ... › Cordless vacuum cleaners",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmLgpU5d5-UCZnAYN3I7gEGY.png",
+      "snippet": "Dyson V15 Detect™ vacuum parts · Batteries and charging · Filters · Cleaner heads and brush bars · Toolkits · Wands · Attachments · All other spare parts · Products",
+      "snippet_highlighted_words": [
+        "Dyson V15"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "rating": 3.3,
+            "reviews": 403
+          },
+          "extensions": [
+            "3.3 store rating (403)",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "Dyson"
+    },
+    {
+      "position": 7,
+      "title": "Cordless Vacuum Cleaners | Dyson® Official Website",
+      "link": "https://www.dyson.com/vacuum-cleaners/cordless",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/vacuum-cleaners/cordless&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECEwQAQ",
+      "displayed_link": "https://www.dyson.com › vacuum-cleaners › cordless",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmMtE2yz7tqP37vNF2LoZL_0.png",
+      "snippet": "Add to Basket. Compare. Compare · Dyson V15 Detect. Best for: All floor types, Pets, Medium-large homes​. 4.5 stars out of 5 from Ratings. 4.5 /5. 8 attachments.",
+      "snippet_highlighted_words": [
+        "Dyson V15 Detect"
+      ],
+      "source": "Dyson"
+    },
+    {
+      "position": 8,
+      "title": "Refurbished Dyson V15 Detect Total Clean Extra cordless ...",
+      "link": "https://www.dyson.com/outlet/refurbished-vacuum-cleaners/cordless/v15-detect-total-clean-extra",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/outlet/refurbished-vacuum-cleaners/cordless/v15-detect-total-clean-extra&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECEoQAQ",
+      "displayed_link": "https://www.dyson.com › ... › Refurbished Cordless",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmJD9NTbBzXl7ojVOQ_HfrGc.png",
+      "snippet": "Refurbished Dyson V15 Detect Total Clean Extra cordless vacuum. Machine condition explained. Laser reveals microscopic dust.",
+      "snippet_highlighted_words": [
+        "Refurbished Dyson V15 Detect Total Clean Extra cordless vacuum"
+      ],
+      "source": "Dyson"
+    },
+    {
+      "position": 9,
+      "title": "Support | Customer Service",
+      "link": "https://www.dyson.com/support",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.dyson.com/support&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQFnoECEkQAQ",
+      "displayed_link": "https://www.dyson.com › support",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmDnZAyT3BafefFl8Zp72iuU.png",
+      "snippet": "Dyson support. Solve a problem, find spare parts, read expert tips and guides, and download your Owner's Manual.",
+      "snippet_highlighted_words": [
+        "Dyson support"
+      ],
+      "source": "Dyson"
+    },
+    {
+      "position": 10,
+      "title": "V15 Detect cordless vacuum video",
+      "link": "https://www.dyson.com/videos/vacuums/v15-detect-video",
+      "displayed_link": "https://www.dyson.com · Apr 22, 2024",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ-B-DRxuuvM17abMrd4_Jq9eRsOwqsV1jMzj2e3BKYBIT&s",
+      "favicon": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/-1a7W_L5P9XZSA5FJl-LmJ6aFUwIosaANX6MBltOX8Q.png",
+      "snippet": "Dyson's V15 vacuum solves pet hair problems. The Motorbar cleaner head detangles hair on floors. This hair screw to detangles too.",
+      "duration": "0:30",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRQJQdSd3Yi6A8MZiKAowuc0ODAMgh4FzA1YQ",
+      "source": "Dyson"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Dyson V15 Detect Absolute Aspirateur Balai Puissance 240 Aw Autonomie jusqu'à 60 min Brosse avec lumière intégrée",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0EM2MZEiojp0IuFxUNah3HckebnJuukIwurl_rw&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Detect+Absolute&stick=H4sIAAAAAAAAAAFrAJT_CDEiDS9nLzExeTRkM2QyeWL6AQCwBACiBRlEeXNvbiBWMTUgRGV0ZWN0IEFic29sdXRl2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAGTjG9aawAAAA&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQs9oBKAB6BAhGEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15+Detect+Absolute&stick=H4sIAAAAAAAAAAFrAJT_CDEiDS9nLzExeTRkM2QyeWL6AQCwBACiBRlEeXNvbiBWMTUgRGV0ZWN0IEFic29sdXRl2gYZAKUj2w-FjFSjInyKAGgBakHxG4nJ8p_HvaIIFlBlb3BsZSBhbHNvIHNlYXJjaCBmb3KoCAGTjG9aawAAAA"
+        },
+        {
+          "name": "Dyson V15 Detect Cordless Vacuum",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZDjBp1zm9zpZoLygOgwsu3024-UHRKSXx4gUDhWex890mX1rKmsIaPg&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Detect+Cordless+Vacuum&stick=H4sIAAAAAAAAAAFyAI3_CDEiDS9nLzExd3Z0amhxYzP6AQCwBACiBSBEeXNvbiBWMTUgRGV0ZWN0IENvcmRsZXNzIFZhY3V1bdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBbj2no3IAAAA&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQs9oBKAB6BAhGEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15+Detect+Cordless+Vacuum&stick=H4sIAAAAAAAAAAFyAI3_CDEiDS9nLzExd3Z0amhxYzP6AQCwBACiBSBEeXNvbiBWMTUgRGV0ZWN0IENvcmRsZXNzIFZhY3V1bdoGGQClI9sPhYxUoyJ8igBoAWpB8RuJyfKfx72iCBZQZW9wbGUgYWxzbyBzZWFyY2ggZm9yqAgBbj2no3IAAAA"
+        },
+        {
+          "name": "Dyson V11 Extra Cordless Vacuum Cleaner",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ctxreYkYO0JyLxW3l3D7DN0owuQjswMydHcjpGDECp9p2udfFtB-0A&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V11+Extra+Cordless+Vacuum+Cleaner&stick=H4sIAAAAAAAAAAF5AIb_CDEiDS9nLzExd19jX2g5MjL6AQCwBACiBSdEeXNvbiBWMTEgRXh0cmEgQ29yZGxlc3MgVmFjdXVtIENsZWFuZXLaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAahv_L15AAAA&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQs9oBKAB6BAhGEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V11+Extra+Cordless+Vacuum+Cleaner&stick=H4sIAAAAAAAAAAF5AIb_CDEiDS9nLzExd19jX2g5MjL6AQCwBACiBSdEeXNvbiBWMTEgRXh0cmEgQ29yZGxlc3MgVmFjdXVtIENsZWFuZXLaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAahv_L15AAAA"
+        },
+        {
+          "name": "Dyson V12 Detect Slim Absolute Cordless Vacuum Cleaner",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFi8lIQRLNrTvUsMhP7-KjmUS6ZmMIRIOoiMGdMz6okahzVzEvsZLkdQ&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V12+Detect+Slim+Absolute+Cordless+Vacuum+Cleaner&stick=H4sIAAAAAAAAAAGIAHf_CDEiDS9nLzExcTh5OWJqZHr6AQCwBACiBTZEeXNvbiBWMTIgRGV0ZWN0IFNsaW0gQWJzb2x1dGUgQ29yZGxlc3MgVmFjdXVtIENsZWFuZXLaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAXUwBXOIAAAA&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQs9oBKAB6BAhGEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V12+Detect+Slim+Absolute+Cordless+Vacuum+Cleaner&stick=H4sIAAAAAAAAAAGIAHf_CDEiDS9nLzExcTh5OWJqZHr6AQCwBACiBTZEeXNvbiBWMTIgRGV0ZWN0IFNsaW0gQWJzb2x1dGUgQ29yZGxlc3MgVmFjdXVtIENsZWFuZXLaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAXUwBXOIAAAA"
+        },
+        {
+          "name": "Dyson V10 Absolute Cord-Free Vacuum Cleaner",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR86ASywa6BWEpGIVPue6Ylb9WH49zohXc8fviFJA&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V10+Absolute&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExd212NmNwNWL6AQCwBACiBRJEeXNvbiBWMTAgQWJzb2x1dGXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAQf_fN5kAAAA&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQs9oBKAB6BAhGEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V10+Absolute&stick=H4sIAAAAAAAAAAFkAJv_CDEiDS9nLzExd212NmNwNWL6AQCwBACiBRJEeXNvbiBWMTAgQWJzb2x1dGXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAQf_fN5kAAAA"
+        },
+        {
+          "name": "Dyson V15s Detect Submarine Vacuum Cleaner",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSdCse0imej2Q6QbvNiljAFpHxc74CQz4mxEB0SA&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15s+Detect+Submarine&stick=H4sIAAAAAAAAAAFtAJL_CDEiDS9nLzExdmRjZzdtYnL6AQCwBACiBRtEeXNvbiBWMTVzIERldGVjdCBTdWJtYXJpbmXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAYnbO8ZtAAAA&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQs9oBKAB6BAhGECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15s+Detect+Submarine&stick=H4sIAAAAAAAAAAFtAJL_CDEiDS9nLzExdmRjZzdtYnL6AQCwBACiBRtEeXNvbiBWMTVzIERldGVjdCBTdWJtYXJpbmXaBhkApSPbD4WMVKMifIoAaAFqQfEbicnyn8e9oggWUGVvcGxlIGFsc28gc2VhcmNoIGZvcqgIAYnbO8ZtAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Official page for dyson v15 manual",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Official+page+for+dyson+v15+manual&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAhcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+dyson+v15+manual"
+    },
+    {
+      "block_position": 1,
+      "query": "Dyson V15 Costco",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Costco&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAhfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15+Costco"
+    },
+    {
+      "block_position": 1,
+      "query": "Dyson V15 Pro",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Pro&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAhbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15+Pro"
+    },
+    {
+      "block_position": 1,
+      "query": "Dyson V15 Detect Total",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Detect+Total&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15+Detect+Total"
+    },
+    {
+      "block_position": 1,
+      "query": "Walmart Dyson V15",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Walmart+Dyson+V15&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAhdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Walmart+Dyson+V15"
+    },
+    {
+      "block_position": 1,
+      "query": "Dyson V15 Costco price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Costco+price&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAhZEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15+Costco+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Dyson V15 Detect Total clean Extra",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Dyson+V15+Detect+Total+clean+Extra&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Dyson+V15+Detect+Total+clean+Extra"
+    },
+    {
+      "block_position": 1,
+      "query": "Target dyson V15",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Target+dyson+V15&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ1QJ6BAhYEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Target+dyson+V15"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Reviews",
+      "link": "https://www.google.com/search?q=reviews+official+page+for+dyson+v15&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTILCBISB1Jldmlld3NgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAF6BAgWEDs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=reviews+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Vacuums",
+      "link": "https://www.google.com/search?q=vacuums+official+page+for+dyson+v15&shoprs=GAkqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTILCAkSB1ZhY3V1bXNgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAJ6BAgWEDw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=vacuums+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+official+page+for+dyson+v15&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIJCBISBVByaWNlYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAN6BAgWED0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=price+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Cordless",
+      "link": "https://www.google.com/search?q=cordless+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIYCAESCENvcmRsZXNzOgoIo9M6EKTTOjADWObRIGAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAR6BAgWED4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=cordless+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Dyson V15 Detect",
+      "link": "https://www.google.com/search?q=dyson+v15+detect+official+page+for&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIhCAESEER5c29uIFYxNSBEZXRlY3Q6Cwj5pzoQ59G4AjAEWObRIGAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAV6BAgWED8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=dyson+v15+detect+official+page+for"
+    },
+    {
+      "query": "Under $700",
+      "link": "https://www.google.com/search?q=Official+page+for+Dyson+V15+under+$700&shoprs=Eg0SCxEAAACAk9zEQRgBGAUqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIjCAUSClVuZGVyICQ3MDAYAiINEgsRAAAAgJPcxEEYASoCGAFY5tEgYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAZ6BAgWEEA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15+under+%24700"
+    },
+    {
+      "query": "Buy",
+      "link": "https://www.google.com/search?q=buy+official+page+for+dyson+v15&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIHCBISA0J1eWAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAd6BAgWEEE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=buy+official+page+for+dyson+v15"
+    },
+    {
+      "query": "For Sale",
+      "link": "https://www.google.com/search?q=official+page+for+dyson+v15+sale&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIMCBISCEZvciBTYWxlYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAh6BAgWEEI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+page+for+dyson+v15+sale"
+    },
+    {
+      "query": "New",
+      "link": "https://www.google.com/search?q=new+Official+page+for+Dyson+V15&shoprs=GAoqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIHCAoSA05ld1jm0SBgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAl6BAgWEEM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=new+Official+page+for+Dyson+V15"
+    },
+    {
+      "query": "Used",
+      "link": "https://www.google.com/search?q=used+Official+page+for+Dyson+V15&shoprs=GAoqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIICAoSBFVzZWRY5tEgYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAp6BAgWEEQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=used+Official+page+for+Dyson+V15"
+    },
+    {
+      "query": "For Pets",
+      "link": "https://www.google.com/search?q=official+page+for+dyson+v15+pets&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIaCAESCEZvciBQZXRzGAI6Cgi31joQuNY6MANY5tEgYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAt6BAgWEEU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+page+for+dyson+v15+pets"
+    },
+    {
+      "query": "Stick",
+      "link": "https://www.google.com/search?q=stick+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIVCAESBVN0aWNrOgoItuMqEL_jKjACWObRIGAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKAx6BAgWEEY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=stick+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Best Buy",
+      "link": "https://www.google.com/search?q=best+buy+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIMCAISCEJlc3QgQnV5WObRIGAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKA16BAgWEEc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=best+buy+official+page+for+dyson+v15",
+      "thumbnail": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/LlojNK0Ccd1GTR1OQ4tomwQWNjCNuLu7j4M3pYGL7hs.png"
+    },
+    {
+      "query": "Replacement",
+      "link": "https://www.google.com/search?q=replacement+official+page+for+dyson+v15&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIPCBISC1JlcGxhY2VtZW50YAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKA56BAgWEEk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=replacement+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Free",
+      "link": "https://www.google.com/search?q=free+official+page+for+dyson+v15&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIICBISBEZyZWVgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKA96BAgWEEo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=free+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Target",
+      "link": "https://www.google.com/search?q=target+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIKCAISBlRhcmdldFjm0SBgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBB6BAgWEEs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=target+official+page+for+dyson+v15",
+      "thumbnail": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/LlojNK0Ccd1GTR1OQ4tom0lWL9Rjgl_dHb5UQEhzsfs.png"
+    },
+    {
+      "query": "Man",
+      "link": "https://www.google.com/search?q=man+official+page+for+dyson+v15&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIHCBISA01hbmAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBF6BAgWEE0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=man+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Large",
+      "link": "https://www.google.com/search?q=large+official+page+for+dyson+v15&shoprs=GBIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIJCBISBUxhcmdlYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBJ6BAgWEE4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=large+official+page+for+dyson+v15"
+    },
+    {
+      "query": "eBay",
+      "link": "https://www.google.com/search?q=ebay+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIICAISBGVCYXlY5tEgYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBN6BAgWEE8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=ebay+official+page+for+dyson+v15",
+      "thumbnail": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/LlojNK0Ccd1GTR1OQ4tom863qzOLDLMauS3o69VZGIE.png"
+    },
+    {
+      "query": "Yellow",
+      "link": "https://www.google.com/search?q=yellow+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIWCAESBlllbGxvdzoKCJGtYRCerWEwAFjm0SBgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBR6BAgWEFE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=yellow+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Walmart",
+      "link": "https://www.google.com/search?q=walmart+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTILCAISB1dhbG1hcnRY5tEgYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBV6BAgWEFI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=walmart+official+page+for+dyson+v15",
+      "thumbnail": "https://serpapi.com/searches/698cd3d119c5f68b62e53502/images/LlojNK0Ccd1GTR1OQ4tom_JAbDdyk8zR9YXjq5EspXw.png"
+    },
+    {
+      "query": "Bagless",
+      "link": "https://www.google.com/search?q=bagless+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIXCAESB0JhZ2xlc3M6Cgi64yoQu-MqMANY5tEgYAE&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBZ6BAgWEFQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=bagless+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Wet",
+      "link": "https://www.google.com/search?q=wet+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTITCAESA1dldDoKCMDjKhDB4yowA1jm0SBgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBd6BAgWEFU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=wet+official+page+for+dyson+v15"
+    },
+    {
+      "query": "Free shipping",
+      "link": "https://www.google.com/search?q=Official+page+for+Dyson+V15+free+shipping&shoprs=EgRSAhABGBkqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIXCBkSDUZyZWUgc2hpcHBpbmciBFICEAFgAQ&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBh6BAgWEFY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15+free+shipping"
+    },
+    {
+      "query": "0.2 – 1 gal",
+      "link": "https://www.google.com/search?q=0.2+gal+to+1+gal+official+page+for+dyson+v15&shoprs=EhoqGAiQrWESEgkAAADgBDroPxEAAAAAhkgOQBgBKhtvZmZpY2lhbCBwYWdlIGZvciBkeXNvbiB2MTUyTQgBEg0wLjIg4oCTIDEgZ2FsIhoqGAiQrWESEgkAAADgBDroPxEAAAAAhkgOQCoUChAwLjIgZ2FsIHRvIDEgZ2FsGAE6CAiQrWEQADAGWObRIGAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBl6BAgWEFc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=0.2+gal+to+1+gal+official+page+for+dyson+v15"
+    },
+    {
+      "query": "HEPA Filter",
+      "link": "https://www.google.com/search?q=hepa+filter+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIbCAESC0hFUEEgRmlsdGVyOgoIx-MqEMjjKjADWObRIGAB&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQip4GKBp6BAgWEFg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=hepa+filter+official+page+for+dyson+v15"
+    }
+  ],
+  "refine_search_filters": [
+    {
+      "type": "Product Rating",
+      "options": [
+        {
+          "title": "",
+          "link": "https://www.google.com/search?q=Official+page+for+Dyson+V15&shoprs=EgViAwiQAxgeKhtvZmZpY2lhbCBwYWdlIGZvciBkeXNvbiB2MTUyFQgeEgg0IGFuZCB1cCIFYgMIkANABGAC&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWEAc",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15"
+        }
+      ]
+    },
+    {
+      "type": "Features",
+      "options": [
+        {
+          "title": "Cordless",
+          "link": "https://www.google.com/search?q=cordless+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIYCAESCENvcmRsZXNzOgoIo9M6EKTTOjADWObRIGAC&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWEAw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=cordless+official+page+for+dyson+v15"
+        },
+        {
+          "title": "For Pets",
+          "link": "https://www.google.com/search?q=official+page+for+dyson+v15+pets&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIaCAESCEZvciBQZXRzGAI6Cgi31joQuNY6MANY5tEgYAI&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAF6BAgWEA0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+page+for+dyson+v15+pets"
+        },
+        {
+          "title": "Bagless",
+          "link": "https://www.google.com/search?q=bagless+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIXCAESB0JhZ2xlc3M6Cgi64yoQu-MqMANY5tEgYAI&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAJ6BAgWEA4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=bagless+official+page+for+dyson+v15"
+        },
+        {
+          "title": "Wet",
+          "link": "https://www.google.com/search?q=wet+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTITCAESA1dldDoKCMDjKhDB4yowA1jm0SBgAg&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAN6BAgWEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=wet+official+page+for+dyson+v15"
+        }
+      ]
+    },
+    {
+      "type": "Price",
+      "options": [
+        {
+          "title": "Under $700",
+          "link": "https://www.google.com/search?q=Official+page+for+Dyson+V15+under+$700&shoprs=Eg0SCxEAAACAk9zEQRgBGAUqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIjCAUSClVuZGVyICQ3MDAYAiINEgsRAAAAgJPcxEEYASoCGAFY5tEgYAI&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWEBU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15+under+%24700"
+        },
+        {
+          "title": "Over $700",
+          "link": "https://www.google.com/search?q=Official+page+for+Dyson+V15+over+$700&shoprs=Eg0SCwkAAACAk9zEQRgBGAUqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIiCAUSCU92ZXIgJDcwMBgCIg0SCwkAAACAk9zEQRgBKgIYAVjm0SBgAg&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAF6BAgWEBY",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15+over+%24700"
+        }
+      ]
+    },
+    {
+      "type": "Sort by",
+      "options": [
+        {
+          "title": "Price: low to high",
+          "link": "https://www.google.com/search?q=official+page+for+dyson+v15&shoprs=GBcqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIcCBcSElByaWNlOiBsb3cgdG8gaGlnaCoEEAEYAWACiAEB&udm=3&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWEB0",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+page+for+dyson+v15"
+        },
+        {
+          "title": "Price: high to low",
+          "link": "https://www.google.com/search?q=official+page+for+dyson+v15&shoprs=GBcqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIcCBcSElByaWNlOiBoaWdoIHRvIGxvdyoEEAEYAWACiAEC&udm=3&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAF6BAgWEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=official+page+for+dyson+v15"
+        }
+      ]
+    },
+    {
+      "type": "Stores",
+      "options": [
+        {
+          "title": "Best Buy",
+          "link": "https://www.google.com/search?q=best+buy+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIMCAISCEJlc3QgQnV5WObRIGAC&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWECI",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=best+buy+official+page+for+dyson+v15"
+        },
+        {
+          "title": "Target",
+          "link": "https://www.google.com/search?q=target+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIKCAISBlRhcmdldFjm0SBgAg&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAF6BAgWECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=target+official+page+for+dyson+v15"
+        },
+        {
+          "title": "eBay",
+          "link": "https://www.google.com/search?q=ebay+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIICAISBGVCYXlY5tEgYAI&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAJ6BAgWECQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=ebay+official+page+for+dyson+v15"
+        },
+        {
+          "title": "Walmart",
+          "link": "https://www.google.com/search?q=walmart+official+page+for+dyson+v15&shoprs=GAIqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTILCAISB1dhbG1hcnRY5tEgYAI&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAN6BAgWECU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=walmart+official+page+for+dyson+v15"
+        }
+      ]
+    },
+    {
+      "type": "Color",
+      "options": [
+        {
+          "title": "Yellow",
+          "link": "https://www.google.com/search?q=yellow+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIWCAESBlllbGxvdzoKCJGtYRCerWEwAFjm0SBgAg&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWECs",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=yellow+official+page+for+dyson+v15"
+        },
+        {
+          "title": "Black",
+          "link": "https://www.google.com/search?q=black+official+page+for+dyson+v15&shoprs=GAEqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIVCAESBUJsYWNrOgoIka1hEJKtYTAAWObRIGAC&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAF6BAgWECw",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=black+official+page+for+dyson+v15"
+        }
+      ]
+    },
+    {
+      "type": "Free shipping",
+      "options": [
+        {
+          "title": "Free shipping",
+          "link": "https://www.google.com/search?q=Official+page+for+Dyson+V15+free+shipping&shoprs=EgRSAhABGBkqG29mZmljaWFsIHBhZ2UgZm9yIGR5c29uIHYxNTIXCBkSDUZyZWUgc2hpcHBpbmciBFICEAFgAg&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWEDA",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15+free+shipping"
+        }
+      ]
+    },
+    {
+      "type": "Capacity",
+      "options": [
+        {
+          "title": "0.08 – 0.2 gal",
+          "link": "https://www.google.com/search?q=0.08+gal+to+0.2+gal+official+page+for+dyson+v15&shoprs=EhoqGAiQrWESEgkAAABAMzPTPxEAAADgBDroPxgBKhtvZmZpY2lhbCBwYWdlIGZvciBkeXNvbiB2MTUyUwgBEhAwLjA4IOKAkyAwLjIgZ2FsIhoqGAiQrWESEgkAAABAMzPTPxEAAADgBDroPyoXChMwLjA4IGdhbCB0byAwLjIgZ2FsGAE6CAiQrWEQADAGWObRIGAC&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAB6BAgWEDQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=0.08+gal+to+0.2+gal+official+page+for+dyson+v15"
+        },
+        {
+          "title": "0.2 – 1 gal",
+          "link": "https://www.google.com/search?q=0.2+gal+to+1+gal+official+page+for+dyson+v15&shoprs=EhoqGAiQrWESEgkAAADgBDroPxEAAAAAhkgOQBgBKhtvZmZpY2lhbCBwYWdlIGZvciBkeXNvbiB2MTUyTQgBEg0wLjIg4oCTIDEgZ2FsIhoqGAiQrWESEgkAAADgBDroPxEAAAAAhkgOQCoUChAwLjIgZ2FsIHRvIDEgZ2FsGAE6CAiQrWEQADAGWObRIGAC&sa=X&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ268JKAF6BAgWEDU",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=0.2+gal+to+1+gal+official+page+for+dyson+v15"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=10&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8NMDegQIEhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=10&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAE",
+      "3": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=20&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAG",
+      "4": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=30&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAI",
+      "5": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=40&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAK",
+      "6": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=50&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAM",
+      "7": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=60&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAO",
+      "8": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=70&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAQ",
+      "9": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=80&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAS",
+      "10": "https://www.google.com/search?q=Official+page+for+Dyson+V15&sca_esv=5b6dfac1f9c325dc&ei=2dOMaZroO6asmtkP-6mX0Aw&start=90&sa=N&sstk=Af77f_fSafi-1AUbhfsjS88xn-aKkjp9jJ4zIRY7-A0Gm9wq5hTMJEK0TthONUB5zLvxh1KXcicTqYmNngKJm7ytrOHF3SPCk1P9jg&ved=2ahUKEwjauOPckdKSAxUmliYFHfvUBcoQ8tMDegQIEhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+page+for+Dyson+V15&start=90"
+    }
+  }
+}

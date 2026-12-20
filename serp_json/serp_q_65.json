@@ -1,0 +1,1006 @@
+{
+  "search_metadata": {
+    "id": "698cd49b99d5f42ed5f58864",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6QG3iaEfCDEdE9Xu8E86Sg/698cd49b99d5f42ed5f58864.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/6QG3iaEfCDEdE9Xu8E86Sg/698cd49b99d5f42ed5f58864.json_with_pixel_position",
+    "created_at": "2026-02-11 19:12:27 UTC",
+    "processed_at": "2026-02-11 19:12:27 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+large+language+model%3F&oq=What+is+large+language+model%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/6QG3iaEfCDEdE9Xu8E86Sg/698cd49b99d5f42ed5f58864.html",
+    "total_time_taken": 1.41
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is large language model?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is large language model?",
+    "total_results": 1290000000,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Large Language Models explained briefly",
+      "link": "https://www.youtube.com/watch?v=LPZh9BOjkQs&vl=en",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4fM6CJDFCJa2vCjdFG05eAuzEq_1dbX1VIwwL0oCOoXxAgn2ZoD04ewHdyyGSH0G2QIObHP3NLIYbTfjNVBbrXbUUZiIgiAPTrW_X7pQ&s&ec=121528429",
+      "channel": "3Blue1Brown",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "How Large Language Models Work",
+      "link": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhq_F5VJM92lGqlYyWefM9XRDH0G2gCqp-153wvRz9U4OiMuRCJkxIXZEEUkD4h5PeAtGNX89J-bcJjaQelEEWzdh-thPaBFaiBz5pZTQE&s&ec=121528429",
+      "channel": "IBM Technology",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Simple Explanation of Large Language Models with Examples ...",
+      "link": "https://www.youtube.com/watch?v=lXIedWJRqd4",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWrzHkr7DeZrMBSe_p4z9Xep0BBVNcV_UO9PwN8WkwcFVAleO-J3v01DNDsMYtIOy9RC8BpIoDOZiSLfq91-DHVgqHKiHz1qJK9bxbkuST&s&ec=121528429",
+      "channel": "Data Science Dojo",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is a large language model in simple terms?",
+      "type": "featured_snippet",
+      "snippet": "Large language models (LLMs) are machine learning models that can comprehend and generate human language text. They work by analyzing massive data sets of language.",
+      "title": "What is an LLM (large language model)? - Cloudflare",
+      "link": "https://www.cloudflare.com/learning/ai/what-is-large-language-model/#:~:text=Large%20language%20models%20(LLMs)%20are,massive%20data%20sets%20of%20language.",
+      "displayed_link": "https://www.cloudflare.com › learning › what-is-large-la...",
+      "source_logo": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/_X0UuGAUEJ4mjljd4HSkh4ZA6q2ooHwm8X0NK9_Z_sk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGlzIGEgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWwgaW4gc2ltcGxlIHRlcm1zPyIsImxrIjoiYzVQU0s4OUlMRkhJTEZaSVZNaEpMRXBQQlpKNTZhV0pRRVp1ZmtwcWprSm1ua0p4Wm01QlRxcENTV3BSYmpFQSIsImJzIjoiYzVXUE1RdkNNQkNGY1QwVkhFUWtPQnl1b3BiaTV0RFJwUVVId1RuYVMxdEkwdEpFcTdfSW42bHByT0xxY2h4ODc5MTdCd0xXeDV4YkxBeHlsTHpPeUUyZFhiaGJWSm1TeEVLaktWUWxDUzNWeWtUVEJ3c0R0bXItY3NFV0ZwOGNteE9taFJCVWt6NFRuc2cyUkJwMy13TnluV0ljSjFFNFlDQ2x3cXZCckxLd2hObTNwRWE2Y1gtNEZDN2NxNGVzMzZvN0FCSE12WnpYNU1NMmFPOFZtZGFReE85LTdvMW5FRTdZLUljcDJiRlI3d1UiLCJpZCI6ImZjX205U01hZUhET2J6VTFlOFBqUF93dVFZXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGlzIGEgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWwgaW4gc2ltcGxlIHRlcm1zPyIsImxrIjoiYzVQU0s4OUlMRkhJTEZaSVZNaEpMRXBQQlpKNTZhV0pRRVp1ZmtwcWprSm1ua0p4Wm01QlRxcENTV3BSYmpFQSIsImJzIjoiYzVXUE1RdkNNQkNGY1QwVkhFUWtPQnl1b3BiaTV0RFJwUVVId1RuYVMxdEkwdEpFcTdfSW42bHByT0xxY2h4ODc5MTdCd0xXeDV4YkxBeHlsTHpPeUUyZFhiaGJWSm1TeEVLaktWUWxDUzNWeWtUVEJ3c0R0bXItY3NFV0ZwOGNteE9taFJCVWt6NFRuc2cyUkJwMy13TnluV0ljSjFFNFlDQ2x3cXZCckxLd2hObTNwRWE2Y1gtNEZDN2NxNGVzMzZvN0FCSE12WnpYNU1NMmFPOFZtZGFReE85LTdvMW5FRTdZLUljcDJiRlI3d1UiLCJpZCI6ImZjX205U01hZUhET2J6VTFlOFBqUF93dVFZXzIifQ%3D%3D"
+    },
+    {
+      "question": "What is the difference between GPT and LLM?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "LLM (Large Language Model) is the broad category for AI trained on massive text data to understand and generate language, like a \"smartphone,\" while GPT (Generative Pre-trained Transformer) is a specific family of LLMs developed by OpenAI, analogous to an \"iPhone\". GPTs are a type of LLM, built on the Transformer architecture, known for their powerful text generation, conversation, and contextual understanding, but other LLMs (like Google's BERT, Anthropic's Claude) exist and offer different specializations.",
+          "snippet_highlighted_words": [
+            "LLM (Large Language Model) is the broad category for AI trained on massive text data to understand and generate language, like a \"smartphone,\" while GPT (Generative Pre-trained Transformer) is a specific family of LLMs developed by OpenAI, analogous to an \"iPhone\""
+          ],
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "LLM (Large Language Model)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Definition: Any AI model trained on vast amounts of text to perform natural language tasks (understanding, summarizing, translating)."
+            },
+            {
+              "snippet": "Scope: General term; includes many different architectures and models."
+            },
+            {
+              "snippet": "Examples: BERT, Claude, PaLM, and GPTs themselves are all LLMs.",
+              "reference_indexes": [
+                0,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "GPT (Generative Pre-trained Transformer)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Definition: A specific type of LLM from OpenAI, using the Transformer architecture.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            },
+            {
+              "snippet": "Specialization: Excels at generating human-like text, creative writing, and conversational AI.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            },
+            {
+              "snippet": "Architecture: Based on the Transformer, using self-attention to track word relationships.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Differences & Relationship"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Category vs. Instance: LLM is the category; GPT is a popular example within that category.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "snippet": "Function: While LLMs are versatile for various NLP tasks, GPT models are particularly optimized for generating coherent, long-form text and dialogue.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            },
+            {
+              "snippet": "Evolution: GPT models showcase the potential of specialized LLMs, driving advancements in generative AI applications like chatbots.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO6RILzOrZK9awNgObGVu-MqTpF3aSorKKSWnFklHhPlbe5UDS4litdYDZSUIdp4GTAl497azVISPUzy53oaEwKLG2XqGMtcMLVlnRBqhPXe4&s&ec=121528429",
+      "references": [
+        {
+          "title": "What is the Difference Between GPT and LLM? - LinkedIn",
+          "link": "https://www.linkedin.com/pulse/what-difference-between-gpt-llm-keystridedigital-1cfnc#:~:text=In%20short%2C%20although%20GPT%20is,and%20process%20naturally%2Dlanguage%20data.",
+          "snippet": "May 10, 2024 — In short, although GPT is a specific version of an LLM based on Transformer, Transformer structure, LLMs encompass a b...",
+          "source": "LinkedIn · Keystride Digital",
+          "index": 0
+        },
+        {
+          "title": "LLM vs GPT : Comparing Large Language Models and GPT",
+          "link": "https://www.geeksforgeeks.org/llm-vs-gpt-comparing-large-language-models-and-gpt/#:~:text=Versatility:%20LLMs%20in%20general%20are,of%20approaches%20in%20language%20modeling.",
+          "snippet": "Aug 14, 2024 — Versatility: LLMs in general are highly versatile, capable of handling various tasks. GPT models, while versatile, are...",
+          "source": "GeeksforGeeks",
+          "index": 1
+        },
+        {
+          "title": "Large language model (LLM): How does it work? - GrowthLoop",
+          "link": "https://www.growthloop.com/resources/university/llm#:~:text=GPT%20vs.,of%20popular%20large%20language%20models).",
+          "snippet": "Mar 18, 2025 — GPT vs. LLM. Generative Pre-trained Transformer (GPT) refers to a family of LLMs created by OpenAI that are built on a...",
+          "source": "GrowthLoop",
+          "index": 2
+        },
+        {
+          "title": "Generative pre-trained transformer - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer#:~:text=A%20generative%20pre%2Dtrained%20transformer,able%20to%20generate%20novel%20content.",
+          "snippet": "A generative pre-trained transformer (GPT) is a type of large language model (LLM) that is widely used in generative AI chatbots.",
+          "source": "Wikipedia",
+          "index": 3
+        },
+        {
+          "title": "David Hillis' Post - LinkedIn",
+          "link": "https://www.linkedin.com/posts/davidjhillis_wait-isnt-gpt-the-same-as-llm-it-activity-7288254179637149696-B4GK#:~:text=the%20same%20thing!-,Here's%20a%20simple%20breakdown:%20LLM%20(Large%20Language%20Model)%20is,iPhone.%22%20Hope%20this%20helps.&text=Great%20explanation%20and%20clarification!",
+          "snippet": "Jan 23, 2025 — Here's a simple breakdown: LLM (Large Language Model) is like saying \"smartphone.\" It's a general term for any AI mode...",
+          "source": "LinkedIn",
+          "index": 4
+        },
+        {
+          "title": "LLM's vs GPT's | Whats the Differance? - AI Integrations",
+          "link": "https://aiintegrations.tech/blog/llm-vs-gpt",
+          "snippet": "Jan 12, 2024 — Key Differences Between LLMs and GPTs * Scope: LLMs are more versatile, handling tasks like translation, summarizatio...",
+          "source": "AI Integrations",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gR1BUIGFuZCBMTE0/IiwibGsiOiJHZ3BzYkcwZ2RuTWdaM0IwIiwiYnMiOiJjNVdQTVF2Q01CQ0ZjVDBWSEVRa09CeXVvcGJpNXREUnBRVUh3VG5hUzF0STB0SkVxN19JbjZscHJPTHFjaHg4NzkxN0J3TFd4NXhiTEF4eWxMek95RTJkWGJoYlZKbVN4RUtqS1ZRbENTM1Z5a1RUQndzRHRtci1jc0VXRnA4Y214T21oUkJVa3o0VG5zZzJSQnAzLXdOeW5XSWNKMUU0WUNDbHdxdkJyTEt3aE5tM3BFYTZjWC00RkM3Y3E0ZXMzNm83QUJITXZaelg1TU0yYU84Vm1kYVF4TzktN28xbkVFN1ktSWNwMmJGUjd3VSIsImlkIjoiZmNfbTlTTWFlSERPYnpVMWU4UGpQX3d1UVlfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gR1BUIGFuZCBMTE0%2FIiwibGsiOiJHZ3BzYkcwZ2RuTWdaM0IwIiwiYnMiOiJjNVdQTVF2Q01CQ0ZjVDBWSEVRa09CeXVvcGJpNXREUnBRVUh3VG5hUzF0STB0SkVxN19JbjZscHJPTHFjaHg4NzkxN0J3TFd4NXhiTEF4eWxMek95RTJkWGJoYlZKbVN4RUtqS1ZRbENTM1Z5a1RUQndzRHRtci1jc0VXRnA4Y214T21oUkJVa3o0VG5zZzJSQnAzLXdOeW5XSWNKMUU0WUNDbHdxdkJyTEt3aE5tM3BFYTZjWC00RkM3Y3E0ZXMzNm83QUJITXZaelg1TU0yYU84Vm1kYVF4TzktN28xbkVFN1ktSWNwMmJGUjd3VSIsImlkIjoiZmNfbTlTTWFlSERPYnpVMWU4UGpQX3d1UVlfMiJ9"
+    },
+    {
+      "question": "What is an example of a LLM?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "LLM examples include GPT-4 (OpenAI), Gemini (Google), Claude (Anthropic), and Llama (Meta), powering chatbots, content generation, and coding assistance like GitHub Copilot; other key models are BERT, BLOOM, Mistral, and Cohere, used in search, enterprise AI, and research for understanding and generating human-like text, handling complex reasoning, and even processing images. These models are foundational to modern AI applications, enabling tasks from creative writing to complex data analysis, notes Databricks and Repsol.",
+          "snippet_links": [
+            {
+              "text": "Mistral",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Mistral&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUInAEQAQ"
+            },
+            {
+              "text": "Cohere",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cohere&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUInAEQAg"
+            },
+            {
+              "text": "Databricks",
+              "link": "https://www.databricks.com/glossary/large-language-models-llm"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "GPT-4 (OpenAI), Gemini (Google), Claude (Anthropic), and Llama (Meta)"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a simple explanation of how large language models work:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=lXIedWJRqd4&t=7",
+            "thumbnail": "https://i.ytimg.com/vi/lXIedWJRqd4/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kXAiCz_C8g2Jdf0IgHmN84csOXog",
+            "source": "Data Science Dojo",
+            "date": "Nov 24, 2023"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Popular & Widely Used LLMs:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "GPT Series (OpenAI): GPT-3.5, GPT-4, GPT-4o, known for dialogue, reasoning, and multimodal capabilities.",
+              "reference_indexes": [
+                4,
+                7
+              ]
+            },
+            {
+              "snippet": "Gemini (Google DeepMind): Advanced multimodal reasoning and long-context understanding.",
+              "reference_indexes": [
+                4,
+                6
+              ]
+            },
+            {
+              "snippet": "Claude (Anthropic): Focuses on safety, handling very long texts and complex reasoning.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "snippet": "LLaMA (Meta): Popular open-weight models for research and startups.",
+              "snippet_links": [
+                {
+                  "text": "LLaMA (Meta)",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=LLaMA+(Meta)&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUI_AEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Mistral & Mixtral (Mistral AI): Efficient, high-performance open-source models.",
+              "snippet_links": [
+                {
+                  "text": "Mistral & Mixtral (Mistral AI)",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Mistral+%26+Mixtral+(Mistral+AI)&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUIiAIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "BERT (Google) & RoBERTa: Strong for natural language understanding, used in search.",
+              "snippet_links": [
+                {
+                  "text": "BERT (Google)",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=BERT+(Google)&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUIigIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Enterprise & Specialized LLMs:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Cohere (Command, Rerank, Embed): Enterprise-focused, deployable on-premises for sensitive data.",
+              "snippet_links": [
+                {
+                  "text": "Cohere",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cohere&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUIoAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                1
+              ]
+            },
+            {
+              "snippet": "Jurassic-1 (AI21 Labs): Focuses on creative writing and text generation.",
+              "snippet_links": [
+                {
+                  "text": "Jurassic-1",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Jurassic-1&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUIwAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Qwen (Alibaba): Powerful open models like Qwen 3 and Qwen 2.5-Max.",
+              "reference_indexes": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains the concept of tokens in large language models:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=EWvNQjAaOHw&t=221",
+            "thumbnail": "https://i.ytimg.com/vi/EWvNQjAaOHw/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kJAWIak44dGeW7JlxXw5IJfySYPw",
+            "source": "Andrej Karpathy",
+            "date": "Feb 27, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Applications & Examples:",
+          "reference_indexes": [
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "ChatGPT/Bard (now Gemini): Conversational AI chatbots.",
+              "snippet_links": [
+                {
+                  "text": "ChatGPT",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=ChatGPT&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUI4QEQAQ"
+                }
+              ]
+            },
+            {
+              "snippet": "GitHub Copilot: AI pair programmer for coding.",
+              "snippet_links": [
+                {
+                  "text": "GitHub Copilot",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=GitHub+Copilot&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUI6gEQAQ"
+                }
+              ]
+            },
+            {
+              "snippet": "Email/Content Writers: Tools for drafting emails, marketing copy, etc."
+            },
+            {
+              "snippet": "Wayfair's Agent Co-pilot: Provides real-time sales chat recommendations."
+            },
+            {
+              "snippet": "Walmart's Product Attribute Extraction: Extracts product info from PDFs.",
+              "snippet_links": [
+                {
+                  "text": "Walmart",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Walmart&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQxccNegUI-gEQAQ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains how a large language model can generate a website from a sketch:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2023",
+            "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3l9bzv6Fn3fWykiT4hesrXSnhJfmw",
+            "source": "Andrej Karpathy",
+            "date": "Nov 22, 2023"
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "30 of the best large language models in 2026 - TechTarget",
+          "link": "https://www.techtarget.com/whatis/feature/12-of-the-best-large-language-models#:~:text=Cohere%20is%20an%20enterprise%20AI,Attention%20Is%20All%20You%20Need.%22",
+          "snippet": "Dec 3, 2025 — Cohere is an enterprise AI platform that provides several LLMs, including Command, Rerank and Embed. These LLMs can be ...",
+          "source": "TechTarget",
+          "index": 0
+        },
+        {
+          "title": "LLM (Large Language Models): What are they and examples?",
+          "link": "https://www.repsol.com/en/energy-move-forward/innovation/llm/index.cshtml#:~:text=Examples%20of%20LLMs:,models%20such%20as%20GPT%2D3.",
+          "snippet": "Examples of LLMs: Some of the best known are: GPT (Generative Pre-trained Transformer): created by OpenAI, it is a base architectu...",
+          "source": "Repsol",
+          "index": 1
+        },
+        {
+          "title": "What is an LLM (large language model)? - Cloudflare",
+          "link": "https://www.cloudflare.com/learning/ai/what-is-large-language-model/#:~:text=Examples%20of%20real%2Dworld%20LLMs,instead%20of%20natural%20human%20language.",
+          "snippet": "Examples of real-world LLMs include ChatGPT (from OpenAI), Bard (Google), Llama (Meta), and Bing Chat (Microsoft). GitHub's Copilo...",
+          "source": "Cloudflare",
+          "index": 2
+        },
+        {
+          "title": "55 real-world LLM applications and use cases from top companies",
+          "link": "https://www.evidentlyai.com/blog/llm-applications#:~:text=E%2Dcommerce%20company%20Wayfair%20developed,and%20plan%20for%20future%20assortment.",
+          "snippet": "Jul 15, 2024 — E-commerce company Wayfair developed Agent Co-pilot, a Gen-AI assistant for digital sales agents. Co-pilot provides li...",
+          "source": "Evidently AI",
+          "index": 3
+        },
+        {
+          "title": "What is a Large Language Model (LLM) - GeeksforGeeks",
+          "link": "https://www.geeksforgeeks.org/artificial-intelligence/large-language-model-llm/#:~:text=Popular%20LLMs,source%20multilingual%20model%2C%20collaboratively%20developed.",
+          "snippet": "Sep 18, 2025 — Popular LLMs Some of the most widely used LLMs include: GPT-4 and GPT-4o (OpenAI): Advanced multimodal reasoning and d...",
+          "source": "GeeksforGeeks",
+          "index": 4
+        },
+        {
+          "title": "What are large language models (LLMs)? - Box Blog",
+          "link": "https://blog.box.com/what-are-large-language-models#:~:text=Large%20language%20models%20(LLMs)%20are,technology%20streamlines%20your%20business%20operations.",
+          "snippet": "Feb 3, 2025 — What are large language models (LLMs)? ... Large language models (LLMs) are a type of artificial intelligence (AI) that...",
+          "source": "Box Blog",
+          "index": 5
+        },
+        {
+          "title": "What are Large Language Models (LLMs)? - Databricks",
+          "link": "https://www.databricks.com/glossary/large-language-models-llm#:~:text=Examples%20of%20LLMs%20include%20BERT,adapt%20to%20growing%20business%20needs.",
+          "snippet": "Examples of LLMs include BERT, Claude, Gemini, Llama and the Generative Pretrained Transformer (GPT) family of LLMs. LLMs have sig...",
+          "source": "Databricks",
+          "index": 6
+        },
+        {
+          "title": "Understanding large language models: A comprehensive guide",
+          "link": "https://www.elastic.co/what-is/large-language-models#:~:text=Examples%20of%20popular%20large%20language%20models,-Popular%20large%20language&text=Many%20have%20been%20adopted%20by,and%20BloombergGPT%20for%20financial%20data.",
+          "snippet": "Examples of popular large language models ... Many have been adopted by people across industries. You've no doubt heard of ChatGPT...",
+          "source": "Elastic",
+          "index": 7
+        },
+        {
+          "title": "Awesome-LLM: a curated list of Large Language Model - GitHub",
+          "link": "https://github.com/Hannibal046/Awesome-LLM",
+          "snippet": "Trending LLM Projects * TinyZero - Clean, minimal, accessible reproduction of DeepSeek R1-Zero. * open-r1 - Fully open reproducti...",
+          "source": "GitHub",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgYSBMTE0/IiwibGsiOiJHZ3RzYkcwZ1pYaGhiWEJzWlEiLCJicyI6ImM1V1BNUXZDTUJDRmNUMFZIRVFrT0J5dW9wYmk1dERScFFVSHdUbmFTMXRJMHRKRXE3X0luNmxwck9McWNoeDg3OTE3QndMV3g1eGJMQXh5bEx6T3lFMmRYYmhiVkptU3hFS2pLVlFsQ1MzVnlrVFRCd3NEdG1yLWNzRVdGcDhjbXhPbWhSQlVrejRUbnNnMlJCcDMtd055bldJY0oxRTRZQ0Nsd3F2QnJMS3doTm0zcEVhNmNYLTRGQzdjcTRlczM2bzdBQkhNdlp6WDVNTTJhTzhWbWRhUXhPOS03bzFuRUU3WS1JY3AyYkZSN3dVIiwiaWQiOiJmY19tOVNNYWVIRE9ielUxZThQalBfd3VRWV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgYSBMTE0%2FIiwibGsiOiJHZ3RzYkcwZ1pYaGhiWEJzWlEiLCJicyI6ImM1V1BNUXZDTUJDRmNUMFZIRVFrT0J5dW9wYmk1dERScFFVSHdUbmFTMXRJMHRKRXE3X0luNmxwck9McWNoeDg3OTE3QndMV3g1eGJMQXh5bEx6T3lFMmRYYmhiVkptU3hFS2pLVlFsQ1MzVnlrVFRCd3NEdG1yLWNzRVdGcDhjbXhPbWhSQlVrejRUbnNnMlJCcDMtd055bldJY0oxRTRZQ0Nsd3F2QnJMS3doTm0zcEVhNmNYLTRGQzdjcTRlczM2bzdBQkhNdlp6WDVNTTJhTzhWbWRhUXhPOS03bzFuRUU3WS1JY3AyYkZSN3dVIiwiaWQiOiJmY19tOVNNYWVIRE9ielUxZThQalBfd3VRWV8yIn0%3D"
+    },
+    {
+      "question": "What are the 4 types of ML models?",
+      "type": "featured_snippet",
+      "snippet": "There are four types of machine learning algorithms: supervised, semi-supervised, unsupervised and reinforcement.",
+      "title": "A guide to the types of machine learning algorithms | SAS UK",
+      "link": "https://www.sas.com/en_gb/insights/articles/analytics/machine-learning-algorithms.html#:~:text=There%20are%20four%20types%20of,%2Dsupervised%2C%20unsupervised%20and%20reinforcement.",
+      "displayed_link": "https://www.sas.com › insights › articles › analytics › ma...",
+      "source_logo": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/_X0UuGAUEJ4mjljd4HSkh4sisb7JAT3Ptt7oJuDa6Jw.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNCB0eXBlcyBvZiBNTCBtb2RlbHM/IiwibGsiOiJHaFEwSUhSNWNHVnpJRzltSUcxc0lHMXZaR1ZzY3ciLCJicyI6ImM1V1BNUXZDTUJDRmNUMFZIRVFrT0J5dW9wYmk1dERScFFVSHdUbmFTMXRJMHRKRXE3X0luNmxwck9McWNoeDg3OTE3QndMV3g1eGJMQXh5bEx6T3lFMmRYYmhiVkptU3hFS2pLVlFsQ1MzVnlrVFRCd3NEdG1yLWNzRVdGcDhjbXhPbWhSQlVrejRUbnNnMlJCcDMtd055bldJY0oxRTRZQ0Nsd3F2QnJMS3doTm0zcEVhNmNYLTRGQzdjcTRlczM2bzdBQkhNdlp6WDVNTTJhTzhWbWRhUXhPOS03bzFuRUU3WS1JY3AyYkZSN3dVIiwiaWQiOiJmY19tOVNNYWVIRE9ielUxZThQalBfd3VRWV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlZrdGZXSEoyVFhkT2FHUndkblpKUXpoVFlVaENjRVJ4VGxaVGF6WTVXamhrZGt4SVJUQmlPSEZ5YUZSQk5qRlhkVEZyYWxaWlVXNDBjRlJzU0ZaVVZqVlRVVEpDVmxSM2QwWlphR2RuVEZweWVrUnFiVVJHTFdaRFFSSVhiVGxUVFdGbFNFUlBZbnBWTVdVNFVHcFFYM2QxVVZrYUlrRktTMHhHYlVwcGFXcDVjVWhmYW1kQ2FVbG9SalI1UlU1RWFWRTNXV3hMTUhjIiwiZmN2IjoiMyIsImVpIjoibTlTTWFlSERPYnpVMWU4UGpQX3d1UVkiLCJxYyI6ImMtT1NLYzlJTEZISUxGYklTU3hLVHdXU2VlbWxpVUJHYm41S2FvNEFRLTBHSXhkN0FBIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNCB0eXBlcyBvZiBNTCBtb2RlbHM%2FIiwibGsiOiJHaFEwSUhSNWNHVnpJRzltSUcxc0lHMXZaR1ZzY3ciLCJicyI6ImM1V1BNUXZDTUJDRmNUMFZIRVFrT0J5dW9wYmk1dERScFFVSHdUbmFTMXRJMHRKRXE3X0luNmxwck9McWNoeDg3OTE3QndMV3g1eGJMQXh5bEx6T3lFMmRYYmhiVkptU3hFS2pLVlFsQ1MzVnlrVFRCd3NEdG1yLWNzRVdGcDhjbXhPbWhSQlVrejRUbnNnMlJCcDMtd055bldJY0oxRTRZQ0Nsd3F2QnJMS3doTm0zcEVhNmNYLTRGQzdjcTRlczM2bzdBQkhNdlp6WDVNTTJhTzhWbWRhUXhPOS03bzFuRUU3WS1JY3AyYkZSN3dVIiwiaWQiOiJmY19tOVNNYWVIRE9ielUxZThQalBfd3VRWV8yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "wNtayXicxZTbjqpIFIav50GGm71HwANqJ2SngOKgjYrHdt8QLLBEQBTweLffZe7mjeZppkC00daedDLJLGNR1Fr8qw5frV9_-u7K-_u3vxZJso5faHq_35dwGGLfKaEwoK34uEL0PPTjCC1-HHd8hUIxz1COywfNgW45qtSdnUas0-gte-Z-a0yp7BPenFmxsySKh2VMmzRpvN8rEnkpxSVnVdIYa_jqba0lbJTKDNssdWkrIAHgPzdI_ppGGlkE4q1LIH8ja5-YAbNPBK04KF5UL6aQBFmS9lmq_UhJJJnS7zwM9j2zLJyMiwvfxw4KqYQ0DLYW6YsGDO0-9uHsz4ryY-fDnPCyoGo-8DHRdUpQz7thqi81wHU3umftc1YJA0-DIN8v0qpYR1IX9g3wxAQIBAU4A_UgPgvJTJ7IwzFmiCRtY8IMQ88i8mBpFy1Q1oniFCVx2GRCeS5FE6_tKp6te240Rqu3bc1NduZhadBoRuL80LId21yYzPcMWhRfqY2L1AaNP5T19Fgdb_el15LAXpHNDv92S8lK7mH7zJ6dUybSIht9VVf3abt-j6gCwS3wCfP9foDsxZ_bGVlQPI0i1NlXg5th6Z6aPIcBpkDJ-_rN6Yog1ycgk59nAJjfcKWwSD3dPSySSDlNhYF-o3CxTAlrBom9zCrr1M5ufBYlF61TBYd0pEV00zsvZQvNJhiK4BZ-5X3RMVmgdkb2yzb6Fz8EF0bvkCuiCv1k2OKqE83v9TfKBjU4y3JrvcZgp-xzNMNg9oWKiv4PeAv1VhQ_wmt8Bq8Bxc_qbX407_W2n723QcGZm5HD-15v9xdXPpt3eAdXeAcP6-0NvAL4BF7hGbz4A7zwFl7tObxQv8JLki9v6m12CdIpFeD9cr19-0K9zRh2zo_b4rtd4qdFWK27ig2QtsZQrogL7u0g1xVuqo7YzoMiPA-SF8v2v5uu_SKUW8nRpjb8ZGEl39z4m29F2CHtCm8t0glC2_F_UIEfhTxj1ZiNJG2PVkOtuJOoPOrFE2Fz4urjGseKZWat7YLWSTdOU6QDvApZodkvQy6Rx47sTMzmK6psJ_2uy22FBO6Wc9GYeW-JyPnsFPbbB38uVYY_zUlzNB4JNdh16yqjNqVh_bV9bMCyKsT2sNmxWqdpOB7O5Z_mPptXzKsdWcaKZIu2QQWWHTs8SwUR4sm2VzHoGGCCAQKAipFlOvGOr804e24hdt5ElXLNRlSAk-OarzepeBXx7D_qU8KT",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=wNtayXicxZTbjqpIFIav50GGm71HwANqJ2SngOKgjYrHdt8QLLBEQBTweLffZe7mjeZppkC00daedDLJLGNR1Fr8qw5frV9_-u7K-_u3vxZJso5faHq_35dwGGLfKaEwoK34uEL0PPTjCC1-HHd8hUIxz1COywfNgW45qtSdnUas0-gte-Z-a0yp7BPenFmxsySKh2VMmzRpvN8rEnkpxSVnVdIYa_jqba0lbJTKDNssdWkrIAHgPzdI_ppGGlkE4q1LIH8ja5-YAbNPBK04KF5UL6aQBFmS9lmq_UhJJJnS7zwM9j2zLJyMiwvfxw4KqYQ0DLYW6YsGDO0-9uHsz4ryY-fDnPCyoGo-8DHRdUpQz7thqi81wHU3umftc1YJA0-DIN8v0qpYR1IX9g3wxAQIBAU4A_UgPgvJTJ7IwzFmiCRtY8IMQ88i8mBpFy1Q1oniFCVx2GRCeS5FE6_tKp6te240Rqu3bc1NduZhadBoRuL80LId21yYzPcMWhRfqY2L1AaNP5T19Fgdb_el15LAXpHNDv92S8lK7mH7zJ6dUybSIht9VVf3abt-j6gCwS3wCfP9foDsxZ_bGVlQPI0i1NlXg5th6Z6aPIcBpkDJ-_rN6Yog1ycgk59nAJjfcKWwSD3dPSySSDlNhYF-o3CxTAlrBom9zCrr1M5ufBYlF61TBYd0pEV00zsvZQvNJhiK4BZ-5X3RMVmgdkb2yzb6Fz8EF0bvkCuiCv1k2OKqE83v9TfKBjU4y3JrvcZgp-xzNMNg9oWKiv4PeAv1VhQ_wmt8Bq8Bxc_qbX407_W2n723QcGZm5HD-15v9xdXPpt3eAdXeAcP6-0NvAL4BF7hGbz4A7zwFl7tObxQv8JLki9v6m12CdIpFeD9cr19-0K9zRh2zo_b4rtd4qdFWK27ig2QtsZQrogL7u0g1xVuqo7YzoMiPA-SF8v2v5uu_SKUW8nRpjb8ZGEl39z4m29F2CHtCm8t0glC2_F_UIEfhTxj1ZiNJG2PVkOtuJOoPOrFE2Fz4urjGseKZWat7YLWSTdOU6QDvApZodkvQy6Rx47sTMzmK6psJ_2uy22FBO6Wc9GYeW-JyPnsFPbbB38uVYY_zUlzNB4JNdh16yqjNqVh_bV9bMCyKsT2sNmxWqdpOB7O5Z_mPptXzKsdWcaKZIu2QQWWHTs8SwUR4sm2VzHoGGCCAQKAipFlOvGOr804e24hdt5ElXLNRlSAk-OarzepeBXx7D_qU8KT"
+  },
+  "answer_box": {
+    "type": "dictionary_results",
+    "syllables": "large language model",
+    "pronunciation_audio": "https://ssl.gstatic.com/dictionary/static/sounds/20250617/large_language_model--1_us_1.mp3",
+    "phonetic": "/ˌlärj ˈlaNGɡwij ˌmäd(ə)l/",
+    "definitions": [
+      "a software tool capable of corpus-based linguistic analysis and prediction, particularly an artificial intelligence system that processes written instructions (prompts) and is capable of generating natural language text."
+    ],
+    "examples": [
+      "researchers can request access to query large language models"
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What Are Large Language Models (LLMs)?",
+      "link": "https://www.ibm.com/think/topics/large-language-models",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/large-language-models&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECDEQAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › large-language-...",
+      "favicon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkjt0lRCMwEhq4tXNlSUaVKY.png",
+      "snippet": "Large language models are AI systems capable of understanding and generating human language by processing vast amounts of text data.",
+      "snippet_highlighted_words": [
+        "AI systems capable of understanding and generating human language"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What are LLMs?",
+            "link": "https://www.ibm.com/think/topics/large-language-models#What+are+LLMs%3F"
+          },
+          {
+            "title": "Pretraining large language...",
+            "link": "https://www.ibm.com/think/topics/large-language-models#Pretraining+large+language+models"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Large language models are AI systems capable of understanding and generating human language by processing vast amounts of text data.",
+          "source_info_link": "https://www.ibm.com/think/topics/large-language-models",
+          "icon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkohEUtoBx4bWBnSDTqx5JfVgWdkGE-gMBP6ULDu68Sr7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/large-language-models&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Flarge-language-models",
+      "source": "IBM"
+    },
+    {
+      "position": 2,
+      "title": "Large language model",
+      "link": "https://en.wikipedia.org/wiki/Large_language_model",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Large_language_model&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECCoQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Large_language_model",
+      "favicon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkmfamYy3OenMqdXnmSJG_OE.png",
+      "snippet": "A large language model (LLM) is a language model trained with self-supervised machine learning on a vast amount of text, designed for natural language ...",
+      "snippet_highlighted_words": [
+        "a language model trained with self-supervised machine learning on a vast amount of text"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A large language model (LLM) is a language model trained with self-supervised machine learning on a vast amount of text, designed for natural language ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Large_language_model",
+          "icon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkid5XgOKunxw5ZSBs5b4dw4ufXSpFEky-JgTOSqAKOJ-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Large_language_model&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FLarge_language_model",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 3,
+      "title": "What is LLM? - Large Language Models Explained",
+      "link": "https://aws.amazon.com/what-is/large-language-model/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aws.amazon.com/what-is/large-language-model/&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECC0QAQ",
+      "displayed_link": "https://aws.amazon.com › ... › Generative AI",
+      "favicon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkuz9VTdiocXJwu71Yu3Wavw.png",
+      "snippet": "Large language models, also known as LLMs, are very large deep learning models that are pre-trained on vast amounts of data.",
+      "snippet_highlighted_words": [
+        "Large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models, also known as LLMs, are very large deep learning models that are pre-trained on vast amounts of data.",
+          "source_info_link": "https://aws.amazon.com/what-is/large-language-model/",
+          "icon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkpsfG7pHYvL39Wvtvz1YddYmtv9siMHLRH8pR9bPltfm.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://aws.amazon.com/what-is/large-language-model/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Faws.amazon.com%2Fwhat-is%2Flarge-language-model%2F",
+      "source": "Amazon Web Services"
+    },
+    {
+      "position": 4,
+      "title": "AI Demystified: Introduction to large language models",
+      "link": "https://uit.stanford.edu/service/techtraining/ai-demystified/llm",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://uit.stanford.edu/service/techtraining/ai-demystified/llm&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECDAQAQ",
+      "displayed_link": "https://uit.stanford.edu › service › ai-demystified › llm",
+      "favicon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkmPyd33l1XA1az9anOLuv8Y.png",
+      "date": "Dec 13, 2024",
+      "snippet": "Large language models (LLMs) are a type of artificial intelligence designed to understand and generate human-like text based on the input they ...",
+      "snippet_highlighted_words": [
+        "a type of artificial intelligence designed to understand and generate human-like"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models (LLMs) are a type of artificial intelligence designed to understand and generate human-like text based on the input they ...",
+          "source_info_link": "https://uit.stanford.edu/service/techtraining/ai-demystified/llm",
+          "icon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkiZ7cHgMHpZ3DoxIc4nWBDr-AxFFPtiGCtw-Z0Vx6T32.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://uit.stanford.edu/service/techtraining/ai-demystified/llm&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fuit.stanford.edu%2Fservice%2Ftechtraining%2Fai-demystified%2Fllm",
+      "source": "Stanford University"
+    },
+    {
+      "position": 5,
+      "title": "What are large language models (LLMs)?",
+      "link": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECCwQAQ",
+      "displayed_link": "https://azure.microsoft.com › cloud-computing-dictionary",
+      "favicon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkkruoQUfXB2nz4C3r2IdUdk.png",
+      "snippet": "Large language models (LLMs) are advanced AI systems that understand and generate natural language, or human-like text, using the data they've been trained on ...",
+      "snippet_highlighted_words": [
+        "advanced AI systems that understand and generate natural language"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models (LLMs) are advanced AI systems that understand and generate natural language, or human-like text, using the data they've been trained on ...",
+          "source_info_link": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms",
+          "icon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkoHqXpQlL3EA85bizOxNw30FR9ELUdjbvu5FCSG2ZSHp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fresources%2Fcloud-computing-dictionary%2Fwhat-are-large-language-models-llms",
+      "source": "Microsoft Azure"
+    },
+    {
+      "position": 6,
+      "title": "Large Language Model - Artificial Intelligence: The Basics",
+      "link": "https://itlc.northwoodtech.edu/introduction/ai/llm",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://itlc.northwoodtech.edu/introduction/ai/llm&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECFAQAQ",
+      "displayed_link": "https://itlc.northwoodtech.edu › introduction › llm",
+      "date": "Dec 9, 2025",
+      "snippet": "A Large Language Model (LLM) is a type of artificial intelligence that has been trained on a massive dataset of text and code.",
+      "snippet_highlighted_words": [
+        "Large Language Model",
+        "LLM"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A Large Language Model (LLM) is a type of artificial intelligence that has been trained on a massive dataset of text and code.",
+          "source_info_link": "https://itlc.northwoodtech.edu/introduction/ai/llm"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://itlc.northwoodtech.edu/introduction/ai/llm&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fitlc.northwoodtech.edu%2Fintroduction%2Fai%2Fllm",
+      "source": "Northwood Tech iTLC"
+    },
+    {
+      "position": 7,
+      "title": "What Are Large Language Models?",
+      "link": "https://www.oracle.com/artificial-intelligence/large-language-model/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.oracle.com/artificial-intelligence/large-language-model/&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECC4QAQ",
+      "displayed_link": "https://www.oracle.com › Cloud › Artificial Intelligence",
+      "favicon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkrWCMXtp3UwYm1w97-nmOLI.png",
+      "date": "Jul 29, 2025",
+      "snippet": "Large language models, or LLMs for short, are an increasingly popular type of artificial intelligence designed primarily to generate human-like ...",
+      "snippet_highlighted_words": [
+        "an increasingly popular type of artificial intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models, or LLMs for short, are an increasingly popular type of artificial intelligence designed primarily to generate human-like ...",
+          "source_info_link": "https://www.oracle.com/artificial-intelligence/large-language-model/",
+          "icon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkmKAJ8JI5txk1rHVtGtAxc1gI-mJBGDX-gDEytGiY6wm.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.oracle.com/artificial-intelligence/large-language-model/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.oracle.com%2Fartificial-intelligence%2Flarge-language-model%2F",
+      "source": "Oracle"
+    },
+    {
+      "position": 8,
+      "title": "Large Language Models (LLMs) with Google AI",
+      "link": "https://cloud.google.com/ai/llms",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cloud.google.com/ai/llms&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQFnoECCsQAQ",
+      "displayed_link": "https://cloud.google.com › llms",
+      "favicon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkmqAHuDe6heUz_5YZj-M-UU.png",
+      "snippet": "A large language model (LLM) is a statistical language model, trained on a massive amount of data, that can be used to generate and translate text and other ...",
+      "snippet_highlighted_words": [
+        "a statistical language model, trained on a massive amount of data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A large language model (LLM) is a statistical language model, trained on a massive amount of data, that can be used to generate and translate text and other ...",
+          "source_info_link": "https://cloud.google.com/ai/llms",
+          "icon": "https://serpapi.com/searches/698cd49b99d5f42ed5f58864/images/QeU9HCRW2mtZzxX6e1WIkvC0PNDqrK-X5nDC5e9vF53Swa_C6HKHgPlfavD6pBeX.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cloud.google.com/ai/llms&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcloud.google.com%2Fai%2Fllms",
+      "source": "Google Cloud"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Mehul Mohan",
+      "author_description": "Company",
+      "source": "YouTube",
+      "duration": "16:09",
+      "extensions": [
+        "4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/CwTeSDZSUxM/hqdefault.jpg"
+      ],
+      "title": "LLM Internals (Must Know As A Developer)",
+      "link": "https://www.youtube.com/watch?v=CwTeSDZSUxM",
+      "date": "2 days ago"
+    },
+    {
+      "author": "Jyoti Dabass",
+      "author_description": "AI engineer & researcher",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQENtlsAmXW9UuMHAoJdIr100m1I5lAiU66oGsyjEIHvRk2RmMd0tI61nvbTNhgmkhubMEE7qa-jqU6-5bEqDKd3CSwYyio6e-M9pB7Qn1Y5smI&usqp=CAI&s&ec=121528429"
+      ],
+      "title": "A Friendly Introduction to Large Language Models: Architecture, Attention, Pretraining…",
+      "link": "https://medium.com/tech-ai-made-easy/a-friendly-introduction-to-large-language-models-architecture-attention-pretraining-539c08126c4d",
+      "date": "Dec 11, 2025"
+    },
+    {
+      "author": "technologyreview",
+      "author_description": "Technology publication",
+      "source": "Facebook",
+      "extensions": [
+        "380+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1DLqOBpNhrhysywZc8pXRAIB-sIixCa7V3FH66Z02XXt2adesKd26orEhHqotrsWRdqg9oXk8tIKniQymYvaTBcI4sCNXug7UM7V-DT2eJxz&usqp=CAI&s&ec=121528429"
+      ],
+      "title": "Even though nobody fully understands how large language models work—and thus exactly what their limitations might be—hundreds of millions of people use this technology every day. If nobody knows how or why models spit out what they do, it’s hard to get",
+      "link": "https://www.facebook.com/technologyreview/photos/even-though-nobody-fully-understands-how-large-language-models-workand-thus-exac/1264523425536805/",
+      "date": "4 days ago"
+    },
+    {
+      "author": "Neo Kim",
+      "author_description": "System design newsletter writer",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp2m1eRk2_Di9O3t7QRzcOuwXSCAEQKPS3LA9VXqkSMT7CW0RmQ_K-6WB9pgLHXeflYknmqkiqcQFX_fHHn5lwEsrXumdTPSqnM7PGut6Ezflo&usqp=CAI&s&ec=121528429"
+      ],
+      "title": "If you're just getting started with LLM, learn these 30 concepts: A Large Language Model (LLM) is an AI that can read and write like humans. It's trained on large amounts of text and predicts the best next word, repeatedly. When you ask a question, it generates",
+      "link": "https://www.linkedin.com/posts/nk-systemdesign-one_if-youre-just-getting-started-with-llm-activity-7424801682422738945-9nNo",
+      "date": "1 week ago"
+    },
+    {
+      "author": "ARCTutorials",
+      "author_description": "Python tutorials",
+      "source": "YouTube",
+      "duration": "4:17",
+      "extensions": [
+        "50+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/VK2kqBfKnqk/hqdefault.jpg"
+      ],
+      "title": "[2026] What is an LLM? Large Language Models Explained (Part 2) | AI Made Easy",
+      "link": "https://www.youtube.com/watch?v=VK2kqBfKnqk",
+      "date": "5 days ago"
+    },
+    {
+      "author": "hackjunction",
+      "author_description": "Hackathon organizer",
+      "source": "Instagram",
+      "duration": "0:17",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVZ7ZagWwV33wS4Q0VN0QS62riK30V6BoJ4iUJCGZq-P9IXluLTwVkNnz0kmhnHyK6L8rSlsQq9IEJiwSkZqQ5055E980zwFxoVed2Ac0efwcF&usqp=CAI&s=10&ec=121528429"
+      ],
+      "title": "An LLM (Large Language Model) is an artificial intelligence system trained on massive amounts of text to understand and generate human-like language. It works by predicting the next word or token based on context, patterns, and probabilities learned during training. LLMs can answer questions, write text, summarize information, translate languages, and help with coding or reasoning tasks. They do not “think” or “understand” like humans but statistically model language very effectively. Examples of LLMs are the models behind tools like ChatGPT, which interact with users through natural conversation.",
+      "link": "https://www.instagram.com/reel/DT5mDe0CMN5/",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "r/PetPeeves",
+      "source": "Reddit",
+      "extensions": [
+        "100+ comments "
+      ],
+      "title": "Referring to large language models as \"AI\"",
+      "snippet": "Popular comment · LLMs are an aspect of machine learning. Machine learning comes under the broader umbrella term \"AI\" LLMs are AI. They're nothing like AIs from sci-fi, but they're still \"AI\"",
+      "link": "https://www.reddit.com/r/PetPeeves/comments/1qvpfla/referring_to_large_language_models_as_ai/",
+      "date": "1 week ago"
+    },
+    {
+      "author": "Lex Clips",
+      "author_description": "Lex Fridman podcast clips",
+      "source": "YouTube",
+      "duration": "20:00",
+      "extensions": [
+        "18.9K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/44mKM4WxSOA/hqdefault.jpg"
+      ],
+      "title": "How modern LLMs work | Lex Fridman Podcast",
+      "link": "https://www.youtube.com/watch?v=44mKM4WxSOA",
+      "date": "6 days ago"
+    },
+    {
+      "author": "Python_Dv",
+      "author_description": "High-level programming language",
+      "source": "X",
+      "extensions": [
+        "120+ likes "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyVsmgzxeFft4TjqU6iE-Uf7IrH4w8NmtzFeLA1-DzIVhfkaEEB5ZreD-zi1YvPJCkj4qiMiiZbk0OpvHV0D_ePTxc_RZWfxmboQdBaEedTmdQ&usqp=CAI&s&ec=121528429"
+      ],
+      "title": "What Are LLMs? 📊 Large Language Models are AI systems trained on vast text data to understand and generate human-like language. 🧬 Built on transformer architecture, they predict the next word using patterns in grammar, context, and knowledge. ⚡ From writing emails to coding and reasoning, they power tools like chatbots and assistants. 🔥 Flaws like bias exist, but they’re reshaping how machines think. Language is the new code.",
+      "link": "https://x.com/Python_Dv/status/1995679169800450417?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet",
+      "date": "Dec 2, 2025"
+    },
+    {
+      "author": "Aishwarya Srinivasan",
+      "author_description": "AI advocate & data scientist",
+      "source": "YouTube",
+      "duration": "13:32",
+      "extensions": [
+        "24.2K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/U07MHi4Suj8/hqdefault.jpg"
+      ],
+      "title": "How to Actually Learn LLMs in 2026 | Ex-Google, Microsoft Engineer",
+      "link": "https://www.youtube.com/watch?v=U07MHi4Suj8",
+      "date": "1 week ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRmLmrT0AAPdocFPoJW1F9qPIAHgG9xqDSYnrZu4LBxOfYkrlmcJiq9ayWQDKDZJRs5impa0NExHq7dIrbOa4-G&ec=121528429"
+    },
+    {
+      "author": "Vu Trinh",
+      "author_description": "Data engineering articles author",
+      "source": "Substack",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpMJ6i5yfSXgd8BJxucHxifLUw5W2C3PIiqWtlJLlPr-eiR5qhcr2Km7DjeRVGAnya8_Q0nyrXqsUV3h2eDcqCpqvHwSpwloAQDXp1v9BxLEW&usqp=CAI&s&ec=121528429"
+      ],
+      "title": "Everything you need to know about LLMs",
+      "link": "https://vutr.substack.com/p/everything-you-need-to-know-about-bee",
+      "date": "Dec 15, 2025"
+    },
+    {
+      "author": "Vandana Verma",
+      "author_description": "Cybersecurity leader & speaker",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQecunU_XM9n6MHlpnI0rPtXYKRZlV5MBhatuUnNeEYELFOTlB1gY3LdVqMBRNky_ucebPfbl9QcDraOdIVXqlPDugdcfyROShQENHjVrKRpmmD&usqp=CAI&s&ec=121528429"
+      ],
+      "title": "Learning about Large Language Models (LLMs)",
+      "link": "https://www.linkedin.com/pulse/learning-large-language-models-llms-vandana-verma-6rscc",
+      "date": "1 month ago"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Large language models examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Large+language+models+examples&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Large+language+models+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "What is large language model in llm",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+large+language+model+in+llm&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhjEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model+in+llm"
+    },
+    {
+      "block_position": 1,
+      "query": "Is ChatGPT a large language model",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Is+ChatGPT+a+large+language+model&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Is+ChatGPT+a+large+language+model"
+    },
+    {
+      "block_position": 1,
+      "query": "List of large language models",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=List+of+large+language+models&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhYEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=List+of+large+language+models"
+    },
+    {
+      "block_position": 1,
+      "query": "How to create a large language model",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+to+create+a+large+language+model&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+to+create+a+large+language+model"
+    },
+    {
+      "block_position": 1,
+      "query": "Large language model AI",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Large+language+model+AI&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Large+language+model+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "What is LLM in generative AI",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+LLM+in+generative+AI&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+LLM+in+generative+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "Large language model vs generative AI",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Large+language+model+vs+generative+AI&sa=X&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Large+language+model+vs+generative+AI"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=10&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8NMDegQICBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=10&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAE",
+      "3": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=20&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAG",
+      "4": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=30&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAI",
+      "5": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=40&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAK",
+      "6": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=50&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAM",
+      "7": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=60&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAO",
+      "8": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=70&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAQ",
+      "9": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=80&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAS",
+      "10": "https://www.google.com/search?q=What+is+large+language+model?&sca_esv=5b6dfac1f9c325dc&ei=m9SMaeHDObzU1e8PjP_wuQY&start=90&sa=N&sstk=Af77f_c4UeDvjNR459eWpV1XAsCxVZy_zf1PJkpZMxu29bacpmkweeS-Z_dfjd9myqfS-WFAeeUinnk7qRsVtPl0knr3VBwV4bp5Yw&ved=2ahUKEwih_aG5ktKSAxU8avUHHYw_PGcQ8tMDegQICBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+large+language+model%3F&start=90"
+    }
+  }
+}

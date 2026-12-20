@@ -1,0 +1,501 @@
+{
+  "search_metadata": {
+    "id": "698d9d5bf5c2f89be0c5f8f5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/zAtFlpHjAHgGsX6c44vK0w/698d9d5bf5c2f89be0c5f8f5.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/zAtFlpHjAHgGsX6c44vK0w/698d9d5bf5c2f89be0c5f8f5.json_with_pixel_position",
+    "created_at": "2026-02-12 09:28:59 UTC",
+    "processed_at": "2026-02-12 09:28:59 UTC",
+    "google_url": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&oq=Tesla+Q1+2025+earnings+and+delivery+numbers&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/zAtFlpHjAHgGsX6c44vK0w/698d9d5bf5c2f89be0c5f8f5.html",
+    "total_time_taken": 1.96
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Tesla Q1 2025 earnings and delivery numbers",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Tesla Q1 2025 earnings and delivery numbers",
+    "total_results": 188000,
+    "time_taken_displayed": 1.02,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Live: Tesla Q1 Earnings Report Coverage & Analysis (Q1-25)",
+      "link": "https://www.youtube.com/watch?v=-FRh-cnaZ7w",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrvSK57IZOlqyQEZCHjKzn6hOZIX4wHSJFGhAanCPVZu0GbYRTodcnRA&s",
+      "channel": "Tesla Daily",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Tesla Q1 2025 Financial Results and Q&A Webcast",
+      "link": "https://www.youtube.com/watch?v=vs4cfyyMWhQ",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwVCpSFJQ6pUD4dazTm3gG9I0_qpCI8wbS-FcEq13vHqA780xSwGnCmQ&s",
+      "channel": "Tesla",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Tesla Q1-2025 Delivery Shock: HUGE Earnings Upside! (You ...",
+      "link": "https://www.youtube.com/watch?v=hiO489ODuwc",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6BrKPb3_5Q3Wwc-uCITtlunnc9WzCU2H8wlaDqCklo4Ze&s",
+      "channel": "Curious Pejjy",
+      "platform": "YouTube",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Tesla Delivery #'s + MASSIVE Silver-Lining!",
+          "link": "https://www.youtube.com/watch?v=hiO489ODuwc&t=0",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVswsocqn4_Sb9DSm00L1NDyVBSgnlvO7QOSpuyw5S6g&s"
+        },
+        {
+          "time": "01:09",
+          "title": "Tesla Q1-2025 Delivery/Energy Report",
+          "link": "https://www.youtube.com/watch?v=hiO489ODuwc&t=69",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtun25-MPerItmu1i9vAPHbePCpccEBLige69_yhFWEQ&s"
+        },
+        {
+          "time": "04:00",
+          "title": "Wall Street's Q1 Earnings Expectations",
+          "link": "https://www.youtube.com/watch?v=hiO489ODuwc&t=240",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPuOQGC_nagYLz8urNgUpCn2RV_KIzK2qb339UTYliA&s"
+        },
+        {
+          "time": "04:26",
+          "title": "Tesla Q1 Earnings EST (NOT FINAL)",
+          "link": "https://www.youtube.com/watch?v=hiO489ODuwc&t=266",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSWjIaHjU2ShTDGFVHLjED4W-mD9IQNV0PxLK2Zb4Zgw&s"
+        },
+        {
+          "time": "08:29",
+          "title": "My Final Thoughts",
+          "link": "https://www.youtube.com/watch?v=hiO489ODuwc&t=509",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjIQODwssOYnDUUsO6Z49qwaGOJCohvj4CVIhe2uhj_w&s"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What are Tesla Q1 earnings for 2025?",
+      "type": "featured_snippet",
+      "snippet": "When Tesla, Inc (TSLA) reported its first quarter (Q1) 2025 results on the 22nd of April, the company's top and bottom lines both missed aggregate LSEG expectations, with reported revenue of $19.34 billion versus expectations of $21.11 billion and earnings per share of $0.27 cents (adjusted) versus expectations of ...",
+      "title": "Why Tesla's Stock Rose Despite Dismal Q1 Earnings",
+      "link": "https://leverageshares.com/es/insights/why-teslas-stock-rose-despite-dismal-q1-earnings/#:~:text=When%20Tesla%2C%20Inc%20(TSLA),cents%20(adjusted)%20versus%20expectations%20of",
+      "displayed_link": "https://leverageshares.com › insights › why-teslas-stock-r...",
+      "source_logo": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/xK2xVcLzIi6sDCU7xmrvXz8fshenk43Qd9g6O6dbNOI.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IldoYXQgYXJlIFRlc2xhIFExIGVhcm5pbmdzIGZvciAyMDI1PyIsImxrIjoiR2lKM2FHRjBJR2x6SUhSbGMyeGhJSEV4SUdWaGNtNXBibWR6SUdadmNpQXlNREkxIiwiYnMiOiJjMzJRdXdyQ1FCQkZzZDNLTWtTRVFkSm9JdWlDZGNCS0t4V0VkTXFRYk14Q0htUjNZd2ppeF9rRmZvZU4zMkJlV21pd0hjNjk5ekJrUXd3blFBVW9HT3laREJGMmMyQW9ZaDZmSlBpSkFEcWpDMXQ3TEttaGpfSUs1UkpVVGFZZEpEa1FjNVhrRUdGY2dJdENnc2U5dHRsaklUOHpBVHl1UnByZXA2S1dQZ2wtRXVvN2tUWUpzaVdXODdZSUdQaGNTQVZwaGtLVlhPTFhVRzFUYjlyYV9VcUgtcUNwNjRUSmtVelhzbFZrVXZFSUZmUGUwd1dnNjJhaVBGVVNqZlB0UWsxOV9IbkR2MHdWNlBkZSIsImlkIjoiZmNfWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVVfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IldoYXQgYXJlIFRlc2xhIFExIGVhcm5pbmdzIGZvciAyMDI1PyIsImxrIjoiR2lKM2FHRjBJR2x6SUhSbGMyeGhJSEV4SUdWaGNtNXBibWR6SUdadmNpQXlNREkxIiwiYnMiOiJjMzJRdXdyQ1FCQkZzZDNLTWtTRVFkSm9JdWlDZGNCS0t4V0VkTXFRYk14Q0htUjNZd2ppeF9rRmZvZU4zMkJlV21pd0hjNjk5ekJrUXd3blFBVW9HT3laREJGMmMyQW9ZaDZmSlBpSkFEcWpDMXQ3TEttaGpfSUs1UkpVVGFZZEpEa1FjNVhrRUdGY2dJdENnc2U5dHRsaklUOHpBVHl1UnByZXA2S1dQZ2wtRXVvN2tUWUpzaVdXODdZSUdQaGNTQVZwaGtLVlhPTFhVRzFUYjlyYV9VcUgtcUNwNjRUSmtVelhzbFZrVXZFSUZmUGUwd1dnNjJhaVBGVVNqZlB0UWsxOV9IbkR2MHdWNlBkZSIsImlkIjoiZmNfWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVVfMSJ9"
+    },
+    {
+      "question": "How many cars did Tesla deliver in Q1 2025?",
+      "type": "featured_snippet",
+      "snippet": "Tesla reported 336,681 vehicle deliveries in the first quarter of 2025, a 13% decline from a year ago, two days after the electric vehicle company's stock wrapped up its worst quarter since 2022.",
+      "title": "336,681 vehicle deliveries",
+      "date": "Apr 2, 2025",
+      "link": "https://www.cnbc.com/2025/04/02/tesla-tsla-q1-2025-vehicle-delivery-and-production-numbers.html#:~:text=Tesla%20reported%20336%2C681%20vehicle%20deliveries,its%20worst%20quarter%20since%202022.",
+      "displayed_link": "https://www.cnbc.com › 2025/04/02 › tesla-tsla-q1-202...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IkhvdyBtYW55IGNhcnMgZGlkIFRlc2xhIGRlbGl2ZXIgaW4gUTEgMjAyNT8iLCJsayI6IkdpcG9iM2NnYldGdWVTQmpZWEp6SUdScFpDQjBaWE5zWVNCa1pXeHBkbVZ5SUdsdUlIRXhJREl3TWpVIiwiYnMiOiJjMzJRdXdyQ1FCQkZzZDNLTWtTRVFkSm9JdWlDZGNCS0t4V0VkTXFRYk14Q0htUjNZd2ppeF9rRmZvZU4zMkJlV21pd0hjNjk5ekJrUXd3blFBVW9HT3laREJGMmMyQW9ZaDZmSlBpSkFEcWpDMXQ3TEttaGpfSUs1UkpVVGFZZEpEa1FjNVhrRUdGY2dJdENnc2U5dHRsaklUOHpBVHl1UnByZXA2S1dQZ2wtRXVvN2tUWUpzaVdXODdZSUdQaGNTQVZwaGtLVlhPTFhVRzFUYjlyYV9VcUgtcUNwNjRUSmtVelhzbFZrVXZFSUZmUGUwd1dnNjJhaVBGVVNqZlB0UWsxOV9IbkR2MHdWNlBkZSIsImlkIjoiZmNfWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVVfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IkhvdyBtYW55IGNhcnMgZGlkIFRlc2xhIGRlbGl2ZXIgaW4gUTEgMjAyNT8iLCJsayI6IkdpcG9iM2NnYldGdWVTQmpZWEp6SUdScFpDQjBaWE5zWVNCa1pXeHBkbVZ5SUdsdUlIRXhJREl3TWpVIiwiYnMiOiJjMzJRdXdyQ1FCQkZzZDNLTWtTRVFkSm9JdWlDZGNCS0t4V0VkTXFRYk14Q0htUjNZd2ppeF9rRmZvZU4zMkJlV21pd0hjNjk5ekJrUXd3blFBVW9HT3laREJGMmMyQW9ZaDZmSlBpSkFEcWpDMXQ3TEttaGpfSUs1UkpVVGFZZEpEa1FjNVhrRUdGY2dJdENnc2U5dHRsaklUOHpBVHl1UnByZXA2S1dQZ2wtRXVvN2tUWUpzaVdXODdZSUdQaGNTQVZwaGtLVlhPTFhVRzFUYjlyYV9VcUgtcUNwNjRUSmtVelhzbFZrVXZFSUZmUGUwd1dnNjJhaVBGVVNqZlB0UWsxOV9IbkR2MHdWNlBkZSIsImlkIjoiZmNfWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVVfMSJ9"
+    },
+    {
+      "question": "What is the first quarter of 2025 for Tesla?",
+      "type": "featured_snippet",
+      "snippet": "Tesla takes top two The Tesla Model Y emerged as the best-selling BEV globally in the first quarter of 2025. With 201,773 units delivered, it accounted for 7.4% of the all-electric car market. Two markets drove demand, with 40.6% of the Model Y's deliveries occurring in China and 34.8% in the US.",
+      "title": "Powerful competition for Tesla in first quarter of 2025 - Autovista24",
+      "date": "May 19, 2025",
+      "link": "https://autovista24.autovistagroup.com/news/powerful-competition-for-tesla-in-first-quarter-of-2025/#:~:text=Tesla%20takes%20top%20two,and%2034.8%25%20in%20the%20US.",
+      "displayed_link": "https://autovista24.autovistagroup.com › news › powerfu...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLSuhNjzwGHyRmuSf8W9Py4IluqxkuSP1s4HhNqUj6w&s",
+      "source_logo": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/xK2xVcLzIi6sDCU7xmrvXw9skW8RKtibHekD8HSDkfA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGZpcnN0IHF1YXJ0ZXIgb2YgMjAyNSBmb3IgVGVzbGE/IiwibGsiOiJHaHQwWlhOc1lTQm1hWEp6ZENCeGRXRnlkR1Z5SUc5bUlESXdNalUiLCJicyI6ImMzMlF1d3JDUUJCRnNkM0tNa1NFUWRKb0l1aUNkY0JLS3hXRWRNcVFiTXhDSG1SM1l3aml4X2tGZm9lTjMyQmVXbWl3SGM2OTl6QmtRd3duUUFVb0dPeVpEQkYyYzJBb1loNmZKUGlKQURxakMxdDdMS21oal9JSzVSSlVUYVlkSkRrUWM1WGtFR0ZjZ0l0Q2dzZTl0dGxqSVQ4ekFUeXVScHJlcDZLV1BnbC1FdW83a1RZSnNpV1c4N1lJR1BoY1NBVnBoa0tWWE9MWFVHMVRiOXJhX1VxSC1xQ3A2NFRKa1V6WHNsVmtVdkVJRmZQZTB3V2c2MmFpUEZVU2pmUHRRazE5X0huRHYwd1Y2UGRlIiwiaWQiOiJmY19YSjJOYWZIVENKM05rUElQcmRhR3dRVV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGZpcnN0IHF1YXJ0ZXIgb2YgMjAyNSBmb3IgVGVzbGE%2FIiwibGsiOiJHaHQwWlhOc1lTQm1hWEp6ZENCeGRXRnlkR1Z5SUc5bUlESXdNalUiLCJicyI6ImMzMlF1d3JDUUJCRnNkM0tNa1NFUWRKb0l1aUNkY0JLS3hXRWRNcVFiTXhDSG1SM1l3aml4X2tGZm9lTjMyQmVXbWl3SGM2OTl6QmtRd3duUUFVb0dPeVpEQkYyYzJBb1loNmZKUGlKQURxakMxdDdMS21oal9JSzVSSlVUYVlkSkRrUWM1WGtFR0ZjZ0l0Q2dzZTl0dGxqSVQ4ekFUeXVScHJlcDZLV1BnbC1FdW83a1RZSnNpV1c4N1lJR1BoY1NBVnBoa0tWWE9MWFVHMVRiOXJhX1VxSC1xQ3A2NFRKa1V6WHNsVmtVdkVJRmZQZTB3V2c2MmFpUEZVU2pmUHRRazE5X0huRHYwd1Y2UGRlIiwiaWQiOiJmY19YSjJOYWZIVENKM05rUElQcmRhR3dRVV8xIn0%3D"
+    },
+    {
+      "question": "Is Tesla estimated delivery accurate in 2025?",
+      "type": "featured_snippet",
+      "snippet": "In 2025, Tesla's delivery estimates are still changing as the company improves how it builds and ships cars. Many customers are happy, but delivery accuracy depends on things like the model you choose and where you live. Keeping up with Tesla's updates and talking with other owners can help you stay informed.",
+      "title": "Is Tesla Estimated Delivery Accurate in 2025? Tesla Delivery Times ...",
+      "link": "https://sustainablebusinessmagazine.net/eco-review/is-tesla-estimated-delivery-accurate-in-2025-tesla-delivery-times-explained/#:~:text=In%202025%2C%20Tesla's%20delivery%20estimates,can%20help%20you%20stay%20informed.",
+      "displayed_link": "https://sustainablebusinessmagazine.net › eco-review › is-...",
+      "source_logo": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/xK2xVcLzIi6sDCU7xmrvX0O6I5P2I3QhvL3eHRJEm00.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IklzIFRlc2xhIGVzdGltYXRlZCBkZWxpdmVyeSBhY2N1cmF0ZSBpbiAyMDI1PyIsImxrIjoiR2lscGN5QjBaWE5zWVNCbGMzUnBiV0YwWldRZ1pHVnNhWFpsY25rZ1lXTmpkWEpoZEdVZ01qQXlOUSIsImJzIjoiYzMyUXV3ckNRQkJGc2QzS01rU0VRZEpvSXVpQ2RjQktLeFdFZE1xUWJNeENIbVIzWXdqaXhfa0Zmb2VOMzJCZVdtaXdIYzY5OXpCa1F3d25RQVVvR095WkRCRjJjMkFvWWg2ZkpQaUpBRHFqQzF0N0xLbWhqX0lLNVJKVVRhWWRKRGtRYzVYa0VHRmNnSXRDZ3NlOXR0bGpJVDh6QVR5dVJwcmVwNktXUGdsLUV1bzdrVFlKc2lXVzg3WUlHUGhjU0FWcGhrS1ZYT0xYVUcxVGI5cmFfVXFILXFDcDY0VEprVXpYc2xWa1V2RUlGZlBlMHdXZzYyYWlQRlVTamZQdFFrMTlfSG5EdjB3VjZQZGUiLCJpZCI6ImZjX1hKMk5hZkhUQ0ozTmtQSVByZGFHd1FVXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVUxYSTFNWEZMU210Qk1UUlhOM2wyVW5oV1pXVXlhR3RhZGpoclpVSk5MVUpOYlVkb2NHcERPVEJZTUhoQlZ6bEVabEJOY1RBMVVqbHFMV3RrWkhCa1Z5MUxXa0ZGVVRWWFYwMXZWbVprVjFKV01tTklXV1ozT1dGblVSSVhXRW95VG1GbVNGUkRTak5PYTFCSlVISmtZVWQzVVZVYUlrRktTMHhHYlV3eFF6RjBXR2xIUzNwNFMwUlZjRzVOVWtaaVdEbG9aMmRSUjNjIiwiZmN2IjoiMyIsImVpIjoiWEoyTmFmSFRDSjNOa1BJUHJkYUd3UVUiLCJxYyI6IkNpdDBaWE5zWVNCeE1TQXlNREkxSUdWaGNtNXBibWR6SUdGdVpDQmtaV3hwZG1WeWVTQnVkVzFpWlhKekVBQjlqNDhyUHciLCJxdWVzdGlvbiI6IklzIFRlc2xhIGVzdGltYXRlZCBkZWxpdmVyeSBhY2N1cmF0ZSBpbiAyMDI1PyIsImxrIjoiR2lscGN5QjBaWE5zWVNCbGMzUnBiV0YwWldRZ1pHVnNhWFpsY25rZ1lXTmpkWEpoZEdVZ01qQXlOUSIsImJzIjoiYzMyUXV3ckNRQkJGc2QzS01rU0VRZEpvSXVpQ2RjQktLeFdFZE1xUWJNeENIbVIzWXdqaXhfa0Zmb2VOMzJCZVdtaXdIYzY5OXpCa1F3d25RQVVvR095WkRCRjJjMkFvWWg2ZkpQaUpBRHFqQzF0N0xLbWhqX0lLNVJKVVRhWWRKRGtRYzVYa0VHRmNnSXRDZ3NlOXR0bGpJVDh6QVR5dVJwcmVwNktXUGdsLUV1bzdrVFlKc2lXVzg3WUlHUGhjU0FWcGhrS1ZYT0xYVUcxVGI5cmFfVXFILXFDcDY0VEprVXpYc2xWa1V2RUlGZlBlMHdXZzYyYWlQRlVTamZQdFFrMTlfSG5EdjB3VjZQZGUiLCJpZCI6ImZjX1hKMk5hZkhUQ0ozTmtQSVByZGFHd1FVXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "ipBXIHicxZTdkqI4FMev90HWG6cFae3WrqKmEknTNKNttNVxbigIEFEEm0_xbt5lL_eJ9mk2gN8fU9NVW7WnyoPJSf7nJPw4P_9yHW_xzx9_z6JoFT5xXJqmNer71LVqxF9yeph5hLN9NwzI7GuWiPcVEop8xXLE769CT7df3juv971FX-kHpi6neFQptoiaoYfWnCmu5yGnccwt_ryX2KAW1iyvprbAKtooq_4jXxP4erv2xulLtgD854bZj-ZORbvhzjp5qPBXDcE8zJ70ZPZcZVquwnhUKqnXikD5FgUgRKU00Xgo7RXo6UqlTFDYcxHDHdoFSAFYuZCF11KVR6MXykcpzoxul0q7Hfh8xS4fO2F3WxvTUYB9EINp7tF2IgbwGZbahYcN6QVsZmh0Q5kJYtDVYRMQdHnOg40gEsKJzyrkTMp44TkjYI8655AZKf4EYY5R573N-7LjCUNr1tQdoi2AhRpjaTVIbEtVI8ARg61zfd20TG2m8V8KYEm4JzY8JnZFmonrqRt2RbVvNVjf41rUCk_eA8zv79bdnxu6GenksSHEh5fcz0Xh8LCkBcAaLI7E6MFfJji81BLXQ42XGCEwOtktnZ6H7rZRlg3ScnD87aI9h3kILYoB7pYT-0IcgDDGkN1hxykmXi5y7DTYx8guBO0ixR-pPHoOJVJgTqaxLWbIcuSKrCQFF_mec39y2ek-QycFMdzi-lmDtz6VnaEdoGe8HXP6Eq_nAk14frD2gW2PNvNMWskP8dRqgy2X_tL4RCsl_we5R402J3dwRi69TS6CiP6q0W7v-NBoS1rUK-TigtzjRpvuQnTvCnIVtNiTe63RnpDbA78il94gV7kkl56Si2-QCxm53T25ioJOGy3dNtpjcj_baOHvN9qCX6t8nHbdeE5vdt8Xc9AdRKkw6VN5lrbvHkC3Caar8fADXum-9jJ60k33i-aYT1B4jTKz8iG-W6GrV3G9KvBCs2rpged4NKzqnlk1LddJrCCrevHSsIKwsnQDX-T1huD0XqdSKxgIP7Ruc_xG5UctIRPd9NZe5H3PfkwW_GCsPCfzb635RJUDr9mfp-46i5ZaJ1LJ5GGNRuv-nd24a8ZtRYZQfk1sgchYTt7jId4kfEd5a0WG6baf77N03MnAbPMoZZ5vYODbWJ3dufLw4U6L--OiqlD8WCBIgDqNXb-y1M3QEuuVZUBExkeDgh4GEwoIAJWQ6JoVJqKhG01Tb9fJI7mvt22jsqRRthIb9UroBWL9XyHLyyI",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ipBXIHicxZTdkqI4FMev90HWG6cFae3WrqKmEknTNKNttNVxbigIEFEEm0_xbt5lL_eJ9mk2gN8fU9NVW7WnyoPJSf7nJPw4P_9yHW_xzx9_z6JoFT5xXJqmNer71LVqxF9yeph5hLN9NwzI7GuWiPcVEop8xXLE769CT7df3juv971FX-kHpi6neFQptoiaoYfWnCmu5yGnccwt_ryX2KAW1iyvprbAKtooq_4jXxP4erv2xulLtgD854bZj-ZORbvhzjp5qPBXDcE8zJ70ZPZcZVquwnhUKqnXikD5FgUgRKU00Xgo7RXo6UqlTFDYcxHDHdoFSAFYuZCF11KVR6MXykcpzoxul0q7Hfh8xS4fO2F3WxvTUYB9EINp7tF2IgbwGZbahYcN6QVsZmh0Q5kJYtDVYRMQdHnOg40gEsKJzyrkTMp44TkjYI8655AZKf4EYY5R573N-7LjCUNr1tQdoi2AhRpjaTVIbEtVI8ARg61zfd20TG2m8V8KYEm4JzY8JnZFmonrqRt2RbVvNVjf41rUCk_eA8zv79bdnxu6GenksSHEh5fcz0Xh8LCkBcAaLI7E6MFfJji81BLXQ42XGCEwOtktnZ6H7rZRlg3ScnD87aI9h3kILYoB7pYT-0IcgDDGkN1hxykmXi5y7DTYx8guBO0ixR-pPHoOJVJgTqaxLWbIcuSKrCQFF_mec39y2ek-QycFMdzi-lmDtz6VnaEdoGe8HXP6Eq_nAk14frD2gW2PNvNMWskP8dRqgy2X_tL4RCsl_we5R402J3dwRi69TS6CiP6q0W7v-NBoS1rUK-TigtzjRpvuQnTvCnIVtNiTe63RnpDbA78il94gV7kkl56Si2-QCxm53T25ioJOGy3dNtpjcj_baOHvN9qCX6t8nHbdeE5vdt8Xc9AdRKkw6VN5lrbvHkC3Caar8fADXum-9jJ60k33i-aYT1B4jTKz8iG-W6GrV3G9KvBCs2rpged4NKzqnlk1LddJrCCrevHSsIKwsnQDX-T1huD0XqdSKxgIP7Ruc_xG5UctIRPd9NZe5H3PfkwW_GCsPCfzb635RJUDr9mfp-46i5ZaJ1LJ5GGNRuv-nd24a8ZtRYZQfk1sgchYTt7jId4kfEd5a0WG6baf77N03MnAbPMoZZ5vYODbWJ3dufLw4U6L--OiqlD8WCBIgDqNXb-y1M3QEuuVZUBExkeDgh4GEwoIAJWQ6JoVJqKhG01Tb9fJI7mvt22jsqRRthIb9UroBWL9XyHLyyI"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Tesla First Quarter 2025 Production, Deliveries & Deployments",
+      "link": "https://ir.tesla.com/press-release/tesla-first-quarter-2025-production-deliveries-and-deployments",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ir.tesla.com/press-release/tesla-first-quarter-2025-production-deliveries-and-deployments&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECBoQAQ",
+      "displayed_link": "https://ir.tesla.com › press-release › tesla-first-quarter-20...",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HmoPBUduZvLoqIjNeM2D1iE.png",
+      "date": "Apr 2, 2025",
+      "snippet": "AUSTIN, Texas, April 2, 2025 – In the first quarter, we produced over 362,000 vehicles, delivered over 336,000 vehicles and deployed 10.4 ...",
+      "snippet_highlighted_words": [
+        "delivered over 336,000 vehicles"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AUSTIN, Texas, April 2, 2025 – In the first quarter, we produced over 362,000 vehicles, delivered over 336,000 vehicles and deployed 10.4 ...",
+          "source_info_link": "https://ir.tesla.com/press-release/tesla-first-quarter-2025-production-deliveries-and-deployments",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HluzT0L61JElELNPjrJnIqP8iXtJNH_uhs-F5F5YoPoy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ir.tesla.com/press-release/tesla-first-quarter-2025-production-deliveries-and-deployments&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fir.tesla.com%2Fpress-release%2Ftesla-first-quarter-2025-production-deliveries-and-deployments",
+      "source": "Tesla Investor Relations"
+    },
+    {
+      "position": 2,
+      "title": "Tesla Announces 2025 Q1 Numbers: Lower Than ...",
+      "link": "https://www.notateslaapp.com/news/2626/tesla-announces-2025-q1-numbers-lower-than-expected-but-the-worst-may-be-over",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.notateslaapp.com/news/2626/tesla-announces-2025-q1-numbers-lower-than-expected-but-the-worst-may-be-over&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECBwQAQ",
+      "displayed_link": "https://www.notateslaapp.com › news › tesla-announces...",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1Hn_THP23zu0pKyH3UQDQ5E4.png",
+      "date": "5 days ago",
+      "snippet": "Tesla released its Q1 2025 delivery and production numbers this morning, reporting 336,681 vehicles delivered and 362,615 produced—marking ...",
+      "snippet_highlighted_words": [
+        "336,681 vehicles delivered and 362,615 produced"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla released its Q1 2025 delivery and production numbers this morning, reporting 336,681 vehicles delivered and 362,615 produced—marking ...",
+          "source_info_link": "https://www.notateslaapp.com/news/2626/tesla-announces-2025-q1-numbers-lower-than-expected-but-the-worst-may-be-over",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HpZNo04EHhtRpr-EXC2lroGSGlITE4eIJ612cOfFH5_g.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.notateslaapp.com/news/2626/tesla-announces-2025-q1-numbers-lower-than-expected-but-the-worst-may-be-over&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.notateslaapp.com%2Fnews%2F2626%2Ftesla-announces-2025-q1-numbers-lower-than-expected-but-the-worst-may-be-over",
+      "source": "Not a Tesla App"
+    },
+    {
+      "position": 3,
+      "title": "Tesla reports 13% drop in first-quarter vehicle deliveries ...",
+      "link": "https://www.cnbc.com/2025/04/02/tesla-tsla-q1-2025-vehicle-delivery-and-production-numbers.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/2025/04/02/tesla-tsla-q1-2025-vehicle-delivery-and-production-numbers.html&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECBkQAQ",
+      "displayed_link": "https://www.cnbc.com › 2025/04/02 › tesla-tsla-q1-202...",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1Hh3LTS6ZCXG00hHGXZ2DvDk.jpeg",
+      "date": "Apr 2, 2025",
+      "snippet": "Tesla reports 13% drop in first-quarter vehicle deliveries from a year ago · Total deliveries Q1 2025: 336,681 · Total production Q1 2025: 362,615.",
+      "snippet_highlighted_words": [
+        "Total deliveries Q1 2025: 336,681"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla reports 13% drop in first-quarter vehicle deliveries from a year ago · Total deliveries Q1 2025: 336,681 · Total production Q1 2025: 362,615.",
+          "source_info_link": "https://www.cnbc.com/2025/04/02/tesla-tsla-q1-2025-vehicle-delivery-and-production-numbers.html",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HipdaeYIJ9xrcznEOGtU-Uv6nPQhlIvqkiJWq8-yn9Db.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/2025/04/02/tesla-tsla-q1-2025-vehicle-delivery-and-production-numbers.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2F2025%2F04%2F02%2Ftesla-tsla-q1-2025-vehicle-delivery-and-production-numbers.html",
+      "source": "CNBC"
+    },
+    {
+      "position": 4,
+      "title": "Tesla Releases First Quarter 2025 Financial Results",
+      "link": "https://ir.tesla.com/press-release/tesla-releases-first-quarter-2025-financial-results",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ir.tesla.com/press-release/tesla-releases-first-quarter-2025-financial-results&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECBsQAQ",
+      "displayed_link": "https://ir.tesla.com › press-release › tesla-releases-first-qu...",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HrIdjBJbcB0aCDEW1Cqu5oQ.png",
+      "date": "Apr 22, 2025",
+      "snippet": "Tesla has released its financial results for the first quarter of 2025 by posting an update on its Investor Relations website.",
+      "snippet_highlighted_words": [
+        "financial results for the first quarter of 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla has released its financial results for the first quarter of 2025 by posting an update on its Investor Relations website.",
+          "source_info_link": "https://ir.tesla.com/press-release/tesla-releases-first-quarter-2025-financial-results",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1Hs4mp_zLzUskrzw46XS6KYoEqDCLaJg_nm0JPlhnoMSy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ir.tesla.com/press-release/tesla-releases-first-quarter-2025-financial-results&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fir.tesla.com%2Fpress-release%2Ftesla-releases-first-quarter-2025-financial-results",
+      "missing": [
+        "delivery"
+      ],
+      "must_include": {
+        "word": "delivery",
+        "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+Q1+2025+earnings+and+%22delivery%22+numbers&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ5t4CegQIJBAB"
+      },
+      "source": "Tesla Investor Relations"
+    },
+    {
+      "position": 5,
+      "title": "Tesla 2025 Q1 Quarterly Update Mega thread : r/teslamotors",
+      "link": "https://www.reddit.com/r/teslamotors/comments/1k5lowq/tesla_2025_q1_quarterly_update_mega_thread/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/teslamotors/comments/1k5lowq/tesla_2025_q1_quarterly_update_mega_thread/&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECFAQAQ",
+      "displayed_link": "370+ comments · 9 months ago",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HiMuuITXDJLqA9s0LpaQxOk.png",
+      "snippet": "The company produced 362,000 vehicles and delivered over 336,000. Deliveries of Tesla's Model 3 and Model Y were down 12%. While the company ...",
+      "snippet_highlighted_words": [
+        "delivered",
+        "Tesla's"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The company produced 362,000 vehicles and delivered over 336,000. Deliveries of Tesla's Model 3 and Model Y were down 12%. While the company ...",
+          "source_info_link": "https://www.reddit.com/r/teslamotors/comments/1k5lowq/tesla_2025_q1_quarterly_update_mega_thread/",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HoH5VdSI1pbC8dkRhzi2kDpYzJpznHLq_SkdiBSWkgbq.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/teslamotors/comments/1k5lowq/tesla_2025_q1_quarterly_update_mega_thread/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fteslamotors%2Fcomments%2F1k5lowq%2Ftesla_2025_q1_quarterly_update_mega_thread%2F",
+      "source": "Reddit · r/teslamotors"
+    },
+    {
+      "position": 6,
+      "title": "Tesla Delivery Numbers Q1 2025: What Investors Need",
+      "link": "https://finance.yahoo.com/news/tesla-delivery-numbers-q1-2025-013017490.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://finance.yahoo.com/news/tesla-delivery-numbers-q1-2025-013017490.html&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECFMQAQ",
+      "displayed_link": "https://finance.yahoo.com › news › tesla-delivery-numb...",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HuEcsBuGxXht8NiB2e3PBAU.png",
+      "date": "Apr 3, 2025",
+      "snippet": "Tesla's first-quarter deliveries slumped to 336000 compared to 387000 in the first quarter of 2024, a 13% drop.",
+      "snippet_highlighted_words": [
+        "336000"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla's first-quarter deliveries slumped to 336000 compared to 387000 in the first quarter of 2024, a 13% drop.",
+          "source_info_link": "https://finance.yahoo.com/news/tesla-delivery-numbers-q1-2025-013017490.html",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HoN8AjNM6ru-Kg7j6OxIXqGxT8tZSA99JE--dyqrpfoq.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://finance.yahoo.com/news/tesla-delivery-numbers-q1-2025-013017490.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffinance.yahoo.com%2Fnews%2Ftesla-delivery-numbers-q1-2025-013017490.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "position": 7,
+      "title": "Tesla (TSLA) shares company-compiled Q1 2025 delivery ...",
+      "link": "https://x.com/Teslarati/status/1906741884636336426?lang=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/Teslarati/status/1906741884636336426%3Flang%3Den&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECFQQAQ",
+      "displayed_link": "70+ likes · 10 months ago",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1Hi2xy0_hXIt7hCgZMqWXlCQ.png",
+      "snippet": "As noted in an Investor's Business Daily report, FactSet estimates suggest that Tesla will see vehicle deliveries of 407,900 units in Q1 2025.",
+      "snippet_highlighted_words": [
+        "407,900 units in Q1 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "As noted in an Investor's Business Daily report, FactSet estimates suggest that Tesla will see vehicle deliveries of 407,900 units in Q1 2025.",
+          "source_info_link": "https://x.com/Teslarati/status/1906741884636336426?lang=en",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HhNKKreLKJcpyey_EK-AaxMu22FlFDb-kJf3THyoOQyv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://x.com/Teslarati/status/1906741884636336426?lang=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fx.com%2FTeslarati%2Fstatus%2F1906741884636336426%3Flang%3Den",
+      "source": "X · Teslarati"
+    },
+    {
+      "position": 8,
+      "title": "tsla-20250422-gen.pdf",
+      "link": "https://ir.tesla.com/_flysystem/s3/sec/000162828025018851/tsla-20250422-gen.pdf",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ir.tesla.com/_flysystem/s3/sec/000162828025018851/tsla-20250422-gen.pdf&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECE8QAQ",
+      "displayed_link": "https://ir.tesla.com › _flysystem › sec › tsla-20250...",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HkaDYFY3YFKsObc1yjgTP50.png",
+      "date": "Apr 22, 2025",
+      "snippet": "On April 22, 2025, Tesla, Inc. released its financial results for the quarter ended March 31, 2025 by posting its First Quarter 2025 Update on ...",
+      "snippet_highlighted_words": [
+        "2025",
+        "Tesla",
+        "2025",
+        "2025"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "pages": 35
+          },
+          "extensions": [
+            "35 pages"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "On April 22, 2025, Tesla, Inc. released its financial results for the quarter ended March 31, 2025 by posting its First Quarter 2025 Update on ...",
+          "source_info_link": "https://ir.tesla.com/_flysystem/s3/sec/000162828025018851/tsla-20250422-gen.pdf",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1Hj1bQ6Pi3NUNnoSk6aH50h3ujT-8SId1Mk6_blyJSZwc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ir.tesla.com/_flysystem/s3/sec/000162828025018851/tsla-20250422-gen.pdf&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fir.tesla.com%2F_flysystem%2Fs3%2Fsec%2F000162828025018851%2Ftsla-20250422-gen.pdf",
+      "source": "Tesla Investor Relations"
+    },
+    {
+      "position": 9,
+      "title": "Tesla Q1 2025 earnings preview: What investors need to know",
+      "link": "https://www.ig.com/en/news-and-trade-ideas/tesla-q1-2025-earnings-preview--what-investors-need-to-know-250415",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ig.com/en/news-and-trade-ideas/tesla-q1-2025-earnings-preview--what-investors-need-to-know-250415&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQFnoECE4QAQ",
+      "displayed_link": "https://www.ig.com › Market analysis › Latest analysis",
+      "favicon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HpTXe1MNbRvraOZEDmwNG_0.png",
+      "date": "Apr 15, 2025",
+      "snippet": "A consensus of analyst forecasts expect Tesla to report revenue of approximately $21.81 billion and earnings per share (EPS) of $0.43 for Q1 2025.",
+      "snippet_highlighted_words": [
+        "Tesla",
+        "earnings",
+        "Q1"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A consensus of analyst forecasts expect Tesla to report revenue of approximately $21.81 billion and earnings per share (EPS) of $0.43 for Q1 2025.",
+          "source_info_link": "https://www.ig.com/en/news-and-trade-ideas/tesla-q1-2025-earnings-preview--what-investors-need-to-know-250415",
+          "icon": "https://serpapi.com/searches/698d9d5bf5c2f89be0c5f8f5/images/V_TAwKClTcHBJT3qKyr1HkN0ey6bZ-7PcVElqYoowCm_lwlcFZAJ6RU4ZWrt9syi.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ig.com/en/news-and-trade-ideas/tesla-q1-2025-earnings-preview--what-investors-need-to-know-250415&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ig.com%2Fen%2Fnews-and-trade-ideas%2Ftesla-q1-2025-earnings-preview--what-investors-need-to-know-250415",
+      "source": "IG Group"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Tesla q1 2025 earnings and delivery numbers usa",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+q1+2025+earnings+and+delivery+numbers+usa&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+q1+2025+earnings+and+delivery+numbers+usa"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla q1 deliveries 2024",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+q1+deliveries+2024&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhgEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+q1+deliveries+2024"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla q1 deliveries 2025",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+q1+deliveries+2025&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+q1+deliveries+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla q1 2025 earnings and delivery numbers 2022",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+q1+2025+earnings+and+delivery+numbers+2022&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhhEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+q1+2025+earnings+and+delivery+numbers+2022"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Q1 earnings 2025 date",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+Q1+earnings+2025+date&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+earnings+2025+date"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Q2 earnings 2025 date",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+Q2+earnings+2025+date&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhYEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q2+earnings+2025+date"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla deliveries Q2 2025",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+deliveries+Q2+2025&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+deliveries+Q2+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla delivery numbers date 2025",
+      "link": "https://www.google.com/search?sca_esv=bab5da91c7c319fb&q=Tesla+delivery+numbers+date+2025&sa=X&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+delivery+numbers+date+2025"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=10&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8NMDegQIDRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=10&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAE",
+      "3": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=20&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAG",
+      "4": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=30&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAI",
+      "5": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=40&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAK",
+      "6": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=50&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAM",
+      "7": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=60&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAO",
+      "8": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=70&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAQ",
+      "9": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=80&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAS",
+      "10": "https://www.google.com/search?q=Tesla+Q1+2025+earnings+and+delivery+numbers&sca_esv=bab5da91c7c319fb&ei=XJ2NafHTCJ3NkPIPrdaGwQU&start=90&sa=N&sstk=Af77f_eY5Emc0aSC4HY_wfej1o53XqI5qZVRu1brPEiXKLR9xy3xLOolmCpsyXVatLYc6Lh5k9ItvUVFbMvy0vUbi6dn-E9ksBrgYw&ved=2ahUKEwjx8fzy0dOSAxWdJkQIHS2rIVgQ8tMDegQIDRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Tesla+Q1+2025+earnings+and+delivery+numbers&start=90"
+    }
+  }
+}

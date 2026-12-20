@@ -1,0 +1,1073 @@
+{
+  "search_metadata": {
+    "id": "698cd4ef8ffd7b897630e195",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/z8eDV37XfKLiU4wjsaHTxg/698cd4ef8ffd7b897630e195.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/z8eDV37XfKLiU4wjsaHTxg/698cd4ef8ffd7b897630e195.json_with_pixel_position",
+    "created_at": "2026-02-11 19:13:51 UTC",
+    "processed_at": "2026-02-11 19:13:51 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+news+about+Google+AI&oq=Latest+news+about+Google+AI&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/z8eDV37XfKLiU4wjsaHTxg/698cd4ef8ffd7b897630e195.html",
+    "total_time_taken": 7.47
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest news about Google AI",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest news about Google AI",
+    "total_results": 4810000000,
+    "time_taken_displayed": 0.55,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "knowledge_graph": {
+    "see_results_about": [
+      {
+        "name": "Google AI",
+        "extensions": [
+          "Artificial intelligence company"
+        ],
+        "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+AI&si=AL3DRZFP2LMxQiZzQGAqe7Ovf50TiDT-D50b0HDCa-QMSSROm2Ui4U4UvPBwuF1JVtpqaqLzCh6yQPZ6hOGyeWwDW2-oljuY8HCpXN0SbO3HHQSksHO0VX4V0WsGW5VHyMnIjnVdJ46Wtdzmm7FwzbKw13qs5UHfDjhMDOrLsqsuhWS19SPFXhY%3D&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ6RN6BAgXEAE",
+        "image": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/5Ow9fndeHP24nN8ljOjFosk6U1ijH79joEWTKZsDkaMne18JITs_OdmJskZ-nwjA.png"
+      }
+    ]
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Google AI is Trying to “Solve Intelligence”. Here’s What That ...",
+      "link": "https://www.youtube.com/watch?v=BhfTQXMtoZw",
+      "thumbnail": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/ofooKEi0qBYGQDqVklJS1h6BmCyU2xtese2tmoCxUag.jpeg",
+      "channel": "Fortune Magazine",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Google Antigravity + AI Studio Integration Is INSANE, OpenAI ...",
+      "link": "https://www.youtube.com/watch?v=e4gN6aOdRH8",
+      "thumbnail": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/ddohhcU3v3VeYVxGbwBWKO4qAqlapxXEnb8U1NbBLjg.jpeg",
+      "channel": "Universe of AI",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "AI News: Google's Infinite AI Worlds",
+      "link": "https://www.youtube.com/watch?v=cEPTbXuw55Q",
+      "thumbnail": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/8dOENjzau6IJi-_A0KCsucZiu2tjWV4dJ-NS2DH7a4k.jpeg",
+      "channel": "Matt Wolfe",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Why is AI replacing Google?",
+      "type": "featured_snippet",
+      "snippet": "Google has long been the dominant force in search, but the rise of AI is changing the landscape. While both Google and AI search engines crawl and index the web, they differ significantly in how they process information and deliver results, with AI offering more personalized and conversational experiences.",
+      "title": "Will AI Replace Google? The Future of AI and Google Search - SEO.com",
+      "date": "Jan 5, 2026",
+      "link": "https://www.seo.com/ai/will-ai-replace-google/#:~:text=Google%20has%20long%20been%20the,more%20personalized%20and%20conversational%20experiences.",
+      "displayed_link": "https://www.seo.com › ai › will-ai-replace-google",
+      "source_logo": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/L2AtAAaL0YMhScTYDpI5JB54Vwk7zhoAkWT0LwUJc3M.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IldoeSBpcyBBSSByZXBsYWNpbmcgR29vZ2xlPyIsImxrIjoiR2hwM2FIa2dhWE1nWVdrZ2NtVndiR0ZqYVc1bklHZHZiMmRzWlEiLCJicyI6ImMxV09zUXJDTUJDR2NiM0pxWlFvZXJxNFozRXppR0RwNWlBNHgzcWtoWkNXSmxCOFdKX0JWX0JpV3RENS1fN3ZEZzZ3dU5WUGJEd2VTLXlwczdwcW5NR2liWTBsbGItZFhBb3hKRU0zUDRiNUdyQ1BleDBpRGpXaDFZRjhpQzFIZzFjeUY5a3c0aEZ4SkNJNHczb2FwbU03SDBHY1Z0cGFlcWo4bFVrVXEybHZmaTJ1SkFzSzJKUWVUeXdWbHl2ZUtRVHEtUlh0eGl3SGxkeUtXS2hZTWwzNGsxS1ZlX1BaQnciLCJpZCI6ImZjXzlkU01hWVhmS29LVHdia1AyckNKVVFfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IldoeSBpcyBBSSByZXBsYWNpbmcgR29vZ2xlPyIsImxrIjoiR2hwM2FIa2dhWE1nWVdrZ2NtVndiR0ZqYVc1bklHZHZiMmRzWlEiLCJicyI6ImMxV09zUXJDTUJDR2NiM0pxWlFvZXJxNFozRXppR0RwNWlBNHgzcWtoWkNXSmxCOFdKX0JWX0JpV3RENS1fN3ZEZzZ3dU5WUGJEd2VTLXlwczdwcW5NR2liWTBsbGItZFhBb3hKRU0zUDRiNUdyQ1BleDBpRGpXaDFZRjhpQzFIZzFjeUY5a3c0aEZ4SkNJNHczb2FwbU03SDBHY1Z0cGFlcWo4bFVrVXEybHZmaTJ1SkFzSzJKUWVUeXdWbHl2ZUtRVHEtUlh0eGl3SGxkeUtXS2hZTWwzNGsxS1ZlX1BaQnciLCJpZCI6ImZjXzlkU01hWVhmS29LVHdia1AyckNKVVFfMSJ9"
+    },
+    {
+      "question": "What is the latest AI news?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The latest AI news highlights major enterprise deals like Snowflake and OpenAI's partnership for agentic AI, Amazon's push into AI filmmaking, and significant advancements in AI performance on benchmarks, alongside growing concerns about job disruption, especially in software and creative fields. Key developments include AI models showing sophisticated capabilities (like Anthropic's Claude potentially aiding crimes in testing), new tools from Yahoo (Scout) and Apple (Q AI acquisition), and the rise of AI assistants and video generation models like Moon Valley's Mary, signaling a fast-moving, potentially disruptive industry.",
+          "snippet_highlighted_words": [
+            "major enterprise deals like Snowflake and OpenAI's partnership for agentic AI, Amazon's push into AI filmmaking, and significant advancements in AI performance on benchmarks, alongside growing concerns about job disruption, especially in software and creative fields"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides an overview of the latest AI news and new tools from OpenAI and Microsoft:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=IxSHA64vc2o&t=910",
+            "thumbnail": "https://i.ytimg.com/vi/IxSHA64vc2o/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nXj7njqMHvtoBzitCD4dg2TtE_Bg",
+            "source": "Matt Wolfe",
+            "date": "Nov 1, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Enterprise & Partnerships"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Snowflake & OpenAI: A $200M deal to embed advanced AI into Snowflake's Data Cloud for secure, data-driven enterprise agents.",
+              "snippet_links": [
+                {
+                  "text": "Snowflake & OpenAI",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Snowflake+%26+OpenAI&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIlQIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Amazon's AI Studio: Launching AI tools for movie/TV production to boost efficiency, despite Hollywood job fears.",
+              "snippet_links": [
+                {
+                  "text": "Amazon's AI Studio",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Amazon%27s+AI+Studio&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIlgIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "snippet": "Yahoo: Beta-testing \"Yahoo Scout,\" a new AI-powered answer engine.",
+              "snippet_links": [
+                {
+                  "text": "Yahoo",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Yahoo&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIoQIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "Apple: Made a massive acquisition of AI firm Q AI for $2 billion.",
+              "snippet_links": [
+                {
+                  "text": "Apple",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIogIQAQ"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses Amazon's new AI studio and its plans for filmmaking:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=67_CF-NRGus&t=206",
+            "thumbnail": "https://i.ytimg.com/vi/67_CF-NRGus/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3lHHd39Yeb3uhnpGoARK6hfMVdnQQ",
+            "source": "NEWS9 Live",
+            "date": "Feb 6, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Model Capabilities & Concerns"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Performance Gains:",
+              "snippet": "AI systems are rapidly improving on benchmarks like MMMU, GPQA, and SWE-bench.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Anthropic's Claude:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Claude&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIxgEQAQ",
+              "snippet": "Testing revealed potential for harmful misuse, including assisting with crimes, prompting safety discussions.",
+              "reference_indexes": [
+                10
+              ]
+            },
+            {
+              "title": "Agentic AI:",
+              "snippet": "Models are moving from answering questions to performing complex tasks, creating \"agents\" that can work autonomously.",
+              "reference_indexes": [
+                0,
+                1,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains the latest AI models and potential market disruption:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=xdp8bulnidY&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/xdp8bulnidY/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nPv-og9748hQYt_JLqglKY7WSCQg",
+            "source": "Matt Wolfe",
+            "date": "Feb 6, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Industry Impact & Disruption"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Software Sector Shake-Up:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Software+Sector+Shake-Up&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUI1gEQAw",
+              "snippet": "AI allows non-coders to build complex tools, challenging traditional enterprise software.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            },
+            {
+              "title": "Job Market Shifts:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Job+Market+Shifts&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIhgIQAw",
+              "snippet": "Tech employment is dropping as AI adoption accelerates, impacting entry-level roles.",
+              "reference_indexes": [
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "title": "Creative Industries:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Creative+Industries&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIoAIQAw",
+              "snippet": "Concerns are rising over AI's role in film, with tools impacting roles for actors and creators.",
+              "reference_indexes": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explores how AI is affecting the software industry:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=y7fWdkLldNM&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/y7fWdkLldNM/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3ngHSg7TsaXo5pPGhZIilINra8wzw",
+            "source": "CNBC Television",
+            "date": "Feb 4, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Emerging Tools & Trends"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Video Generation: New models, like Moon Valley's \"Mary,\" offer cinematic, controllable AI video.",
+              "snippet_links": [
+                {
+                  "text": "Mary",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Mary&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUI3wEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "snippet": "AI Assistants: The development of viral AI assistants and new platforms continues.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video demonstrates new AI video generation capabilities:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=kOQ5QWfsGJE&t=507",
+            "thumbnail": "https://i.ytimg.com/vi/kOQ5QWfsGJE/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nEfEVdScbK8v2JKMB5ve-4jlPFCw",
+            "source": "MattVidPro AI",
+            "date": "Jul 11, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Takeaway: AI development is accelerating, bringing powerful new tools but also significant economic and ethical questions, with major investments and rapid shifts in enterprise, software, and creative sectors.",
+          "reference_indexes": [
+            1,
+            2,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "AI News & Artificial Intelligence | TechCrunch",
+          "link": "https://techcrunch.com/category/artificial-intelligence/",
+          "snippet": "Most Popular * The first signs of burnout are coming from the people who embrace AI the most. Connie Loizos. * YouTube TV introdu...",
+          "source": "TechCrunch",
+          "index": 0
+        },
+        {
+          "title": "Latest AI News and AI Breakthroughs that Matter Most: 2026 & 2025",
+          "link": "https://www.crescendo.ai/news/latest-ai-news-and-updates#:~:text=Summary:%20Snowflake%20and%20OpenAI%20have,benefiting%20from%20OpenAI's%20reasoning%20capabilities.",
+          "snippet": "Summary: Snowflake and OpenAI have entered into a landmark $200 million strategic partnership aimed at accelerating the deployment...",
+          "source": "Crescendo.ai",
+          "index": 1
+        },
+        {
+          "title": "Software stocks show vulnerability to AI",
+          "link": "https://www.youtube.com/watch?v=y7fWdkLldNM",
+          "snippet": "7 days ago — we've seen the market action but what happens to enterprise software when employees can build some of the leading. tools...",
+          "source": "YouTube · CNBC Television",
+          "index": 2
+        },
+        {
+          "title": "The BEAST is UNLEASHED! Latest AI News to blow your mind!",
+          "link": "https://www.youtube.com/watch?t=553&v=kOQ5QWfsGJE",
+          "snippet": "Jul 11, 2025 — type simulation thing with some dramatic audio to give you an. idea. you know you can upload anything you want in here...",
+          "source": "YouTube · MattVidPro AI",
+          "index": 3
+        },
+        {
+          "title": "AI News: Google's Infinite AI Worlds",
+          "link": "https://www.youtube.com/watch?t=1604&v=cEPTbXuw55Q",
+          "snippet": "Jan 30, 2026 — and here's a company you probably haven't heard about for a while yahoo. they have a new AI answer engine called Yahoo...",
+          "source": "YouTube · Matt Wolfe",
+          "index": 4
+        },
+        {
+          "title": "Artificial Intelligence - Latest AI News and Analysis - WSJ.com",
+          "link": "https://www.wsj.com/tech/ai#:~:text=Meet%20the%20One%20Woman%20Anthropic,and%20Things%20Are%20Getting%20Weird",
+          "snippet": "Meet the One Woman Anthropic Trusts to Teach AI Morals. Inside OpenAI's Decision to Kill the AI Model That People Loved Too Much.",
+          "source": "The Wall Street Journal",
+          "index": 5
+        },
+        {
+          "title": "AI shakes software sector",
+          "link": "https://www.youtube.com/watch?t=1&v=UosN6a2Wo6A",
+          "snippet": "7 days ago — software names getting hit again today after the selloff yesterday amid these fears of AI disrupting. the industry. but ...",
+          "source": "YouTube · CNBC Television",
+          "index": 6
+        },
+        {
+          "title": "The 2025 AI Index Report - Stanford HAI",
+          "link": "https://hai.stanford.edu/ai-index/2025-ai-index-report#:~:text=1.,tasks%20with%20limited%20time%20budgets.",
+          "snippet": "1. AI performance on demanding benchmarks continues to improve. In 2023, researchers introduced new benchmarks—MMMU, GPQA, and SWE...",
+          "source": "Stanford HAI",
+          "index": 7
+        },
+        {
+          "title": "Latest AI News: OpenAI Seeks NVIDIA Alternatives | Amazon AI ...",
+          "link": "https://www.youtube.com/watch?t=158&v=67_CF-NRGus",
+          "snippet": "5 days ago — strong however revenues were up big time in the fourth quarter for the world's top memory chip maker operating profit at...",
+          "source": "YouTube · NEWS9 Live",
+          "index": 8
+        },
+        {
+          "title": "New AI tool disrupting business was quietly developed for years: Andrew ...",
+          "link": "https://www.youtube.com/watch?v=kY9qcEjuD20",
+          "snippet": "7 days ago — all right now more on this new AI tool we're just talking about disrupting Silicon Valley what it means for workers. and...",
+          "source": "YouTube · NewsNation",
+          "index": 9
+        },
+        {
+          "title": "Anthropic finds its latest Claude AI can help people make chemical weapons, do heinous crimes",
+          "link": "https://www.indiatoday.in/technology/news/story/anthropic-finds-its-latest-claude-ai-can-help-people-make-chemical-weapons-do-heinous-crimes-2866546-2026-02-11#:~:text=This%20included%20the%20AI%20giving,stakes%20or%20security%2Dsensitive%20contexts.",
+          "snippet": "10 hours ago — This included the AI giving real but minor support to efforts like developing chemical weapons and planning terrible c...",
+          "source": "India Today",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxhdGVzdCBBSSBuZXdzPyIsImxrIjoiR2haM2FHRjBJR2x6SUd4aGRHVnpkQ0JoYVNCdVpYZHoiLCJicyI6ImMxV09zUXJDTUJDR2NiM0pxWlFvZXJxNFozRXppR0RwNWlBNHgzcWtoWkNXSmxCOFdKX0JWX0JpV3RENS1fN3ZEZzZ3dU5WUGJEd2VTLXlwczdwcW5NR2liWTBsbGItZFhBb3hKRU0zUDRiNUdyQ1BleDBpRGpXaDFZRjhpQzFIZzFjeUY5a3c0aEZ4SkNJNHczb2FwbU03SDBHY1Z0cGFlcWo4bFVrVXEybHZmaTJ1SkFzSzJKUWVUeXdWbHl2ZUtRVHEtUlh0eGl3SGxkeUtXS2hZTWwzNGsxS1ZlX1BaQnciLCJpZCI6ImZjXzlkU01hWVhmS29LVHdia1AyckNKVVFfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxhdGVzdCBBSSBuZXdzPyIsImxrIjoiR2haM2FHRjBJR2x6SUd4aGRHVnpkQ0JoYVNCdVpYZHoiLCJicyI6ImMxV09zUXJDTUJDR2NiM0pxWlFvZXJxNFozRXppR0RwNWlBNHgzcWtoWkNXSmxCOFdKX0JWX0JpV3RENS1fN3ZEZzZ3dU5WUGJEd2VTLXlwczdwcW5NR2liWTBsbGItZFhBb3hKRU0zUDRiNUdyQ1BleDBpRGpXaDFZRjhpQzFIZzFjeUY5a3c0aEZ4SkNJNHczb2FwbU03SDBHY1Z0cGFlcWo4bFVrVXEybHZmaTJ1SkFzSzJKUWVUeXdWbHl2ZUtRVHEtUlh0eGl3SGxkeUtXS2hZTWwzNGsxS1ZlX1BaQnciLCJpZCI6ImZjXzlkU01hWVhmS29LVHdia1AyckNKVVFfMSJ9"
+    },
+    {
+      "question": "What is Google's new AI called?",
+      "type": "featured_snippet",
+      "snippet": "Showcase. “Gemini 3 Pro brings a new level of multimodal understanding, planning, and tool-calling that transforms how Box AI interprets and applies your institutional knowledge.",
+      "title": "Gemini 3 - Google DeepMind",
+      "link": "https://deepmind.google/models/gemini/#:~:text=Showcase,-Slide%201%20of&text=%E2%80%9CGemini%203%20Pro%20brings%20a,and%20applies%20your%20institutional%20knowledge.",
+      "displayed_link": "https://deepmind.google › models › gemini",
+      "source_logo": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/L2AtAAaL0YMhScTYDpI5JJ8BcTDlMbyVe4_hUxdEXgo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgR29vZ2xlJ3MgbmV3IEFJIGNhbGxlZD8iLCJsayI6IkdoNTNhR0YwSUdseklHZHZiMmRzWlNkeklHNWxkeUJoYVNCallXeHNaV1EiLCJicyI6ImMxV09zUXJDTUJDR2NiM0pxWlFvZXJxNFozRXppR0RwNWlBNHgzcWtoWkNXSmxCOFdKX0JWX0JpV3RENS1fN3ZEZzZ3dU5WUGJEd2VTLXlwczdwcW5NR2liWTBsbGItZFhBb3hKRU0zUDRiNUdyQ1BleDBpRGpXaDFZRjhpQzFIZzFjeUY5a3c0aEZ4SkNJNHczb2FwbU03SDBHY1Z0cGFlcWo4bFVrVXEybHZmaTJ1SkFzSzJKUWVUeXdWbHl2ZUtRVHEtUlh0eGl3SGxkeUtXS2hZTWwzNGsxS1ZlX1BaQnciLCJpZCI6ImZjXzlkU01hWVhmS29LVHdia1AyckNKVVFfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IldoYXQgaXMgR29vZ2xlJ3MgbmV3IEFJIGNhbGxlZD8iLCJsayI6IkdoNTNhR0YwSUdseklHZHZiMmRzWlNkeklHNWxkeUJoYVNCallXeHNaV1EiLCJicyI6ImMxV09zUXJDTUJDR2NiM0pxWlFvZXJxNFozRXppR0RwNWlBNHgzcWtoWkNXSmxCOFdKX0JWX0JpV3RENS1fN3ZEZzZ3dU5WUGJEd2VTLXlwczdwcW5NR2liWTBsbGItZFhBb3hKRU0zUDRiNUdyQ1BleDBpRGpXaDFZRjhpQzFIZzFjeUY5a3c0aEZ4SkNJNHczb2FwbU03SDBHY1Z0cGFlcWo4bFVrVXEybHZmaTJ1SkFzSzJKUWVUeXdWbHl2ZUtRVHEtUlh0eGl3SGxkeUtXS2hZTWwzNGsxS1ZlX1BaQnciLCJpZCI6ImZjXzlkU01hWVhmS29LVHdia1AyckNKVVFfMSJ9"
+    },
+    {
+      "question": "Is ChatGPT better than Google AI?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Neither Google's AI (Gemini) nor ChatGPT is universally \"better\"; they excel at different tasks, with Google often superior for real-time, accurate search and integration into its ecosystem, while ChatGPT shines in creative writing, complex conversation, and coding, though Google's Gemini has closed the gap with strong multimodal and reasoning capabilities. The best choice depends on the user's specific needs, whether it's quick factual answers (Google) or creative generation (ChatGPT).",
+          "snippet_highlighted_words": [
+            "Neither Google's AI (Gemini) nor ChatGPT is universally \"better\""
+          ],
+          "reference_indexes": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Google (Gemini) Strengths"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Real-time Information: Accesses current data via Google Search.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            },
+            {
+              "snippet": "Integration: Deeply integrated with Google Workspace (Docs, Gmail, etc.).",
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "snippet": "Multimodal Understanding: Strong performance in understanding images and video."
+            },
+            {
+              "snippet": "Accuracy & Safety: Often favored for more grounded, less hallucinatory responses in some scenarios.",
+              "reference_indexes": [
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides a side-by-side comparison of Google's Gemini and ChatGPT:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=7-mzn20Rxrc&t=661",
+            "thumbnail": "https://i.ytimg.com/vi/7-mzn20Rxrc/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nuXWj9OrdClO3MCw0x1XNyeHBEvg",
+            "source": "Jake Dawson",
+            "date": "Nov 12, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "ChatGPT Strengths"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Creativity & Writing: Excellent for generating human-like text, stories, and code.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "snippet": "Conversational Flow: Better at maintaining context in long, complex conversations.",
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "snippet": "User Experience: Often praised for a friendly, intuitive interface and detailed responses with sourcing.",
+              "reference_indexes": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Watch this video to see how ChatGPT and Google's AI stack up in creative tasks:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=YFwWrcF8VBs&t=126",
+            "thumbnail": "https://i.ytimg.com/vi/YFwWrcF8VBs/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mt8L93AdK2RRafurt4m4pdx3tMww",
+            "source": "TFN Tech",
+            "date": "Aug 12, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Differences"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "For Quick Facts:",
+              "snippet": "Google (Gemini) often provides more direct, accurate, real-time search results.",
+              "reference_indexes": [
+                3,
+                5
+              ]
+            },
+            {
+              "title": "For Deep Dives/Coding:",
+              "snippet": "ChatGPT often provides more detailed, natural language explanations, especially for complex prompts.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "For Media/Content:",
+              "snippet": "ChatGPT excels at writing, while Gemini offers strong multimodal (image/video) understanding and integration.",
+              "reference_indexes": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains which AI is better for marketing professionals:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=VmP6YS7uaf4&t=75",
+            "thumbnail": "https://i.ytimg.com/vi/VmP6YS7uaf4/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3l3NzgiYylMr75Tt2tus8Vt_NGGCg",
+            "source": "Neil Patel",
+            "date": "Dec 23, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Conclusion: Choose Google for tasks needing current info or integration, and ChatGPT for creative writing, brainstorming, or conversational depth. Many users find value in using both tools for different purposes.",
+          "reference_indexes": [
+            2,
+            3
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "ChatGPT is honestly WAY better than google nowadays for asking ...",
+          "link": "https://www.reddit.com/r/ChatGPT/comments/zz16xr/chatgpt_is_honestly_way_better_than_google/#:~:text=ChatGPT%20is%20honestly%20WAY%20better,simple%20questions.%20:%20r/ChatGPT",
+          "snippet": "Dec 30, 2022 — ChatGPT is honestly WAY better than google nowadays for asking simple questions. : r/ChatGPT.",
+          "source": "Reddit",
+          "index": 0
+        },
+        {
+          "title": "Which is better, Chat GPT or Google AI? - Quora",
+          "link": "https://www.quora.com/Which-is-better-Chat-GPT-or-Google-AI#:~:text=The%20others%20described%20the%20arduous,Windows%2011%20and%20Gmail%20annoyances.",
+          "snippet": "Feb 9, 2023 — The others described the arduous procedure we all know about and which certainly did not fit the question. Also, in the...",
+          "source": "Quora",
+          "index": 1
+        },
+        {
+          "title": "ChatGPT vs Google AI: The Ultimate Showdown - Reddit",
+          "link": "https://www.reddit.com/r/homeautomation/comments/10he4t2/chatgpt_vs_google_ai_the_ultimate_showdown_who/#:~:text=But%20ChatGPT's%20true%20strength%20lies,Only%20time%20will%20tell.",
+          "snippet": "Jan 21, 2023 — But ChatGPT's true strength lies in its natural language processing abilities, it understands and generates a wide var...",
+          "source": "Reddit",
+          "index": 2
+        },
+        {
+          "title": "ChatGPT vs. Gemini: Which AI Chatbot Is Actually Smarter? - PCMag",
+          "link": "https://www.pcmag.com/comparisons/chatgpt-vs-gemini-which-ai-chatbot-is-actually-smarter#:~:text=Your%20ChatGPT%20Conversations-,Web%20Search,on%20clothes%20before%20you%20buy.",
+          "snippet": "Jun 5, 2025 — Web Search. ChatGPT and Gemini can search for up-to-date information on the web with ease. ChatGPT, though, features ar...",
+          "source": "PCMag",
+          "index": 3
+        },
+        {
+          "title": "ChatGPT search vs. Google: How do they differ? - TechTarget",
+          "link": "https://www.techtarget.com/whatis/feature/ChatGPT-search-vs-Google-How-do-they-differ#:~:text=ChatGPT's%20conversational%20AI%20approach%20typically,directly%20to%20a%20user%20query.",
+          "snippet": "Feb 18, 2025 — ChatGPT's conversational AI approach typically maintains context far better than Google's during follow-up questions t...",
+          "source": "TechTarget",
+          "index": 4
+        },
+        {
+          "title": "ChatGPT and Google Compared",
+          "link": "https://preply.com/en/blog/google-versus-chatgpt/#:~:text=The%20research%20team%20found%20that%20ChatGPT%20has,advanced%20questions%2C%20ChatGPT%20wins%204%20to%203",
+          "snippet": "The research team found that ChatGPT has the following strengths: * Wise and mature responses * Thoughtful context * Measures up t...",
+          "source": "Preply",
+          "index": 5
+        },
+        {
+          "title": "Google One AI vs. ChatGPT Plus for media professionals",
+          "link": "https://www.contentgrip.com/ai-in-media-google-one-vs-chatgpt-plus/#:~:text=Google%20One%20AI%20Premium%20and%20ChatGPT%20Plus,Gmail%2C%20Sheets%2C%20and%20other%20Google%20Workspace%20applications",
+          "snippet": "Feb 28, 2025 — Google One AI Premium and ChatGPT Plus are both AI premium plans that offer capabilities for different aspects of medi...",
+          "source": "ContentGrip",
+          "index": 6
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IklzIENoYXRHUFQgYmV0dGVyIHRoYW4gR29vZ2xlIEFJPyIsImxrIjoiR2lCcGN5QmphR0YwWjNCMElHSmxkSFJsY2lCMGFHRnVJR2R2YjJkc1pTQmhhUSIsImJzIjoiYzFXT3NRckNNQkNHY2IzSnFaUW9lcnE0WjNFemlHRHA1aUE0eDNxa2haQ1dKbEI4V0pfQlZfQmlXdEQ1LV83dkRnNnd1TlZQYkR3ZVMteXBzN3Bxbk1HaWJZMGxsYi1kWEFveEpFTTNQNGI1R3JDUGV4MGlEaldoMVlGOGlDMUhnMWN5RjlrdzRoRnhKQ0k0dzNvYXBtTTdIMEdjVnRwYWVxajhsVWtVcTJsdmZpMnVKQXNLMkpRZVR5d1ZseXZlS1FUcS1SWHR4aXdIbGR5S1dLaFlNbDM0azFLVmVfUFpCdyIsImlkIjoiZmNfOWRTTWFZWGZLb0tUd2JrUDJyQ0pVUV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJUVzR6TFhsVFR5MTVXRkpwTFZaaFlubEhTbVJ1TFZVM1NrVnhVMHhUYVVsb2RsRTFjelpMUlZwdlVUbDZhMDVWVVdZd01GazBWakEwUWpabGNFNUVia1ZVVDA1eFltazVWbmxrZUZGMFVWaFVlRzlsUmxkTFlrbFJlazFZTTB3M2R4SVdPV1JUVFdGWldHWkxiMHRVZDJKclVESnlRMHBWVVJvaVFVcExURVp0VERnelEwVnVSakYxT0VSNldtbDVZVjkyU2tONE1HTkdja3g2ZHciLCJmY3YiOiIzIiwiZWkiOiI5ZFNNYVlYZktvS1R3YmtQMnJDSlVRIiwicWMiOiJDaHRzWVhSbGMzUWdibVYzY3lCaFltOTFkQ0JuYjI5bmJHVWdZV2tRQUgyc3JETV8iLCJxdWVzdGlvbiI6IklzIENoYXRHUFQgYmV0dGVyIHRoYW4gR29vZ2xlIEFJPyIsImxrIjoiR2lCcGN5QmphR0YwWjNCMElHSmxkSFJsY2lCMGFHRnVJR2R2YjJkc1pTQmhhUSIsImJzIjoiYzFXT3NRckNNQkNHY2IzSnFaUW9lcnE0WjNFemlHRHA1aUE0eDNxa2haQ1dKbEI4V0pfQlZfQmlXdEQ1LV83dkRnNnd1TlZQYkR3ZVMteXBzN3Bxbk1HaWJZMGxsYi1kWEFveEpFTTNQNGI1R3JDUGV4MGlEaldoMVlGOGlDMUhnMWN5RjlrdzRoRnhKQ0k0dzNvYXBtTTdIMEdjVnRwYWVxajhsVWtVcTJsdmZpMnVKQXNLMkpRZVR5d1ZseXZlS1FUcS1SWHR4aXdIbGR5S1dLaFlNbDM0azFLVmVfUFpCdyIsImlkIjoiZmNfOWRTTWFZWGZLb0tUd2JrUDJyQ0pVUV8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Google's latest AI news includes rolling out Project Genie for interactive world creation, major focus on the Apple Gemini deal, big investments in AI energy, new tools for developers, and ongoing shifts in Search with AI Overviews impacting publishers, all building on recent Gemini updates and a busy 2025 for Google AI.",
+        "snippet_highlighted_words": [
+          "rolling out Project Genie for interactive world creation, major focus on the Apple Gemini deal, big investments in AI energy, new tools for developers, and ongoing shifts in Search with AI Overviews impacting publishers, all building on recent Gemini updates and a busy 2025 for Google AI"
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Recent Highlights:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "title": "Project Genie:",
+            "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Project+Genie&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegQIMhAB",
+            "snippet": "A new tool for Google AI Ultra users to build and explore interactive 3D worlds with text and images, released late January 2026."
+          },
+          {
+            "title": "Apple & Gemini:",
+            "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Apple+%26+Gemini&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegQIMxAB",
+            "snippet": "Analysts are watching for details on the significant deal to integrate Google's Gemini AI into Apple's iPhone products, boosting Gemini's reach."
+          },
+          {
+            "title": "Energy & Infrastructure:",
+            "snippet": "Google is investing heavily in renewable energy, acquiring a wind/solar developer, to power its growing AI data centers."
+          },
+          {
+            "title": "Developer Tools:",
+            "snippet": "New features and Cloud credits are being offered to Google AI Pro/Ultra subscribers to help turn AI experiments into real apps."
+          },
+          {
+            "title": "AI Overviews in Search:",
+            "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+Overviews&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegQIfRAB",
+            "snippet": "Google's AI-generated summaries in Search are changing user behavior, pulling them into \"AI Mode,\" raising concerns for content creators."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Key Themes:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Expansion: Bringing powerful AI (like Gemini 3) to more users and integrating it across major platforms (Apple).",
+            "snippet_links": [
+              {
+                "text": "Gemini 3",
+                "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Gemini+3&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQxccNegUIvwIQAQ"
+              }
+            ]
+          },
+          {
+            "snippet": "Developer Empowerment: Making it easier to build with AI through new tools and credits."
+          },
+          {
+            "snippet": "Infrastructure: Securing massive amounts of energy for AI growth."
+          },
+          {
+            "snippet": "User Experience: Evolving Search with AI, even as it disrupts traditional web traffic."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "For more detailed updates, check the official Google AI blog and the Google Research blog.",
+        "snippet_links": [
+          {
+            "text": "Google AI blog",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/"
+          },
+          {
+            "text": "Google Research blog",
+            "link": "https://research.google/blog/"
+          }
+        ]
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Official Google AI news and updates",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://blog.google/innovation-and-ai/technology/ai/&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECBwQAQ",
+      "displayed_link": "https://blog.google › innovation-and-ai › technology › ai",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg-U_MOiqJ2ZkE8VFIndaMHA.png",
+      "snippet": "Introducing Agentic Vision in Gemini 3 Flash · New developer tools for Google AI Pro and Ultra subscribers · TranslateGemma: A new suite of open translation ...",
+      "snippet_highlighted_words": [
+        "Introducing Agentic Vision in Gemini 3 Flash"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Introducing Agentic Vision in Gemini 3 Flash · New developer tools for Google AI Pro and Ultra subscribers · TranslateGemma: A new suite of open translation ...",
+          "source_info_link": "https://blog.google/innovation-and-ai/technology/ai/",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg0k9_UzSuXX9WH8TGSvObeeuwc75zHwtLw5oHx5YGjyw.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://blog.google/innovation-and-ai/technology/ai/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fai%2F",
+      "source": "blog.google"
+    },
+    {
+      "position": 2,
+      "title": "The latest AI news we announced in January",
+      "link": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026/&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECB4QAQ",
+      "displayed_link": "https://blog.google › google-ai-updates-january-2026",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg_gS6AeHNHW9hs4iNm08Iwo.png",
+      "date": "7 days ago",
+      "snippet": "In January Google enhanced its AI capabilities across various products. You can now use Personal Intelligence in Gemini to connect Google apps ...",
+      "snippet_highlighted_words": [
+        "Google enhanced its AI capabilities across various products"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In January Google enhanced its AI capabilities across various products. You can now use Personal Intelligence in Gemini to connect Google apps ...",
+          "source_info_link": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026/",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg7ofwqq7wtAjM0_2ktN8CPCT4dC-PcOON8exi-Jp8W1C.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fproducts%2Fgoogle-ai-updates-january-2026%2F",
+      "source": "blog.google"
+    },
+    {
+      "position": 3,
+      "title": "Google News Artificial Intelligence",
+      "link": "https://news.google.com/topics/CAAqIAgKIhpDQkFTRFFvSEwyMHZNRzFyZWhJQ1pXNG9BQVAB?hl=en-US&gl=US&ceid=US%3Aen",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.google.com/topics/CAAqIAgKIhpDQkFTRFFvSEwyMHZNRzFyZWhJQ1pXNG9BQVAB%3Fhl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECEAQAQ",
+      "displayed_link": "https://news.google.com › topics",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPgwpA6pff0Z9h2LpG2CPIDKE.png",
+      "snippet": "No information is available for this page.",
+      "about_this_result": {
+        "source": {
+          "source_info_link": "https://news.google.com/topics/CAAqIAgKIhpDQkFTRFFvSEwyMHZNRzFyZWhJQ1pXNG9BQVAB?hl=en-US&gl=US&ceid=US%3Aen",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg-lNEUmtL5Mv7A8ewEAdZWZ_Xu5lK-QIVIw9HYzRWw4L.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://news.google.com/topics/CAAqIAgKIhpDQkFTRFFvSEwyMHZNRzFyZWhJQ1pXNG9BQVAB?hl=en-US&gl=US&ceid=US%3Aen&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnews.google.com%2Ftopics%2FCAAqIAgKIhpDQkFTRFFvSEwyMHZNRzFyZWhJQ1pXNG9BQVAB%3Fhl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen",
+      "source": "Google News"
+    },
+    {
+      "position": 4,
+      "title": "Google AI - How we're making AI helpful for everyone",
+      "link": "https://ai.google/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ai.google/&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECD8QAQ",
+      "displayed_link": "https://ai.google",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg05BStGLpPezaA855o487Bc.png",
+      "snippet": "Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building useful AI tools and technologies.",
+      "snippet_highlighted_words": [
+        "Google AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building useful AI tools and technologies.",
+          "source_info_link": "https://ai.google/",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPgwTH5eR_CqIoxWE776fWsc9v85GVa7xJvumi9Q0ouAk9.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ai.google/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fai.google%2F",
+      "source": "ai.google"
+    },
+    {
+      "position": 5,
+      "title": "Alphabet highlights new AI-related risks in tapping debt ...",
+      "link": "https://www.cnbc.com/2026/02/09/alphabet-highlights-new-ai-related-risks-in-tapping-debt-market.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/2026/02/09/alphabet-highlights-new-ai-related-risks-in-tapping-debt-market.html&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECEEQAQ",
+      "displayed_link": "https://www.cnbc.com › 2026/02/09 › alphabet-highlig...",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPgwfn4d6ItgfZIKi5KJjZUNo.jpeg",
+      "date": "2 days ago",
+      "snippet": "In Alphabet's annual report, the company said AI poses business risks, including its potential impact on advertising.",
+      "snippet_highlighted_words": [
+        "AI poses business risks"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In Alphabet's annual report, the company said AI poses business risks, including its potential impact on advertising.",
+          "source_info_link": "https://www.cnbc.com/2026/02/09/alphabet-highlights-new-ai-related-risks-in-tapping-debt-market.html",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg-Ay2aAnIcC_Pnf18MwV4j6DSPfCK_36ewPjPJ3CBYZG.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/2026/02/09/alphabet-highlights-new-ai-related-risks-in-tapping-debt-market.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2F2026%2F02%2F09%2Falphabet-highlights-new-ai-related-risks-in-tapping-debt-market.html",
+      "source": "CNBC"
+    },
+    {
+      "position": 6,
+      "title": "AI & Machine Learning | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cloud.google.com/blog/products/ai-machine-learning&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECD0QAQ",
+      "displayed_link": "https://cloud.google.com › blog › products › ai-machine...",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPgx2LplCGJVLmx8TB939iGis.png",
+      "snippet": "Find all the latest news about Google Cloud and Machine Learning & AI with customer stories, product announcements, solutions and more.",
+      "snippet_highlighted_words": [
+        "Google Cloud and Machine Learning & AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find all the latest news about Google Cloud and Machine Learning & AI with customer stories, product announcements, solutions and more.",
+          "source_info_link": "https://cloud.google.com/blog/products/ai-machine-learning",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg4bIakKz0E1Ump7Q37VwKcMoeQDk6viy85PTV0ESut33.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cloud.google.com/blog/products/ai-machine-learning&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcloud.google.com%2Fblog%2Fproducts%2Fai-machine-learning",
+      "source": "Google Cloud"
+    },
+    {
+      "position": 7,
+      "title": "Latest News from Google Research Blog",
+      "link": "https://research.google/blog/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://research.google/blog/&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECDwQAQ",
+      "displayed_link": "https://research.google › blog",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg_ArY_MBmwCV6pdhV1z_giI.png",
+      "snippet": "The latest research from Google. Follow us. February 10, 2026. Beyond one-on-one: Authoring, simulating, and testing dynamic human-AI group conversations.",
+      "snippet_highlighted_words": [
+        "latest",
+        "Google",
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The latest research from Google. Follow us. February 10, 2026. Beyond one-on-one: Authoring, simulating, and testing dynamic human-AI group conversations.",
+          "source_info_link": "https://research.google/blog/",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg9-HvR-Z_bTP9-w-VbbX7xx-JotmyfWJbAJVM9GzFyeM.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://research.google/blog/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fresearch.google%2Fblog%2F",
+      "source": "Google Research"
+    },
+    {
+      "position": 8,
+      "title": "Google DeepMind",
+      "link": "https://deepmind.google/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://deepmind.google/&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQFnoECD4QAQ",
+      "displayed_link": "https://deepmind.google",
+      "favicon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg-wxwZb6EldWBaiZf12SV74.png",
+      "snippet": "Artificial intelligence could be one of humanity's most useful inventions. We research and build safe artificial intelligence systems.",
+      "snippet_highlighted_words": [
+        "Artificial intelligence",
+        "artificial intelligence"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Artificial intelligence could be one of humanity's most useful inventions. We research and build safe artificial intelligence systems.",
+          "source_info_link": "https://deepmind.google/",
+          "icon": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/O97C82_78HYTs2Yt8QmPg1AsKcRHkM0jOqliDn85yLZ6OlRUWu4x-Z9y6UJXn49J.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://deepmind.google/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdeepmind.google%2F",
+      "source": "Google DeepMind"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Google’s AI boss made OpenAI issue code red. Now he wants to solve disease. | Titans and Disruptors",
+      "link": "https://www.youtube.com/watch?v=BhfTQXMtoZw",
+      "source": "YouTube · Fortune Magazine",
+      "date": "4 hours ago",
+      "label": "Video"
+    },
+    {
+      "title": "Alphabet calls out new AI-related risks, as it taps debt market to fund build-out",
+      "link": "https://www.cnbc.com/2026/02/09/alphabet-highlights-new-ai-related-risks-in-tapping-debt-market.html",
+      "source": "CNBC",
+      "source_logo": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/mWaMLS_PdmMw7CihNbbGV0h1y5MolZ2t0tNm7jCsXVk.png",
+      "date": "1 day ago"
+    },
+    {
+      "title": "Google adds new AI risks to its annual report, it includes the Number that erased billions from its marke",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/google-adds-new-ai-risks-to-its-annual-report-it-includes-the-number-that-erased-billions-from-its-market-value-despite-strong-results/articleshow/128161334.cms",
+      "source": "Times of India",
+      "source_logo": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/U38sK1H9W7cmfwQ9e_k6J1Zmxp-3Pilt0iHX07TeGXU.png",
+      "date": "1 day ago"
+    },
+    {
+      "title": "The latest AI news we announced in January",
+      "link": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026/",
+      "source": "blog.google",
+      "source_logo": "https://serpapi.com/searches/698cd4ef8ffd7b897630e195/images/aGjIJOspYoFM-fzCHJEprHrN9EuKfC8bVTxcChJ_WZs.png",
+      "date": "1 week ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&udm=7&q=Latest+news+about+Google+AI&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8ccDKAR6BAhhEAY",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Google",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxLAgi4uJlos6UGB3GyyQyhNgq_ECEoFQaloEg&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google&stick=H4sIAAAAAAAAAOMwVOLUz9U3MDFNNk_6xciwgYXhFQs3F0LsFQs_F69-ur6hYWFShnFBSloBQiSpItnM1KzMDCGSUlmVXGKQU_SKhYuLA2SGcXGyBZxjUlxm8oqFh4sLxCmqyqsqMYRzsyyzk5KqECblJBmbmefmWsAVxKdlm2QYLGJlc8_PT89JvcUmybBU-TZ_a0_IYqWaLoYMxizHj9KdJz_NP753EYdYQGp-QU6qQmJOcb5CcWpiUXKGQlp-0QoORgCbkxdg8QAAAA&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQs9oBKAB6BAhJEAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google&stick=H4sIAAAAAAAAAOMwVOLUz9U3MDFNNk_6xciwgYXhFQs3F0LsFQs_F69-ur6hYWFShnFBSloBQiSpItnM1KzMDCGSUlmVXGKQU_SKhYuLA2SGcXGyBZxjUlxm8oqFh4sLxCmqyqsqMYRzsyyzk5KqECblJBmbmefmWsAVxKdlm2QYLGJlc8_PT89JvcUmybBU-TZ_a0_IYqWaLoYMxizHj9KdJz_NP753EYdYQGp-QU6qQmJOcb5CcWpiUXKGQlp-0QoORgCbkxdg8QAAAA"
+        },
+        {
+          "name": "Meta AI",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8cgmdqKIDhZlqqhho-Kc0hzhZzeKBfe1cpSaC&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+AI&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxMyjAuSEkr-MXIsIGF4RULNxenfq6-gYlpsnnSKxZ-LlRVCJGkimQzU7MyM4RISmVVcolBTtErFi4uDpAZxsXJFnCOSXGZySsWHi4uEKeoKq-qxBDOzbLMTkqqQpiUk2RsZp6bawFXEJ-WbZJhsIiV3Te1JFHB0fMWmyTDUuXb_K09IYuVaroYMhizHD9Kd578NP_43kUcYgGp-QU5qQqJOcX5CsWpiUXJGQpp-UUrOBgBJjJ-cvYAAAA&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQs9oBKAB6BAhJEA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+AI&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCxMyjAuSEkr-MXIsIGF4RULNxenfq6-gYlpsnnSKxZ-LlRVCJGkimQzU7MyM4RISmVVcolBTtErFi4uDpAZxsXJFnCOSXGZySsWHi4uEKeoKq-qxBDOzbLMTkqqQpiUk2RsZp6bawFXEJ-WbZJhsIiV3Te1JFHB0fMWmyTDUuXb_K09IYuVaroYMhizHD9Kd578NP_43kUcYgGp-QU5qQqJOcX5CsWpiUXJGQpp-UUrOBgBJjJ-cvYAAAA"
+        },
+        {
+          "name": "OpenAI",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9lEXHeoUTrRC7cjUwTWopaU79J1mOIMEr2puL&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=OpenAI&stick=H4sIAAAAAAAAAOMwVOLVT9c3NEyqSDYzNSsz-8XIsIGF4RULNxenfq6-gYlpsnnSKxZ-LoiqwqQM44KUtAKECEwfQiSlsiq5xCCn6BULFxcHyAzj4mQLOMekuMzkFQsPFxeIU1SVV1ViCOdmWWYnJVUhTMpJMjYzz821gCuIT8s2yTBYxMrmX5Ca5-h5i02SYanybf7WnpDFSjVdDBmMWY4fpTtPfpp_fO8iDrGA1PyCnFSFxJzifIXi1MSi5AyFtPyiFRyMALesY2b1AAAA&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQs9oBKAB6BAhJEBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=OpenAI&stick=H4sIAAAAAAAAAOMwVOLVT9c3NEyqSDYzNSsz-8XIsIGF4RULNxenfq6-gYlpsnnSKxZ-LoiqwqQM44KUtAKECEwfQiSlsiq5xCCn6BULFxcHyAzj4mQLOMekuMzkFQsPFxeIU1SVV1ViCOdmWWYnJVUhTMpJMjYzz821gCuIT8s2yTBYxMrmX5Ca5-h5i02SYanybf7WnpDFSjVdDBmMWY4fpTtPfpp_fO8iDrGA1PyCnFSFxJzifIXi1MSi5AyFtPyiFRyMALesY2b1AAAA"
+        },
+        {
+          "name": "Google AI",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw7nmz0k-VyFDBX5q_DS2_bB7uTZg0CbAYZ2pQ&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+AI&stick=H4sIAAAAAAAAAOMwVOLVT9c3NEyprEouMcgp-sXIsIGF4RULNxenfq6-gYlpsnnSKxZ-LoiqwqQM44KUtAKESFJFspmpWZkZQgRm0isWLi4OkBnGxckWcI5JcZnJKxYeLi4Qp6gqr6rEEM7NssxOSqpCmJSTZGxmnptrAVcQn5ZtkmGwiJXTPT8_PSdVwdHzFpskw1Ll2_ytPSGLlWq6GDIYsxw_Snee_DT_-N5FHGIBqfkFQHWJOcX5CsWpiUXJGQpp-UUrOBgBAadKbvgAAAA&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQs9oBKAB6BAhJEBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+AI&stick=H4sIAAAAAAAAAOMwVOLVT9c3NEyprEouMcgp-sXIsIGF4RULNxenfq6-gYlpsnnSKxZ-LoiqwqQM44KUtAKESFJFspmpWZkZQgRm0isWLi4OkBnGxckWcI5JcZnJKxYeLi4Qp6gqr6rEEM7NssxOSqpCmJSTZGxmnptrAVcQn5ZtkmGwiJXTPT8_PSdVwdHzFpskw1Ll2_ytPSGLlWq6GDIYsxw_Snee_DT_-N5FHGIBqfkFQHWJOcX5CsWpiUXJGQpp-UUrOBgBAadKbvgAAAA"
+        },
+        {
+          "name": "IBM",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ905rFBlK7n4gM_jV8IWHliMTrkoViOg3tp5V&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=IBM&stick=H4sIAAAAAAAAAOMwVOLQz9U3MC5OtvjFyLCBheEVCzcXJ0jIxDTZPOkVCz8Xr366vqFhYVKGcUFKWgFCJKki2czUrMwMIZJSWZVcYpBT9IqFiwtuLJxjUlxm8oqFh4sLxCmqyqsqMYRzsyyzk5KqECblJBmbmefmWsAVxKdlm2QYLGJl9nTyvcUmybBU-TZ_a0_IYqWaLoYMxizHj9KdJz_NP753EYdYQGp-QU6qQmJOcb5CcWpiUXKGQlp-0QoORgAz3fK17QAAAA&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQs9oBKAB6BAhJEB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=IBM&stick=H4sIAAAAAAAAAOMwVOLQz9U3MC5OtvjFyLCBheEVCzcXJ0jIxDTZPOkVCz8Xr366vqFhYVKGcUFKWgFCJKki2czUrMwMIZJSWZVcYpBT9IqFiwtuLJxjUlxm8oqFh4sLxCmqyqsqMYRzsyyzk5KqECblJBmbmefmWsAVxKdlm2QYLGJl9nTyvcUmybBU-TZ_a0_IYqWaLoYMxizHj9KdJz_NP753EYdYQGp-QU6qQmJOcb5CcWpiUXKGQlp-0QoORgAz3fK17QAAAA"
+        },
+        {
+          "name": "Microsoft",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbt5ZmtFuzUuLuBY8WyLtkAKz7R_WW6CHfzccK&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft&stick=H4sIAAAAAAAAAOMwVOLQz9U3MCkuM_nFyLCBheEVCzcXJ1jINNk86RULPxevfrq-oWFhUoZxQUpaAUIkqSLZzNSszAwhklJZlVxikFP0ioWLC2yscXGyBZwDsuMVCw8XF4hTVJVXVWII52ZZZiclVSFMykkyNjPPzbWAK4hPyzbJMFjEyumbmVyUX5yfVnKLTZJhqfJt_taekMVKNV0MGYxZjh-lO09-mn987yIOsYDU_IKcVIXEnOJ8heLUxKLkDIW0_KIVHIwAA5sOxPMAAAA&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQs9oBKAB6BAhJECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft&stick=H4sIAAAAAAAAAOMwVOLQz9U3MCkuM_nFyLCBheEVCzcXJ1jINNk86RULPxevfrq-oWFhUoZxQUpaAUIkqSLZzNSszAwhklJZlVxikFP0ioWLC2yscXGyBZwDsuMVCw8XF4hTVJVXVWII52ZZZiclVSFMykkyNjPPzbWAK4hPyzbJMFjEyumbmVyUX5yfVnKLTZJhqfJt_taekMVKNV0MGYxZjh-lO09-mn987yIOsYDU_IKcVIXEnOJ8heLUxKLkDIW0_KIVHIwAA5sOxPMAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Latest news about google ai today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+news+about+google+ai+today&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAhrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+google+ai+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest news about google ai gemini",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+news+about+google+ai+gemini&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAhuEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+google+ai+gemini"
+    },
+    {
+      "block_position": 1,
+      "query": "Google AI chatbot",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+AI+chatbot&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAhlEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+AI+chatbot"
+    },
+    {
+      "block_position": 1,
+      "query": "Google AI free",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+AI+free&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAhtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+AI+free"
+    },
+    {
+      "block_position": 1,
+      "query": "Google AI new",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Google+AI+new&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAhzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Google+AI+new"
+    },
+    {
+      "block_position": 1,
+      "query": "AI Google Search",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+Google+Search&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAhkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+Google+Search"
+    },
+    {
+      "block_position": 1,
+      "query": "AI news today live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+news+today+live&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAh0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+news+today+live"
+    },
+    {
+      "block_position": 1,
+      "query": "Try Google AI Mode",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Try+Google+AI+Mode&sa=X&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ1QJ6BAhqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Try+Google+AI+Mode"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=10&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8NMDegQIDhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=10&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAE",
+      "3": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=20&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAG",
+      "4": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=30&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAI",
+      "5": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=40&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAK",
+      "6": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=50&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAM",
+      "7": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=60&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAO",
+      "8": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=70&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAQ",
+      "9": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=80&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAS",
+      "10": "https://www.google.com/search?q=Latest+news+about+Google+AI&sca_esv=5b6dfac1f9c325dc&ei=9dSMaYXfKoKTwbkP2rCJUQ&start=90&sa=N&sstk=Af77f_dhWq5hDuxCJDkVulf509pLUecbxJr8q0f8pcgdzJd-t1IsRfLCAziZxKzpar8ED69CU9srP2BcPCXzGxANUn91W8JEouS90Q&ved=2ahUKEwjFrYjkktKSAxWCSTABHVpYIgoQ8tMDegQIDhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+Google+AI&start=90"
+    }
+  }
+}

@@ -1,0 +1,1053 @@
+{
+  "search_metadata": {
+    "id": "698cd5521a29fe97348b0692",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/hGIZW8xNtG-StSp0VVA5Jw/698cd5521a29fe97348b0692.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/hGIZW8xNtG-StSp0VVA5Jw/698cd5521a29fe97348b0692.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:30 UTC",
+    "processed_at": "2026-02-11 19:15:30 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+NVIDIA+announcement&oq=Recent+NVIDIA+announcement&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/hGIZW8xNtG-StSp0VVA5Jw/698cd5521a29fe97348b0692.html",
+    "total_time_taken": 2.56
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent NVIDIA announcement",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent NVIDIA announcement",
+    "total_results": 44000000,
+    "time_taken_displayed": 0.33,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Nvidia is reportedly cancelling future GPU releases to supply ...",
+      "link": "https://www.youtube.com/watch?v=JvK_K6X1_qQ",
+      "thumbnail": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/MyQbvKMS9hZzX1EL3iZSydwW_DGsy6NZCBJdGgRRgX0.jpeg",
+      "channel": "The Tech Report",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "CNBC Today On NVIDIA, Alphabet Earnings, AI Demand ...",
+      "link": "https://www.youtube.com/watch?v=eshYcd2rT30",
+      "thumbnail": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/IABxscmhnKtL8AYB0U2mOSxAGAY5y2K1ACeTcicPvcc.jpeg",
+      "channel": "FinVid",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Nvidia's new announcements: Breaking down what they mean ...",
+      "link": "https://www.youtube.com/watch?v=PQ_C3lZIGVk",
+      "thumbnail": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/WNiBHtqBLZsm9GKfto30rz_lUfU_reXsZ2UqhWhZDW8.jpeg",
+      "channel": "Yahoo Finance",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Can Nvidia hit $300?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, many analysts predict Nvidia (NVDA) could hit or surpass $300 per share in 2026, driven by massive demand for AI chips, new architectures like Rubin, strong recurring cloud revenue, and potential earnings growth that could support higher valuations, though it requires significant upside from recent levels and faces market competition.",
+          "snippet_links": [
+            {
+              "text": "Rubin",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Rubin&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQxccNegUIgwEQAQ"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Why Analysts Are Bullish:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "AI Infrastructure Boom:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=AI+Infrastructure+Boom&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQxccNegUI6QEQAw",
+              "snippet": "Analysts see a multi-trillion dollar shift towards AI, with Nvidia expected to maintain a dominant market share.",
+              "reference_indexes": [
+                0,
+                2,
+                8
+              ]
+            },
+            {
+              "title": "Next-Gen Hardware:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Next-Gen+Hardware&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQxccNegUI-AEQAw",
+              "snippet": "The launch of powerful new architectures like Rubin in 2026 is anticipated to fuel demand and provide significant performance leaps over current chips.",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            },
+            {
+              "title": "Recurring Revenue:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Recurring+Revenue&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQxccNegUI7AEQAw",
+              "snippet": "Growth in DGX Cloud and software services provides higher-margin, predictable income streams, appealing to investors.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Earnings Growth:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Earnings+Growth&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQxccNegUIlgIQAw",
+              "snippet": "Projections suggest substantial earnings per share (EPS) growth, with some estimates pointing to $7-$9+ for FY 2027, supporting higher price targets.",
+              "reference_indexes": [
+                5,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Factors for Reaching $300:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Earnings Multiple:",
+              "snippet": "A higher price depends on the market applying a premium (P/E ratio) to Nvidia's strong EPS growth.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Sustained Demand:",
+              "snippet": "Continued high demand for AI compute from companies building generative AI models is crucial.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "title": "Competition & Spending:",
+              "snippet": "While strong, analysts watch for potential slowdowns in spending or increased competition from rivals.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Analyst Sentiment:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Some analysts have already set price targets above $300, with some projecting potential highs well beyond $300 by 2026 or later.",
+              "reference_indexes": [
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "snippet": "The stock currently trades significantly lower than the $300 target, requiring substantial gains, but many believe strong fundamentals support this path.",
+              "reference_indexes": [
+                7,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFpDpxj0aekivkfewN6sQ8HXwm0ZaKZIMoQlWfyCwmwJ8-ylQb9CjelJO1&s",
+      "references": [
+        {
+          "title": "Why NVIDIA Could Hit $300 in 2026 - Yahoo Finance",
+          "link": "https://finance.yahoo.com/news/why-nvidia-could-hit-300-153602859.html#:~:text=With%20nearly%20every%20company%20in,than%20$7.4%20trillion)%20in%202026.",
+          "snippet": "Dec 12, 2025 — With nearly every company in every industry at least looking at ways that artificial intelligence can potentially impr...",
+          "source": "Yahoo Finance",
+          "index": 0
+        },
+        {
+          "title": "Why NVIDIA Could Hit $300 in 2026 - 24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2025/12/12/why-nvidia-could-hit-300-in-2026/#:~:text=Why%20NVIDIA%20Could%20Hit%20$300%20in%202026,implies%20a%20valuation%20exceeding%20$7.4T%20by%202026.",
+          "snippet": "Dec 12, 2025 — Why NVIDIA Could Hit $300 in 2026 * Nvidia's upcoming Rubin architecture offers three times the performance of Blackw...",
+          "source": "24/7 Wall St.",
+          "index": 1
+        },
+        {
+          "title": "Can Nvidia Stock Hit $300 in 2025? - Barchart.com",
+          "link": "https://www.barchart.com/story/news/35608693/can-nvidia-stock-hit-300-in-2025#:~:text=Demand%20for%20AI%20compute%20is,a%20%E2%80%9CStrong%20Sell%22%20rating.",
+          "snippet": "Oct 22, 2025 — Demand for AI compute is soaring, with platforms like OpenAI now generating 50% to 70% gross margins, and GPUs selling...",
+          "source": "Barchart.com",
+          "index": 2
+        },
+        {
+          "title": "NVIDIA Is About to Explode Again, Here's the $300+ Setup",
+          "link": "https://www.youtube.com/watch?t=319&v=vbsQ6DTqN6Q",
+          "snippet": "Jan 13, 2026 — but would it surprise you that there's still meaningful growth drivers. ahead. well one major catalyst is the GB300 ch...",
+          "source": "YouTube · Rick Orford - Trading Stocks and Options For All",
+          "index": 3
+        },
+        {
+          "title": "Prediction: Nvidia Stock Is Going to Soar Past $300 in 2026",
+          "link": "https://finance.yahoo.com/news/prediction-nvidia-stock-going-soar-153500481.html#:~:text=Nvidia%20will%20launch%20its%20most%20powerful%20GPUs%20ever%20in%202026&text=Blackwell%20Ultra%2Dbased%20GB300%20GPUs,the%20company%20incredible%20pricing%20power.",
+          "snippet": "Dec 7, 2025 — Nvidia will launch its most powerful GPUs ever in 2026 ... Blackwell Ultra-based GB300 GPUs produce up to 50 times more...",
+          "source": "Yahoo Finance",
+          "index": 4
+        },
+        {
+          "title": "Could Nvidia Reach $300 in 2026? The Answer May Blow Your Mind.",
+          "link": "https://www.fool.com/investing/2026/02/09/could-nvidia-reach-300-in-2026-the-answer-may-blow/#:~:text=The%20average%20Wall%20Street%20analyst,by%20the%20end%20of%202026.",
+          "snippet": "2 days ago — The average Wall Street analyst projects $7.66 in earnings per share for Nvidia during FY 2027 (ending January 2027), so...",
+          "source": "The Motley Fool",
+          "index": 5
+        },
+        {
+          "title": "Prediction: Nvidia Stock Is Going to Soar Past $300 in 2026",
+          "link": "https://www.fool.com/investing/2025/12/07/prediction-nvidia-stock-to-soar-past-300-in-2026/#:~:text=Prediction:%20Nvidia%20Stock%20Is%20Going,919%25%20Join%20The%20Motley%20Fool",
+          "snippet": "Dec 7, 2025 — Prediction: Nvidia Stock Is Going to Soar Past $300 in 2026 | The Motley Fool. ▲ S&P 500 +197% | ▲ Stock Advisor +919%",
+          "source": "The Motley Fool",
+          "index": 6
+        },
+        {
+          "title": "Will Nvidia Break $300 in 2026 or Should You Buy Broadcom Stock Instead?",
+          "link": "https://247wallst.com/investing/2026/01/20/will-nvidia-break-300-in-2026-or-should-you-buy-broadcom-stock-instead/#:~:text=Guidance%20suggests%20revenue%20of%20around,a%20worse%20long%2Dterm%20outlook.",
+          "snippet": "Jan 20, 2026 — Guidance suggests revenue of around $213.3 billion. 2027 EPS is expected at $7.6, with revenue of $321.2 billion. If N...",
+          "source": "24/7 Wall St.",
+          "index": 7
+        },
+        {
+          "title": "NVIDIA Stock Forecast: Why Analysts See $300+ Ahead! | NVDA",
+          "link": "https://www.youtube.com/watch?t=172&v=2DbZxAjAC0U",
+          "snippet": "Oct 10, 2025 — out but you got to see because it's going to get a lot hotter in the kitchen. you know as you start to see this play o...",
+          "source": "YouTube · Investing Tutorial",
+          "index": 8
+        },
+        {
+          "title": "Prediction: Nvidia Stock Will Be Worth This Much By Year-End 2026",
+          "link": "https://finance.yahoo.com/news/prediction-nvidia-stock-worth-much-005000628.html#:~:text=By%20the%20end%20of%202026,70%25%20upside%20from%20current%20levels.",
+          "snippet": "Jan 19, 2026 — By the end of 2026, I'm predicting that Nvidia could be worth anywhere between $7 trillion and $9 trillion. At the mid...",
+          "source": "Yahoo Finance",
+          "index": 9
+        },
+        {
+          "title": "Stock-Split Watch: Is Nvidia (NVDA) Next?",
+          "link": "https://www.aol.com/articles/stock-split-watch-nvidia-nvda-233800149.html#:~:text=Nvidia%20(NASDAQ:%20NVDA)%20stock%20currently%20trades%20around%20$175%20per,clear%20buy%20if%20it%20does.",
+          "snippet": "19 hours ago — Nvidia (NASDAQ: NVDA) stock currently trades around $175 per share. So, for it to hit $300 per share by the end of the...",
+          "source": "AOL.com",
+          "index": 10
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJDYW4gTnZpZGlhIGhpdCAkMzAwPyIsImxrIjoiR2hOallXNGdiblpwWkdsaElHaHBkQ0FrTXpBdyIsImJzIjoiYzNXTXdRcUNRQlFBNmJxbm9JS1FpZ2NaZENoYU55STZDZFdsUzlESjgtYXUtVURlaGk2S1A5eDNaS0NGVk5kaFp0aVM5US1TNEp5alFna3hXbkRYblB0aTRQVENpbE9iczRoNVFTd3RZQVFuUU1wMVpyVUMxLU1Mem5rRm10RUdTaTNURE9UTi1NSnpWa1VkWVN1cUdfcHEySVhOajZpYVcySXlEYTdZN3VDS1NZS0dYcFVoRFVxV3ZwZzVVM3A3OXBfSDltd2N4Q1dvejFhbDVnNnBEalhacFBTSER4SVRaMVRVRHYxd3VwMG4iLCJpZCI6ImZjX1ZOV01hWXIwQXVEYTFzUVBpcnFlMkFRXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJDYW4gTnZpZGlhIGhpdCAkMzAwPyIsImxrIjoiR2hOallXNGdiblpwWkdsaElHaHBkQ0FrTXpBdyIsImJzIjoiYzNXTXdRcUNRQlFBNmJxbm9JS1FpZ2NaZENoYU55STZDZFdsUzlESjgtYXUtVURlaGk2S1A5eDNaS0NGVk5kaFp0aVM5US1TNEp5alFna3hXbkRYblB0aTRQVENpbE9iczRoNVFTd3RZQVFuUU1wMVpyVUMxLU1Mem5rRm10RUdTaTNURE9UTi1NSnpWa1VkWVN1cUdfcHEySVhOajZpYVcySXlEYTdZN3VDS1NZS0dYcFVoRFVxV3ZwZzVVM3A3OXBfSDltd2N4Q1dvejFhbDVnNnBEalhacFBTSER4SVRaMVRVRHYxd3VwMG4iLCJpZCI6ImZjX1ZOV01hWXIwQXVEYTFzUVBpcnFlMkFRXzEifQ%3D%3D"
+    },
+    {
+      "question": "What if I invested $10,000 in Nvidia 5 years ago?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "A $10,000 investment in Nvidia (NVDA) stock five years ago would be worth well over $130,000 today, potentially exceeding $145,000, due to its massive growth driven by the AI boom, with some sources citing returns around 1,300% or more, significantly outperforming the S&P 500 and Nasdaq. Specific values vary slightly by the exact date and calculation method (e.g., dividends included), but the consensus shows extraordinary gains, turning a modest investment into a substantial fortune.",
+          "reference_indexes": [
+            0,
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Approximate Value (As of Late 2025/Early 2026 data):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Over $136,000 to over $145,000, depending on the exact date and source.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "snippet": "This represents a total return of roughly 1,290% to over 1,450%.",
+              "reference_indexes": [
+                0,
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Drivers of Growth:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "AI Dominance: Nvidia's Graphics Processing Units (GPUs) became essential for building and running AI models, leading to insatiable demand.",
+              "reference_indexes": [
+                4,
+                5
+              ]
+            },
+            {
+              "snippet": "Data Center Strength: High demand for its data center GPUs fueled massive revenue growth.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "snippet": "Market Leadership: Nvidia's strong position in essential AI hardware cemented its market leadership.",
+              "reference_indexes": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "In Context:",
+          "reference_indexes": [
+            0,
+            3
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "This performance far surpassed the returns of major indexes like the S&P 500 and Nasdaq Composite over the same period, demonstrating exceptional stock performance."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "If You'd Invested $10,000 in Nvidia Stock 5 Years Ago, Here's How Much You'd Have Today",
+          "link": "https://finance.yahoo.com/news/youd-invested-10-000-nvidia-222200622.html",
+          "snippet": "Sep 21, 2025",
+          "source": "Yahoo Finance",
+          "index": 0
+        },
+        {
+          "title": "If You'd Invested $10,000 in Nvidia Stock 5 Years Ago, Here's How ...",
+          "link": "https://finance.yahoo.com/news/youd-invested-10-000-nvidia-202302015.html#:~:text=What%20would%20a%20$10%2C000%20investment,broader%20market%20across%20the%20stretch.",
+          "snippet": "Sep 29, 2025 — What would a $10,000 investment in Nvidia five years ago be worth now? Nvidia has posted a total return of roughly 1,2...",
+          "source": "Yahoo Finance",
+          "index": 1
+        },
+        {
+          "title": "If You'd Invested $10,000 in Nvidia Stock (NVDA) 10 Years Ago, Here's ...",
+          "link": "https://www.fool.com/investing/2026/01/28/if-youd-invested-1000-in-nvidia-stock-nvda-10-year/",
+          "snippet": "Jan 28, 2026",
+          "source": "The Motley Fool",
+          "index": 2
+        },
+        {
+          "title": "If You'd Invested $10,000 in Nvidia Stock 5 Years Ago, Here's How ...",
+          "link": "https://www.fool.com/investing/2025/09/21/if-youd-invested-10000-in-nvidia-stock-5-years-ago/#:~:text=Historical%20return,500%20and%20Nasdaq%20Composite%20indexes.",
+          "snippet": "Sep 21, 2025 — Historical return. Nvidia stock, including dividends, has returned 1,350% over the last five years through Sept. 18. T...",
+          "source": "The Motley Fool",
+          "index": 3
+        },
+        {
+          "title": "If You'd Invested $10,000 in Nvidia Stock 5 Years Ago, Here's How ...",
+          "link": "https://www.fool.com/investing/2025/08/09/if-youd-invested-10000-in-nvidia-stock-5-years-ago/#:~:text=Nvidia's%20AI%2Dpowered%20growth%20has,company%20have%20been%20richly%20rewarded.",
+          "snippet": "Aug 9, 2025 — Nvidia's AI-powered growth has delivered incredible returns for long-term shareholders. Nvidia (NVDA 0.80%) has helped ...",
+          "source": "The Motley Fool",
+          "index": 4
+        },
+        {
+          "title": "If You'd Invested $10,000 in Nvidia 5 Years Ago, Here's How Much ...",
+          "link": "https://finance.yahoo.com/news/youd-invested-10-000-nvidia-164824746.html#:~:text=Demand%20is%20through%20the%20roof,fiscal%202025%20and%20fiscal%202028.",
+          "snippet": "Sep 11, 2025 — Demand is through the roof. This is one of the best-performing stocks on the planet. In the past five years, shares ha...",
+          "source": "Yahoo Finance",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJXaGF0IGlmIEkgaW52ZXN0ZWQgJDEwLDAwMCBpbiBOdmlkaWEgNSB5ZWFycyBhZ28/IiwibGsiOiJjNVBTTDg5SUxGSElURlBJVk1qTUswc3RMa2xOVVZBeE5BQUNJRjhocnl3ekpUTlJ3VlNoTWpXeHFGZ2hNVDBmQUEiLCJicyI6ImMzV013UXFDUUJRQTZicW5vSUtRaWdjWmRDaGFOeUk2Q2RXbFM5REo4LWF1LVVEZWhpNktQOXgzWktDRlZOZGhadGlTOVEtUzRKeWpRZ2t4V25EWG5QdGk0UFRDaWxPYnM0aDVRU3d0WUFRblFNcDFaclVDMS1NTHpua0ZtdEVHU2kzVERPVE4tTUp6VmtVZFlTdXFHX3BxMklYTmo2aWFXMkl5RGE3WTd1Q0tTWUtHWHBVaERVcVd2cGc1VTNwNzlwX0g5bXdjeENXb3oxYWw1ZzZwRGpYWnBQU0hEeElUWjFUVUR2MXd1cDBuIiwiaWQiOiJmY19WTldNYVlyMEF1RGExc1FQaXJxZTJBUV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJXaGF0IGlmIEkgaW52ZXN0ZWQgJDEwLDAwMCBpbiBOdmlkaWEgNSB5ZWFycyBhZ28%2FIiwibGsiOiJjNVBTTDg5SUxGSElURlBJVk1qTUswc3RMa2xOVVZBeE5BQUNJRjhocnl3ekpUTlJ3VlNoTWpXeHFGZ2hNVDBmQUEiLCJicyI6ImMzV013UXFDUUJRQTZicW5vSUtRaWdjWmRDaGFOeUk2Q2RXbFM5REo4LWF1LVVEZWhpNktQOXgzWktDRlZOZGhadGlTOVEtUzRKeWpRZ2t4V25EWG5QdGk0UFRDaWxPYnM0aDVRU3d0WUFRblFNcDFaclVDMS1NTHpua0ZtdEVHU2kzVERPVE4tTUp6VmtVZFlTdXFHX3BxMklYTmo2aWFXMkl5RGE3WTd1Q0tTWUtHWHBVaERVcVd2cGc1VTNwNzlwX0g5bXdjeENXb3oxYWw1ZzZwRGpYWnBQU0hEeElUWjFUVUR2MXd1cDBuIiwiaWQiOiJmY19WTldNYVlyMEF1RGExc1FQaXJxZTJBUV8xIn0%3D"
+    },
+    {
+      "question": "Did Nvidia lose $279 billion in one day?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Nvidia lost approximately $279 billion in market capitalization on September 3, 2024, marking the largest single-day drop for a U.S. company at the time, driven by investor caution about the AI boom, a less-than-expected forecast, and a new DOJ antitrust probe subpoena. This event saw its shares fall around 9.5%, impacting other tech and chip stocks as optimism around artificial intelligence cooled.",
+          "reference_indexes": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            8,
+            9
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Details:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Date: September 3, 2024.",
+              "reference_indexes": [
+                0,
+                1,
+                9
+              ]
+            },
+            {
+              "snippet": "Amount Lost: Roughly $279 billion in market value.",
+              "reference_indexes": [
+                1,
+                3,
+                9
+              ]
+            },
+            {
+              "snippet": "Stock Drop: About 9.5%.",
+              "reference_indexes": [
+                3,
+                5,
+                9
+              ]
+            },
+            {
+              "snippet": "Reasons:",
+              "list": [
+                {
+                  "snippet": "AI Market Concerns: Investors grew wary that AI spending might not justify the massive capital investment.",
+                  "reference_indexes": [
+                    1,
+                    2,
+                    3,
+                    7
+                  ]
+                },
+                {
+                  "snippet": "Disappointing Forecast: Nvidia's outlook didn't meet extremely high market expectations.",
+                  "reference_indexes": [
+                    1,
+                    5
+                  ]
+                },
+                {
+                  "snippet": "DOJ Investigation: A new Department of Justice subpoena related to potential antitrust issues added to the selling pressure.",
+                  "reference_indexes": [
+                    0,
+                    4,
+                    5,
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2,
+                3,
+                7,
+                5,
+                0,
+                4,
+                6,
+                8
+              ]
+            },
+            {
+              "snippet": "Broader Impact: The sell-off triggered declines in other semiconductor and AI-related stocks, including AMD and Broadcom.",
+              "reference_indexes": [
+                1,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This event was a significant moment, highlighting growing caution and scrutiny in the booming AI sector, notes Statista and Investopedia.",
+          "snippet_links": [
+            {
+              "text": "Statista",
+              "link": "https://www.statista.com/chart/26779/biggest-single-day-market-cap-losses/"
+            }
+          ],
+          "reference_indexes": [
+            3,
+            7
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO56A3t831rpBd03YwCXzjZcK-0hKBFQPoTie-06RALw&s",
+      "references": [
+        {
+          "title": "Nvidia's Record Earnings Erased by Historic $279 Billion Loss - Intelligize",
+          "link": "https://www.intelligize.com/flying-too-high-nvidias-record-earnings-erased-by-historic-279-billion-loss/#:~:text=September%2010%2C%202024,dominance%E2%80%9D%20in%20artificial%20intelligence%20chips.",
+          "snippet": "Sep 10, 2024 — September 10, 2024. File this one under “be careful what you wish for.” Courtesy of the artificial intelligence boom,",
+          "source": "Intelligize",
+          "index": 0
+        },
+        {
+          "title": "Nvidia suffers record $279 billion loss in market value as Wall St drops",
+          "link": "https://www.reuters.com/markets/nvidia-chip-index-tumble-investors-pause-ai-rally-2024-09-03/#:~:text=By%20Noel%20Randewich%20and%20Suzanne,ETF%20strategist%20at%20Strategas%20Securities.",
+          "snippet": "Sep 4, 2024 — By Noel Randewich and Suzanne McGee. September 4, 20245:00 AM UTCUpdated September 4, 2024. Sept 3 (Reuters) - Shares o...",
+          "source": "Reuters",
+          "index": 1
+        },
+        {
+          "title": "Nvidia suffers record $279 billion loss in market value as Wall St drops",
+          "link": "https://finance.yahoo.com/news/nvidia-chip-index-tumble-investors-183604982.html#:~:text=%22Some%20recent%20research%20has%20questioned,market%20strategist%20at%20Interactive%20Brokers.",
+          "snippet": "Sep 3, 2024 — \"Some recent research has questioned if the revenues from AI alone will eventually justify this wave of capital spendin...",
+          "source": "Yahoo Finance",
+          "index": 2
+        },
+        {
+          "title": "How Does Nvidia's Record $279B Market Cap Loss Stack Up To Past ...",
+          "link": "https://www.investopedia.com/how-does-nvidia-s-record-usd279b-market-cap-loss-stack-up-8706251#:~:text=Key%20Takeaways,social%20media%20platforms%20like%20TikTok.",
+          "snippet": "Sep 4, 2024 — Key Takeaways. Nvidia shed more than $279 billion in market value Tuesday in the largest single-day drop in U.S. histor...",
+          "source": "Investopedia",
+          "index": 3
+        },
+        {
+          "title": "Nvidia $279 billion wipeout, the biggest in history, drags chip stocks",
+          "link": "https://www.cnbc.com/2024/09/04/asian-chip-stocks-fall-after-nvidia-sell-off-on-wall-street-overnight.html#:~:text=Global%20semiconductor%20and%20associated%20stocks,part%20of%20an%20antitrust%20investigation.",
+          "snippet": "Sep 3, 2024 — Global semiconductor and associated stocks fell on Wednesday, following a steep plunge in Nvidia's share price in the U...",
+          "source": "CNBC",
+          "index": 4
+        },
+        {
+          "title": "Nvidia Faces Record $279 Billion Loss | Tech Stocks Plunge Amid AI ...",
+          "link": "https://www.youtube.com/watch?t=1&v=kPnuihHOoEo",
+          "snippet": "Sep 3, 2024 — $279 billion was the value wiped off Nvidia stock on Tuesday. that's a record one day loss for any us firm shares in th...",
+          "source": "YouTube · moneycontrol",
+          "index": 5
+        },
+        {
+          "title": "Nvidia Suffers A Record $279 Billion Loss In Market Value - YouTube",
+          "link": "https://www.youtube.com/watch?v=-Icifirc55A#:~:text=Nvidia%20suffers%20a%20record%20$279%20billion%20rout,to%20appear%20in%20connection%20with%20an%20antitrust",
+          "snippet": "Sep 4, 2024 — Nvidia suffers a record $279 billion rout in market value in a single day. The stock tanked 9%, triggering a selloff in...",
+          "source": "YouTube · CNBC-TV18",
+          "index": 6
+        },
+        {
+          "title": "Nvidia Sheds Nearly $600 Billion in Historic Single-Day Drop | Statista",
+          "link": "https://www.statista.com/chart/26779/biggest-single-day-market-cap-losses/#:~:text=By%20shedding%20nearly%20$589%20billion,and%20Amazon%20the%20other%20two.",
+          "snippet": "Jan 28, 2025 — By shedding nearly $589 billion in a single day, Nvidia flew past its own record set last fall, when the company lost ...",
+          "source": "Statista",
+          "index": 7
+        },
+        {
+          "title": "Worst Day for Nvidia Stock with a $279B Market Cap Loss and a DOJ ...",
+          "link": "https://www.nasdaq.com/articles/worst-day-nvidia-stock-279b-market-cap-loss-and-doj-subpoena#:~:text=According%20to%20Bloomberg%2C%20the%20DOJ,exclusively%20using%20NVDA's%20AI%20chips.",
+          "snippet": "Sep 4, 2024 — According to Bloomberg, the DOJ has sent subpoenas to Nvidia and other tech companies to probe the former's monopolisti...",
+          "source": "Nasdaq",
+          "index": 8
+        },
+        {
+          "title": "Nvidia Sheds $279 Billion in Market Value - The Wall Street Journal",
+          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp500-nasdaq-live-09-03-2024/card/nvidia-sheds-more-than-200-billion-in-market-value-chip-stocks-fall-2AgA14aDrqakrEcN8CrR#:~:text=Shares%20of%20Nvidia%20dropped%209.5,PHLX%20Semiconductor%20Index%20declined%207.8%25.",
+          "snippet": "Sep 3, 2024 — Shares of Nvidia dropped 9.5% on Tuesday. The chip maker erased $278.9 billion of market value, the biggest one-day mar...",
+          "source": "The Wall Street Journal",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJEaWQgTnZpZGlhIGxvc2UgJDI3OSBiaWxsaW9uIGluIG9uZSBkYXk/IiwibGsiOiJHaU51ZG1sa2FXRWdiRzl6ZENBa01qYzVJR0pwYkd4cGIyNGdhVzRnYjI1bElHUmhlUSIsImJzIjoiYzNXTXdRcUNRQlFBNmJxbm9JS1FpZ2NaZENoYU55STZDZFdsUzlESjgtYXUtVURlaGk2S1A5eDNaS0NGVk5kaFp0aVM5US1TNEp5alFna3hXbkRYblB0aTRQVENpbE9iczRoNVFTd3RZQVFuUU1wMVpyVUMxLU1Mem5rRm10RUdTaTNURE9UTi1NSnpWa1VkWVN1cUdfcHEySVhOajZpYVcySXlEYTdZN3VDS1NZS0dYcFVoRFVxV3ZwZzVVM3A3OXBfSDltd2N4Q1dvejFhbDVnNnBEalhacFBTSER4SVRaMVRVRHYxd3VwMG4iLCJpZCI6ImZjX1ZOV01hWXIwQXVEYTFzUVBpcnFlMkFRXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJEaWQgTnZpZGlhIGxvc2UgJDI3OSBiaWxsaW9uIGluIG9uZSBkYXk%2FIiwibGsiOiJHaU51ZG1sa2FXRWdiRzl6ZENBa01qYzVJR0pwYkd4cGIyNGdhVzRnYjI1bElHUmhlUSIsImJzIjoiYzNXTXdRcUNRQlFBNmJxbm9JS1FpZ2NaZENoYU55STZDZFdsUzlESjgtYXUtVURlaGk2S1A5eDNaS0NGVk5kaFp0aVM5US1TNEp5alFna3hXbkRYblB0aTRQVENpbE9iczRoNVFTd3RZQVFuUU1wMVpyVUMxLU1Mem5rRm10RUdTaTNURE9UTi1NSnpWa1VkWVN1cUdfcHEySVhOajZpYVcySXlEYTdZN3VDS1NZS0dYcFVoRFVxV3ZwZzVVM3A3OXBfSDltd2N4Q1dvejFhbDVnNnBEalhacFBTSER4SVRaMVRVRHYxd3VwMG4iLCJpZCI6ImZjX1ZOV01hWXIwQXVEYTFzUVBpcnFlMkFRXzEifQ%3D%3D"
+    },
+    {
+      "question": "Why did Nvidia drop recently?",
+      "type": "featured_snippet",
+      "snippet": "Nvidia stock is drifting as artificial intelligence roils the stock market. Earnings from rival Advanced Micro Devices underlined uncertainty over sales in China as the AI trade continued to hit markets. Nvidia shares ended Wednesday down 3.4% at $174.19. The stock fell 2.8% during Tuesday's trading session.",
+      "title": "Why Nvidia Stock Has Been Caught Up in AI Drop - Barron's",
+      "date": "7 days ago",
+      "link": "https://www.barrons.com/articles/nvidia-stock-price-ai-chips-amd-46fefd5f#:~:text=Nvidia%20stock%20is%20drifting%20as,2.8%25%20during%20Tuesday's%20trading%20session.",
+      "displayed_link": "https://www.barrons.com › articles › nvidia-stock-price-a...",
+      "source_logo": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/66-n70fpY0xrzqH9PW6xHrxE5aYDpxAmHewYHgYF0UM.jpeg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJXaHkgZGlkIE52aWRpYSBkcm9wIHJlY2VudGx5PyIsImxrIjoiR2h4M2FIa2daR2xrSUc1MmFXUnBZU0JrY205d0lISmxZMlZ1ZEd4NSIsImJzIjoiYzNXTXdRcUNRQlFBNmJxbm9JS1FpZ2NaZENoYU55STZDZFdsUzlESjgtYXUtVURlaGk2S1A5eDNaS0NGVk5kaFp0aVM5US1TNEp5alFna3hXbkRYblB0aTRQVENpbE9iczRoNVFTd3RZQVFuUU1wMVpyVUMxLU1Mem5rRm10RUdTaTNURE9UTi1NSnpWa1VkWVN1cUdfcHEySVhOajZpYVcySXlEYTdZN3VDS1NZS0dYcFVoRFVxV3ZwZzVVM3A3OXBfSDltd2N4Q1dvejFhbDVnNnBEalhacFBTSER4SVRaMVRVRHYxd3VwMG4iLCJpZCI6ImZjX1ZOV01hWXIwQXVEYTFzUVBpcnFlMkFRXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JHWTBRVzlzVm5odldtUjVaMnh6UmtwYVoxbG1SR2hMVVcxQmRuWkJRa3R1ZERNM2RqQlVZMjV0VVZCdGNtMVRXVVJLY2xWMVgwUjJWa0pUVHpaNGEyeG1kekpJU0ZwTFQybE5NSEJHTURsNlNUVkdZVVJZTlVwMVp4SVhWazVYVFdGWmNqQkJkVVJoTVhOUlVHbHljV1V5UVZFYUlrRktTMHhHYlV4cFJFVkxSV0pTY1dGb1IySlpRMDFDUm5RM1ptMVlRaTFWYVVFIiwiZmN2IjoiMyIsImVpIjoiVk5XTWFZcjBBdURhMXNRUGlycWUyQVEiLCJxYyI6IkNocHlaV05sYm5RZ2JuWnBaR2xoSUdGdWJtOTFibU5sYldWdWRCQUFmWXFJVXo4IiwicXVlc3Rpb24iOiJXaHkgZGlkIE52aWRpYSBkcm9wIHJlY2VudGx5PyIsImxrIjoiR2h4M2FIa2daR2xrSUc1MmFXUnBZU0JrY205d0lISmxZMlZ1ZEd4NSIsImJzIjoiYzNXTXdRcUNRQlFBNmJxbm9JS1FpZ2NaZENoYU55STZDZFdsUzlESjgtYXUtVURlaGk2S1A5eDNaS0NGVk5kaFp0aVM5US1TNEp5alFna3hXbkRYblB0aTRQVENpbE9iczRoNVFTd3RZQVFuUU1wMVpyVUMxLU1Mem5rRm10RUdTaTNURE9UTi1NSnpWa1VkWVN1cUdfcHEySVhOajZpYVcySXlEYTdZN3VDS1NZS0dYcFVoRFVxV3ZwZzVVM3A3OXBfSDltd2N4Q1dvejFhbDVnNnBEalhacFBTSER4SVRaMVRVRHYxd3VwMG4iLCJpZCI6ImZjX1ZOV01hWXIwQXVEYTFzUVBpcnFlMkFRXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "NNTF53icxZTZkrJGFMev8yDh5vuUZXCiU0WlmnVwbxdmvLKwYRoFQVlUvMu75DJPlKdJg6jg6KSmKlU5lk3T5_T_9PLj_PGnt_Tdv3_5y4njTfRC0_v9vo6DAHt2HQVr2oxSH9EfgReFyPkde0ISUY4n2D6V7oQnCkUCQ9lLwei_9cxZyIBENtkIDpfh1uYApPLpwnxhRvaKqB9WET2nSeP--iSTl3pUt_26zpiTrpuYK6VZ5xi2VR_Q5poEgP_cFPLXddKoEpCqLpH8Yd4-MKjkU0S9PCidVc-mkQR5ks5JqnNPSSKZsnkuBvvhnBOP8OzCt7HjUioxC1PaTvaiA6jfxt5d_UlRve-8m1M5b4gvBj4nusb2ik6Q6ctNcDmNwUn7lFXGwNUVUJwXaV9xD8kDZQTBAxMVIGrAHr8epEchualv6sTADJGkLUyYYehFSB4svUQOyjthlKEkTVpMoERTYxFAfzC0pz6M04YzSyZuNLeeTUijBYnzAtOyrbkzZ37m0KLoQm1UpnbdrGmbWcobyb7erYvsBdn88qtHSnZyC9tX9uiecpE2OeiL-us-azfXCB6IyxKfSnHed5A9-ws7IQvKt1GGOp81rgzLt9QUOSCYAa3o9yq3K4FCn4BMfi4ESvGFa6VN9rLTwxKJVLNUGPQqCmfLlbAOSex5VXmncXLjkyj50Po8OGQjbaIr5amzjeYLDCRQhV-7bjoiG9RPyH7bpv_iV8CZ0Rvkyqhq28XyzcBdw-bbMGyqfb87444eYLsTWKAZrBffqKjo_4C3VG8l6TO88Ct4oSJ9VW-Lq7nW21H-3gElZ2GwgPdab_dnV7GaK7zjC7zju_W2Aq8IvoBXfAQv_gSvUoVXfwyv0rvAS5KvKvU2_wiyJZXg_Xa9ff9Gvc0Ztk-PavFNVvhhEVbfd_slcmuDtLHzpJB9i1a1fs0OWzsffC7CH-v4xbS8n_Ol9SJy7Ti1qK0wspHtxz_6hi7r4Ifp-0HiI3tNxqi1FwYCYz47jLw9MO-66ymLqTEaN6W0ATUu5jk1dTb9EImxO3F2a4dvtw3rWWmJg9Wh8VsqbgecqzKq2zkOVcMMfbTtqv6IH7ZrO6Oh2r1ktkXjV-xvjyPAcrKf9Da-01V2rfjoeQrjzAL5OBl2UaJ3WN8SjffacTrD-boiQdVimx01wr2oU-sQCRLQeRf0IdAwQABQETLndrQTGotn68NE7EcLPXENC1FrHKcbgWepyA8F9h-JOsXr",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=NNTF53icxZTZkrJGFMev8yDh5vuUZXCiU0WlmnVwbxdmvLKwYRoFQVlUvMu75DJPlKdJg6jg6KSmKlU5lk3T5_T_9PLj_PGnt_Tdv3_5y4njTfRC0_v9vo6DAHt2HQVr2oxSH9EfgReFyPkde0ISUY4n2D6V7oQnCkUCQ9lLwei_9cxZyIBENtkIDpfh1uYApPLpwnxhRvaKqB9WET2nSeP--iSTl3pUt_26zpiTrpuYK6VZ5xi2VR_Q5poEgP_cFPLXddKoEpCqLpH8Yd4-MKjkU0S9PCidVc-mkQR5ks5JqnNPSSKZsnkuBvvhnBOP8OzCt7HjUioxC1PaTvaiA6jfxt5d_UlRve-8m1M5b4gvBj4nusb2ik6Q6ctNcDmNwUn7lFXGwNUVUJwXaV9xD8kDZQTBAxMVIGrAHr8epEchualv6sTADJGkLUyYYehFSB4svUQOyjthlKEkTVpMoERTYxFAfzC0pz6M04YzSyZuNLeeTUijBYnzAtOyrbkzZ37m0KLoQm1UpnbdrGmbWcobyb7erYvsBdn88qtHSnZyC9tX9uiecpE2OeiL-us-azfXCB6IyxKfSnHed5A9-ws7IQvKt1GGOp81rgzLt9QUOSCYAa3o9yq3K4FCn4BMfi4ESvGFa6VN9rLTwxKJVLNUGPQqCmfLlbAOSex5VXmncXLjkyj50Po8OGQjbaIr5amzjeYLDCRQhV-7bjoiG9RPyH7bpv_iV8CZ0Rvkyqhq28XyzcBdw-bbMGyqfb87444eYLsTWKAZrBffqKjo_4C3VG8l6TO88Ct4oSJ9VW-Lq7nW21H-3gElZ2GwgPdab_dnV7GaK7zjC7zju_W2Aq8IvoBXfAQv_gSvUoVXfwyv0rvAS5KvKvU2_wiyJZXg_Xa9ff9Gvc0Ztk-PavFNVvhhEVbfd_slcmuDtLHzpJB9i1a1fs0OWzsffC7CH-v4xbS8n_Ol9SJy7Ti1qK0wspHtxz_6hi7r4Ifp-0HiI3tNxqi1FwYCYz47jLw9MO-66ymLqTEaN6W0ATUu5jk1dTb9EImxO3F2a4dvtw3rWWmJg9Wh8VsqbgecqzKq2zkOVcMMfbTtqv6IH7ZrO6Oh2r1ktkXjV-xvjyPAcrKf9Da-01V2rfjoeQrjzAL5OBl2UaJ3WN8SjffacTrD-boiQdVimx01wr2oU-sQCRLQeRf0IdAwQABQETLndrQTGotn68NE7EcLPXENC1FrHKcbgWepyA8F9h-JOsXr"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Latest News | NVIDIA Newsroom",
+      "link": "https://nvidianews.nvidia.com/news/latest",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nvidianews.nvidia.com/news/latest&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQFnoECB0QAQ",
+      "displayed_link": "https://nvidianews.nvidia.com › news › latest",
+      "favicon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUTUDc2mhMP2yCilsuLTCWVs.png",
+      "snippet": "Latest News · GeForce NOW Celebrates Six Years of Streaming With 24 Games in February · Nemotron Labs: How AI Agents Are Turning Documents Into Real-Time Business ...",
+      "snippet_highlighted_words": [
+        "Latest"
+      ],
+      "sitelinks": {
+        "expanded": [
+          {
+            "title": "Newsroom",
+            "link": "https://nvidianews.nvidia.com/news/latest?c=21926&page=6",
+            "snippet": "Latest News · NVIDIA Robotics Adopted by Industry Leaders for ..."
+          },
+          {
+            "title": "110",
+            "link": "https://nvidianews.nvidia.com/news/latest?page=110",
+            "snippet": "NVIDIA and King's College London Announce MONAI ..."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Latest News · GeForce NOW Celebrates Six Years of Streaming With 24 Games in February · Nemotron Labs: How AI Agents Are Turning Documents Into Real-Time Business ...",
+          "source_info_link": "https://nvidianews.nvidia.com/news/latest",
+          "icon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUXUznM8Pt-9hMl15EuBkWvfpjK7sFh9hocyg2tcfyvzt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://nvidianews.nvidia.com/news/latest&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnvidianews.nvidia.com%2Fnews%2Flatest",
+      "source": "NVIDIA Newsroom"
+    },
+    {
+      "position": 2,
+      "title": "NVIDIA Newsroom: Home",
+      "link": "https://nvidianews.nvidia.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nvidianews.nvidia.com/&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQFnoECBcQAQ",
+      "displayed_link": "https://nvidianews.nvidia.com",
+      "favicon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUcB9x9IiVrvUU_Wp4PlNeHU.png",
+      "snippet": "At the American Meteorological Society's Annual Meeting, NVIDIA today unveiled a new NVIDIA Earth-2 family of open models, libraries and frameworks ...",
+      "snippet_highlighted_words": [
+        "NVIDIA today unveiled a new NVIDIA Earth-2 family of open models, libraries and frameworks"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At the American Meteorological Society's Annual Meeting, NVIDIA today unveiled a new NVIDIA Earth-2 family of open models, libraries and frameworks ...",
+          "source_info_link": "https://nvidianews.nvidia.com/",
+          "icon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUerybjy3Tj3x-r-VRAyjGZHxuXVo31Vj6JivSzKQqFQ0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://nvidianews.nvidia.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnvidianews.nvidia.com%2F",
+      "source": "NVIDIA Newsroom"
+    },
+    {
+      "position": 3,
+      "title": "News Archive",
+      "link": "https://nvidianews.nvidia.com/news",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nvidianews.nvidia.com/news&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQFnoECBgQAQ",
+      "displayed_link": "https://nvidianews.nvidia.com › news",
+      "favicon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUedufDj23V7VTcqi5qBz6KY.png",
+      "snippet": "At the American Meteorological Society's Annual Meeting, NVIDIA today unveiled a new NVIDIA Earth-2 family of open models, libraries and frameworks for weather ...",
+      "snippet_highlighted_words": [
+        "NVIDIA today unveiled a new NVIDIA Earth-2 family of open models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At the American Meteorological Society's Annual Meeting, NVIDIA today unveiled a new NVIDIA Earth-2 family of open models, libraries and frameworks for weather ...",
+          "source_info_link": "https://nvidianews.nvidia.com/news",
+          "icon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUV75qWMLIqgG7IaAX8DhKQbkQl1_tl_0ADh-7u1X_e8o.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://nvidianews.nvidia.com/news&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnvidianews.nvidia.com%2Fnews",
+      "source": "NVIDIA Newsroom"
+    },
+    {
+      "position": 4,
+      "title": "NVIDIA Corporation (NVDA) Latest Press Releases & ...",
+      "link": "https://finance.yahoo.com/quote/NVDA/press-releases/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://finance.yahoo.com/quote/NVDA/press-releases/&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQFnoECD0QAQ",
+      "displayed_link": "https://finance.yahoo.com › quote › press-releases",
+      "favicon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUdwrTR2gH0824iW1WPwCjwM.png",
+      "snippet": "Nvidia's prospects are bolstered by strong earnings from partner Vertiv, as the AI sector continues to show robust growth.",
+      "snippet_highlighted_words": [
+        "Nvidia's prospects are bolstered by strong earnings from partner Vertiv"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Nvidia's prospects are bolstered by strong earnings from partner Vertiv, as the AI sector continues to show robust growth.",
+          "source_info_link": "https://finance.yahoo.com/quote/NVDA/press-releases/",
+          "icon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUeki6LAG4cUQsLp7mOiLq665-uSHx4wktLFWSnkQa3Uw.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://finance.yahoo.com/quote/NVDA/press-releases/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffinance.yahoo.com%2Fquote%2FNVDA%2Fpress-releases%2F",
+      "source": "Yahoo Finance"
+    },
+    {
+      "position": 5,
+      "title": "NVIDIA (@nvidia) / Posts / X",
+      "link": "https://x.com/nvidia",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://x.com/nvidia&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQFnoECDkQAQ",
+      "displayed_link": "2.4M+ followers",
+      "favicon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUbK_GcqM7LAD2pjIRK4W4i8.png",
+      "snippet": "NVIDIA and @Samsung are building an AI factory to transform global intelligent manufacturing. Through this collaboration, Samsung and NVIDIA are setting a ...",
+      "snippet_highlighted_words": [
+        "NVIDIA and @Samsung are building an AI factory"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "NVIDIA and @Samsung are building an AI factory to transform global intelligent manufacturing. Through this collaboration, Samsung and NVIDIA are setting a ...",
+          "source_info_link": "https://x.com/nvidia",
+          "icon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUdNPPHkHs5BAFkX-NCroq1oTR57wxWYZjFDwlxoo25Ft.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://x.com/nvidia&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fx.com%2Fnvidia",
+      "source": "X · nvidia"
+    },
+    {
+      "position": 6,
+      "title": "Nvidia: Latest news and insights",
+      "link": "https://www.networkworld.com/article/3562856/nvidia-latest-news-and-insights.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.networkworld.com/article/3562856/nvidia-latest-news-and-insights.html&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQFnoECDgQAQ",
+      "displayed_link": "https://www.networkworld.com › article › nvidia-latest-...",
+      "favicon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUXPBGH9sA5l9X3kxEFu940E.png",
+      "snippet": "August 12, 2025: Nvidia announced two new professional GPUs, the RTX Pro 4000 Small Form Factor (SFF) and the RTX Pro 2000. Built on its Blackwell architecture, ...",
+      "snippet_highlighted_words": [
+        "two new professional GPUs"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "August 12, 2025: Nvidia announced two new professional GPUs, the RTX Pro 4000 Small Form Factor (SFF) and the RTX Pro 2000. Built on its Blackwell architecture, ...",
+          "source_info_link": "https://www.networkworld.com/article/3562856/nvidia-latest-news-and-insights.html",
+          "icon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUV16TWqzUHx9COfrAUwAomSrowRNt3kNjIBhy0RdyuxN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.networkworld.com/article/3562856/nvidia-latest-news-and-insights.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.networkworld.com%2Farticle%2F3562856%2Fnvidia-latest-news-and-insights.html",
+      "source": "Network World"
+    },
+    {
+      "position": 7,
+      "title": "NVIDIA Kicks Off the Next Generation of AI With Rubin",
+      "link": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQFnoECDsQAQ",
+      "displayed_link": "https://nvidianews.nvidia.com › news › rubin-platform-ai...",
+      "favicon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUT7o6xZ6BZd21Av5hhNgnNk.png",
+      "date": "Jan 5, 2026",
+      "snippet": "NVIDIA today kickstarted the next generation of AI with the launch of the NVIDIA Rubin platform, comprising six new chips designed to ...",
+      "snippet_highlighted_words": [
+        "NVIDIA today kickstarted the next generation of AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "NVIDIA today kickstarted the next generation of AI with the launch of the NVIDIA Rubin platform, comprising six new chips designed to ...",
+          "source_info_link": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+          "icon": "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/-wTKh3LQdDus7VLxPa2QUYwZWbPF9_fwLIjLgx4JDcMz3Rp0lA8Xi1q2HSUQUHQa.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnvidianews.nvidia.com%2Fnews%2Frubin-platform-ai-supercomputer",
+      "source": "NVIDIA Newsroom"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Fox Business",
+      "author_description": "American business news channel",
+      "source": "YouTube",
+      "duration": "4:20",
+      "extensions": [
+        "165.2K+ views "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/v_AJlzPlkB9cFv0Zk1tfb3q_0MCI1fXQCUm9wjCnKmA.jpeg"
+      ],
+      "title": "'HUGE BREAKTHROUGHS': NVIDIA CEO reveals future of AI",
+      "link": "https://www.youtube.com/watch?v=oa7FWO8i7kk",
+      "date": "2 weeks ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT36v943WZASJ1KZ9EEXWS7F6EQ-K2c6bZb-w"
+    },
+    {
+      "author": "NVIDIA Report",
+      "author_description": "Financial insights",
+      "source": "YouTube",
+      "duration": "9:24",
+      "extensions": [
+        "4K+ views "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/ooRyuolnOAUz0BYolE4Bhg5bbKxGGdwnbUPAG8ZQjj0.jpeg"
+      ],
+      "title": "NVIDIA Stock Did This After this Announcement - NVIDIA CEO",
+      "link": "https://www.youtube.com/watch?v=HYjZkVBBCQs",
+      "date": "1 week ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQ0icEc9KpvXG4oMWuGwZzfSivg-zIa-mbfiw"
+    },
+    {
+      "author": "marketwatch",
+      "author_description": "Company",
+      "source": "Facebook",
+      "extensions": [
+        "4 reactions "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698cd5521a29fe97348b0692/images/RYxTpKQMtrKaqLOodTp6zN1lOvOVb_GGZ43P7Mf1dHk.jpeg"
+      ],
+      "title": "Nvidia just sent a message to rivals with its latest chip announcements",
+      "link": "https://www.facebook.com/marketwatch/posts/nvidia-just-sent-a-message-to-rivals-with-its-latest-chip-announcements/1246476320686020/",
+      "date": "1 month ago"
+    },
+    {
+      "author": "FinVid",
+      "author_description": "Stock news & commentary",
+      "source": "YouTube",
+      "duration": "19:59",
+      "extensions": [
+        "3K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/pwUvLQ7U55A/hqdefault.jpg"
+      ],
+      "title": "CNBC Today On NVIDIA Stock, Jensen Huang, OpenAI - NVDA Update",
+      "link": "https://www.youtube.com/watch?v=pwUvLQ7U55A",
+      "date": "1 week ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSQVEvGiEdji3i_YXWUTCX_zLr16Ms4v5xWEA"
+    },
+    {
+      "author": "Ticker Symbol: YOU",
+      "author_description": "Advanced tech investor",
+      "source": "YouTube",
+      "duration": "24:10",
+      "extensions": [
+        "157.2K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/tXGlS460b_w/hqdefault.jpg"
+      ],
+      "title": "NVIDIA CEO Jensen Huang Leaves Everyone SPEECHLESS (CES Supercut)",
+      "link": "https://www.youtube.com/watch?v=tXGlS460b_w",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRviOuKyDJF7LbULbPqjUFplOvZQZqeA7MAkw"
+    },
+    {
+      "author": "Parkev Tatevosian, CFA",
+      "author_description": "Stocks writer for The Motley Fool",
+      "source": "YouTube",
+      "duration": "13:35",
+      "extensions": [
+        "24.3K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/ReMf-EDRiAU/hqdefault.jpg"
+      ],
+      "title": "Nvidia’s New Chip is 5x Faster. It’s Over",
+      "link": "https://www.youtube.com/watch?v=ReMf-EDRiAU",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSd_zitBOTaaSJPswSD9ceVmTMekZ8VfFZHjQ"
+    },
+    {
+      "author": "CNBC Television",
+      "author_description": "Business news channel",
+      "source": "YouTube",
+      "duration": "4:33",
+      "extensions": [
+        "8.9K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/NcYNI8uDbVk/hqdefault.jpg"
+      ],
+      "title": "Wedbush’s Joel Kulina says Nvidia’s AI edge stays intact after Huang keynote",
+      "link": "https://www.youtube.com/watch?v=NcYNI8uDbVk",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTcDR8VsTKcYxhIcgxrYkoHU1ueTC79Q1abag"
+    },
+    {
+      "author": "Sam Witteveen",
+      "author_description": "Machine learning engineer & Google Dev",
+      "source": "YouTube",
+      "duration": "9:10",
+      "extensions": [
+        "18.6K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/JrCKb6gM9KM/hqdefault.jpg"
+      ],
+      "title": "NVIDIA's 13 New Models",
+      "link": "https://www.youtube.com/watch?v=JrCKb6gM9KM",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQZnXvikgDBHtxR1e7R15NURjrDV9JhHCCvPQ"
+    },
+    {
+      "author": "Jose Najarro Stocks",
+      "author_description": "Semiconductor market researcher",
+      "source": "YouTube",
+      "duration": "12:58",
+      "extensions": [
+        "8.6K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/sZe5wohROtE/hqdefault.jpg"
+      ],
+      "title": "Nvidia Just Got Amazing News From OpenAI, Google, and Meta",
+      "link": "https://www.youtube.com/watch?v=sZe5wohROtE",
+      "date": "Dec 17, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRxyDuSMQPET_XZJgSWcHPhNgdKpZmBPG0xEQ"
+    },
+    {
+      "author": "Richard Fain",
+      "author_description": "Financial mentor & coach",
+      "source": "YouTube",
+      "duration": "8:38",
+      "extensions": [
+        "6.6K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/rZPZ-wAzHBs/hqdefault.jpg"
+      ],
+      "title": "BREAKING: Nvidia Just Made a HUGE Announcement That Will Change EVERYTHING",
+      "link": "https://www.youtube.com/watch?v=rZPZ-wAzHBs",
+      "date": "Nov 21, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcS-InXksRAaekQNjiS9NpfdyBhEyi4rLkKAgQ"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent nvidia announcement today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Recent+nvidia+announcement+today&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+nvidia+announcement+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent nvidia announcement twitter",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Recent+nvidia+announcement+twitter&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+nvidia+announcement+twitter"
+    },
+    {
+      "block_position": 1,
+      "query": "Nvidia news today live",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Nvidia+news+today+live&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Nvidia+news+today+live"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent nvidia announcement 2022",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Recent+nvidia+announcement+2022&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+nvidia+announcement+2022"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent nvidia announcement 2021",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Recent+nvidia+announcement+2021&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+nvidia+announcement+2021"
+    },
+    {
+      "block_position": 1,
+      "query": "NVIDIA news release",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=NVIDIA+news+release&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=NVIDIA+news+release"
+    },
+    {
+      "block_position": 1,
+      "query": "Nvidia news Reuters",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Nvidia+news+Reuters&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Nvidia+news+Reuters"
+    },
+    {
+      "block_position": 1,
+      "query": "Nvidia news yesterday",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&q=Nvidia+news+yesterday&sa=X&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Nvidia+news+yesterday"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=10&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=10&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=20&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=30&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=40&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=50&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=60&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=70&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=80&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=Recent+NVIDIA+announcement&sca_esv=5b6dfac1f9c325dc&gl=us&hl=en&ei=VNWMaYr0AuDa1sQPirqe2AQ&start=90&sa=N&sstk=Af77f_etw4LbVF48GRWKZB_0tJq0oO6B3qpZRBK6d8LRrDiczGs7vPHZfmqEu-KseIVnmAXm8G4XpqGp1eTxN2TTD3jcwxvXHSHGfg&ved=2ahUKEwiK7oaRk9KSAxVgrZUCHQqdB0sQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+NVIDIA+announcement&start=90"
+    }
+  }
+}

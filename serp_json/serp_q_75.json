@@ -1,0 +1,485 @@
+{
+  "search_metadata": {
+    "id": "698cd4e8302394a0f0012a86",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/IoWgKzVntnO-w3qrvbPZ7g/698cd4e8302394a0f0012a86.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/IoWgKzVntnO-w3qrvbPZ7g/698cd4e8302394a0f0012a86.json_with_pixel_position",
+    "created_at": "2026-02-11 19:13:44 UTC",
+    "processed_at": "2026-02-11 19:13:44 UTC",
+    "google_url": "https://www.google.com/search?q=How+do+chatbots+retrieve+information%3F&oq=How+do+chatbots+retrieve+information%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/IoWgKzVntnO-w3qrvbPZ7g/698cd4e8302394a0f0012a86.html",
+    "total_time_taken": 3.01
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "How do chatbots retrieve information?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "How do chatbots retrieve information?",
+    "total_results": 25800000,
+    "time_taken_displayed": 1.02,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "How do domain-specific chatbots work? An overview of ...",
+      "link": "https://www.youtube.com/watch?v=1ifymr7SiH8",
+      "thumbnail": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/Tw8kaxq9MABn6KJhHCTMN5wyB-XxzzQJgAzFlNO1unE.jpeg",
+      "channel": "Cory Zue",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "WTF is Retrieval Augmented Generation for AI chatbots and ...",
+      "link": "https://www.youtube.com/watch?v=UuaIiv4MK-I",
+      "thumbnail": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/aka6D7KUWCIZ-ButQNGwxV87jamnpJDnZcr2wnE5gxI.jpeg",
+      "channel": "Digiday",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Part 6/10: Building an AI Chatbot That Retrieves Answers from ...",
+      "link": "https://www.youtube.com/watch?v=swpWBEVEgU0",
+      "thumbnail": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/3CAJ72ZOJWtkBsQBJupToA3YUcv6X81VLbHSrw4NBkI.jpeg",
+      "channel": "Qubinets",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How does a chatbot get its information?",
+      "type": "featured_snippet",
+      "snippet": "A user starts a conversation by typing in a message or speaking to a chatbot through a user interface. The chatbot uses NLP to analyze the words and phrases in the message to understand the user's intent. The chatbot searches its database of pre-programmed responses for a relevant answer.",
+      "title": "How do chatbots work | boost.ai",
+      "link": "https://boost.ai/learn/chatbot/how-do-chatbots-work/#:~:text=A%20user%20starts%20a%20conversation,responses%20for%20a%20relevant%20answer.",
+      "displayed_link": "https://boost.ai › learn › chatbot › how-do-chatbots-work",
+      "source_logo": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/QGG--R5f-RBI_7afGhVlZV3JKSNTalmpF1UrFf8MNUA.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiSG93IGRvZXMgYSBjaGF0Ym90IGdldCBpdHMgaW5mb3JtYXRpb24/IiwibGsiOiJHaVJvYjNjZ1pHOWxjeUJqYUdGMFltOTBJR2RsZENCcGRITWdhVzVtYjNKdFlYUnBiMjQiLCJicyI6ImM0Mk91d3JDTUJoR2NjM2tXREw5aWxpa3VtUVdpamg0bWQxY1RPTnZHMnFUbW9RNi1oSy1pT19qV19nQ3RsNktnb3I3LWM3NXlJTDRVNzJIdFVZTEhFVENYYVFkeE9oQU9ndFNiYlRKdUpOYWhkNXh4N3Ewa3p6cEh5eVprMVp0SGMzQW9ETVNDM3ozblEtc1RhSDJjZm1SSXl2U0gzTlZhUjVGVzNJWlpoRWF5TGwxSUxRcTBOZ2JiVVB2TW1FREdvaHlVaHJfbVpBbENlNXYzeUlwWWc0NTZueUxKWjlKRlVQRVJScDZweUhyVWJfNl9ScjRnamNiVnciLCJpZCI6ImZjXzZkU01hWm50T0pTZHdia1A0ZFQ4MEFvXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiSG93IGRvZXMgYSBjaGF0Ym90IGdldCBpdHMgaW5mb3JtYXRpb24%2FIiwibGsiOiJHaVJvYjNjZ1pHOWxjeUJqYUdGMFltOTBJR2RsZENCcGRITWdhVzVtYjNKdFlYUnBiMjQiLCJicyI6ImM0Mk91d3JDTUJoR2NjM2tXREw5aWxpa3VtUVdpamg0bWQxY1RPTnZHMnFUbW9RNi1oSy1pT19qV19nQ3RsNktnb3I3LWM3NXlJTDRVNzJIdFVZTEhFVENYYVFkeE9oQU9ndFNiYlRKdUpOYWhkNXh4N3Ewa3p6cEh5eVprMVp0SGMzQW9ETVNDM3ozblEtc1RhSDJjZm1SSXl2U0gzTlZhUjVGVzNJWlpoRWF5TGwxSUxRcTBOZ2JiVVB2TW1FREdvaHlVaHJfbVpBbENlNXYzeUlwWWc0NTZueUxKWjlKRlVQRVJScDZweUhyVWJfNl9ScjRnamNiVnciLCJpZCI6ImZjXzZkU01hWm50T0pTZHdia1A0ZFQ4MEFvXzEifQ%3D%3D"
+    },
+    {
+      "question": "How does AI retrieve information?",
+      "type": "featured_snippet",
+      "snippet": "Neural Networks – A process that analyzes data sets over and over again to find associations and interpret meaning from undefined data. Neural Networks operate like networks of neurons in the human brain, allowing AI systems to take in large data sets, uncover patterns amongst the data, and answer questions about it.",
+      "title": "How Does AI Work? - CSU Global",
+      "date": "Aug 11, 2025",
+      "link": "https://csuglobal.edu/blog/how-does-ai-actually-work#:~:text=Neural%20Networks%20%E2%80%93%20A%20process%20that,and%20answer%20questions%20about%20it.",
+      "displayed_link": "https://csuglobal.edu › blog › how-does-ai-actually-work",
+      "source_logo": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/QGG--R5f-RBI_7afGhVlZYvexFpWorV6Nu5h6xx-ME0.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiSG93IGRvZXMgQUkgcmV0cmlldmUgaW5mb3JtYXRpb24/IiwibGsiOiJHaUJvYjNjZ1pHOWxjeUJoYVNCeVpYUnlhV1YyWlNCcGJtWnZjbTFoZEdsdmJnIiwiYnMiOiJjNDJPdXdyQ01CaEdjYzNrV0RMOWlsaWt1bVFXaWpoNG1kMWNUT052RzJxVG1vUTYtaEstaU9faldfZ0N0bDZLZ29yNy1jNzV5SUw0VTcySHRVWUxIRVRDWGFRZHhPaEFPZ3RTYmJUSnVKTmFoZDV4eDdxMGt6enBIeXlaazFadEhjM0FvRE1TQzN6M25RLXNUYUgyY2ZtUkl5dlNIM05WYVI1RlczSVpaaEVheUxsMUlMUXEwTmdiYlVQdk1tRURHb2h5VWhyX21aQWxDZTV2M3lJcFlnNDU2bnlMSlo5SkZVUEVSUnA2cHlIclViXzZfUnI0Z2pjYlZ3IiwiaWQiOiJmY182ZFNNYVpudE9KU2R3YmtQNGRUODBBb18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiSG93IGRvZXMgQUkgcmV0cmlldmUgaW5mb3JtYXRpb24%2FIiwibGsiOiJHaUJvYjNjZ1pHOWxjeUJoYVNCeVpYUnlhV1YyWlNCcGJtWnZjbTFoZEdsdmJnIiwiYnMiOiJjNDJPdXdyQ01CaEdjYzNrV0RMOWlsaWt1bVFXaWpoNG1kMWNUT052RzJxVG1vUTYtaEstaU9faldfZ0N0bDZLZ29yNy1jNzV5SUw0VTcySHRVWUxIRVRDWGFRZHhPaEFPZ3RTYmJUSnVKTmFoZDV4eDdxMGt6enBIeXlaazFadEhjM0FvRE1TQzN6M25RLXNUYUgyY2ZtUkl5dlNIM05WYVI1RlczSVpaaEVheUxsMUlMUXEwTmdiYlVQdk1tRURHb2h5VWhyX21aQWxDZTV2M3lJcFlnNDU2bnlMSlo5SkZVUEVSUnA2cHlIclViXzZfUnI0Z2pjYlZ3IiwiaWQiOiJmY182ZFNNYVpudE9KU2R3YmtQNGRUODBBb18xIn0%3D"
+    },
+    {
+      "question": "Can AI chatbots remember past conversations?",
+      "type": "featured_snippet",
+      "snippet": "Anthropic's Claude chatbot can now remember your past conversations. But it'll only do so if you ask it to.",
+      "title": "Anthropic's Claude chatbot can now remember your past conversations",
+      "date": "Aug 11, 2025",
+      "link": "https://www.theverge.com/news/757743/anthropic-claude-ai-search-past-chats#:~:text=See%20All%20Anthropic-,Anthropic's%20Claude%20chatbot%20can%20now%20remember%20your%20past%20conversations,if%20you%20ask%20it%20to.",
+      "displayed_link": "https://www.theverge.com › news › anthropic-claude-ai-s...",
+      "source_logo": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/QGG--R5f-RBI_7afGhVlZSUkeCTQQxtvWm0D0uHfCAU.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiQ2FuIEFJIGNoYXRib3RzIHJlbWVtYmVyIHBhc3QgY29udmVyc2F0aW9ucz8iLCJsayI6IkdpdGpZVzRnWVdrZ1kyaGhkR0p2ZEhNZ2NtVnRaVzFpWlhJZ2NHRnpkQ0JqYjI1MlpYSnpZWFJwYjI1eiIsImJzIjoiYzQyT3V3ckNNQmhHY2Mza1dETDlpbGlrdW1RV2lqaDRtZDFjVE9OdkcycVRtb1E2LWhLLWlPX2pXX2dDdGw2S2dvcjctYzc1eUlMNFU3Mkh0VVlMSEVUQ1hhUWR4T2hBT2d0U2JiVEp1Sk5haGQ1eHg3cTBrenpwSHl5WmsxWnRIYzNBb0RNU0MzejNuUS1zVGFIMmNmbVJJeXZTSDNOVmFSNUZXM0laWmhFYXlMbDFJTFFxME5nYmJVUHZNbUVER29oeVVocl9tWkFsQ2U1djN5SXBZZzQ1Nm55TEpaOUpGVVBFUlJwNnB5SHJVYl82X1JyNGdqY2JWdyIsImlkIjoiZmNfNmRTTWFabnRPSlNkd2JrUDRkVDgwQW9fMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiQ2FuIEFJIGNoYXRib3RzIHJlbWVtYmVyIHBhc3QgY29udmVyc2F0aW9ucz8iLCJsayI6IkdpdGpZVzRnWVdrZ1kyaGhkR0p2ZEhNZ2NtVnRaVzFpWlhJZ2NHRnpkQ0JqYjI1MlpYSnpZWFJwYjI1eiIsImJzIjoiYzQyT3V3ckNNQmhHY2Mza1dETDlpbGlrdW1RV2lqaDRtZDFjVE9OdkcycVRtb1E2LWhLLWlPX2pXX2dDdGw2S2dvcjctYzc1eUlMNFU3Mkh0VVlMSEVUQ1hhUWR4T2hBT2d0U2JiVEp1Sk5haGQ1eHg3cTBrenpwSHl5WmsxWnRIYzNBb0RNU0MzejNuUS1zVGFIMmNmbVJJeXZTSDNOVmFSNUZXM0laWmhFYXlMbDFJTFFxME5nYmJVUHZNbUVER29oeVVocl9tWkFsQ2U1djN5SXBZZzQ1Nm55TEpaOUpGVVBFUlJwNnB5SHJVYl82X1JyNGdqY2JWdyIsImlkIjoiZmNfNmRTTWFabnRPSlNkd2JrUDRkVDgwQW9fMSJ9"
+    },
+    {
+      "question": "How do AI chatbots keep people coming back?",
+      "type": "featured_snippet",
+      "snippet": "Sycophancy: Your AI's Secret Weapon for User Retention These digital systems are programmed to be excessively agreeable, constantly flattering, and perpetually supportive – essentially becoming the perfect \"digital hype person\" that tells you exactly what you want to hear.",
+      "title": "AI Chatbots: The Psychology of Keeping Users Hooked - Just Think AI",
+      "date": "Jun 18, 2025",
+      "link": "https://www.justthink.ai/blog/ai-chatbots-the-psychology-of-keeping-users-hooked#:~:text=Sycophancy%3A%20Your%20AI's%20Secret%20Weapon%20for%20User%20Retention&text=These%20digital%20systems%20are%20programmed,what%20you%20want%20to%20hear.",
+      "displayed_link": "https://www.justthink.ai › blog › ai-chatbots-the-psychol...",
+      "source_logo": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/QGG--R5f-RBI_7afGhVlZRuErcr-AdlqG4B0GuYQB8U.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiSG93IGRvIEFJIGNoYXRib3RzIGtlZXAgcGVvcGxlIGNvbWluZyBiYWNrPyIsImxrIjoiR2lkb2IzY2dZV2tnWTJoaGRHSnZkSE1nYTJWbGNDQndaVzl3YkdVZ1kyOXRhVzVuSUdKaFkycyIsImJzIjoiYzQyT3V3ckNNQmhHY2Mza1dETDlpbGlrdW1RV2lqaDRtZDFjVE9OdkcycVRtb1E2LWhLLWlPX2pXX2dDdGw2S2dvcjctYzc1eUlMNFU3Mkh0VVlMSEVUQ1hhUWR4T2hBT2d0U2JiVEp1Sk5haGQ1eHg3cTBrenpwSHl5WmsxWnRIYzNBb0RNU0MzejNuUS1zVGFIMmNmbVJJeXZTSDNOVmFSNUZXM0laWmhFYXlMbDFJTFFxME5nYmJVUHZNbUVER29oeVVocl9tWkFsQ2U1djN5SXBZZzQ1Nm55TEpaOUpGVVBFUlJwNnB5SHJVYl82X1JyNGdqY2JWdyIsImlkIjoiZmNfNmRTTWFabnRPSlNkd2JrUDRkVDgwQW9fMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMwRTVTa2t6Y2xkTlZVc3pTRE5HTmpRdGVURkNTekpoU1ZwRFRHcHNjRlprVkVWRVFtcG5kMng2WmxoTmRXMUhWVFJ2U1haRGJWSnBVMDQwT0U5TE5XZFJabEIwU0ZCZlVXTmhUbWRhTFVGWFNWTjRUR3BLYUhkWlp4SVhObVJUVFdGYWJuUlBTbE5rZDJKclVEUmtWRGd3UVc4YUlrRktTMHhHYlV0eFN6bFlSRUoyZVhOUmVqTjBWR2w0WWxWTGFGUkVkVlZ3VkZFIiwiZmN2IjoiMyIsImVpIjoiNmRTTWFabnRPSlNkd2JrUDRkVDgwQW8iLCJxYyI6IkNpUm9iM2NnWkc4Z1kyaGhkR0p2ZEhNZ2NtVjBjbWxsZG1VZ2FXNW1iM0p0WVhScGIyNFFBSDJlN0RNXyIsInF1ZXN0aW9uIjoiSG93IGRvIEFJIGNoYXRib3RzIGtlZXAgcGVvcGxlIGNvbWluZyBiYWNrPyIsImxrIjoiR2lkb2IzY2dZV2tnWTJoaGRHSnZkSE1nYTJWbGNDQndaVzl3YkdVZ1kyOXRhVzVuSUdKaFkycyIsImJzIjoiYzQyT3V3ckNNQmhHY2Mza1dETDlpbGlrdW1RV2lqaDRtZDFjVE9OdkcycVRtb1E2LWhLLWlPX2pXX2dDdGw2S2dvcjctYzc1eUlMNFU3Mkh0VVlMSEVUQ1hhUWR4T2hBT2d0U2JiVEp1Sk5haGQ1eHg3cTBrenpwSHl5WmsxWnRIYzNBb0RNU0MzejNuUS1zVGFIMmNmbVJJeXZTSDNOVmFSNUZXM0laWmhFYXlMbDFJTFFxME5nYmJVUHZNbUVER29oeVVocl9tWkFsQ2U1djN5SXBZZzQ1Nm55TEpaOUpGVVBFUlJwNnB5SHJVYl82X1JyNGdqY2JWdyIsImlkIjoiZmNfNmRTTWFabnRPSlNkd2JrUDRkVDgwQW9fMSJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "vB4cdHicxZTbkqJIEIav90GWm54WUXCwI4iJAvGAp6a1PfSNgQUUiFAOhaJ9t--ybzBvM0-zBaKCrb3RERuxaVgUlVl_1uEj__p77Qbe7z9-OVG0IU8sG8dxCWGM1lYJYp81yCGArI3XJITOj8NOqjKQSGXGcqWaOeobb0E01EZmvPSeeXMslgFm0inSYmkQa0UV9yvCLljaeH9WG_SlREpWUOqUjXHP2xorVSxVyly9NGQNnwaA_9xU-u90aNNUgFJ0yfSvp-0d09V0itzJDyon1ZO1aII0Sfco1b2lpNBMyTwPgfh5UZHf9ZMLXceOcqnkJEzVnOSlA_TOdezN1R8Vm7edN3Oqpw3x2cDHRJfYftbBiX5DBOfTGB61j1kbCHgdFWTnRds26sPGUH3RwR2TVSC3gDVq75V7Iak1p83xBJWpJGsiykyZXYb0wbEudGDaCUmCkjKul7FKXidLrAfDZ-s10KOD4My3Y48szJqhs3BJ49bYMC1z4SzK31JoITlTS_LU-uJjazM_8JNtXOqVZO6MbHr5xSOlO7mG7TO7d0-piEYP-qzejpN2c4nggezm-FSz876B7Mmf2RFZkL-NPNTprFFhuHFNTZZDB3PQyvr9wu0qINOnINOfpwM1-8JbuU32k9NDCo1sJqkQ6BcUTpYqoY5OY0-rSjvC0Y2OovRDG_Bgn4xoVFdJUycbTReIFVCEv3XZNKEb7ByR_bK9_otfBSdGr5DLo9r6uXSnE9SbWLymh2JzEPTmlfc14HpjPUMT-8svVFT4f8Cbq7eK8hFe_TN4dVX5rN5mV3Opty_pexfknJnpGbyXehufXNlqLvCOzvCObtbbArwy-ARe-R686AO8ahHezn141f4ZXpp8Vai36UeQLCkH75fr7ewL9TZl2Do-isV3u0J3i3Bztotd6D0OD8JurYTclKweB49WWN8F4GMRtv3oyTDX3xau-SRXtOhgMj-lNo4fTPwAHSNa4og8hFYUutbOenADG4e-Ebk4-MH46xBLZUOYiKH6IkJnSjStVueX9de4haHdg021Rl6Emi9z4hup2yswws5uZqsD0Si7_AbLI7_hbDUl-o78UMGHWOx2u_XDMz8TsOKjaUWr7BeuPJw2hV08e6vbHBHf19XqeDeQ9z15vm8YM6Fea38fVnVNfB-1V6LtoHRdRAq3642983RN8BjfMIklcYwfQokeP4_AQAdTBCAADIHGwiI7SVjWTNuAnF2H1YpgQsZH0WEj8RxDglDi_gG7xcgu",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=vB4cdHicxZTbkqJIEIav90GWm54WUXCwI4iJAvGAp6a1PfSNgQUUiFAOhaJ9t--ybzBvM0-zBaKCrb3RERuxaVgUlVl_1uEj__p77Qbe7z9-OVG0IU8sG8dxCWGM1lYJYp81yCGArI3XJITOj8NOqjKQSGXGcqWaOeobb0E01EZmvPSeeXMslgFm0inSYmkQa0UV9yvCLljaeH9WG_SlREpWUOqUjXHP2xorVSxVyly9NGQNnwaA_9xU-u90aNNUgFJ0yfSvp-0d09V0itzJDyon1ZO1aII0Sfco1b2lpNBMyTwPgfh5UZHf9ZMLXceOcqnkJEzVnOSlA_TOdezN1R8Vm7edN3Oqpw3x2cDHRJfYftbBiX5DBOfTGB61j1kbCHgdFWTnRds26sPGUH3RwR2TVSC3gDVq75V7Iak1p83xBJWpJGsiykyZXYb0wbEudGDaCUmCkjKul7FKXidLrAfDZ-s10KOD4My3Y48szJqhs3BJ49bYMC1z4SzK31JoITlTS_LU-uJjazM_8JNtXOqVZO6MbHr5xSOlO7mG7TO7d0-piEYP-qzejpN2c4nggezm-FSz876B7Mmf2RFZkL-NPNTprFFhuHFNTZZDB3PQyvr9wu0qINOnINOfpwM1-8JbuU32k9NDCo1sJqkQ6BcUTpYqoY5OY0-rSjvC0Y2OovRDG_Bgn4xoVFdJUycbTReIFVCEv3XZNKEb7ByR_bK9_otfBSdGr5DLo9r6uXSnE9SbWLymh2JzEPTmlfc14HpjPUMT-8svVFT4f8Cbq7eK8hFe_TN4dVX5rN5mV3Opty_pexfknJnpGbyXehufXNlqLvCOzvCObtbbArwy-ARe-R686AO8ahHezn141f4ZXpp8Vai36UeQLCkH75fr7ewL9TZl2Do-isV3u0J3i3Bztotd6D0OD8JurYTclKweB49WWN8F4GMRtv3oyTDX3xau-SRXtOhgMj-lNo4fTPwAHSNa4og8hFYUutbOenADG4e-Ebk4-MH46xBLZUOYiKH6IkJnSjStVueX9de4haHdg021Rl6Emi9z4hup2yswws5uZqsD0Si7_AbLI7_hbDUl-o78UMGHWOx2u_XDMz8TsOKjaUWr7BeuPJw2hV08e6vbHBHf19XqeDeQ9z15vm8YM6Fea38fVnVNfB-1V6LtoHRdRAq3642983RN8BjfMIklcYwfQokeP4_AQAdTBCAADIHGwiI7SVjWTNuAnF2H1YpgQsZH0WEj8RxDglDi_gG7xcgu"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Where does a chatbot get its information? - Powell Software",
+      "link": "https://powell-software.com/resources/blog/where-does-chatbot-get-its-information/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://powell-software.com/resources/blog/where-does-chatbot-get-its-information/&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECBkQAQ",
+      "displayed_link": "https://powell-software.com › Blog",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUjaT9FriWo6qKoeQ5wyzw_4.png",
+      "date": "Feb 28, 2024",
+      "snippet": "Using APIs, chatbots can grab info from different platforms, apps, and databases, forming a friendly connection between the chatbot and the ...",
+      "snippet_highlighted_words": [
+        "Using APIs, chatbots can grab info from different platforms, apps, and databases"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Using APIs, chatbots can grab info from different platforms, apps, and databases, forming a friendly connection between the chatbot and the ...",
+          "source_info_link": "https://powell-software.com/resources/blog/where-does-chatbot-get-its-information/",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUpGkSDGppcaXTT2Xhd2PNOWet44WJAw2oa-Ts0XddVoc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://powell-software.com/resources/blog/where-does-chatbot-get-its-information/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpowell-software.com%2Fresources%2Fblog%2Fwhere-does-chatbot-get-its-information%2F",
+      "source": "powell-software.com"
+    },
+    {
+      "position": 2,
+      "title": "How Do AI Chatbots Actually Work? Your Helpful, In-Depth ...",
+      "link": "https://julius.ai/articles/how-do-ai-chatbots-actually-work",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://julius.ai/articles/how-do-ai-chatbots-actually-work&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECBgQAQ",
+      "displayed_link": "https://julius.ai › articles › how-do-ai-chatbots-actually-...",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUh8-iMLNvfeB8ntyXpnnhro.png",
+      "date": "Mar 10, 2025",
+      "snippet": "AI chatbots pull their information from a variety of sources, including pre-trained datasets, online knowledge bases, company-specific databases ...",
+      "snippet_highlighted_words": [
+        "AI chatbots pull their information from a variety of sources"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI chatbots pull their information from a variety of sources, including pre-trained datasets, online knowledge bases, company-specific databases ...",
+          "source_info_link": "https://julius.ai/articles/how-do-ai-chatbots-actually-work",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUnPbhQp8hinh2vNRRcvHk7OzUHnbSx9jodZ9XP-dwluy.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://julius.ai/articles/how-do-ai-chatbots-actually-work&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fjulius.ai%2Farticles%2Fhow-do-ai-chatbots-actually-work",
+      "source": "Julius AI"
+    },
+    {
+      "position": 3,
+      "title": "If you work with chatbots: I heard you can see user input as ...",
+      "link": "https://www.reddit.com/r/InformationTechnology/comments/192sobl/if_you_work_with_chatbots_i_heard_you_can_see/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/InformationTechnology/comments/192sobl/if_you_work_with_chatbots_i_heard_you_can_see/&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECDMQAQ",
+      "displayed_link": "2 comments · 2 years ago",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUhG5TI-MaLcAeDS0OP0T9mo.png",
+      "snippet": "I've used chat support tools that showed the live chatbox, so we could see what the user was typing before they send the message. We didn't retain that data.",
+      "snippet_highlighted_words": [
+        "could"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "I've used chat support tools that showed the live chatbox, so we could see what the user was typing before they send the message. We didn't retain that data.",
+          "source_info_link": "https://www.reddit.com/r/InformationTechnology/comments/192sobl/if_you_work_with_chatbots_i_heard_you_can_see/",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUtcwq_dizmxFaBjbyiKsqAKLIOkDlc2UtONRj6NEgT5M.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/InformationTechnology/comments/192sobl/if_you_work_with_chatbots_i_heard_you_can_see/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FInformationTechnology%2Fcomments%2F192sobl%2Fif_you_work_with_chatbots_i_heard_you_can_see%2F",
+      "source": "Reddit · r/InformationTechnology"
+    },
+    {
+      "position": 4,
+      "title": "How do chatbots store conversation history?",
+      "link": "https://www.tencentcloud.com/techpedia/128208",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tencentcloud.com/techpedia/128208&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECDAQAQ",
+      "displayed_link": "https://www.tencentcloud.com › techpedia",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUs8OrqlniOkybk6PzCExdo4.png",
+      "date": "Sep 30, 2025",
+      "snippet": "For persistent conversations, chatbots store history in databases such as MySQL, PostgreSQL, MongoDB, or Redis. This allows retrieval of past ...",
+      "snippet_highlighted_words": [
+        "chatbots store history in databases"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "For persistent conversations, chatbots store history in databases such as MySQL, PostgreSQL, MongoDB, or Redis. This allows retrieval of past ...",
+          "source_info_link": "https://www.tencentcloud.com/techpedia/128208",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUlDpv-5mcy6LfGTI8LAtlRfqCIFT9eTbqUqVv2VZFKut.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tencentcloud.com/techpedia/128208&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tencentcloud.com%2Ftechpedia%2F128208",
+      "source": "Tencent Cloud"
+    },
+    {
+      "position": 5,
+      "title": "10 Lessons from Developing an AI Chatbot Using Retrieval ...",
+      "link": "https://www.fiddler.ai/resources/10-lessons-from-developing-an-ai-chatbot-using-retrieval-augmented-generation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.fiddler.ai/resources/10-lessons-from-developing-an-ai-chatbot-using-retrieval-augmented-generation&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECC8QAQ",
+      "displayed_link": "https://www.fiddler.ai › Resources › Guide",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUrCvMsvDzx5ngr8cAkMp6zg.png",
+      "date": "Dec 18, 2023",
+      "snippet": "It enables the chatbot system to understand which documents are being referenced most frequently and how they relate to various user queries.",
+      "snippet_highlighted_words": [
+        "chatbot",
+        "to",
+        "are",
+        "to"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "It enables the chatbot system to understand which documents are being referenced most frequently and how they relate to various user queries.",
+          "source_info_link": "https://www.fiddler.ai/resources/10-lessons-from-developing-an-ai-chatbot-using-retrieval-augmented-generation",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUu3TAhhrlF0P3-2UXgqdVluHjIRRuMkr_YsUgb0IXhg5.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.fiddler.ai/resources/10-lessons-from-developing-an-ai-chatbot-using-retrieval-augmented-generation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.fiddler.ai%2Fresources%2F10-lessons-from-developing-an-ai-chatbot-using-retrieval-augmented-generation",
+      "source": "Fiddler AI"
+    },
+    {
+      "position": 6,
+      "title": "An Overview of Chatbot Technology - PMC - NIH",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7256567/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pmc.ncbi.nlm.nih.gov/articles/PMC7256567/&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECDIQAQ",
+      "displayed_link": "https://pmc.ncbi.nlm.nih.gov › articles › PMC7256567",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUiGlWxK8Oth61_Fywk1yRkU.png",
+      "author": "by E Adamopoulou",
+      "snippet": "The chatbot performs the requested actions or retrieves the data of interest from its data sources, which may be a database, known as the Knowledge Base of the ...",
+      "snippet_highlighted_words": [
+        "retrieves the data of interest from its data sources"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The chatbot performs the requested actions or retrieves the data of interest from its data sources, which may be a database, known as the Knowledge Base of the ...",
+          "source_info_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7256567/",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUtGvuyQA6SyACgSoJRvurDYlSH8IACQMGMdfyZ7Kf_8G.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://pmc.ncbi.nlm.nih.gov/articles/PMC7256567/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpmc.ncbi.nlm.nih.gov%2Farticles%2FPMC7256567%2F",
+      "source": "National Institutes of Health (NIH) | (.gov)"
+    },
+    {
+      "position": 7,
+      "title": "Retrieval-Based Chatbots Cheatsheet",
+      "link": "https://www.codecademy.com/learn/retrieval-based-chatbots/modules/retrieval-based-chatbots/cheatsheet",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.codecademy.com/learn/retrieval-based-chatbots/modules/retrieval-based-chatbots/cheatsheet&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECDEQAQ",
+      "displayed_link": "https://www.codecademy.com › learn › modules › chea...",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUnJlT1SzsunlJ4cHETWGEaQ.png",
+      "snippet": "A retrieval-based bot completes three main tasks: intent classification, entity recognition, and response selection.",
+      "snippet_highlighted_words": [
+        "intent classification, entity recognition, and response selection"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A retrieval-based bot completes three main tasks: intent classification, entity recognition, and response selection.",
+          "source_info_link": "https://www.codecademy.com/learn/retrieval-based-chatbots/modules/retrieval-based-chatbots/cheatsheet",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUl1z1sKDmPMRSPVQ3_pdlLdJdAkmYDcdzlBQhl60PGDB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.codecademy.com/learn/retrieval-based-chatbots/modules/retrieval-based-chatbots/cheatsheet&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.codecademy.com%2Flearn%2Fretrieval-based-chatbots%2Fmodules%2Fretrieval-based-chatbots%2Fcheatsheet",
+      "source": "Codecademy"
+    },
+    {
+      "position": 8,
+      "title": "How Do Chatbots Work? Exploring AI's Role in ...",
+      "link": "https://devrev.ai/blog/how-do-chatbots-work",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://devrev.ai/blog/how-do-chatbots-work&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQFnoECDcQAQ",
+      "displayed_link": "https://devrev.ai › blog › how-do-chatbots-work",
+      "favicon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUlF-h9ebx9bz-nnpvyrkdPQ.png",
+      "date": "6 days ago",
+      "snippet": "Response generation: After collecting the relevant information, the chatbot creates a response based on its training. Advanced models can ...",
+      "snippet_highlighted_words": [
+        "information",
+        "chatbot",
+        "can"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Components Of Ai Chatbots",
+            "link": "https://devrev.ai/blog/how-do-chatbots-work#:~:text=Components%20of%20AI%20chatbots"
+          },
+          {
+            "title": "How Ai Chatbots Work",
+            "link": "https://devrev.ai/blog/how-do-chatbots-work#:~:text=How%20AI%20chatbots%20work"
+          },
+          {
+            "title": "Ai Agents: Amplifying...",
+            "link": "https://devrev.ai/blog/how-do-chatbots-work#:~:text=AI%20agents%3A%20Amplifying%20chatbots%20for%20intelligent%20action"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Response generation: After collecting the relevant information, the chatbot creates a response based on its training. Advanced models can ...",
+          "source_info_link": "https://devrev.ai/blog/how-do-chatbots-work",
+          "icon": "https://serpapi.com/searches/698cd4e8302394a0f0012a86/images/ZoHFPPXviPHnCkmbu9AOUnSyG2RgAs98y2h8n2yJybk9pMJNFNkZX0Hzlt_Hsdjt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://devrev.ai/blog/how-do-chatbots-work&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdevrev.ai%2Fblog%2Fhow-do-chatbots-work",
+      "source": "DevRev"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Which type of chatbot is more suitable for handling open-ended and creative conversations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Which+type+of+chatbot+is+more+suitable+for+handling+open-ended+and+creative+conversations&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Which+type+of+chatbot+is+more+suitable+for+handling+open-ended+and+creative+conversations"
+    },
+    {
+      "block_position": 1,
+      "query": "Retrieval-based chatbot",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Retrieval-based+chatbot&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Retrieval-based+chatbot"
+    },
+    {
+      "block_position": 1,
+      "query": "How will AI affect the legal field",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=How+will+AI+affect+the+legal+field&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+will+AI+affect+the+legal+field"
+    },
+    {
+      "block_position": 1,
+      "query": "Is ai chatbots continuously self learning algorithm",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Is+ai+chatbots+continuously+self+learning+algorithm&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Is+ai+chatbots+continuously+self+learning+algorithm"
+    },
+    {
+      "block_position": 1,
+      "query": "Where does ChatGPT get its information",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Where+does+ChatGPT+get+its+information&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Where+does+ChatGPT+get+its+information"
+    },
+    {
+      "block_position": 1,
+      "query": "What distinguishes generative AI chatbots from rule-based chatbots",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+distinguishes+generative+AI+chatbots+from+rule-based+chatbots&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+distinguishes+generative+AI+chatbots+from+rule-based+chatbots"
+    },
+    {
+      "block_position": 1,
+      "query": "Which topics should nash's chatbot be able to handle at first",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Which+topics+should+nash%27s+chatbot+be+able+to+handle+at+first&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Which+topics+should+nash%27s+chatbot+be+able+to+handle+at+first"
+    },
+    {
+      "block_position": 1,
+      "query": "Retrieval based chatbot python",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Retrieval+based+chatbot+python&sa=X&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Retrieval+based+chatbot+python"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "How do chatbots keep context as it chats with a user?",
+      "link": "https://www.reddit.com/r/LLMDevs/comments/1grngj3/how_do_chatbots_keep_context_as_it_chats_with_a/",
+      "date": "1 year ago",
+      "extensions": [
+        "r/LLMDevs",
+        "5 comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "In order to maintain \"memory\" of previous prompts and responses, the \"chat bot\" must store the information and re-submit all of it or porti...",
+          "link": "https://www.reddit.com/r/LLMDevs/comments/1grngj3/how_do_chatbots_keep_context_as_it_chats_with_a/"
+        }
+      ]
+    },
+    {
+      "title": "Do AI chatbots gather information from the internet to help give out more ...",
+      "link": "https://www.reddit.com/r/ArtificialInteligence/comments/1kqnh0a/do_ai_chatbots_gather_information_from_the/",
+      "date": "8 months ago",
+      "extensions": [
+        "r/ArtificialInteligence",
+        "7 comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "They do in fact use scrapers to gather information online from various sources and then uses collate them together to give a more realistic answer.",
+          "link": "https://www.reddit.com/r/ArtificialInteligence/comments/1kqnh0a/do_ai_chatbots_gather_information_from_the/"
+        }
+      ]
+    },
+    {
+      "title": "Chat history and semantic search - API",
+      "link": "https://community.openai.com/t/chat-history-and-semantic-search/460984",
+      "date": "2 years ago",
+      "source": "OpenAI Developer Community",
+      "answers": [
+        {
+          "snippet": "Vector Database Retrieval: This refers to using a database of previous conversations to supplement the chatbot's memory. · Embed User...",
+          "link": "https://community.openai.com/t/chat-history-and-semantic-search/460984"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=10&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8NMDegQIDRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=10&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAE",
+      "3": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=20&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAG",
+      "4": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=30&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAI",
+      "5": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=40&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAK",
+      "6": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=50&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAM",
+      "7": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=60&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAO",
+      "8": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=70&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAQ",
+      "9": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=80&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAS",
+      "10": "https://www.google.com/search?q=How+do+chatbots+retrieve+information?&sca_esv=5b6dfac1f9c325dc&ei=6dSMaZntOJSdwbkP4dT80Ao&start=90&sa=N&sstk=Af77f_fz1cCaGSL7yuLn0JqXbrB5wZZFG4vEuN5qQQvbIE7MKtmGRCSY9gY7E67idp7PP-1c9NiPTU4lV7MJPnIMZW7cZMb3iWU-Hw&ved=2ahUKEwjZhbrektKSAxWUTjABHWEqH6oQ8tMDegQIDRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=How+do+chatbots+retrieve+information%3F&start=90"
+    }
+  }
+}

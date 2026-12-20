@@ -1,0 +1,1109 @@
+{
+  "search_metadata": {
+    "id": "698cd5853882c5304782a7f0",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Ye0o_K4AZnl6TtSf1ieX6A/698cd5853882c5304782a7f0.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Ye0o_K4AZnl6TtSf1ieX6A/698cd5853882c5304782a7f0.json_with_pixel_position",
+    "created_at": "2026-02-11 19:16:21 UTC",
+    "processed_at": "2026-02-11 19:16:21 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+global+tech+news&oq=Latest+global+tech+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Ye0o_K4AZnl6TtSf1ieX6A/698cd5853882c5304782a7f0.html",
+    "total_time_taken": 11.86
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest global tech news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest global tech news",
+    "total_results": 2010000000,
+    "time_taken_displayed": 0.34,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "knowledge_graph": {
+    "title": "TechNewsWorld",
+    "entity_type": "shopping_merchant",
+    "kgmid": "/g/11l6brf2sv",
+    "knowledge_graph_search_link": "https://www.google.com/search?kgmid=/g/11l6brf2sv&hl=en-US&q=TechNewsWorld",
+    "serpapi_knowledge_graph_search_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&hl=en-US&kgmid=%2Fg%2F11l6brf2sv&num=10&q=TechNewsWorld",
+    "description": "Tech news, reviews and analysis of computing, enterprise IT, cybersecurity, mobile technology, cloud computing, tech industry trends, how-tos, digital marketing, and advertising advice.",
+    "description_highlighted_words": [],
+    "source": {
+      "name": " Summarized from the website",
+      "link": "https://support.google.com/merchants/answer/14113862"
+    }
+  },
+  "related_questions": [
+    {
+      "question": "What is the newest news about technology?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Latest tech news focuses heavily on AI's rapid integration, with new open-source models (Chile), enterprise sales pushes (OpenAI), and risks (doctor advice, data security). Major players like Google, Meta, and Apple face scrutiny over child safety and addiction in trials, while Musk's xAI and Tesla consolidate for a potential IPO, and companies like ByteDance and Samsung develop advanced AI chips. Other key stories include < !nav>EV charging hurdles, streaming wars (Paramount/Warner Bros.), and new hardware like < !nav>smart glasses, all amidst soaring AI investment.",
+          "snippet_highlighted_words": [
+            "focuses heavily on AI's rapid integration, with new open-source models (Chile), enterprise sales pushes (OpenAI), and risks (doctor advice, data security)"
+          ],
+          "reference_indexes": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video explains the global shortage of memory chips caused by the AI boom:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=eE0uuax2Ucs&t=111",
+            "thumbnail": "https://i.ytimg.com/vi/eE0uuax2Ucs/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kcyCv-MOku49bYZtPOG-TELs-dsQ",
+            "source": "Mint",
+            "date": "Feb 10, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Artificial Intelligence (AI)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "New Models & Risks:",
+              "snippet": "Chile launched an open-source AI for Latin America, while studies highlight AI's dangers in medical advice and its threat to cybersecurity defenses.",
+              "reference_indexes": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Enterprise Focus:",
+              "snippet": "OpenAI is hiring consultants to boost enterprise AI sales, competing with rivals like Anthropic.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "title": "Hardware Race:",
+              "snippet": "ByteDance is in talks with Samsung for AI chips, and major firms are investing heavily in AI infrastructure.",
+              "reference_indexes": [
+                0,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Big Tech & Social Media"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Child Safety:",
+              "snippet": "Landmark trials are underway against Meta and Google/YouTube over claims they addict children; the EU is also targeting TikTok's design.",
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Musk's Ventures:",
+              "snippet": "Elon Musk is merging his AI and rocket businesses (SpaceX/xAI) before a potential IPO, but two xAI co-founders have resigned.",
+              "reference_indexes": [
+                0,
+                7,
+                12
+              ]
+            },
+            {
+              "title": "Platform Issues:",
+              "snippet": "Discord will introduce age verification for adult content, and Apple News faces criticism for bias.",
+              "reference_indexes": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Business & Industry"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Streaming/Media: Paramount is sweetening its bid for Warner Bros. amidst a takeover battle.",
+              "reference_indexes": [
+                0,
+                2,
+                6
+              ]
+            },
+            {
+              "snippet": "Automotive Shift: Stellantis is shifting away from EVs, costing billions, while new tech challenges plug-in hybrids.",
+              "reference_indexes": [
+                3,
+                7
+              ]
+            },
+            {
+              "snippet": "EV Chargers: A new rule requiring \"100% American\" EV chargers may halt U.S. charger expansion.",
+              "reference_indexes": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video discusses how the AI tech boom is creating shortages in other sectors:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=TM245sjmoC4&t=109",
+            "thumbnail": "https://i.ytimg.com/vi/TM245sjmoC4/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3nJWRfYVqa3hcCR7pA0LLEVT4k-FA",
+            "source": "CBS News",
+            "date": "Feb 10, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Hardware & Devices"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Smart Glasses:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Smart+Glasses&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUI1QEQAw",
+              "snippet": "The Samsung Galaxy XR is impressive but faces questions about its everyday utility.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "title": "Chip Demands:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Chip+Demands&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUI7gEQAw",
+              "snippet": "ASML reported record profits driven by AI chip demand, while companies seek ways to meet demand and manage costs.",
+              "reference_indexes": [
+                0,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Tech News | Today's Latest Technology News | Reuters",
+          "link": "https://www.reuters.com/technology/#:~:text=Exclusive:%20ByteDance%20developing%20AI%20chip,Technology",
+          "snippet": "Exclusive: ByteDance developing AI chip, in manufacturing talks with Samsung. · February 10, 2026 · 8:48 PM PST · 4 hours ago. Neg...",
+          "source": "Reuters",
+          "index": 0
+        },
+        {
+          "title": "WIRED - The Latest in Technology, Science, Culture and Business ...",
+          "link": "https://www.wired.com/#:~:text=Waymo%20Hits%20a%20Rough%20Patch,Share",
+          "snippet": "Waymo Hits a Rough Patch In Washington, DC. Reviews. The Even Realities G2 Are Impressive Smart Glasses, but the Software Needs Po...",
+          "source": "WIRED",
+          "index": 1
+        },
+        {
+          "title": "Tech | CNN Business",
+          "link": "https://www.cnn.com/business/tech#:~:text=Paramount%20sweetens%20hostile%20bid%20to,deal",
+          "snippet": "Paramount sweetens hostile bid to stop Netflix-Warner Bros. deal.",
+          "source": "CNN",
+          "index": 2
+        },
+        {
+          "title": "TechNewsWorld - Technology News and Information",
+          "link": "https://www.technewsworld.com/#:~:text=Top%20Stories,influencing%20future%20decarbonization%20strategies...",
+          "snippet": "Top Stories. AI Rapidly Rendering Cyber Defenses Obsolete: Report. AI adoption is outpacing enterprise security, leaving organizat...",
+          "source": "TechNewsWorld",
+          "index": 3
+        },
+        {
+          "title": "Technology | Latest News & Updates - BBC",
+          "link": "https://www.bbc.co.uk/news/technology#:~:text=16:33%20GMT%209%20February,giving%20medical%20advice%2C%20study%20suggests",
+          "snippet": "16:33 GMT 9 FebruaryAI chatbots pose 'dangerous' risk when giving medical advice, study suggests, published at 16:33 GMT 9 Februar...",
+          "source": "BBC",
+          "index": 4
+        },
+        {
+          "title": "Technology Industry News: Latest Tech News for Leaders",
+          "link": "https://www.theinformation.com/technology#:~:text=OpenAI%20Is%20Hiring%20Hundreds%20of,businesses'%20efforts%20to%20use%20AI.",
+          "snippet": "OpenAI Is Hiring Hundreds of AI Consultants to Boost Enterprise Sales. OpenAI is hiring hundreds of new staffers to expand a techn...",
+          "source": "The Information",
+          "index": 5
+        },
+        {
+          "title": "Technology News",
+          "link": "https://www.usnews.com/news/technology",
+          "snippet": "Technology News * Chile Launches Open-Source AI Model Designed for Latin America. Chile has launched the first open-source AI lan...",
+          "source": "U.S. News & World Report",
+          "index": 6
+        },
+        {
+          "title": "Technology - The New York Times",
+          "link": "https://www.nytimes.com/section/technology#:~:text=A.I.%20Is%20Making%20Doctors%20Answer,Will%20Cost%20It%20$26%20Billion",
+          "snippet": "A.I. Is Making Doctors Answer a Question: What Are They Really Good For? Many physicians find chatbots threatening, but that doesn...",
+          "source": "The New York Times",
+          "index": 7
+        },
+        {
+          "title": "Latest Technology News and Reviews - Yahoo Finance",
+          "link": "https://finance.yahoo.com/topic/tech/#:~:text=Big%20Tech%20set%20to%20spend,their%20respective%202026%20fiscal%20years.",
+          "snippet": "Big Tech set to spend $650 billion in 2026 as AI investments soar. Alphabet, Microsoft, Amazon, and Meta are on track to spend bet...",
+          "source": "Yahoo Finance",
+          "index": 8
+        },
+        {
+          "title": "Engadget | Technology News & Reviews",
+          "link": "https://www.engadget.com/#:~:text=Discord%20will%20soon%20require%20age,time%20process%20for%20most%20people.",
+          "snippet": "Discord will soon require age verification to access adult content. The company says it will be a one-time process for most people...",
+          "source": "Engadget",
+          "index": 9
+        },
+        {
+          "title": "The Verge",
+          "link": "https://www.theverge.com/#:~:text=Just%20For%20You&text=Trump's%20team%20stalls%20EV%20charging,the%20installation%20of%20more%20chargers.",
+          "snippet": "Just For You. ... Trump's team stalls EV charging money again. Last month, a federal judge ordered the US Department of Transporta...",
+          "source": "The Verge",
+          "index": 10
+        },
+        {
+          "title": "Latest Technology News - New York Post",
+          "link": "https://nypost.com/tech/#:~:text=Apple%20News%20promotes%20left%2Dleaning,out%20conservative%20sites%20entirely:%20study",
+          "snippet": "Apple News promotes left-leaning media outlets — as it shuts out conservative sites entirely: study.",
+          "source": "New York Post",
+          "index": 11
+        },
+        {
+          "title": "Tech News",
+          "link": "https://www.clickorlando.com/tech/",
+          "snippet": "Here's some tech news from Florida: * **NASA plane** A NASA research plane landed without its landing gear in Texas, sending plume...",
+          "source": "WKMG",
+          "index": 12
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG5ld2VzdCBuZXdzIGFib3V0IHRlY2hub2xvZ3k/IiwibGsiOiJjNVBTS005SUxGSElMRllveVVoVnlFc3RUeTB1QVZIRkNvbEotYVVsQ2lXcHlSbDUtVG41NlpVQSIsImJzIjoiYzUyUXZRN0NNQXlFeGVxSkVXWHkxaC1ZdWdCVFg0QzlTRXhwazZhUlNpSWxqcUstRnc5SVU1RG9XREY1dU9fT1BrTURSVE53UXUyUkJvbEdSdWtwRFktOHRZR1FaRGNZTzFvMTFWWEo4cmdSaGdjYzE4RWpwOFQtQU5SbUVhSjFvNmlyRXl2alpod0NYRko0OW9GYnJWU2l0ZmRCWXM4N2JkUWlKUHRzRk1HVG01Q3M0SE9KS3p2SF83eHdoM3pkNlduVGlVNGFrVXpMRzJ6X1hYTjQzYXFDWlhFYnZ0LTlBUSIsImlkIjoiZmNfaTlXTWFZeWFDNmV2cXRzUG10dUhzUXNfMiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG5ld2VzdCBuZXdzIGFib3V0IHRlY2hub2xvZ3k%2FIiwibGsiOiJjNVBTS005SUxGSElMRllveVVoVnlFc3RUeTB1QVZIRkNvbEotYVVsQ2lXcHlSbDUtVG41NlpVQSIsImJzIjoiYzUyUXZRN0NNQXlFeGVxSkVXWHkxaC1ZdWdCVFg0QzlTRXhwazZhUlNpSWxqcUstRnc5SVU1RG9XREY1dU9fT1BrTURSVE53UXUyUkJvbEdSdWtwRFktOHRZR1FaRGNZTzFvMTFWWEo4cmdSaGdjYzE4RWpwOFQtQU5SbUVhSjFvNmlyRXl2alpod0NYRko0OW9GYnJWU2l0ZmRCWXM4N2JkUWlKUHRzRk1HVG01Q3M0SE9KS3p2SF83eHdoM3pkNlduVGlVNGFrVXpMRzJ6X1hYTjQzYXFDWlhFYnZ0LTlBUSIsImlkIjoiZmNfaTlXTWFZeWFDNmV2cXRzUG10dUhzUXNfMiJ9"
+    },
+    {
+      "question": "What is the latest technology in the world?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The latest technology trends focus heavily on integrating Artificial Intelligence (AI) into physical systems (robots, autonomous vehicles), advancing connectivity (6G, satellite internet), and developing quantum computing, alongside practical innovations like smart wearables, green energy solutions (sand batteries, bio-inspired nitrogen fixation), and enhanced digital interfaces (AR/VR). These innovations are transforming industries, from healthcare with AI-powered surgery to logistics with intelligent robotics, creating a more connected, automated, and data-driven world.",
+          "snippet_highlighted_words": [
+            "integrating Artificial Intelligence (AI) into physical systems (robots, autonomous vehicles), advancing connectivity (6G, satellite internet), and developing quantum computing, alongside practical innovations like smart wearables, green energy solutions (sand batteries, bio-inspired nitrogen fixation), and enhanced digital interfaces (AR/VR)"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            11
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides an overview of future technologies that will change everything:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=h1ZmSdREX_o&t=5",
+            "thumbnail": "https://i.ytimg.com/vi/h1ZmSdREX_o/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3kfUDyv_fGWdogn4dieRYSNS9pu-A",
+            "source": "TechTrends",
+            "date": "Feb 6, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Key Areas of Innovation"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Artificial Intelligence & Robotics:",
+              "snippet": "AI is moving beyond screens into physical realms, with autonomous robots in warehouses (like Amazon's fleet) and factories, alongside advanced reasoning models for agentic AI.",
+              "reference_indexes": [
+                5,
+                6
+              ]
+            },
+            {
+              "title": "Connectivity:",
+              "snippet": "Beyond 5G, researchers are developing 6G, while satellite-to-phone networks are bringing global coverage, even to remote areas, as seen with SpaceX and AST SpaceMobile.",
+              "reference_indexes": [
+                1,
+                3
+              ]
+            },
+            {
+              "title": "Quantum Technology:",
+              "snippet": "Quantum computing and cryptography are advancing, with working prototypes for quantum radar and new ways to execute AI operations using light.",
+              "reference_indexes": [
+                8
+              ]
+            },
+            {
+              "title": "Immersive Experiences:",
+              "snippet": "Augmented Reality (AR) blends digital info with the physical world, while smart glasses and dual-screen laptops offer richer, more integrated digital interactions.",
+              "reference_indexes": [
+                0,
+                11
+              ]
+            },
+            {
+              "title": "Biotechnology & Healthcare:",
+              "snippet": "Innovations include personalized medicine, smart surgical instruments that analyze procedures, and bio-inspired methods for essential tasks like nitrogen fixation for fertilizer.",
+              "reference_indexes": [
+                2,
+                9,
+                11
+              ]
+            },
+            {
+              "title": "Sustainable & Smart Energy:",
+              "snippet": "Solutions like sand batteries store heat for long periods, while green nitrogen fixation aims to drastically cut energy use in fertilizer production.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            },
+            {
+              "title": "Everyday Smart Devices:",
+              "snippet": "Appliances, mirrors, and beds are becoming more intelligent, tracking health, personalizing experiences, and providing real-time data.",
+              "reference_indexes": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video showcases some of the newest technologies in the world for 2026:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=u9bO7nKO26I&t=71",
+            "thumbnail": "https://i.ytimg.com/vi/u9bO7nKO26I/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3m04K6dV7oR4CUwwzmhrbwoKoov2Q",
+            "source": "Math Tutor",
+            "date": "Feb 8, 2026"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Emerging Trends"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Agentic AI:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Agentic+AI&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUIoAEQAw",
+              "snippet": "AI systems that can operate across multiple agents and long contexts, exemplified by Nvidia's Nemotron 3.",
+              "snippet_links": [
+                {
+                  "text": "Nemotron 3",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Nemotron+3&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUImwEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                6
+              ]
+            },
+            {
+              "title": "Digital Twins:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Digital+Twins&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUIvAEQAw",
+              "snippet": "Creating virtual replicas of physical systems to optimize operations, from factories to cities.",
+              "reference_indexes": [
+                5,
+                10
+              ]
+            },
+            {
+              "title": "Advanced Biometrics:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Advanced+Biometrics&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUIxQEQAw",
+              "snippet": "Contactless systems for airports and security, using face/iris recognition."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "These technologies are reshaping industries and daily life, driving the next wave of digital transformation.",
+          "reference_indexes": [
+            7,
+            10
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzIWeggi7qs1MPlYB-uqcUmx_8WOm6IufYXWBpasOaohfhog7YdHW5M4gZ&s",
+      "references": [
+        {
+          "title": "Top 15 New Technology Trends That Will Define 2026 [Part 3]",
+          "link": "https://www.youtube.com/watch?t=456&v=KiAiNLoiGoM",
+          "snippet": "Nov 28, 2025 — and lower development costs because non-technical teams can build simple apps while engineers focus on complex work lo...",
+          "source": "YouTube · AI Uncovered",
+          "index": 0
+        },
+        {
+          "title": "Top 15 New Technology Trends That Will Define 2027",
+          "link": "https://www.youtube.com/watch?t=633&v=u-4omutbbh8",
+          "snippet": "Nov 17, 2025 — the goal is not replacing phones entirely. but shifting everyday tasks like calls notifications or translation into we...",
+          "source": "YouTube · AI Uncovered",
+          "index": 1
+        },
+        {
+          "title": "These are the top 10 emerging technologies of 2025",
+          "link": "https://www.weforum.org/stories/2025/06/top-10-emerging-technologies-of-2025/#:~:text=7.,of%20electricity%20to%20provide%20energy.",
+          "snippet": "Jun 24, 2025 — 7. Green Nitrogen Fixation. Nitrogen fixation converts nitrogen from the atmosphere into ammonia at scale. This is nee...",
+          "source": "The World Economic Forum",
+          "index": 2
+        },
+        {
+          "title": "McKinsey technology trends outlook 2025",
+          "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech#:~:text=Advanced%20connectivity%20covers%20a%20suite,%2Dorbit%20(LEO)%20satellites.",
+          "snippet": "Jul 22, 2025 — Advanced connectivity covers a suite of evolving technologies that enhance and expand digital communication networks.",
+          "source": "McKinsey & Company",
+          "index": 3
+        },
+        {
+          "title": "Future technology: 22 ideas about to change our world",
+          "link": "https://www.sciencefocus.com/future-technology/future-technology-22-ideas-about-to-change-our-world#:~:text=Sand%20batteries&text=Not%20every%20technology%20bettering%20our,can%20be%20used%20for%20energy.",
+          "snippet": "Jul 7, 2023 — Sand batteries ... Not every technology bettering our future has to be complicated, some are simple, yet extremely effe...",
+          "source": "BBC Science Focus Magazine",
+          "index": 4
+        },
+        {
+          "title": "Tech Trends 2026 | Deloitte Insights",
+          "link": "https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends.html#:~:text=five%20interconnected%20forces.-,AI%20goes%20physical:%20Navigating%20the%20convergence%20of%20AI%20and%20robotics,problems%20in%20the%20physical%20world.",
+          "snippet": "Dec 10, 2025 — AI goes physical: Navigating the convergence of AI and robotics. Amazon deployed its millionth robot, and its DeepFlee...",
+          "source": "Deloitte",
+          "index": 5
+        },
+        {
+          "title": "Latest AI News and AI Breakthroughs that Matter Most: 2026 & 2025",
+          "link": "https://www.crescendo.ai/news/latest-ai-news-and-updates#:~:text=Summary:%20Nvidia%20has%20released%20Nemotron,multiple%20agents%20and%20long%20contexts.",
+          "snippet": "Summary: Nvidia has released Nemotron 3, its latest series of open reasoning models specifically optimized for \"agentic AI\" system...",
+          "source": "Crescendo.ai",
+          "index": 6
+        },
+        {
+          "title": "7 Most Popular Advanced Technologies to Implement Now",
+          "link": "https://www.artsyltech.com/most-popular-advanced-technologies#:~:text=The%20popularity%20of%20advanced%20technologies,is%20reshaping%20the%20business%20landscape.",
+          "snippet": "The popularity of advanced technologies such as AI, machine learning, RPA, blockchain, IoT, AR/VR, cloud computing, and 5G is resh...",
+          "source": "Artsyl",
+          "index": 7
+        },
+        {
+          "title": "Artificial Intelligence News - ScienceDaily",
+          "link": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/#:~:text=With%20Supercomputer%20Power-,Nov.,enable%20calculations%20to%20occur%20...&text=Nov.,-5%2C%202025%20%E2%80%94%20USC",
+          "snippet": "Nov. 16, 2025 — Aalto University researchers have developed a method to execute AI tensor operations using just one pass of light.",
+          "source": "ScienceDaily",
+          "index": 8
+        },
+        {
+          "title": "Five healthcare tech trends for 2025 - Medtronic",
+          "link": "https://news.medtronic.com/five-healthcare-tech-trends-for-2025-newsroom#:~:text=Smart%20surgical%20instruments&text=Smart%20surgical%20instrument%20systems%20can,surgeons%20learn%2C%20share%20and%20collaborate.",
+          "snippet": "Jan 15, 2025 — Smart surgical instruments Smart surgical instrument systems can already record surgeries from the inside, then use ar...",
+          "source": "Medtronic",
+          "index": 9
+        },
+        {
+          "title": "Next Big Thing: Inventions for the Future | Bosch Global",
+          "link": "https://www.bosch.com/stories/next-big-thing-inventions-for-the-future/#:~:text=The%20Internet%20of%20Things%2C%20artificial,transformed%20society%20across%20several%20levels.",
+          "snippet": "The Internet of Things, artificial intelligence, automated driving, robotics, and virtual reality — the fourth industrial revoluti...",
+          "source": "Bosch Global",
+          "index": 10
+        },
+        {
+          "title": "From Artificial Intelligence to Blockchain - An overview of the latest technology innovations",
+          "link": "https://www.theinnovationmode.com/the-innovation-blog/innovation-in-the-era-of-artificial-intelligence#:~:text=The%20modern%20era%20of%20AI%20is%20characterized,*%20Distributed%20ledger%20technologies%20(DLTs)%20*%20Biotechnology",
+          "snippet": "The modern era of AI is characterized by many innovations: * **Augmented reality** Blends physical and digital worlds to provide e...",
+          "source": "theinnovationmode.com",
+          "index": 11
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxhdGVzdCB0ZWNobm9sb2d5IGluIHRoZSB3b3JsZD8iLCJsayI6ImM1UFNLczlJTEZISUxGWW95VWhWeUVrc1NTMHVVU2hKVGM3SXk4X0pUNjlVeU13RFM1VG5GLVdrQUFBIiwiYnMiOiJjNTJRdlE3Q01BeUV4ZXFKRVdYeTFoLVl1Z0JUWDRDOVNFeHBrNmFSU2lJbGpxSy1GdzlJVTVEb1dERjV1T19PUGtNRFJUTndRdTJSQm9sR1J1a3BEWS04dFlHUVpEY1lPMW8xMVZYSjhyZ1JoZ2NjMThFanA4VC1BTlJtRWFKMW82aXJFeXZqWmh3Q1hGSjQ5b0ZiclZTaXRmZEJZczg3YmRRaUpQdHNGTUdUbTVDczRIT0pLenZIXzd4d2gzemQ2V25UaVU0YWtVekxHMnpfWFhONDNhcUNaWEVidnQtOUFRIiwiaWQiOiJmY19pOVdNYVl5YUM2ZXZxdHNQbXR1SHNRc18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIGxhdGVzdCB0ZWNobm9sb2d5IGluIHRoZSB3b3JsZD8iLCJsayI6ImM1UFNLczlJTEZISUxGWW95VWhWeUVrc1NTMHVVU2hKVGM3SXk4X0pUNjlVeU13RFM1VG5GLVdrQUFBIiwiYnMiOiJjNTJRdlE3Q01BeUV4ZXFKRVdYeTFoLVl1Z0JUWDRDOVNFeHBrNmFSU2lJbGpxSy1GdzlJVTVEb1dERjV1T19PUGtNRFJUTndRdTJSQm9sR1J1a3BEWS04dFlHUVpEY1lPMW8xMVZYSjhyZ1JoZ2NjMThFanA4VC1BTlJtRWFKMW82aXJFeXZqWmh3Q1hGSjQ5b0ZiclZTaXRmZEJZczg3YmRRaUpQdHNGTUdUbTVDczRIT0pLenZIXzd4d2gzemQ2V25UaVU0YWtVekxHMnpfWFhONDNhcUNaWEVidnQtOUFRIiwiaWQiOiJmY19pOVdNYVl5YUM2ZXZxdHNQbXR1SHNRc18yIn0%3D"
+    },
+    {
+      "question": "What's the biggest issue facing the tech industry today?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The most prominent challenge facing technology currently is managing the intersection of rapid, transformative innovation (especially AI) with escalating security risks, ethical dilemmas, and significant cost/resource constraints, all while needing to build public trust and navigate complex regulations, leading to a constant tension between accelerating progress and responsible implementation. Key areas include securing AI, managing cloud costs, addressing cybersecurity vulnerabilities from interconnected systems (IoT), bridging skills gaps, and establishing clear ethical guidelines for powerful new tools like autonomous systems.",
+          "snippet_highlighted_words": [
+            "managing the intersection of rapid, transformative innovation (especially AI) with escalating security risks, ethical dilemmas, and significant cost/resource constraints"
+          ],
+          "reference_indexes": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Here's a breakdown of the interconnected challenges:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Cybersecurity & Trust:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cybersecurity+%26+Trust&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegQIaBAB",
+              "snippet": "Emerging technologies create vast new attack surfaces (IoT, cloud), while AI brings risks like deepfakes and disinformation, requiring robust defense against sophisticated threats and a major effort to build public trust.",
+              "reference_indexes": [
+                0,
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "title": "AI's Double-Edged Sword:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI%27s+Double-Edged+Sword&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegQIaxAB",
+              "snippet": "While offering immense potential, AI implementation faces hurdles like high costs (GPU usage), unclear ROI, data governance issues, and profound ethical questions about bias, autonomy, and job displacement.",
+              "reference_indexes": [
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "title": "Cost & Resource Management:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Cost+%26+Resource+Management&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegQIaRAB",
+              "snippet": "The rapid pace of tech, especially cloud and AI, leads to unpredictable and escalating expenses, straining budgets and requiring strong governance to balance innovation with fiscal responsibility.",
+              "reference_indexes": [
+                3,
+                6
+              ]
+            },
+            {
+              "title": "Talent & Skills Gaps:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Talent+%26+Skills+Gaps&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUIswEQAQ",
+              "snippet": "High demand for specialized IT professionals (AI, security, cloud) creates shortages, making it hard for companies to staff and manage complex new technologies effectively.",
+              "reference_indexes": [
+                1,
+                6
+              ]
+            },
+            {
+              "title": "Regulatory & Ethical Lag:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Regulatory+%26+Ethical+Lag&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQxccNegUIiAEQAQ",
+              "snippet": "Laws and regulations struggle to keep pace with technological advancements, creating compliance risks and forcing companies to develop their own ethical frameworks for areas like data privacy, autonomous weapons, and AI use.",
+              "reference_indexes": [
+                0,
+                2,
+                5,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Ultimately, the biggest challenge is ensuring that the powerful tools being developed can be deployed safely, ethically, and affordably to benefit society, rather than creating new risks and widening divides.",
+          "reference_indexes": [
+            3,
+            4,
+            5,
+            7,
+            8
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "10 Technology Challenges - SGR Law",
+          "link": "https://www.sgrlaw.com/ttl-articles/10-technology-challenges/#:~:text=Data%20security%20concerns%20posed%20by,for%20some%20of%20these%20problems.",
+          "snippet": "Data security concerns posed by advances in technology and the manner in which consumers, businesses and other organizations use t...",
+          "source": "Smith Gambrell Russell Law Firm",
+          "index": 0
+        },
+        {
+          "title": "The Top 10 Challenges IT Teams Face This Year - Skillsoft",
+          "link": "https://www.skillsoft.com/blog/the-top-10-challenges-it-teams-face#:~:text=In%20this%20Article:,State%20of%20Tech%20in%202025",
+          "snippet": "In this Article: 1. Workload. 2. Resource and Budget Constraints. 3. Skill Gaps. 4. Unclear Job Roles and Responsibilities. 5. Lac...",
+          "source": "Skillsoft",
+          "index": 1
+        },
+        {
+          "title": "Top compliance challenges facing the technology industry in 2025 - Protiviti",
+          "link": "https://www.protiviti.com/us-en/insights-paper/top-compliance-challenges-technology-industry-2025#:~:text=By%20Kaitlin%20Kirkham%2DCooper%2C%20Managing,place%20to%20manage%20these%20challenges.",
+          "snippet": "By Kaitlin Kirkham-Cooper, Managing Director, Protiviti. In the fast-paced world of technology, both regulators and companies face...",
+          "source": "Protiviti",
+          "index": 2
+        },
+        {
+          "title": "The 10 biggest issues IT faces today - CIO",
+          "link": "https://www.cio.com/article/228199/the-12-biggest-issues-it-faces-today.html#:~:text=%E2%80%9CCost%20containment%20and%20control%20continues,projects%20and%20prevent%20resource%20wastage.%E2%80%9D",
+          "snippet": "Jun 23, 2025 — “Cost containment and control continues to be a significant issue, as we're seeing massive increases in some technolog...",
+          "source": "CIO",
+          "index": 3
+        },
+        {
+          "title": "Top 10 Challenges Facing Technology in 2025 - GTIA",
+          "link": "https://gtia.org/blog/top-10-challenges-facing-technology-in-2025#:~:text=AI%20is%20no%20passing%20hype,as%20we%20further%20explore%20AI.",
+          "snippet": "Jun 3, 2025 — AI is no passing hype. Recent statistics show that 77% of companies are either actively using AI or exploring it, a dra...",
+          "source": "GTIA",
+          "index": 4
+        },
+        {
+          "title": "2024 Volume 17 Emerging Technology Key Challenges and ...",
+          "link": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2024/volume-17/emerging-technology-key-challenges-and-opportunities#:~:text=While%20emerging%20technologies%20present%20a,devastating%20attacks%20without%20human%20intervention.",
+          "snippet": "Sep 3, 2024 — While emerging technologies present a plethora of opportunities, their potential benefits can be compromised by inadequ...",
+          "source": "ISACA",
+          "index": 5
+        },
+        {
+          "title": "10 Business Technology Challenges and How to Fix Them",
+          "link": "https://logistasolutions.com/blog/business-technology-challenges-and-solutions/",
+          "snippet": "Aug 29, 2025 — Below are ten of the most common technology challenges businesses face today, and practical ways to solve them. * AI ...",
+          "source": "Logista Solutions",
+          "index": 6
+        },
+        {
+          "title": "The Top 5 Technology Challenges In 2023",
+          "link": "https://www.forbes.com/sites/bernardmarr/2022/11/10/the-top-5-technology-challenges-in-2023/#:~:text=Technology%20has%20presented%20a%20number%20of%20challenges,more%20are%20advancing%20at%20an%20incredible%20speed.",
+          "snippet": "Nov 10, 2022 — Technology has presented a number of challenges to global markets and production: * **Increased security threats** Cyb...",
+          "source": "Forbes",
+          "index": 7
+        },
+        {
+          "title": "Exploring 9 Technology Challenges & Solutions - GAIN LINE",
+          "link": "https://gainline.co.uk/insights/exploring-nine-technology-challenges-and-solutio/#:~:text=Ethical%20Concerns,customer/client/employee%20information.",
+          "snippet": "Ethical Concerns Ethical considerations in business revolve around the moral principles, attitudes, and behaviours that influence ...",
+          "source": "GAIN LINE",
+          "index": 8
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQncyB0aGUgYmlnZ2VzdCBpc3N1ZSBmYWNpbmcgdGhlIHRlY2ggaW5kdXN0cnkgdG9kYXk/IiwibGsiOiJjNU15TDg5SUxGRXZWaWpKU0ZWSXlreFBUeTB1VWNnc0xpNU5WVWhMVE03TVN3ZExsS1FtWnloazVxV1VGcGNVVlNxVTVLY2tWZ0lBIiwiYnMiOiJjNTJRdlE3Q01BeUV4ZXFKRVdYeTFoLVl1Z0JUWDRDOVNFeHBrNmFSU2lJbGpxSy1GdzlJVTVEb1dERjV1T19PUGtNRFJUTndRdTJSQm9sR1J1a3BEWS04dFlHUVpEY1lPMW8xMVZYSjhyZ1JoZ2NjMThFanA4VC1BTlJtRWFKMW82aXJFeXZqWmh3Q1hGSjQ5b0ZiclZTaXRmZEJZczg3YmRRaUpQdHNGTUdUbTVDczRIT0pLenZIXzd4d2gzemQ2V25UaVU0YWtVekxHMnpfWFhONDNhcUNaWEVidnQtOUFRIiwiaWQiOiJmY19pOVdNYVl5YUM2ZXZxdHNQbXR1SHNRc18yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQncyB0aGUgYmlnZ2VzdCBpc3N1ZSBmYWNpbmcgdGhlIHRlY2ggaW5kdXN0cnkgdG9kYXk%2FIiwibGsiOiJjNU15TDg5SUxGRXZWaWpKU0ZWSXlreFBUeTB1VWNnc0xpNU5WVWhMVE03TVN3ZExsS1FtWnloazVxV1VGcGNVVlNxVTVLY2tWZ0lBIiwiYnMiOiJjNTJRdlE3Q01BeUV4ZXFKRVdYeTFoLVl1Z0JUWDRDOVNFeHBrNmFSU2lJbGpxSy1GdzlJVTVEb1dERjV1T19PUGtNRFJUTndRdTJSQm9sR1J1a3BEWS04dFlHUVpEY1lPMW8xMVZYSjhyZ1JoZ2NjMThFanA4VC1BTlJtRWFKMW82aXJFeXZqWmh3Q1hGSjQ5b0ZiclZTaXRmZEJZczg3YmRRaUpQdHNGTUdUbTVDczRIT0pLenZIXzd4d2gzemQ2V25UaVU0YWtVekxHMnpfWFhONDNhcUNaWEVidnQtOUFRIiwiaWQiOiJmY19pOVdNYVl5YUM2ZXZxdHNQbXR1SHNRc18yIn0%3D"
+    },
+    {
+      "question": "What is the most trending news of today?",
+      "type": "featured_snippet",
+      "title": "Trending News, Top Trending Topics, Videos & Popular News ... - NDTV",
+      "link": "https://www.ndtv.com/trends",
+      "list": [
+        "India-news. HDFC Bank Employee Issues Clarification Over Viral 'Thakur Hoon Main' Video. ... ",
+        "Entertainment. Why Is Rajpal Yadav In Tihar Jail? ... ",
+        "Feature. Anthropic's Head Of AI Safety Quits, Warns Of 'World In Peril' In Letter. ... ",
+        "Delhi-news. ... ",
+        "World-news. ... ",
+        "Sports. ... ",
+        "Sports. ... ",
+        "India-news."
+      ],
+      "displayed_link": "https://www.ndtv.com › trends",
+      "source_logo": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/NWGXLYvKNjBEqPZDdELvuhmAY1kSWw56mI8TCTupP2w.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG1vc3QgdHJlbmRpbmcgbmV3cyBvZiB0b2RheT8iLCJsayI6IkdpZDNhR0YwSUdseklIUm9aU0J0YjNOMElIUnlaVzVrYVc1bklHNWxkM01nYjJZZ2RHOWtZWGsiLCJicyI6ImM1MlF2UTdDTUF5RXhlcUpFV1h5MWgtWXVnQlRYNEM5U0V4cGs2YVJTaUlsanFLLUZ3OUlVNURvV0RGNXVPX09Qa01EUlROd1F1MlJCb2xHUnVrcERZLTh0WUdRWkRjWU8xbzExVlhKOHJnUmhnY2MxOEVqcDhULUFOUm1FYUoxbzZpckV5dmpaaHdDWEZKNDlvRmJyVlNpdGZkQllzODdiZFFpSlB0c0ZNR1RtNUNzNEhPSkt6dkhfN3h3aDN6ZDZXblRpVTRha1V6TEcyel9YWE40M2FxQ1pYRWJ2dC05QVEiLCJpZCI6ImZjX2k5V01hWXlhQzZldnF0c1BtdHVIc1FzXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUmFIZGhaVFZ0WkdkYU5rRjJialJhVTFsVFNuRlplR1IzYTJobVprdHpWWFpDZG10TGJHRkZUVTVKVnpkRFJrUlFkV3RrTUdFdE0xYzFMVGRzT1VGblMyRjNOMnAwVjFVemVYZzBUSGRWYTFJMVNrUkNhM1JmYWpCaWR4SVhhVGxYVFdGWmVXRkRObVYyY1hSelVHMTBkVWh6VVhNYUlrRktTMHhHYlVzMlRXZzJTV0ZETFVsZlgydDVkVUo2YnpWUlIyZDZZVE5rYm5jIiwiZmN2IjoiMyIsImVpIjoiaTlXTWFZeWFDNmV2cXRzUG10dUhzUXMiLCJxYyI6IkNoZHNZWFJsYzNRZ1oyeHZZbUZzSUhSbFkyZ2dibVYzY3hBQWZmcC1LajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG1vc3QgdHJlbmRpbmcgbmV3cyBvZiB0b2RheT8iLCJsayI6IkdpZDNhR0YwSUdseklIUm9aU0J0YjNOMElIUnlaVzVrYVc1bklHNWxkM01nYjJZZ2RHOWtZWGsiLCJicyI6ImM1MlF2UTdDTUF5RXhlcUpFV1h5MWgtWXVnQlRYNEM5U0V4cGs2YVJTaUlsanFLLUZ3OUlVNURvV0RGNXVPX09Qa01EUlROd1F1MlJCb2xHUnVrcERZLTh0WUdRWkRjWU8xbzExVlhKOHJnUmhnY2MxOEVqcDhULUFOUm1FYUoxbzZpckV5dmpaaHdDWEZKNDlvRmJyVlNpdGZkQllzODdiZFFpSlB0c0ZNR1RtNUNzNEhPSkt6dkhfN3h3aDN6ZDZXblRpVTRha1V6TEcyel9YWE40M2FxQ1pYRWJ2dC05QVEiLCJpZCI6ImZjX2k5V01hWXlhQzZldnF0c1BtdHVIc1FzXzIifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Tech News | Today's Latest Technology News",
+      "link": "https://www.reuters.com/technology/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reuters.com/technology/&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECBgQAQ",
+      "displayed_link": "https://www.reuters.com › technology",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTLdXPlkaINR6vvluqVi3FYo.png",
+      "snippet": "Exclusive: ByteDance developing AI chip, in manufacturing talks with Samsung · Paramount sweetens Warner Bros bid with offer to pay Netflix break-up cost, other ...",
+      "snippet_highlighted_words": [
+        "ByteDance developing AI chip, in manufacturing talks with Samsung"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Exclusive: ByteDance developing AI chip, in manufacturing talks with Samsung · Paramount sweetens Warner Bros bid with offer to pay Netflix break-up cost, other ...",
+          "source_info_link": "https://www.reuters.com/technology/",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTHPVs8RplDKosWyxB3_IOVw0zO2zfECkPmQVAFs7MBro.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reuters.com/technology/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reuters.com%2Ftechnology%2F",
+      "source": "Reuters"
+    },
+    {
+      "position": 2,
+      "title": "TechNewsWorld - Technology News and Information",
+      "link": "https://www.technewsworld.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.technewsworld.com/&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECBYQAQ",
+      "displayed_link": "https://www.technewsworld.com",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTD1_xAfQvrwc14OuIn3UJaM.png",
+      "snippet": "Tech news, reviews and analysis of computing, enterprise IT, cybersecurity, mobile technology, cloud computing, tech industry trends, how-tos, ...",
+      "snippet_highlighted_words": [
+        "Tech news"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tech news, reviews and analysis of computing, enterprise IT, cybersecurity, mobile technology, cloud computing, tech industry trends, how-tos, ...",
+          "source_info_link": "https://www.technewsworld.com/",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTHk7hB4hBUl_VkbJFiwLFMrsjCcLwxD4FpAFDlpuJOer.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.technewsworld.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.technewsworld.com%2F",
+      "source": "TechNewsWorld"
+    },
+    {
+      "position": 3,
+      "title": "Tech | CNN Business",
+      "link": "https://www.cnn.com/business/tech",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnn.com/business/tech&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECBkQAQ",
+      "displayed_link": "https://www.cnn.com › business › tech",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTIS8JZliRp1QtzM9sMpYtCU.png",
+      "snippet": "View the latest technology headlines, gadget and smartphone trends, and insights from tech industry leaders.",
+      "snippet_highlighted_words": [
+        "latest technology",
+        "tech"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "View the latest technology headlines, gadget and smartphone trends, and insights from tech industry leaders.",
+          "source_info_link": "https://www.cnn.com/business/tech",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTA4KAbakYuiEGAsAJ8m-Pq9Yg0qJOjCEOeFo3GccMHjw.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnn.com/business/tech&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnn.com%2Fbusiness%2Ftech",
+      "source": "CNN"
+    },
+    {
+      "position": 4,
+      "title": "Technology",
+      "link": "https://www.nytimes.com/section/technology",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nytimes.com/section/technology&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECBsQAQ",
+      "displayed_link": "https://www.nytimes.com › section › technology",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTDxpBeJXI2QOXTYvHBakGw0.png",
+      "snippet": "Technology industry news, commentary and analysis, with reporting on big tech, startups, and internet culture.",
+      "snippet_highlighted_words": [
+        "Technology industry news, commentary and analysis"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Technology industry news, commentary and analysis, with reporting on big tech, startups, and internet culture.",
+          "source_info_link": "https://www.nytimes.com/section/technology",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTI1viAOj5TYmzZ4NABJibRkiw4GQa2-7-uAfiAW_Mm6-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nytimes.com/section/technology&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nytimes.com%2Fsection%2Ftechnology",
+      "source": "The New York Times"
+    },
+    {
+      "position": 5,
+      "title": "Bloomberg Technology",
+      "link": "https://www.youtube.com/channel/UCrM7B7SL_g1edFOnmj-SDKg",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/channel/UCrM7B7SL_g1edFOnmj-SDKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECBwQAQ",
+      "displayed_link": "716K+ followers",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTNOxz59aZvP-Q8_LcVYmYII.png",
+      "snippet": "Latest Tech News · Bitcoin's Bumpy Ride Continues Trading Around $70,000 · Apple to Debut iPhone 17e, New iPads, Fresh Macs · Warner Music Group Sees Double-Digit ...",
+      "snippet_highlighted_words": [
+        "Bitcoin's Bumpy Ride Continues Trading Around $70,000"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Latest Tech News · Bitcoin's Bumpy Ride Continues Trading Around $70,000 · Apple to Debut iPhone 17e, New iPads, Fresh Macs · Warner Music Group Sees Double-Digit ...",
+          "source_info_link": "https://www.youtube.com/channel/UCrM7B7SL_g1edFOnmj-SDKg",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTGT_3tgTfMShHN5bDOKDwV0SPKd_64vRcElka0wNrfyr.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/channel/UCrM7B7SL_g1edFOnmj-SDKg&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCrM7B7SL_g1edFOnmj-SDKg",
+      "source": "YouTube · Bloomberg Technology"
+    },
+    {
+      "position": 6,
+      "title": "Technology News",
+      "link": "https://www.cnbc.com/technology/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/technology/&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECBoQAQ",
+      "displayed_link": "https://www.cnbc.com › technology",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTFgZekerMSUYQwMfAKFlxHo.jpeg",
+      "snippet": "Cloudflare rises 5% as AI agent wave led by viral Moltbot boosts security demand · Samantha Subin2 hours ago. Shopify stock drops despite revenue beat, ...",
+      "snippet_highlighted_words": [
+        "Cloudflare rises 5% as AI agent wave led by viral Moltbot boosts security demand"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Cloudflare rises 5% as AI agent wave led by viral Moltbot boosts security demand · Samantha Subin2 hours ago. Shopify stock drops despite revenue beat, ...",
+          "source_info_link": "https://www.cnbc.com/technology/",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTErE6koXk8Hk_yFLOymyGY7GkRYPQQGGEZAVRuusipvc.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/technology/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2Ftechnology%2F",
+      "source": "CNBC"
+    },
+    {
+      "position": 7,
+      "title": "Rest of World - Reporting Global Tech Stories",
+      "link": "https://restofworld.org/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://restofworld.org/&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECBcQAQ",
+      "displayed_link": "https://restofworld.org",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTHBqEIZqCuKpSwBHY4TkpmE.png",
+      "snippet": "Can India be a “third way” AI alternative to the U.S. and China? · Google backs African push to reclaim AI language data · Immigrant women founders face double ...",
+      "snippet_highlighted_words": [
+        "Google backs African push to reclaim AI language data"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Can India be a “third way” AI alternative to the U.S. and China? · Google backs African push to reclaim AI language data · Immigrant women founders face double ...",
+          "source_info_link": "https://restofworld.org/",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTHzpSLFmxGN73kVEapPRbDOK-fVTXN0Yqkbj1MZMicHh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://restofworld.org/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frestofworld.org%2F",
+      "source": "Rest of World"
+    },
+    {
+      "position": 8,
+      "title": "The Information",
+      "link": "https://www.theinformation.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.theinformation.com/&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECDwQAQ",
+      "displayed_link": "https://www.theinformation.com",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTC-lsnW_g_ZLzxafz2GWh8I.png",
+      "snippet": "The Information has a simple mission: deliver important, deeply reported articles about the technology business you won't find elsewhere.",
+      "snippet_highlighted_words": [
+        "deliver important, deeply reported articles"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Information has a simple mission: deliver important, deeply reported articles about the technology business you won't find elsewhere.",
+          "source_info_link": "https://www.theinformation.com/",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTPcclWloWbwORQZEPh8gRvqaptlkEtD1GWHG04L8_FJg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.theinformation.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.theinformation.com%2F",
+      "source": "The Information"
+    },
+    {
+      "position": 9,
+      "title": "WIRED - The Latest in Technology, Science, Culture and ...",
+      "link": "https://www.wired.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.wired.com/&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECD8QAQ",
+      "displayed_link": "https://www.wired.com",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTCPVShN5Pbg9VNdzn_HAYXY.png",
+      "snippet": "We bring you the future as it happens. From the latest in science and technology to the big stories in business and culture, we've got you covered.",
+      "snippet_highlighted_words": [
+        "latest",
+        "technology"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Security",
+            "link": "https://www.wired.com/category/security/"
+          },
+          {
+            "title": "Politics",
+            "link": "https://www.wired.com/category/politics/"
+          },
+          {
+            "title": "The Big Story",
+            "link": "https://www.wired.com/category/big-story/"
+          },
+          {
+            "title": "Business",
+            "link": "https://www.wired.com/category/business/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "We bring you the future as it happens. From the latest in science and technology to the big stories in business and culture, we've got you covered.",
+          "source_info_link": "https://www.wired.com/",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTBghsriVLWrrdyW4DHpEC6PI59hkOgQ1epg24WQWrELs.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.wired.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.wired.com%2F",
+      "source": "WIRED"
+    },
+    {
+      "position": 10,
+      "title": "BBC Innovation | Technology, Health, Environment, AI",
+      "link": "https://www.bbc.com/innovation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bbc.com/innovation&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQFnoECDkQAQ",
+      "displayed_link": "https://www.bbc.com › innovation",
+      "favicon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTMIEaxOLoCHAds3N0rOY7Bo.png",
+      "snippet": "BBC Innovation brings you the latest in Technology news and coverage from around the world, including health, environment, AI, and more.",
+      "snippet_highlighted_words": [
+        "latest",
+        "Technology news",
+        "world"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBC Innovation brings you the latest in Technology news and coverage from around the world, including health, environment, AI, and more.",
+          "source_info_link": "https://www.bbc.com/innovation",
+          "icon": "https://serpapi.com/searches/698cd5853882c5304782a7f0/images/hNFdeEDAF9RXZWPiFboKTKfkVhiyyZUsyuebcQk9AlrGgrZP2kKYeNHsYzvOeaed.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bbc.com/innovation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bbc.com%2Finnovation",
+      "source": "BBC"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest global tech news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+global+tech+news+today&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Trending tech news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Trending+tech+news&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Trending+tech+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Technology news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Technology+news+today&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Technology+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Most reliable tech news",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Most+reliable+tech+news&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Most+reliable+tech+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest technology news in computers",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+technology+news+in+computers&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+technology+news+in+computers"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest global tech news cnn",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+global+tech+news+cnn&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news+cnn"
+    },
+    {
+      "block_position": 1,
+      "query": "Technology news articles for students",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Technology+news+articles+for+students&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Technology+news+articles+for+students"
+    },
+    {
+      "block_position": 1,
+      "query": "Technology news this week",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Technology+news+this+week&sa=X&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Technology+news+this+week"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=10&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8NMDegQIDhAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=10&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAE",
+      "3": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=20&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAG",
+      "4": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=30&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAI",
+      "5": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=40&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAK",
+      "6": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=50&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAM",
+      "7": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=60&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAO",
+      "8": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=70&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAQ",
+      "9": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=80&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAS",
+      "10": "https://www.google.com/search?q=Latest+global+tech+news&sca_esv=5b6dfac1f9c325dc&ei=i9WMaYyaC6evqtsPmtuHsQs&start=90&sa=N&sstk=Af77f_dNGfRNlJxljEpnjVUk0OusmxMHydg3TgKdvZXGYRvM_Ov9_FNu98owBW5tnvbTbkQtP-Rid-qZ6j41475IM2zMbn30ymIXKg&ved=2ahUKEwjMi6yrk9KSAxWnl2oFHZrtIbYQ8tMDegQIDhAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+global+tech+news&start=90"
+    }
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "search_metadata": {
+    "id": "698cd532277143dd197afcf3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/RHWYA2DkBZ5zq8XISzITzA/698cd532277143dd197afcf3.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/RHWYA2DkBZ5zq8XISzITzA/698cd532277143dd197afcf3.json_with_pixel_position",
+    "created_at": "2026-02-11 19:14:58 UTC",
+    "processed_at": "2026-02-11 19:14:58 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+climate+change+news&oq=Latest+climate+change+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/RHWYA2DkBZ5zq8XISzITzA/698cd532277143dd197afcf3.html",
+    "total_time_taken": 1.11
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest climate change news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest climate change news",
+    "total_results": 1010000000,
+    "time_taken_displayed": 0.4,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "Causes and impacts of climate change - What is Climate Change",
+      "link": "https://www.warmheartworldwide.org/what-is-climate-change1.html",
+      "displayed_link": "https://www.warmheartworldwide.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjEsKSBk9KSAxV_K9QBHaDIIbYYACICCAEQABoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAAYASAAEgI0J_D_BwE&cid=CAAS0wHkaPPumNbW_1iS6nKxjwwwZR639wl1Wbdp0U9l7ucpw53iZP1VLKEpbqFmZUc7PqYsSQZfipVECgbmm7K5MWltI_0VfEAWyWFm5R7d8c3dCxdR20ryfjDvNWNX5hPBZbCIro1qXryF2If-Ad4SHmQwO8wmHRble_EHXe9K61G6u4uSh-gQpL0y9SQ50h3I-SglchPlgt6JV2A98RUeTxmoujZTJU3oNaVRxH6Jenm147KYmHKPZCXp_hdHGmycixAPtBiEX0xXBggaY-ri2phDFDjU&cce=2&category=acrcp_v1_32&sig=AOD64_15fU2A6wEjgxC9HkVGMZTWx_qAwQ&q&nis=4&adurl=https://www.warmheartworldwide.org/what-is-climate-change1.html?utm_term%3D%26utm_campaign%3D%26%26utm_adgroup%3D%26device%3Dc%26utm_source%3Dgoogle%26utm_medium%3D%26gad_source%3D1%26gad_campaignid%3D22445159493%26gbraid%3D0AAAAADh0QoK3qEEaO09HuwsHm6bckZPBj%26gclid%3DEAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAAYASAAEgI0J_D_BwE",
+      "description": "Understand the causes and impacts of climate change. Learn how Warm Heart Worldwide's biochar initiatives combat global warming and promote sustainability. Understand the causes and impacts of climate change. Climate Change. Sustainable. Environmental Projects. Non-profit.",
+      "source": "Warm Heart Worldwide Inc",
+      "sitelinks": [
+        {
+          "title": "Engaging Your Children",
+          "link": "https://www.warmheartworldwide.org/engaging-your-children.html?sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQqyQoAXoECAwQEA"
+        },
+        {
+          "title": "Our Warm Heart Family",
+          "link": "https://www.warmheartworldwide.org/warm-heart-family.html?sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQqyQoA3oECAwQEw"
+        },
+        {
+          "title": "Environment",
+          "link": "https://www.warmheartworldwide.org/global-biochar-program.html?sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQqyQoBXoECAwQFg"
+        },
+        {
+          "title": "Contact Us",
+          "link": "https://warmheartworldwide.org/contact-us/?sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQqyQoB3oECAwQGA"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "bottom",
+      "title": "Combat Global Warming | Environmental Charity",
+      "link": "https://solar-aid.org/impacts-of-climate-change/",
+      "displayed_link": "https://www.solar-aid.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEsKSBk9KSAxV_K9QBHaDIIbYYACICCAIQARoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAMYASAAEgJkePD_BwE&cid=CAAS0wHkaPPumNbW_1iS6nKxjwwwZR639wl1Wbdp0U9l7ucpw53iZP1VLKEpbqFmZUc7PqYsSQZfipVECgbmm7K5MWltI_0VfEAWyWFm5R7d8c3dCxdR20ryfjDvNWNX5hPBZbCIro1qXryF2If-Ad4SHmQwO8wmHRble_EHXe9K61G6u4uSh-gQpL0y9SQ50h3I-SglchPlgt6JV2A98RUeTxmoujZTJU3oNaVRxH6Jenm147KYmHKPZCXp_hdHGmycixAPtBiEX0xXBggaY-ri2phDFDjU&cce=2&category=acrcp_v1_32&sig=AOD64_018V_HaO6qlaFcHJdYrx1UD-FpHA&q&nis=4&adurl",
+      "description": "We're An International Charity Fighting Poverty And Climate Change In Rural Africa. Give The Gift Of Light Today. Join The Solar Revolution And Fight Climate Change & Poverty. Fight Poverty. Power The Future. Cut CO2 Emissions. Help The Planet. Fundraising Opportunity. Corporate Partnerships.",
+      "source": "SolarAid",
+      "sitelinks": [
+        {
+          "title": "No One In the Dark By 2030",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEsKSBk9KSAxV_K9QBHaDIIbYYACICCAIQCRoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAMYASADEgLYkvD_BwE&cid=CAAS0wHkaPPumNbW_1iS6nKxjwwwZR639wl1Wbdp0U9l7ucpw53iZP1VLKEpbqFmZUc7PqYsSQZfipVECgbmm7K5MWltI_0VfEAWyWFm5R7d8c3dCxdR20ryfjDvNWNX5hPBZbCIro1qXryF2If-Ad4SHmQwO8wmHRble_EHXe9K61G6u4uSh-gQpL0y9SQ50h3I-SglchPlgt6JV2A98RUeTxmoujZTJU3oNaVRxH6Jenm147KYmHKPZCXp_hdHGmycixAPtBiEX0xXBggaY-ri2phDFDjU&cce=2&category=acrcp_v1_32&sig=AOD64_2SqFN6HfGvKz5TGvUpXvKoD1uVgA&adurl=&q="
+        },
+        {
+          "title": "Shop To Help Spread Light",
+          "link": "https://solar-aid.org/get-involved/buy-a-light/"
+        },
+        {
+          "title": "Help Families In Rural Africa",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEsKSBk9KSAxV_K9QBHaDIIbYYACICCAIQChoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAMYASAEEgJ5gPD_BwE&cid=CAAS0wHkaPPumNbW_1iS6nKxjwwwZR639wl1Wbdp0U9l7ucpw53iZP1VLKEpbqFmZUc7PqYsSQZfipVECgbmm7K5MWltI_0VfEAWyWFm5R7d8c3dCxdR20ryfjDvNWNX5hPBZbCIro1qXryF2If-Ad4SHmQwO8wmHRble_EHXe9K61G6u4uSh-gQpL0y9SQ50h3I-SglchPlgt6JV2A98RUeTxmoujZTJU3oNaVRxH6Jenm147KYmHKPZCXp_hdHGmycixAPtBiEX0xXBggaY-ri2phDFDjU&cce=2&category=acrcp_v1_32&sig=AOD64_3NyXjqYfa66zOYCSd7diFVwrr9-A&adurl=&q="
+        },
+        {
+          "title": "About Us",
+          "link": "https://solar-aid.org/who-we-are"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "block_position": "bottom",
+      "title": "Climate Change | Global Warming",
+      "link": "https://climateresolve.org/",
+      "displayed_link": "https://www.climateresolve.org",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEsKSBk9KSAxV_K9QBHaDIIbYYACICCAIQABoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAMYAiAAEgKAgPD_BwE&cid=CAAS0wHkaPPumNbW_1iS6nKxjwwwZR639wl1Wbdp0U9l7ucpw53iZP1VLKEpbqFmZUc7PqYsSQZfipVECgbmm7K5MWltI_0VfEAWyWFm5R7d8c3dCxdR20ryfjDvNWNX5hPBZbCIro1qXryF2If-Ad4SHmQwO8wmHRble_EHXe9K61G6u4uSh-gQpL0y9SQ50h3I-SglchPlgt6JV2A98RUeTxmoujZTJU3oNaVRxH6Jenm147KYmHKPZCXp_hdHGmycixAPtBiEX0xXBggaY-ri2phDFDjU&cce=2&category=acrcp_v1_32&sig=AOD64_2ensrgDe6buUof-yafuGJjVE_5hg&q&nis=4&adurl",
+      "description": "Climate Resolve Builds Collaborations To Champion Equitable Climate Solutions. Climate Resilience Is Built And Achieved At A Regional Level. Keep Reading To Learn More! Extreme Heat. Tackling Climate Change. Cool Surfaces. Equitable Solutions. A Just & Resilient Future. DTLA. Boyle Heights.",
+      "source": "Climate Resolve",
+      "sitelinks": [
+        {
+          "title": "Local Climate Solutions",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEsKSBk9KSAxV_K9QBHaDIIbYYACICCAIQBRoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAMYAiAEEgJ7TPD_BwE&cid=CAAS0wHkaPPumNbW_1iS6nKxjwwwZR639wl1Wbdp0U9l7ucpw53iZP1VLKEpbqFmZUc7PqYsSQZfipVECgbmm7K5MWltI_0VfEAWyWFm5R7d8c3dCxdR20ryfjDvNWNX5hPBZbCIro1qXryF2If-Ad4SHmQwO8wmHRble_EHXe9K61G6u4uSh-gQpL0y9SQ50h3I-SglchPlgt6JV2A98RUeTxmoujZTJU3oNaVRxH6Jenm147KYmHKPZCXp_hdHGmycixAPtBiEX0xXBggaY-ri2phDFDjU&cce=2&category=acrcp_v1_32&sig=AOD64_16NNIlCcvdNENLDp_CH6GC2BsHDQ&adurl=&q="
+        },
+        {
+          "title": "Climate Justice",
+          "link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjEsKSBk9KSAxV_K9QBHaDIIbYYACICCAIQBhoCb2E&co=1&ase=2&gclid=EAIaIQobChMIxLCkgZPSkgMVfyvUAR2gyCG2EAMYAiAFEgLDGvD_BwE&cid=CAAS0wHkaPPumNbW_1iS6nKxjwwwZR639wl1Wbdp0U9l7ucpw53iZP1VLKEpbqFmZUc7PqYsSQZfipVECgbmm7K5MWltI_0VfEAWyWFm5R7d8c3dCxdR20ryfjDvNWNX5hPBZbCIro1qXryF2If-Ad4SHmQwO8wmHRble_EHXe9K61G6u4uSh-gQpL0y9SQ50h3I-SglchPlgt6JV2A98RUeTxmoujZTJU3oNaVRxH6Jenm147KYmHKPZCXp_hdHGmycixAPtBiEX0xXBggaY-ri2phDFDjU&cce=2&category=acrcp_v1_32&sig=AOD64_3w2WysQxaXxSqKmrxYOkDc4Rlpbw&adurl=&q="
+        },
+        {
+          "title": "Transportation",
+          "link": "https://www.climateresolve.org/transportation/"
+        },
+        {
+          "title": "Outreach Information",
+          "link": "https://www.climateresolve.org/outreach/"
+        },
+        {
+          "title": "Donate Today",
+          "link": "https://www.climateresolve.org/donate/"
+        }
+      ]
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Minnesota's plan to combat climate change updated for 2026",
+      "link": "https://www.youtube.com/watch?v=qC6K73DNFlY",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHIo5a6WHCfLXjo8NEVI56hSnwMV7VuzVvRaKRFXAFBFIU&s",
+      "channel": "FOX 9 Minneapolis-St. Paul",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "Solutions to climate change challenges: 'We have all the tools ...",
+      "link": "https://www.youtube.com/watch?v=FZIVhe_csFc",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR531JIb2IDOnYxnBpLS2kROdIqT-tAwvBTN9pW9dse51Jq9PY8noyVag&s",
+      "channel": "FRANCE 24 English",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Press Briefing: Americans Care About Climate Change More ...",
+      "link": "https://www.youtube.com/watch?v=kyqd-LmgQQg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0S4K5-KSRSKW5yIsB7dVcA35XMmfGX7_V9Y9VKIelBAhvdVpjq9B4-Q&s",
+      "channel": "Covering Climate Now",
+      "platform": "YouTube"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the latest data on climate change?",
+      "type": "featured_snippet",
+      "snippet": "WMO | Global Annual to Decadal Climate Update According to this report issued by the World Meteorological Organization, there is a 66% likelihood that the annual average near-surface global temperature between 2023 and 2027 will be more than 1.5°C above pre-industrial levels for at least one year.",
+      "title": "Climate Reports - the United Nations",
+      "link": "https://www.un.org/en/climatechange/reports#:~:text=WMO%20%7C%20Global%20Annual%20to%20Decadal%20Climate%20Update,-17%20May%202023&text=According%20to%20this%20report%20issued,for%20at%20least%20one%20year.",
+      "displayed_link": "https://www.un.org › climatechange › reports",
+      "source_logo": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/thZ1EZ8gHJNLNdMXlSx9NKgUZr5EXtL0sugE4Mo0lgg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgZGF0YSBvbiBjbGltYXRlIGNoYW5nZT8iLCJsayI6IkdpbDNhR0YwSUdseklIUm9aU0JzWVhSbGMzUWdaR0YwWVNCdmJpQmpiR2x0WVhSbElHTm9ZVzVuWlEiLCJicyI6ImM0MlB2MG9EUVJER3NSMFE3Qkt1bWlLSnhHaHpWVXh6UlJCc3JXd3NuT3lOdXd0enU4ZmVYQmJ6TWo2WkQtQmJlUDRCUVU1aU8zeV83NXNmUE1ERnZTTkYzNkU2UmlIbFRyRW1KWXdCamZobXVLQnhGQ3hYMDdmVGNsVXM4MzhCT01EMU52WlNJMkdtMVBoZzhZYVNPaVJqZk0xQlNlUVpOWGxyT1EyaG1ybkZwOFI4R01aZVp1V21XUC1RX0VtYXI3NmpQRHpDNVloWjRqWW1IWE43blpSWHhXckU3UzhFN21CeEd6TTJ2WEVvTVh5OGtMM0l0LUp1S1BCNzJnbFg1WGt4ZDJOSl9wVThPM2tIIiwiaWQiOiJmY19NdFdNYVlMcUtaMnZxdHNQeU5fTXFRMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgZGF0YSBvbiBjbGltYXRlIGNoYW5nZT8iLCJsayI6IkdpbDNhR0YwSUdseklIUm9aU0JzWVhSbGMzUWdaR0YwWVNCdmJpQmpiR2x0WVhSbElHTm9ZVzVuWlEiLCJicyI6ImM0MlB2MG9EUVJER3NSMFE3Qkt1bWlLSnhHaHpWVXh6UlJCc3JXd3NuT3lOdXd0enU4ZmVYQmJ6TWo2WkQtQmJlUDRCUVU1aU8zeV83NXNmUE1ERnZTTkYzNkU2UmlIbFRyRW1KWXdCamZobXVLQnhGQ3hYMDdmVGNsVXM4MzhCT01EMU52WlNJMkdtMVBoZzhZYVNPaVJqZk0xQlNlUVpOWGxyT1EyaG1ybkZwOFI4R01aZVp1V21XUC1RX0VtYXI3NmpQRHpDNVloWjRqWW1IWE43blpSWHhXckU3UzhFN21CeEd6TTJ2WEVvTVh5OGtMM0l0LUp1S1BCNzJnbFg1WGt4ZDJOSl9wVThPM2tIIiwiaWQiOiJmY19NdFdNYVlMcUtaMnZxdHNQeU5fTXFRMF8xIn0%3D"
+    },
+    {
+      "question": "Could a warming Earth accidentally trigger a deep freeze?",
+      "type": "featured_snippet",
+      "snippet": "A new study suggests that biological and oceanic process—supercharged by anthropogenic climate change—could eventually lead the Earth to overcorrect and send the planet into a deep freeze.",
+      "title": "Climate Change Could Heat the Earth Right Into a New Ice Age",
+      "date": "Nov 14, 2025",
+      "link": "https://www.popularmechanics.com/science/environment/a69366193/warming-planet-deep-freeze/#:~:text=A%20new%20study%20suggests%20that,planet%20into%20a%20deep%20freeze.",
+      "displayed_link": "https://www.popularmechanics.com › environment › war...",
+      "source_logo": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/thZ1EZ8gHJNLNdMXlSx9NO8UhMAfwQAoIVqcM1rWEuM.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJDb3VsZCBhIHdhcm1pbmcgRWFydGggYWNjaWRlbnRhbGx5IHRyaWdnZXIgYSBkZWVwIGZyZWV6ZT8iLCJsayI6ImN3WEJ3UW1BUUF3RXdENThiUm0yczF6V0dJaW5oSWhvOWM0c0tfR3dqcGdPc1hySE9PODBjSXd3eldibWk2NXdWNEV3NmNKVzBxY2YiLCJicyI6ImM0MlB2MG9EUVJER3NSMFE3Qkt1bWlLSnhHaHpWVXh6UlJCc3JXd3NuT3lOdXd0enU4ZmVYQmJ6TWo2WkQtQmJlUDRCUVU1aU8zeV83NXNmUE1ERnZTTkYzNkU2UmlIbFRyRW1KWXdCamZobXVLQnhGQ3hYMDdmVGNsVXM4MzhCT01EMU52WlNJMkdtMVBoZzhZYVNPaVJqZk0xQlNlUVpOWGxyT1EyaG1ybkZwOFI4R01aZVp1V21XUC1RX0VtYXI3NmpQRHpDNVloWjRqWW1IWE43blpSWHhXckU3UzhFN21CeEd6TTJ2WEVvTVh5OGtMM0l0LUp1S1BCNzJnbFg1WGt4ZDJOSl9wVThPM2tIIiwiaWQiOiJmY19NdFdNYVlMcUtaMnZxdHNQeU5fTXFRMF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJDb3VsZCBhIHdhcm1pbmcgRWFydGggYWNjaWRlbnRhbGx5IHRyaWdnZXIgYSBkZWVwIGZyZWV6ZT8iLCJsayI6ImN3WEJ3UW1BUUF3RXdENThiUm0yczF6V0dJaW5oSWhvOWM0c0tfR3dqcGdPc1hySE9PODBjSXd3eldibWk2NXdWNEV3NmNKVzBxY2YiLCJicyI6ImM0MlB2MG9EUVJER3NSMFE3Qkt1bWlLSnhHaHpWVXh6UlJCc3JXd3NuT3lOdXd0enU4ZmVYQmJ6TWo2WkQtQmJlUDRCUVU1aU8zeV83NXNmUE1ERnZTTkYzNkU2UmlIbFRyRW1KWXdCamZobXVLQnhGQ3hYMDdmVGNsVXM4MzhCT01EMU52WlNJMkdtMVBoZzhZYVNPaVJqZk0xQlNlUVpOWGxyT1EyaG1ybkZwOFI4R01aZVp1V21XUC1RX0VtYXI3NmpQRHpDNVloWjRqWW1IWE43blpSWHhXckU3UzhFN21CeEd6TTJ2WEVvTVh5OGtMM0l0LUp1S1BCNzJnbFg1WGt4ZDJOSl9wVThPM2tIIiwiaWQiOiJmY19NdFdNYVlMcUtaMnZxdHNQeU5fTXFRMF8xIn0%3D"
+    },
+    {
+      "question": "What is the latest report on climate change?",
+      "type": "featured_snippet",
+      "snippet": "The sixteenth edition of the Emissions Gap Report finds that global warming projections over this century, based on full implementation of Nationally Determined Contributions (NDCs), are now 2.3-2.5°C, while those based on current policies are 2.8°C. This compares to 2.6-2.8°C and 3.1°C in last year's report.",
+      "title": "Emissions Gap Report 2025 | UNEP - UN Environment Programme",
+      "date": "Nov 4, 2025",
+      "link": "https://www.unep.org/resources/emissions-gap-report-2025#:~:text=The%20sixteenth%20edition%20of%20the,C%20in%20last%20year's%20report.",
+      "displayed_link": "https://www.unep.org › resources › emissions-gap-report...",
+      "source_logo": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/thZ1EZ8gHJNLNdMXlSx9NIefjdt8d77eQqUmkkoL8HI.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgcmVwb3J0IG9uIGNsaW1hdGUgY2hhbmdlPyIsImxrIjoiR2l0M2FHRjBJR2x6SUhSb1pTQnNZWFJsYzNRZ2NtVndiM0owSUc5dUlHTnNhVzFoZEdVZ1kyaGhibWRsIiwiYnMiOiJjNDJQdjBvRFFSREdzUjBRN0JLdW1pS0p4R2h6VlV4elJSQnNyV3dzbk95TnV3dHp1OGZlWEJiek1qNlpELUJiZVA0QlFVNWlPM3lfNzVzZlBNREZ2U05GMzZFNlJpSGxUckVtSll3QmpmaG11S0J4RkN4WDA3ZlRjbFVzODM4Qk9NRDFOdlpTSTJHbTFQaGc4WWFTT2lSamZNMUJTZVFaTlhsck9RMmhtcm5GcDhSOEdNWmVadVdtV1AtUV9FbWFyNzZqUER6QzVZaFo0alltSFhON25aUlh4V3JFN1M4RTdtQnhHek0ydlhFb01YeThrTDNJdC1KdUtQQjcyZ2xYNVhreGQyTkpfcFU4TzNrSCIsImlkIjoiZmNfTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTBfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBsYXRlc3QgcmVwb3J0IG9uIGNsaW1hdGUgY2hhbmdlPyIsImxrIjoiR2l0M2FHRjBJR2x6SUhSb1pTQnNZWFJsYzNRZ2NtVndiM0owSUc5dUlHTnNhVzFoZEdVZ1kyaGhibWRsIiwiYnMiOiJjNDJQdjBvRFFSREdzUjBRN0JLdW1pS0p4R2h6VlV4elJSQnNyV3dzbk95TnV3dHp1OGZlWEJiek1qNlpELUJiZVA0QlFVNWlPM3lfNzVzZlBNREZ2U05GMzZFNlJpSGxUckVtSll3QmpmaG11S0J4RkN4WDA3ZlRjbFVzODM4Qk9NRDFOdlpTSTJHbTFQaGc4WWFTT2lSamZNMUJTZVFaTlhsck9RMmhtcm5GcDhSOEdNWmVadVdtV1AtUV9FbWFyNzZqUER6QzVZaFo0alltSFhON25aUlh4V3JFN1M4RTdtQnhHek0ydlhFb01YeThrTDNJdC1KdUtQQjcyZ2xYNVhreGQyTkpfcFU4TzNrSCIsImlkIjoiZmNfTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTBfMSJ9"
+    },
+    {
+      "question": "How much longer will Earth be livable?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Earth will remain habitable for complex life for at least another 1.5 to 3 billion years, but the Sun's increasing luminosity will eventually cause oceans to evaporate and trigger a runaway greenhouse effect, making the planet uninhabitable long before the Sun engulfs it. Within the next billion years, the atmosphere will become a moist greenhouse, ending plate tectonics and the carbon cycle, leading to conditions more extreme than Venus, making life impossible, with the Sun likely absorbing Earth in about 7.5 billion years.",
+          "snippet_highlighted_words": [
+            "1.5 to 3 billion years"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Short-Term (Hundreds of Millions to a Few Billion Years):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "~1 Billion Years:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=~1+Billion+Years&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQxccNegUIkAEQAw",
+              "snippet": "Increased solar energy will trigger a \"moist greenhouse\" effect, leading to massive ocean evaporation, ending the carbon cycle and plate tectonics.",
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "title": "~1.75 to 3.25 Billion Years:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=~1.75+to+3.25+Billion+Years&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQxccNegUIlgEQAw",
+              "snippet": "Earth will move out of the habitable zone and into a \"hot zone,\" where temperatures become too high for liquid water and complex life to survive, leading to catastrophic extinction.",
+              "reference_indexes": [
+                5,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Long-Term (Billions of Years):"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "~2-3 Billion Years:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=~2-3+Billion+Years&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQxccNegUIkgEQAw",
+              "snippet": "Earth's magnetic field could decay as its core cools, stripping away the atmosphere faster.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "~4 Billion Years:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=~4+Billion+Years&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQxccNegUIkQEQAw",
+              "snippet": "A runaway greenhouse effect will create conditions much hotter than Venus, making the surface molten and completely sterile.",
+              "reference_indexes": [
+                2
+              ]
+            },
+            {
+              "title": "~7.5 Billion Years:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=~7.5+Billion+Years&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQxccNegUInQEQAw",
+              "snippet": "The Sun will expand into a red giant, likely engulfing and destroying Earth.",
+              "reference_indexes": [
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Current Climate Change Impact:",
+          "reference_indexes": [
+            0,
+            3,
+            7
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "While natural processes will eventually end habitability, current human-caused climate change is accelerating the process, making conditions difficult for humans much sooner by causing extreme temperatures, sea-level rise, and ecosystem collapse."
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAZEjXDbbASk4xKYMLWC1Vak2akWdxVz9YaTOIwKrLAEDh3UoFc5tzh-vX&s",
+      "references": [
+        {
+          "title": "Will the Earth be habitable in 2100? | Michigan Today",
+          "link": "https://michigantoday.umich.edu/2021/06/25/will-the-earth-be-habitable-in-2100/",
+          "snippet": "Jun 25, 2021",
+          "source": "Michigan Today",
+          "index": 0
+        },
+        {
+          "title": "What year will the Earth become uninhabitable? : r/climatechange",
+          "link": "https://www.reddit.com/r/climatechange/comments/u283ks/what_year_will_the_earth_become_uninhabitable/",
+          "snippet": "Apr 13, 2022",
+          "source": "RReddit · r/climatechange",
+          "index": 1
+        },
+        {
+          "title": "Future of Earth - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Future_of_Earth#:~:text=In%20about%20one%20billion%20years,beyond%20the%20planet's%20current%20orbit.",
+          "snippet": "In about one billion years, solar luminosity will be 10% higher, causing the atmosphere to become a \"moist greenhouse\", resulting ...",
+          "source": "Wikipedia",
+          "index": 2
+        },
+        {
+          "title": "For how much longer will the Earth remain habitable to humans with ...",
+          "link": "https://www.quora.com/For-how-much-longer-will-the-Earth-remain-habitable-to-humans-with-the-damage-of-climate-change",
+          "snippet": "Mar 25, 2021 — * Well, for starters, there is no factual answer for that. Anything ANYONE tells you about that is an opinion, and/or...",
+          "source": "Quora",
+          "index": 3
+        },
+        {
+          "title": "When will Earth become uninhabitable?",
+          "link": "https://www.sciencefocus.com/planet-earth/when-will-earth-become-uninhabitable#:~:text=Over%20the%20centuries%20there%20have,150%20million%20years%20from%20now.",
+          "snippet": "Over the centuries there have been many attempts to predict the death of our planet; fortunately, it's all nonsense. Robert Matthe...",
+          "source": "BBC Science Focus Magazine",
+          "index": 4
+        },
+        {
+          "title": "Researchers reveal Earth's habitable lifetime and investigate potential for alien life",
+          "link": "https://phys.org/news/2013-09-reveal-earth-habitable-lifetime-potential.html",
+          "snippet": "Sep 18, 2013 — According to astrobiologists at the University of East Anglia, Earth's habitable conditions will be possible for at le...",
+          "source": "Phys.org",
+          "index": 5
+        },
+        {
+          "title": "Earth could remain habitable far longer than previously thought",
+          "link": "https://blogs.agu.org/geospace/2014/01/13/earth-could-remain-habitable-far-longer-than-previously-thought/#:~:text=But%2C%20some%20good%20news%2C%20indicated,by%20the%20CU%2DBoulder%20group.",
+          "snippet": "Jan 13, 2014 — But, some good news, indicated by a study published Jan. 10, is that habitable places could remain on Earth for much l...",
+          "source": "AGU Blogosphere",
+          "index": 6
+        },
+        {
+          "title": "Earth will not remain habitable for long, time to find another planet, says new research | Extremetech",
+          "link": "https://www.extremetech.com/extreme/166986-earth-will-not-remain-habitable-for-long-time-to-find-another-planet-says-new-research#:~:text=The%20research%20concluded%20that:%20*%20Our%20time,of%20the%20habitable%20phase%20for%20other%20exoplanets.",
+          "snippet": "Sep 20, 2013 — The research concluded that: * Our time on Earth is finite * Earth will become uninhabitable, first to humans and othe...",
+          "source": "extremetech.com",
+          "index": 7
+        },
+        {
+          "title": "Life on Earth has another good 1.75 billion years to go, study says",
+          "link": "https://www.nbcnews.com/sciencemain/life-earth-has-another-good-1-75-billion-years-go-4b11199461",
+          "snippet": "Sep 19, 2013 — However, astronomical forces will eventually render the planet uninhabitable. The study's researchers developed a mode...",
+          "source": "NBC News",
+          "index": 8
+        },
+        {
+          "title": "Scientists Estimate How Much Longer The Earth Can Support Life",
+          "link": "https://www.forbes.com/sites/alexknapp/2013/09/20/scientists-estimate-how-much-longer-the-earth-can-support-life/",
+          "snippet": "Sep 20, 2013 — According to a study published in the journal *Astrobiology*, the Earth will remain habitable for another 1.75 to 3.25...",
+          "source": "Forbes",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBsb25nZXIgd2lsbCBFYXJ0aCBiZSBsaXZhYmxlPyIsImxrIjoiR2lWb2IzY2diWFZqYUNCc2IyNW5aWElnZDJsc2JDQmxZWEowYUNCaVpTQnNhWFpoWW14bCIsImJzIjoiYzQyUHYwb0RRUkRHc1IwUTdCS3VtaUtKeEdoelZVeHpSUkJzcld3c25PeU51d3R6dThmZVhCYnpNajZaRC1CYmVQNEJRVTVpTzN5Xzc1c2ZQTURGdlNORjM2RTZSaUhsVHJFbUpZd0JqZmhtdUtCeEZDeFgwN2ZUY2xVczgzOEJPTUQxTnZaU0kyR20xUGhnOFlhU09pUmpmTTFCU2VRWk5YbHJPUTJobXJuRnA4UjhHTVplWnVXbVdQLVFfRW1hcjc2alBEekM1WWhaNGpZbUhYTjduWlJYeFdyRTdTOEU3bUJ4R3pNMnZYRW9NWHk4a0wzSXQtSnVLUEI3MmdsWDVYa3hkMk5KX3BVOE8za0giLCJpZCI6ImZjX010V01hWUxxS1oydnF0c1B5Tl9NcVEwXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1JrRXRVaTAwTkVSdmNqUlhVbmx2Um1wVFVFeG9jMHMxY2kxZlF6VXpMVGcxTVVZNFEybHpNMHg2WW1SNlh6QkljbUZQVkZwRGFXOXRabDl3U1RkdGVGZ3ROemQxYmt0R01Vc3laemwyTmpWU1drVjRaWGhaVjNwaFp4SVhUWFJYVFdGWlRIRkxXakoyY1hSelVIbE9YMDF4VVRBYUlrRktTMHhHYlV0alVFOTNPRmN4UkhkUE1EWkxjMEU0VjI1ZlMzbzNkSE0zUTBFIiwiZmN2IjoiMyIsImVpIjoiTXRXTWFZTHFLWjJ2cXRzUHlOX01xUTAiLCJxYyI6IkNocHNZWFJsYzNRZ1kyeHBiV0YwWlNCamFHRnVaMlVnYm1WM2N4QUFPQUY5SXhZMVB3IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBsb25nZXIgd2lsbCBFYXJ0aCBiZSBsaXZhYmxlPyIsImxrIjoiR2lWb2IzY2diWFZqYUNCc2IyNW5aWElnZDJsc2JDQmxZWEowYUNCaVpTQnNhWFpoWW14bCIsImJzIjoiYzQyUHYwb0RRUkRHc1IwUTdCS3VtaUtKeEdoelZVeHpSUkJzcld3c25PeU51d3R6dThmZVhCYnpNajZaRC1CYmVQNEJRVTVpTzN5Xzc1c2ZQTURGdlNORjM2RTZSaUhsVHJFbUpZd0JqZmhtdUtCeEZDeFgwN2ZUY2xVczgzOEJPTUQxTnZaU0kyR20xUGhnOFlhU09pUmpmTTFCU2VRWk5YbHJPUTJobXJuRnA4UjhHTVplWnVXbVdQLVFfRW1hcjc2alBEekM1WWhaNGpZbUhYTjduWlJYeFdyRTdTOEU3bUJ4R3pNMnZYRW9NWHk4a0wzSXQtSnVLUEI3MmdsWDVYa3hkMk5KX3BVOE8za0giLCJpZCI6ImZjX010V01hWUxxS1oydnF0c1B5Tl9NcVEwXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "As of February 2026, the Trump administration is initiating a massive rollback of U.S. environmental regulations, including repealing the 2009 EPA \"endangerment finding\" that enables federal climate rules, and withdrawing from international climate agreements. Globally, 2025 was among the top three warmest years on record, with continued ocean heating and ice loss.",
+        "reference_indexes": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "This video explains the consequences of the US withdrawing from the Paris Agreement:04:49DW NewsYouTube • Jan 27, 2026",
+        "snippet_links": [
+          {
+            "text": "DW NewsYouTube • Jan 27, 2026",
+            "link": "https://www.youtube.com/watch?v=sH5-cEc91n8"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Climate Developments (February 2026)"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "U.S. Deregulation: The EPA is moving to repeal the legal basis for greenhouse gas regulations, a move expected to impact vehicle emissions standards and fossil fuel restrictions."
+          },
+          {
+            "snippet": "International Climate Policy: The U.S. is withdrawing from the UN climate convention, becoming the only nation to refuse to participate in international talks."
+          },
+          {
+            "snippet": "Extreme Heat Records: The World Meteorological Organization reports that 2025 ranked as the second or third warmest year on record, following 2024, continuing a trend of rising greenhouse gas concentrations.",
+            "snippet_links": [
+              {
+                "text": "The World Meteorological Organization",
+                "link": "https://www.un.org/en/climatechange/reports"
+              }
+            ]
+          },
+          {
+            "snippet": "Regional Impacts: The Arab region is heating at twice the global average, with 2024 experiencing unprecedented heat and water scarcity, reports UN News."
+          },
+          {
+            "snippet": "Scientific Research: Researchers are actively studying the accelerating collapse of the Thwaites Glacier in Antarctica, which poses significant sea-level rise risks, notes The New York Times.",
+            "snippet_links": [
+              {
+                "text": "The New York Times",
+                "link": "https://www.nytimes.com/section/climate"
+              }
+            ]
+          },
+          {
+            "snippet": "Renewable Energy: Despite political shifts, BBC News reports record, or near-record, auctions for renewable energy in certain regions."
+          }
+        ],
+        "reference_indexes": [
+          2,
+          3,
+          0,
+          6,
+          5,
+          4
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "This video discusses global temperatures and the impact of the climate crisis:03:13BBC NewsYouTube • Jan 14, 2026",
+        "snippet_links": [
+          {
+            "text": "BBC NewsYouTube • Jan 14, 2026",
+            "link": "https://www.youtube.com/watch?v=TlU6rNFFO6s"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "These developments signal a shift in international climate action, with major U.S. policy reversals.",
+        "reference_indexes": [
+          1,
+          7,
+          8
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "Climate Reports - the United Nations",
+        "link": "https://www.un.org/en/climatechange/reports#:~:text=2025%20is%20set%20to%20be%20either%20the,glaciers%20continue%20to%20retreat%2C%20the%20report%20found.",
+        "snippet": "2025 is set to be either the second or third warmest year on record, according to the latest WMO report released ahead of the UN C...",
+        "source": "Welcome to the United Nations",
+        "index": 0
+      },
+      {
+        "title": "Trump set to gut U.S. climate change policy and environmental regulations, White House official says",
+        "link": "https://www.pbs.org/newshour/politics/trump-set-to-gut-u-s-climate-change-policy-and-environmental-regulations-white-house-official-says",
+        "snippet": "Related * Olympic town warms as climate change puts Winter Games on thin ice. By Jennifer McDermott, Associated Press. * UN says w...",
+        "source": "PBS",
+        "index": 1
+      },
+      {
+        "title": "EPA to repeal landmark finding that climate change endangers the public",
+        "link": "https://thehill.com/policy/energy-environment/5731186-trump-epa-climate-change-endangerment-finding/",
+        "snippet": "by Rachel Frazin - 02/10/26 9:55 AM ET. by Rachel Frazin - 02/10/26 9:55 AM ET. NOW PLAYING. The Trump administration plans to rep...",
+        "source": "The Hill",
+        "index": 2
+      },
+      {
+        "title": "Trump EPA to take its biggest swing yet against climate change rules",
+        "link": "https://www.eenews.net/articles/trump-epa-to-take-its-biggest-swing-yet-against-climate-change-rules/",
+        "snippet": "And in his first term, Trump pulled the U.S. out of the Paris climate agreement. This time, he went further, withdrawing completel...",
+        "source": "E&E News by POLITICO",
+        "index": 3
+      },
+      {
+        "title": "Climate - BBC News",
+        "link": "https://www.bbc.com/news/topics/cmj34zmwm1zt#:~:text=More%20solar%20farms%20on%20the%20way%20after,but%20could%20face%20opposition%20from%20local%20communities.",
+        "snippet": "More solar farms on the way after record renewables auction. The results have been welcomed by climate and clean energy groups but...",
+        "source": "BBC",
+        "index": 4
+      },
+      {
+        "title": "Climate and Environment - The New York Times",
+        "link": "https://www.nytimes.com/section/climate",
+        "snippet": "A team hopes to place instruments in the waters beneath the colossal Thwaites Glacier, with the help of a drill that uses hot wate...",
+        "source": "The New York Times",
+        "index": 5
+      },
+      {
+        "title": "Climate Change - UN News",
+        "link": "https://news.un.org/en/focus-topic/climate-change#:~:text=Arab%20region%20pushed%20to%20limits%20by%20climate%20extremes%20as%202024%20smashes%20heat%20records.&text=The%20Arab%20region%20is%20heating%20at%20nearly,some%20of%20the%20world's%20most%20vulnerable%20communities.",
+        "snippet": "Arab region pushed to limits by climate extremes as 2024 smashes heat records. ... The Arab region is heating at nearly twice the ...",
+        "source": "UN News",
+        "index": 6
+      },
+      {
+        "title": "News & Features | NOAA Climate.gov",
+        "link": "https://www.climate.gov/news-features",
+        "snippet": "How spring plant milestones are shifting in response to changing climate. Event Tracker June 25, 2025. Across much of the United S...",
+        "source": "NOAA (.gov)",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLFS6X-FKQ6muimavF0ww172h_aS5aVWS5N7QlteMfAz89YM6",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.climate.gov&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 7
+      },
+      {
+        "title": "Updates",
+        "link": "https://ispd.org.cy/green-transition-updates/#:~:text=These%20actions%20signal%20a%20significant%20shift%20in,impacting%20global%20efforts%20to%20combat%20climate%20change.",
+        "snippet": "These actions signal a significant shift in U.S. energy policy, moving the country away from renewable energy sources and potentia...",
+        "source": "ispd.org.cy",
+        "thumbnail": "https://ispd.org.cy/green-transition-updates/",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://ispd.org.cy&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "index": 8
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Climate crisis",
+      "link": "https://www.theguardian.com/environment/climate-crisis",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.theguardian.com/environment/climate-crisis&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECB0QAQ",
+      "displayed_link": "https://www.theguardian.com › environment › climate-...",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI47WYOrlm57j9SkzTkT59DMY.png",
+      "snippet": "Latest Climate crisis news, comment and analysis from the Guardian, the world's leading liberal voice.",
+      "snippet_highlighted_words": [
+        "Latest Climate crisis news, comment and analysis"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Latest Climate crisis news, comment and analysis from the Guardian, the world's leading liberal voice.",
+          "source_info_link": "https://www.theguardian.com/environment/climate-crisis",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI43icLz2MN0Ql4mKoiiKbFxlFbNh0txObWE3UqGVJtisf.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.theguardian.com/environment/climate-crisis&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.theguardian.com%2Fenvironment%2Fclimate-crisis",
+      "source": "The Guardian"
+    },
+    {
+      "position": 2,
+      "title": "Climate Change",
+      "link": "https://science.nasa.gov/climate-change/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://science.nasa.gov/climate-change/&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECB4QAQ",
+      "displayed_link": "https://science.nasa.gov › climate-change",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4-dgYaCI_duzopuDEpqbAsE.png",
+      "snippet": "There is unequivocal evidence that Earth is warming at an unprecedented rate. Human activity is the principal cause. Earth-orbiting satellites and new ...",
+      "snippet_highlighted_words": [
+        "Earth is warming at an unprecedented rate"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "There is unequivocal evidence that Earth is warming at an unprecedented rate. Human activity is the principal cause. Earth-orbiting satellites and new ...",
+          "source_info_link": "https://science.nasa.gov/climate-change/",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI40Fz16RpcPvNaR_YIxGqi-DhlEsDUSeKLhHtpaYHuE7W.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://science.nasa.gov/climate-change/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fscience.nasa.gov%2Fclimate-change%2F",
+      "source": "NASA (.gov)"
+    },
+    {
+      "position": 3,
+      "title": "Climate Reports - United Nations",
+      "link": "https://www.un.org/en/climatechange/reports",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.un.org/en/climatechange/reports&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECDsQAQ",
+      "displayed_link": "https://www.un.org › climatechange › reports",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI43e0evuioJDoaQ2kAh9difo.png",
+      "snippet": "2025 is set to be either the second or third warmest year on record, according to the latest WMO report released ahead of the UN Climate Conference COP30.",
+      "snippet_highlighted_words": [
+        "2025 is set to be either the second or third warmest year on record"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "2025 is set to be either the second or third warmest year on record, according to the latest WMO report released ahead of the UN Climate Conference COP30.",
+          "source_info_link": "https://www.un.org/en/climatechange/reports",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4x6KrN1ZTc44JtM5B-UrCQ9lbDQfZs1cTqrKXySMEgaX.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.un.org/en/climatechange/reports&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.un.org%2Fen%2Fclimatechange%2Freports",
+      "source": "Welcome to the United Nations"
+    },
+    {
+      "position": 4,
+      "title": "Inside Climate News",
+      "link": "https://insideclimatenews.org/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://insideclimatenews.org/&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECDkQAQ",
+      "displayed_link": "https://insideclimatenews.org",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI470n6OCKYeGiXUxwcwRUCGM.png",
+      "snippet": "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities. Get Justice & Health.",
+      "snippet_highlighted_words": [
+        "wors"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities. Get Justice & Health.",
+          "source_info_link": "https://insideclimatenews.org/",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4xxuPMm7rAvSO9zFKa4grrvejs5flPZ-qvdWjvNCwlq4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://insideclimatenews.org/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Finsideclimatenews.org%2F",
+      "source": "Inside Climate News"
+    },
+    {
+      "position": 5,
+      "title": "Climate change",
+      "link": "https://www.cnn.com/climate",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnn.com/climate&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECEkQAQ",
+      "displayed_link": "https://www.cnn.com › climate",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI40kF66OPABpFXwMXKpKu2Bg.png",
+      "snippet": "Follow CNN's news coverage of climate change, global warming, greenhouse gases, carbon emissions and environmental impact to sea level, extreme weather and ...",
+      "snippet_highlighted_words": [
+        "climate change"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Follow CNN's news coverage of climate change, global warming, greenhouse gases, carbon emissions and environmental impact to sea level, extreme weather and ...",
+          "source_info_link": "https://www.cnn.com/climate",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI44RTf4d6H8DBLS_NgopX6Yd-mPZ64idhpGtwQU5MEpqn.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnn.com/climate&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnn.com%2Fclimate",
+      "source": "CNN"
+    },
+    {
+      "position": 6,
+      "title": "Climate and Environment",
+      "link": "https://www.nytimes.com/section/climate",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nytimes.com/section/climate&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECDoQAQ",
+      "displayed_link": "https://www.nytimes.com › section › climate",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4-CTDnooI1kooGaebSPn9e4.png",
+      "snippet": "Climate 'Superfund' Bills Spread Nationwide, Despite Legal Battles. The laws aim to force oil companies to help pay for damage from global warming. Industry is ...",
+      "snippet_highlighted_words": [
+        "Climate 'Superfund' Bills Spread Nationwide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Climate 'Superfund' Bills Spread Nationwide, Despite Legal Battles. The laws aim to force oil companies to help pay for damage from global warming. Industry is ...",
+          "source_info_link": "https://www.nytimes.com/section/climate",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI41pd_qD48nKtw_5BvJOwqkf6UYIPfDwFi5f4c-BMjvte.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nytimes.com/section/climate&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nytimes.com%2Fsection%2Fclimate",
+      "source": "The New York Times"
+    },
+    {
+      "position": 7,
+      "title": "Climate change - Latest research and news",
+      "link": "https://www.nature.com/subjects/climate-change",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nature.com/subjects/climate-change&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECDgQAQ",
+      "displayed_link": "https://www.nature.com › subjects",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4zL1MAGQD2fUY_fzdczlA2I.png",
+      "snippet": "Recent record events are unprecedented and projected to increase sharply under high greenhouse gas emissions.",
+      "snippet_highlighted_words": [
+        "Recent record events are unprecedented"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Recent record events are unprecedented and projected to increase sharply under high greenhouse gas emissions.",
+          "source_info_link": "https://www.nature.com/subjects/climate-change",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4zPx3zK67m8exQFX2J5tfKBmgBxXJrIrBZTOuXn7trEK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nature.com/subjects/climate-change&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nature.com%2Fsubjects%2Fclimate-change",
+      "source": "Nature"
+    },
+    {
+      "position": 8,
+      "title": "Climate Change",
+      "link": "https://earth.org/climate-change/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://earth.org/climate-change/&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQFnoECEAQAQ",
+      "displayed_link": "https://earth.org › climate-change",
+      "favicon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4-dZMGZNHyC_I-9adHofx8o.png",
+      "snippet": "Stay updated with the latest news and insights into climate change and how the climate crisis is impacting human and economic livelihood.",
+      "snippet_highlighted_words": [
+        "Stay updated with the latest news and insights into climate change"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Stay updated with the latest news and insights into climate change and how the climate crisis is impacting human and economic livelihood.",
+          "source_info_link": "https://earth.org/climate-change/",
+          "icon": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/LVIj09awVvnGixRyStwI4yZPKIrTqm6UXJ6ssIMgEfd2VBrRcSDJtazLRaMNG04O.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://earth.org/climate-change/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fearth.org%2Fclimate-change%2F",
+      "source": "Earth.Org"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "As the Trump EPA Prepares to Revoke Key Legal Finding on Climate Change, What Happens Next?",
+      "link": "https://insideclimatenews.org/news/11022026/as-the-trump-epa-prepares-to-revoke-key-legal-finding-on-climate-change-what-happens-next/",
+      "source": "Inside Climate News",
+      "source_logo": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/VLP6grk_qOH-BqTRgRrbO_IsURxQQKfYva3ZH9xmZDw.png",
+      "date": "5 hours ago"
+    },
+    {
+      "title": "Trump set to gut U.S. climate change policy and environmental regulations, White House official says",
+      "link": "https://www.pbs.org/newshour/politics/trump-set-to-gut-u-s-climate-change-policy-and-environmental-regulations-white-house-official-says",
+      "source": "PBS",
+      "source_logo": "https://serpapi.com/searches/698cd532277143dd197afcf3/images/I2w7YQ8AHj6w3kXf0LBqui7MNjP3JVB8DghXSB99EB8.png",
+      "date": "1 day ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+climate+change+news&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQt8YBKAJ6BAhKEAU",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&tbm=nws",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Latest climate change news today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+climate+change+news+today&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news+today"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest climate change news 2023",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+climate+change+news+2023&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news+2023"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest news about climate change in the world",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+news+about+climate+change+in+the+world&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+climate+change+in+the+world"
+    },
+    {
+      "block_position": 1,
+      "query": "Climate change news this week",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Climate+change+news+this+week&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Climate+change+news+this+week"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest climate change news cnn",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+climate+change+news+cnn&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news+cnn"
+    },
+    {
+      "block_position": 1,
+      "query": "Climate change News BBC",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Climate+change+News+BBC&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Climate+change+News+BBC"
+    },
+    {
+      "block_position": 1,
+      "query": "Climate change articles for students",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Climate+change+articles+for+students&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Climate+change+articles+for+students"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest news about climate change in the Philippines",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Latest+news+about+climate+change+in+the+Philippines&sa=X&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+news+about+climate+change+in+the+Philippines"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=10&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8NMDegQIUxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=10&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAE",
+      "3": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=20&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAG",
+      "4": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=30&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAI",
+      "5": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=40&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAK",
+      "6": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=50&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAM",
+      "7": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=60&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAO",
+      "8": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=70&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAQ",
+      "9": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=80&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAS",
+      "10": "https://www.google.com/search?q=Latest+climate+change+news&sca_esv=5b6dfac1f9c325dc&ei=MtWMaYLqKZ2vqtsPyN_MqQ0&start=90&sa=N&sstk=Af77f_d-wMb68njMCzAfupf470zow_DZv2IxxEDNyYZsS8rG48dmHCArMtEzji9Jq7lIzyF6wkr7aPEdVmxZEhKwFU9VCeG0hNrLIQ&ved=2ahUKEwiCy5KBk9KSAxWdl2oFHcgvM9UQ8tMDegQIUxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Latest+climate+change+news&start=90"
+    }
+  }
+}

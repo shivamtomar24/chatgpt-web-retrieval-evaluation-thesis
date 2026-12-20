@@ -1,0 +1,428 @@
+{
+  "search_metadata": {
+    "id": "698d08a00e4be04b18da38fd",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/OxZtoogG27taFlI7RvawfQ/698d08a00e4be04b18da38fd.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/OxZtoogG27taFlI7RvawfQ/698d08a00e4be04b18da38fd.json_with_pixel_position",
+    "created_at": "2026-02-11 22:54:24 UTC",
+    "processed_at": "2026-02-11 22:54:24 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms%3F&oq=What+is+artificial+intelligence+in+simple+terms%3F&num=5&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/OxZtoogG27taFlI7RvawfQ/698d08a00e4be04b18da38fd.html",
+    "total_time_taken": 0.89
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is artificial intelligence in simple terms?",
+    "google_domain": "google.com",
+    "num": "5",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is artificial intelligence in simple terms?",
+    "total_results": 425000000,
+    "time_taken_displayed": 0.31,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What Is Artificial Intelligence (AI)?",
+      "link": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/artificial-intelligence&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQFnoECBkQAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › artificial-intellig...",
+      "favicon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfe8Vb_bfOhrvWLnqK55thR0U.png",
+      "snippet": "Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, ...",
+      "snippet_highlighted_words": [
+        "technology that enables computers and machines to simulate human learning"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is AI?",
+            "link": "https://www.ibm.com/think/topics/artificial-intelligence#What+is+AI%3F%C2%A0"
+          },
+          {
+            "title": "Machine learning",
+            "link": "https://www.ibm.com/think/topics/artificial-intelligence#Machine+learning"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, ...",
+          "source_info_link": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "icon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfewmy8KMohV0hdFpKrqsht1kTpfq2OjYJsXlQOKXgv7Ag.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/artificial-intelligence&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Fartificial-intelligence",
+      "source": "IBM"
+    },
+    {
+      "position": 2,
+      "title": "What is Artificial Intelligence (AI)?",
+      "link": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cloud.google.com/learn/what-is-artificial-intelligence&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQFnoECBgQAQ",
+      "displayed_link": "https://cloud.google.com › learn › what-is-artificial-intell...",
+      "favicon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfe_NOZie6yi740bY7A0KSO58.png",
+      "snippet": "Artificial intelligence (AI) is a set of technologies that empowers computers to learn, reason, and perform a variety of advanced tasks in ways that used to ...",
+      "snippet_highlighted_words": [
+        "Artificial intelligence (AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Artificial intelligence (AI) is a set of technologies that empowers computers to learn, reason, and perform a variety of advanced tasks in ways that used to ...",
+          "source_info_link": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+          "icon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfeyEbRr2KX9M1lU8hfiY5iEW6_9s3uJ3poldFFVnu6zpU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cloud.google.com/learn/what-is-artificial-intelligence&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcloud.google.com%2Flearn%2Fwhat-is-artificial-intelligence",
+      "source": "Google Cloud"
+    },
+    {
+      "position": 3,
+      "title": "Artificial Intelligence, Explained",
+      "link": "https://www.heinz.cmu.edu/media/2023/July/artificial-intelligence-explained",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.heinz.cmu.edu/media/2023/July/artificial-intelligence-explained&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQFnoECBYQAQ",
+      "displayed_link": "https://www.heinz.cmu.edu › media › July › artificial-int...",
+      "favicon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfe_2qSiWMpybFmrIkDaQPjZE.png",
+      "snippet": "AI refers to the ability of machines and computers to perform tasks that would normally require human intelligence. These tasks include things like recognizing ...",
+      "snippet_highlighted_words": [
+        "AI refers to the ability of machines and computers to perform tasks"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Some Basic History And...",
+            "link": "https://www.heinz.cmu.edu/media/2023/July/artificial-intelligence-explained#:~:text=Some%20Basic%20History%20and%20Definitions%E2%80%A6%20What%20AI%20Is"
+          },
+          {
+            "title": "Common Terms",
+            "link": "https://www.heinz.cmu.edu/media/2023/July/artificial-intelligence-explained#:~:text=Common%20Terms"
+          },
+          {
+            "title": "How Generative Ai Works",
+            "link": "https://www.heinz.cmu.edu/media/2023/July/artificial-intelligence-explained#:~:text=How%20Generative%20AI%20Works"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "AI refers to the ability of machines and computers to perform tasks that would normally require human intelligence. These tasks include things like recognizing ...",
+          "source_info_link": "https://www.heinz.cmu.edu/media/2023/July/artificial-intelligence-explained",
+          "icon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfewOwTHGDQuJcIraLuK2YurV6DjQoYiBR0xv_1GuOZ-eF.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.heinz.cmu.edu/media/2023/July/artificial-intelligence-explained&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.heinz.cmu.edu%2Fmedia%2F2023%2FJuly%2Fartificial-intelligence-explained",
+      "source": "Carnegie Mellon University's Heinz College"
+    },
+    {
+      "position": 4,
+      "title": "What Is Artificial Intelligence? Definition, Uses, and Types",
+      "link": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.coursera.org/articles/what-is-artificial-intelligence&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQFnoECBcQAQ",
+      "displayed_link": "https://www.coursera.org › articles › what-is-artificial-in...",
+      "favicon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfewhv21AJ51vU8EPCa0rkHfM.png",
+      "date": "Sep 30, 2025",
+      "snippet": "Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only humans could do, such as ...",
+      "snippet_highlighted_words": [
+        "computer systems capable of performing complex tasks"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What Does Ai Stand For?",
+            "link": "https://www.coursera.org/articles/what-is-artificial-intelligence#:~:text=What%20does%20AI%20stand%20for%3F,-AI%20stands%20for%20%60%60artificial"
+          },
+          {
+            "title": "Ai In The Workforce",
+            "link": "https://www.coursera.org/articles/what-is-artificial-intelligence#:~:text=AI%20in%20the%20workforce"
+          },
+          {
+            "title": "Kinds Of Ai",
+            "link": "https://www.coursera.org/articles/what-is-artificial-intelligence#:~:text=Kinds%20of%20AI"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only humans could do, such as ...",
+          "source_info_link": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+          "icon": "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/Nh-i_SsDsMH_O83A1uQfe_GbHS04U5a-mqUJDkawwvfs5fCL622Pal41tK-NhX3M.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.coursera.org/articles/what-is-artificial-intelligence&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.coursera.org%2Farticles%2Fwhat-is-artificial-intelligence",
+      "source": "Coursera"
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "Trakin Tech",
+      "author_description": "Indian tech YouTube channel",
+      "source": "YouTube",
+      "duration": "13:32",
+      "extensions": [
+        "130K+ views "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/eT1o1kDZKOh9i1FdctbUoiEzAKT5I5vq9Vse3BQo6hg.jpeg"
+      ],
+      "title": "What Is AI? Here’s How It Actually Works ⚡️ #TrakinExplains | Ep.01",
+      "link": "https://www.youtube.com/watch?v=cK3GW6Cht6E",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Andrew Bolis",
+      "author_description": "AI strategist",
+      "source": "LinkedIn",
+      "thumbnails": [
+        "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/5KzbqmkyEX1mfzU1_Qdda5h8IJACb8uUeivLG1RsOUs.jpeg"
+      ],
+      "title": "All the AI buzzwords can be confusing. Here are simple definitions to understand AI. [ save 🔖 this post for later ] Here are 28 AI terms even a kid can understand. 1. Artificial Intelligence – A computer brain that helps and learns. 2. Machine Learning – AI learns b",
+      "link": "https://www.linkedin.com/posts/andrewbolis_all-the-ai-buzzwords-can-be-confusing-activity-7412463278943088640-4pEm",
+      "date": "1 month ago"
+    },
+    {
+      "author": "learningatcisco",
+      "source": "Facebook",
+      "duration": "1:16",
+      "extensions": [
+        "60+ reactions "
+      ],
+      "thumbnails": [
+        "https://serpapi.com/searches/698d08a00e4be04b18da38fd/images/PI-UPL0QLLihNFK502z6sZrI7gfIMtuwYfMKQRfiMpg.jpeg"
+      ],
+      "title": "Learn with Cisco. . ✨ AI isn't magic—it's a set of systems designed to learn, reason, and recognize patterns. Understanding what AI can (and can't) do helps you navigate the technology shaping our world. From machine learning to deep learning, get a clear br",
+      "link": "https://www.facebook.com/learningatcisco/videos/%EF%B8%8F-12-days-of-learning-what-is-ai-%EF%B8%8F/870279348942454/",
+      "date": "1 month ago"
+    },
+    {
+      "author": "StatQuest with Josh Starmer",
+      "author_description": "Statistics & machine learning videos",
+      "source": "YouTube",
+      "duration": "22:51",
+      "extensions": [
+        "15.7K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/q-BiW5srMFQ/hqdefault.jpg"
+      ],
+      "title": "How AI works in Super Simple Terms!!!",
+      "link": "https://www.youtube.com/watch?v=q-BiW5srMFQ",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQ5CGAeF1udkj22C75g44ZqSyZ3NBMlIrUq_Q"
+    },
+    {
+      "author": "Learn with Cisco",
+      "author_description": "Official Cisco YouTube channel",
+      "source": "YouTube",
+      "duration": "5:14",
+      "extensions": [
+        "1.4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/aHlilW9iIeA/hqdefault.jpg"
+      ],
+      "title": "What Is AI? Key Concepts, Capabilities, and Limitations Explained",
+      "link": "https://www.youtube.com/watch?v=aHlilW9iIeA",
+      "date": "1 month ago"
+    },
+    {
+      "author": "r/artificial",
+      "source": "Reddit",
+      "extensions": [
+        "30+ comments "
+      ],
+      "title": "What is AI by definition ?",
+      "snippet": "Popular comment · Same. AI is the whole big field. Including more specialized fields like Machine Learning, Deep Learning and Generative AI (and what ever else is out there).",
+      "link": "https://www.reddit.com/r/artificial/comments/1pj1hlj/what_is_ai_by_definition/",
+      "date": "Dec 10, 2025"
+    },
+    {
+      "author": "Gajanan Rajput",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP5JwKgAx-QOPTybuKPIiM5DVgyjA0dh_i_v-iCFoDSAdwyEIZUIIaa2Sd0g&usqp=CAI&s"
+      ],
+      "title": "What Is AI, Really?. Understand what AI actually is, how it… | by Gajanan Rajput💚 | Dec, 2025",
+      "link": "https://medium.com/@rajputgajanan50/what-is-ai-really-bbfcbc18f93c",
+      "date": "1 month ago"
+    },
+    {
+      "author": "Bill Whittle",
+      "author_description": "American political commentator",
+      "source": "YouTube",
+      "duration": "14:16",
+      "extensions": [
+        "6K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/yDt_OJ1jSiA/hqdefault.jpg"
+      ],
+      "title": "Artificial ‘Intelligence’?",
+      "link": "https://www.youtube.com/watch?v=yDt_OJ1jSiA",
+      "date": "5 days ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQu2LACnfQUWo_1XFN38Gx9vdPWdcnR0ITD4g"
+    },
+    {
+      "author": "Internet of Bugs",
+      "author_description": "Software professional & AI enthusiast",
+      "source": "YouTube",
+      "duration": "10:06",
+      "extensions": [
+        "45.4K+ views "
+      ],
+      "thumbnails": [
+        "https://img.youtube.com/vi/F5ajyr5VzS0/hqdefault.jpg"
+      ],
+      "title": "Definitions of AI and How Companies Use Them to Lie",
+      "link": "https://www.youtube.com/watch?v=F5ajyr5VzS0",
+      "date": "Nov 20, 2025",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTKlG9optElSTquxbPzJeRTVlBhjY6vRE5xbA"
+    },
+    {
+      "author": "Danmartell",
+      "author_description": "Entrepreneur & AI investor",
+      "source": "Facebook",
+      "duration": "0:53",
+      "extensions": [
+        "3.5K+ reactions "
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-hQZA8UmWKEyMyA9lz8i-Udp8hK96eyO5_iaSL-eZcqPZENTceM7SKFSmQA&usqp=CAI&s=10"
+      ],
+      "title": "Everything you need to know about AI is right here",
+      "link": "https://www.facebook.com/Danmartell/videos/everything-you-need-to-know-about-ai-is-right-here/1356952379405207/",
+      "date": "Nov 23, 2025"
+    },
+    {
+      "author": "CoSgn",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRnVFthhretS--ph9BCp9viqkyRYm8K9VqedHh9ncB5KIX4WWa0MpI5s9kfg&usqp=CAI&s"
+      ],
+      "title": "What Is AI? A Simple Guide to Artificial Intelligence in 2026 | by CoSgn | Feb, 2026",
+      "link": "https://medium.com/@cosgn/what-is-ai-a-simple-guide-to-artificial-intelligence-in-2026-8c257412ffa0",
+      "date": "10 hours ago"
+    },
+    {
+      "author": "Shankar Angadi",
+      "author_description": "AEM architect",
+      "source": "Medium",
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS77WwaFkZdFxTtANf2qduvtjBhAFJ01psQrC5UArWQ41-i79inUHXIYUZeKQ&usqp=CAI&s"
+      ],
+      "title": "Demystifying AI: 10 Core Concepts Every Beginner Should Grasp",
+      "link": "https://medium.com/@angadi.saa/demystifying-ai-10-core-concepts-every-beginner-should-grasp-1ef592c9bdf5",
+      "date": "Dec 3, 2025"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What is artificial intelligence with examples",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=What+is+artificial+intelligence+with+examples&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+with+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "Best definition of artificial intelligence",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Best+definition+of+artificial+intelligence&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Best+definition+of+artificial+intelligence"
+    },
+    {
+      "block_position": 1,
+      "query": "What is artificial intelligence in computer",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=What+is+artificial+intelligence+in+computer&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+computer"
+    },
+    {
+      "block_position": 1,
+      "query": "What is artificial intelligence in simple terms essay",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=What+is+artificial+intelligence+in+simple+terms+essay&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms+essay"
+    },
+    {
+      "block_position": 1,
+      "query": "Advantages of artificial intelligence",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Advantages+of+artificial+intelligence&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Advantages+of+artificial+intelligence"
+    },
+    {
+      "block_position": 1,
+      "query": "Uses of artificial intelligence",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Uses+of+artificial+intelligence&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Uses+of+artificial+intelligence"
+    },
+    {
+      "block_position": 1,
+      "query": "History of artificial intelligence",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=History+of+artificial+intelligence&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=History+of+artificial+intelligence"
+    },
+    {
+      "block_position": 1,
+      "query": "Applications of artificial intelligence",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Applications+of+artificial+intelligence&sa=X&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Applications+of+artificial+intelligence"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=5&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=5&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=10&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=15&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=20&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=25&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=30&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=35&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=40&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=What+is+artificial+intelligence+in+simple+terms?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=oQiNaciME-yyqtsP7sbUuAk&start=45&sa=N&sstk=Af77f_dXH1I4otiAkc5XAmYskm-GithdUU-AlrA1Dg3144aCuQ1czDr8n9vmY2CtZ97eBMua3bbcRbg3ivbdQ1GpL_XKnEs1ojYqgA&ved=2ahUKEwiI4b2HxNKSAxVsmWoFHW4jFZcQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=5",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=5",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=5",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=10",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=15",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=20",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=25",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=30",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=35",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=40",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+is+artificial+intelligence+in+simple+terms%3F&start=45"
+    }
+  }
+}

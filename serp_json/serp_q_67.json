@@ -1,0 +1,987 @@
+{
+  "search_metadata": {
+    "id": "698cd4aa19c5f68a2eb518f7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/h6kM8Uc5st1X0gdju7ZtDg/698cd4aa19c5f68a2eb518f7.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/h6kM8Uc5st1X0gdju7ZtDg/698cd4aa19c5f68a2eb518f7.json_with_pixel_position",
+    "created_at": "2026-02-11 19:12:42 UTC",
+    "processed_at": "2026-02-11 19:12:42 UTC",
+    "google_url": "https://www.google.com/search?q=What+is+AI+hallucination%3F&oq=What+is+AI+hallucination%3F&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/h6kM8Uc5st1X0gdju7ZtDg/698cd4aa19c5f68a2eb518f7.html",
+    "total_time_taken": 2.43
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What is AI hallucination?",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What is AI hallucination?",
+    "total_results": 44000000,
+    "time_taken_displayed": 0.5,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Hallucination - Simply Explained",
+      "link": "https://www.youtube.com/watch?v=xaEgbDa1KSI",
+      "thumbnail": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/IBiweeOVkgK4mtt7Q4WJ7DM1TJI8AyHJIaqyw9beNEI.jpeg",
+      "channel": "codebasics",
+      "platform": "YouTube"
+    },
+    {
+      "position": 2,
+      "title": "What Are AI Hallucinations and How Do They Work?",
+      "link": "https://www.youtube.com/watch?v=WowYXubbMtA",
+      "thumbnail": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/wdWUFoCDCneu4WumHQd_g3fAnTxxktvIpDI3FFDIpdQ.jpeg",
+      "channel": "TechRound",
+      "platform": "YouTube"
+    },
+    {
+      "position": 3,
+      "title": "Ai Hallucinations Explained in Non Nerd English",
+      "link": "https://www.youtube.com/watch?v=RUSbumBu7Ks",
+      "thumbnail": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/k-NUGY1eontQMO2hx-M8fvD0BM-8sEUbiTUKeM_BFeU.jpeg",
+      "channel": "Stefan Mischook",
+      "platform": "YouTube"
+    }
+  ],
+  "short_videos": [
+    {
+      "position": 1,
+      "title": "What Are AI Hallucinations and Why Should You Care?",
+      "source": "YouTube",
+      "profile_name": "Phil Araujo | Product Thinking for Real Businesses",
+      "extensions": [
+        "Phil Araujo | Product Thinking for Real Businesses"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/veUHTA49Av56Ba9zd6atnunBASiWQwNaEwZdJcsEm0A.png",
+      "duration": "0:58",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSzDXnmeLPko3Eua7SRIVjjTeMBajqimKmjTQ",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFffxiArhWsorAfjsHNslFVP5Gv0ehU51tCjr73n01PYbYBA&s",
+      "link": "https://www.youtube.com/shorts/4uU-Agg8KBc"
+    },
+    {
+      "position": 2,
+      "title": "AI Hallucinations explained in 60 Seconds!",
+      "source": "YouTube",
+      "profile_name": "itversity",
+      "extensions": [
+        "itversity"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/JgSqAFp0wkqs5rzKlT38QdmdqAvkH-CCcYbnl130_AM.png",
+      "duration": "1:27",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSxD8LmzAmNIJR3ZJEOJW_ofQFl6vOy1L8UXA",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkuCqpjG5_D4qqxvBb4Z6Xl8uxA_HKlz_egN8Hvh243rWQ7g&s",
+      "link": "https://www.youtube.com/shorts/hE2SQdpzjBc"
+    },
+    {
+      "position": 3,
+      "title": "AI Hallucinations Explained It's Not a Bug — It's Imagination!",
+      "source": "YouTube",
+      "profile_name": "Mark Graban",
+      "extensions": [
+        "Mark Graban"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/SLgnzRfMzH0l7oe3ZYZr9HtIKDQT5ia6_9QgpgCtn-E.png",
+      "duration": "0:57",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCkqak9Xc7MPpIp-7y5XWIGYN2gBFMz3-W0YCj3ZRTABJqN0axoVfO2vM&s",
+      "link": "https://www.youtube.com/shorts/6qKkiPdSbbo"
+    },
+    {
+      "position": 4,
+      "title": "Why AI hallucinates, according to Google DeepMind",
+      "source": "YouTube",
+      "profile_name": "CNBC International",
+      "extensions": [
+        "CNBC International"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/ubq2uNlaVGHAQPJIwVwl9Ct56k_dxl0-5gUlKnqFa0I.png",
+      "duration": "0:40",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSKnOIZOaHriLWV8eT0idpUNoUaPBF5_6T6YQ",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb-MLM18YB5VJDbZu2SPVjUJVoP09azicH2M7ZTv--7xt-Vw&s",
+      "link": "https://www.youtube.com/shorts/-RSU_n-DwBQ"
+    },
+    {
+      "position": 5,
+      "title": "The term \"Hallucination\" in AI is problematic!",
+      "source": "YouTube",
+      "profile_name": "endjin",
+      "extensions": [
+        "endjin"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/U3Z8ctyk7VfLTesVyb-sCnjPo3is3bn1plHVnvSZM8o.png",
+      "duration": "1:34",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTjJQGnzZAzYRSAW1MPGb-tsWcp4ucK9H_pKw",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS217MTnSkI-1Bx07HGY-kBKXt9v2wjaB66AMouy50E8xIwTvvTdslRpdQ&s",
+      "link": "https://www.youtube.com/shorts/M-97-SwBODo"
+    },
+    {
+      "position": 6,
+      "title": "AI Hallucinations - Explained Simply!",
+      "source": "YouTube",
+      "profile_name": "softwaretestingjournal",
+      "extensions": [
+        "softwaretestingjournal"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/8VrPCAit2njg_8p62us-hAeQUqSdHp-qSaMwbqjdGGU.png",
+      "duration": "0:49",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRmu8kR5Risfja4UJoHMOhTz1L90BX4nvJINw",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9bWCneFd0XduePns7kzFbGGTeU9k6s82pNhdVylRN0gqXQ2QFPjZNVOA&s",
+      "link": "https://www.youtube.com/shorts/CgYzcaFpb7o"
+    },
+    {
+      "position": 7,
+      "title": "Why AI Lies? AI Hallucinations Explained. #AI ...",
+      "source": "YouTube",
+      "profile_name": "OpenAPIHub",
+      "extensions": [
+        "OpenAPIHub"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/kfdEgSRMTXqXdWEkGr070B_ytvXLrAre0R1daKA4z5A.png",
+      "duration": "1:07",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJbNrJkKLTPEwZ5ArjDPEuKCKoYAEKBg-jCQ6vcslZjKEKAcFm4imblGM&s",
+      "link": "https://www.youtube.com/shorts/ZsNckH-N8PM"
+    },
+    {
+      "position": 8,
+      "title": "Understanding AI Hallucination and Its Impact on Enterprises",
+      "source": "YouTube",
+      "profile_name": "GPTfy",
+      "extensions": [
+        "GPTfy"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/UBswzZIMlVLe9ivbtaVIpsqeb9sbpcfxSWNRITjZuuI.png",
+      "duration": "0:55",
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcS2ChHVYtidJ4Ly244oBhrl9-0uA9Bx75MAwg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_Xhn3FNTctpc0dJQ3tuFCzSiv4lxlQLsUuAMBaS8VgaBkeu3vFDa8gm8&s",
+      "link": "https://www.youtube.com/shorts/fletkuAHes4"
+    },
+    {
+      "position": 9,
+      "title": "Does It Matter That AI Hallucinates?",
+      "source": "YouTube",
+      "profile_name": "theMITmonk",
+      "extensions": [
+        "theMITmonk"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/c3Vyp_w9dam2GtFXPZ12_ODIFlIJ34-Fo7r9ajl020M.png",
+      "duration": "0:58",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8kcMOrCP3-VX-bUCK6GgNGXSIjzcwCJPCdZeXp6LRI59f1g2-wsf6_yc&s",
+      "link": "https://www.youtube.com/shorts/r6svg4ruf8M"
+    },
+    {
+      "position": 10,
+      "title": "What if AI gets brain-rotted just like humans? Researchers fed ... by John Lee on Instagram. Play on Instagram. 0:55",
+      "source": "Instagram",
+      "profile_name": "John Lee",
+      "extensions": [
+        "John Lee"
+      ],
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/rCJkpgsT0VMn6-270D0_MQE82QsIe5-hNXTiD9p3yDA.png",
+      "duration": "0:55",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVT0YolDNwUSOmLxKfd0BaBR2Zkyxx9pnDF4iE39spMYvOR3eMQV8EXOU&s",
+      "link": "https://www.instagram.com/reel/DUWKU35iORb/"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is an example of hallucination in ChatGPT?",
+      "type": "featured_snippet",
+      "snippet": "While ChatGPT can hallucinate all on its own, you can also make it happen by asking it a question based on false information. For example, I asked it to tell me who was the sole survivor of Titanic, despite knowing that over 700 people actually survived the catastrophe.",
+      "title": "Hallucinations of ChatGPT-4 | Flying Bisons",
+      "date": "Jun 15, 2023",
+      "link": "https://flyingbisons.com/blog/hallucinations-of-chatgpt-4-even-the-most-powerful-tool-has-a-weakness#:~:text=While%20ChatGPT%20can%20hallucinate%20all,people%20actually%20survived%20the%20catastrophe.",
+      "displayed_link": "https://flyingbisons.com › blog › hallucinations-of-chatg...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREmf3TEtgOqlUb0LqFcYMTldbhwFhjKFybMOT1pz4B&s",
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/V03qzs2h6eA5YenBkd6me6Oc93boFju2pJgfacPbDuc.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgaGFsbHVjaW5hdGlvbiBpbiBDaGF0R1BUPyIsImxrIjoiR2lObGVHRnRjR3hsSUc5bUlHaGhiR3gxWTJsdVlYUnBiMjRnYVc0Z1kyaGhkR2R3ZEEiLCJicyI6ImMtT0s1dElQejBnc1VjZ3NWa2pNVTBpdFNNd3R5RWxWeUU5VHlFak15U2xOenN4TExNbk16MVBJekZOd0JpcHpEd2l4bDFqTmE2UXFwWXhQYVRKUWFYcEJDWmNmbDdKSGZqbFFTVWxxbmtKS3ZvS2pwMEp1ZmtwcVRqR1NsbFI3aVFrc1JpcFNTaG5JS2hNenNhamtTdUF5aER0V29TZzFNVWNoSnpNdEZkblZRQnRRWEZOc0xfSFN4RWhEU2cycmFxQXRxS3E1QXJuVXNBZEhJcXBLZXlOMUtkVnlZbFFLTUFJQSIsImlkIjoiZmNfcTlTTWFhRzVMYU92cXRzUGk1WHVxQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgaGFsbHVjaW5hdGlvbiBpbiBDaGF0R1BUPyIsImxrIjoiR2lObGVHRnRjR3hsSUc5bUlHaGhiR3gxWTJsdVlYUnBiMjRnYVc0Z1kyaGhkR2R3ZEEiLCJicyI6ImMtT0s1dElQejBnc1VjZ3NWa2pNVTBpdFNNd3R5RWxWeUU5VHlFak15U2xOenN4TExNbk16MVBJekZOd0JpcHpEd2l4bDFqTmE2UXFwWXhQYVRKUWFYcEJDWmNmbDdKSGZqbFFTVWxxbmtKS3ZvS2pwMEp1ZmtwcVRqR1NsbFI3aVFrc1JpcFNTaG5JS2hNenNhamtTdUF5aER0V29TZzFNVWNoSnpNdEZkblZRQnRRWEZOc0xfSFN4RWhEU2cycmFxQXRxS3E1QXJuVXNBZEhJcXBLZXlOMUtkVnlZbFFLTUFJQSIsImlkIjoiZmNfcTlTTWFhRzVMYU92cXRzUGk1WHVxQThfMSJ9"
+    },
+    {
+      "question": "How often do AI models hallucinate?",
+      "type": "featured_snippet",
+      "snippet": "The new reasoning models also seem to reduce hallucinations, with a low 0.8% hallucination rate from OpenAI's o3-mini-high-reasoning.",
+      "title": "AI Hallucinations on the Decline - UX Tigers",
+      "date": "Feb 13, 2025",
+      "link": "https://www.uxtigers.com/post/ai-hallucinations#:~:text=The%20new%20reasoning%20models%20also,%2Dmini%2Dhigh%2Dreasoning.",
+      "displayed_link": "https://www.uxtigers.com › post › ai-hallucinations",
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/V03qzs2h6eA5YenBkd6me9iKa0eMo8Puz28KtUY1fXQ.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJIb3cgb2Z0ZW4gZG8gQUkgbW9kZWxzIGhhbGx1Y2luYXRlPyIsImxrIjoiR2lKb2IzY2diMlowWlc0Z1pHOGdZV2tnYlc5a1pXeHpJR2hoYkd4MVkybHVZWFJsIiwiYnMiOiJjLU9LNXRJUHowZ3NVY2dzVmtqTVUwaXRTTXd0eUVsVnlFOVR5RWpNeVNsTnpzeExMTW5NejFQSXpGTndCaXB6RHdpeGwxak5hNlFxcFl4UGFUSlFhWHBCQ1pjZmw3SkhmamxRU1VscW5rSkt2b0tqcDBKdWZrcHFUakdTbGxSN2lRa3NSaXBTU2huSUtoTXpzYWprU3VBeWhEdFdvU2cxTVVjaEp6TXRGZG5WUUJ0UVhGTnNMX0hTeEVoRFNnMnJhcUF0cUtxNUFyblVzQWRISXFwS2V5TjFLZFZ5WWxRS01BSUEiLCJpZCI6ImZjX3E5U01hYUc1TGFPdnF0c1BpNVh1cUE4XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJIb3cgb2Z0ZW4gZG8gQUkgbW9kZWxzIGhhbGx1Y2luYXRlPyIsImxrIjoiR2lKb2IzY2diMlowWlc0Z1pHOGdZV2tnYlc5a1pXeHpJR2hoYkd4MVkybHVZWFJsIiwiYnMiOiJjLU9LNXRJUHowZ3NVY2dzVmtqTVUwaXRTTXd0eUVsVnlFOVR5RWpNeVNsTnpzeExMTW5NejFQSXpGTndCaXB6RHdpeGwxak5hNlFxcFl4UGFUSlFhWHBCQ1pjZmw3SkhmamxRU1VscW5rSkt2b0tqcDBKdWZrcHFUakdTbGxSN2lRa3NSaXBTU2huSUtoTXpzYWprU3VBeWhEdFdvU2cxTVVjaEp6TXRGZG5WUUJ0UVhGTnNMX0hTeEVoRFNnMnJhcUF0cUtxNUFyblVzQWRISXFwS2V5TjFLZFZ5WWxRS01BSUEiLCJpZCI6ImZjX3E5U01hYUc1TGFPdnF0c1BpNVh1cUE4XzEifQ%3D%3D"
+    },
+    {
+      "question": "What is a real life example of AI hallucinations?",
+      "type": "featured_snippet",
+      "snippet": "One common area where AI hallucinations occur in customer service is in providing information about company policies. For instance, an AI agent might incorrectly state that a customer can return an item after 60 days when the actual policy is only 30 days.",
+      "title": "real-world examples of AI hallucinations - Ada CX",
+      "link": "https://www.ada.cx/blog/ai-hallucination-examples-when-artificial-intelligence-gets-it-wrong/#:~:text=One%20common%20area%20where%20AI,policy%20is%20only%2030%20days.",
+      "displayed_link": "https://www.ada.cx › blog › ai-hallucination-examples-w...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvf9_5_WJQIVczoZdOAhBVb090TXT9iwSuDpygmjr-&s",
+      "source_logo": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/V03qzs2h6eA5YenBkd6mew5ApDgRW5rYhwjzqes0CQo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJXaGF0IGlzIGEgcmVhbCBsaWZlIGV4YW1wbGUgb2YgQUkgaGFsbHVjaW5hdGlvbnM/IiwibGsiOiJHaVp5WldGc0lHeHBabVVnWlhoaGJYQnNaU0J2WmlCaGFTQm9ZV3hzZFdOcGJtRjBhVzl1Y3ciLCJicyI6ImMtT0s1dElQejBnc1VjZ3NWa2pNVTBpdFNNd3R5RWxWeUU5VHlFak15U2xOenN4TExNbk16MVBJekZOd0JpcHpEd2l4bDFqTmE2UXFwWXhQYVRKUWFYcEJDWmNmbDdKSGZqbFFTVWxxbmtKS3ZvS2pwMEp1ZmtwcVRqR1NsbFI3aVFrc1JpcFNTaG5JS2hNenNhamtTdUF5aER0V29TZzFNVWNoSnpNdEZkblZRQnRRWEZOc0xfSFN4RWhEU2cycmFxQXRxS3E1QXJuVXNBZEhJcXBLZXlOMUtkVnlZbFFLTUFJQSIsImlkIjoiZmNfcTlTTWFhRzVMYU92cXRzUGk1WHVxQThfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJXaGF0IGlzIGEgcmVhbCBsaWZlIGV4YW1wbGUgb2YgQUkgaGFsbHVjaW5hdGlvbnM%2FIiwibGsiOiJHaVp5WldGc0lHeHBabVVnWlhoaGJYQnNaU0J2WmlCaGFTQm9ZV3hzZFdOcGJtRjBhVzl1Y3ciLCJicyI6ImMtT0s1dElQejBnc1VjZ3NWa2pNVTBpdFNNd3R5RWxWeUU5VHlFak15U2xOenN4TExNbk16MVBJekZOd0JpcHpEd2l4bDFqTmE2UXFwWXhQYVRKUWFYcEJDWmNmbDdKSGZqbFFTVWxxbmtKS3ZvS2pwMEp1ZmtwcVRqR1NsbFI3aVFrc1JpcFNTaG5JS2hNenNhamtTdUF5aER0V29TZzFNVWNoSnpNdEZkblZRQnRRWEZOc0xfSFN4RWhEU2cycmFxQXRxS3E1QXJuVXNBZEhJcXBLZXlOMUtkVnlZbFFLTUFJQSIsImlkIjoiZmNfcTlTTWFhRzVMYU92cXRzUGk1WHVxQThfMSJ9"
+    },
+    {
+      "question": "What is an example of a hallucination?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Hallucination examples include hearing voices or music (auditory), seeing people, patterns, or lights that aren't there (visual), feeling bugs crawling on skin (tactile), smelling odors (olfactory), or tasting something strange (gustatory). These sensory experiences feel real but lack external stimuli, common in mental health conditions, neurological issues, severe illness, or substance use, though brief, comforting hallucinations can occur during grief.",
+          "snippet_highlighted_words": [
+            "hearing voices or music (auditory), seeing people, patterns, or lights that aren't there (visual), feeling bugs crawling on skin (tactile), smelling odors (olfactory), or tasting something strange (gustatory)"
+          ],
+          "reference_indexes": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Types of Hallucinations with Examples:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Auditory (Hearing): The most common type, like hearing footsteps, doors banging, music, or voices that may command, praise, or criticize.",
+              "snippet_links": [
+                {
+                  "text": "Auditory",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Auditory&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQxccNegUIgAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Visual (Seeing): Seeing objects, people, animals, lights, or patterns that aren't present, ranging from simple flashes to complex scenes.",
+              "snippet_links": [
+                {
+                  "text": "Visual",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Visual&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQxccNegUIiwEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "snippet": "Tactile (Touch/Feeling): Sensing touch, movement, or crawling sensations on or inside the body, like bugs crawling on skin.",
+              "snippet_links": [
+                {
+                  "text": "Tactile",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Tactile&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQxccNegUIkgEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                2
+              ]
+            },
+            {
+              "snippet": "Olfactory (Smell): Smelling odors that aren't there, often unpleasant, like burning or rotten smells.",
+              "snippet_links": [
+                {
+                  "text": "Olfactory",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Olfactory&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQxccNegUIlAEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                3,
+                10
+              ]
+            },
+            {
+              "snippet": "Gustatory (Taste): Tasting something strange, often metallic or unpleasant.",
+              "snippet_links": [
+                {
+                  "text": "Gustatory",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Gustatory&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQxccNegUIqwEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1,
+                10
+              ]
+            },
+            {
+              "snippet": "Presence: Feeling someone is nearby or behind you when no one is there.",
+              "snippet_links": [
+                {
+                  "text": "Presence",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Presence&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQxccNegUIrQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Somatic/Bodily: Feeling internal organs moving or experiencing sensations of mutilation.",
+              "snippet_links": [
+                {
+                  "text": "Somatic",
+                  "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Somatic&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQxccNegUIsQEQAQ"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Common Causes:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Mental Health: Schizophrenia, bipolar disorder, severe depression."
+            },
+            {
+              "snippet": "Neurological: Migraines (aura), Parkinson's disease, epilepsy, stroke, brain tumors."
+            },
+            {
+              "snippet": "Substance-Related: Alcohol or drug intoxication/withdrawal."
+            },
+            {
+              "snippet": "Medical Conditions: High fever, delirium, dementia, severe illness."
+            },
+            {
+              "snippet": "Sleep-Related: Narcolepsy, sleep deprivation."
+            },
+            {
+              "snippet": "Grief: Briefly seeing or hearing a deceased loved one.",
+              "reference_indexes": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                8,
+                9,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQED4MlYloDNM2RG_bcN-ePi0ozGZfjvtBARdN77ARrZA&s",
+      "references": [
+        {
+          "title": "Hallucinations and hearing voices - NHS",
+          "link": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/hallucinations-hearing-voices/#:~:text=hear%20sounds%20or%20voices%20that,such%20as%20flying%20or%20floating",
+          "snippet": "hear sounds or voices that nobody else hears. see things that are not there like objects, shapes, people or lights. feel touch or ...",
+          "source": "nhs.uk",
+          "index": 0
+        },
+        {
+          "title": "Hallucinations: Definition, Causes, Treatment & Types - Cleveland Clinic",
+          "link": "https://my.clevelandclinic.org/health/symptoms/23350-hallucinations#:~:text=Auditory%20(sound)%20hallucinations:%20These,you%20or%20standing%20behind%20you.",
+          "snippet": "Jun 26, 2022 — Auditory (sound) hallucinations: These are the most common type of hallucinations. They involve hearing sounds that ar...",
+          "source": "Cleveland Clinic",
+          "index": 1
+        },
+        {
+          "title": "Hallucinations: MedlinePlus Medical Encyclopedia",
+          "link": "https://medlineplus.gov/ency/article/003258.htm#:~:text=Feeling%20sensations%20in%20the%20body,part%20of%20the%20grieving%20process.",
+          "snippet": "May 4, 2024 — Feeling sensations in the body, such as a crawling feeling on the skin or the movement of internal organs. Hearing soun...",
+          "source": "MedlinePlus (.gov)",
+          "index": 2
+        },
+        {
+          "title": "Hallucination - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Hallucination#:~:text=Phantosmia%20(olfactory%20hallucinations)%2C%20smelling,foul%2C%20spoiled%2C%20or%20rotten.",
+          "snippet": "Phantosmia (olfactory hallucinations), smelling an odor that is not actually there, and parosmia (olfactory illusions), inhaling a...",
+          "source": "Wikipedia",
+          "index": 3
+        },
+        {
+          "title": "Hallucinations - UF Health",
+          "link": "https://ufhealth.org/conditions-and-treatments/hallucinations",
+          "source": "UF Health",
+          "index": 4
+        },
+        {
+          "title": "Visual Hallucinations",
+          "link": "https://www.youtube.com/watch?t=97&v=LaeEhEMvoRo",
+          "snippet": "Mar 14, 2019 — and we have to do an EEG to make sure that that's not occipital seizure. if however the form hallucination is a geomet...",
+          "source": "YouTube · Neuro-Ophthalmology with Dr. Andrew G. Lee",
+          "index": 5
+        },
+        {
+          "title": "Hallucinations: Types and Causes - Verywell Mind",
+          "link": "https://www.verywellmind.com/what-is-hallucination-22088#:~:text=Visual%20hallucinations%20involve%20distortions%20of,that%20seem%20to%20be%20%22breathing%22",
+          "snippet": "Dec 4, 2025 — Visual hallucinations involve distortions of what one sees or visions of things that aren't there. Seeing a person who ...",
+          "source": "Verywell Mind",
+          "index": 6
+        },
+        {
+          "title": "Hallucination Types",
+          "link": "https://www.news-medical.net/health/Hallucination-Types.aspx#:~:text=This%20refers%20to%20when%20a%20person%20experiences,such%20as%20snakes%20crawling%20into%20their%20stomach.",
+          "snippet": "General somatic hallucination ... This refers to when a person experiences a feeling of their body being seriously hurt through mu...",
+          "source": "News-Medical",
+          "index": 7
+        },
+        {
+          "title": "Hallucinations: Causes, Types & Treatment",
+          "link": "https://ftlauderdalebehavioral.com/blog/hallucinations-causes-types-treatment/",
+          "snippet": "Nov 4, 2024 — Visual hallucinations. Visual hallucinations involve seeing things that aren't present. This can include patterns, ligh...",
+          "source": "Fort Lauderdale Behavioral Health Center",
+          "index": 8
+        },
+        {
+          "title": "Hallucination",
+          "link": "https://www.psychologytoday.com/us/basics/hallucination#:~:text=A%20hallucination%20involves%20perceiving%20sensory%20stimuli%20that,from%20many%20different%20causes%2C%20such%20as%20medications%2C",
+          "snippet": "A hallucination involves perceiving sensory stimuli that aren't really present. For example, someone might hear voices that aren't...",
+          "source": "Psychology Today",
+          "index": 9
+        },
+        {
+          "title": "What Causes Hallucinations in the Elderly | Minneapolis, MN",
+          "link": "https://provplace.com/what-causes-hallucinations-in-the-elderly/#:~:text=Types%20of%20Hallucinations%20Visual%20hallucinations%20are%20seeing,taste%2C%20such%20as%20something%20strange%20or%20unpleasant.",
+          "snippet": "Jun 20, 2023 — Types of Hallucinations Visual hallucinations are seeing things that aren't there. Olfactory hallucinations can includ...",
+          "source": "provplace.com",
+          "index": 10
+        },
+        {
+          "title": "What Is Alcohol-Induced Psychosis? Signs & Symptoms | Delphi",
+          "link": "https://delphihealthgroup.com/alcohol/psychosis/#:~:text=There%20are%20various%20ways%20in%20which%20someone,alcohol%20%E2%80%93%20the%20chances%20will%20increase%20considerably.",
+          "snippet": "There are various ways in which someone can hallucinate from alcohol abuse. For example, when a person drinks enough, they might h...",
+          "source": "Delphi Behavioral Health Group",
+          "index": 11
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgYSBoYWxsdWNpbmF0aW9uPyIsImxrIjoiR2lWM2FHRjBJR2x6SUdGdUlHVjRZVzF3YkdVZ2IyWWdZU0JvWVd4c2RXTnBibUYwYVc5dSIsImJzIjoiYy1PSzV0SVB6MGdzVWNnc1Zrak1VMGl0U013dHlFbFZ5RTlUeUVqTXlTbE56c3hMTE1uTXoxUEl6Rk53QmlwekR3aXhsMWpOYTZRcXBZeFBhVEpRYVhwQkNaY2ZsN0pIZmpsUVNVbHFua0pLdm9LanAwSnVma3BxVGpHU2xsUjdpUWtzUmlwU1NobklLaE16c2Fqa1N1QXloRHRXb1NnMU1VY2hKek10RmRuVlFCdFFYRk5zTF9IU3hFaERTZzJyYXFBdHFLcTVBcm5Vc0FkSElxcEtleU4xS2RWeVlsUUtNQUlBIiwiaWQiOiJmY19xOVNNYWFHNUxhT3ZxdHNQaTVYdXFBOF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psRklhRTF6Y25Ob1lXOXZSalZtTlVWbFVDMDNTbUpuVURCbU9GWTNZM0YwVEhBeFVWY3RVSE5RVTNsU05GaGhTamROV1VaUmJFRjRZMW81TjFScE9VRmlWbXByZURkNlExTjZUMjlyTVZkdFgwOHRlWFJHTlVRM2R4SVhjVGxUVFdGaFJ6Vk1ZVTkyY1hSelVHazFXSFZ4UVRnYUlrRktTMHhHYlVsd1FVRklVVEZWUzFSaU1GaDZXaTF6YjJZelRVWkRVRk5wV1hjIiwiZmN2IjoiMyIsImVpIjoicTlTTWFhRzVMYU92cXRzUGk1WHVxQTgiLCJxYyI6IkNoaDNhR0YwSUdseklHRnBJR2hoYkd4MVkybHVZWFJwYjI0UUFIMjFrandfIiwicXVlc3Rpb24iOiJXaGF0IGlzIGFuIGV4YW1wbGUgb2YgYSBoYWxsdWNpbmF0aW9uPyIsImxrIjoiR2lWM2FHRjBJR2x6SUdGdUlHVjRZVzF3YkdVZ2IyWWdZU0JvWVd4c2RXTnBibUYwYVc5dSIsImJzIjoiYy1PSzV0SVB6MGdzVWNnc1Zrak1VMGl0U013dHlFbFZ5RTlUeUVqTXlTbE56c3hMTE1uTXoxUEl6Rk53QmlwekR3aXhsMWpOYTZRcXBZeFBhVEpRYVhwQkNaY2ZsN0pIZmpsUVNVbHFua0pLdm9LanAwSnVma3BxVGpHU2xsUjdpUWtzUmlwU1NobklLaE16c2Fqa1N1QXloRHRXb1NnMU1VY2hKek10RmRuVlFCdFFYRk5zTF9IU3hFaERTZzJyYXFBdHFLcTVBcm5Vc0FkSElxcEtleU4xS2RWeVlsUUtNQUlBIiwiaWQiOiJmY19xOVNNYWFHNUxhT3ZxdHNQaTVYdXFBOF8xIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "AI hallucination occurs when a generative AI model, such as a large language model (LLM), produces false, nonsensical, or illogical information while presenting it confidently as fact. These inaccuracies range from minor fabrications, like fake citations or incorrect dates, to major errors, such as inventing news stories, legal cases, or, in some cases, misinformation that appears realistic.",
+        "reference_indexes": [
+          0,
+          9,
+          8,
+          2
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Key Aspects of AI Hallucinations:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Convincing Fabrications: The AI often presents fabricated content with high confidence, making it difficult to detect."
+          },
+          {
+            "snippet": "Root Causes: Common causes include insufficient, outdated, or biased training data, or situations where the model fills in gaps when it lacks sufficient context to answer a question."
+          },
+          {
+            "snippet": "Fundamental Nature: Hallucinations are a, byproduct of how LLMs operate, focusing on predicting the next likely token rather than verifying truth,notes Reddit user 7."
+          },
+          {
+            "snippet": "Examples:",
+            "list": [
+              {
+                "snippet": "Invented References: Creating fake academic papers, URLs, or news sources."
+              },
+              {
+                "snippet": "Misleading Information: Providing false historical facts, or inaccurate technical advice."
+              },
+              {
+                "snippet": "Conflicting Information: Generating self-contradicting answers within a single chat session."
+              }
+            ]
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          1,
+          3,
+          10,
+          4,
+          6,
+          5
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Why They Happen:AI models do not possess true \"understanding\" of facts; they are statistical models predicting sequences of words. If they cannot find the correct answer in their training data, they often complete the pattern with plausible-sounding but false information.",
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Consequences:While some hallucinations are minor, they can have significant consequences, such as spreading misinformation, causing reputational damage, or leading to poor,, high-stakes decisions based on false information.",
+        "reference_indexes": [
+          0,
+          7
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "Hallucinations - Introduction to Generative AI - LibGuides at University of Illinois at Urbana-Champaign",
+        "link": "https://guides.library.illinois.edu/generativeAI/hallucinations#:~:text=AI%20hallucinations%20occur%20when%20generative%20AI%20tools,Gemini%20to%20cite%20references%20or%20peer%2Dreviewed%20sources.",
+        "snippet": "AI hallucinations occur when generative AI tools produce content that is incorrect, misleading, or nonexistent. This content can i...",
+        "source": "University of Illinois LibGuides",
+        "index": 0
+      },
+      {
+        "title": "What AI hallucination actually is, why it happens, and what we ... - Reddit",
+        "link": "https://www.reddit.com/r/artificial/comments/1pjgh5w/what_ai_hallucination_actually_is_why_it_happens/",
+        "snippet": "A lot of people use the term “AI hallucination,” but many don't clearly understand what it actually means. In simple terms, AI hal...",
+        "source": "Reddit",
+        "index": 1
+      },
+      {
+        "title": "AI Hallucinations: What They Are and Why They Happen - Grammarly",
+        "link": "https://www.grammarly.com/blog/ai/what-are-ai-hallucinations/",
+        "snippet": "What are AI hallucinations? AI hallucinations occur when AI tools generate incorrect information while appearing confident. These ...",
+        "source": "Grammarly",
+        "index": 2
+      },
+      {
+        "title": "What are AI hallucinations? - Google Cloud",
+        "link": "https://cloud.google.com/discover/what-are-ai-hallucinations#:~:text=AI%20hallucinations%20are%20incorrect%20or%20misleading%20results,such%20as%20medical%20diagnoses%20or%20financial%20trading.",
+        "snippet": "AI hallucinations are incorrect or misleading results that AI models generate. These errors can be caused by a variety of factors,",
+        "source": "Google Cloud",
+        "index": 3
+      },
+      {
+        "title": "Why is it called a hallucination when an AI is simply wrong? - Reddit",
+        "link": "https://www.reddit.com/r/singularity/comments/14ml2z8/why_is_it_called_a_hallucination_when_an_ai_is/",
+        "snippet": "* MjolnirTheThunderer. • 3y ago. The main place hallucination still exists in ChatGPT is for certain works of fiction like TV show...",
+        "source": "Reddit",
+        "index": 4
+      },
+      {
+        "title": "What are AI Hallucinations? Signs, Risks, & Prevention - AI21",
+        "link": "https://www.ai21.com/knowledge/ai-hallucinations/",
+        "snippet": "Self-contradictions within a single response. Providing different answers to the same question during a session. Making conflictin...",
+        "source": "AI21",
+        "index": 5
+      },
+      {
+        "title": "A.I. Is Getting More Powerful, but Its Hallucinations Are Getting Worse",
+        "link": "https://www.nytimes.com/2025/05/05/technology/ai-hallucinations-chatgpt-google.html",
+        "snippet": "The A.I. bots tied to search engines like Google and Bing sometimes generate search results that are laughably wrong. If you ask t...",
+        "source": "The New York Times",
+        "index": 6
+      },
+      {
+        "title": "Combatting AI Hallucinations and Falsified Information",
+        "link": "https://www.captechu.edu/blog/combatting-ai-hallucinations-and-falsified-information#:~:text=When%20this%20false%20information%20is%20generated%2C%20spread%2C,reputational%20damage%20for%20companies%2C%20governments%2C%20and%20individuals.",
+        "snippet": "When this false information is generated, spread, and believed, it can create financial loss and reputational damage for companies...",
+        "source": "Capitol Technology University",
+        "index": 7
+      },
+      {
+        "title": "What are AI hallucinations? - SAS",
+        "link": "https://www.sas.com/en_us/insights/articles/analytics/what-are-ai-hallucinations.html",
+        "snippet": "Understanding AI hallucinations In an ideal world, generative AI tools such as Google's Gemini and OpenAI's ChatGPT would appropri...",
+        "source": "SAS: Data and AI Solutions",
+        "index": 8
+      },
+      {
+        "title": "What are artificial intelligence (AI) hallucinations? - Cloudflare",
+        "link": "https://www.cloudflare.com/learning/ai/what-are-ai-hallucinations/",
+        "snippet": "What are AI hallucinations? AI hallucinations are incorrect or false responses given by generative AI (GenAI) models. These errors...",
+        "source": "Cloudflare",
+        "index": 9
+      },
+      {
+        "title": "Understanding AI Hallucinations: Causes and Consequences",
+        "link": "https://datascientest.com/en/understanding-ai-hallucinations-causes-and-consequences#:~:text=AI%20hallucinations%20are%20incorrect%20or%20misleading%20results,*%20Lack%20of%20context%20*%20Model%20complexity",
+        "snippet": "AI hallucinations are incorrect or misleading results generated by large language models (LLMs). These models can be affected by a...",
+        "source": "datascientest.com",
+        "index": 10
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What Are AI Hallucinations?",
+      "link": "https://www.ibm.com/think/topics/ai-hallucinations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ibm.com/think/topics/ai-hallucinations&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECBcQAQ",
+      "displayed_link": "https://www.ibm.com › think › topics › ai-hallucinations",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9ug3QTGg9fZ4u-TnG2Rgm8s.png",
+      "snippet": "AI hallucinations are when a large language model (LLM) perceives patterns or objects that are nonexistent, creating nonsensical or inaccurate outputs.",
+      "snippet_highlighted_words": [
+        "when a large language model (LLM) perceives patterns or objects that are nonexistent"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI hallucinations are when a large language model (LLM) perceives patterns or objects that are nonexistent, creating nonsensical or inaccurate outputs.",
+          "source_info_link": "https://www.ibm.com/think/topics/ai-hallucinations",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9kjTEia1CvScW7lFZrjWWDTtk6FLcdgOTbKgxVstkfFE.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ibm.com/think/topics/ai-hallucinations&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ibm.com%2Fthink%2Ftopics%2Fai-hallucinations",
+      "source": "IBM"
+    },
+    {
+      "position": 2,
+      "title": "Hallucination (artificial intelligence)",
+      "link": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECBoQAQ",
+      "displayed_link": "https://en.wikipedia.org › wiki › Hallucination_(artificia...",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9hru_A3iBLtBoQJYOzkKQy8.png",
+      "snippet": "In the field of artificial intelligence (AI), a hallucination or artificial hallucination is a response generated by AI that contains false or misleading ...",
+      "snippet_highlighted_words": [
+        "a response generated by AI that contains false or misleading"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Term",
+            "link": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)#Term"
+          },
+          {
+            "title": "In natural language generation",
+            "link": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)#In_natural_language_generation"
+          },
+          {
+            "title": "Examples",
+            "link": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)#Examples"
+          },
+          {
+            "title": "Text-to-image generative AI",
+            "link": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)#Text-to-image_generative_AI"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "In the field of artificial intelligence (AI), a hallucination or artificial hallucination is a response generated by AI that contains false or misleading ...",
+          "source_info_link": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9tdVOKG2I6zBCgdi0ltO5w7lOCyfzS16UGidioaJbWvH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FHallucination_%28artificial_intelligence%29",
+      "source": "Wikipedia"
+    },
+    {
+      "position": 3,
+      "title": "What are AI hallucinations?",
+      "link": "https://cloud.google.com/discover/what-are-ai-hallucinations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cloud.google.com/discover/what-are-ai-hallucinations&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECDUQAQ",
+      "displayed_link": "https://cloud.google.com › discover › what-are-ai-halluci...",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9imVy_2vYFtRN3UGfjvdmNU.png",
+      "snippet": "AI hallucinations are incorrect or misleading results that AI models generate. These errors can be caused by a variety of factors, including insufficient ...",
+      "snippet_highlighted_words": [
+        "incorrect or misleading results that AI models generate"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI hallucinations are incorrect or misleading results that AI models generate. These errors can be caused by a variety of factors, including insufficient ...",
+          "source_info_link": "https://cloud.google.com/discover/what-are-ai-hallucinations",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9uhRp-ozs-K_S02QVZcUD6k8aQZt1paVFuyExmgnC6Tk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cloud.google.com/discover/what-are-ai-hallucinations&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcloud.google.com%2Fdiscover%2Fwhat-are-ai-hallucinations",
+      "source": "Google Cloud"
+    },
+    {
+      "position": 4,
+      "title": "When AI Gets It Wrong: Addressing AI Hallucinations and ...",
+      "link": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECDcQAQ",
+      "displayed_link": "https://mitsloanedtech.mit.edu › ... › AI Basics",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9sqClTR-frNugP1-Bq1a770.png",
+      "snippet": "The “hallucinations” and biases in generative AI outputs result from the nature of their training data, the tools' design focus on pattern-based content ...",
+      "snippet_highlighted_words": [
+        "AI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The “hallucinations” and biases in generative AI outputs result from the nature of their training data, the tools' design focus on pattern-based content ...",
+          "source_info_link": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9mGnmyQRqSLsuSDA2bohvAdcuPOPmWXEhPhpfYCodiDv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmitsloanedtech.mit.edu%2Fai%2Fbasics%2Faddressing-ai-hallucinations-and-bias%2F",
+      "source": "MIT Sloan Teaching & Learning Technologies"
+    },
+    {
+      "position": 5,
+      "title": "What AI hallucination actually is, why it happens ...",
+      "link": "https://www.reddit.com/r/artificial/comments/1pjgh5w/what_ai_hallucination_actually_is_why_it_happens/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/artificial/comments/1pjgh5w/what_ai_hallucination_actually_is_why_it_happens/&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECEIQAQ",
+      "displayed_link": "60+ comments · 2 months ago",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9sLpU6RL2pyWLEqozFkPNFM.png",
+      "snippet": "In simple terms, AI hallucination is when a model produces information that sounds confident and well-structured, but is actually incorrect, ...",
+      "snippet_highlighted_words": [
+        "AI hallucination"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Why is it called a hallucination when an AI is ...",
+            "link": "https://www.reddit.com/r/singularity/comments/14ml2z8/why_is_it_called_a_hallucination_when_an_ai_is/",
+            "answer_count": 102,
+            "date": "Jun 30, 2023"
+          },
+          {
+            "title": "ELI5: What does it mean when a large language ...",
+            "link": "https://www.reddit.com/r/explainlikeimfive/comments/1lu1fqp/eli5_what_does_it_mean_when_a_large_language/",
+            "answer_count": 754,
+            "date": "Jul 7, 2025"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "In simple terms, AI hallucination is when a model produces information that sounds confident and well-structured, but is actually incorrect, ...",
+          "source_info_link": "https://www.reddit.com/r/artificial/comments/1pjgh5w/what_ai_hallucination_actually_is_why_it_happens/",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9snaQzwJ2yT9PFiS6ISC2B9r3plF6pbWV8dZgjEB_x5-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/artificial/comments/1pjgh5w/what_ai_hallucination_actually_is_why_it_happens/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fartificial%2Fcomments%2F1pjgh5w%2Fwhat_ai_hallucination_actually_is_why_it_happens%2F",
+      "source": "Reddit · r/artificial"
+    },
+    {
+      "position": 6,
+      "title": "Introduction to Generative AI: Hallucinations",
+      "link": "https://guides.library.illinois.edu/generativeAI/hallucinations",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://guides.library.illinois.edu/generativeAI/hallucinations&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECDsQAQ",
+      "displayed_link": "https://guides.library.illinois.edu › generativeAI › halluci...",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9uOisMUWH9mlUrzqDQyURCg.png",
+      "date": "Jan 27, 2026",
+      "snippet": "AI hallucinations occur when Generative AI tools produce incorrect, misleading, or nonexistent content. Content may include facts, ...",
+      "snippet_highlighted_words": [
+        "AI hallucinations"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI hallucinations occur when Generative AI tools produce incorrect, misleading, or nonexistent content. Content may include facts, ...",
+          "source_info_link": "https://guides.library.illinois.edu/generativeAI/hallucinations",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9ka-BUZBxGnyiUixJ10OJFQhqilslywbU0i5VNUxxojU.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://guides.library.illinois.edu/generativeAI/hallucinations&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fguides.library.illinois.edu%2FgenerativeAI%2Fhallucinations",
+      "source": "University of Illinois LibGuides"
+    },
+    {
+      "position": 7,
+      "title": "Why language models hallucinate",
+      "link": "https://openai.com/index/why-language-models-hallucinate/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://openai.com/index/why-language-models-hallucinate/&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECDgQAQ",
+      "displayed_link": "https://openai.com › index › why-language-models-hall...",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9iJUtrDlKq-4TVqiKJosG70.png",
+      "date": "Sep 5, 2025",
+      "snippet": "What are hallucinations? Hallucinations are plausible but false statements generated by language models. They can show up in surprising ways, ...",
+      "snippet_highlighted_words": [
+        "plausible but false statements generated by language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "What are hallucinations? Hallucinations are plausible but false statements generated by language models. They can show up in surprising ways, ...",
+          "source_info_link": "https://openai.com/index/why-language-models-hallucinate/",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9q8Ii0BnZczc46JWFWiM-L7GIG2jz0vz0MjE8pCTzItF.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://openai.com/index/why-language-models-hallucinate/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fopenai.com%2Findex%2Fwhy-language-models-hallucinate%2F",
+      "source": "OpenAI"
+    },
+    {
+      "position": 8,
+      "title": "What are AI Hallucinations? Signs, Risks, & Prevention",
+      "link": "https://www.ai21.com/knowledge/ai-hallucinations/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ai21.com/knowledge/ai-hallucinations/&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQFnoECDwQAQ",
+      "displayed_link": "https://www.ai21.com › knowledge › ai-hallucinations",
+      "favicon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9hDyyVA5jqivZrD4qZHvJSg.png",
+      "date": "May 13, 2025",
+      "snippet": "AI hallucinations occur when a model generates incorrect or misleading outputs — content that may appear fact-based or coherent but is ...",
+      "snippet_highlighted_words": [
+        "AI hallucinations occur when a model generates incorrect or misleading outputs"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "How do AI hallucinations occur?",
+            "link": "https://www.ai21.com/knowledge/ai-hallucinations/#h-how-do-ai-hallucinations-occur"
+          },
+          {
+            "title": "Signs of AI hallucinations",
+            "link": "https://www.ai21.com/knowledge/ai-hallucinations/#h-signs-of-ai-hallucinations-nbsp"
+          },
+          {
+            "title": "Specific risks of AI...",
+            "link": "https://www.ai21.com/knowledge/ai-hallucinations/#h-specific-risks-of-ai-hallucinations-in-the-enterprise-nbsp"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "AI hallucinations occur when a model generates incorrect or misleading outputs — content that may appear fact-based or coherent but is ...",
+          "source_info_link": "https://www.ai21.com/knowledge/ai-hallucinations/",
+          "icon": "https://serpapi.com/searches/698cd4aa19c5f68a2eb518f7/images/iV83dTy3dGARxg7ww6_O9rH722SP1wnpK8up0Vyuizh0spgyzmIFzeZ92BO2tspc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ai21.com/knowledge/ai-hallucinations/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ai21.com%2Fknowledge%2Fai-hallucinations%2F",
+      "source": "AI21"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "AI hallucination examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+hallucination+examples&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+hallucination+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "Famous AI hallucinations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Famous+AI+hallucinations&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAhEEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Famous+AI+hallucinations"
+    },
+    {
+      "block_position": 1,
+      "query": "What is ai hallucination reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=What+is+ai+hallucination+reddit&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+ai+hallucination+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "Types of AI hallucinations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Types+of+AI+hallucinations&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Types+of+AI+hallucinations"
+    },
+    {
+      "block_position": 1,
+      "query": "AI hallucination how to prevent",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+hallucination+how+to+prevent&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+hallucination+how+to+prevent"
+    },
+    {
+      "block_position": 1,
+      "query": "AI hallucination rate",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+hallucination+rate&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+hallucination+rate"
+    },
+    {
+      "block_position": 1,
+      "query": "Funny AI hallucination examples",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Funny+AI+hallucination+examples&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Funny+AI+hallucination+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "AI hallucination ChatGPT",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=AI+hallucination+ChatGPT&sa=X&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=AI+hallucination+ChatGPT"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=10&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8NMDegQICxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=10&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAE",
+      "3": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=20&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAG",
+      "4": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=30&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAI",
+      "5": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=40&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAK",
+      "6": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=50&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAM",
+      "7": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=60&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAO",
+      "8": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=70&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAQ",
+      "9": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=80&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAS",
+      "10": "https://www.google.com/search?q=What+is+AI+hallucination?&sca_esv=5b6dfac1f9c325dc&ei=q9SMaaG5LaOvqtsPi5XuqA8&start=90&sa=N&sstk=Af77f_dhabzFXRYxhn-vgBRvq6bMmn-QsUtXex9npasvVvKSeFxO1qipNkC7c6GrGQrfUxPYbiiG3FeNNCBca16vfzVxqZmdfTcX9w&ved=2ahUKEwjhuubAktKSAxWjl2oFHYuKG_UQ8tMDegQICxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=What+is+AI+hallucination%3F&start=90"
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "search_metadata": {
+    "id": "698d08a2cf8870228b36deab",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/PK6VET3pKhlo9PfSwlvaAw/698d08a2cf8870228b36deab.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/PK6VET3pKhlo9PfSwlvaAw/698d08a2cf8870228b36deab.json_with_pixel_position",
+    "created_at": "2026-02-11 22:54:26 UTC",
+    "processed_at": "2026-02-11 22:54:26 UTC",
+    "google_url": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025%3F&oq=What+are+the+latest+news+about+Tesla+in+2025%3F&num=5&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/PK6VET3pKhlo9PfSwlvaAw/698d08a2cf8870228b36deab.html",
+    "total_time_taken": 1.25
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "What are the latest news about Tesla in 2025?",
+    "google_domain": "google.com",
+    "num": "5",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "What are the latest news about Tesla in 2025?",
+    "total_results": 278000000,
+    "time_taken_displayed": 0.7,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "2025 Q4 Quarterly Update Deck",
+      "link": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQFnoECB0QAQ",
+      "displayed_link": "https://assets-ir.tesla.com › tesla-contents › TSLA-...",
+      "date": "Jan 28, 2026",
+      "snippet": "$3.8B GAAP net income in 2025; $0.8B in Q4 $5.9B non-GAAP net income1 in 2025; $1.8B in Q4 2025 marked a critical year for Tesla as we further ...",
+      "snippet_highlighted_words": [
+        "3.8B GAAP net income in 2025"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "pages": 35
+          },
+          "extensions": [
+            "35 pages"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "$3.8B GAAP net income in 2025; $0.8B in Q4 $5.9B non-GAAP net income1 in 2025; $1.8B in Q4 2025 marked a critical year for Tesla as we further ...",
+          "source_info_link": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fassets-ir.tesla.com%2Ftesla-contents%2FIR%2FTSLA-Q4-2025-Update.pdf",
+      "source": "Tesla"
+    },
+    {
+      "position": 2,
+      "title": "Tesla Is Utterly Cooked - Will Lockett - Medium",
+      "link": "https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQFnoECB4QAQ",
+      "displayed_link": "2.5K+ likes · 3 days ago",
+      "favicon": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/AxH29UdNQUHS7gPh_ZMrU3OM1nYckmgnQaWbfI-4TyY.png",
+      "snippet": "Tesla's Q4 2025 profits were down a colossal 61% compared to Q4 2024. In fact, of the $840 million in profit Tesla made in Q4 2025, $542 million ...",
+      "snippet_highlighted_words": [
+        "Tesla's Q4 2025 profits were down a colossal 61% compared to Q4 2024"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla's Q4 2025 profits were down a colossal 61% compared to Q4 2024. In fact, of the $840 million in profit Tesla made in Q4 2025, $542 million ...",
+          "source_info_link": "https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf",
+          "icon": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/AxH29UdNQUHS7gPh_ZMrUzB3sXyT920w-ZnHvXDtgx5Fjz4fdK-vb2QO2Nl7nlSD.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwlockett.medium.com%2Ftesla-is-utterly-cooked-d1f1fe777bdf",
+      "source": "Medium · Will Lockett"
+    },
+    {
+      "position": 3,
+      "title": "Tesla Fourth Quarter 2025 Production, Deliveries & ...",
+      "link": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQFnoECBwQAQ",
+      "displayed_link": "https://ir.tesla.com › press-release › tesla-fourth-quarter-2...",
+      "favicon": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/AxH29UdNQUHS7gPh_ZMrU5CPF7HLNPDJK3VMT_FwoDI.png",
+      "date": "Jan 2, 2026",
+      "snippet": "Tesla will post its financial results for the fourth quarter of 2025 after market close on Wednesday, January 28, 2026. At that time, Tesla ...",
+      "snippet_highlighted_words": [
+        "Tesla will post its financial results for the fourth quarter of 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla will post its financial results for the fourth quarter of 2025 after market close on Wednesday, January 28, 2026. At that time, Tesla ...",
+          "source_info_link": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+          "icon": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/AxH29UdNQUHS7gPh_ZMrU9VvCFU3Ven-WGXdhKCwGYgEDuswpXdqKzhy3eMeKKfM.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fir.tesla.com%2Fpress-release%2Ftesla-fourth-quarter-2025-production-deliveries-deployments",
+      "source": "Tesla Investor Relations"
+    },
+    {
+      "position": 4,
+      "title": "Tesla scraps Model S and Model X to build robots",
+      "link": "https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQFnoECD8QAQ",
+      "displayed_link": "https://www.cnn.com › business › tesla-q4-2025-earnings",
+      "favicon": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/AxH29UdNQUHS7gPh_ZMrUwo_oCYnMrj7N5Lr6H-Cvag.png",
+      "date": "Jan 28, 2026",
+      "snippet": "Tesla said Wednesday that its adjusted income fell 16% during the last three months of 2025. Its net income tumbled further, plunging 61% in ...",
+      "snippet_highlighted_words": [
+        "Tesla",
+        "last",
+        "2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tesla said Wednesday that its adjusted income fell 16% during the last three months of 2025. Its net income tumbled further, plunging 61% in ...",
+          "source_info_link": "https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings",
+          "icon": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/AxH29UdNQUHS7gPh_ZMrU_WlDwCdRj-BFcImlKj9rjG41vZnf5C3BAK3K0sX7yqa.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnn.com/2026/01/28/business/tesla-q4-2025-earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnn.com%2F2026%2F01%2F28%2Fbusiness%2Ftesla-q4-2025-earnings",
+      "source": "CNN"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Tesla car prices dropped in January 2026. Here's how much buyers paid.",
+      "link": "https://www.usatoday.com/story/cars/research/2026/02/11/january-tesla-sales-2026/88621948007/",
+      "source": "USA Today",
+      "source_logo": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/jajNU_pFSheD7hH_h9q6440O5BzBmYIfLAYPv8Zj2Dw.png",
+      "date": "5 hours ago"
+    },
+    {
+      "title": "Elon Musk has a 'European plan' to deal with Tesla's rising 'China problem' across the globe",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-a-european-plan-to-deal-with-teslas-rising-china-problem-across-the-globe/articleshow/128207344.cms",
+      "source": "Times of India",
+      "source_logo": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/SKuyO6NlGnd_ZXbWQEsi9kQ1duUL3dQdqjN54fla97Y.png",
+      "date": "10 hours ago"
+    },
+    {
+      "title": "Tesla Is Utterly Cooked",
+      "link": "https://wlockett.medium.com/tesla-is-utterly-cooked-d1f1fe777bdf",
+      "source": "Medium",
+      "source_logo": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/VUxIcUBG637YrneP4g-88eID5nwb3yatDZzAEaNoMYI.png",
+      "date": "3 days ago"
+    },
+    {
+      "title": "Tesla Reported Zero Federal Income Tax on $5.7 Billion of U.S. Income in 2025",
+      "link": "https://itep.org/tesla-reported-zero-federal-income-tax-in-2025/",
+      "source": "Institute on Taxation and Economic Policy",
+      "source_logo": "https://serpapi.com/searches/698d08a2cf8870228b36deab/images/hyzVuvKlHGDE54rUZR2mKktxMjSN33_f70X08ECqY0A.png",
+      "date": "2 weeks ago"
+    }
+  ],
+  "top_stories_link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=What+are+the+latest+news+about+Tesla+in+2025%3F&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQt8YBKAJ6BAgaEAU",
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&tbm=nws",
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "What are the latest news about tesla in 2025 price",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=What+are+the+latest+news+about+tesla+in+2025+price&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+tesla+in+2025+price"
+    },
+    {
+      "block_position": 1,
+      "query": "What are the latest news about tesla in 2025 cnn",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=What+are+the+latest+news+about+tesla+in+2025+cnn&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+tesla+in+2025+cnn"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla deliveries Q1 2025",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Tesla+deliveries+Q1+2025&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Tesla+deliveries+Q1+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Q4 earnings 2025",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Tesla+Q4+earnings+2025&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Tesla+Q4+earnings+2025"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla Q4 earnings 2025 date",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Tesla+Q4+earnings+2025+date&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Tesla+Q4+earnings+2025+date"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla deliveries q1 2026",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Tesla+deliveries+q1+2026&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Tesla+deliveries+q1+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla sales 2025 vs 2024",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Tesla+sales+2025+vs+2024&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Tesla+sales+2025+vs+2024"
+    },
+    {
+      "block_position": 1,
+      "query": "Tesla U.S. sales 2025",
+      "link": "https://www.google.com/search?num=5&sca_esv=e8bb71c9cc7ce2dd&q=Tesla+U.S.+sales+2025&sa=X&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=Tesla+U.S.+sales+2025"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=5&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=5&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=10&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=15&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=20&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=25&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=30&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=35&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=40&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=What+are+the+latest+news+about+Tesla+in+2025?&num=5&sca_esv=e8bb71c9cc7ce2dd&ei=ogiNab6NHPvywPAPueLu2QY&start=45&sa=N&sstk=Af77f_fjBLpo5OtLF6FPaPYOQnPJDBp218owSbb8T_cPdNSBmxoCsLUQoNXSWRNAocP-F9b4viO0KT2sELCpKXWkh-kmXAiqD3N9vg&ved=2ahUKEwi-5oOIxNKSAxV7ORAIHTmxO2sQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=5",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=5",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=5",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=10",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=15",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=20",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=25",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=30",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=35",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=40",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=5&q=What+are+the+latest+news+about+Tesla+in+2025%3F&start=45"
+    }
+  }
+}

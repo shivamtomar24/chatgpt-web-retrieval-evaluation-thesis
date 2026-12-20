@@ -1,0 +1,474 @@
+{
+  "search_metadata": {
+    "id": "698cd354f0114a0111b9986d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/PIkK8wQXS2hQ9RFgj0hIcA/698cd354f0114a0111b9986d.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/PIkK8wQXS2hQ9RFgj0hIcA/698cd354f0114a0111b9986d.json_with_pixel_position",
+    "created_at": "2026-02-11 19:07:00 UTC",
+    "processed_at": "2026-02-11 19:07:00 UTC",
+    "google_url": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&oq=customer+support+of+Deutsche+Bahn&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/PIkK8wQXS2hQ9RFgj0hIcA/698cd354f0114a0111b9986d.html",
+    "total_time_taken": 1.56
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "customer support of Deutsche Bahn",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "customer support of Deutsche Bahn",
+    "total_results": 66800000,
+    "time_taken_displayed": 0.39,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is the phone number for Deutsche Bahn?",
+      "type": "featured_snippet",
+      "snippet": "For more information, visit www.bahn.de. DB service number: +49-30-2970. Information about fares and timetables, information about Deutsche Bahn services and BahnCard. Passenger rights service center: +49-30- 586020920.",
+      "title": "+49-30-2970",
+      "link": "https://ir.deutschebahn.com/en/fussnavigation/imprint/#:~:text=For%20more%20information%2C%20visit%20www,%2B49%2D30%2D%20586020920.",
+      "displayed_link": "https://ir.deutschebahn.com › fussnavigation › imprint",
+      "source_logo": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/uOqQBNReEtxMmZwyI6Dw9o0r9sNprzfAckNEznCsVgY.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBwaG9uZSBudW1iZXIgZm9yIERldXRzY2hlIEJhaG4/IiwibGsiOiJHaHhrWlhWMGMyTm9aU0JpWVdodUlHdHZiblJoYTNRZ2JuVnRZbVZ5IiwiYnMiOiJjNDJRelVyRFFCREg2WFZQZ3BjU3hQNkZIdnk0U0Y2Z1VBUU5lTkJUd2RzMG1YU1hOck5oZDBMSXpXZndDZlNGZkNiVDFpSXBQWGlkLWMzX1k4eUx1VnRZVXJnSXRZemFlbUZJVXkwNW9QUUJEOXhvelB2Tm5Lek14aF8zNldWeVVSeUd5MzZJdFJlbHRmNWVtVGR6OC1SYkZCNFpWcXdnQkM0YktWQUdYeDNydlVfVDItVGE3bmwzZ2g5WW1hLVJlZDNGdFZUWExCR3VSTlZCQXpuWlZ0aVFNcWlfelZDNUdMZTczSXR3cnM0TFdxZDIxX0lveE9jOHpaTEg5ai02N3BUdU1PT3ptUzVzZDNqb3dBclI5X0NHT2k1bTQtX3o5Q3FadEh0MC1ORV83R3owQXciLCJpZCI6ImZjX1ZOT01hZlhkSEtYYzJyb1A4b3lWOEFrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBwaG9uZSBudW1iZXIgZm9yIERldXRzY2hlIEJhaG4%2FIiwibGsiOiJHaHhrWlhWMGMyTm9aU0JpWVdodUlHdHZiblJoYTNRZ2JuVnRZbVZ5IiwiYnMiOiJjNDJRelVyRFFCREg2WFZQZ3BjU3hQNkZIdnk0U0Y2Z1VBUU5lTkJUd2RzMG1YU1hOck5oZDBMSXpXZndDZlNGZkNiVDFpSXBQWGlkLWMzX1k4eUx1VnRZVXJnSXRZemFlbUZJVXkwNW9QUUJEOXhvelB2Tm5Lek14aF8zNldWeVVSeUd5MzZJdFJlbHRmNWVtVGR6OC1SYkZCNFpWcXdnQkM0YktWQUdYeDNydlVfVDItVGE3bmwzZ2g5WW1hLVJlZDNGdFZUWExCR3VSTlZCQXpuWlZ0aVFNcWlfelZDNUdMZTczSXR3cnM0TFdxZDIxX0lveE9jOHpaTEg5ai02N3BUdU1PT3ptUzVzZDNqb3dBclI5X0NHT2k1bTQtX3o5Q3FadEh0MC1ORV83R3owQXciLCJpZCI6ImZjX1ZOT01hZlhkSEtYYzJyb1A4b3lWOEFrXzEifQ%3D%3D"
+    },
+    {
+      "question": "How do I get a refund from Deutsche Bahn?",
+      "type": "featured_snippet",
+      "title": "How to claim compensation:",
+      "link": "https://int.bahn.de/en/booking-information/passenger-rights",
+      "list": [
+        "Digitally via your customer account and in the DB Navigator app.",
+        "Digitally via the order search on bahn.de.",
+        "By using the passenger rights claim form.",
+        "By using the eu-application-form."
+      ],
+      "displayed_link": "https://int.bahn.de › booking-information › passenger-ri...",
+      "source_logo": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/uOqQBNReEtxMmZwyI6Dw9jDj746qCC-EwUDNQQIljZE.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJIb3cgZG8gSSBnZXQgYSByZWZ1bmQgZnJvbSBEZXV0c2NoZSBCYWhuPyIsImxrIjoiR2lob2IzY2daRzhnYVNCblpYUWdZU0J5WldaMWJtUWdabkp2YlNCa1pYVjBjMk5vWlNCaVlXaHUiLCJicyI6ImM0MlF6VXJEUUJESDZYVlBncGNTeFA2Rkh2eTRTRjZnVUFRTmVOQlR3ZHMwbVhTWE5yTmhkMExJeldmd0NmU0ZmQ2JUMWlJcFBYaWQtYzNfWTh5THVWdFlVcmdJdFl6YWVtRklVeTA1b1BRQkQ5eG96UHZObkt6TXhoXzM2V1Z5VVJ5R3kzNkl0UmVsdGY1ZW1UZHo4LVJiRkI0WlZxd2dCQzRiS1ZBR1h4M3J2VV9UMi1UYTdubDNnaDlZbWEtUmVkM0Z0VlRYTEJHdVJOVkJBem5aVnRpUU1xaV96VkM1R0xlNzNJdHdyczRMV3FkMjFfSW94T2M4elpMSDlqLTY3cFR1TU9Pem1TNXNkM2pvd0FyUjlfQ0dPaTVtNC1fejlDcVp0SHQwLU5FXzdHejBBdyIsImlkIjoiZmNfVk5PTWFmWGRIS1hjMnJvUDhveVY4QWtfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJIb3cgZG8gSSBnZXQgYSByZWZ1bmQgZnJvbSBEZXV0c2NoZSBCYWhuPyIsImxrIjoiR2lob2IzY2daRzhnYVNCblpYUWdZU0J5WldaMWJtUWdabkp2YlNCa1pYVjBjMk5vWlNCaVlXaHUiLCJicyI6ImM0MlF6VXJEUUJESDZYVlBncGNTeFA2Rkh2eTRTRjZnVUFRTmVOQlR3ZHMwbVhTWE5yTmhkMExJeldmd0NmU0ZmQ2JUMWlJcFBYaWQtYzNfWTh5THVWdFlVcmdJdFl6YWVtRklVeTA1b1BRQkQ5eG96UHZObkt6TXhoXzM2V1Z5VVJ5R3kzNkl0UmVsdGY1ZW1UZHo4LVJiRkI0WlZxd2dCQzRiS1ZBR1h4M3J2VV9UMi1UYTdubDNnaDlZbWEtUmVkM0Z0VlRYTEJHdVJOVkJBem5aVnRpUU1xaV96VkM1R0xlNzNJdHdyczRMV3FkMjFfSW94T2M4elpMSDlqLTY3cFR1TU9Pem1TNXNkM2pvd0FyUjlfQ0dPaTVtNC1fejlDcVp0SHQwLU5FXzdHejBBdyIsImlkIjoiZmNfVk5PTWFmWGRIS1hjMnJvUDhveVY4QWtfMSJ9"
+    },
+    {
+      "question": "What happens if my train is late and I miss my connection with the Deutsche Bahn?",
+      "type": "featured_snippet",
+      "snippet": "Reimbursement if you do not start or cancel your journey due to delay, cancellation or missed connection. If the train is expected to arrive at the destination with a delay of at least 60 minutes, you have the following options: Withdraw from the journey and have the full fare refunded.",
+      "title": "Your rights as a rail passenger - Deutsche Bahn",
+      "link": "https://int.bahn.de/en/booking-information/passenger-rights/legal-regulations#:~:text=Reimbursement%20if%20you%20do%20not,have%20the%20full%20fare%20refunded",
+      "displayed_link": "https://int.bahn.de › passenger-rights › legal-regulations",
+      "source_logo": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/uOqQBNReEtxMmZwyI6Dw9jYpQIvmZ7knZkcgOJQQlxs.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJXaGF0IGhhcHBlbnMgaWYgbXkgdHJhaW4gaXMgbGF0ZSBhbmQgSSBtaXNzIG15IGNvbm5lY3Rpb24gd2l0aCB0aGUgRGV1dHNjaGUgQmFobj8iLCJsayI6ImN4WEpRUXFBTUF3RXdIOTQydF80anBoR0VyRGIwa1RFMzR0em5XMV9YQW91Y3hvVGNhS19xQ1ZCUk9LU01nZ2JBajB5XzlOQm1sWU1vdGxkcVc0NHhQa0IiLCJicyI6ImM0MlF6VXJEUUJESDZYVlBncGNTeFA2Rkh2eTRTRjZnVUFRTmVOQlR3ZHMwbVhTWE5yTmhkMExJeldmd0NmU0ZmQ2JUMWlJcFBYaWQtYzNfWTh5THVWdFlVcmdJdFl6YWVtRklVeTA1b1BRQkQ5eG96UHZObkt6TXhoXzM2V1Z5VVJ5R3kzNkl0UmVsdGY1ZW1UZHo4LVJiRkI0WlZxd2dCQzRiS1ZBR1h4M3J2VV9UMi1UYTdubDNnaDlZbWEtUmVkM0Z0VlRYTEJHdVJOVkJBem5aVnRpUU1xaV96VkM1R0xlNzNJdHdyczRMV3FkMjFfSW94T2M4elpMSDlqLTY3cFR1TU9Pem1TNXNkM2pvd0FyUjlfQ0dPaTVtNC1fejlDcVp0SHQwLU5FXzdHejBBdyIsImlkIjoiZmNfVk5PTWFmWGRIS1hjMnJvUDhveVY4QWtfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJXaGF0IGhhcHBlbnMgaWYgbXkgdHJhaW4gaXMgbGF0ZSBhbmQgSSBtaXNzIG15IGNvbm5lY3Rpb24gd2l0aCB0aGUgRGV1dHNjaGUgQmFobj8iLCJsayI6ImN4WEpRUXFBTUF3RXdIOTQydF80anBoR0VyRGIwa1RFMzR0em5XMV9YQW91Y3hvVGNhS19xQ1ZCUk9LU01nZ2JBajB5XzlOQm1sWU1vdGxkcVc0NHhQa0IiLCJicyI6ImM0MlF6VXJEUUJESDZYVlBncGNTeFA2Rkh2eTRTRjZnVUFRTmVOQlR3ZHMwbVhTWE5yTmhkMExJeldmd0NmU0ZmQ2JUMWlJcFBYaWQtYzNfWTh5THVWdFlVcmdJdFl6YWVtRklVeTA1b1BRQkQ5eG96UHZObkt6TXhoXzM2V1Z5VVJ5R3kzNkl0UmVsdGY1ZW1UZHo4LVJiRkI0WlZxd2dCQzRiS1ZBR1h4M3J2VV9UMi1UYTdubDNnaDlZbWEtUmVkM0Z0VlRYTEJHdVJOVkJBem5aVnRpUU1xaV96VkM1R0xlNzNJdHdyczRMV3FkMjFfSW94T2M4elpMSDlqLTY3cFR1TU9Pem1TNXNkM2pvd0FyUjlfQ0dPaTVtNC1fejlDcVp0SHQwLU5FXzdHejBBdyIsImlkIjoiZmNfVk5PTWFmWGRIS1hjMnJvUDhveVY4QWtfMSJ9"
+    },
+    {
+      "question": "Why is the Deutsche Bahn so delayed?",
+      "type": "featured_snippet",
+      "snippet": "“We at DB are anything but satisfied with these punctuality numbers,” a Deutsche Bahn spokesperson said in an emailed statement. “80 percent of all delays in long-distance transport are due to old, failure-prone and congested infrastructure. This also includes many malfunctions of our rail facilities.",
+      "title": "Germany's identity crisis: The trains no longer run on time",
+      "date": "Aug 5, 2025",
+      "link": "https://www.washingtonpost.com/world/2025/08/05/germany-trains-delays-broken-railroad/#:~:text=%E2%80%9CWe%20at%20DB%20are%20anything,malfunctions%20of%20our%20rail%20facilities.",
+      "displayed_link": "https://www.washingtonpost.com › world › 2025/08/05",
+      "source_logo": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/uOqQBNReEtxMmZwyI6Dw9jhvk1_xbbBIlV5qVbVAuzQ.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJXaHkgaXMgdGhlIERldXRzY2hlIEJhaG4gc28gZGVsYXllZD8iLCJsayI6IkdoOTNhSGtnYVhNZ1pHVjFkSE5qYUdVZ1ltRm9iaUJ6YnlCa1pXeGhlV1ZrIiwiYnMiOiJjNDJRelVyRFFCREg2WFZQZ3BjU3hQNkZIdnk0U0Y2Z1VBUU5lTkJUd2RzMG1YU1hOck5oZDBMSXpXZndDZlNGZkNiVDFpSXBQWGlkLWMzX1k4eUx1VnRZVXJnSXRZemFlbUZJVXkwNW9QUUJEOXhvelB2Tm5Lek14aF8zNldWeVVSeUd5MzZJdFJlbHRmNWVtVGR6OC1SYkZCNFpWcXdnQkM0YktWQUdYeDNydlVfVDItVGE3bmwzZ2g5WW1hLVJlZDNGdFZUWExCR3VSTlZCQXpuWlZ0aVFNcWlfelZDNUdMZTczSXR3cnM0TFdxZDIxX0lveE9jOHpaTEg5ai02N3BUdU1PT3ptUzVzZDNqb3dBclI5X0NHT2k1bTQtX3o5Q3FadEh0MC1ORV83R3owQXciLCJpZCI6ImZjX1ZOT01hZlhkSEtYYzJyb1A4b3lWOEFrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVFEwMVZaWGd3VDNoVlptSkdTV0pPUkU5TU9WaEdSMG95TTI5RllWSTVlbXhzYkhKWE9Ib3lhV3N0UWpjdFdEQlhSRlZOWDBabU1IUTBOWE55WkhVdGRWVTNZVlpWWHpWeWNtdE1kVlE0ZWtkSlpHeFVVWE5tT1RORFp4SVhWazVQVFdGbVdHUklTMWhqTW5KdlVEaHZlVlk0UVdzYUlrRktTMHhHYlV0NlVXVmhaMFpIWmtwbVdXTmtNSHBaVUZkelFpMXJXRWsyU2tFIiwiZmN2IjoiMyIsImVpIjoiVk5PTWFmWGRIS1hjMnJvUDhveVY4QWsiLCJxYyI6IkNpRmpkWE4wYjIxbGNpQnpkWEJ3YjNKMElHOW1JR1JsZFhSelkyaGxJR0poYUc0UUFIMGNWUlFfIiwicXVlc3Rpb24iOiJXaHkgaXMgdGhlIERldXRzY2hlIEJhaG4gc28gZGVsYXllZD8iLCJsayI6IkdoOTNhSGtnYVhNZ1pHVjFkSE5qYUdVZ1ltRm9iaUJ6YnlCa1pXeGhlV1ZrIiwiYnMiOiJjNDJRelVyRFFCREg2WFZQZ3BjU3hQNkZIdnk0U0Y2Z1VBUU5lTkJUd2RzMG1YU1hOck5oZDBMSXpXZndDZlNGZkNiVDFpSXBQWGlkLWMzX1k4eUx1VnRZVXJnSXRZemFlbUZJVXkwNW9QUUJEOXhvelB2Tm5Lek14aF8zNldWeVVSeUd5MzZJdFJlbHRmNWVtVGR6OC1SYkZCNFpWcXdnQkM0YktWQUdYeDNydlVfVDItVGE3bmwzZ2g5WW1hLVJlZDNGdFZUWExCR3VSTlZCQXpuWlZ0aVFNcWlfelZDNUdMZTczSXR3cnM0TFdxZDIxX0lveE9jOHpaTEg5ai02N3BUdU1PT3ptUzVzZDNqb3dBclI5X0NHT2k1bTQtX3o5Q3FadEh0MC1ORV83R3owQXciLCJpZCI6ImZjX1ZOT01hZlhkSEtYYzJyb1A4b3lWOEFrXzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Contact by phone",
+      "link": "https://int.bahn.de/en/help/contact/telefon",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://int.bahn.de/en/help/contact/telefon&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECBgQAQ",
+      "displayed_link": "https://int.bahn.de › help › contact › telefon",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFqssgbU64MsJgRVcF0zCR2w.png",
+      "snippet": "DB customer service phone number. Phone number +49 30 2970. Here you can receive help and information on the following topics.",
+      "snippet_highlighted_words": [
+        "DB customer service phone number"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "DB customer service phone number. Phone number +49 30 2970. Here you can receive help and information on the following topics.",
+          "source_info_link": "https://int.bahn.de/en/help/contact/telefon",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFhIUmrZMzJo_I9xdF6Eq0g4FKRrSYfdhOZuoGuZKS49J.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://int.bahn.de/en/help/contact/telefon&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fint.bahn.de%2Fen%2Fhelp%2Fcontact%2Ftelefon",
+      "source": "Deutsche Bahn"
+    },
+    {
+      "position": 2,
+      "title": "Help and contact",
+      "link": "https://int.bahn.de/en/help",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://int.bahn.de/en/help&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECBkQAQ",
+      "displayed_link": "https://int.bahn.de › help",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFm4j4aqB1ynRL8TmaVNVVm8.png",
+      "snippet": "Do you have questions about your rail journey? Have you lost something? We can help you with your DB-related concerns. Use our self-services on this page.",
+      "snippet_highlighted_words": [
+        "help",
+        "DB",
+        "services"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Do you have questions about your rail journey? Have you lost something? We can help you with your DB-related concerns. Use our self-services on this page.",
+          "source_info_link": "https://int.bahn.de/en/help",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFtyecdLDkpQsRoSLE-Gmd4u4CkqZi3NgVW_asM0j28RK.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://int.bahn.de/en/help&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fint.bahn.de%2Fen%2Fhelp",
+      "source": "Deutsche Bahn"
+    },
+    {
+      "position": 3,
+      "title": "Contact by phone or online form",
+      "link": "https://int.bahn.de/en/help/contact",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://int.bahn.de/en/help/contact&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECBcQAQ",
+      "displayed_link": "https://int.bahn.de › help › contact",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFhBGhWm2DBmW54TYsE0KjAM.png",
+      "snippet": "Do you have any questions for us? Here you will find the relevant telephone numbers and contact addresses. To the telephone numbers and contact addresses To ...",
+      "snippet_highlighted_words": [
+        "relevant telephone numbers and contact addresses"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Do you have any questions for us? Here you will find the relevant telephone numbers and contact addresses. To the telephone numbers and contact addresses To ...",
+          "source_info_link": "https://int.bahn.de/en/help/contact",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFr4i9Mvn8yINTJQpK2vYDyzFxhE9NiXHF7dwIRipoct8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://int.bahn.de/en/help/contact&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fint.bahn.de%2Fen%2Fhelp%2Fcontact",
+      "source": "Deutsche Bahn"
+    },
+    {
+      "position": 4,
+      "title": "How the hell do I speak to an operator when calling ...",
+      "link": "https://www.reddit.com/r/AskAGerman/comments/1m31xwg/how_the_hell_do_i_speak_to_an_operator_when/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/AskAGerman/comments/1m31xwg/how_the_hell_do_i_speak_to_an_operator_when/&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECB0QAQ",
+      "displayed_link": "10+ comments · 6 months ago",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFnYxHI0F-lcJgLfvsDwJAUg.png",
+      "snippet": "I tried +49 30 2970 again the next day (afternoon in US, evening in Germany) and it finally gave me the \"press 9 for English\" option, and I ...",
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Contacting Deutsche Bahn? : r/reisende - Reddit",
+            "link": "https://www.reddit.com/r/reisende/comments/1jtguvj/deutsche_bahn_kontaktieren/?tl=en",
+            "answer_count": 20,
+            "date": "Apr 7, 2025"
+          },
+          {
+            "title": "Bahn.de account support in English? : r/germany - Reddit",
+            "link": "https://www.reddit.com/r/germany/comments/z3nxah/bahnde_account_support_in_english/",
+            "answer_count": 8,
+            "date": "Nov 24, 2022"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "I tried +49 30 2970 again the next day (afternoon in US, evening in Germany) and it finally gave me the \"press 9 for English\" option, and I ...",
+          "source_info_link": "https://www.reddit.com/r/AskAGerman/comments/1m31xwg/how_the_hell_do_i_speak_to_an_operator_when/",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFgBmeozjfgtsMh4K0uMI32GtsO5PNofhGtgenQkYySTG.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/AskAGerman/comments/1m31xwg/how_the_hell_do_i_speak_to_an_operator_when/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FAskAGerman%2Fcomments%2F1m31xwg%2Fhow_the_hell_do_i_speak_to_an_operator_when%2F",
+      "source": "Reddit · r/AskAGerman"
+    },
+    {
+      "position": 5,
+      "title": "Our online contact forms",
+      "link": "https://int.bahn.de/en/help/contact/online-contact-forms",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://int.bahn.de/en/help/contact/online-contact-forms&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECBYQAQ",
+      "displayed_link": "https://int.bahn.de › help › contact › online-contact-forms",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFjldoR9lGyfVSQ681Wb_2s0.png",
+      "snippet": "Our online contact forms. Here you will find the most important online forms for getting in touch with Deutsche Bahn.",
+      "snippet_highlighted_words": [
+        "online contact forms"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our online contact forms. Here you will find the most important online forms for getting in touch with Deutsche Bahn.",
+          "source_info_link": "https://int.bahn.de/en/help/contact/online-contact-forms",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFqDDlQwD3Ep6A2G1D2gvy1Eysmt4FHdsZSNixb7tO7sc.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://int.bahn.de/en/help/contact/online-contact-forms&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fint.bahn.de%2Fen%2Fhelp%2Fcontact%2Fonline-contact-forms",
+      "source": "Deutsche Bahn"
+    },
+    {
+      "position": 6,
+      "title": "Help with Deutsche Bahn Customer Service Telephone ...",
+      "link": "https://www.tripadvisor.com/ShowTopic-g1-i12483-k12047819-o10-Help_with_Deutsche_Bahn_Customer_Service_Telephone_Numbers-Train_Travel.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tripadvisor.com/ShowTopic-g1-i12483-k12047819-o10-Help_with_Deutsche_Bahn_Customer_Service_Telephone_Numbers-Train_Travel.html&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECFQQAQ",
+      "displayed_link": "https://www.tripadvisor.com › ShowTopic-g1-i12483-k...",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFtE7nvqkP3QibDbioQSndho.png",
+      "date": "Oct 20, 2018",
+      "snippet": "US telephone number for Deutsche Bahn Customer Service is (646) 883-3264. This is NOT a toll-free number. Customer Service Rep spoke excellent English and was ...",
+      "snippet_highlighted_words": [
+        "646) 883-3264"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Telephonining Deutsche Bahn - Train Travel Forum ...",
+            "link": "https://www.tripadvisor.com/ShowTopic-g1-i12483-k7001175-o10-Telephonining_Deutsche_Bahn-Train_Travel.html",
+            "answer_count": 14,
+            "date": "Nov 20, 2013"
+          },
+          {
+            "title": "DB Bahn does not care customer service at all ...",
+            "link": "https://www.tripadvisor.com/ShowTopic-g187275-i116-k9800286-DB_Bahn_does_not_care_customer_service_at_all-Germany.html",
+            "answer_count": 18,
+            "date": "Aug 21, 2016"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "US telephone number for Deutsche Bahn Customer Service is (646) 883-3264. This is NOT a toll-free number. Customer Service Rep spoke excellent English and was ...",
+          "source_info_link": "https://www.tripadvisor.com/ShowTopic-g1-i12483-k12047819-o10-Help_with_Deutsche_Bahn_Customer_Service_Telephone_Numbers-Train_Travel.html",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFgNHhtijuXPLM1mc4eJ2oAXVsy-Nfz71yqrAjGt9ciNf.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tripadvisor.com/ShowTopic-g1-i12483-k12047819-o10-Help_with_Deutsche_Bahn_Customer_Service_Telephone_Numbers-Train_Travel.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tripadvisor.com%2FShowTopic-g1-i12483-k12047819-o10-Help_with_Deutsche_Bahn_Customer_Service_Telephone_Numbers-Train_Travel.html",
+      "source": "Tripadvisor"
+    },
+    {
+      "position": 7,
+      "title": "Deutsche Bahn Customer Service Contacts",
+      "link": "https://www.elliott.org/company-contacts/deutsche-bahn/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.elliott.org/company-contacts/deutsche-bahn/&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECFoQAQ",
+      "displayed_link": "https://www.elliott.org › company-contacts › deutsche-...",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFtawI_cU8A5WSvFEuPuNgQc.png",
+      "snippet": "What's Your Problem? If you have a consumer problem, please contact our team at Elliott Advocacy through this form. We're always here to help. Our help is free.",
+      "snippet_highlighted_words": [
+        "contact our team at Elliott Advocacy through this form"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "What's Your Problem? If you have a consumer problem, please contact our team at Elliott Advocacy through this form. We're always here to help. Our help is free.",
+          "source_info_link": "https://www.elliott.org/company-contacts/deutsche-bahn/",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFohoL9uH5OCeh-AwF082AwO547K_Mxrv8F6IG8pANPi1.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.elliott.org/company-contacts/deutsche-bahn/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.elliott.org%2Fcompany-contacts%2Fdeutsche-bahn%2F",
+      "source": "Elliott Report"
+    },
+    {
+      "position": 8,
+      "title": "IR-Team",
+      "link": "https://www.deutschebahn.com/en/ir__contact-6934816",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.deutschebahn.com/en/ir__contact-6934816&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECFcQAQ",
+      "displayed_link": "https://www.deutschebahn.com › ir__contact-6934816",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFs9zEHLsFeQFOdda7cpVikY.png",
+      "snippet": "Our service number +49 030 2970 gives you direct access to all of our telephone services. The access includes information regarding general information.",
+      "snippet_highlighted_words": [
+        "Our service number +49 030 2970"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our service number +49 030 2970 gives you direct access to all of our telephone services. The access includes information regarding general information.",
+          "source_info_link": "https://www.deutschebahn.com/en/ir__contact-6934816",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFn15xRTCriBCQ3Ix0yVEzKFoYRok1xybUho3mBKezSH-.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.deutschebahn.com/en/ir__contact-6934816&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.deutschebahn.com%2Fen%2Fir__contact-6934816",
+      "source": "DB Konzern"
+    },
+    {
+      "position": 9,
+      "title": "Info & services",
+      "link": "https://int.bahn.de/en/booking-information",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://int.bahn.de/en/booking-information&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECFUQAQ",
+      "displayed_link": "https://int.bahn.de › booking-information",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFtl9K-uUqTVEEBsrqq8qoso.png",
+      "snippet": "Here you will find everything you need to know about your booking and your journey. Find information about changing or cancelling your ticket and about your ...",
+      "snippet_highlighted_words": [
+        "Here you will find everything you need to know about your booking and your journey"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Here you will find everything you need to know about your booking and your journey. Find information about changing or cancelling your ticket and about your ...",
+          "source_info_link": "https://int.bahn.de/en/booking-information",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFonX4eIKeQsuXqXH83s8-uJzz7oP7-saaEVJx_b0o1p4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://int.bahn.de/en/booking-information&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fint.bahn.de%2Fen%2Fbooking-information",
+      "source": "Deutsche Bahn"
+    },
+    {
+      "position": 10,
+      "title": "Best Way to Contact DB Bahn From U.S. About a Problem",
+      "link": "https://community.ricksteves.com/travel-forum/transportation/best-way-to-contact-db-bahn-from-u-s-about-a-problem",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://community.ricksteves.com/travel-forum/transportation/best-way-to-contact-db-bahn-from-u-s-about-a-problem&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4QFnoECFEQAQ",
+      "displayed_link": "https://community.ricksteves.com › transportation › best-...",
+      "favicon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFhWP3OoRtgoIUcuqXGvM-r4.jpeg",
+      "date": "May 27, 2010",
+      "snippet": "If you only speak English, you might try writing to sales@bahn.co.uk. They do speak English. Posted by Cate. Tacoma, WA ...",
+      "snippet_highlighted_words": [
+        "sales@bahn.co.uk"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "If you only speak English, you might try writing to sales@bahn.co.uk. They do speak English. Posted by Cate. Tacoma, WA ...",
+          "source_info_link": "https://community.ricksteves.com/travel-forum/transportation/best-way-to-contact-db-bahn-from-u-s-about-a-problem",
+          "icon": "https://serpapi.com/searches/698cd354f0114a0111b9986d/images/aEWPR2tW-f5Sj9kEywrLFp7AWZ7qaoi66lT_9XndxD0krzT9iuFa3I2MzClieLxR.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://community.ricksteves.com/travel-forum/transportation/best-way-to-contact-db-bahn-from-u-s-about-a-problem&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcommunity.ricksteves.com%2Ftravel-forum%2Ftransportation%2Fbest-way-to-contact-db-bahn-from-u-s-about-a-problem",
+      "source": "Rick Steves"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Customer support of deutsche bahn telephone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+support+of+deutsche+bahn+telephone+number&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+support+of+deutsche+bahn+telephone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer support of deutsche bahn phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+support+of+deutsche+bahn+phone+number&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+support+of+deutsche+bahn+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer support of deutsche bahn reddit",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+support+of+deutsche+bahn+reddit&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+support+of+deutsche+bahn+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer support of deutsche bahn germany",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+support+of+deutsche+bahn+germany&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+support+of+deutsche+bahn+germany"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer support of deutsche bahn email",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+support+of+deutsche+bahn+email&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+support+of+deutsche+bahn+email"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer support of deutsche bahn chat",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+support+of+deutsche+bahn+chat&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+support+of+deutsche+bahn+chat"
+    },
+    {
+      "block_position": 1,
+      "query": "Customer support of deutsche bahn number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Customer+support+of+deutsche+bahn+number&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Customer+support+of+deutsche+bahn+number"
+    },
+    {
+      "block_position": 1,
+      "query": "DB International contact",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=DB+International+contact&sa=X&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=DB+International+contact"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=10&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=10&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=20&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=30&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=40&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=50&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=60&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=70&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=80&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=customer+support+of+Deutsche+Bahn&sca_esv=5b6dfac1f9c325dc&ei=VNOMafXdHKXc2roP8oyV8Ak&start=90&sa=N&sstk=Af77f_diqATlcLjQNGIpga9CXLGdVY6vjFU__htuHuIg84plp4tFzVHku7zD933PhQ2ze0GIiijk1qlDL8deSqspUBaG25R6mndV7w&ved=2ahUKEwj1146dkdKSAxUlrlYBHXJGBZ4Q8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=customer+support+of+Deutsche+Bahn&start=90"
+    }
+  }
+}

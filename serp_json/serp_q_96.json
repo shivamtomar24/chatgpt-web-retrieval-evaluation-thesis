@@ -1,0 +1,438 @@
+{
+  "search_metadata": {
+    "id": "698cd56bd355ccfa72d533a2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/1nEyQJ4Bbr9QqcBolrlqsA/698cd56bd355ccfa72d533a2.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/1nEyQJ4Bbr9QqcBolrlqsA/698cd56bd355ccfa72d533a2.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:55 UTC",
+    "processed_at": "2026-02-11 19:15:55 UTC",
+    "google_url": "https://www.google.com/search?q=Latest+startup+funding+news&oq=Latest+startup+funding+news&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/1nEyQJ4Bbr9QqcBolrlqsA/698cd56bd355ccfa72d533a2.html",
+    "total_time_taken": 1.25
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Latest startup funding news",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Latest startup funding news",
+    "total_results": 173000000,
+    "time_taken_displayed": 0.42,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+    "page_token": "lmFNCnicxZVdc6o4GMev94MsNz0VtHqqnWF2EsAa0BaoL9veMBAwIm-WoOje7XfZu_1G59OcgGix2u52Zmc2M0BInjwvyY8_f_4V-nHw45e_F1m2onc8n-d5gyQJCb0GTiLeprsY8_MkpCle_EZCcU25RSh6MbfbiDccpqLAeb7oPMxGtqNh-fla7q27Otlo5tpIuHK5aDk29ZbM-3ZJeYtnt-DXG5m9NGjDixumPjN67bkwNPNGS2j2Go-8HTED8J83xC7DYDdNKV6N2pTELlLeP2gEgWKRVF9UjpReD22092oYigSL98klTwqLxJqqsr5uZXKLVDPwzDaop5gXwcZFjooBiHFmfCH7yqN2cfJyTHQoKN-XB84Dvdk-Vx0D3AMwaIPjbowKx7CKKgP4bBQTe4cKeASoO8DIJ2ceD6UgII1AO9B3nyegUS1KYcJc8i5hzAi8k7JHk_fxApedlBYoSeOekPSlaPC63P4B481sow-nQpib0_7UHKaU8NhhdmFiu55rLSzhWwktpkdqaZ3afhjP7tv938c93Bg2YPOIbFk9PNlTVklV979qH51T6eQJGm8Hphe7B5-OFnIOZKXGJ6r2-wKyh_mq7ZEF9dOoQ12uCk6GB-_Tq2IQRs2o6iNS3wcFVP4VVooEEQFI2i8b1YpEwGS7pzBLbR8KX8q89ASBQaqdRgeMd6UR3A8Z7EMb5tAvxiRgskcRughplhkryin8o7ein1mB5h7ZL7fkH-YRODD6Drk6qsqoE80n8qTV7azXr7aGM6cTo5WsrvukQjOJnC8oKv4_4K3pbQGv-Q5e8hm8BCmf6e1RZg5669f09vTcSAXvUW9v3uvtG7xBDd5LensC7xP4BN5i2SV44Tm86BRe42N4C72t4L0H8FRv1YPe1uD9st5uvqC3JcPe_nEqvusl-ViEle4wJnJPRTsyvlf9ZG5fx1O9u9qwD-NMhOdRdme74TfLd-9gS812LvcqDu3Mo9kVzew0W6-u5uvY9WNyFXs55aIwTUTB_r5Qb2VLs8ZARdPUDkJr2uzC5twau99bkaO8KCtf71yHur6QKHJ2417HnAayMCOLYLOcmOPN6jrNmtRw-jhba4YWb8F0MrEet_72te2gTkyX2oMwCLqu6it5-NIELiO41wIWEuBKDRMZLgkedZHdhY9lVlTs57fgSc1i-NLmohSL7DzbAXhg_05SoMJRbFse3Yhe13Fum7iH8S32Wq7LRSTbrcR2k6NxKjZ_AjJkxgo",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=lmFNCnicxZVdc6o4GMev94MsNz0VtHqqnWF2EsAa0BaoL9veMBAwIm-WoOje7XfZu_1G59OcgGix2u52Zmc2M0BInjwvyY8_f_4V-nHw45e_F1m2onc8n-d5gyQJCb0GTiLeprsY8_MkpCle_EZCcU25RSh6MbfbiDccpqLAeb7oPMxGtqNh-fla7q27Otlo5tpIuHK5aDk29ZbM-3ZJeYtnt-DXG5m9NGjDixumPjN67bkwNPNGS2j2Go-8HTED8J83xC7DYDdNKV6N2pTELlLeP2gEgWKRVF9UjpReD22092oYigSL98klTwqLxJqqsr5uZXKLVDPwzDaop5gXwcZFjooBiHFmfCH7yqN2cfJyTHQoKN-XB84Dvdk-Vx0D3AMwaIPjbowKx7CKKgP4bBQTe4cKeASoO8DIJ2ceD6UgII1AO9B3nyegUS1KYcJc8i5hzAi8k7JHk_fxApedlBYoSeOekPSlaPC63P4B481sow-nQpib0_7UHKaU8NhhdmFiu55rLSzhWwktpkdqaZ3afhjP7tv938c93Bg2YPOIbFk9PNlTVklV979qH51T6eQJGm8Hphe7B5-OFnIOZKXGJ6r2-wKyh_mq7ZEF9dOoQ12uCk6GB-_Tq2IQRs2o6iNS3wcFVP4VVooEEQFI2i8b1YpEwGS7pzBLbR8KX8q89ASBQaqdRgeMd6UR3A8Z7EMb5tAvxiRgskcRughplhkryin8o7ein1mB5h7ZL7fkH-YRODD6Drk6qsqoE80n8qTV7azXr7aGM6cTo5WsrvukQjOJnC8oKv4_4K3pbQGv-Q5e8hm8BCmf6e1RZg5669f09vTcSAXvUW9v3uvtG7xBDd5LensC7xP4BN5i2SV44Tm86BRe42N4C72t4L0H8FRv1YPe1uD9st5uvqC3JcPe_nEqvusl-ViEle4wJnJPRTsyvlf9ZG5fx1O9u9qwD-NMhOdRdme74TfLd-9gS812LvcqDu3Mo9kVzew0W6-u5uvY9WNyFXs55aIwTUTB_r5Qb2VLs8ZARdPUDkJr2uzC5twau99bkaO8KCtf71yHur6QKHJ2417HnAayMCOLYLOcmOPN6jrNmtRw-jhba4YWb8F0MrEet_72te2gTkyX2oMwCLqu6it5-NIELiO41wIWEuBKDRMZLgkedZHdhY9lVlTs57fgSc1i-NLmohSL7DzbAXhg_05SoMJRbFse3Yhe13Fum7iH8S32Wq7LRSTbrcR2k6NxKjZ_AjJkxgo"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Tech Funding News | Global technology startup funding news",
+      "link": "https://techfundingnews.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://techfundingnews.com/&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECBkQAQ",
+      "displayed_link": "https://techfundingnews.com",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03SVJ9O9bLsa0dbxThU_Avaw.png",
+      "snippet": "Get latest updates on the best funding news from technology startups across the globe. Covering AI, fintech, crypto, VC funding and more.",
+      "snippet_highlighted_words": [
+        "latest",
+        "funding news",
+        "startups",
+        "funding"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "UK Tech News",
+            "link": "https://techfundingnews.com/category/uk/"
+          },
+          {
+            "title": "Funding News",
+            "link": "https://techfundingnews.com/category/funding/"
+          },
+          {
+            "title": "Latest News",
+            "link": "https://techfundingnews.com/category/latest-news/"
+          },
+          {
+            "title": "Acquisition News",
+            "link": "https://techfundingnews.com/category/acquisition/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Get latest updates on the best funding news from technology startups across the globe. Covering AI, fintech, crypto, VC funding and more.",
+          "source_info_link": "https://techfundingnews.com/",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03afymd2bAO0YxLd4QMiU3CKhRRhnIEJXq7kEb12kowb7.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://techfundingnews.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftechfundingnews.com%2F",
+      "source": "Tech Funding News"
+    },
+    {
+      "position": 2,
+      "title": "VC News Daily: Venture Capital Financings and Technology ...",
+      "link": "https://vcnewsdaily.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://vcnewsdaily.com/&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECBgQAQ",
+      "displayed_link": "https://vcnewsdaily.com",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03bjHK--j37Htav8gOFvWiUY.png",
+      "snippet": "Solace Health Raises $130M Series C Round · Stoke Space Technologies Nabs $860M Series D · Xplifi Announces Growth Financing Round · Skyryse Raises $300M Series C.",
+      "snippet_highlighted_words": [
+        "Solace Health Raises $130M Series C Round"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Solace Health Raises $130M Series C Round · Stoke Space Technologies Nabs $860M Series D · Xplifi Announces Growth Financing Round · Skyryse Raises $300M Series C.",
+          "source_info_link": "https://vcnewsdaily.com/",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03XSZtN47PYdK8arOS4E1j7Do7hSaC1lHLb3Nvy9P32L9.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://vcnewsdaily.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvcnewsdaily.com%2F",
+      "source": "VC News Daily"
+    },
+    {
+      "position": 3,
+      "title": "Crunchbase News: Data-driven reporting on private markets ...",
+      "link": "https://news.crunchbase.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://news.crunchbase.com/&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECBwQAQ",
+      "displayed_link": "https://news.crunchbase.com",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03SLQr-KxArYTVS4vNz4rCxk.jpeg",
+      "snippet": "Gen AI Video Startup Runway Raises $315M Led By General Atlantic At $5.3B Valuation · February 10, 2026 ; 5 Startup Sectors Seeing Big Funding Growth · February 9, ...",
+      "snippet_highlighted_words": [
+        "Gen AI Video Startup Runway Raises $315M Led By General Atlantic At $5.3B Valuation"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Gen AI Video Startup Runway Raises $315M Led By General Atlantic At $5.3B Valuation · February 10, 2026 ; 5 Startup Sectors Seeing Big Funding Growth · February 9, ...",
+          "source_info_link": "https://news.crunchbase.com/",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03VDWFdEWZP2AJ4hrwGH78i5GnC17wBUSisRsY_u-vrXr.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://news.crunchbase.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnews.crunchbase.com%2F",
+      "source": "Crunchbase News"
+    },
+    {
+      "position": 4,
+      "title": "Startups",
+      "link": "https://techcrunch.com/category/startups/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://techcrunch.com/category/startups/&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECCEQAQ",
+      "displayed_link": "https://techcrunch.com › category › startups",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03UJ7DxZdi1cQ2F-NvGa8OrY.jpeg",
+      "snippet": "Tech startup news that breaks down the funding, growth, and long-term trajectory of companies across every stage and industry. Startup coverage includes climate ...",
+      "snippet_highlighted_words": [
+        "startup news",
+        "funding",
+        "Startup"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tech startup news that breaks down the funding, growth, and long-term trajectory of companies across every stage and industry. Startup coverage includes climate ...",
+          "source_info_link": "https://techcrunch.com/category/startups/",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03UJ1o3noey8wUNTUAZhL2-hlHg4NmSUzW9c8tLuHaSYV.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://techcrunch.com/category/startups/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftechcrunch.com%2Fcategory%2Fstartups%2F",
+      "source": "TechCrunch"
+    },
+    {
+      "position": 5,
+      "title": "Best Startups with Recent Funding in 2026",
+      "link": "https://startups.gallery/news",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://startups.gallery/news&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECEUQAQ",
+      "displayed_link": "https://startups.gallery › news",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03V9d8Ya2yRMVOeDITIkB6D0.png",
+      "snippet": "Explore the top startups that recently raised funding rounds from leading investors. Stay updated with latest funding news in AI, fintech, and more.",
+      "snippet_highlighted_words": [
+        "Explore the top startups that recently raised funding rounds from leading investors"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore the top startups that recently raised funding rounds from leading investors. Stay updated with latest funding news in AI, fintech, and more.",
+          "source_info_link": "https://startups.gallery/news",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03TU4F9WWX9TTWvZiQZKAxTbLzX7AcKpjdMEuZ3dRg5Et.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://startups.gallery/news&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fstartups.gallery%2Fnews",
+      "source": "startups.gallery"
+    },
+    {
+      "position": 6,
+      "title": "Latest Funding News, Headlines, Stories, Opinions",
+      "link": "https://yourstory.com/category/funding",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://yourstory.com/category/funding&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECD8QAQ",
+      "displayed_link": "https://yourstory.com › category › funding",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03RNGqog57nbFqpZCLWw5W04.jpeg",
+      "snippet": "SpotDraft raises $8M from Qualcomm Ventures in extended Series B round to scale on-device AI for legal workflows · Funding.",
+      "snippet_highlighted_words": [
+        "SpotDraft raises $8M from Qualcomm Ventures"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SpotDraft raises $8M from Qualcomm Ventures in extended Series B round to scale on-device AI for legal workflows · Funding.",
+          "source_info_link": "https://yourstory.com/category/funding",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03T0zGxjqKejAqQuRHEMgXSjEf8EzOUNj4JXDl0wrNwbB.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://yourstory.com/category/funding&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fyourstory.com%2Fcategory%2Ffunding",
+      "source": "YourStory.com"
+    },
+    {
+      "position": 7,
+      "title": "Recent Fundings",
+      "link": "https://www.geekwire.com/fundings/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.geekwire.com/fundings/&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECEMQAQ",
+      "displayed_link": "https://www.geekwire.com › fundings",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03fGzahwsx1ONUyG68PyUFDQ.png",
+      "snippet": "A regularly updated, searchable and sortable list of recent startup funding deals in Seattle and the Pacific Northwest, as reported by GeekWire.",
+      "snippet_highlighted_words": [
+        "recent startup funding deals in Seattle and the Pacific Northwest"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A regularly updated, searchable and sortable list of recent startup funding deals in Seattle and the Pacific Northwest, as reported by GeekWire.",
+          "source_info_link": "https://www.geekwire.com/fundings/",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03U4Ol0lkYXga2KJyXHfkiwxc9KD6OhnFBg3m06I1K5RR.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.geekwire.com/fundings/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.geekwire.com%2Ffundings%2F",
+      "source": "GeekWire"
+    },
+    {
+      "position": 8,
+      "title": "Latest AI Startup Funding News and VC Investment Deals",
+      "link": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECEEQAQ",
+      "displayed_link": "https://www.crescendo.ai › news › latest-vc-investment-...",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03aMT-zV6B3KUAf5l0Y7iCKE.png",
+      "snippet": "Details: Enterprise AI platform Glean raised $150 million in Series F funding at a $7.2 billion valuation. The funding will be used to expand its enterprise AI ...",
+      "snippet_highlighted_words": [
+        "Enterprise AI platform Glean raised $150 million in Series F funding"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Details: Enterprise AI platform Glean raised $150 million in Series F funding at a $7.2 billion valuation. The funding will be used to expand its enterprise AI ...",
+          "source_info_link": "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03RI7P2OlMXmlD85gwH414vyFpS8BTz331_UIdA3ln47B.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.crescendo.ai%2Fnews%2Flatest-vc-investment-deals-in-ai-startups",
+      "source": "Crescendo.ai"
+    },
+    {
+      "position": 9,
+      "title": "Top Series A Startups 2026 — Sequoia, YC, A16Z, ...",
+      "link": "https://topstartups.io/?funding_round=Series%20A",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://topstartups.io/%3Ffunding_round%3DSeries%2520A&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECD0QAQ",
+      "displayed_link": "https://topstartups.io › funding_round=Series A",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03boSHt3pyclbgmZDz18Jn5o.png",
+      "snippet": "Track new startups funded by top investors. Powerful filters. Updates daily. · Pogo · Blossom · Listen Labs · Traba · OpenRouter · Vivodyne · Reflect Orbital · Ataraxis ...",
+      "snippet_highlighted_words": [
+        "Track new startups funded by top investors"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Track new startups funded by top investors. Powerful filters. Updates daily. · Pogo · Blossom · Listen Labs · Traba · OpenRouter · Vivodyne · Reflect Orbital · Ataraxis ...",
+          "source_info_link": "https://topstartups.io/?funding_round=Series%20A",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03XlL5gJPWOkC3rfEv70kRWliv_4iDxOc-tuL75w9EKT8.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://topstartups.io/?funding_round=Series%20A&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftopstartups.io%2F%3Ffunding_round%3DSeries%2520A",
+      "source": "Top Startups"
+    },
+    {
+      "position": 10,
+      "title": "LatamList - Latin American Startup and Technology News",
+      "link": "https://latamlist.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://latamlist.com/&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQFnoECD4QAQ",
+      "displayed_link": "https://latamlist.com",
+      "favicon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03ezpM3dP5zpqSsVRwm2Pt4o.png",
+      "snippet": "Clara renews $150M credit line with Goldman Sachs · Avenia raises $17M Series A · Clara renews $150M credit line, Ep 225 · Quipu raises $300K bridge round led by ...",
+      "snippet_highlighted_words": [
+        "Clara renews $150M credit line with Goldman Sachs"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Startup News",
+            "link": "https://latamlist.com/category/startup-news/"
+          },
+          {
+            "title": "Venture Capital",
+            "link": "https://latamlist.com/category/venture-capital/"
+          },
+          {
+            "title": "Ecosystem",
+            "link": "https://latamlist.com/category/ecosystem/"
+          },
+          {
+            "title": "Voices",
+            "link": "https://latamlist.com/category/voices/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Clara renews $150M credit line with Goldman Sachs · Avenia raises $17M Series A · Clara renews $150M credit line, Ep 225 · Quipu raises $300K bridge round led by ...",
+          "source_info_link": "https://latamlist.com/",
+          "icon": "https://serpapi.com/searches/698cd56bd355ccfa72d533a2/images/iMLs6BUUY0ojKPCsmts03SS21FwpHBP4UJ-dDrH5zfldrgwG28ImaEMtUPvlZVXb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://latamlist.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Flatamlist.com%2F",
+      "source": "LatamList"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Series A funding news",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=Series+A+funding+news&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Series+A+funding+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Startup funding news India",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=Startup+funding+news+India&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Startup+funding+news+India"
+    },
+    {
+      "block_position": 1,
+      "query": "Latest funding news in India",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=Latest+funding+news+in+India&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+funding+news+in+India"
+    },
+    {
+      "block_position": 1,
+      "query": "Seed funding news",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=Seed+funding+news&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Seed+funding+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Venture Capital news daily newsletter",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=Venture+Capital+news+daily+newsletter&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Venture+Capital+news+daily+newsletter"
+    },
+    {
+      "block_position": 1,
+      "query": "Tech funding news",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=Tech+funding+news&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Tech+funding+news"
+    },
+    {
+      "block_position": 1,
+      "query": "Recent venture capital deals",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=Recent+venture+capital+deals&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Recent+venture+capital+deals"
+    },
+    {
+      "block_position": 1,
+      "query": "AI funding news",
+      "link": "https://www.google.com/search?sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&q=AI+funding+news&sa=X&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=AI+funding+news"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=10&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=10&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=20&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=30&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=40&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=50&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=60&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=70&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=80&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Latest+startup+funding+news&sca_esv=e8bb71c9cc7ce2dd&gl=us&hl=en&ei=bNWMabKcDY-D9u8PgvKRuQo&start=90&sa=N&sstk=Af77f_cJIJhUjt8CmkqKhpO6i0ZL08FtTTDvq_b29dFKXJFS0D2s7vEbcZqZuoyZ9NCvgaeCoMu7x8nrXRoTuCoPge0lBxcmsmWPEA&ved=2ahUKEwiygsqck9KSAxWPgf0HHQJ5JKcQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=10&q=Latest+startup+funding+news&start=90"
+    }
+  }
+}

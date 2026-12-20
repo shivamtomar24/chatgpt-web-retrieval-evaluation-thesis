@@ -1,0 +1,707 @@
+{
+  "search_metadata": {
+    "id": "698cd39403610ac1fb836893",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/T--QzhMeLz7XhbTlyNw6FQ/698cd39403610ac1fb836893.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/T--QzhMeLz7XhbTlyNw6FQ/698cd39403610ac1fb836893.json_with_pixel_position",
+    "created_at": "2026-02-11 19:08:04 UTC",
+    "processed_at": "2026-02-11 19:08:04 UTC",
+    "google_url": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&oq=Download+Adobe+Photoshop+official+page&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/T--QzhMeLz7XhbTlyNw6FQ/698cd39403610ac1fb836893.html",
+    "total_time_taken": 3.09
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Download Adobe Photoshop official page",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Download Adobe Photoshop official page",
+    "total_results": 47300000,
+    "time_taken_displayed": 0.73,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "ads": [
+    {
+      "position": 1,
+      "block_position": "top",
+      "title": "Adobe Photoshop | Start Your Free Trial | More Power to the Creators",
+      "link": "https://www.adobe.com/products/photoshop/landpa.html",
+      "displayed_link": "https://www.adobe.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjH8tG8kdKSAxVGvKYDHXGfAX4YACICCAEQABoCdGI&ae=2&aspm=1&co=1&ase=2&gclid=EAIaIQobChMIx_LRvJHSkgMVRrymAx1xnwF-EAAYASAAEgLnTfD_BwE&cid=CAASuwHkaIkNUSE89sc0zDVcjVJsYAJurUdxzmKAQq88CWrlakJq1sRgHvWnshmEp0-zoCyq4_JCuljd3WL9BvKzXjXZ4QyQNePgctINPrBieZaVa1kXP3XSt2XABA-dPc2O8Hk3ihk-OwPfdh57ecFIevLrzHdUpvtlD1wL-CpWU4iXbsSMuy0j1jgO-ziCNs8VHp4Kq1NIaqqMCUX6TyoMRmuDW801Hlbv0fHznAe7IwSskLVOx6FTWLYO4NSx&cce=2&category=acrcp_v1_35&sig=AOD64_1jGwBO0XHYTeJCChjIineA_KtvTg&q&nis=4&adurl",
+      "description": "Save Time in Photoshop by Replacing a Selected Area or Background with AI Doing the Work. Make Pixel-Perfect Photos and Designs with All the Power and Creative Control You Need. Crop an Image.",
+      "source": "Adobe",
+      "sitelinks": [
+        {
+          "title": "Official Site",
+          "link": "https://www.adobe.com/products/photoshop/landpa.html?sdid=2SLRBXWL&mv=search&mv2=paidsearch%7Bignore%7D&ef_id=%7Bgclid%7D:G:s&s_kwcid=AL!3085!3!%7Bcreative%7D!%7Bmatchtype%7D!%7Bplacement%7D!%7Bnetwork%7D!%7Bproduct_partition_id%7D!%7Bkeyword%7D!%7Bcampaignid%7D!%7Badgroupid%7D",
+          "snippets": [
+            "Make Pixel-Perfect Photos and Designs with All the Power and Creative Control You Need."
+          ]
+        },
+        {
+          "title": "Photoshop Free Trial",
+          "link": "https://www.adobe.com/products/photoshop/free-trial-download.html?sdid=N3PCRNMK&mv=search&mv2=paidsearch",
+          "snippets": [
+            "Create Gorgeous Photos & Graphics. Start Your 7-day Free Trial Now."
+          ]
+        },
+        {
+          "title": "Creative Cloud Pro",
+          "link": "https://www.adobe.com/creativecloud/pro.html?sdid=WG1BJ722&mv=search&mv2=paidsearch",
+          "snippets": [
+            "Create Anything Anywhere With 20+ Apps & Creative AI. Try It Now."
+          ]
+        },
+        {
+          "title": "Image Editing and Design App",
+          "link": "https://www.adobe.com/products/photoshop/landpa.html?sdid=2SLRBXWL&mv=search&mv2=paidsearch%7Bignore%7D&ef_id=%7Bgclid%7D:G:s&s_kwcid=AL!3085!3!%7Bcreative%7D!%7Bmatchtype%7D!%7Bplacement%7D!%7Bnetwork%7D!%7Bproduct_partition_id%7D!%7Bkeyword%7D!%7Bcampaignid%7D!%7Badgroupid%7D",
+          "snippets": [
+            "Use Photoshop's Comprehensive Range of Tools to Create, Modify, Refine and Remix Images."
+          ]
+        },
+        {
+          "title": "Compare Photoshop Plans",
+          "link": "https://www.adobe.com/products/photoshop/plans.html?sdid=N7FDRJWJ&mv=search&mv2=paidsearch",
+          "snippets": [
+            "Find the Plan That's Right for You. The Choice is Yours."
+          ]
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "block_position": "bottom",
+      "title": "Adobe Photoshop | Start Your Free Trial | More Power to the Creators",
+      "link": "https://www.adobe.com/products/photoshop/landpa.html",
+      "displayed_link": "https://www.adobe.com",
+      "tracking_link": "https://www.google.com/aclk?sa=L&ai=DChsSEwjH8tG8kdKSAxVGvKYDHXGfAX4YACICCAIQABoCdGI&ae=2&aspm=1&co=1&ase=2&gclid=EAIaIQobChMIx_LRvJHSkgMVRrymAx1xnwF-EAMYASAAEgJy2PD_BwE&cid=CAASuwHkaIkNUSE89sc0zDVcjVJsYAJurUdxzmKAQq88CWrlakJq1sRgHvWnshmEp0-zoCyq4_JCuljd3WL9BvKzXjXZ4QyQNePgctINPrBieZaVa1kXP3XSt2XABA-dPc2O8Hk3ihk-OwPfdh57ecFIevLrzHdUpvtlD1wL-CpWU4iXbsSMuy0j1jgO-ziCNs8VHp4Kq1NIaqqMCUX6TyoMRmuDW801Hlbv0fHznAe7IwSskLVOx6FTWLYO4NSx&cce=2&category=acrcp_v1_35&sig=AOD64_2TZkY7MZmRwYVEsKb-zKsyDFUuTg&q&nis=4&adurl",
+      "description": "Save Time in Photoshop by Replacing a Selected Area or Background with AI Doing the Work. Make Pixel-Perfect Photos and Designs with All the Power and Creative Control You Need. Replace Your Background. Modify Color and Tone.",
+      "source": "Adobe",
+      "sitelinks": [
+        {
+          "title": "Official Site",
+          "link": "https://www.adobe.com/products/photoshop/landpa.html?sdid=2SLRBXWL&mv=search&mv2=paidsearch%7Bignore%7D&ef_id=%7Bgclid%7D:G:s&s_kwcid=AL!3085!3!%7Bcreative%7D!%7Bmatchtype%7D!%7Bplacement%7D!%7Bnetwork%7D!%7Bproduct_partition_id%7D!%7Bkeyword%7D!%7Bcampaignid%7D!%7Badgroupid%7D&mv=search"
+        },
+        {
+          "title": "Photoshop Free Trial",
+          "link": "https://www.adobe.com/products/photoshop/free-trial-download.html?sdid=N3PCRNMK&mv=search&mv2=paidsearch"
+        },
+        {
+          "title": "Creative Cloud Pro",
+          "link": "https://www.adobe.com/creativecloud/pro.html?sdid=WG1BJ722&mv=search&mv2=paidsearch"
+        },
+        {
+          "title": "Image Editing and Design App",
+          "link": "https://www.adobe.com/products/photoshop/landpa.html?sdid=2SLRBXWL&mv=search&mv2=paidsearch%7Bignore%7D&ef_id=%7Bgclid%7D:G:s&s_kwcid=AL!3085!3!%7Bcreative%7D!%7Bmatchtype%7D!%7Bplacement%7D!%7Bnetwork%7D!%7Bproduct_partition_id%7D!%7Bkeyword%7D!%7Bcampaignid%7D!%7Badgroupid%7D&mv=search"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is there a downloadable version of Photoshop?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, you can download Photoshop through an Adobe Creative Cloud subscription or a free trial, which gives you access to the full desktop software for Windows/macOS, plus mobile (iOS/Android) and web versions, though older standalone free versions don't exist officially. For free alternatives, you can use the streamlined Photoshop on the web (limited features), the free Photoshop mobile app, or open-source options like GIMP.",
+          "snippet_links": [
+            {
+              "text": "Photoshop on the web",
+              "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Photoshop+on+the+web&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQxccNegQIfBAB"
+            },
+            {
+              "text": "GIMP",
+              "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GIMP&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQxccNegQIfBAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "Yes, you can download Photoshop through an Adobe Creative Cloud subscription or a free trial"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Official Download Options (Subscription/Trial)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Desktop (Windows & macOS): Download the full Photoshop via the Adobe Creative Cloud app after starting a free trial or subscribing to a plan."
+            },
+            {
+              "snippet": "Mobile (iOS & Android): A free-to-download app with optional premium features via subscription."
+            },
+            {
+              "snippet": "iPad: A standalone app with premium features available through subscription."
+            },
+            {
+              "snippet": "Web: A browser-based version included with Photoshop plans."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video demonstrates the process of downloading the full Photoshop software:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=RLDEpsYPSeQ&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/RLDEpsYPSeQ/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mJzcU-opTvRzHzegU3XLQIpPLlkA",
+            "source": "GuideRealm",
+            "date": "Apr 10, 2025"
+          }
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Free Alternatives"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Adobe Photoshop Express/Mobile: Free, simplified photo editing apps for quick fixes.",
+              "snippet_links": [
+                {
+                  "text": "Adobe Photoshop Express",
+                  "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop+Express&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQxccNegQIdhAB"
+                }
+              ]
+            },
+            {
+              "snippet": "GIMP (GNU Image Manipulation Program): A powerful, free, and open-source alternative for desktop.",
+              "snippet_links": [
+                {
+                  "text": "GIMP",
+                  "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=GIMP&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQxccNegUIgQEQAQ"
+                }
+              ]
+            },
+            {
+              "snippet": "Photopea: A Photoshop-like editor that runs in your web browser for free.",
+              "snippet_links": [
+                {
+                  "text": "Photopea",
+                  "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Photopea&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQxccNegUIhQEQAQ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBkb3dubG9hZGFibGUgdmVyc2lvbiBvZiBQaG90b3Nob3A/IiwibGsiOiJHaXhwY3lCMGFHVnlaU0JoSUdSdmQyNXNiMkZrWVdKc1pTQjJaWEp6YVc5dUlHOW1JSEJvYjNSdmMyaHZjQSIsImJzIjoiYzRXUHpRcUNRQlJHYVR1cmxtS0xidnMwc0otdFJCdmQ5UVl4TnRjY211Ykt6SkQwWmtHUDA0c2tRaW9TdGpfbm51LXlFd3RTQzY1QWc4QkJVS1VWY2NFemhYQkhZeVZwb0J5T0JUbXlCWlZ4RlBwTC1WOG92d0pMR0J5NGhoUXU2TG83VUtLNWNZM2FxVWZzdldiUndwLWZhMHcyV1BrTFk0S0ZfYWxvcjY0bWV0RzlvQXg3Vzczbk9scjVnUnlWZUNOMWV3M2JKbFNCb19ZMzRGcUExTlp4cFlZTnlNbEFiaEJqNzgyaW5iOHBSdHhCcW5Xbmt3OCIsImlkIjoiZmNfbHRPTWFjYWZCWUdCMWU4UHg0VHI0UWdfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBkb3dubG9hZGFibGUgdmVyc2lvbiBvZiBQaG90b3Nob3A%2FIiwibGsiOiJHaXhwY3lCMGFHVnlaU0JoSUdSdmQyNXNiMkZrWVdKc1pTQjJaWEp6YVc5dUlHOW1JSEJvYjNSdmMyaHZjQSIsImJzIjoiYzRXUHpRcUNRQlJHYVR1cmxtS0xidnMwc0otdFJCdmQ5UVl4TnRjY211Ykt6SkQwWmtHUDA0c2tRaW9TdGpfbm51LXlFd3RTQzY1QWc4QkJVS1VWY2NFemhYQkhZeVZwb0J5T0JUbXlCWlZ4RlBwTC1WOG92d0pMR0J5NGhoUXU2TG83VUtLNWNZM2FxVWZzdldiUndwLWZhMHcyV1BrTFk0S0ZfYWxvcjY0bWV0RzlvQXg3Vzczbk9scjVnUnlWZUNOMWV3M2JKbFNCb19ZMzRGcUExTlp4cFlZTnlNbEFiaEJqNzgyaW5iOHBSdHhCcW5Xbmt3OCIsImlkIjoiZmNfbHRPTWFjYWZCWUdCMWU4UHg0VHI0UWdfMSJ9"
+    },
+    {
+      "question": "Can I get Photoshop permanently?",
+      "type": "featured_snippet",
+      "snippet": "Can I buy Photoshop outright? No. Photoshop is available only through a Creative Cloud subscription that you pay for either monthly or annually. You can subscribe to Photoshop alone or choose a plan with multiple apps.",
+      "title": "Adobe Photoshop pricing & membership plans",
+      "link": "https://www.adobe.com/products/photoshop/plans.html#:~:text=Can%20I%20buy%20Photoshop%20outright,a%20plan%20with%20multiple%20apps.",
+      "displayed_link": "https://www.adobe.com › products › photoshop › plans",
+      "source_logo": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/75_yi9S05czP4e8wnlXo-VQosBkTfryogrtW1miibHg.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiQ2FuIEkgZ2V0IFBob3Rvc2hvcCBwZXJtYW5lbnRseT8iLCJsayI6IkdoOWpZVzRnYVNCblpYUWdjR2h2ZEc5emFHOXdJSEJsY20xaGJtVnVkR3g1IiwiYnMiOiJjNFdQelFxQ1FCUkdhVHVybG1LTGJ2czBzSi10UkJ2ZDlRWXhOdGNjbXViS3pKRDBaa0dQMDRza1Fpb1N0al9ubnUteUV3dFNDNjVBZzhCQlVLVVZjY0V6aFhCSFl5VnBvQnlPQlRteUJaVnhGUHBMLVY4b3Z3SkxHQnk0aGhRdTZMbzdVS0s1Y1kzYXFVZnN2V2JSd3AtZmEwdzJXUGtMWTRLRl9hbG9yNjRtZXRHOW9BeDdXNzNuT2xyNWdSeVZlQ04xZXczYkpsU0JvX1kzNEZxQTFOWnhwWVlOeU1sQWJoQmo3ODJpbmI4cFJ0eEJxbldua3c4IiwiaWQiOiJmY19sdE9NYWNhZkJZR0IxZThQeDRUcjRRZ18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiQ2FuIEkgZ2V0IFBob3Rvc2hvcCBwZXJtYW5lbnRseT8iLCJsayI6IkdoOWpZVzRnYVNCblpYUWdjR2h2ZEc5emFHOXdJSEJsY20xaGJtVnVkR3g1IiwiYnMiOiJjNFdQelFxQ1FCUkdhVHVybG1LTGJ2czBzSi10UkJ2ZDlRWXhOdGNjbXViS3pKRDBaa0dQMDRza1Fpb1N0al9ubnUteUV3dFNDNjVBZzhCQlVLVVZjY0V6aFhCSFl5VnBvQnlPQlRteUJaVnhGUHBMLVY4b3Z3SkxHQnk0aGhRdTZMbzdVS0s1Y1kzYXFVZnN2V2JSd3AtZmEwdzJXUGtMWTRLRl9hbG9yNjRtZXRHOW9BeDdXNzNuT2xyNWdSeVZlQ04xZXczYkpsU0JvX1kzNEZxQTFOWnhwWVlOeU1sQWJoQmo3ODJpbmI4cFJ0eEJxbldua3c4IiwiaWQiOiJmY19sdE9NYWNhZkJZR0IxZThQeDRUcjRRZ18xIn0%3D"
+    },
+    {
+      "question": "Is there a desktop version of Adobe Photoshop?",
+      "type": "featured_snippet",
+      "snippet": "Photoshop goes everywhere you go. Crop and expand images, adjust color, add and remove objects, and more with Photoshop on desktop, web, and mobile. Get them all with a Photoshop plan or download the mobile app for free.",
+      "title": "Official Adobe Photoshop | Free Trial and Online Photo ...",
+      "link": "https://www.adobe.com/products/photoshop.html#:~:text=Photoshop%20goes%20everywhere%20you%20go.&text=Crop%20and%20expand%20images%2C%20adjust,the%20mobile%20app%20for%20free.",
+      "displayed_link": "https://www.adobe.com › Adobe Creative Cloud",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBkZXNrdG9wIHZlcnNpb24gb2YgQWRvYmUgUGhvdG9zaG9wPyIsImxrIjoiR2kxcGN5QjBhR1Z5WlNCaElHUmxjMnQwYjNBZ2RtVnljMmx2YmlCdlppQmhaRzlpWlNCd2FHOTBiM05vYjNBIiwiYnMiOiJjNFdQelFxQ1FCUkdhVHVybG1LTGJ2czBzSi10UkJ2ZDlRWXhOdGNjbXViS3pKRDBaa0dQMDRza1Fpb1N0al9ubnUteUV3dFNDNjVBZzhCQlVLVVZjY0V6aFhCSFl5VnBvQnlPQlRteUJaVnhGUHBMLVY4b3Z3SkxHQnk0aGhRdTZMbzdVS0s1Y1kzYXFVZnN2V2JSd3AtZmEwdzJXUGtMWTRLRl9hbG9yNjRtZXRHOW9BeDdXNzNuT2xyNWdSeVZlQ04xZXczYkpsU0JvX1kzNEZxQTFOWnhwWVlOeU1sQWJoQmo3ODJpbmI4cFJ0eEJxbldua3c4IiwiaWQiOiJmY19sdE9NYWNhZkJZR0IxZThQeDRUcjRRZ18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBkZXNrdG9wIHZlcnNpb24gb2YgQWRvYmUgUGhvdG9zaG9wPyIsImxrIjoiR2kxcGN5QjBhR1Z5WlNCaElHUmxjMnQwYjNBZ2RtVnljMmx2YmlCdlppQmhaRzlpWlNCd2FHOTBiM05vYjNBIiwiYnMiOiJjNFdQelFxQ1FCUkdhVHVybG1LTGJ2czBzSi10UkJ2ZDlRWXhOdGNjbXViS3pKRDBaa0dQMDRza1Fpb1N0al9ubnUteUV3dFNDNjVBZzhCQlVLVVZjY0V6aFhCSFl5VnBvQnlPQlRteUJaVnhGUHBMLVY4b3Z3SkxHQnk0aGhRdTZMbzdVS0s1Y1kzYXFVZnN2V2JSd3AtZmEwdzJXUGtMWTRLRl9hbG9yNjRtZXRHOW9BeDdXNzNuT2xyNWdSeVZlQ04xZXczYkpsU0JvX1kzNEZxQTFOWnhwWVlOeU1sQWJoQmo3ODJpbmI4cFJ0eEJxbldua3c4IiwiaWQiOiJmY19sdE9NYWNhZkJZR0IxZThQeDRUcjRRZ18xIn0%3D"
+    },
+    {
+      "question": "How to download and install Adobe Photoshop for free?",
+      "type": "featured_snippet",
+      "snippet": "How do I start a free trial of Photoshop? Click the Free Trial button. Sign in or set up your Adobe ID and download your free trial. After your 7-day free trial ends, your Creative Cloud membership will continue, unless cancelled before free trial ends.",
+      "title": "Photoshop Free Trial & Free Download | Adobe India - Adobe",
+      "link": "https://www.adobe.com/in/products/photoshop/free-trial-download.html#:~:text=How%20do%20I%20start%20a,cancelled%20before%20free%20trial%20ends.",
+      "displayed_link": "https://www.adobe.com › products › free-trial-download",
+      "source_logo": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/75_yi9S05czP4e8wnlXo-ZXJIjsXpWk9DKCBhDWKKSk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiSG93IHRvIGRvd25sb2FkIGFuZCBpbnN0YWxsIEFkb2JlIFBob3Rvc2hvcCBmb3IgZnJlZT8iLCJsayI6ImN3WEIwUWtBSUFnRndEMzZla08wa0tGaElMNG9vZlc3YTkzNVVJVHlaVkFVa29xVnR5UUNvaHlHN1N4ZTU4Ymt3VHhtSHciLCJicyI6ImM0V1B6UXFDUUJSR2FUdXJsbUtMYnZzMHNKLXRSQnZkOVFZeE50Y2NtdWJLekpEMFprR1AwNHNrUWlvU3RqX25udS15RXd0U0M2NUFnOEJCVUtVVmNjRXpoWEJIWXlWcG9CeU9CVG15QlpWeEZQcEwtVjhvdndKTEdCeTRoaFF1NkxvN1VLSzVjWTNhcVVmc3ZXYlJ3cC1mYTB3MldQa0xZNEtGX2Fsb3I2NG1ldEc5b0F4N1c3M25PbHI1Z1J5VmVDTjFldzNiSmxTQm9fWTM0RnFBMU5aeHBZWU55TWxBYmhCajc4MmluYjhwUnR4QnFuV25rdzgiLCJpZCI6ImZjX2x0T01hY2FmQllHQjFlOFB4NFRyNFFnXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU01teHJibmhuT0Y4d0xXWmZTMVpYVldwRE9XTXdTMnhhZEZKc2JtaFhObXN3WjJkSVNsRTVabkJRZWpodE0yVmtiVFp1TlhKRlgyUnlNR3BmTjBKR2FWVkdWMUZPYUc4M2EwdGFTMTloT1ZseE4xZEtNbkJFTUhkeVFSSVhiSFJQVFdGallXWkNXVWRDTVdVNFVIZzBWSEkwVVdjYUlrRktTMHhHYlVwa1NsQklSbHBGUmtoR0xVNDJWMGN5Umw5YU5Fd3hTMEoxZG1jIiwiZmN2IjoiMyIsImVpIjoibHRPTWFjYWZCWUdCMWU4UHg0VHI0UWciLCJxYyI6IkNpWmtiM2R1Ykc5aFpDQmhaRzlpWlNCd2FHOTBiM05vYjNBZ2IyWm1hV05wWVd3Z2NHRm5aUkFBZlhZdlRUOCIsInF1ZXN0aW9uIjoiSG93IHRvIGRvd25sb2FkIGFuZCBpbnN0YWxsIEFkb2JlIFBob3Rvc2hvcCBmb3IgZnJlZT8iLCJsayI6ImN3WEIwUWtBSUFnRndEMzZla08wa0tGaElMNG9vZlc3YTkzNVVJVHlaVkFVa29xVnR5UUNvaHlHN1N4ZTU4Ymt3VHhtSHciLCJicyI6ImM0V1B6UXFDUUJSR2FUdXJsbUtMYnZzMHNKLXRSQnZkOVFZeE50Y2NtdWJLekpEMFprR1AwNHNrUWlvU3RqX25udS15RXd0U0M2NUFnOEJCVUtVVmNjRXpoWEJIWXlWcG9CeU9CVG15QlpWeEZQcEwtVjhvdndKTEdCeTRoaFF1NkxvN1VLSzVjWTNhcVVmc3ZXYlJ3cC1mYTB3MldQa0xZNEtGX2Fsb3I2NG1ldEc5b0F4N1c3M25PbHI1Z1J5VmVDTjFldzNiSmxTQm9fWTM0RnFBMU5aeHBZWU55TWxBYmhCajc4MmluYjhwUnR4QnFuV25rdzgiLCJpZCI6ImZjX2x0T01hY2FmQllHQjFlOFB4NFRyNFFnXzEifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Photoshop Free Trial & Free Download",
+      "link": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adobe.com/products/photoshop/free-trial-download.html&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECBsQAQ",
+      "displayed_link": "https://www.adobe.com › ... › Adobe Photoshop",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQPd_nffVK2fxs3DGnTUM5WU.png",
+      "snippet": "Get Photoshop free with a 7-day trial. Explore new generative AI features, create gorgeous photos, and make incredible art on desktop, web & iPad.",
+      "snippet_highlighted_words": [
+        "Get Photoshop free with a 7-day trial"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Get Photoshop free with a 7-day trial. Explore new generative AI features, create gorgeous photos, and make incredible art on desktop, web & iPad.",
+          "source_info_link": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQOzdXvBGCSHzMIjiOL6Q36OC4aEsz_UDZTrUV164ABeg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adobe.com/products/photoshop/free-trial-download.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adobe.com%2Fproducts%2Fphotoshop%2Ffree-trial-download.html",
+      "source": "Adobe"
+    },
+    {
+      "position": 2,
+      "title": "Official Adobe Photoshop | Free Trial and Online Photo & ...",
+      "link": "https://www.adobe.com/products/photoshop.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adobe.com/products/photoshop.html&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECBwQAQ",
+      "displayed_link": "https://www.adobe.com › Adobe Creative Cloud",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQMaTmXB4dNBmmIu8d6iXG4k.png",
+      "snippet": "Explore quick new ways to create custom scenes, make complex edits, & combine images online or with the free Photoshop mobile app.",
+      "snippet_highlighted_words": [
+        "Photoshop"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Work Smarter And Faster In...",
+            "link": "https://www.adobe.com/products/photoshop.html#:~:text=Work%20smarter%20and%20faster%20in%20Photoshop."
+          },
+          {
+            "title": "Explore Photoshop Features",
+            "link": "https://www.adobe.com/products/photoshop.html#:~:text=Explore%20Photoshop%20features."
+          },
+          {
+            "title": "Get Photoshop",
+            "link": "https://www.adobe.com/products/photoshop.html#:~:text=Get%20Photoshop."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Explore quick new ways to create custom scenes, make complex edits, & combine images online or with the free Photoshop mobile app.",
+          "source_info_link": "https://www.adobe.com/products/photoshop.html",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQB5wCPTRL3byj66PxGu92hbOHPwU78YkYfL7QKbXyfF_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adobe.com/products/photoshop.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adobe.com%2Fproducts%2Fphotoshop.html",
+      "source": "Adobe"
+    },
+    {
+      "position": 3,
+      "title": "Download Adobe Photoshop Elements | 2026, 2025",
+      "link": "https://helpx.adobe.com/download-install/kb/photoshop-elements-downloads.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://helpx.adobe.com/download-install/kb/photoshop-elements-downloads.html&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECB0QAQ",
+      "displayed_link": "https://helpx.adobe.com › download-install › photoshop-...",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQBEczYUnxf7_lXEEXjIqJOU.png",
+      "date": "Nov 12, 2025",
+      "snippet": "Download installers of Adobe Photoshop Elements 2026 and 2025. Adobe Photoshop Elements 2026. For Windows.",
+      "snippet_highlighted_words": [
+        "Download installers of Adobe Photoshop Elements 2026 and 2025"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Download installers of Adobe Photoshop Elements 2026 and 2025. Adobe Photoshop Elements 2026. For Windows.",
+          "source_info_link": "https://helpx.adobe.com/download-install/kb/photoshop-elements-downloads.html",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQJop_ev3bs1sOdhUu6x_UfnbQkUgirl6SRyB7N_W89Ys.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://helpx.adobe.com/download-install/kb/photoshop-elements-downloads.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhelpx.adobe.com%2Fdownload-install%2Fkb%2Fphotoshop-elements-downloads.html",
+      "source": "Adobe Help Center"
+    },
+    {
+      "position": 4,
+      "title": "Download a free trial or buy Adobe products",
+      "link": "https://www.adobe.com/downloads.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adobe.com/downloads.html&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECBoQAQ",
+      "displayed_link": "https://www.adobe.com › downloads",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQIyFGQrPon6qVhF7es-7-y4.png",
+      "snippet": "Download free trials and updates for Adobe products including Creative Cloud, Photoshop, InDesign, Illustrator, Acrobat Pro, and many more.",
+      "snippet_highlighted_words": [
+        "Download free trials and updates for Adobe products"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Explore Popular Downloads",
+            "link": "https://www.adobe.com/downloads.html#:~:text=Explore%20popular%20downloads"
+          },
+          {
+            "title": "Acrobat Pro",
+            "link": "https://www.adobe.com/downloads.html#:~:text=Acrobat%20Pro,-Create%2C%20edit%2C%20sign"
+          },
+          {
+            "title": "Photoshop",
+            "link": "https://www.adobe.com/downloads.html#:~:text=Photoshop,-Create%20gorgeous%20images%2C%20rich"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Download free trials and updates for Adobe products including Creative Cloud, Photoshop, InDesign, Illustrator, Acrobat Pro, and many more.",
+          "source_info_link": "https://www.adobe.com/downloads.html",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQOeNqrdyKr2uTLyvUgWdUvbZNzvls1YLNbIbOS0QXEcp.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adobe.com/downloads.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adobe.com%2Fdownloads.html",
+      "source": "Adobe"
+    },
+    {
+      "position": 5,
+      "title": "Free Photoshop app: Free photo editor app",
+      "link": "https://www.adobe.com/products/photoshop/app.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.adobe.com/products/photoshop/app.html&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECDwQAQ",
+      "displayed_link": "https://www.adobe.com › ... › Adobe Photoshop",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQBCtO18cdQ2j4TOzTHbkzb8.png",
+      "snippet": "Craft something truly unique with the all-new, free Photoshop on mobile for iPhone or Android. Combine and edit photos, graphics, and Adobe Stock images. It's ...",
+      "snippet_highlighted_words": [
+        "free Photoshop on mobile for iPhone or Android"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Photoshop On Mobile. The...",
+            "link": "https://www.adobe.com/products/photoshop/app.html#:~:text=Photoshop%20on%20mobile.%20The%20ultimate%20image%20editing%20app."
+          },
+          {
+            "title": "Get Photoshop On Web And...",
+            "link": "https://www.adobe.com/products/photoshop/app.html#:~:text=Get%20Photoshop%20on%20web%20and%20mobile%20with%20the%20Firefly%20Pro%20plan."
+          },
+          {
+            "title": "Precision Editing In The...",
+            "link": "https://www.adobe.com/products/photoshop/app.html#:~:text=Precision%20editing%20in%20the%20palm%20of%20your%20hand."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Craft something truly unique with the all-new, free Photoshop on mobile for iPhone or Android. Combine and edit photos, graphics, and Adobe Stock images. It's ...",
+          "source_info_link": "https://www.adobe.com/products/photoshop/app.html",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQFL51vhiNAghYh72rtErTiP3YuaIW_RekbEEm4hsiAnC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.adobe.com/products/photoshop/app.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.adobe.com%2Fproducts%2Fphotoshop%2Fapp.html",
+      "source": "Adobe"
+    },
+    {
+      "position": 6,
+      "title": "Adobe Photoshop - Download and install on Windows",
+      "link": "https://apps.microsoft.com/detail/xpfd4t9n395qn6?hl=en-US&gl=US",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.microsoft.com/detail/xpfd4t9n395qn6%3Fhl%3Den-US%26gl%3DUS&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECDsQAQ",
+      "displayed_link": "https://apps.microsoft.com › detail",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQAJnmbXaf6brVh9Kby3ugLE.png",
+      "snippet": "Adobe Photoshop is the industry-leading digital image editing and design application that offers the tools to create anything you can imagine.",
+      "snippet_highlighted_words": [
+        "Adobe Photoshop"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "extensions": [
+            "Free",
+            "Free delivery",
+            "Free 60-day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Adobe Photoshop is the industry-leading digital image editing and design application that offers the tools to create anything you can imagine.",
+          "source_info_link": "https://apps.microsoft.com/detail/xpfd4t9n395qn6?hl=en-US&gl=US",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQCg2oT6gEPUacZuGNghQzPwyaw4EJdHRBEqoYQSdj9Ch.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://apps.microsoft.com/detail/xpfd4t9n395qn6?hl=en-US&gl=US&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fapps.microsoft.com%2Fdetail%2Fxpfd4t9n395qn6%3Fhl%3Den-US%26gl%3DUS",
+      "source": "Microsoft Store"
+    },
+    {
+      "position": 7,
+      "title": "Download & Install Help",
+      "link": "https://helpx.adobe.com/download-install/apps.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://helpx.adobe.com/download-install/apps.html&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECDUQAQ",
+      "displayed_link": "https://helpx.adobe.com › download-install › apps",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQGIzDUpYFGwrR5GGO8oorJ0.png",
+      "snippet": "Access popular Adobe web apps such as Express, Acrobat, Photoshop, and more. · Download on Adobe Home.",
+      "snippet_highlighted_words": [
+        "Access popular Adobe web apps"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Access popular Adobe web apps such as Express, Acrobat, Photoshop, and more. · Download on Adobe Home.",
+          "source_info_link": "https://helpx.adobe.com/download-install/apps.html",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQNQnjVGqu_3ygICar-iHk9zWR6t-xQugjZZehcwtXZg0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://helpx.adobe.com/download-install/apps.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhelpx.adobe.com%2Fdownload-install%2Fapps.html",
+      "source": "Adobe Help Center"
+    },
+    {
+      "position": 8,
+      "title": "Adobe Photoshop CC - Download",
+      "link": "https://adobe-photoshop.en.softonic.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://adobe-photoshop.en.softonic.com/&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECDgQAQ",
+      "displayed_link": "https://adobe-photoshop.en.softonic.com",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQAshC9f-gq7M1EReAMwn0kw.png",
+      "date": "Feb 3, 2026",
+      "snippet": "Adobe Photoshop CC, free and safe download. Adobe Photoshop CC latest version: Professional photo editing standard. Adobe Photoshop CC has ...",
+      "snippet_highlighted_words": [
+        "Adobe Photoshop CC"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Adobe Photoshop CC, free and safe download. Adobe Photoshop CC latest version: Professional photo editing standard. Adobe Photoshop CC has ...",
+          "source_info_link": "https://adobe-photoshop.en.softonic.com/",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQD_ttUHdgHIQn7ytB-xORgSndgu9KibxQSkZWFe_oZvh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://adobe-photoshop.en.softonic.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fadobe-photoshop.en.softonic.com%2F",
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Download+Adobe+Photoshop+official+%22page%22&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ5t4CegQIShAB"
+      },
+      "source": "Softonic"
+    },
+    {
+      "position": 9,
+      "title": "Adobe Photoshop - Chrome Web Store",
+      "link": "https://chromewebstore.google.com/detail/adobe-photoshop/kjchkpkjpiloipaonppkmepcbhcncedo",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://chromewebstore.google.com/detail/adobe-photoshop/kjchkpkjpiloipaonppkmepcbhcncedo&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECDkQAQ",
+      "displayed_link": "https://chromewebstore.google.com › adobe-photoshop",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQKvE2AR9K674TIyX585YsKM.png",
+      "snippet": "Download – Export your edited images directly to your device Perfect for: Content creators, designers, marketers, and anyone who needs quick, powerful image ...",
+      "snippet_highlighted_words": [
+        "Download"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Download – Export your edited images directly to your device Perfect for: Content creators, designers, marketers, and anyone who needs quick, powerful image ...",
+          "source_info_link": "https://chromewebstore.google.com/detail/adobe-photoshop/kjchkpkjpiloipaonppkmepcbhcncedo",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQI9wKmk6xCsuWkgEu6ijdl_2_4jTg_jzWuyrcvsZHDW3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://chromewebstore.google.com/detail/adobe-photoshop/kjchkpkjpiloipaonppkmepcbhcncedo&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fadobe-photoshop%2Fkjchkpkjpiloipaonppkmepcbhcncedo",
+      "missing": [
+        "page"
+      ],
+      "must_include": {
+        "word": "page",
+        "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Download+Adobe+Photoshop+official+%22page%22&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ5t4CegQISxAB"
+      },
+      "source": "Chrome Web Store"
+    },
+    {
+      "position": 10,
+      "title": "Download and install Photoshop Elements",
+      "link": "https://helpx.adobe.com/download-install/using/download-install-photoshop-elements.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://helpx.adobe.com/download-install/using/download-install-photoshop-elements.html&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQFnoECDcQAQ",
+      "displayed_link": "https://helpx.adobe.com › download-install › using › do...",
+      "favicon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQHzXdVumeUINowi-KJylrds.png",
+      "date": "Oct 1, 2025",
+      "snippet": "Learn how you can download and install Photoshop Elements on Windows and macOS. With Photoshop Elements, you can create magic with your photos.",
+      "snippet_highlighted_words": [
+        "Learn how you can download and install Photoshop Elements"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn how you can download and install Photoshop Elements on Windows and macOS. With Photoshop Elements, you can create magic with your photos.",
+          "source_info_link": "https://helpx.adobe.com/download-install/using/download-install-photoshop-elements.html",
+          "icon": "https://serpapi.com/searches/698cd39403610ac1fb836893/images/MyoUjqRiHXz6QH3VXF6GQMUfnh2fT6x6bzudgHOfYoxZiv5TE68MEfOj8akkEtfG.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://helpx.adobe.com/download-install/using/download-install-photoshop-elements.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhelpx.adobe.com%2Fdownload-install%2Fusing%2Fdownload-install-photoshop-elements.html",
+      "source": "Adobe Help Center"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Adobe Photoshop",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPG5LPeRxwdJiEX-8brKbH9p-d5cHO7N-fHhtljOuWzykYDSekWWIH&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDM3NPjFyLCBheEVCxcXXOgVCw8XF4hTnpVimJ7xioWfi1c_Xd_QMKPSsqTIMK0crsC4Mi2jquQVCzcXJ4hrYpxSWIhQnpxbaZpSkGMOlzeyNKwsgvMMTYwKixE884qCPDjPsiSnqGgRK79jSn5SqkJARn5JfnFGfsEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS8wtyUhUSc4rzFYpTE4uSMxTS8otWcDACAO1zr_fxAAAA&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQs9oBKAB6BAg6EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Photoshop&stick=H4sIAAAAAAAAAOMwVOLQz9U3MDM3NPjFyLCBheEVCxcXXOgVCw8XF4hTnpVimJ7xioWfi1c_Xd_QMKPSsqTIMK0crsC4Mi2jquQVCzcXJ4hrYpxSWIhQnpxbaZpSkGMOlzeyNKwsgvMMTYwKixE884qCPDjPsiSnqGgRK79jSn5SqkJARn5JfnFGfsEtNkmGpcq3-Vt7QhYr1XQxZDBmOX6U7jz5af7xvYs4xAJS8wtyUhUSc4rzFYpTE4uSMxTS8otWcDACAO1zr_fxAAAA"
+        },
+        {
+          "name": "Adobe Creative Cloud",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaq0_WJBXb1zw3j68c1VpQHt537oStmZnTbj2yRRX5vrwBEZRlO2T4&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Creative+Cloud&stick=H4sIAAAAAAAAAOMwVOLSz9U3KM9KMUzP-MXIsIGF4RULFxcHSNDM3NDgFQsPF5KKVyz8XLz66fqGhhmVliVFhmnlcAXGlWkZVSWvWLi5OEFcE-OUwkKE8uTcStOUghxzuLyRpWFlEZxnaGJUWIzgmVcU5MF5liU5RUWLWEUcU_KTUhWci1ITSzLLgIyc_NKUW2ySDEuVb_O39oQsVqrpYshgzHL8KN158tP843sXcYgFpOYX5KQqJOYU5ysUpyYWJWcopOUXreBgBAAbaIaF-AAAAA&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQs9oBKAB6BAg6EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Creative+Cloud&stick=H4sIAAAAAAAAAOMwVOLSz9U3KM9KMUzP-MXIsIGF4RULFxcHSNDM3NDgFQsPF5KKVyz8XLz66fqGhhmVliVFhmnlcAXGlWkZVSWvWLi5OEFcE-OUwkKE8uTcStOUghxzuLyRpWFlEZxnaGJUWIzgmVcU5MF5liU5RUWLWEUcU_KTUhWci1ITSzLLgIyc_NKUW2ySDEuVb_O39oQsVqrpYshgzHL8KN158tP843sXcYgFpOYX5KQqJOYU5ysUpyYWJWcopOUXreBgBAAbaIaF-AAAAA"
+        },
+        {
+          "name": "Procreate",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5D8TmRx3NRhInK4e4cDhelh_jgiXsDMV5rRRGifs42hk4HGsVwz0k&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Procreate&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMyotCwpMkwr_8XIsIGF4RULFxeHfq6-gZm5ocErFh4uLhCnPCvFMD3jFQs_F6oeuALjyrSMqpJXLNxcnCCuiXFKYSFCeXJupWlKQY45XN7I0rCyCM4zNDEqLEbwzCsK8uA8y5KcoqJFrJwBRfnJRamJJam32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzS_ISVVIzCnOVyhOTSxKzlBIyy9awcEIAFOiaGrwAAAA&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQs9oBKAB6BAg6EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Procreate&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMyotCwpMkwr_8XIsIGF4RULFxeHfq6-gZm5ocErFh4uLhCnPCvFMD3jFQs_F6oeuALjyrSMqpJXLNxcnCCuiXFKYSFCeXJupWlKQY45XN7I0rCyCM4zNDEqLEbwzCsK8uA8y5KcoqJFrJwBRfnJRamJJam32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzS_ISVVIzCnOVyhOTSxKzlBIyy9awcEIAFOiaGrwAAAA"
+        },
+        {
+          "name": "Adobe Photoshop Express",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRk9u688lxTmeoMYxBrf__wH8kM52m8Sj5i5Px5wkcQYaTn75U__nN&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop+Express&stick=H4sIAAAAAAAAAOMwVOLSz9U3MK5My6gq-cXIsIGF4RULFxcHSNDM3NDgFQsPF1hFeVaKYXrGKxZ-Ll79dH1Dw4xKy5Iiw7RyuAKIEa9YuLk4QVwT45TCQoTy5NxK05SCHHO4vJGlYWURnGdoYlRYjOCZVxTkwXmWJTlFRYtYxR1T8pNSFQIy8kvyizPyCxRcKwqKUouLb7FJMixVvs3f2hOyWKmmiyGDMcvxo3TnyU_zj-9dxCEWkJpfkJOqkJhTnK9QnJpYlJyhkJZftIKDEQAW3qFp-wAAAA&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQs9oBKAB6BAg6EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Photoshop+Express&stick=H4sIAAAAAAAAAOMwVOLSz9U3MK5My6gq-cXIsIGF4RULFxcHSNDM3NDgFQsPF1hFeVaKYXrGKxZ-Ll79dH1Dw4xKy5Iiw7RyuAKIEa9YuLk4QVwT45TCQoTy5NxK05SCHHO4vJGlYWURnGdoYlRYjOCZVxTkwXmWJTlFRYtYxR1T8pNSFQIy8kvyizPyCxRcKwqKUouLb7FJMixVvs3f2hOyWKmmiyGDMcvxo3TnyU_zj-9dxCEWkJpfkJOqkJhTnK9QnJpYlJyhkJZftIKDEQAW3qFp-wAAAA"
+        },
+        {
+          "name": "Adobe Premiere Pro",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBhK6bg3RSbYkLKsMY1JmHks5HPc07l0oJV1XI&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Premiere+Pro&stick=H4sIAAAAAAAAAOMwVOLUz9U3MDFOKSz8xciwgYXhFQsXFwdIzMzc0OAVCw8XF4hTnpVimJ7xioWfi1c_Xd_QMKPSsqTIMK0crsC4Mi2jquQVCzcXwkCE8uTcStOUghxzuLyRpWFlEZxnaGJUWIzgmVcU5MF5liU5RUWLWIUcU_KTUhUCilJzM1OLQIz8W2ySDEuVb_O39oQsVqrpYshgzHL8KN158tP843sXcYgFpOYX5KQqJOYU5ysUpyYWJWcopOUXreBgBAD4Vvc39QAAAA&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQs9oBKAB6BAg6EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Premiere+Pro&stick=H4sIAAAAAAAAAOMwVOLUz9U3MDFOKSz8xciwgYXhFQsXFwdIzMzc0OAVCw8XF4hTnpVimJ7xioWfi1c_Xd_QMKPSsqTIMK0crsC4Mi2jquQVCzcXwkCE8uTcStOUghxzuLyRpWFlEZxnaGJUWIzgmVcU5MF5liU5RUWLWIUcU_KTUhUCilJzM1OLQIz8W2ySDEuVb_O39oQsVqrpYshgzHL8KN158tP843sXcYgFpOYX5KQqJOYU5ysUpyYWJWcopOUXreBgBAD4Vvc39QAAAA"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-IW4tq4hE-A9LvRwqLQc7Jjp_ug5v2gc3dCMvOm89B_NBqBZsfRFT&s=0",
+          "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+XD&stick=H4sIAAAAAAAAAOMwVOLVT9c3NEzOrTRNKcgx_8XIsIGF4RULFxeHfq6-gZm5ocErFh4uLhCnPCvFMD3jFQs_F0RPRqVlSZFhWjlcgXFlWkZVySsWbi5OENfEOKWwEKEcZgVc3sjSsLIIzjM0MSosRvDMKwry4DzLkpyiokWsHI4p-UmpChEut9gkGZYq3-Zv7QlZrFTTxZDBmOX4Ubrz5Kf5x_cu4hALSM0vyElVSMwpzlcoTk0sSs5QSMsvWsHBCAD4Ekb_7wAAAA&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQs9oBKAB6BAg6ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+XD&stick=H4sIAAAAAAAAAOMwVOLVT9c3NEzOrTRNKcgx_8XIsIGF4RULFxeHfq6-gZm5ocErFh4uLhCnPCvFMD3jFQs_F0RPRqVlSZFhWjlcgXFlWkZVySsWbi5OENfEOKWwEKEcZgVc3sjSsLIIzjM0MSosRvDMKwry4DzLkpyiokWsHI4p-UmpChEut9gkGZYq3-Zv7QlZrFTTxZDBmOX4Ubrz5Kf5x_cu4hALSM0vyElVSMwpzlcoTk0sSs5QSMsvWsHBCAD4Ekb_7wAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Adobe Photoshop download",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop+download&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Photoshop+download"
+    },
+    {
+      "block_position": 1,
+      "query": "Adobe Photoshop free download for PC",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop+free+download+for+PC&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Photoshop+free+download+for+PC"
+    },
+    {
+      "block_position": 1,
+      "query": "Adobe Photoshop free download for Windows 11",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop+free+download+for+Windows+11&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Photoshop+free+download+for+Windows+11"
+    },
+    {
+      "block_position": 1,
+      "query": "Adobe Photoshop latest version free download",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop+latest+version+free+download&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Photoshop+latest+version+free+download"
+    },
+    {
+      "block_position": 1,
+      "query": "Download adobe photoshop official page free trial",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Download+adobe+photoshop+official+page+free+trial&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+adobe+photoshop+official+page+free+trial"
+    },
+    {
+      "block_position": 1,
+      "query": "Adobe Photoshop CC download",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Adobe+Photoshop+CC+download&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Adobe+Photoshop+CC+download"
+    },
+    {
+      "block_position": 1,
+      "query": "Download Photoshop for Mac",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Download+Photoshop+for+Mac&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Photoshop+for+Mac"
+    },
+    {
+      "block_position": 1,
+      "query": "Download adobe photoshop official page 2021",
+      "link": "https://www.google.com/search?newwindow=1&sca_esv=5b6dfac1f9c325dc&q=Download+adobe+photoshop+official+page+2021&sa=X&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+adobe+photoshop+official+page+2021"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=10&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8NMDegQIChAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=10&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAE",
+      "3": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=20&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAG",
+      "4": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=30&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAI",
+      "5": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=40&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAK",
+      "6": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=50&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAM",
+      "7": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=60&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAO",
+      "8": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=70&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAQ",
+      "9": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=80&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAS",
+      "10": "https://www.google.com/search?q=Download+Adobe+Photoshop+official+page&newwindow=1&sca_esv=5b6dfac1f9c325dc&ei=ltOMacafBYGB1e8Px4Tr4Qg&start=90&sa=N&sstk=Af77f_c9m48JFSu8Cd6TCAgY_OVLQqepSCk2TVwu_0-kEehLH7Ui2EGAMlF4KgnFCVGsHI72EAQ-2IV7RP41twIi-ayglLjmBAonRA&ved=2ahUKEwjGwrO8kdKSAxWBQPUHHUfCOowQ8tMDegQIChAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Download+Adobe+Photoshop+official+page&start=90"
+    }
+  }
+}

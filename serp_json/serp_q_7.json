@@ -1,0 +1,642 @@
+{
+  "search_metadata": {
+    "id": "698cd309a39c289a6f76c6cf",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/RdToCvh27rMKP6s1kE0Wmg/698cd309a39c289a6f76c6cf.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/RdToCvh27rMKP6s1kE0Wmg/698cd309a39c289a6f76c6cf.json_with_pixel_position",
+    "created_at": "2026-02-11 19:05:45 UTC",
+    "processed_at": "2026-02-11 19:05:45 UTC",
+    "google_url": "https://www.google.com/search?q=corporate+website+of+Allianz&oq=corporate+website+of+Allianz&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/RdToCvh27rMKP6s1kE0Wmg/698cd309a39c289a6f76c6cf.html",
+    "total_time_taken": 1.65
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "corporate website of Allianz",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "corporate website of Allianz",
+    "total_results": 62800000,
+    "time_taken_displayed": 0.61,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Is there a class action lawsuit against Allianz?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, there are class-action lawsuits against Allianz Life Insurance Company, primarily concerning a major data breach in July 2025 that compromised millions of customers' personal information, leading to suits alleging inadequate data security, delayed notification, and increased fraud risk. Additionally, past and ongoing actions involve alleged misrepresentation in annuity sales and issues with investor funds, showing a history of litigation.",
+          "snippet_links": [
+            {
+              "text": "Allianz Life Insurance Company",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Life+Insurance+Company&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegQIdRAB"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Current Major Litigation (Data Breach)"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Allegations:",
+              "snippet": "Multiple class actions filed in mid-2025 claim Allianz failed to protect sensitive customer data (names, SSNs, financial info) in a July 2025 cyberattack.",
+              "reference_indexes": [
+                0,
+                4,
+                9
+              ]
+            },
+            {
+              "title": "Key Claims:",
+              "snippet": "The suits allege negligence, failure to meet industry security standards (like NIST), breach of contract, and deceptive practices for not securing systems adequately and for delaying breach notification.",
+              "reference_indexes": [
+                1,
+                4,
+                8
+              ]
+            },
+            {
+              "title": "Status:",
+              "snippet": "These cases are consolidated in the U.S. District Court for the District of Minnesota, with various law firms representing affected individuals.",
+              "reference_indexes": [
+                1,
+                4,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Past & Other Cases"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Allianz SE (Securities):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+SE&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegQIfhAB",
+              "snippet": "A lawsuit filed by The Rosen Law Firm accused Allianz SE of misleading investors about internal controls and risks related to its subsidiary, leading to substantial losses.",
+              "reference_indexes": [
+                5
+              ]
+            },
+            {
+              "title": "Allianz Global Investors (Mutual Funds):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Global+Investors&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegUIkAEQAQ",
+              "snippet": "Allianz faced significant penalties and investor lawsuits for abandoning risk management strategies in Structured Alpha mutual funds, resulting in massive losses and restitution payments.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Allianz Global Assistance (Travel):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Global+Assistance&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegUIowEQAQ",
+              "snippet": "A settlement was reached in a class action over illegal fees on travel and event protection plans.",
+              "reference_indexes": [
+                3
+              ]
+            },
+            {
+              "title": "Annuity Fraud:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Annuity+Fraud&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegUIygEQAw",
+              "snippet": "The Evans Law Firm notes a history of class actions since 2005 regarding allegedly fraudulent marketing of \"up-front\" bonuses on annuities.",
+              "reference_indexes": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "In summary, class actions against Allianz are active, particularly concerning data security failures in 2025, and reflect past issues with financial product marketing and investor protection.",
+          "reference_indexes": [
+            2,
+            4,
+            5,
+            7
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Allianz Life hit with class action after major July data breach",
+          "link": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/allianz-life-hit-with-class-action-after-major-july-data-breach-544918.aspx#:~:text=Allianz%20Life%20hit%20with%20class,Attorney%20General%20on%20July%2026.",
+          "snippet": "Aug 4, 2025 — Allianz Life hit with class action after major July data breach | Insurance Business. Risk, Compliance & Legal. Risk, C...",
+          "source": "Insurance Business",
+          "index": 0
+        },
+        {
+          "title": "Cuneo Gilbert Flannery & LaDuca, LLP Files Class Action Against ...",
+          "link": "https://www.cuneolaw.com/news/2025/august/cuneo-gilbert-laduca-llp-files-class-action-agai/#:~:text=The%20breach%2C%20which%20occurred%20via,Categories:",
+          "snippet": "Aug 7, 2025 — The breach, which occurred via a third-party, cloud-based customer relationship management (CRM) system, was publicly d...",
+          "source": "cuneolaw.com",
+          "index": 1
+        },
+        {
+          "title": "Allianz - Evans Law Firm, Inc.",
+          "link": "https://www.evanslaw.com/practice-areas/annuities-fraud/annuities-fraud-company/allianz/",
+          "source": "Evans Law Firm, Inc.",
+          "index": 2
+        },
+        {
+          "title": "Allianz Global Assistance (AGA) travel protection $19.75M class action ...",
+          "link": "https://topclassactions.com/lawsuit-settlements/closed-settlements/allianz-global-assistance-travel-protection-19-75m-class-action-settlement/#:~:text=Allianz%20Global%20Assistance%20(AGA)%20agreed,carriers%20and%20event%20ticket%20sellers.",
+          "snippet": "Allianz Global Assistance (AGA) agreed to a $19.75 million class action lawsuit settlement to resolve claims that it charged an il...",
+          "source": "Class Action Lawsuits",
+          "index": 3
+        },
+        {
+          "title": "Class Actions Brought Against Allianz Over Data Breach - Forbes",
+          "link": "https://www.forbes.com/sites/steveweisman/2025/09/06/class-actions-brought-against-allianz-over-data-breach/#:~:text=In%20response%20to%20this%20data,a%20strong%20data%20security%20plan.",
+          "snippet": "Sep 6, 2025 — In response to this data breach two class action lawsuits were filed in the Federal District Court for Minnesota on Jul...",
+          "source": "Forbes",
+          "index": 4
+        },
+        {
+          "title": "Allianz SE Class Action Lawsuit - The Rosen Law",
+          "link": "https://rosenlegal.com/case/allianz-se/#:~:text=Allianz%20SE%20Class%20Action%20Lawsuit,losses%20and%20financial%20costs;%20and",
+          "snippet": "Allianz SE Class Action Lawsuit - The Rosen Law. OTC: ALIZY. Allianz SE. Rosen Law Firm, Rosen Law Firm, a global investor rights ...",
+          "source": "Rosen Legal",
+          "index": 5
+        },
+        {
+          "title": "Gustafson Gluek Files Data Breach Case Against Allianz Life",
+          "link": "https://gustafsongluek.com/firm-news/gustafsongluek-files-data-breach-case-against-allianzlife",
+          "snippet": "Jul 29, 2025",
+          "source": "Gustafson Gluek PLLC",
+          "index": 6
+        },
+        {
+          "title": "SGT's $145 Million AllianzGI Mutual Fund Settlement Fifth-Largest ...",
+          "link": "https://www.sgtlaw.com/media/news/2024-01-18-sgts-145-million-allianz-mutual-fund-settlement-5th-largest-of-2023#:~:text=Allianz%20Global's%20$145%20million%20payout,651233/2021%20(N.Y.S.).",
+          "snippet": "Jan 18, 2024 — Allianz Global's $145 million payout benefits shareholders of collapsed mutual funds that Allianz managed. The SEC had...",
+          "source": "Silver Golub & Teitell LLP",
+          "index": 7
+        },
+        {
+          "title": "Court update: Allianz Life faces bevy of lawsuits over July data breach",
+          "link": "https://insurancenewsnet.com/innarticle/court-update-allianz-life-faces-bevy-of-lawsuits-over-july-data-breach#:~:text=Allianz%20Life%20is%20headquartered%20in,including%20their%20policy%20administration%20system.",
+          "snippet": "Aug 28, 2025 — Allianz Life is headquartered in Minneapolis. In a late-July regulatory filing, Allianz reported that hackers stole th...",
+          "source": "InsuranceNewsNet",
+          "index": 8
+        },
+        {
+          "title": "Allianz Life Data Breach Investigation - M&R - Migliaccio & Rathod LLP",
+          "link": "https://classlawdc.com/2025/09/09/allianz-life-data-breach-investigation/#:~:text=Migliaccio%20&%20Rathod%20LLP%20is%20involved,Financial%20Information",
+          "snippet": "Sep 9, 2025 — Migliaccio & Rathod LLP is involved in the Allianz Life Data Breach Investigation for a breach impacting approximately ...",
+          "source": "Migliaccio & Rathod LLP",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJJcyB0aGVyZSBhIGNsYXNzIGFjdGlvbiBsYXdzdWl0IGFnYWluc3QgQWxsaWFuej8iLCJsayI6IkdpOXBjeUIwYUdWeVpTQmhJR05zWVhOeklHRmpkR2x2YmlCc1lYZHpkV2wwSUdGbllXbHVjM1FnWVd4c2FXRnVlZyIsImJzIjoiYzQyUHZRckNNQlNGY2Mza0pLVWczTUhxYU8wc0ZqYzdPYm9KbDNpMW9mbWppUlI5TkpfRmg3RzJ0b280dUFYTzk1MmN5NGpGbVFPZlUwbUF3Q1U2QjhpOU1Cb2tWdTRzUE9BSmhYWWUxbElLMU5jMFdZUno4YWVEcmNPV2JMd3hGUndNWk1DTnNyS093WnUtTTdqYkpBaEhMeHdVRnRSem5tMVoxTnZPRWhaUDFSbEZSdGNMUHBaTncwbmVndUluMk0zWnMzaVgxMUJ6QlZnc1Nmdm1QOVFYTU1ldXNIa3FLZ1hITkxpdGtsa1k0VHZCTmdHaC1WZkZjUEFBIiwiaWQiOiJmY19DZE9NYVlYdUl2amMxc1FQOXZDSzBRY18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJJcyB0aGVyZSBhIGNsYXNzIGFjdGlvbiBsYXdzdWl0IGFnYWluc3QgQWxsaWFuej8iLCJsayI6IkdpOXBjeUIwYUdWeVpTQmhJR05zWVhOeklHRmpkR2x2YmlCc1lYZHpkV2wwSUdGbllXbHVjM1FnWVd4c2FXRnVlZyIsImJzIjoiYzQyUHZRckNNQlNGY2Mza0pLVWczTUhxYU8wc0ZqYzdPYm9KbDNpMW9mbWppUlI5TkpfRmg3RzJ0b280dUFYTzk1MmN5NGpGbVFPZlUwbUF3Q1U2QjhpOU1Cb2tWdTRzUE9BSmhYWWUxbElLMU5jMFdZUno4YWVEcmNPV2JMd3hGUndNWk1DTnNyS093WnUtTTdqYkpBaEhMeHdVRnRSem5tMVoxTnZPRWhaUDFSbEZSdGNMUHBaTncwbmVndUluMk0zWnMzaVgxMUJ6QlZnc1Nmdm1QOVFYTU1ldXNIa3FLZ1hITkxpdGtsa1k0VHZCTmdHaC1WZkZjUEFBIiwiaWQiOiJmY19DZE9NYVlYdUl2amMxc1FQOXZDSzBRY18xIn0%3D"
+    },
+    {
+      "question": "How do I complain to Allianz?",
+      "type": "featured_snippet",
+      "snippet": "If you are not satisfied with any aspect of our service, internal complaint handling procedures are in place to deal with your concerns effectively and in a timely manner. Should you wish to register a complaint with us, you can: Contact our Helpline. Email us at customer.advocacy@e.allianz.com or.",
+      "title": "Complaints Procedure - Allianz Care",
+      "link": "https://www.allianzcare.com/en/complaints.html#:~:text=If%20you%20are%20not%20satisfied,%40e.allianz.com%20or",
+      "displayed_link": "https://www.allianzcare.com › complaints",
+      "source_logo": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/oqKJAHrZGp50MmLgSV4kSwclpZKxhl2njb3of1voCnk.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb21wbGFpbiB0byBBbGxpYW56PyIsImxrIjoiR2haaGJHeHBZVzU2SUcxaGEyVWdZMjl0Y0d4aGFXNTAiLCJicyI6ImM0MlB2UXJDTUJTRmNjM2tKS1VnM01IcWFPMHNGamM3T2JvSmwzaTFvZm1qaVJSOU5KX0ZoN0cydG9vNHVBWE85NTJjeTRqRm1RT2ZVMG1Bd0NVNkI4aTlNQm9rVnU0c1BPQUpoWFllMWxJSzFOYzBXWVJ6OGFlRHJjT1diTHd4RlJ3TVpNQ05zcktPd1p1LU03amJKQWhITHh3VUZ0UnpubTFaMU52T0VoWlAxUmxGUnRjTFBwWk53MG5lZ3VJbjJNM1pzM2lYMTFCekJWZ3NTZnZtUDlRWE1NZXVzSGtxS2dYSE5MaXRrbGtZNFR2Qk5nR2gtVmZGY1BBQSIsImlkIjoiZmNfQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBjb21wbGFpbiB0byBBbGxpYW56PyIsImxrIjoiR2haaGJHeHBZVzU2SUcxaGEyVWdZMjl0Y0d4aGFXNTAiLCJicyI6ImM0MlB2UXJDTUJTRmNjM2tKS1VnM01IcWFPMHNGamM3T2JvSmwzaTFvZm1qaVJSOU5KX0ZoN0cydG9vNHVBWE85NTJjeTRqRm1RT2ZVMG1Bd0NVNkI4aTlNQm9rVnU0c1BPQUpoWFllMWxJSzFOYzBXWVJ6OGFlRHJjT1diTHd4RlJ3TVpNQ05zcktPd1p1LU03amJKQWhITHh3VUZ0UnpubTFaMU52T0VoWlAxUmxGUnRjTFBwWk53MG5lZ3VJbjJNM1pzM2lYMTFCekJWZ3NTZnZtUDlRWE1NZXVzSGtxS2dYSE5MaXRrbGtZNFR2Qk5nR2gtVmZGY1BBQSIsImlkIjoiZmNfQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWNfMSJ9"
+    },
+    {
+      "question": "How do I speak to someone at Allianz?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "To speak with someone at Allianz, find the specific contact number or online chat for your product (like Life, Travel, or Commercial) on their website, as options vary; generally, you'll use your online account for chat/email or call numbers like +1 800 950 5872 for Allianz Life or +1 800 628 4908 for Worldwide Partners, but check the relevant Allianz entity for direct claims/support lines.",
+          "snippet_inline_code": [
+            "+1 800 950 5872",
+            "+1 800 628 4908"
+          ],
+          "reference_indexes": [
+            4,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "General Contact Methods"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Phone:",
+              "snippet": "Look for numbers on your policy documents or the country-specific \"Contact Us\" page (e.g., for Allianz US Life, call +1 800 950 5872).",
+              "reference_indexes": [
+                6,
+                8
+              ]
+            },
+            {
+              "title": "Online Chat:",
+              "snippet": "Log in to your account on the relevant Allianz portal (like Allianz Life or Allianz UK) and use the blue chat icon for immediate assistance.",
+              "reference_indexes": [
+                3,
+                4
+              ]
+            },
+            {
+              "title": "Contact Forms:",
+              "snippet": "Submit inquiries via web forms on Allianz's sites, often found under \"Contact Us\" or \"Help & Support\".",
+              "reference_indexes": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Specific Product Contacts"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Allianz Life (US):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Life+(US)&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegQIahAB",
+              "snippet": "+1 800 950 5872; check FAQs for specific support like website issues.",
+              "reference_indexes": [
+                0,
+                8
+              ]
+            },
+            {
+              "title": "Allianz Worldwide Partners/Travel Insurance:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Worldwide+Partners&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegUIkwEQAQ",
+              "snippet": "+1 800 628 4908; use their 24-Hour Assistance Hotline for travel emergencies.",
+              "reference_indexes": [
+                5,
+                8
+              ]
+            },
+            {
+              "title": "Allianz Commercial:",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Commercial&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegUIsgEQAQ",
+              "snippet": "Contact your broker or local claims manager first; find local contacts on their site.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "title": "Allianz Care (International Health):",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Care&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQxccNegUIzAEQAQ",
+              "snippet": "Provides helpline numbers like +353 1 630 1301 (English) and support via their app.",
+              "reference_indexes": [
+                2,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Tips for Getting Help"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Identify Your Policy: Know whether you have Life, Travel, Health, or Commercial insurance.",
+              "reference_indexes": [
+                7
+              ]
+            },
+            {
+              "snippet": "Have Details Ready: Have your policy or claim number handy when you call or message.",
+              "reference_indexes": [
+                1
+              ]
+            },
+            {
+              "snippet": "Check Your Policy Documents: These are the best source for your specific contact information.",
+              "reference_indexes": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Customer Service FAQs | Allianz Life",
+          "link": "https://www.allianzlife.com/customer-service-frequently-asked-questions#:~:text=If%20you%20forgot%20your%20username,for%20filing%20a%20death%20claim?",
+          "snippet": "If you forgot your username, please complete our Forgot username form and we will email your username to the email address associa...",
+          "source": "Allianz Life",
+          "index": 0
+        },
+        {
+          "title": "Contact Us | Allianz Partners",
+          "link": "https://www.allianztravelinsurance.com/contact-us.htm",
+          "snippet": "Contact Us * Name. * Email Address. * Policy/Claim Number (optional) * Subject. Please select. Please select. Modify a Policy. Ca...",
+          "source": "Allianz Travel Insurance",
+          "index": 1
+        },
+        {
+          "title": "Contact Us Today at Allianz Care",
+          "link": "https://www.allianzcare.com/en/contact-us.html#:~:text=Whatever%20time%20zone%20you're,+353%201%20645%204040",
+          "snippet": "Whatever time zone you're in, we'll be ready and waiting for your call. English. +353 1 630 1301. French. +353 1 630 1303. Italian...",
+          "source": "Allianz Care",
+          "index": 2
+        },
+        {
+          "title": "Contact us | Allianz Life",
+          "link": "https://www.allianzlife.com/new-york/contact-us#:~:text=Login%20/%20Register%20*%20Login%20/%20Register.,your%20thoughts%20and%20get%20the%20latest%20news.",
+          "snippet": "Login / Register * Login / Register. Username* * Connect with Allianz Life. Share your thoughts and get the latest news.",
+          "source": "Allianz Life",
+          "index": 3
+        },
+        {
+          "title": "Contact us about your car insurance",
+          "link": "https://www.allianz.co.uk/insurance/car-insurance/contact-us.html#:~:text=If%20you're%20an%20existing,bottom%20right%20of%20your%20screen.",
+          "snippet": "If you're an existing customer, simply log in to your your Allianz account and you can chat to us using the blue chat icon in the ...",
+          "source": "Allianz Insurance",
+          "index": 4
+        },
+        {
+          "title": "24-Hour Assistance Hotline: How We Can Help | Allianz Partners",
+          "link": "https://www.allianztravelinsurance.com/how-we-can-help.htm#:~:text=Instead%20of%20trying%20to%20figure,to%20the%20sunburned%20policyholder's%20room.",
+          "snippet": "Mar 6, 2020 — Instead of trying to figure it out on your own, call the 24-Hour Assistance Hotline. Our Assistance team can identify t...",
+          "source": "Allianz Travel Insurance",
+          "index": 5
+        },
+        {
+          "title": "Allianz contacts globally | Allianz",
+          "link": "https://www.allianz.com/en/about-us/company/contact.html#:~:text=United%20Arab%20Emirates-,Corporate%20contacts,Send%20e%2Dmail",
+          "snippet": "Corporate contacts. For information about our insurance services please get in touch directly with the Allianz company located in ...",
+          "source": "Allianz.com",
+          "index": 6
+        },
+        {
+          "title": "Report a Claim - Allianz Commercial",
+          "link": "https://commercial.allianz.com/claims/report-a-claim.html#:~:text=Claims%20reporting%20services,please%20check%20your%20local%20policy.",
+          "snippet": "Claims reporting services. There are different ways to file a claim, depending on the legal entity of your policy. Your first poin...",
+          "source": "Allianz Commercial",
+          "index": 7
+        },
+        {
+          "title": "USA | Allianz",
+          "link": "https://www.allianz.com/en/about-us/company/contact/usa.html",
+          "source": "Allianz.com",
+          "index": 8
+        },
+        {
+          "title": "Support when you need the most - Allianz Care",
+          "link": "https://www.allianzcare.com/en/support/support-when-you-need-it-most.html#:~:text=Other%20ways%20we%20can%20help,We're%20happy%20to%20help!",
+          "snippet": "Other ways we can help. If you need to request a specific adjustment in how we communicate with you, or would like to nominate a p...",
+          "source": "Allianz Care",
+          "index": 9
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBzcGVhayB0byBzb21lb25lIGF0IEFsbGlhbno/IiwibGsiOiJHaVJvYjNjZ1pHOGdhU0J6Y0dWaGF5QjBieUJ6YjIxbGIyNWxJR0YwSUdGc2JHbGhibm8iLCJicyI6ImM0MlB2UXJDTUJTRmNjM2tKS1VnM01IcWFPMHNGamM3T2JvSmwzaTFvZm1qaVJSOU5KX0ZoN0cydG9vNHVBWE85NTJjeTRqRm1RT2ZVMG1Bd0NVNkI4aTlNQm9rVnU0c1BPQUpoWFllMWxJSzFOYzBXWVJ6OGFlRHJjT1diTHd4RlJ3TVpNQ05zcktPd1p1LU03amJKQWhITHh3VUZ0UnpubTFaMU52T0VoWlAxUmxGUnRjTFBwWk53MG5lZ3VJbjJNM1pzM2lYMTFCekJWZ3NTZnZtUDlRWE1NZXVzSGtxS2dYSE5MaXRrbGtZNFR2Qk5nR2gtVmZGY1BBQSIsImlkIjoiZmNfQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJIb3cgZG8gSSBzcGVhayB0byBzb21lb25lIGF0IEFsbGlhbno%2FIiwibGsiOiJHaVJvYjNjZ1pHOGdhU0J6Y0dWaGF5QjBieUJ6YjIxbGIyNWxJR0YwSUdGc2JHbGhibm8iLCJicyI6ImM0MlB2UXJDTUJTRmNjM2tKS1VnM01IcWFPMHNGamM3T2JvSmwzaTFvZm1qaVJSOU5KX0ZoN0cydG9vNHVBWE85NTJjeTRqRm1RT2ZVMG1Bd0NVNkI4aTlNQm9rVnU0c1BPQUpoWFllMWxJSzFOYzBXWVJ6OGFlRHJjT1diTHd4RlJ3TVpNQ05zcktPd1p1LU03amJKQWhITHh3VUZ0UnpubTFaMU52T0VoWlAxUmxGUnRjTFBwWk53MG5lZ3VJbjJNM1pzM2lYMTFCekJWZ3NTZnZtUDlRWE1NZXVzSGtxS2dYSE5MaXRrbGtZNFR2Qk5nR2gtVmZGY1BBQSIsImlkIjoiZmNfQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWNfMSJ9"
+    },
+    {
+      "question": "Who is the parent company of Allianz of America?",
+      "type": "featured_snippet",
+      "snippet": "The parent company, Allianz SE, is headquartered in Munich.",
+      "title": "Allianz - Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Allianz#:~:text=The%20parent%20company%2C%20Allianz%20SE%2C%20is%20headquartered%20in%20Munich.",
+      "displayed_link": "https://en.wikipedia.org › wiki › Allianz",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ_TuDoe7MA9ggZ3c56eLInJYjN-ZQQSewhl668ch7KA&s",
+      "source_logo": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/oqKJAHrZGp50MmLgSV4kSztKGFmG2h7fczPP7hbofgo.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJXaG8gaXMgdGhlIHBhcmVudCBjb21wYW55IG9mIEFsbGlhbnogb2YgQW1lcmljYT8iLCJsayI6IkdpVmhiR3hwWVc1NklHOW1JR0Z0WlhKcFkyRWdhVzVqSUhCaGNtVnVkQ0JqYjIxd1lXNTUiLCJicyI6ImM0MlB2UXJDTUJTRmNjM2tKS1VnM01IcWFPMHNGamM3T2JvSmwzaTFvZm1qaVJSOU5KX0ZoN0cydG9vNHVBWE85NTJjeTRqRm1RT2ZVMG1Bd0NVNkI4aTlNQm9rVnU0c1BPQUpoWFllMWxJSzFOYzBXWVJ6OGFlRHJjT1diTHd4RlJ3TVpNQ05zcktPd1p1LU03amJKQWhITHh3VUZ0UnpubTFaMU52T0VoWlAxUmxGUnRjTFBwWk53MG5lZ3VJbjJNM1pzM2lYMTFCekJWZ3NTZnZtUDlRWE1NZXVzSGtxS2dYSE5MaXRrbGtZNFR2Qk5nR2gtVmZGY1BBQSIsImlkIjoiZmNfQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsU1psZGZaVmhHVUVWQ2VsRk5VbEp6ZDJwMGNtVllhM013U2pCUWJESkNWbkZHVWpWMlRHSnphVjkxY3pRNU4xUnNMVlJoZDA1SVdtNU5aemhsTms1U09IaDZVRTR6YWpkeVNuWmFSVTVDYjJ4Mll6TjNTSEpMTm5WNlVSSVhRMlJQVFdGWldIVkpkbXBqTVhOUlVEbDJRMHN3VVdNYUlrRktTMHhHYlVwalRYbG9la1ZxVEZGR2JqTjVXbDgxY2xSWlZqQmpMVk4wTUZFIiwiZmN2IjoiMyIsImVpIjoiQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWMiLCJxYyI6IkNoeGpiM0p3YjNKaGRHVWdkMlZpYzJsMFpTQnZaaUJoYkd4cFlXNTZFQUI5LWxOSFB3IiwicXVlc3Rpb24iOiJXaG8gaXMgdGhlIHBhcmVudCBjb21wYW55IG9mIEFsbGlhbnogb2YgQW1lcmljYT8iLCJsayI6IkdpVmhiR3hwWVc1NklHOW1JR0Z0WlhKcFkyRWdhVzVqSUhCaGNtVnVkQ0JqYjIxd1lXNTUiLCJicyI6ImM0MlB2UXJDTUJTRmNjM2tKS1VnM01IcWFPMHNGamM3T2JvSmwzaTFvZm1qaVJSOU5KX0ZoN0cydG9vNHVBWE85NTJjeTRqRm1RT2ZVMG1Bd0NVNkI4aTlNQm9rVnU0c1BPQUpoWFllMWxJSzFOYzBXWVJ6OGFlRHJjT1diTHd4RlJ3TVpNQ05zcktPd1p1LU03amJKQWhITHh3VUZ0UnpubTFaMU52T0VoWlAxUmxGUnRjTFBwWk53MG5lZ3VJbjJNM1pzM2lYMTFCekJWZ3NTZnZtUDlRWE1NZXVzSGtxS2dYSE5MaXRrbGtZNFR2Qk5nR2gtVmZGY1BBQSIsImlkIjoiZmNfQ2RPTWFZWHVJdmpjMXNRUDl2Q0swUWNfMSJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Allianz: Insurance and Asset Management worldwide",
+      "link": "https://www.allianz.com/en.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianz.com/en.html&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECBwQAQ",
+      "displayed_link": "https://www.allianz.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_fo5IvNpQx9GHVxK0s_cEpwO8.png",
+      "snippet": "As an international financial services provider, Allianz offers worldwide products and solutions in insurance and asset management.",
+      "snippet_highlighted_words": [
+        "Allianz"
+      ],
+      "source": "Allianz.com"
+    },
+    {
+      "position": 2,
+      "title": "Allianz Life: Annuities, Life Insurance, and Asset Management",
+      "link": "https://www.allianzlife.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianzlife.com/&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECB4QAQ",
+      "displayed_link": "https://www.allianzlife.com",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_fo3zb6JZTKyxDNiO2M2e-PkQ.jpeg",
+      "snippet": "Allianz is a leading provider of retirement solutions. Our innovative products give you and your family financial protection and guaranteed retirement income.",
+      "snippet_highlighted_words": [
+        "Allianz is a leading provider of retirement solutions"
+      ],
+      "source": "Allianz Life"
+    },
+    {
+      "position": 3,
+      "title": "Corporate Facts, Mission, and Vision",
+      "link": "https://www.allianzlife.com/about",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianzlife.com/about&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECCIQAQ",
+      "displayed_link": "https://www.allianzlife.com › about",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_foxe3vl89Iu2dWEQahtBMkG0.jpeg",
+      "snippet": "Allianz Life is a leading provider of financial and retirement solutions. Our mission – we secure your future – informs how we operate, every day.",
+      "snippet_highlighted_words": [
+        "Allianz Life is a leading provider of financial and retirement solutions"
+      ],
+      "source": "Allianz Life"
+    },
+    {
+      "position": 4,
+      "title": "About us",
+      "link": "https://www.allianz.com/en/about-us.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianz.com/en/about-us.html&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECBcQAQ",
+      "displayed_link": "https://www.allianz.com › about-us",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_foyd2Joryzeinz_DMZIALSuI.png",
+      "snippet": "The Allianz Group is one of the leading integrated financial services providers worldwide. Here you can learn more about who we are and what we do.",
+      "snippet_highlighted_words": [
+        "one of the leading integrated financial services providers worldwide"
+      ],
+      "source": "Allianz.com"
+    },
+    {
+      "position": 5,
+      "title": "Global Health Insurance | Allianz Care Official Site",
+      "link": "https://www.allianzcare.com/en.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianzcare.com/en.html&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECBYQAQ",
+      "displayed_link": "https://www.allianzcare.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_fo8BdcOP9UGXTNMyh5rL4JFk.png",
+      "snippet": "Allianz Care is a market leader in international health insurance & private healthcare for globally mobile people, a global network with a local touch.",
+      "snippet_highlighted_words": [
+        "Allianz Care"
+      ],
+      "source": "Allianz Care"
+    },
+    {
+      "position": 6,
+      "title": "Allianz Technology",
+      "link": "https://tech.allianz.com/en.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://tech.allianz.com/en.html&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECF4QAQ",
+      "displayed_link": "https://tech.allianz.com › ...",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_fo6FeghgHkeUkXkxsgPGyIzs.png",
+      "snippet": "We are Allianz Technology and we deliver full-scale, end-to-end IT solutions for Allianz Group. Be part of our global workforce.",
+      "snippet_highlighted_words": [
+        "Allianz Technology"
+      ],
+      "source": "Allianz Technology"
+    },
+    {
+      "position": 7,
+      "title": "International group corporate website",
+      "link": "https://www.allianz-partners.com/en_global.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianz-partners.com/en_global.html&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECFMQAQ",
+      "displayed_link": "https://www.allianz-partners.com › en_global",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_fozE9DRRHwvb0c1pzJh4jzCs.png",
+      "snippet": "Allianz Partners is one of the world's largest insurance and assistance companies. Find out more about career information, business opportunities and ...",
+      "snippet_highlighted_words": [
+        "Allianz Partners is one of the world's largest insurance and assistance companies"
+      ],
+      "source": "Allianz Partners"
+    },
+    {
+      "position": 8,
+      "title": "Community",
+      "link": "https://www.allianzlife.com/why-allianz/community",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianzlife.com/why-allianz/community&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECFgQAQ",
+      "displayed_link": "https://www.allianzlife.com › why-allianz › community",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_fo2xZmBQRmda4eyPNIAZk2S8.jpeg",
+      "snippet": "At Allianz, we help secure the future of our employees and broader community in the Twin Cities by reducing barriers to economic inclusion.",
+      "snippet_highlighted_words": [
+        "Allianz"
+      ],
+      "source": "Allianz Life"
+    },
+    {
+      "position": 9,
+      "title": "Corporate responsibility | Allianz Global Investors",
+      "link": "https://www.allianzgi.com/en/our-firm/corporate-responsibility",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianzgi.com/en/our-firm/corporate-responsibility&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECFoQAQ",
+      "displayed_link": "https://www.allianzgi.com › our-firm › corporate-respo...",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_fo5m5-ZpxcQRhF0-0BnVy9V8.png",
+      "snippet": "We are seeking to have a positive influence by managing the impact we have on society, our communities and the environment.",
+      "source": "allianzgi.com"
+    },
+    {
+      "position": 10,
+      "title": "USA",
+      "link": "https://www.allianz.com/en/about-us/company/contact/usa.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allianz.com/en/about-us/company/contact/usa.html&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQFnoECFIQAQ",
+      "displayed_link": "https://www.allianz.com › ... › Allianz contacts globally",
+      "favicon": "https://serpapi.com/searches/698cd309a39c289a6f76c6cf/images/RXENYdt6xP_H4FC_xK_foy0JtkYjrVzijSm8U_PisY8.png",
+      "snippet": "Allianz Life Insurance, North America PO Box 1344, Minneapolis MN 55416-1297 USA +1 800 9505 872 Contact Allianz Life www.allianzlife.com",
+      "snippet_highlighted_words": [
+        "Allianz Life Insurance, North America"
+      ],
+      "source": "Allianz.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Corporate website of allianz login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Corporate+website+of+allianz+login&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Corporate+website+of+allianz+login"
+    },
+    {
+      "block_position": 1,
+      "query": "Corporate website of allianz phone number",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Corporate+website+of+allianz+phone+number&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Corporate+website+of+allianz+phone+number"
+    },
+    {
+      "block_position": 1,
+      "query": "Corporate website of allianz contact",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Corporate+website+of+allianz+contact&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Corporate+website+of+allianz+contact"
+    },
+    {
+      "block_position": 1,
+      "query": "Corporate website of allianz claims",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Corporate+website+of+allianz+claims&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Corporate+website+of+allianz+claims"
+    },
+    {
+      "block_position": 1,
+      "query": "Allianz Life Insurance",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Life+Insurance&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Allianz+Life+Insurance"
+    },
+    {
+      "block_position": 1,
+      "query": "Allianz company",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+company&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Allianz+company"
+    },
+    {
+      "block_position": 1,
+      "query": "Allianz Life login",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+Life+login&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Allianz+Life+login"
+    },
+    {
+      "block_position": 1,
+      "query": "Allianz insurance company",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Allianz+insurance+company&sa=X&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Allianz+insurance+company"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=10&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8NMDegQICRAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=10&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAE",
+      "3": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=20&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAG",
+      "4": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=30&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAI",
+      "5": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=40&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAK",
+      "6": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=50&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAM",
+      "7": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=60&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAO",
+      "8": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=70&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAQ",
+      "9": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=80&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAS",
+      "10": "https://www.google.com/search?q=corporate+website+of+Allianz&sca_esv=5b6dfac1f9c325dc&ei=CdOMaYXuIvjc1sQP9vCK0Qc&start=90&sa=N&sstk=Af77f_ebs-Tpie7Rq-A6FwxGHKy0X9UHgnQ56lok52sU9gD0LUTUwf3l9T0SXKx1ow49Fr9NNNuX9HIcjJSz2hl0RqbTJnQOnZEXyw&ved=2ahUKEwjFlrP5kNKSAxV4rpUCHXa4InoQ8tMDegQICRAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=corporate+website+of+Allianz&start=90"
+    }
+  }
+}

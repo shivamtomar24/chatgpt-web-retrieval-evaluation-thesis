@@ -1,0 +1,756 @@
+{
+  "search_metadata": {
+    "id": "698cd53571577f514c3f8482",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/P6-XoZRh_0Yr3oDuAvVJIw/698cd53571577f514c3f8482.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/P6-XoZRh_0Yr3oDuAvVJIw/698cd53571577f514c3f8482.json_with_pixel_position",
+    "created_at": "2026-02-11 19:15:01 UTC",
+    "processed_at": "2026-02-11 19:15:01 UTC",
+    "google_url": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&oq=Recent+Microsoft+earnings+report&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/P6-XoZRh_0Yr3oDuAvVJIw/698cd53571577f514c3f8482.html",
+    "total_time_taken": 3.67
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Recent Microsoft earnings report",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Recent Microsoft earnings report",
+    "total_results": 88600000,
+    "time_taken_displayed": 0.28,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What is Microsoft's latest earnings report?",
+      "type": "featured_snippet",
+      "snippet": "Microsoft (MSFT) Latest Earnings Microsoft (MSFT) reported its most recent earnings on Jan 28, 2026 for Q2 2026, posting earnings per share (EPS) of $4.14. This exceeded analysts' expectations of $3.86 by 7.25%, marking a Beat. For comparison, Microsoft reported EPS of $3.23 in the same quarter last year.",
+      "title": "Microsoft (MSFT) Earnings: Latest Report ... - Public Investing",
+      "link": "https://public.com/stocks/msft/earnings#:~:text=Microsoft%20(MSFT)%20Latest%20Earnings&text=Microsoft%20(MSFT)%20reported%20its%20most,the%20same%20quarter%20last%20year.",
+      "displayed_link": "https://public.com › Stocks › Microsoft",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IldoYXQgaXMgTWljcm9zb2Z0J3MgbGF0ZXN0IGVhcm5pbmdzIHJlcG9ydD8iLCJsayI6IkdpSnRhV055YjNOdlpuUW5jeUJzWVhSbGMzUWdaV0Z5Ym1sdVozTWdjbVZ3YjNKMCIsImJzIjoiYy1NSzQ5SU96MGdzVWNnc1Z2RE5UQzdLTDg1UEsxRXZWc2hKTEVrdExsRklUU3pLeTh4TEwxWW9TaTNJTHlxeGw1ak5hcVFpcFpSTFVDVlhJSmRhZUVhbFFrcG1Dc0pjaFpTaV9BS0Z4TFNTMUNLNGVuc2pkU25WY3FqS1hId3F1WUs1MUQyUlhLbVFXbEdRbWx5U21xSlFrcS1RbEpwWWdtU21ocFFhMEVPNWhKVnl4WEJwZ2YxZmtwbWJpaElJVUk4QUZTSE1sZWl4TWRLVzBpeEgxcENMUjRNQUl3QSIsImlkIjoiZmNfT05XTWFlUEVBdksycXRzUHQ0dWx5QWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IldoYXQgaXMgTWljcm9zb2Z0J3MgbGF0ZXN0IGVhcm5pbmdzIHJlcG9ydD8iLCJsayI6IkdpSnRhV055YjNOdlpuUW5jeUJzWVhSbGMzUWdaV0Z5Ym1sdVozTWdjbVZ3YjNKMCIsImJzIjoiYy1NSzQ5SU96MGdzVWNnc1Z2RE5UQzdLTDg1UEsxRXZWc2hKTEVrdExsRklUU3pLeTh4TEwxWW9TaTNJTHlxeGw1ak5hcVFpcFpSTFVDVlhJSmRhZUVhbFFrcG1Dc0pjaFpTaV9BS0Z4TFNTMUNLNGVuc2pkU25WY3FqS1hId3F1WUs1MUQyUlhLbVFXbEdRbWx5U21xSlFrcS1RbEpwWWdtU21ocFFhMEVPNWhKVnl4WEJwZ2YxZmtwbWJpaElJVUk4QUZTSE1sZWl4TWRLVzBpeEgxcENMUjRNQUl3QSIsImlkIjoiZmNfT05XTWFlUEVBdksycXRzUHQ0dWx5QWNfMSJ9"
+    },
+    {
+      "question": "Why did Microsoft drop after earnings?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Microsoft (MSFT) stock fell after its recent earnings report primarily due to investor concern over massive spending on AI infrastructure, despite strong overall revenue and profit beats, coupled with a slight slowdown in Azure cloud growth (38% vs. 40% previous) and higher-than-expected Capital Expenditures (Capex), signaling near-term margin pressure and a potential slower return on investment (ROI) for its AI bets, according to reports from late January/early February 2026.",
+          "snippet_links": [
+            {
+              "text": "Microsoft (MSFT)",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+(MSFT)&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQxccNegUImAEQAQ"
+            }
+          ],
+          "reference_indexes": [
+            0,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Reasons for the Selloff:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Skyrocketing Capex for AI:",
+              "snippet": "Microsoft disclosed record spending on data centers and AI infrastructure ($37.5B in Q4 2025), raising concerns about near-term profitability and cash flow, even as it meets long-term demand.",
+              "reference_indexes": [
+                0,
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Slowing Azure Growth:",
+              "snippet": "While still strong at 38%, the Azure cloud growth rate was slightly down from the prior quarter (40%) and below some investor hopes for 40%+.",
+              "reference_indexes": [
+                1,
+                3,
+                6
+              ]
+            },
+            {
+              "title": "Investor Focus on ROI:",
+              "snippet": "Analysts questioned the immediate return on massive AI investments, viewing the spending as increasing capital intensity without immediate corresponding revenue spikes, notes Morningstar.",
+              "snippet_links": [
+                {
+                  "text": "Morningstar",
+                  "link": "https://www.morningstar.com/news/marketwatch/20260129147/why-microsofts-stock-is-getting-punished-after-earnings"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                5
+              ]
+            },
+            {
+              "title": "High Expectations:",
+              "snippet": "Microsoft's stock price already reflected high expectations, meaning even strong results, if not exceeding those lofty goals in key areas like cloud growth, could disappoint the market, explains The Motley Fool.",
+              "snippet_links": [
+                {
+                  "text": "The Motley Fool",
+                  "link": "https://www.fool.com/investing/2026/02/02/shares-down-10-earnings-call-microsoft-stock/"
+                }
+              ],
+              "reference_indexes": [
+                2,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "What This Means:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Near-Term Pressure:",
+              "snippet": "The heavy investment shifts resources, potentially squeezing short-term free cash flow and margins, say 24/7 Wall St..",
+              "snippet_links": [
+                {
+                  "text": "24/7 Wall St.",
+                  "link": "https://247wallst.com/investing/2026/02/09/heres-the-reason-microsoft-is-crashing-but-why-you-shouldnt-sell/"
+                }
+              ],
+              "reference_indexes": [
+                4
+              ]
+            },
+            {
+              "title": "Long-Term Strategy:",
+              "snippet": "Management views this as necessary to meet overwhelming AI demand and build future capacity, with CEO Satya Nadella emphasizing the early stages of AI adoption.",
+              "reference_indexes": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "title": "Market Reaction:",
+              "snippet": "The market repriced risk, focusing on the cost of growth rather than just the top-line beat, leading to a significant drop despite solid fundamentals, according to Yahoo Finance.",
+              "snippet_links": [
+                {
+                  "text": "Yahoo Finance",
+                  "link": "https://finance.yahoo.com/news/microsoft-bouncing-back-post-earnings-163949991.html"
+                }
+              ],
+              "reference_indexes": [
+                0,
+                2,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Why Microsoft's stock is getting punished after earnings - Morningstar",
+          "link": "https://www.morningstar.com/news/marketwatch/20260129147/why-microsofts-stock-is-getting-punished-after-earnings#:~:text=If%20current%20losses%20carry%20through,through%20its%20cloud%2Dcomputing%20business.",
+          "snippet": "Jan 29, 2026 — If current losses carry through the close, Microsoft would see its market capitalization fall by $358 billion in just ...",
+          "source": "Morningstar",
+          "index": 0
+        },
+        {
+          "title": "Microsoft Stock Falls Despite Earnings Beat. Cloud Growth Slowed Slightly.",
+          "link": "https://www.barrons.com/articles/microsoft-earnings-stock-price-ef7e141b#:~:text=By%20Angela%20Palumbo,$80.7%20billion%20and%20$81.8%20billion.",
+          "snippet": "Jan 29, 2026 — By Angela Palumbo. Updated Jan 29, 2026, 7:43 am EST / Original Jan 28, 2026, 4:00 am EST. Microsoft is scheduled to r...",
+          "source": "Barron's",
+          "index": 1
+        },
+        {
+          "title": "With Shares Down 10% After Its Earnings Call, Is Microsoft a Buy?",
+          "link": "https://www.fool.com/investing/2026/02/02/shares-down-10-earnings-call-microsoft-stock/#:~:text=Key%20Points%20*%20Microsoft's%20stock%20price%20fell,to%20its%20lowest%20level%20in%20three%20years.",
+          "snippet": "Feb 2, 2026 — Key Points * Microsoft's stock price fell 10% on Thursday despite reporting double-digit growth in profit and revenue.",
+          "source": "The Motley Fool",
+          "index": 2
+        },
+        {
+          "title": "Microsoft Drops Most Since 2020 Amid Slowing Cloud Growth",
+          "link": "https://www.bloomberg.com/news/articles/2026-01-28/microsoft-drops-after-reporting-record-spending-on-ai-hardware#:~:text=Microsoft%20Corp.%20shares%20sank%20after,adoption%20growing%20among%20corporate%20users.",
+          "snippet": "Jan 29, 2026 — Microsoft Corp. shares sank after reporting record spending and slowing cloud sales growth, fueling investor concerns ...",
+          "source": "Bloomberg.com",
+          "index": 3
+        },
+        {
+          "title": "Here’s the Reason Microsoft Is Crashing, but Why You Shouldn’t Sell",
+          "link": "https://247wallst.com/investing/2026/02/09/heres-the-reason-microsoft-is-crashing-but-why-you-shouldnt-sell/#:~:text=Betting%20Big%20on%20AI,than%20doubling%20from%20last%20year.",
+          "snippet": "2 days ago — Betting Big on AI. Speaking of spending, Microsoft has been going big on capital projects by expanding data centers and ...",
+          "source": "24/7 Wall St.",
+          "index": 4
+        },
+        {
+          "title": "Microsoft is Bouncing Back from Its Post-Earnings Price Crash, But ...",
+          "link": "https://finance.yahoo.com/news/microsoft-bouncing-back-post-earnings-163949991.html#:~:text=Why%20Microsoft%20Sold%20Off%20Despite,of%20filming%2C%20Microsoft%20is%20still:",
+          "snippet": "1 day ago — Why Microsoft Sold Off Despite Beating Earnings. On the surface, Microsoft's latest earnings were strong. The company del...",
+          "source": "Yahoo Finance",
+          "index": 5
+        },
+        {
+          "title": "Down 25% From Its High, Is Now the Time to Buy Microsoft Stock?",
+          "link": "https://finance.yahoo.com/news/down-25-high-now-time-012000490.html#:~:text=Microsoft's%20latest%20earnings%20numbers%20didn,over%20the%20past%20six%20months.",
+          "snippet": "2 days ago — Microsoft's latest earnings numbers didn't impress investors. Last month, Microsoft released its second-quarter earnings...",
+          "source": "Yahoo Finance",
+          "index": 6
+        },
+        {
+          "title": "Earnings vs Expectations: Why Stocks Fall After Good Results - Gotrade",
+          "link": "https://heygotrade.com/en/blog/earnings-vs-expectations#:~:text=Stocks%20drop%20on%20%E2%80%9Cgood%E2%80%9D%20earnings,exceed%20what%20investors%20already%20assumed.",
+          "snippet": "Jan 14, 2026 — Stocks drop on “good” earnings because markets trade on expectations, not just results. When earnings expectations are...",
+          "source": "Gotrade",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IldoeSBkaWQgTWljcm9zb2Z0IGRyb3AgYWZ0ZXIgZWFybmluZ3M/IiwibGsiOiJHaVYzYUhrZ1pHbGtJRzFwWTNKdmMyOW1kQ0JrY205d0lHRm1kR1Z5SUdWaGNtNXBibWR6IiwiYnMiOiJjLU1LNDlJT3owZ3NVY2dzVnZETlRDN0tMODVQSzFFdlZzaEpMRWt0TGxGSVRTekt5OHhMTDFZb1NpM0lMeXF4bDVqTmFxUWlwWlJMVUNWWElKZGFlRWFsUWtwbUNzSmNoWlNpX0FLRnhMU1MxQ0s0ZW5zamRTblZjcWpLWEh3cXVZSzUxRDJSWEttUVdsR1FtbHlTbXFKUWtxLVFsSnBZZ21TbWhwUWEwRU81aEpWeXhYQnBnZjFma3BtYmloSUlVSThBRlNITWxlaXhNZEtXMGl4SDFwQ0xSNE1BSXdBIiwiaWQiOiJmY19PTldNYWVQRUF2SzJxdHNQdDR1bHlBY18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IldoeSBkaWQgTWljcm9zb2Z0IGRyb3AgYWZ0ZXIgZWFybmluZ3M%2FIiwibGsiOiJHaVYzYUhrZ1pHbGtJRzFwWTNKdmMyOW1kQ0JrY205d0lHRm1kR1Z5SUdWaGNtNXBibWR6IiwiYnMiOiJjLU1LNDlJT3owZ3NVY2dzVnZETlRDN0tMODVQSzFFdlZzaEpMRWt0TGxGSVRTekt5OHhMTDFZb1NpM0lMeXF4bDVqTmFxUWlwWlJMVUNWWElKZGFlRWFsUWtwbUNzSmNoWlNpX0FLRnhMU1MxQ0s0ZW5zamRTblZjcWpLWEh3cXVZSzUxRDJSWEttUVdsR1FtbHlTbXFKUWtxLVFsSnBZZ21TbWhwUWEwRU81aEpWeXhYQnBnZjFma3BtYmloSUlVSThBRlNITWxlaXhNZEtXMGl4SDFwQ0xSNE1BSXdBIiwiaWQiOiJmY19PTldNYWVQRUF2SzJxdHNQdDR1bHlBY18xIn0%3D"
+    },
+    {
+      "question": "Is Microsoft expected to beat earnings?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "Yes, Microsoft did beat its earnings expectations for its most recent quarter (Q2 fiscal year 2026) with stronger-than-expected revenue and EPS, driven by its cloud (Azure) and AI growth, but the stock dropped as investors focused on high AI infrastructure spending (capex) and potential future margin pressure, despite strong overall results. The key issue wasn't the beat, but rather concerns that increased spending on AI hardware might slow future profit growth, despite long-term AI potential.",
+          "reference_indexes": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key Details from the Latest Report:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "Beat on Estimates:",
+              "snippet": "Revenue was about $81.3 billion (vs. $80.3B expected) and adjusted EPS was $4.14 (vs. ~$3.90 expected).",
+              "reference_indexes": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "title": "Azure & AI Growth:",
+              "snippet": "Azure saw strong growth (around 39%), fueled by AI.",
+              "reference_indexes": [
+                0,
+                4,
+                6
+              ]
+            },
+            {
+              "title": "High Spending:",
+              "snippet": "Microsoft reported significant capital expenditures ($37.5 billion) for AI infrastructure, raising near-term margin concerns.",
+              "reference_indexes": [
+                1,
+                7
+              ]
+            },
+            {
+              "title": "OpenAI Factor:",
+              "snippet": "A large part of their backlog (Remaining Performance Obligations) is tied to OpenAI, creating concentration risk, notes Nasdaq.",
+              "reference_indexes": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Why the Stock Dropped (Despite Beating):",
+          "reference_indexes": [
+            3,
+            7
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "The market is shifting from just expecting beats to demanding proof of profitable AI scaling, with high capex raising questions about near-term returns."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Looking Ahead:",
+          "reference_indexes": [
+            1,
+            7
+          ]
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "While the recent quarter was strong, future performance hinges on balancing massive AI investments with profitable growth, with some analysts remaining cautious on margins despite long-term AI potential."
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "title": "Microsoft stock drops 7% on slowing cloud growth, light margin guidance",
+          "link": "https://www.cnbc.com/2026/01/28/microsoft-msft-q2-earnings-report-2026.html#:~:text=Earnings%20per%20share:%20$4.14%20adjusted,The%20StreetAccount%20consensus%20was%2037.1%25.",
+          "snippet": "Jan 28, 2026 — Earnings per share: $4.14 adjusted vs. $3.97 expected. Revenue: $81.27 billion vs. $80.27 billion expected. With respe...",
+          "source": "CNBC",
+          "index": 0
+        },
+        {
+          "title": "Microsoft Reports Record Spend on AI Hardware, as Earnings Beat ...",
+          "link": "https://www.youtube.com/watch?t=242&v=0lVLZjgYJAM",
+          "snippet": "Jan 28, 2026 — and last year how the stock the stocks have done they've definitely underperformed uh some of the other mag seven name...",
+          "source": "YouTube · Bloomberg Podcasts",
+          "index": 1
+        },
+        {
+          "title": "5 Takeaways From Microsoft's Latest Earnings Report | The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/02/04/5-takeaways-from-microsofts-latest-earnings-report/#:~:text=Key%20Points%20*%20Microsoft%20beat%20revenue%20and,see%20growth%20slow%20due%20to%20capacity%20constraints.",
+          "snippet": "7 days ago — Key Points * Microsoft beat revenue and earnings expectations in its latest quarter. * A large portion of its backlog i...",
+          "source": "The Motley Fool",
+          "index": 2
+        },
+        {
+          "title": "Microsoft earnings beat expectations, but the stock falls - Quartz",
+          "link": "https://qz.com/microsoft-earnings-q2-2026-cloud-ai-azure#:~:text=In%20its%20latest%20quarter%2C%20Microsoft,prove%20it%E2%80%9D%20is%20the%20assignment.",
+          "snippet": "Jan 29, 2026 — In its latest quarter, Microsoft posted $81.3 billion in revenue (up 17%) and $4.14 in non-GAAP EPS (up 24%); analysts...",
+          "source": "qz.com",
+          "index": 3
+        },
+        {
+          "title": "What Wall Street Thinks Microsoft Will Be Worth 1 Year From Now. ...",
+          "link": "https://www.fool.com/investing/2026/02/02/what-wall-street-thinks-microsoft-will-be-worth-1/#:~:text=NASDAQ:%20MSFT&text=The%20revenue%20and%20earnings%20numbers,that%20sparked%20the%20sell%2Doff.",
+          "snippet": "Feb 2, 2026 — NASDAQ: MSFT ... The revenue and earnings numbers beat estimates in blowout fashion. The technology giant saw revenue c...",
+          "source": "The Motley Fool",
+          "index": 4
+        },
+        {
+          "title": "5 Takeaways From Microsoft's Latest Earnings Report - Nasdaq",
+          "link": "https://www.nasdaq.com/articles/5-takeaways-microsofts-latest-earnings-report#:~:text=1.,past%20quarter%20(down%205%25).",
+          "snippet": "7 days ago — 1. Microsoft is still a cash cow. Making money has never been a real issue for Microsoft. It's a true cash cow that rout...",
+          "source": "Nasdaq",
+          "index": 5
+        },
+        {
+          "title": "Microsoft: Post-Earnings Sell-Off Justified, But The Stock Remains A ...",
+          "link": "https://seekingalpha.com/article/4867121-microsoft-post-earnings-sell-off-justified-but-the-stock-remains-a-buy#:~:text=Latest%20Results,for%20the%20share%20price%20drop.",
+          "snippet": "5 days ago — Latest Results. In the latest earnings release, Microsoft reported revenue of $81.3 billion compared to the consensus $8...",
+          "source": "Seeking Alpha",
+          "index": 6
+        },
+        {
+          "title": "Microsoft is Bouncing Back from Its Post-Earnings Price Crash, But ...",
+          "link": "https://finance.yahoo.com/news/microsoft-bouncing-back-post-earnings-163949991.html#:~:text=Why%20Microsoft%20Sold%20Off%20Despite,to%20%E2%80%9CHold%2C%E2%80%9D%20citing:",
+          "snippet": "1 day ago — Why Microsoft Sold Off Despite Beating Earnings. On the surface, Microsoft's latest earnings were strong. The company del...",
+          "source": "Yahoo Finance",
+          "index": 7
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IklzIE1pY3Jvc29mdCBleHBlY3RlZCB0byBiZWF0IGVhcm5pbmdzPyIsImxrIjoiR2lacGN5QnRhV055YjNOdlpuUWdaWGh3WldOMFpXUWdkRzhnWW1WaGRDQmxZWEp1YVc1bmN3IiwiYnMiOiJjLU1LNDlJT3owZ3NVY2dzVnZETlRDN0tMODVQSzFFdlZzaEpMRWt0TGxGSVRTekt5OHhMTDFZb1NpM0lMeXF4bDVqTmFxUWlwWlJMVUNWWElKZGFlRWFsUWtwbUNzSmNoWlNpX0FLRnhMU1MxQ0s0ZW5zamRTblZjcWpLWEh3cXVZSzUxRDJSWEttUVdsR1FtbHlTbXFKUWtxLVFsSnBZZ21TbWhwUWEwRU81aEpWeXhYQnBnZjFma3BtYmloSUlVSThBRlNITWxlaXhNZEtXMGl4SDFwQ0xSNE1BSXdBIiwiaWQiOiJmY19PTldNYWVQRUF2SzJxdHNQdDR1bHlBY18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IklzIE1pY3Jvc29mdCBleHBlY3RlZCB0byBiZWF0IGVhcm5pbmdzPyIsImxrIjoiR2lacGN5QnRhV055YjNOdlpuUWdaWGh3WldOMFpXUWdkRzhnWW1WaGRDQmxZWEp1YVc1bmN3IiwiYnMiOiJjLU1LNDlJT3owZ3NVY2dzVnZETlRDN0tMODVQSzFFdlZzaEpMRWt0TGxGSVRTekt5OHhMTDFZb1NpM0lMeXF4bDVqTmFxUWlwWlJMVUNWWElKZGFlRWFsUWtwbUNzSmNoWlNpX0FLRnhMU1MxQ0s0ZW5zamRTblZjcWpLWEh3cXVZSzUxRDJSWEttUVdsR1FtbHlTbXFKUWtxLVFsSnBZZ21TbWhwUWEwRU81aEpWeXhYQnBnZjFma3BtYmloSUlVSThBRlNITWxlaXhNZEtXMGl4SDFwQ0xSNE1BSXdBIiwiaWQiOiJmY19PTldNYWVQRUF2SzJxdHNQdDR1bHlBY18xIn0%3D"
+    },
+    {
+      "question": "What time is Microsoft reporting earnings?",
+      "type": "featured_snippet",
+      "snippet": "Shareholder and financial information, as well as today's 2:30 p.m. Pacific time conference call with investors and analysts, is available at http://www.microsoft.com/en-us/investor.",
+      "title": "2:30 p.m. Pacific",
+      "date": "Jan 28, 2026",
+      "link": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast#:~:text=Shareholder%20and%20financial%20information%2C%20as,%2Fen%2Dus%2Finvestor.",
+      "displayed_link": "https://www.microsoft.com › en-us › press-release-webcast",
+      "source_logo": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/2p55d-i9hHLtA6CevlUOr7xDaq3ZmEIGSSU95_R7Imc.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IldoYXQgdGltZSBpcyBNaWNyb3NvZnQgcmVwb3J0aW5nIGVhcm5pbmdzPyIsImxrIjoiR2lsM2FHRjBJSFJwYldVZ2FYTWdiV2xqY205emIyWjBJSEpsY0c5eWRHbHVaeUJsWVhKdWFXNW5jdyIsImJzIjoiYy1NSzQ5SU96MGdzVWNnc1Z2RE5UQzdLTDg1UEsxRXZWc2hKTEVrdExsRklUU3pLeTh4TEwxWW9TaTNJTHlxeGw1ak5hcVFpcFpSTFVDVlhJSmRhZUVhbFFrcG1Dc0pjaFpTaV9BS0Z4TFNTMUNLNGVuc2pkU25WY3FqS1hId3F1WUs1MUQyUlhLbVFXbEdRbWx5U21xSlFrcS1RbEpwWWdtU21ocFFhMEVPNWhKVnl4WEJwZ2YxZmtwbWJpaElJVUk4QUZTSE1sZWl4TWRLVzBpeEgxcENMUjRNQUl3QSIsImlkIjoiZmNfT05XTWFlUEVBdksycXRzUHQ0dWx5QWNfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsUlMxWlpZalpVZDBGMWVEWm9Za1ZSWjJKNWNVaHdjRVJHVUdFMVFUVTRSbXRGZFc5T1psVjBSbnBrWmtSa1oycHlVMDVhU0VORk9GZGtUekpSZFdwR1RDMWtjVGxMUzJ0RVZYQnhWVmRHWkhCalFUWjNkVUkyV2pKcVFSSVhUMDVYVFdGbFVFVkJka3N5Y1hSelVIUTBkV3g1UVdNYUlrRktTMHhHYlV0SVpGOHlOa2cxTkVab01XUkNNVlZ4TUhGa1JXdHhWVk5VUVZFIiwiZmN2IjoiMyIsImVpIjoiT05XTWFlUEVBdksycXRzUHQ0dWx5QWMiLCJxYyI6IkNpQnlaV05sYm5RZ2JXbGpjbTl6YjJaMElHVmhjbTVwYm1keklISmxjRzl5ZEJBQWZlZlpFejgiLCJxdWVzdGlvbiI6IldoYXQgdGltZSBpcyBNaWNyb3NvZnQgcmVwb3J0aW5nIGVhcm5pbmdzPyIsImxrIjoiR2lsM2FHRjBJSFJwYldVZ2FYTWdiV2xqY205emIyWjBJSEpsY0c5eWRHbHVaeUJsWVhKdWFXNW5jdyIsImJzIjoiYy1NSzQ5SU96MGdzVWNnc1Z2RE5UQzdLTDg1UEsxRXZWc2hKTEVrdExsRklUU3pLeTh4TEwxWW9TaTNJTHlxeGw1ak5hcVFpcFpSTFVDVlhJSmRhZUVhbFFrcG1Dc0pjaFpTaV9BS0Z4TFNTMUNLNGVuc2pkU25WY3FqS1hId3F1WUs1MUQyUlhLbVFXbEdRbWx5U21xSlFrcS1RbEpwWWdtU21ocFFhMEVPNWhKVnl4WEJwZ2YxZmtwbWJpaElJVUk4QUZTSE1sZWl4TWRLVzBpeEgxcENMUjRNQUl3QSIsImlkIjoiZmNfT05XTWFlUEVBdksycXRzUHQ0dWx5QWNfMSJ9"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "69W1EHicxZTbjqpIFIav50HGm96K0rpbOyGTAvGMiGe8IVhggZyUQpC-2-8yybzTPM0UiIq29qSTSWYZi6LWqn_V4WP9-tM2Xevv3_4ygmCH3ykqiqIS8jxk6yXoOZSKYxdSG8_GPjT-iEPmtQAxUy7oJiMOF4Kqj3gQ9ul9gEdB9WDHABbSKYyyVrG-JYrHLaYUijTW769N8lLCJd0tdcvqdGAd1C1fL9HlSqMkUqpDAsB_bjz5d7ukaXGAu3Wx5C-l7ROT-HQK280PcmfVs7VJgjRJ_yTVf6TEkUzJPAuBaKTQ7Id0dqH72EkuFZuE8T0jeekCqXsf-3D1J8XWY-fDnPx5Q9Vs4HOia6yQdbxEv1kHl9MQT9qnrE0ErC4PsvMibQcJsCnyYwk8MZYHbBvok86RexaSWmvRms5RmUhSGiLMlKm1Tx4VyoQGTDs-TlDipo2yx-PZfO1JrjjSZ64UxDVDPkwtrGg_VYmCaxJne6qma4qhlH-k0EJ8oRbnqXXqxfZOjqvzQ1QalNjKBdn08m-PlOzkHrav7Nk9pSI9ctAX9U6UtLtrRBWwZo5PPjvvB8ie_ZmdkAX528hDnc6a3Aw376nJckhABu2sL9zcLgcyfQIy-VkS4LMvvJ3bpJCcHuJIZCtJhYBwo3C2VAl1JRJ7XlXaqZ3c6CRKPrRhFRyTkR7R5dLUyUbTBXocuIW_fd00JhvsnpD9ts3-xc-DM6N3yOVRbe_X5mKOBnO92pP8emvoDmT6wwaVwVTK0PSc9TcqKvw_4M3VW477DK_0FbwSz31Vb7OrudbbcfreBzlnZlIG77XeRmdXtporvJMLvJOH9fYGXhZ8AS_7DF70CV7-Ft7uc3h54QIvSb69qbfpR5AsKQfvt-vt8hv1NmVYPz1ui-9hi54W4dYyjExoFcW4FtqcX1ngbXFY1P1G6ILPRXjjBO-qZv9QTO2dpXtBrBX2zFiHuhu8CCb0Pextghdd9V3TRfjF13eeHxQc2_eYsvrmNTVt_XEYWHtVPsYGppfhSh4u9LjT2cKqEC1xvSryeCOu_I29NOA0mh3NaLXuW2_CfGwutvHba2ytFuFEnA87k7Yo41rZaXgabqgj2pm21kE55PTaWOk7H_4klqyZaDjDneHLshUCFrX3Nl3UJdk4hqbse-nCMLOa9xRjsqfHvXrB8SFDjryKwFACCwQgAAUMVUXHIVNb_9Q2KqxsGvCVrmmw4KAg3jHVSgG7PlP5Bwj7yIg",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=69W1EHicxZTbjqpIFIav50HGm96K0rpbOyGTAvGMiGe8IVhggZyUQpC-2-8yybzTPM0UiIq29qSTSWYZi6LWqn_V4WP9-tM2Xevv3_4ygmCH3ykqiqIS8jxk6yXoOZSKYxdSG8_GPjT-iEPmtQAxUy7oJiMOF4Kqj3gQ9ul9gEdB9WDHABbSKYyyVrG-JYrHLaYUijTW769N8lLCJd0tdcvqdGAd1C1fL9HlSqMkUqpDAsB_bjz5d7ukaXGAu3Wx5C-l7ROT-HQK280PcmfVs7VJgjRJ_yTVf6TEkUzJPAuBaKTQ7Id0dqH72EkuFZuE8T0jeekCqXsf-3D1J8XWY-fDnPx5Q9Vs4HOia6yQdbxEv1kHl9MQT9qnrE0ErC4PsvMibQcJsCnyYwk8MZYHbBvok86RexaSWmvRms5RmUhSGiLMlKm1Tx4VyoQGTDs-TlDipo2yx-PZfO1JrjjSZ64UxDVDPkwtrGg_VYmCaxJne6qma4qhlH-k0EJ8oRbnqXXqxfZOjqvzQ1QalNjKBdn08m-PlOzkHrav7Nk9pSI9ctAX9U6UtLtrRBWwZo5PPjvvB8ie_ZmdkAX528hDnc6a3Aw376nJckhABu2sL9zcLgcyfQIy-VkS4LMvvJ3bpJCcHuJIZCtJhYBwo3C2VAl1JRJ7XlXaqZ3c6CRKPrRhFRyTkR7R5dLUyUbTBXocuIW_fd00JhvsnpD9ts3-xc-DM6N3yOVRbe_X5mKOBnO92pP8emvoDmT6wwaVwVTK0PSc9TcqKvw_4M3VW477DK_0FbwSz31Vb7OrudbbcfreBzlnZlIG77XeRmdXtporvJMLvJOH9fYGXhZ8AS_7DF70CV7-Ft7uc3h54QIvSb69qbfpR5AsKQfvt-vt8hv1NmVYPz1ui-9hi54W4dYyjExoFcW4FtqcX1ngbXFY1P1G6ILPRXjjBO-qZv9QTO2dpXtBrBX2zFiHuhu8CCb0Pextghdd9V3TRfjF13eeHxQc2_eYsvrmNTVt_XEYWHtVPsYGppfhSh4u9LjT2cKqEC1xvSryeCOu_I29NOA0mh3NaLXuW2_CfGwutvHba2ytFuFEnA87k7Yo41rZaXgabqgj2pm21kE55PTaWOk7H_4klqyZaDjDneHLshUCFrX3Nl3UJdk4hqbse-nCMLOa9xRjsqfHvXrB8SFDjryKwFACCwQgAAUMVUXHIVNb_9Q2KqxsGvCVrmmw4KAg3jHVSgG7PlP5Bwj7yIg"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "FY26 Q2 - Press Releases - Investor Relations",
+      "link": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECBkQAQ",
+      "displayed_link": "https://www.microsoft.com › en-us › press-release-webcast",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnAMqdRUGZ1jM4CWsl2lACrg.png",
+      "date": "Jan 28, 2026",
+      "snippet": "“Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,” said Amy Hood, ...",
+      "about_this_result": {
+        "source": {
+          "description": "“Microsoft Cloud revenue crossed $50 billion this quarter, reflecting the strong demand for our portfolio of services,” said Amy Hood, ...",
+          "source_info_link": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnNPONCIF3T6M6YLjpkXit2RIvDybre-uz_dGBhlEK5AT.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Finvestor%2Fearnings%2Ffy-2026-q2%2Fpress-release-webcast",
+      "source": "Microsoft"
+    },
+    {
+      "position": 2,
+      "title": "Home page",
+      "link": "https://www.microsoft.com/en-us/investor/default",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microsoft.com/en-us/investor/default&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECB4QAQ",
+      "displayed_link": "https://www.microsoft.com › en-us › investor",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnGwwnZLniuNrLQF8vbmia9U.png",
+      "snippet": "Know the next earnings release date. Presentation The next earnings release will be announced soon. Know the dates for the quarterly dividend.",
+      "snippet_highlighted_words": [
+        "earnings release",
+        "earnings release",
+        "quarterly"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Know the next earnings release date. Presentation The next earnings release will be announced soon. Know the dates for the quarterly dividend.",
+          "source_info_link": "https://www.microsoft.com/en-us/investor/default",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnOnAzNHxIMEcB6hImxbWLX3b6UL4HKwl4m9gMN98C6PV.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.microsoft.com/en-us/investor/default&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Finvestor%2Fdefault",
+      "source": "Microsoft"
+    },
+    {
+      "position": 3,
+      "title": "Microsoft Corporation (MSFT) Earnings Report Date",
+      "link": "https://www.nasdaq.com/market-activity/stocks/msft/earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nasdaq.com/market-activity/stocks/msft/earnings&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECBgQAQ",
+      "displayed_link": "https://www.nasdaq.com › ... › Stocks › MSFT",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnGIHjEKzv0sHr2dZK_Wm9eA.png",
+      "snippet": "Find annual and quearterly earnings data for Microsoft Corporation Common Stock (MSFT) including earnings per share, earnings forecasts at Nasdaq.com.",
+      "snippet_highlighted_words": [
+        "annual and quearterly earnings data for Microsoft Corporation Common Stock (MSFT"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Find annual and quearterly earnings data for Microsoft Corporation Common Stock (MSFT) including earnings per share, earnings forecasts at Nasdaq.com.",
+          "source_info_link": "https://www.nasdaq.com/market-activity/stocks/msft/earnings",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnMBprp7-fjKmGnGIELKTbHmPKVnZXhpnQOU0lmIVRg3q.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nasdaq.com/market-activity/stocks/msft/earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nasdaq.com%2Fmarket-activity%2Fstocks%2Fmsft%2Fearnings",
+      "source": "Nasdaq"
+    },
+    {
+      "position": 4,
+      "title": "Microsoft (MSFT) Earnings Date & Report",
+      "link": "https://www.investing.com/equities/microsoft-corp-earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.investing.com/equities/microsoft-corp-earnings&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECDkQAQ",
+      "displayed_link": "https://www.investing.com › equities › microsoft-corp-e...",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnM6eXyzqE6BUcgE6fH4xp3s.png",
+      "snippet": "Microsoft reported Q2 2026 revenue of $81.3B (up 17% YoY) with EPS of $4.14 (exceeding forecasts by 5.34%), yet shares fell 9.8% in after-hours trading ...",
+      "snippet_highlighted_words": [
+        "Microsoft reported Q2 2026 revenue of $81.3B"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft reported Q2 2026 revenue of $81.3B (up 17% YoY) with EPS of $4.14 (exceeding forecasts by 5.34%), yet shares fell 9.8% in after-hours trading ...",
+          "source_info_link": "https://www.investing.com/equities/microsoft-corp-earnings",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnIYLTrpVDicNJEcOBLpreV9YQyR7jFTcG8jbWz3e8cbP.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.investing.com/equities/microsoft-corp-earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.investing.com%2Fequities%2Fmicrosoft-corp-earnings",
+      "source": "Investing.com"
+    },
+    {
+      "position": 5,
+      "title": "5 Takeaways From Microsoft's Latest Earnings Report",
+      "link": "https://www.fool.com/investing/2026/02/04/5-takeaways-from-microsofts-latest-earnings-report/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.fool.com/investing/2026/02/04/5-takeaways-from-microsofts-latest-earnings-report/&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECDQQAQ",
+      "displayed_link": "https://www.fool.com › investing › 2026/02/04 › 5-tak...",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnDScfHNGIjc6OKMbU-Zhmic.png",
+      "date": "7 days ago",
+      "snippet": "Microsoft generated $81.3 billion in revenue, up 17% year over year and nearly $1 billion more than expected. Its earnings per share (EPS) of ...",
+      "snippet_highlighted_words": [
+        "Microsoft generated $81.3 billion in revenue"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft generated $81.3 billion in revenue, up 17% year over year and nearly $1 billion more than expected. Its earnings per share (EPS) of ...",
+          "source_info_link": "https://www.fool.com/investing/2026/02/04/5-takeaways-from-microsofts-latest-earnings-report/",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnIwSxjp5Ef5EFcwrKL6lhyN7MgrqF_WFZefiwnc_FT7R.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.fool.com/investing/2026/02/04/5-takeaways-from-microsofts-latest-earnings-report/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.fool.com%2Finvesting%2F2026%2F02%2F04%2F5-takeaways-from-microsofts-latest-earnings-report%2F",
+      "source": "The Motley Fool"
+    },
+    {
+      "position": 6,
+      "title": "Microsoft (MSFT) Q2 earnings report 2026",
+      "link": "https://www.cnbc.com/2026/01/28/microsoft-msft-q2-earnings-report-2026.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cnbc.com/2026/01/28/microsoft-msft-q2-earnings-report-2026.html&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECDsQAQ",
+      "displayed_link": "https://www.cnbc.com › 2026/01/28 › microsoft-msft-q...",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnBG68vTm1jKdXkUKJ0c_kt8.jpeg",
+      "date": "Jan 28, 2026",
+      "snippet": "Net income, at $38.46 billion, or $5.16 per share, was up from $24.11 billion, or $3.23 per share, in the same quarter a year earlier. Adjusted ...",
+      "snippet_highlighted_words": [
+        "Net income, at $38.46 billion, or $5.16 per share"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Net income, at $38.46 billion, or $5.16 per share, was up from $24.11 billion, or $3.23 per share, in the same quarter a year earlier. Adjusted ...",
+          "source_info_link": "https://www.cnbc.com/2026/01/28/microsoft-msft-q2-earnings-report-2026.html",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnBbZ6DLoRWYossPBaztUsn01-27p0QtBho0jSrE_Bf8e.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cnbc.com/2026/01/28/microsoft-msft-q2-earnings-report-2026.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cnbc.com%2F2026%2F01%2F28%2Fmicrosoft-msft-q2-earnings-report-2026.html",
+      "source": "CNBC"
+    },
+    {
+      "position": 7,
+      "title": "Microsoft (MSFT) Earnings: Latest Report ... - Public Investing",
+      "link": "https://public.com/stocks/msft/earnings",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://public.com/stocks/msft/earnings&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECDwQAQ",
+      "displayed_link": "https://public.com › Stocks › Microsoft",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnFIncXdM4Cqz0vTZZRJlgy4.png",
+      "snippet": "Microsoft (MSFT) last reported earnings on Jan 28, 2026 for Q2 2026, posting an EPS of $4.14, which Beat the estimate of $3.86 by 7.25%.",
+      "snippet_highlighted_words": [
+        "Microsoft (MSFT) last reported earnings on Jan 28, 2026 for Q2 2026"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft (MSFT) last reported earnings on Jan 28, 2026 for Q2 2026, posting an EPS of $4.14, which Beat the estimate of $3.86 by 7.25%.",
+          "source_info_link": "https://public.com/stocks/msft/earnings",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnNum4e833IdKME-TivDIpmq8DRGgimRdoi-QQzNlQWZZ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://public.com/stocks/msft/earnings&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpublic.com%2Fstocks%2Fmsft%2Fearnings",
+      "source": "public.com"
+    },
+    {
+      "position": 8,
+      "title": "FY26 Q1 - Press Releases - Investor Relations",
+      "link": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECDYQAQ",
+      "displayed_link": "https://www.microsoft.com › en-us › press-release-webcast",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnAucFlfvKWKu_GBZ9klKu8w.png",
+      "date": "Oct 29, 2025",
+      "snippet": "Microsoft Cloud and AI Strength Drives First Quarter Results. REDMOND, Wash. — October 29, 2025 — Microsoft Corp. today announced the ...",
+      "snippet_highlighted_words": [
+        "Microsoft Cloud and AI Strength Drives First Quarter Results"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft Cloud and AI Strength Drives First Quarter Results. REDMOND, Wash. — October 29, 2025 — Microsoft Corp. today announced the ...",
+          "source_info_link": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnGs1JhNPJW-n4EeWBbZ5oiSOuchswR-fn-kPiK9UrhDd.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Finvestor%2Fearnings%2Ffy-2026-q1%2Fpress-release-webcast",
+      "source": "Microsoft"
+    },
+    {
+      "position": 9,
+      "title": "Microsoft Q2 earnings beat, but stock plummets as ...",
+      "link": "https://finance.yahoo.com/news/microsoft-q2-earnings-beat-but-stock-plummets-as-investors-fret-on-ai-spend-cloud-growth-154618162.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://finance.yahoo.com/news/microsoft-q2-earnings-beat-but-stock-plummets-as-investors-fret-on-ai-spend-cloud-growth-154618162.html&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECDgQAQ",
+      "displayed_link": "https://finance.yahoo.com › news › microsoft-q2-earnin...",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnPdUpuPgpyg4ZtfccQ3x4pQ.png",
+      "date": "Jan 29, 2026",
+      "snippet": "Microsoft (MSFT) reported its second quarter earnings after the bell on Wednesday, beating Wall Street estimates on the top and bottom lines ...",
+      "snippet_highlighted_words": [
+        "Microsoft (MSFT) reported its second quarter earnings"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft (MSFT) reported its second quarter earnings after the bell on Wednesday, beating Wall Street estimates on the top and bottom lines ...",
+          "source_info_link": "https://finance.yahoo.com/news/microsoft-q2-earnings-beat-but-stock-plummets-as-investors-fret-on-ai-spend-cloud-growth-154618162.html",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnEShsYe63mCv7tPy6T83iVVG3UsZbu_LkPrIXosnQTv0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://finance.yahoo.com/news/microsoft-q2-earnings-beat-but-stock-plummets-as-investors-fret-on-ai-spend-cloud-growth-154618162.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffinance.yahoo.com%2Fnews%2Fmicrosoft-q2-earnings-beat-but-stock-plummets-as-investors-fret-on-ai-spend-cloud-growth-154618162.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "position": 10,
+      "title": "Microsoft (MSFT) Earnings Date and Reports 2026",
+      "link": "https://www.marketbeat.com/stocks/NASDAQ/MSFT/earnings/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.marketbeat.com/stocks/NASDAQ/MSFT/earnings/&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQFnoECDUQAQ",
+      "displayed_link": "https://www.marketbeat.com › ... › NASDAQ › MSFT",
+      "favicon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnAIB1IiNPmnUZUm65jD_kaw.png",
+      "snippet": "Microsoft released Q2 2026 earnings on January 28, 2026, reporting an EPS of $4.14, which beat the consensus estimate of $3.86 by $0.28.",
+      "snippet_highlighted_words": [
+        "Microsoft released Q2 2026 earnings on January 28, 2026"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft released Q2 2026 earnings on January 28, 2026, reporting an EPS of $4.14, which beat the consensus estimate of $3.86 by $0.28.",
+          "source_info_link": "https://www.marketbeat.com/stocks/NASDAQ/MSFT/earnings/",
+          "icon": "https://serpapi.com/searches/698cd53571577f514c3f8482/images/qwGxctcPq4rK80Ex5fYXnFPGmsubSiD9sMYh-ldoD7VtYXuTNfWpMYBmJKBYqiUk.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.marketbeat.com/stocks/NASDAQ/MSFT/earnings/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.marketbeat.com%2Fstocks%2FNASDAQ%2FMSFT%2Fearnings%2F",
+      "source": "MarketBeat"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Recent microsoft earnings report today",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Recent+microsoft+earnings+report+today&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+microsoft+earnings+report+today"
+    },
+    {
+      "block_position": 1,
+      "query": "MSFT Q3 earnings date",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MSFT+Q3+earnings+date&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=MSFT+Q3+earnings+date"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft earnings date 2026",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+earnings+date+2026&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+earnings+date+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "MSFT q4 earnings date",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=MSFT+q4+earnings+date&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=MSFT+q4+earnings+date"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft earnings q4",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+earnings+q4&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+earnings+q4"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft earnings expectations",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+earnings+expectations&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+earnings+expectations"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft Q2 earnings 2026",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+Q2+earnings+2026&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+Q2+earnings+2026"
+    },
+    {
+      "block_position": 1,
+      "query": "Microsoft q1 earnings 2026",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Microsoft+q1+earnings+2026&sa=X&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Microsoft+q1+earnings+2026"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=10&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8NMDegQIDxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=10&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAE",
+      "3": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=20&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAG",
+      "4": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=30&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAI",
+      "5": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=40&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAK",
+      "6": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=50&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAM",
+      "7": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=60&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAO",
+      "8": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=70&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAQ",
+      "9": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=80&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAS",
+      "10": "https://www.google.com/search?q=Recent+Microsoft+earnings+report&sca_esv=5b6dfac1f9c325dc&ei=ONWMaePEAvK2qtsPt4ulyAc&start=90&sa=N&sstk=Af77f_dG7L6q0tqBuaFYvKaytXcrrQomzpVMs2nziAUdk18Ea3zErfpU0UjEClOnf6zgqQhfWfT_EG8NwPU5y4oNnSq0fEqIYjDTPg&ved=2ahUKEwjjwNmDk9KSAxVym2oFHbdFCXkQ8tMDegQIDxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Recent+Microsoft+earnings+report&start=90"
+    }
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "search_metadata": {
+    "id": "698cd3e565f70180f4d82ed0",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/reZ3CXLIpR9zpne_O0n6MA/698cd3e565f70180f4d82ed0.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/reZ3CXLIpR9zpne_O0n6MA/698cd3e565f70180f4d82ed0.json_with_pixel_position",
+    "created_at": "2026-02-11 19:09:25 UTC",
+    "processed_at": "2026-02-11 19:09:25 UTC",
+    "google_url": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&oq=Official+product+page+for+Oculus+Quest+3&num=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/reZ3CXLIpR9zpne_O0n6MA/698cd3e565f70180f4d82ed0.html",
+    "total_time_taken": 3.27
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "Official product page for Oculus Quest 3",
+    "google_domain": "google.com",
+    "num": "10",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "Official product page for Oculus Quest 3",
+    "total_results": 7410000,
+    "time_taken_displayed": 0.57,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Is Quest 3 being discontinued?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The Meta Quest 3 itself hasn't been fully discontinued, but its lower-cost 128GB model was phased out in late 2024 to make way for the more affordable Quest 3S. The 512GB Quest 3 became the sole model, receiving a price drop, while the Quest 2 and Quest Pro were also discontinued around that time, streamlining Meta's lineup. So, you can still buy the 512GB Quest 3, but new 128GB models are gone as stock runs out.",
+          "snippet_links": [
+            {
+              "text": "Quest 3S",
+              "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Quest+3S&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQxccNegQIfBAC"
+            }
+          ],
+          "snippet_highlighted_words": [
+            "The Meta Quest 3 itself hasn't been fully discontinued"
+          ],
+          "reference_indexes": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "type": "heading",
+          "snippet": "Key points about the Quest 3 discontinuation:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "title": "128GB Model:",
+              "snippet": "Discontinued in favor of the Quest 3S, with remaining stock selling out quickly.",
+              "reference_indexes": [
+                0,
+                3,
+                4
+              ]
+            },
+            {
+              "title": "512GB Model:",
+              "snippet": "Still available as the primary Quest 3, with its price reduced to $500 when the 128GB version was phased out.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "title": "Quest 3S:",
+              "snippet": "A new, budget-friendly option released alongside the phase-out, using Quest 3's chip but older lenses.",
+              "reference_indexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "title": "Context:",
+              "snippet": "Meta shifted focus with the launch of the Quest 3S, streamlining its headset offerings.",
+              "reference_indexes": [
+                1,
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video provides an overview of the discontinuation of some Meta Quest headsets:",
+          "video": {
+            "link": "https://www.youtube.com/shorts/7fh7pNIrdvo",
+            "thumbnail": "https://i.ytimg.com/vi/7fh7pNIrdvo/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mG04BfdvR3t5rmgKdTUqH4WCt51w",
+            "source": "MTG Gaming",
+            "date": "Oct 1, 2024"
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "Meta Cuts 512GB Quest 3 To $500, Will Discontinue 128GB Model",
+          "link": "https://www.uploadvr.com/quest-3-128gb-discontinued/#:~:text=Meta%20Cuts%20512GB%20Quest%203,Discontinuing%20Quest%202%20&%20Quest%20Pro",
+          "snippet": "Sep 25, 2024 — Meta Cuts 512GB Quest 3 To $500, Will Discontinue 128GB Model. Headsets & Tech. Meta Just Cut The 512GB Quest 3 To $50...",
+          "source": "UploadVR",
+          "index": 0
+        },
+        {
+          "title": "Meta to stop selling Quest headsets to businesses, discontinue multiple ...",
+          "link": "https://siliconangle.com/2026/01/16/meta-stop-selling-quest-headsets-businesses-discontinue-multiple-vr-features/#:~:text=Meta%20offers%20the%20Quest%203,4%2C%202030.",
+          "snippet": "Jan 16, 2026 — Meta offers the Quest 3 alongside a newer, less advanced VR headset called the Quest 3S that launched in 2024. The lat...",
+          "source": "SiliconANGLE",
+          "index": 1
+        },
+        {
+          "title": "512GB Quest 3 Gets a Big Price Drop While 128GB Model is Phased ...",
+          "link": "https://www.roadtovr.com/512gb-quest-3-price-drop-128gb-discontinued/#:~:text=With%20the%20entrance%20of%20Quest,see%20how%20it%20stacks%20up.&text=Funny%2C%20I'm%20over%20here,all%20on%20board....",
+          "snippet": "Sep 25, 2024 — With the entrance of Quest 3S, and the discontinuation of Quest 2 and Quest Pro, Meta's lineup is shifting a bit to ma...",
+          "source": "Road to VR",
+          "index": 2
+        },
+        {
+          "title": "Meta has officially discontinued three of its VR headsets, including ...",
+          "link": "https://www.techradar.com/computing/virtual-reality-augmented-reality/meta-has-officially-discontinued-three-of-its-vr-headsets-including-my-current-favorite#:~:text=Meta%20has%20launched%20the%20Meta,much%20faded%20into%20the%20background.&text=Meta%20says%20these%20devices%20will,the%20Meta%20Quest%203%20128GB.",
+          "snippet": "Sep 25, 2024 — Meta has launched the Meta Quest 3S (you can check out our hands on Meta Quest 3S review for our thoughts on it) and i...",
+          "source": "TechRadar",
+          "index": 3
+        },
+        {
+          "title": "And it’s gone – discontinued Meta Quest 3 model already selling out ...",
+          "link": "https://www.yahoo.com/tech/gone-discontinued-meta-quest-3-154402204.html#:~:text=When%20you%20buy%20through%20links,partners%20may%20earn%20a%20commission.&text=With%20the%20arrival%20of%20the,when%20it%20launches%20in%20October.",
+          "snippet": "Sep 26, 2024 — When you buy through links on our articles, Future and its syndication partners may earn a commission. ... With the ar...",
+          "source": "Yahoo",
+          "index": 4
+        },
+        {
+          "title": "Quest 2 - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Quest_2#:~:text=The%20Quest%202%20was%20succeeded,by%20the%20Meta%20Quest%203S.",
+          "snippet": "The Quest 2 was succeeded by the Meta Quest 3 in 2023, but remained in production as a lower-cost model until September 2024, when...",
+          "source": "Wikipedia",
+          "index": 5
+        }
+      ],
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiSXMgUXVlc3QgMyBiZWluZyBkaXNjb250aW51ZWQ/IiwibGsiOiJHaDFwY3lCeGRXVnpkQ0F6SUdKbGFXNW5JR1JwYzJOdmJuUnBiblZsWkEiLCJicyI6ImM0WFB1MjdDUUJDRllhWGRLaVd5Qkp3MklIRlpSSW1zcElJaWlsTFJwRm5XWTNzUjNsSHNXUUhQeDNQa1hXS0hKTWhJaUg0LV9YUFVzLXF0S3J3SHFnUXpiTWo1REltckxIdHhQbEFTNjM3VWRSVS1iMTZvRHpWWTU0ejZTSEpDWVh4SWpaVlFVZ2xPOFdiREx2d1g0czdwb0lmUjBfNDI0RFA0RGFxdG1pNTVqNFN4UWthQzRvaTBKTUtMa1ZvaU13V0JQVjVKekNYeXRkQTZtdVJuNTFwdTAzWkY0XzVhVm8yYmx2Q1BhSjZiMTFNeko3Q2NFRkl1ci1mb1NUVEs3NUQyb01lSGJ3IiwiaWQiOiJmY181OU9NYWFEN0h0dTRtdGtQd0lhdnVBWV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiSXMgUXVlc3QgMyBiZWluZyBkaXNjb250aW51ZWQ%2FIiwibGsiOiJHaDFwY3lCeGRXVnpkQ0F6SUdKbGFXNW5JR1JwYzJOdmJuUnBiblZsWkEiLCJicyI6ImM0WFB1MjdDUUJDRllhWGRLaVd5Qkp3MklIRlpSSW1zcElJaWlsTFJwRm5XWTNzUjNsSHNXUUhQeDNQa1hXS0hKTWhJaUg0LV9YUFVzLXF0S3J3SHFnUXpiTWo1REltckxIdHhQbEFTNjM3VWRSVS1iMTZvRHpWWTU0ejZTSEpDWVh4SWpaVlFVZ2xPOFdiREx2d1g0czdwb0lmUjBfNDI0RFA0RGFxdG1pNTVqNFN4UWthQzRvaTBKTUtMa1ZvaU13V0JQVjVKekNYeXRkQTZtdVJuNTFwdTAzWkY0XzVhVm8yYmx2Q1BhSjZiMTFNeko3Q2NFRkl1ci1mb1NUVEs3NUQyb01lSGJ3IiwiaWQiOiJmY181OU9NYWFEN0h0dTRtdGtQd0lhdnVBWV8xIn0%3D"
+    },
+    {
+      "question": "Who is the manufacturer of Oculus Quest 3?",
+      "type": "featured_snippet",
+      "snippet": "Meta Quest 3 is a standalone virtual reality (VR) headset developed by Reality Labs, a division of Meta Platforms. It was unveiled on June 1, 2023, and released on October 10, succeeding the Quest 2 as the third generation of the Meta Quest line. Partially. APKs older than Android 14 (API level 34) may fail to load.",
+      "title": "Reality Labs",
+      "link": "https://en.wikipedia.org/wiki/Meta_Quest_3#:~:text=Meta%20Quest%203%20is%20a,of%20the%20Meta%20Quest%20line.&text=Partially.,34)%20may%20fail%20to%20load.",
+      "displayed_link": "https://en.wikipedia.org › wiki › Meta_Quest_3",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdXIK9uIEdZPlwmnZw6TO2jD-GJgQX8MgRniqzazPP0Q&s",
+      "source_logo": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/OqXgE49VbkPMTiYX1gWfksJlg77J6ynKumnzTvHOZWE.png",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiV2hvIGlzIHRoZSBtYW51ZmFjdHVyZXIgb2YgT2N1bHVzIFF1ZXN0IDM/IiwibGsiOiJHaWwzYUc4Z2FYTWdkR2hsSUcxaGJuVm1ZV04wZFhKbGNpQnZaaUJ2WTNWc2RYTWdjWFZsYzNRZ013IiwiYnMiOiJjNFhQdTI3Q1FCQ0ZZYVhkS2lXeUJKdzJJSEZaUkltc3BJSWlpbExScEZuV1kzc1IzbEhzV1FIUHgzUGtYV0tISk1oSWlINC1fWFBVcy1xdEtyd0hxZ1F6Yk1qNURJbXJMSHR4UGxBUzYzN1VkUlUtYjE2b0R6Vlk1NHo2U0hKQ1lYeElqWlZRVWdsTzhXYkRMdndYNHM3cG9JZlIwXzQyNERQNERhcXRtaTU1ajRTeFFrYUM0b2kwSk1LTGtWb2lNd1dCUFY1SnpDWHl0ZEE2bXVSbjUxcHUwM1pGNF81YVZvMmJsdkNQYUo2YjExTXpKN0NjRUZJdXItZm9TVFRLNzVEMm9NZUhidyIsImlkIjoiZmNfNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVlfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiV2hvIGlzIHRoZSBtYW51ZmFjdHVyZXIgb2YgT2N1bHVzIFF1ZXN0IDM%2FIiwibGsiOiJHaWwzYUc4Z2FYTWdkR2hsSUcxaGJuVm1ZV04wZFhKbGNpQnZaaUJ2WTNWc2RYTWdjWFZsYzNRZ013IiwiYnMiOiJjNFhQdTI3Q1FCQ0ZZYVhkS2lXeUJKdzJJSEZaUkltc3BJSWlpbExScEZuV1kzc1IzbEhzV1FIUHgzUGtYV0tISk1oSWlINC1fWFBVcy1xdEtyd0hxZ1F6Yk1qNURJbXJMSHR4UGxBUzYzN1VkUlUtYjE2b0R6Vlk1NHo2U0hKQ1lYeElqWlZRVWdsTzhXYkRMdndYNHM3cG9JZlIwXzQyNERQNERhcXRtaTU1ajRTeFFrYUM0b2kwSk1LTGtWb2lNd1dCUFY1SnpDWHl0ZEE2bXVSbjUxcHUwM1pGNF81YVZvMmJsdkNQYUo2YjExTXpKN0NjRUZJdXItZm9TVFRLNzVEMm9NZUhidyIsImlkIjoiZmNfNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVlfMSJ9"
+    },
+    {
+      "question": "How do I get my free Batman game on Meta Quest 3?",
+      "type": "featured_snippet",
+      "snippet": "Upon Activation and Batman: Arkham Shadow launch, you will receive a notification message via email, in your mobile app, and in VR with a link to redeem the Offer Item from the Meta Quest Store.",
+      "title": "Free Batman Arkham",
+      "link": "https://currysprod.a.bigcontent.io/v1/static/Free-Batman-Arkham#:~:text=Upon%20Activation%20and%20Batman%3A%20Arkham,from%20the%20Meta%20Quest%20Store.",
+      "displayed_link": "https://currysprod.a.bigcontent.io › static › Free-Batman-...",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IG15IGZyZWUgQmF0bWFuIGdhbWUgb24gTWV0YSBRdWVzdCAzPyIsImxrIjoiR2pCb2IzY2daRzhnYVNCblpYUWdiWGtnWm5KbFpTQmlZWFJ0WVc0Z1oyRnRaU0J2YmlCdFpYUmhJSEYxWlhOMElETSIsImJzIjoiYzRYUHUyN0NRQkNGWWFYZEtpV3lCSncySUhGWlJJbXNwSUlpaWxMUnBGbldZM3NSM2xIc1dRSFB4M1BrWFdLSEpNaElpSDQtX1hQVXMtcXRLcndIcWdRemJNajVESW1yTEh0eFBsQVM2MzdVZFJVLWIxNm9EelZZNTR6NlNISkNZWHhJalpWUVVnbE84V2JETHZ3WDRzN3BvSWZSMF80MjREUDREYXF0bWk1NWo0U3hRa2FDNG9pMEpNS0xrVm9pTXdXQlBWNUp6Q1h5dGRBNm11Um41MXB1MDNaRjRfNWFWbzJibHZDUGFKNmIxMU16SjdDY0VGSXVyLWZvU1RUSzc1RDJvTWVIYnciLCJpZCI6ImZjXzU5T01hYUQ3SHR1NG10a1B3SWF2dUFZXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IG15IGZyZWUgQmF0bWFuIGdhbWUgb24gTWV0YSBRdWVzdCAzPyIsImxrIjoiR2pCb2IzY2daRzhnYVNCblpYUWdiWGtnWm5KbFpTQmlZWFJ0WVc0Z1oyRnRaU0J2YmlCdFpYUmhJSEYxWlhOMElETSIsImJzIjoiYzRYUHUyN0NRQkNGWWFYZEtpV3lCSncySUhGWlJJbXNwSUlpaWxMUnBGbldZM3NSM2xIc1dRSFB4M1BrWFdLSEpNaElpSDQtX1hQVXMtcXRLcndIcWdRemJNajVESW1yTEh0eFBsQVM2MzdVZFJVLWIxNm9EelZZNTR6NlNISkNZWHhJalpWUVVnbE84V2JETHZ3WDRzN3BvSWZSMF80MjREUDREYXF0bWk1NWo0U3hRa2FDNG9pMEpNS0xrVm9pTXdXQlBWNUp6Q1h5dGRBNm11Um41MXB1MDNaRjRfNWFWbzJibHZDUGFKNmIxMU16SjdDY0VGSXVyLWZvU1RUSzc1RDJvTWVIYnciLCJpZCI6ImZjXzU5T01hYUQ3SHR1NG10a1B3SWF2dUFZXzEifQ%3D%3D"
+    },
+    {
+      "question": "How to get the 5 digit code for Oculus Quest 3?",
+      "type": "ai_overview",
+      "text_blocks": [
+        {
+          "type": "paragraph",
+          "snippet": "The 5-digit pairing code for your Meta Quest 3 is found in the headset's settings under Settings > System > About, typically displayed at the bottom of the list, and is used to connect the headset to the Meta Horizon mobile app for setup or linking.",
+          "snippet_highlighted_words": [
+            "in the headset's settings under Settings > System > About"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "This video shows you where to find the pairing code on your Meta Quest 3:",
+          "video": {
+            "link": "https://www.youtube.com/watch?v=7zRKe9A7iAo&t=0",
+            "thumbnail": "https://i.ytimg.com/vi/7zRKe9A7iAo/mqdefault.jpg?sqp=-oaymwEGCPgEEOQC&rs=AMzJL3mwsYDodos75CwcBrUZVU4xhvK9_g",
+            "source": "True North VR",
+            "date": "Dec 14, 2025"
+          }
+        },
+        {
+          "type": "heading",
+          "snippet": "Here's a step-by-step guide to finding it:"
+        },
+        {
+          "type": "list",
+          "list": [
+            {
+              "snippet": "Put on your headset: and navigate to the main menu (press the Meta/Oculus button on your right controller)."
+            },
+            {
+              "snippet": "Select the Settings icon (a gear symbol) from the universal menu bar or your app library."
+            },
+            {
+              "snippet": "In the Settings menu, select System from the left-hand panel."
+            },
+            {
+              "snippet": "Scroll to the very bottom of the System settings and select About."
+            },
+            {
+              "snippet": "Your 5-digit pairing code will be listed under the \"Device\" or \"Pairing Code\" section."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "snippet": "Enter this code into the Meta Horizon app on your phone to complete the pairing process."
+        }
+      ],
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9TqLUwMcUfJQto2Bgs8s4fTzXK88syU0MK9iTx1eyK6O647iYV3a3cgUApg&s",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiSG93IHRvIGdldCB0aGUgNSBkaWdpdCBjb2RlIGZvciBPY3VsdXMgUXVlc3QgMz8iLCJsayI6IkdpNW9iM2NnZEc4Z1oyVjBJSFJvWlNBMUlHUnBaMmwwSUdOdlpHVWdabTl5SUc5amRXeDFjeUJ4ZFdWemRDQXoiLCJicyI6ImM0WFB1MjdDUUJDRllhWGRLaVd5Qkp3MklIRlpSSW1zcElJaWlsTFJwRm5XWTNzUjNsSHNXUUhQeDNQa1hXS0hKTWhJaUg0LV9YUFVzLXF0S3J3SHFnUXpiTWo1REltckxIdHhQbEFTNjM3VWRSVS1iMTZvRHpWWTU0ejZTSEpDWVh4SWpaVlFVZ2xPOFdiREx2d1g0czdwb0lmUjBfNDI0RFA0RGFxdG1pNTVqNFN4UWthQzRvaTBKTUtMa1ZvaU13V0JQVjVKekNYeXRkQTZtdVJuNTFwdTAzWkY0XzVhVm8yYmx2Q1BhSjZiMTFNeko3Q2NFRkl1ci1mb1NUVEs3NUQyb01lSGJ3IiwiaWQiOiJmY181OU9NYWFEN0h0dTRtdGtQd0lhdnVBWV8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJUVzR6TFhsVWVtOU5jME5ZYkhOYVRFWlpaMjVVZWtsTWFtUTFZMGxrUVdKTVQwRlZRMlk1TkhCUGFqaDRlRzl5YUVveE5rZFVNMGRXZUZKS1VVTlNlVkpqY2tKd1ozaHlVbU5DVnpocFpXWklNRmhJTWpkdFVteExXbmx5Y2tsMFVSSVhOVGxQVFdGaFJEZElkSFUwYlhSclVIZEpZWFoxUVZrYUlrRktTMHhHYlVsaFUyTmtTbmRNZVZWb2EwazRaSEpTT1hGUlkwZDFTRzFRTFVFIiwiZmN2IjoiMyIsImVpIjoiNTlPTWFhRDdIdHU0bXRrUHdJYXZ1QVkiLCJxYyI6IkNpaHZabVpwWTJsaGJDQndjbTlrZFdOMElIQmhaMlVnWm05eUlHOWpkV3gxY3lCeGRXVnpkQ0F6RUFCOWRwQlNQdyIsInF1ZXN0aW9uIjoiSG93IHRvIGdldCB0aGUgNSBkaWdpdCBjb2RlIGZvciBPY3VsdXMgUXVlc3QgMz8iLCJsayI6IkdpNW9iM2NnZEc4Z1oyVjBJSFJvWlNBMUlHUnBaMmwwSUdOdlpHVWdabTl5SUc5amRXeDFjeUJ4ZFdWemRDQXoiLCJicyI6ImM0WFB1MjdDUUJDRllhWGRLaVd5Qkp3MklIRlpSSW1zcElJaWlsTFJwRm5XWTNzUjNsSHNXUUhQeDNQa1hXS0hKTWhJaUg0LV9YUFVzLXF0S3J3SHFnUXpiTWo1REltckxIdHhQbEFTNjM3VWRSVS1iMTZvRHpWWTU0ejZTSEpDWVh4SWpaVlFVZ2xPOFdiREx2d1g0czdwb0lmUjBfNDI0RFA0RGFxdG1pNTVqNFN4UWthQzRvaTBKTUtMa1ZvaU13V0JQVjVKekNYeXRkQTZtdVJuNTFwdTAzWkY0XzVhVm8yYmx2Q1BhSjZiMTFNeko3Q2NFRkl1ci1mb1NUVEs3NUQyb01lSGJ3IiwiaWQiOiJmY181OU9NYWFEN0h0dTRtdGtQd0lhdnVBWV8xIn0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Meta Quest 3: Next-Gen Virtual Reality Headset",
+      "link": "https://www.meta.com/quest/quest-3/?srsltid=AfmBOoo-cYaZJN83PL38vXaQkhl0aQoDkpokQ1q8Qzg9d3MDt4ui0Hah",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.meta.com/quest/quest-3/%3Fsrsltid%3DAfmBOoo-cYaZJN83PL38vXaQkhl0aQoDkpokQ1q8Qzg9d3MDt4ui0Hah&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECCEQAQ",
+      "displayed_link": "https://www.meta.com › quest › quest-3",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8dnLN_seTvnv2FlBKDyOFVk.png",
+      "snippet": "Discover the Meta Quest 3 our new virtual reality headset. Explore new immersive and virtual reality games and social experiences like never before.",
+      "snippet_highlighted_words": [
+        "Quest 3"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 499.99,
+            "currency": "$",
+            "rating": 4.6,
+            "reviews": 12487
+          },
+          "extensions": [
+            "$499.99",
+            "In stock",
+            "4.6 (12,487)",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "Meta Store"
+    },
+    {
+      "position": 2,
+      "title": "Meta Quest VR Headsets and Accessories",
+      "link": "https://www.meta.com/quest/?srsltid=AfmBOopWXhNZJ1N0_c8kTuCN9bxHWiC98Qiw8vPt_8-Y2clo-3QTgRVv",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.meta.com/quest/%3Fsrsltid%3DAfmBOopWXhNZJ1N0_c8kTuCN9bxHWiC98Qiw8vPt_8-Y2clo-3QTgRVv&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECBgQAQ",
+      "displayed_link": "https://www.meta.com › quest",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8T9sEwQGYlLzpu6GS1lKOIQ.png",
+      "snippet": "Defy reality with Meta Quest. Our VR headsets redefine digital gaming and entertainment. Learn more about Quest 3S, and explore all headsets.",
+      "snippet_highlighted_words": [
+        "Learn more about Quest 3S"
+      ],
+      "source": "Meta Store"
+    },
+    {
+      "position": 3,
+      "title": "Oculus - Meta Quest",
+      "link": "https://www.oculus.com/casting/?srsltid=AfmBOooatTTb3ETteU7cgI9i1IDohlZ62MUd04B5r7hQd4mDIiswPn97",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.oculus.com/casting/%3Fsrsltid%3DAfmBOooatTTb3ETteU7cgI9i1IDohlZ62MUd04B5r7hQd4mDIiswPn97&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECBcQAQ",
+      "displayed_link": "https://www.oculus.com › casting",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8biNzI19_AIDaLOgH9nv9W0.png",
+      "snippet": "QUEST 3S · QUEST 3 · ACCESSORIES · APPS & GAMES · SUPPORT · DEVELOPERS · VR FOR WORK. ALL PRODUCTS. Quest 3S · Quest 3 · Quest 2 (Refurbished) · Accessories.",
+      "snippet_highlighted_words": [
+        "QUEST 3"
+      ],
+      "source": "Meta Store"
+    },
+    {
+      "position": 4,
+      "title": "Shop Meta Quest VR Games, Apps, Deals and More",
+      "link": "https://www.meta.com/experiences/?srsltid=AfmBOor0ViYDxb5kBAbf0qvvPNeFZ5PuxAi0hvjiyaxTN2rUG1aoFMUc",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.meta.com/experiences/%3Fsrsltid%3DAfmBOor0ViYDxb5kBAbf0qvvPNeFZ5PuxAi0hvjiyaxTN2rUG1aoFMUc&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECBkQAQ",
+      "displayed_link": "https://www.meta.com › experiences",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8R6OTDmDU7iSV2TOaJZNVNg.png",
+      "snippet": "Shop VR games, apps, and entertainment available on the Meta Quest headsets. Download hundreds of action, sports, and multiplayer VR games on Meta Quest.",
+      "snippet_highlighted_words": [
+        "VR games, apps, and entertainment available on the Meta Quest headsets"
+      ],
+      "source": "Meta Store"
+    },
+    {
+      "position": 5,
+      "title": "Log in | Oculus - Meta Quest",
+      "link": "https://auth.oculus.com/login-with-oculus/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://auth.oculus.com/login-with-oculus/&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECBYQAQ",
+      "displayed_link": "https://auth.oculus.com › login-with-oculus",
+      "snippet": "QUEST 3S · QUEST 3 · ACCESSORIES · APPS & GAMES · SUPPORT · DEVELOPERS · VR FOR WORK. ALL PRODUCTS. Quest 3S · Quest 3 · Quest 2 (Refurbished) · Accessories.",
+      "snippet_highlighted_words": [
+        "QUEST 3"
+      ],
+      "source": "Meta account"
+    },
+    {
+      "position": 6,
+      "title": "Meta Quest 3S: Next-Gen Virtual Reality Headset",
+      "link": "https://www.meta.com/quest/quest-3s/?srsltid=AfmBOooB8GEdYbLxyNx2twW5LRdtX2nLZCYImrzxULFYf824_tnpMxdQ",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.meta.com/quest/quest-3s/%3Fsrsltid%3DAfmBOooB8GEdYbLxyNx2twW5LRdtX2nLZCYImrzxULFYf824_tnpMxdQ&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECFEQAQ",
+      "displayed_link": "https://www.meta.com › quest › quest-3s",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8WYa6MkE3VZh9UhFmpv2-o8.png",
+      "snippet": "Discover the Meta Quest 3S our new virtual reality headset. Explore new immersive and virtual reality games and social experiences like never before.",
+      "snippet_highlighted_words": [
+        "Meta Quest 3S"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 299.99,
+            "price_to": 399.99,
+            "currency": "$",
+            "rating": 4.5,
+            "reviews": 9803
+          },
+          "extensions": [
+            "$299.99 to $399.99",
+            "In stock",
+            "4.5 (9,803)",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "Meta Store"
+    },
+    {
+      "position": 7,
+      "title": "Meta Quest 3 Coming This Fall + Lower Prices for Quest 2",
+      "link": "https://about.fb.com/news/2023/06/meta-quest-3-coming-this-fall/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://about.fb.com/news/2023/06/meta-quest-3-coming-this-fall/&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECD8QAQ",
+      "displayed_link": "https://about.fb.com › Newsroom",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8QQY0bYonogZcCMYPLiECNI.png",
+      "date": "Jun 1, 2023",
+      "snippet": "Quest 3 will ship in all countries where Meta Quest is currently supported this fall. The 128GB headset starts at $499.99 USD, and we'll offer an additional ...",
+      "snippet_highlighted_words": [
+        "Quest 3 will ship in all countries where Meta Quest is currently supported this fall"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 299.99,
+            "currency": "$"
+          },
+          "extensions": [
+            "$299.99"
+          ]
+        }
+      },
+      "source": "Meta Store"
+    },
+    {
+      "position": 8,
+      "title": "Meta Quest 3 Accessories",
+      "link": "https://www.amvrshop.com/collections/quest-3-accessories?srsltid=AfmBOoq36LeWb7lgqYfgmoZJZwRoM-kBuPTqcne7jewWI1VIn6G8QBfE",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amvrshop.com/collections/quest-3-accessories%3Fsrsltid%3DAfmBOoq36LeWb7lgqYfgmoZJZwRoM-kBuPTqcne7jewWI1VIn6G8QBfE&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECDoQAQ",
+      "displayed_link": "https://www.amvrshop.com › collections › quest-3-acce...",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8Y8oRKQXYT3WY5__e56VYm4.png",
+      "snippet": "The meticulously crafted meta Quest 3 accessories collection. Our controller grip covers ,golf clubs attachiment , facial interfaces, head straps,quest 3 ...",
+      "snippet_highlighted_words": [
+        "meta Quest 3 accessories collection"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price_from": 14,
+            "price_to": 97,
+            "currency": "$"
+          },
+          "extensions": [
+            "$14 to $97",
+            "Free delivery",
+            "30-day returns"
+          ]
+        }
+      },
+      "source": "AMVR"
+    },
+    {
+      "position": 9,
+      "title": "Is it possible to run applications through the Oculus Geat ...",
+      "link": "https://www.reddit.com/r/GearVR/comments/1qxp88u/is_it_possible_to_run_applications_through_the/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/GearVR/comments/1qxp88u/is_it_possible_to_run_applications_through_the/&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECDsQAQ",
+      "displayed_link": "3 comments · 5 days ago",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8bJkhXkfU5PWKuseMSE52RQ.png",
+      "snippet": "Web-Based Content: The Oculus Browser can run web-based applications (WebVR/WebXR) directly, such as games and immersive experiences built with ...",
+      "snippet_highlighted_words": [
+        "Oculus"
+      ],
+      "source": "Reddit · r/GearVR"
+    },
+    {
+      "position": 10,
+      "title": "Meta Quest 3: Full Specification",
+      "link": "https://vr-compare.com/headset/metaquest3",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://vr-compare.com/headset/metaquest3&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQFnoECDwQAQ",
+      "displayed_link": "https://vr-compare.com › headset › metaquest3",
+      "favicon": "https://serpapi.com/searches/698cd3e565f70180f4d82ed0/images/DP4gGOy6DzYUldnQOEOn8bC1QQL7cgt9WDFEeAOe9Us.png",
+      "snippet": "The Meta Quest 3 is a Standalone VR headset, released 2023. Features Qualcomm Snapdragon XR2 Gen 2, 103.8° FoV, 2064x2208 per eye resolution, 8 GB memory.",
+      "snippet_highlighted_words": [
+        "Quest 3"
+      ],
+      "source": "VRcompare"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "items": [
+        {
+          "name": "Facebook Quest 2 Advanced All-In-One Virtual Reality Headset Strap",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvnV4lf2Ugl1uVzRouXyUrzMupfoZPf6jQIMaN9OUHU1FqXgZbFaif&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+Quest+2&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCwvMjE1rCox_MXIsIGF4RULPxeqOJJIhYV5ZUqJCUIkOynbqMjQMOMVCw8Xl36uvkF2XnahUTlCQUlGdnZJUVUZQqQ4Kykny7AwF8nYZFPDjApLs0WsPL6pJYkKgaWpxSUKRrfYJBmWKt_mb-0JWaxU08WQwZjl-FG68-Sn-cf3LuIQC0jNL8hJVUjMKc5XKE5NLErOUEjLL1rBwQgAtBwnf9kAAAA&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQs9oBKAB6BAg9EAo",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+Quest+2&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCwvMjE1rCox_MXIsIGF4RULPxeqOJJIhYV5ZUqJCUIkOynbqMjQMOMVCw8Xl36uvkF2XnahUTlCQUlGdnZJUVUZQqQ4Kykny7AwF8nYZFPDjApLs0WsPL6pJYkKgaWpxSUKRrfYJBmWKt_mb-0JWaxU08WQwZjl-FG68-Sn-cf3LuIQC0jNL8hJVUjMKc5XKE5NLErOUEjLL1rBwQgAtBwnf9kAAAA"
+        },
+        {
+          "name": "2023 New Meta Quest 3 All-In-One VR Headset Virtual Reality with Advanced Touch Plus Controllers",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdf2PExTC4wefIvaxyVXaKnADga32YonIKM7FaRx1UkOUffwCzSEWL&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+Quest+3&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCyvsDCvTCkx-cXIsIGF4RULPxdUvMjE1LCqxBBJBKoSIZKdlG1UZGiY8YqFh4tLP1ffIDsvu9CoHKGgJCM7u6SoqgwhUpyVlJNlWJiLZGyyqWFGhaXZIlYe39SSRIXA0tTiEgXjW2ySDEuVb_O39oQsVqrpYshgzHL8KN158tP843sXcYgFpOYX5KQqJOYU5ysUpyYWJWcopOUXreBgBAAurnRT2QAAAA&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQs9oBKAB6BAg9EA8",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+Quest+3&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCyvsDCvTCkx-cXIsIGF4RULPxdUvMjE1LCqxBBJBKoSIZKdlG1UZGiY8YqFh4tLP1ffIDsvu9CoHKGgJCM7u6SoqgwhUpyVlJNlWJiLZGyyqWFGhaXZIlYe39SSRIXA0tTiEgXjW2ySDEuVb_O39oQsVqrpYshgzHL8KN158tP843sXcYgFpOYX5KQqJOYU5ysUpyYWJWcopOUXreBgBAAurnRT2QAAAA"
+        },
+        {
+          "name": "Oculus quest 1 Vr Headset",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAe-5zLYTZXFoYLYflF2gR_ooc7VbvW1eiXmYZsBZUxIhlXteNquk4&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Oculus+quest+1+Vr+Headset&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMxOyjYqMjTM-MXIsIGF4RULPxdEvLzIxNSwqsQQSaTCwrwypcQEIQLT-4qFh4tLP1ffIDsvu9CoHKGgJCM7u6SoqgwhUpyVlJNlWJiLZGyyqWFGhaXZIlZJ_-TSnNJihcLS1OISBUOFsCIFj9TElOLUkltskgxLlW_zt_aELFaq6WLIYMxy_CjdefLT_ON7F3GIBaTmF-SkKiTmFOcrFKcmFiVnKKTlF63gYAQA0_kjMuYAAAA&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQs9oBKAB6BAg9EBQ",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Oculus+quest+1+Vr+Headset&stick=H4sIAAAAAAAAAOMwVOLVT9c3NMxOyjYqMjTM-MXIsIGF4RULPxdEvLzIxNSwqsQQSaTCwrwypcQEIQLT-4qFh4tLP1ffIDsvu9CoHKGgJCM7u6SoqgwhUpyVlJNlWJiLZGyyqWFGhaXZIlZJ_-TSnNJihcLS1OISBUOFsCIFj9TElOLUkltskgxLlW_zt_aELFaq6WLIYMxy_CjdefLT_ON7F3GIBaTmF-SkKiTmFOcrFKcmFiVnKKTlF63gYAQA0_kjMuYAAAA"
+        },
+        {
+          "name": "Oculus Rift",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqvzOJSp_xWcyzZxMcK7e4wZUukIMa6AQGuW4-DofSP-74vJiXBsi5&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Oculus+Rift&stick=H4sIAAAAAAAAAOMwVOLSz9U3yM7LLjQq_8XIsIGF4RULPxevfrq-oWF5kYmpYVWJIZJIhYV5ZUqJCUIkOynbqMjQMOMVCw8XklEIBSUZ2dklRVVlCJHirKScLMPCXCRjk00NMyoszRaxcvsnl-aUFisEZaaV3GKTZFiqfJu_tSdksVJNF0MGY5bjR-nOk5_mH9-7iEMsIDW_ICdVITGnOF-hODWxKDlDIS2_aAUHIwAk63q71QAAAA&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQs9oBKAB6BAg9EBk",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Oculus+Rift&stick=H4sIAAAAAAAAAOMwVOLSz9U3yM7LLjQq_8XIsIGF4RULPxevfrq-oWF5kYmpYVWJIZJIhYV5ZUqJCUIkOynbqMjQMOMVCw8XklEIBSUZ2dklRVVlCJHirKScLMPCXCRjk00NMyoszRaxcvsnl-aUFisEZaaV3GKTZFiqfJu_tSdksVJNF0MGY5bjR-nOk5_mH9-7iEMsIDW_ICdVITGnOF-hODWxKDlDIS2_aAUHIwAk63q71QAAAA"
+        },
+        {
+          "name": "Meta Quest Pro 256GB メタクエストプロ",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9bdMpDnsmsDtmyGjuT42fVTPi6HSNaTDxIh1i&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+Quest+Pro&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzJyM4uKaoq-8XIsIGF4RULPxdEvLzIxNSwqsQQSaTCwrwypcQEIZKdlG1UZGiY8YqFh4tLP1ffIDsvu9CoHKEAZjhCpDgrKSfLsDAXydhkU8OMCkuzRax8vqkliQqBpanFJQoBRfm32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzS_ISVVIzCnOVyhOTSxKzlBIyy9awcEIAAuFmWDbAAAA&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQs9oBKAB6BAg9EB4",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+Quest+Pro&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzJyM4uKaoq-8XIsIGF4RULPxdEvLzIxNSwqsQQSaTCwrwypcQEIZKdlG1UZGiY8YqFh4tLP1ffIDsvu9CoHKEAZjhCpDgrKSfLsDAXydhkU8OMCkuzRax8vqkliQqBpanFJQoBRfm32CQZlirf5m_tCVmsVNPFkMGY5fhRuvPkp_nH9y7iEAtIzS_ISVVIzCnOVyhOTSxKzlBIyy9awcEIAAuFmWDbAAAA"
+        },
+        {
+          "name": "PlayStation VR2",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1wv58jdMcbXeguUJo__Suk7NARAtwrtspm6XqZJsdrUd0CfjrG7t&s=0",
+          "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=PlayStation+VR2&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzOSsrJMizM_cXIsIGF4RULPxdEvLzIxNSwqsQQSaTCwrwypcQEIZKdlG1UZGiY8YqFh4tLP1ffIDsvu9CoHKGgJCM7u6SoqgwhArMOydhkU8OMCkuzRaz8ATmJlcEliSWZ-XkKYUFGt9gkGZYq3-Zv7QlZrFTTxZDBmOX4Ubrz5Kf5x_cu4hALSM0vyElVSMwpzlcoTk0sSs5QSMsvWsHBCAAYJ9wE3AAAAA&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQs9oBKAB6BAg9ECM",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=PlayStation+VR2&stick=H4sIAAAAAAAAAOMwVOLVT9c3NCzOSsrJMizM_cXIsIGF4RULPxdEvLzIxNSwqsQQSaTCwrwypcQEIZKdlG1UZGiY8YqFh4tLP1ffIDsvu9CoHKGgJCM7u6SoqgwhArMOydhkU8OMCkuzRaz8ATmJlcEliSWZ-XkKYUFGt9gkGZYq3-Zv7QlZrFTTxZDBmOX4Ubrz5Kf5x_cu4hALSM0vyElVSMwpzlcoTk0sSs5QSMsvWsHBCAAYJ9wE3AAAAA"
+        }
+      ]
+    },
+    {
+      "block_position": 1,
+      "query": "Meta Quest 3 vs 3S",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+Quest+3+vs+3S&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+Quest+3+vs+3S"
+    },
+    {
+      "block_position": 1,
+      "query": "Oculus Quest 2",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Oculus+Quest+2&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Oculus+Quest+2"
+    },
+    {
+      "block_position": 1,
+      "query": "Meta Quest 3 Pro",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+Quest+3+Pro&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+Quest+3+Pro"
+    },
+    {
+      "block_position": 1,
+      "query": "Meta Quest 3 512GB",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+Quest+3+512GB&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+Quest+3+512GB"
+    },
+    {
+      "block_position": 1,
+      "query": "Oculus Quest 3 128GB",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Oculus+Quest+3+128GB&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Oculus+Quest+3+128GB"
+    },
+    {
+      "block_position": 1,
+      "query": "Meta Quest 3 128GB price",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Meta+Quest+3+128GB+price&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Meta+Quest+3+128GB+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Oculus Quest 3 256GB",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Oculus+Quest+3+256GB&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Oculus+Quest+3+256GB"
+    },
+    {
+      "block_position": 1,
+      "query": "Oculus Quest 3 vs 3S",
+      "link": "https://www.google.com/search?sca_esv=5b6dfac1f9c325dc&q=Oculus+Quest+3+vs+3S&sa=X&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Oculus+Quest+3+vs+3S"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=10&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8NMDegQIDBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=10&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAE",
+      "3": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=20&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAG",
+      "4": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=30&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAI",
+      "5": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=40&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAK",
+      "6": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=50&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAM",
+      "7": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=60&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAO",
+      "8": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=70&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAQ",
+      "9": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=80&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAS",
+      "10": "https://www.google.com/search?q=Official+product+page+for+Oculus+Quest+3&sca_esv=5b6dfac1f9c325dc&ei=59OMaaD7Htu4mtkPwIavuAY&start=90&sa=N&sstk=Af77f_fG-EQjq1wlDCcpS7kFL0uSzFOBQ0YApmbpHTl9ZttTeXq_idDp_yDZHssaYgPVlPooVHlOS6deoGSYE_zpIl16TX-Smqr7QA&ved=2ahUKEwjgip3jkdKSAxVbnCYFHUDDC2cQ8tMDegQIDBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&num=10&q=Official+product+page+for+Oculus+Quest+3&start=90"
+    }
+  }
+}
