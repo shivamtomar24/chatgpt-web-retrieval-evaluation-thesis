@@ -2,11 +2,12 @@
 
 > Empirical thesis comparing `gpt-4o` and `gpt-4o-mini` against SERP results across query categories—evaluating success vs. hallucination, SERP overlap, domain tiers, structured data, and response quality.
 
-- **Official Title:** [Your Full Thesis Title]
-- **Author:** [Your Name]
-- **Institution / Department:** [University Name / Department]
-- **Supervisor(s):** [Advisor Name(s)]
-- **Date:** [Month Year]
+- **Official Title:** The Shift in Internet Usage: How Companies Can
+Be Visible in ChatGPT
+- **Author:** Shivam Tomar
+- **Institution:** Hochschule Furtwangen University
+- **Supervisor(s):** Prof. Dr. Peter Schanbacher
+- **Date:** February 2026
 
 ---
 
@@ -74,7 +75,6 @@ The evaluation spans multiple query categories (including `company`, `product`, 
     └── raw/
 ```
 
-*(Note: `.env`, `.DS_Store`, `*.log`, Jupyter checkpoints, and raw HTML folders are excluded via `.gitignore`.)*
 
 ---
 
